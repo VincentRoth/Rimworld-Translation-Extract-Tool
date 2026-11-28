@@ -173,7 +173,7 @@
 
   <!-- EN: (no {0}) -->
   <!-- Conserver tels quels : {0} -->
-  <FFF_RimIgnore_Dbg_NoIgnoreSuffix>(pas de {0})</FFF_RimIgnore_Dbg_NoIgnoreSuffix>
+  <FFF_RimIgnore_Dbg_NoIgnoreSuffix> (pas de {0})</FFF_RimIgnore_Dbg_NoIgnoreSuffix>
 
   <!-- EN: # .rimignore — files and folders to exclude when uploading to the Steam Workshop\n#\n# The syntax is identical to GitHub's .gitignore:\n#   #        comment (\# for a literal hash)\n#   !xxx     re-include; later rules override earlier ones\n#   /xxx     anchored to the mod root\n#   xxx/     directories only\n#   *        any characters, but never across /\n#   ?        a single character, but never across /\n#   [abc]    character set; [!abc] to negate\n#   **/xxx   at any depth; xxx/** for everything inside that folder\n#\n# Note: as in Git, once a directory is excluded its contents cannot be\n# re-included with !.\n# Always excluded by default: this file, .git/ .gitignore .gitattributes\n#                             .svn/ .hg/ .vs/ .idea/ .vscode/\n#                             Thumbs.db desktop.ini .DS_Store\n# Those built-in rules can be overridden with !, e.g. !.rimignore uploads this file too.\n\n# - - Source code and build output - -\n/_Sources/\n/Source/\n**/obj/\n**/bin/\n*.pdb\n*.csproj.user\n*.sln\n*.suo\n\n# - - Unity project - -\n/UnityProject/\n\n# - - Dev tools and shortcuts - -\n/_Tools/\n*.lnk\n*.bat\n\n# - - Editor and backup noise - -\n*.orig\n*.rej\n*.bak\n*~\n\n# - - Example: exclude a folder's contents but keep one file - -\n# Exclude the *contents* rather than the folder itself, then re-include:\n# /Docs/*\n# !/Docs/Manual.md -->
   <!-- Conserver tels quels : [abc] [!abc] -->
