@@ -188,6 +188,30 @@ public sealed class Extraction
 
     static string Norm(string s) => s.Replace("\r\n", "\n").Trim().Replace("\n", "\\n");
 
+    /// <summary>
+    /// Keyed text: like <see cref="Norm"/>, but keeps the spaces at the start or end of a one-line text.
+    /// The code concatenates such texts (Simple Sidearms " as sidearm"): the translation must keep them.
+    /// </summary>
+    static string NormKeyed(string s)
+    {
+        var n = Norm(s);
+        if (n == "") return n;
+        var lead = s[..(s.Length - s.TrimStart().Length)];
+        var trail = s[s.TrimEnd().Length..];
+        return (lead.Length > 0 && lead.Trim(' ') == "" ? lead : "") + n + (trail.Length > 0 && trail.Trim(' ') == "" ? trail : "");
+    }
+
+    /// <summary>Note written above a Keyed text whose edge spaces must be kept (read back by --check and --import).</summary>
+    public static string? EdgeSpaceNote(string en)
+    {
+        int l = en.Length - en.TrimStart(' ').Length, r = en.Length - en.TrimEnd(' ').Length;
+        if (l == 0 && r == 0 || en.Trim() == "") return null;
+        var parts = new List<string>();
+        if (l > 0) parts.Add(l == 1 ? "une espace au début" : $"{l} espaces au début");
+        if (r > 0) parts.Add(r == 1 ? "une espace à la fin" : $"{r} espaces à la fin");
+        return "Espaces à conserver : " + string.Join(" et ", parts) + " (texte assemblé par le code)";
+    }
+
     public const string RulesFilesHint = "fichiers de mots (symbole->chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : " +
         "les listes traduites vont dans Strings/ au même chemin. À modifier seulement pour découper une liste (féminin, élision, pluriel), " +
         "comme l'officiel (GlobalUtility : BusinessType_Feminine->Words/Nouns/BusinessTypes_Feminine), en adaptant aussi rulesStrings";
@@ -515,7 +539,7 @@ public sealed class Extraction
                     foreach (var e in d.DocumentElement!.ChildNodes.OfType<XmlElement>())
                     {
                         if (!seen.Add(e.Name)) continue;
-                        var ke = new KeyedEntry { File = System.IO.Path.GetFileName(f), Key = e.Name, Value = Norm(e.InnerText) };
+                        var ke = new KeyedEntry { File = System.IO.Path.GetFileName(f), Key = e.Name, Value = NormKeyed(e.InnerText) };
                         if (usages.TryGetValue(e.Name, out var u)) ke.Usages = u;
                         res.Add(ke);
                     }

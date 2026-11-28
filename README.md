@@ -85,6 +85,7 @@ Options : `--version 1.6`, `--with id1,id2` (mods optionnels actifs), `--out`, `
 
 ## Contrôle
 
+- Espaces de début ou de fin d'un texte Keyed (texte assemblé par le code : Simple Sidearms `<AsSidearm> as sidearm</AsSidearm>`) : l'extraction les garde dans le commentaire `EN:` et ajoute `<!-- Espaces à conserver : une espace au début (texte assemblé par le code) -->` (28/11/2026). `--check` signale `ESPACE` si la traduction les a perdues (compté comme erreur) ; `--export-todo` l'indique sous l'entrée et `--import` les rajoute (une ligne de feuille est rognée, ne pas les écrire). Les mods extraits avant le 28/11/2026 ont été annotés sans réextraction (256 entrées, comparaison avec le Keyed anglais du workshop).
 - `--check` ne signale pas un `{X_possessive}` absent (le français s'en passe souvent, Conventions §6), ni un `{X_pronoun}` / `{X_objective}` remplacé par une forme `{X_gender ? … }` ou par le nom (`{X_nameDef}`, pour éviter un accord). La longueur compte une forme `{X_gender ? a : b}` pour sa variante la plus longue, pas pour sa syntaxe.
 - `report.txt` : comptes, patchs C# non exécutés, types introuvables, champs texte non marqués ignorés.
   Ces champs ignorés sont souvent des références (ex. `FactionDef.dialogFactionGreeting*` contient le defName d'un `RulePackDef`, traduit avec celui-ci) : vérifier dans le XML avant de parler de texte manquant.

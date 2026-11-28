@@ -51,6 +51,8 @@ public static class Worksheet
                 if (keep != "") info.Add("garder : " + keep);
                 var off = Regex.Match(c, @"<!-- FR du jeu de base : (.*?) -->").Groups[1].Value;
                 if (off != "") info.Add("officiel : " + off);
+                var edge = Regex.Match(c, @"<!-- Espaces à conserver : (.*?) \(").Groups[1].Value;
+                if (edge != "") info.Add(edge + " : ajoutée(s) à l'import, ne pas l'écrire");
                 if (c.Contains("<!-- ATTENTION")) info.Add("texte anglais modifié");
                 res.Add(new Todo { Rel = rel, Key = rep ? System.Net.WebUtility.HtmlDecode(m.Groups[6].Value) : m.Groups[3].Value, En = en, Info = string.Join(" | ", info), List = list, Items = list ? Li.Matches(m.Groups[4].Value).Count : 0 });
             }
@@ -147,7 +149,16 @@ public static class Worksheet
                 else
                 {
                     if (l.fr.Contains('¶')) { Console.WriteLine($"  ligne {l.n} : « ¶ » dans une entrée simple ({key}), ignorée"); errors++; continue; }
-                    inner = Esc(l.fr);
+                    // edge spaces of a concatenated Keyed text: the sheet line is trimmed, the note above the entry says what to restore
+                    var before = text[..m.Index];
+                    var note = Regex.Match(before[Math.Max(0, before.LastIndexOf("<!-- EN:", StringComparison.Ordinal))..], @"<!-- Espaces à conserver : (.*?) -->");
+                    var fr = l.fr;
+                    if (note.Success)
+                    {
+                        if (note.Groups[1].Value.Contains("au début") && !fr.StartsWith(" ")) fr = " " + fr;
+                        if (note.Groups[1].Value.Contains("à la fin") && !fr.EndsWith(" ")) fr += " ";
+                    }
+                    inner = Esc(fr);
                 }
                 text = text[..m.Index] + m.Groups[1].Value + inner + m.Groups[5].Value + text[(m.Index + m.Length)..];
                 applied.Add(l.n);

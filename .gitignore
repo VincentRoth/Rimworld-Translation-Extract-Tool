@@ -5,8 +5,9 @@ obj/
 *.user
 *.pdb
 
-# Extraction output (regenerable, ~360 MB). Finished translations live in the
-# Dibolic_FrenchModsPack repository (see Sync-Translations.ps1).
+# Extraction output (~64 MB). Kept out of this branch on purpose: out/ is its
+# own nested repository, versioned on the orphan branch "traductions".
+# Finished translations live in the Dibolic_FrenchModsPack repository.
 out/
 
 # Translation worksheets (--export-todo): working files, imported into out/

@@ -279,6 +279,8 @@ public sealed class LanguageWriter
         sb.Append("  <!-- EN: ").Append(San(items != null
             ? "\n" + string.Join("\n", items.Select(i => "    <li>" + i + "</li>")) + "\n  "
             : value)).Append(" -->\n");
+        if (items == null && Extraction.EdgeSpaceNote(value) is { } edge)
+            sb.Append("  <!-- ").Append(edge).Append(" -->\n");
 
         var ctxParts = new List<string>();
         if (!string.IsNullOrEmpty(context)) ctxParts.Add(context!);
@@ -379,18 +381,19 @@ public static class Checker
         var files = Directory.Exists(path)
             ? Directory.EnumerateFiles(path, "*.xml", SearchOption.AllDirectories).ToList()
             : new List<string> { path };
-        int todo = 0, tooLong = 0, missingPh = 0, total = 0, softLong = 0;
+        int todo = 0, tooLong = 0, missingPh = 0, total = 0, softLong = 0, edge = 0;
         foreach (var f in files)
         {
             XDocument doc;
             try { doc = XDocument.Load(f); } catch { continue; }
-            string? en = null; int? max = null; bool soft = false;
+            string? en = null; int? max = null; bool soft = false, edgeL = false, edgeR = false;
             foreach (var n in doc.Root?.Nodes() ?? Enumerable.Empty<XNode>())
             {
                 if (n is XComment c)
                 {
                     var t = c.Value.Trim();
-                    if (t.StartsWith("EN:")) { en = t[3..].Trim(); max = null; soft = false; }
+                    if (t.StartsWith("EN:")) { en = t[3..].Trim(); max = null; soft = false; edgeL = edgeR = false; }
+                    if (t.StartsWith("Espaces à conserver")) { edgeL = t.Contains("au début"); edgeR = t.Contains("à la fin"); }
                     var m = Regex.Match(t, @"max=(\d+)( soft)?");
                     if (m.Success) { max = int.Parse(m.Groups[1].Value); soft = m.Groups[2].Success; }
                 }
@@ -405,20 +408,21 @@ public static class Checker
                     {
                         var shown = DisplayLength(val);
                         if (max != null && shown > max) { if (soft) { softLong++; Console.WriteLine($"LONG (souple) {rel}: {key} ({shown}>{max}) {val}"); } else { tooLong++; Console.WriteLine($"TROP LONG  {rel}: {key} ({shown}>{max}) {val}"); } }
+                        if (edgeL && !val.StartsWith(" ") || edgeR && !val.EndsWith(" ")) { edge++; Console.WriteLine($"ESPACE     {rel}: {key} espace " + (edgeL && !val.StartsWith(" ") ? "au début" : "à la fin") + $" manquante (texte assemblé par le code) [{val}]"); }
                         if (en != null)
                             foreach (var ph in ContextResolver.FindPlaceholders(en))
                                 if (ph.StartsWith("{") && !val.Contains(ph) && !PronounReplaced(ph, val)) { missingPh++; Console.WriteLine($"PLACEHOLDER {rel}: {key} manque {ph}"); }
                     }
-                    en = null; max = null; soft = false;
+                    en = null; max = null; soft = false; edgeL = edgeR = false;
                 }
             }
         }
-        Console.WriteLine($"\n{total} entrées : {todo} TODO, {tooLong} trop longues, {missingPh} placeholders manquants"
+        Console.WriteLine($"\n{total} entrées : {todo} TODO, {tooLong} trop longues, {missingPh} placeholders manquants" + (edge > 0 ? $", {edge} espace(s) de début ou de fin manquante(s)" : "")
             + (softLong > 0 ? $" ({softLong} noms d'objet au-delà de la limite souple, à apprécier)." : "."));
         // fichiers de mots (Strings/*.txt) : un fichier n'est copié dans le pack que sans TODO
         var (txtFiles, txtTodo) = Directory.Exists(path) ? StringsFiles.CountTodo(path, "TODO") : (0, 0);
         if (txtFiles > 0) Console.WriteLine($"Fichiers de mots : {txtFiles} fichiers, {txtTodo} lignes TODO.");
-        return todo + tooLong + missingPh + txtTodo == 0 ? 0 : 1;
+        return todo + tooLong + missingPh + edge + txtTodo == 0 ? 0 : 1;
     }
 
     /// <summary>
