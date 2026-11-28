@@ -1,0 +1,155 @@
+﻿Mod : Progression: Furniture [ferny.progressionfurniture]  — version jeu 1.6
+Entrées defs : 415, Keyed : 1
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Hull Style: NANAME Walls, [DG]More Door Variants, Ponpeco Furnitures : Sci-Fi, Alpha Biomes, Vanilla Factions Expanded - Tribals, Alpha Crafts, Progression: Arsenal, Vanilla Furniture Expanded - Security, Alpha Props - Parks and Gardens, Ancient urban ruins, Dark Ages : Crypts and Tombs, Dune Style Pack, Erin's Decorations, Erin's Japanese Furniture, Polyamory Beds (Vanilla Edition), Gerrymon's Nautian Style, Gulden Biome (Continued), Ponpeco Furnitures : Kids' Room, Museums, More animal beds, Vanilla Furniture Expanded - Art, [MUS]太空基地家具Space Base Furniture, ReBuild: Doors and Corners, ReGrowth 2, Signs and Comments, Steve's Doors, Steve's Walls, Vanilla Furniture Expanded, Vanilla Genetics Expanded, Flooring Floors, Vanilla Furniture Expanded - Architect, Vanilla Factions Expanded - Classical, Vanilla Factions Expanded - Settlers, Vanilla Furniture Expanded - Spacer Module, Vanilla Quests Expanded - Ancients, Mahjong Table, Lanterns (Continued), Vanilla Helixien Gas Expanded, [HRK] Medieval deathrest coffin, Animal Sarcophagus, Bill Doors' Simple Signs, Biomes! Fossils, Roo's Painting Expansion, Progression: Education, Progression: Production, Generally More Research, Vanilla Factions Expanded - Empire, Vanilla Factions Expanded - Medieval 2, Vanilla Ideology Expanded - Sophian Style, Alpha Memes
+Note : Defs du mod : 202 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 211
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 336 entrées en plus du mod seul
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+   211  ResearchProjectDef
+   164  ThingDef
+    36  TerrainDef
+     2  VFETribals.TribalResearchProjectDef
+     2  StyleCategoryDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  ReBuild: Doors and Corners/Options_Patches_Doors.xml: ModSettingsFramework.PatchOperationModOption
+  ReBuild: Doors and Corners/Options_Patches_Floor.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/TerrainDef[@Name="RB_TileGrateMetalBase" or defName="RB_SterileGrateTile"]/pathCost
+  ReBuild: Doors and Corners/Options_Patches_General.xml: ModSettingsFramework.PatchOperationModOption
+  ReBuild: Doors and Corners/Options_Patches_Walls.xml: ModSettingsFramework.PatchOperationRadioButtons
+  ReBuild: Doors and Corners/Options_Patches_Walls.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/ThingDef[defName="RB_OverwallArmor"]/statBases/MaxHitPoints
+  ReBuild: Doors and Corners/Options_Patches_Walls.xml: ModSettingsFramework.PatchOperationModOption
+  ReBuild: Doors and Corners/Options_Patches_Walls.xml: ReBuildDoorsAndCorners.ReBuild_DiagonalWallToggles
+  ReBuild: Doors and Corners/Anomaly-Toggleable-Patches.xml: ModSettingsFramework.PatchOperationModOption
+  ReBuild: Doors and Corners/Toggleable-Patches_DubsSkylights.xml: ModSettingsFramework.PatchOperationModOption
+  ReBuild: Doors and Corners/Toggleable-Patches_RaiseTheRoof.xml: ModSettingsFramework.PatchOperationModOption
+  ReGrowth 2/General-Patches.xml: ModSettingsFramework.PatchOperationModOption
+  ReGrowth 2/General-Patches.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/JoyGiverDef[defName="RG_BatheJoyGiver"]/baseChance
+  ReGrowth 2/Retexture-Patches.xml: ModSettingsFramework.PatchOperationModOption
+  ReGrowth 2/Special-Patches.xml: ReGrowthCore.ReGrowthCore_SmartFarming
+  ReGrowth 2/Special-Patches.xml: ReGrowthCore.ReGrowthCore_PerspectiveOres
+  ReGrowth 2/Special-Patches.xml: ReGrowthCore.ReGrowthCore_MakeCamp
+  ReGrowth 2/Special-Patches.xml: ReGrowthCore.ReGrowthCore_WeatherStates
+  ReGrowth 2/Special-Patches.xml: ReGrowthCore.ReGrowthCore_ScatteredFlames
+  ReGrowth 2/VisualEffects-Patches.xml: ModSettingsFramework.PatchOperationModOption
+  ReGrowth 2/VisualEffects-Patches.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/ThingDef[@Name="RG_BaseFilthLeaves"]/statBases/Beauty
+  ReGrowth 2/VisualEffects-Patches.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/ThingDef[@Name="RG_BaseFilthLeaves"]/statBases/BeautyOutdoors
+  ReGrowth 2/VisualEffects-Patches.xml: ReGrowthCore.ReGrowthCore_SimpleFX
+  ReGrowth 2/VisualEffects-Patches.xml: ReGrowthCore.ReGrowthCore_SnowOnWalls
+  ReGrowth 2/VisualEffects-Patches.xml: ReGrowthCore.ReGrowthCore_Puddles
+  Gulden Biome (Continued)/BerryFungusPatch.xml: GuldenBiome.FungusIsFungus  xpath=Defs/ThingDef[defName="GuldenRawFungus"]/ingestible/foodType
+  Gulden Biome (Continued)/LockAurelianStonePatch.xml: GuldenBiome.LockAurelianPatch  xpath=Defs/ThingDef[defName="AurelianStone"]/building
+  Gulden Biome (Continued)/LockAurelianStonePatch.xml: GuldenBiome.LockAurelianPatch  xpath=Defs/BiomeDef[defName="TemperateGuldenForest"]/extraRockTypes
+  Ancient urban ruins/InventoryStockGroup.xml: AncientMarket_Libraray.PatchOperationConditionModSetting
+  Ancient urban ruins/PatchesReplace.xml: AncientMarket_Libraray.PatchOperationConditionModSetting
+  Ancient urban ruins/Weapons_Guns.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Alpha Crafts/DropdownModePatch.xml: AlphaCrafts.PatchOperation_Dropdown
+  Alpha Biomes/DesignatorsPatch.xml: AlphaBiomes.PatchOperationModOption
+  Flooring Floors/Groups.xml: XmlExtensions.OptionalPatch
+
+== Types de def introuvables (DLL absente ?) ==
+  VFETribals.TribalResearchProjectDef (mod ferny.progressionfurniture) : type introuvable, repli sur les champs usuels
+  VEF.Buildings.HiddenDesignatorsDef (mod ferny.progressionfurniture) : type introuvable, repli sur les champs usuels
+  RimBees.BeeCombinationDef (mod vanillaexpanded.vgeneticse) : type introuvable, repli sur les champs usuels
+  RimBees.BeeListDef (mod vanillaexpanded.vgeneticse) : type introuvable, repli sur les champs usuels
+  CombatExtended.AmmoCategoryDef (mod xmb.ancienturbanruins.mo) : type introuvable, repli sur les champs usuels
+  CombatExtended.AmmoSetDef (mod xmb.ancienturbanruins.mo) : type introuvable, repli sur les champs usuels
+  CombatExtended.AmmoDef (mod xmb.ancienturbanruins.mo) : type introuvable, repli sur les champs usuels
+  VanillaCookingExpandedVariety.BlacklistedIngredientDefs (mod sarg.alphacrafts) : type introuvable, repli sur les champs usuels
+  VanillaCookingExpandedVariety.BlacklistedFoodDefs (mod sarg.alphacrafts) : type introuvable, repli sur les champs usuels
+  VSE.Expertise.ExpertiseDef (mod sarg.alphacrafts) : type introuvable, repli sur les champs usuels
+  XmlExtensions.SettingsMenuDef (mod ks.flooringfloors) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementDef (mod vanillaexpanded.vgeneticse) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementTabDef (mod vanillaexpanded.vgeneticse) : type introuvable, repli sur les champs usuels
+  AdaptiveStorage.GraphicsDef (mod ponpeco.pfkidsroom) : type introuvable, repli sur les champs usuels
+  FactionColonies.BiomeResourceDef (mod sarg.alphabiomes) : type introuvable, repli sur les champs usuels
+
+== Champs texte non marqués ignorés (top 40) ==
+       4  ReplaceData.replace
+       4  ReplaceData.with
+
+== Avertissements ==
+  ParentName introuvable : GothicDimondsTile (def TerrainDef/Tile_DimondAurelian)
+  ParentName introuvable : GothicRosetteTile (def TerrainDef/Tile_RosetteAurelian)
+  ParentName introuvable : GothicSmallStarsTile (def TerrainDef/Tile_SmallStarsAurelian)
+  ParentName introuvable : GothicStarsTile (def TerrainDef/Tile_StarsAurelian)
+  ParentName introuvable : BloodyGothicDimondsTile (def TerrainDef/Tile_bloodyDimondAurelian)
+  ParentName introuvable : BloodyGothicRosetteTile (def TerrainDef/Tile_BloodyRosetteAurelian)
+  ParentName introuvable : BloodyGothicSmallStarsTile (def TerrainDef/Tile_BloodySmallStarsAurelian)
+  ParentName introuvable : BloodyGothicStarsTile (def TerrainDef/Tile_BloodyStarsAurelian)
+  ParentName introuvable : TFloorBaseStoneSlabs (def TerrainDef/FloorStoneSlabsAurelian)
+  ParentName introuvable : TFloorBaseStoneStaggered (def TerrainDef/FloorStoneStaggeredAurelian)
+  ParentName introuvable : TFloorBaseStoneRough (def TerrainDef/FloorStoneRoughAurelian)
+  ParentName introuvable : TFloorBaseStoneAlternating (def TerrainDef/FloorStoneAlternatingAurelian)
+  ParentName introuvable : TFloorBaseStoneChequeredSingle (def TerrainDef/FloorStoneChequeredAurelian)
+  ParentName introuvable : TFloorBaseStoneHerringbone (def TerrainDef/FloorStoneHerringboneAurelian)
+  ParentName introuvable : TFloorBaseStoneHex (def TerrainDef/FloorStoneHexAurelian)
+  ParentName introuvable : TFloorBaseStoneDigital (def TerrainDef/FloorStoneDigitalAurelian)
+  ParentName introuvable : TFloorBaseStoneMosaic (def TerrainDef/FloorStoneMosaicAurelian)
+  ParentName introuvable : TFloorBaseStoneRandom (def TerrainDef/FloorStoneRandomAurelian)
+  ParentName introuvable : TFloorBaseStoneDiamond (def TerrainDef/FloorStoneDiamondAurelian)
+  ParentName introuvable : TFloorBaseStoneArabesque (def TerrainDef/FloorStoneArabesqueAurelian)
+  ParentName introuvable : OutlandBrickRoadBase (def TerrainDef/Outland_BrickRoad_Aurelian)
+  ParentName introuvable : OutlandBrickRoadCrackedBase (def TerrainDef/Outland_BrickRoadCracked_Aurelian)
+  ParentName introuvable : OutlandCobblestoneBase (def TerrainDef/Outland_Cobblestone_Aurelian)
+  ParentName introuvable : OutlandCrackedPatternedTilesBase (def TerrainDef/Outland_CrackedPatternedTiles_Aurelian)
+  ParentName introuvable : OutlandCrackedTilesBase (def TerrainDef/Outland_CrackedTiles_Aurelian)
+  ParentName introuvable : OutlandCrazyWeaveBase (def TerrainDef/Outland_CrazyWeave_Aurelian)
+  ParentName introuvable : OutlandCrazyWeaveMultiBase (def TerrainDef/Outland_CrazyWeaveMulti_Aurelian)
+  ParentName introuvable : OutlandSmallTilesBase (def TerrainDef/Outland_SmallTiles_Aurelian)
+  ParentName introuvable : OutlandSmallTilesMultiBase (def TerrainDef/Outland_SmallTilesMulti_Aurelian)
+  ParentName introuvable : OutlandSmallTilesMultiTriangleBase (def TerrainDef/Outland_SmallTilesMultiTriangle_Aurelian)
+  ParentName introuvable : OutlandSmallTilesTriangleBase (def TerrainDef/Outland_SmallTilesTriangle_Aurelian)
+  ParentName introuvable : OutlandTilesBase (def TerrainDef/Outland_Tiles_Aurelian)
+  ParentName introuvable : OutlandTilesMultiBase (def TerrainDef/Outland_TilesMulti_Aurelian)
+  ParentName introuvable : OutlandTilesMultiTriangleBase (def TerrainDef/Outland_TilesMultiTriangle_Aurelian)
+  ParentName introuvable : OutlandTilesTriangleBase (def TerrainDef/Outland_TilesTriangle_Aurelian)
+  ParentName introuvable : OutlandTinyTilesBase (def TerrainDef/Outland_TinyTiles_Aurelian)
+  ParentName introuvable : OutlandTinyTilesMultiBase (def TerrainDef/Outland_TinyTilesMulti_Aurelian)
+  ParentName introuvable : OutlandWeaveBase (def TerrainDef/Outland_Weave_Aurelian)
+  ParentName introuvable : OutlandWeaveMultiBase (def TerrainDef/Outland_WeaveMulti_Aurelian)
+  ParentName introuvable : OutlandWeaveMultiTriangleBase (def TerrainDef/Outland_WeaveMultiTriangle_Aurelian)
+  ParentName introuvable : OutlandWeaveTriangleBase (def TerrainDef/Outland_WeaveTriangle_Aurelian)
+  ParentName introuvable : ROM_RawCHFoodBase (def ThingDef/GR_ROM_RawCHFood_FormlessMeat)
+  ParentName introuvable : RB_ResearchPapersBase (def ThingDef/RB_ResearchPapersBaseGenetic)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_OrganicBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_CattleBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_CluckingBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_ExplodingBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_HornedBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_HoundBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_HybernatingBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_MegaspideryBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_MousyBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_PurringBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_ScalyBeeBase)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Organic_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Cattle_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Clucking_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Exploding_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Horned_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Hound_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Hybernating_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Megaspidery_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Mousy_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Purring_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Scaly_Honeycomb)
+  ParentName introuvable : RB_HoneyBase (def ThingDef/RB_GeneticHoney)
+  ParentName introuvable : RB_BeesWaxBase (def ThingDef/RB_Genewax)
+  ParentName introuvable : 556x45mmNATOBase (def ThingDef/Ammo_556x45mmNATO_SSAAP)
+  ParentName introuvable : Base556x45mmNATOBullet (def ThingDef/Bullet_556x45mmNATO_SSAAP)
+  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_556x45mmNATO_SSAAP)
+  ParentName introuvable : AdaptiveStorageMinifiableBase (def ThingDef/PFS_Shelf)
+  ParentName introuvable : AdaptiveStorageMinifiableBase (def ThingDef/PFS_DisplayPod)
+  ParentName introuvable : AdaptiveStorageBase (def ThingDef/PFK_AdaptiveClothingRack)
+  ParentName introuvable : LWM_DeepStorage (def ThingDef/PFK_DeepShelfSmall)
+  ParentName introuvable : LWM_DeepStorage (def ThingDef/PFK_DeepClothingRack)
+  ParentName introuvable : BeddingBase (def ThingDef/TripleBedding)
+  ParentName introuvable : BeddingBase (def ThingDef/QuadBedding)
+  ParentName introuvable : BeddingBase (def ThingDef/PentaBedding)
+  ParentName introuvable : BlanketBase (def ThingDef/TripleBlanket)
+  ParentName introuvable : BlanketBase (def ThingDef/QuadBlanket)
+  ParentName introuvable : BlanketBase (def ThingDef/TripleRoyalBlanket)
+  ParentName introuvable : BlanketBase (def ThingDef/QuadRoyalBlanket)
+  ParentName introuvable : BlanketBase (def ThingDef/PentaRoyalBlanket)
+  Dossier DefInjected corrigé : VFETribals.TribalResearchProjectDef -> ResearchProjectDef (dg_more_door_variants_tribals_researchprojects.xml, traductions reprises)

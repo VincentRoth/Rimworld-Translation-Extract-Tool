@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>questName->Enemy camp</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <DiscoverReward_EnemyCamp.questNameRules.rulesStrings>
+    <li>questName->Camp ennemi</li>
+  </DiscoverReward_EnemyCamp.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription->A nearby enemy camp controlled by [siteFaction_name] has been located near [map_definite].\n\nThe camp will remain until you send a team there to clear it.</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [siteFaction_name] [map_definite] -->
+  <DiscoverReward_EnemyCamp.questDescriptionRules.rulesStrings>
+    <li>questDescription->Un camp ennemi contrôlé par [siteFaction_name] a été localisé près de [map_definite].\n\nLe camp restera là jusqu'à ce que vous envoyiez une équipe le nettoyer.</li>
+  </DiscoverReward_EnemyCamp.questDescriptionRules.rulesStrings>
+
+  <!-- EN: Quest expired: [resolvedQuestName] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <DiscoverReward_EnemyCamp.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>Quête expirée : [resolvedQuestName]</DiscoverReward_EnemyCamp.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: The enemy camp has packed up and moved on. The quest [resolvedQuestName] has expired. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <DiscoverReward_EnemyCamp.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>Le camp ennemi a plié bagage et s'en est allé. La quête [resolvedQuestName] a expiré.</DiscoverReward_EnemyCamp.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
+
+  <!-- EN: Quest failed: [resolvedQuestName] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancienthydroponicfarmfacilities.mo) : à relire -->
+  <DiscoverReward_EnemyCamp.root.nodes.siteDestroyed.node.nodes.Letter.label.slateRef>Quête échouée : [resolvedQuestName]</DiscoverReward_EnemyCamp.root.nodes.siteDestroyed.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: After being discovered, the enemy camp has dispersed. The quest [resolvedQuestName] has ended. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <DiscoverReward_EnemyCamp.root.nodes.siteDestroyed.node.nodes.Letter.text.slateRef>Après avoir été découvert, le camp ennemi s'est dispersé. La quête [resolvedQuestName] est terminée.</DiscoverReward_EnemyCamp.root.nodes.siteDestroyed.node.nodes.Letter.text.slateRef>
+
+</LanguageData>

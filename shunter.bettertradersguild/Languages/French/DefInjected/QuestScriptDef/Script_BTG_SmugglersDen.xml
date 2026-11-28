@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>questName->Smuggler's Den Near [settlement_label]</li>
+    <li>questName->Orbital Pirate Haven</li>
+    <li>questName->Salvager Outpost Near [settlement_label]</li>
+    <li>questName->Black Market Station</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [settlement_label] -->
+  <BTG_SmugglersDen.questNameRules.rulesStrings>
+    <li>questName->Repaire de contrebandiers près de [settlement_label]</li>
+    <li>questName->Refuge pirate orbital</li>
+    <li>questName->Avant-poste de récupérateurs près de [settlement_label]</li>
+    <li>questName->Station du marché noir</li>
+  </BTG_SmugglersDen.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription(askerFactionHostile==False)->[asker_faction_leaderTitle] [asker_nameFull] of [asker_faction_name] has sent word of a Salvager outpost operating near [settlement_label]. The station has been intercepting Guild convoys and fencing stolen cargo.\n\nThe Guild is offering salvage rights as payment for clearing the outpost. They have a contact on the inside who can pull strings on the docking roster to stack the cargo vault in your favor and sweeten the deal.</li>
+    <li>questDescription(askerFactionHostile==True)->[asker_faction_leaderTitle] [asker_nameFull] of [asker_faction_name] has sent word of a Salvager outpost operating near [settlement_label]. The station has been intercepting Guild convoys and fencing stolen cargo.\n\n[asker_nameDef] makes it clear that, despite your hostile relations, destroying the outpost would be seen as a gesture of goodwill. It could be a great opportunity to improve relations with the Guild.</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [asker_faction_leaderTitle] [asker_nameFull] [asker_faction_name] [settlement_label] [asker_nameDef] -->
+  <BTG_SmugglersDen.questDescriptionRules.rulesStrings>
+    <li>questDescription(askerFactionHostile==False)->[asker_faction_leaderTitle] [asker_nameFull], de [asker_faction_name], vous signale un avant-poste de récupérateurs installé près de [settlement_label]. La station intercepte les convois de la guilde et revend des cargaisons volées.\n\nLa guilde offre des droits de récupération en paiement si vous nettoyez l'avant-poste. Elle a un contact à l'intérieur qui peut manœuvrer le registre d'amarrage pour remplir la chambre forte en votre faveur et rendre l'affaire plus intéressante.</li>
+    <li>questDescription(askerFactionHostile==True)->[asker_faction_leaderTitle] [asker_nameFull], de [asker_faction_name], vous signale un avant-poste de récupérateurs installé près de [settlement_label]. La station intercepte les convois de la guilde et revend des cargaisons volées.\n\n[asker_nameDef] fait clairement comprendre que, malgré vos relations hostiles, la destruction de l'avant-poste serait vue comme un geste de bonne volonté. Ce pourrait être une belle occasion d'améliorer vos relations avec la guilde.</li>
+  </BTG_SmugglersDen.questDescriptionRules.rulesStrings>
+
+  <!-- EN: Quest failed: [resolvedQuestName] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancienthydroponicfarmfacilities.mo) : à relire -->
+  <BTG_SmugglersDen.root.nodes.Letter.label.slateRef>Quête échouée : [resolvedQuestName]</BTG_SmugglersDen.root.nodes.Letter.label.slateRef>
+
+  <!-- EN: Alerted to the attack, the Salvagers have stripped the outpost and scattered. The quest [resolvedQuestName] has ended. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <BTG_SmugglersDen.root.nodes.Letter.text.slateRef>Alertés de l'attaque, les récupérateurs ont vidé l'avant-poste et se sont dispersés. La quête [resolvedQuestName] est terminée.</BTG_SmugglersDen.root.nodes.Letter.text.slateRef>
+
+</LanguageData>

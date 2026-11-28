@@ -1,0 +1,443 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Restrict research to current tech level -->
+  <BRM_RestrictResearchTechLevel>Limiter la recherche au niveau technologique actuel</BRM_RestrictResearchTechLevel>
+
+  <!-- EN: Hide research from future tech levels -->
+  <BRM_RestrictViewingFutureTechLevels>Masquer la recherche des niveaux technologiques futurs</BRM_RestrictViewingFutureTechLevels>
+
+  <!-- EN: Hide future research projects -->
+  <BRM_RestrictViewingFutureProjects>Masquer les futurs projets de recherche</BRM_RestrictViewingFutureProjects>
+
+  <!-- EN: Enable tech advancement system -->
+  <BRM_EnableTechAdvancement>Activer le système de progression technologique</BRM_EnableTechAdvancement>
+
+  <!-- EN: Disable VFE Tribals tech advancement -->
+  <BRM_DisableVFETribalsAdvancement>Désactiver la progression technologique de VFE Tribals</BRM_DisableVFETribalsAdvancement>
+
+  <!-- EN: All research nodes unlocked via scenario start collapsed -->
+  <BRM_StartCollapsed>Nœuds débloqués par le scénario repliés au départ</BRM_StartCollapsed>
+
+  <!-- EN: Never auto-collapse foundation nodes -->
+  <BRM_NeverCollapseFoundations>Ne jamais replier automatiquement les nœuds de fondation</BRM_NeverCollapseFoundations>
+
+  <!-- EN: Dynamic scaling mode -->
+  <BRM_DynamicScalingMode>Mode de taille dynamique</BRM_DynamicScalingMode>
+
+  <!-- EN: Foundations keep the normal node size and are drawn as squares instead of circles, and every node grows with the number of research projects that branch off it. -->
+  <!-- Contexte: Description / infobulle -->
+  <BRM_DynamicScalingModeDesc>Les fondations gardent la taille normale et sont dessinées en carrés plutôt qu'en cercles, et chaque nœud grossit selon le nombre de projets qui en découlent.</BRM_DynamicScalingModeDesc>
+
+  <!-- EN: Show historical prerequisites in era tabs -->
+  <BRM_ShowHistoricalPrerequisites>Afficher les prérequis historiques dans les onglets d'ère</BRM_ShowHistoricalPrerequisites>
+
+  <!-- EN: Instead of branching every project straight off its era node, draw the actual prerequisite projects from earlier eras as darkened, non-interactive nodes in between. -->
+  <!-- Contexte: Description / infobulle -->
+  <BRM_ShowHistoricalPrerequisitesDesc>Au lieu de rattacher chaque projet directement à son nœud d'ère, affiche entre les deux les véritables prérequis des ères précédentes, en nœuds assombris non interactifs.</BRM_ShowHistoricalPrerequisitesDesc>
+
+  <!-- EN: Zoom toward the mouse cursor -->
+  <BRM_ZoomToCursor>Zoomer vers le curseur</BRM_ZoomToCursor>
+
+  <!-- EN: Scrolling zooms in on whatever is under the cursor instead of the centre of the view. -->
+  <!-- Contexte: Description / infobulle -->
+  <BRM_ZoomToCursorDesc>La molette zoome sur ce qui se trouve sous le curseur plutôt qu'au centre de la vue.</BRM_ZoomToCursorDesc>
+
+  <!-- EN: Enable animations -->
+  <BRM_EnableAnimations>Activer les animations</BRM_EnableAnimations>
+
+  <!-- EN: Light pulses along connections when you grab a node, node pop and hover effects, completion rings, and smooth camera movement. -->
+  <!-- Contexte: Description / infobulle -->
+  <BRM_EnableAnimationsDesc>Impulsions lumineuses le long des liens quand on saisit un nœud, effets d'apparition et de survol, anneaux de progression et mouvements de caméra fluides.</BRM_EnableAnimationsDesc>
+
+  <!-- EN: QUEUED -->
+  <BRM_QueuedFloat>EN FILE</BRM_QueuedFloat>
+
+  <!-- EN: Always show right panel -->
+  <BRM_PinRightPanel>Toujours afficher le panneau de droite</BRM_PinRightPanel>
+
+  <!-- EN: {0}\n\nLeft-click: jump to this node\nShift-click: add or remove from the queue\nCtrl-click: research this now -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <BRM_ResultRowTip>{0}\n\nClic gauche : aller à ce nœud\nMaj+clic : ajouter ou retirer de la file\nCtrl+clic : rechercher maintenant</BRM_ResultRowTip>
+
+  <!-- EN: Browse -->
+  <BRM_Browse>Parcourir</BRM_Browse>
+
+  <!-- EN: Browse research by state, era and connectivity. -->
+  <!-- Contexte: Description / infobulle -->
+  <BRM_BrowseDesc>Parcourir la recherche par état, ère et connexions.</BRM_BrowseDesc>
+
+  <!-- EN: Ready -->
+  <BRM_BrowseReady>Prêts</BRM_BrowseReady>
+
+  <!-- EN: Snoozed -->
+  <BRM_BrowseSnoozed>En attente</BRM_BrowseSnoozed>
+
+  <!-- EN: Locked -->
+  <BRM_BrowseLocked>Verrouillés</BRM_BrowseLocked>
+
+  <!-- EN: Era -->
+  <BRM_BrowseEra>Ère</BRM_BrowseEra>
+
+  <!-- EN: Any -->
+  <BRM_BrowseEraAny>Toutes</BRM_BrowseEraAny>
+
+  <!-- EN: Source -->
+  <BRM_BrowseSource>Source</BRM_BrowseSource>
+
+  <!-- EN: Any -->
+  <BRM_BrowseSourceAny>Toutes</BRM_BrowseSourceAny>
+
+  <!-- EN: Unknown -->
+  <BRM_BrowseSourceUnknown>Inconnue</BRM_BrowseSourceUnknown>
+
+  <!-- EN: Randomize order -->
+  <BRM_BrowseRandomize>Ordre aléatoire</BRM_BrowseRandomize>
+
+  <!-- EN: Shuffle the results instead of sorting them by era and cost. The shuffle is re-rolled each time you tick this on, and stays put while it is on. -->
+  <!-- Contexte: Description / infobulle -->
+  <BRM_BrowseRandomizeDesc>Mélange les résultats au lieu de les trier par ère et par coût. Le mélange change à chaque activation et reste fixe tant qu'elle est active.</BRM_BrowseRandomizeDesc>
+
+  <!-- EN: Orphaned only -->
+  <BRM_BrowseOrphans>Orphelins seulement</BRM_BrowseOrphans>
+
+  <!-- EN: Only projects that nothing links into on the graph, because they have no prerequisites or because no prerequisite of theirs is drawn here. -->
+  <!-- Contexte: Description / infobulle -->
+  <BRM_BrowseOrphansDesc>Seulement les projets vers lesquels aucun lien ne pointe dans le graphe, parce qu'ils n'ont pas de prérequis ou qu'aucun de leurs prérequis n'est affiché ici.</BRM_BrowseOrphansDesc>
+
+  <!-- EN: Foundations only -->
+  <BRM_BrowseFoundations>Fondations seulement</BRM_BrowseFoundations>
+
+  <!-- EN: Only foundation projects, the ones that count towards advancing to the next era. -->
+  <!-- Contexte: Description / infobulle -->
+  <BRM_BrowseFoundationsDesc>Seulement les projets de fondation, ceux qui comptent pour passer à l'ère suivante.</BRM_BrowseFoundationsDesc>
+
+  <!-- EN: {0} results -->
+  <!-- Conserver tels quels : {0} -->
+  <BRM_BrowseResults>{0} résultats</BRM_BrowseResults>
+
+  <!-- EN: Nothing matches these filters. -->
+  <BRM_BrowseNoResults>Rien ne correspond à ces filtres.</BRM_BrowseNoResults>
+
+  <!-- EN: Only list projects that come from one mod or DLC. The source is whichever mod actually defines the project, which may not be the mod that later changes its cost or prerequisites. -->
+  <!-- Contexte: Description / infobulle -->
+  <BRM_BrowseSourceDesc>N'afficher que les projets d'un mod ou d'un DLC. La source est le mod qui définit réellement le projet, pas forcément celui qui modifie ensuite son coût ou ses prérequis.</BRM_BrowseSourceDesc>
+
+  <!-- EN: Require development mode for source filter in browser -->
+  <BRM_RequireDevModeForSourceFilter>Filtre de source réservé au mode développeur</BRM_RequireDevModeForSourceFilter>
+
+  <!-- EN: On by default. Hides the Source filter in the Browse panel unless development mode is active. Turn this off to keep the filter available during normal play. -->
+  <!-- Contexte: Description / infobulle -->
+  <BRM_RequireDevModeForSourceFilterDesc>Activé par défaut. Masque le filtre Source du panneau Parcourir hors mode développeur. Désactivez-le pour garder le filtre en jeu normal.</BRM_RequireDevModeForSourceFilterDesc>
+
+  <!-- EN: Off by default. Keeps the research info panel on the right of the window open at all times, instead of only while a node is selected. Its close button is hidden while this is on. -->
+  <!-- Contexte: Description / infobulle -->
+  <BRM_PinRightPanelDesc>Désactivé par défaut. Garde en permanence ouvert le panneau d'information de droite, au lieu de seulement quand un nœud est sélectionné. Son bouton de fermeture est alors masqué.</BRM_PinRightPanelDesc>
+
+  <!-- EN: Select a research project to see its details. -->
+  <BRM_PinnedPanelEmpty>Sélectionnez un projet de recherche pour voir ses détails.</BRM_PinnedPanelEmpty>
+
+  <!-- EN: Group clouds (WIP) -->
+  <BRM_EnableGroupClouds>Nuages de groupes (en cours)</BRM_EnableGroupClouds>
+
+  <!-- EN: Off by default. Draws soft coloured clouds around related research on the All tab, with labels that fade in as you zoom out. Related projects are also gently pulled together. Costs some performance on large mod lists. -->
+  <!-- Contexte: Description / infobulle -->
+  <BRM_EnableGroupCloudsDesc>Désactivé par défaut. Dessine des nuages colorés autour des recherches liées dans l'onglet Tout, avec des noms qui apparaissent quand on dézoome. Les projets liés se rapprochent aussi doucement. Coûte un peu de performances avec de grandes listes de mods.</BRM_EnableGroupCloudsDesc>
+
+  <!-- EN: Group cloud cohesion -->
+  <BRM_GroupCloudCohesion>Cohésion des nuages</BRM_GroupCloudCohesion>
+
+  <!-- EN: How strongly projects in the same cloud pull toward each other. Set to 0 to draw the clouds without changing the layout. -->
+  <!-- Contexte: Description / infobulle -->
+  <BRM_GroupCloudCohesionDesc>Force d'attraction entre les projets d'un même nuage. 0 dessine les nuages sans modifier la disposition.</BRM_GroupCloudCohesionDesc>
+
+  <!-- EN: Collapse node on research completion -->
+  <BRM_CollapseOnCompletion>Replier le nœud une fois recherché</BRM_CollapseOnCompletion>
+
+  <!-- EN: Max expanded nodes ({0}) -->
+  <!-- Conserver tels quels : {0} -->
+  <BRM_MaxExpandedNodes>Nœuds dépliés max. ({0})</BRM_MaxExpandedNodes>
+
+  <!-- EN: Infinite -->
+  <BRM_Infinite>Infini</BRM_Infinite>
+
+  <!-- EN: Auto-open menu on project completion -->
+  <!-- Contexte: Entrée de menu contextuel -->
+  <BRM_AutoOpenMenuOnFinish>Ouvrir le menu à la fin d'un projet</BRM_AutoOpenMenuOnFinish>
+
+  <!-- EN: Forbid access to vanilla research menu -->
+  <!-- Contexte: Entrée de menu contextuel -->
+  <BRM_ForbidVanillaMenu>Interdire le menu de recherche d'origine</BRM_ForbidVanillaMenu>
+
+  <!-- EN: Hide nodes currently locked behind Discoveries -->
+  <BRM_HideDiscoveryLockedNodes>Masquer les nœuds bloqués par les découvertes</BRM_HideDiscoveryLockedNodes>
+
+  <!-- EN: Obscure details of nodes locked behind Discovery -->
+  <BRM_ObscureDiscoveryLockedNodeDetails>Masquer les détails des nœuds bloqués par les découvertes</BRM_ObscureDiscoveryLockedNodeDetails>
+
+  <!-- EN: Hide "Unlocked with another project" entries -->
+  <BRM_HideUnlockedWithSection>Masquer les entrées « Débloqué avec un autre projet »</BRM_HideUnlockedWithSection>
+
+  <!-- EN: Make re-collapsed nodes red -->
+  <BRM_MakeRecollapsedNodesRed>Afficher en rouge les nœuds repliés à nouveau</BRM_MakeRecollapsedNodesRed>
+
+  <!-- EN: Exempt re-collapsed nodes from auto open -->
+  <BRM_ExemptRecollapsedNodesFromAutoOpen>Ne pas rouvrir automatiquement les nœuds repliés à nouveau</BRM_ExemptRecollapsedNodesFromAutoOpen>
+
+  <!-- EN: Advancement tied to: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <BRM_AdvancementTiedTo>Progression liée à : {0}</BRM_AdvancementTiedTo>
+
+  <!-- EN: General -->
+  <!-- Auto (mémoire de traduction, autre mod : resplice.xotr.core) : à relire -->
+  <BRM_TabGeneral>Général</BRM_TabGeneral>
+
+  <!-- EN: Graph -->
+  <BRM_TabGraph>Graphe</BRM_TabGraph>
+
+  <!-- EN: Emergence -->
+  <BRM_TabEmergence>Émergence</BRM_TabEmergence>
+
+  <!-- EN: Interface -->
+  <BRM_TabInterface>Interface</BRM_TabInterface>
+
+  <!-- EN: Reset to default... -->
+  <BRM_ResetToDefault>Réinitialiser...</BRM_ResetToDefault>
+
+  <!-- EN: Reset {0} tab -->
+  <!-- Conserver tels quels : {0} -->
+  <BRM_ResetThisTab>Réinitialiser l'onglet {0}</BRM_ResetThisTab>
+
+  <!-- EN: Reset all settings -->
+  <BRM_ResetAll>Réinitialiser tous les réglages</BRM_ResetAll>
+
+  <!-- EN: Reset every Node Research setting back to its default value? -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <BRM_ResetAllConfirm>Remettre tous les réglages de Node Research à leur valeur par défaut ?</BRM_ResetAllConfirm>
+
+  <!-- EN: Foundations -->
+  <BRM_Foundations>Fondations</BRM_Foundations>
+
+  <!-- EN: Era completion -->
+  <BRM_EraCompletion>Achèvement de l'ère</BRM_EraCompletion>
+
+  <!-- EN: Percentage of era research required: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <BRM_EraCompletionPercentage>Pourcentage de la recherche de l'ère requis : {0}</BRM_EraCompletionPercentage>
+
+  <!-- EN: Standard study -->
+  <BRM_StandardStudy>Étude standard</BRM_StandardStudy>
+
+  <!-- EN: Dark study -->
+  <BRM_DarkStudy>Étude occulte</BRM_DarkStudy>
+
+  <!-- EN: Grav study -->
+  <BRM_GravStudy>Étude grav</BRM_GravStudy>
+
+  <!-- EN: Advance to {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <BRM_AdvanceTo>Passer à : {0}</BRM_AdvanceTo>
+
+  <!-- EN: Advanced to {0}! -->
+  <!-- Conserver tels quels : {0} -->
+  <BRM_AdvancedTo>Passage à : {0} !</BRM_AdvancedTo>
+
+  <!-- EN: {0} projects unlocked -->
+  <!-- Conserver tels quels : {0} -->
+  <BRM_ProjectsUnlocked>{0} projets débloqués</BRM_ProjectsUnlocked>
+
+  <!-- EN: Colony is now {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <BRM_ColonyIsNowTech>La colonie est désormais de niveau {0}</BRM_ColonyIsNowTech>
+
+  <!-- EN: Researching... -->
+  <BRM_Researching>Recherche en cours...</BRM_Researching>
+
+  <!-- EN: Currently researching: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <BRM_CurrentlyResearching>Recherche en cours : {0}</BRM_CurrentlyResearching>
+
+  <!-- EN: {0}/{1} foundations complete -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <BRM_FoundationsComplete>{0}/{1} fondations terminées</BRM_FoundationsComplete>
+
+  <!-- EN: {0} ready, {1} snoozed, {2} locked -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <!-- Limite: ~47 car. (EN: 34) max=47 -->
+  <BRM_NodeStateSummary>{0} prêts, {1} en attente, {2} verrouillés</BRM_NodeStateSummary>
+
+  <!-- EN: {0}/{1} projects complete -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <BRM_ProjectsComplete>{0}/{1} projets terminés</BRM_ProjectsComplete>
+
+  <!-- EN: This node requires discovery of something in the world. -->
+  <BRM_RequiresDiscovery>Ce nœud nécessite de découvrir quelque chose dans le monde.</BRM_RequiresDiscovery>
+
+  <!-- EN: Undiscovered -->
+  <BRM_Undiscovered>Non découvert</BRM_Undiscovered>
+
+  <!-- EN: Continue -->
+  <BRM_Continue>Continuer</BRM_Continue>
+
+  <!-- EN: FOUNDATION -->
+  <BRM_Foundation>FONDATION</BRM_Foundation>
+
+  <!-- EN: {0} points -->
+  <!-- Conserver tels quels : {0} -->
+  <BRM_Points>{0} points</BRM_Points>
+
+  <!-- EN: Would you like to queue all future children of {0} that are discovered? -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <!-- Conserver tels quels : {0} -->
+  <BRM_QueueFollowConfirm>Mettre en file tous les futurs descendants découverts de {0} ?</BRM_QueueFollowConfirm>
+
+  <!-- EN: No longer following {0}. -->
+  <!-- Conserver tels quels : {0} -->
+  <BRM_QueueFollowStopped>{0} n'est plus suivi.</BRM_QueueFollowStopped>
+
+  <!-- EN: {0}\n{1}\n\nQueue position {2}.\n\nLeft-click: jump to this node\nCtrl-click: research this now\nRight-click: remove from queue -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <BRM_QueueTip>{0}\n{1}\n\nPosition dans la file : {2}.\n\nClic gauche : aller à ce nœud\nCtrl+clic : rechercher maintenant\nClic droit : retirer de la file</BRM_QueueTip>
+
+  <!-- EN: Starting queued research: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <BRM_QueueStarted>Début de la recherche en file : {0}</BRM_QueueStarted>
+
+  <!-- EN: {0} is already researched. -->
+  <!-- Conserver tels quels : {0} -->
+  <BRM_QueueAlreadyFinished>{0} est déjà recherché.</BRM_QueueAlreadyFinished>
+
+  <!-- EN: {0} is already being researched. -->
+  <!-- Conserver tels quels : {0} -->
+  <BRM_QueueAlreadyActive>{0} est déjà en cours de recherche.</BRM_QueueAlreadyActive>
+
+  <!-- EN: Anomaly knowledge projects cannot be queued. -->
+  <BRM_QueueNoAnomaly>Les projets de connaissances d'Anomaly ne peuvent pas être mis en file.</BRM_QueueNoAnomaly>
+
+  <!-- EN: All -->
+  <BRM_AllEras>Tout</BRM_AllEras>
+
+  <!-- EN: You cannot access these eras yet. Complete foundations and advance to reach these trees. -->
+  <BRM_CannotAccessEra>Vous n'avez pas encore accès à ces ères. Terminez les fondations et progressez pour atteindre ces arbres.</BRM_CannotAccessEra>
+
+  <!-- EN: Active basic research: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <BRM_ActiveBasicResearch>Recherche de base active : {0}</BRM_ActiveBasicResearch>
+
+  <!-- EN: Active advanced research: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <BRM_ActiveAdvancedResearch>Recherche avancée active : {0}</BRM_ActiveAdvancedResearch>
+
+  <!-- EN: Toggle movement/physics -->
+  <BRM_TogglePhysics>Activer/désactiver le mouvement</BRM_TogglePhysics>
+
+  <!-- EN: Open mod settings -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <BRM_OpenSettings>Ouvrir les réglages du mod</BRM_OpenSettings>
+
+  <!-- EN: Open vanilla research menu -->
+  <!-- Contexte: Entrée de menu contextuel -->
+  <BRM_OpenVanillaMenu>Ouvrir le menu de recherche d'origine</BRM_OpenVanillaMenu>
+
+  <!-- EN: Toggle auto-open of collapsed nodes over time -->
+  <BRM_ToggleAutoOpen>Activer/désactiver l'ouverture progressive des nœuds repliés</BRM_ToggleAutoOpen>
+
+  <!-- EN: Temporarily accelerate simulation -->
+  <BRM_AccelerateSimulation>Accélérer temporairement la simulation</BRM_AccelerateSimulation>
+
+  <!-- EN: Settling layout... -->
+  <BRM_SettlingLayout>Stabilisation de la disposition...</BRM_SettlingLayout>
+
+  <!-- EN: Reveal all now -->
+  <BRM_RevealAllNow>Tout révéler</BRM_RevealAllNow>
+
+  <!-- EN: Nothing left to reveal. -->
+  <BRM_RevealAllNothing>Plus rien à révéler.</BRM_RevealAllNothing>
+
+  <!-- EN: Toggle fullscreen mode -->
+  <BRM_ToggleFullscreen>Plein écran</BRM_ToggleFullscreen>
+
+  <!-- EN: Auto open rate: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <BRM_AutoOpenRate>Vitesse d'ouverture auto : {0}</BRM_AutoOpenRate>
+
+  <!-- EN: Reveal all nodes in God Mode -->
+  <BRM_RevealAllInGodMode>Révéler tous les nœuds en mode Dieu</BRM_RevealAllInGodMode>
+
+  <!-- EN: Show details when hovering unknown nodes -->
+  <BRM_RevealMysteryNodeOnHover>Détails au survol des nœuds inconnus</BRM_RevealMysteryNodeOnHover>
+
+  <!-- EN: Enable 'Emergence' advancing nodes -->
+  <BRM_EnableEmergence>Activer les nœuds de progression « Émergence »</BRM_EnableEmergence>
+
+  <!-- EN: Emergence nodes disappear after researched -->
+  <BRM_HideFinishedEmergenceNodes>Nœuds d'émergence masqués une fois recherchés</BRM_HideFinishedEmergenceNodes>
+
+  <!-- EN: Once an emergence node is researched it is removed from the graph instead of sitting there completed. -->
+  <!-- Contexte: Description / infobulle -->
+  <BRM_HideFinishedEmergenceNodesDesc>Une fois recherché, un nœud d'émergence est retiré du graphe au lieu d'y rester terminé.</BRM_HideFinishedEmergenceNodesDesc>
+
+  <!-- EN: Emergence cost (Neolithic): -->
+  <BRM_EmergenceCostNeolithic>Coût d'émergence (néolithique) :</BRM_EmergenceCostNeolithic>
+
+  <!-- EN: Emergence cost (Medieval) -->
+  <BRM_EmergenceCostMedieval>Coût d'émergence (médiéval)</BRM_EmergenceCostMedieval>
+
+  <!-- EN: Emergence cost (Industrial): -->
+  <BRM_EmergenceCostIndustrial>Coût d'émergence (industriel) :</BRM_EmergenceCostIndustrial>
+
+  <!-- EN: Emergence cost (Spacer): -->
+  <BRM_EmergenceCostSpacer>Coût d'émergence (spatial) :</BRM_EmergenceCostSpacer>
+
+  <!-- EN: Emergence cost (Ultra): -->
+  <BRM_EmergenceCostUltra>Coût d'émergence (ultra) :</BRM_EmergenceCostUltra>
+
+  <!-- EN: Emergence cost (Archotech): -->
+  <BRM_EmergenceCostArchotech>Coût d'émergence (archotech) :</BRM_EmergenceCostArchotech>
+
+  <!-- EN: EMERGENCE -->
+  <BRM_Emergence>Émergence</BRM_Emergence>
+
+  <!-- EN: Advance to the {0} era. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <BRM_EmergenceDesc>Passer à l'ère {0}.</BRM_EmergenceDesc>
+
+  <!-- EN: Requires all foundations to be completed. -->
+  <BRM_RequiresAllFoundations>Nécessite d'avoir terminé toutes les fondations.</BRM_RequiresAllFoundations>
+
+  <!-- EN: Requires {0} of era projects to be completed. -->
+  <!-- Conserver tels quels : {0} -->
+  <BRM_RequiresEraCompletion>Nécessite d'avoir terminé {0} des projets de l'ère.</BRM_RequiresEraCompletion>
+
+  <!-- EN: Right-click to collapse nodes you are uninterested in. -->
+  <BRM_TutorialHintCollapse>Clic droit pour replier les nœuds qui ne vous intéressent pas.</BRM_TutorialHintCollapse>
+
+  <!-- EN: Now researching {0}. {1} moved to the front of the queue. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <BRM_ResearchNowRequeued>Recherche en cours : {0}. {1} placé en tête de file.</BRM_ResearchNowRequeued>
+
+  <!-- EN: Shift-click to queue nodes for later. -->
+  <BRM_TutorialHintQueue>Maj+clic pour mettre des nœuds en file.</BRM_TutorialHintQueue>
+
+  <!-- EN: Foundation discovered. -->
+  <BRM_HintFoundationDiscovered>Fondation découverte.</BRM_HintFoundationDiscovered>
+
+  <!-- EN: Ready to emerge. -->
+  <BRM_HintReadyToEmerge>Prêt pour l'émergence.</BRM_HintReadyToEmerge>
+
+  <!-- EN: Emerging into the next era will allow factions of one higher era above yours to begin seeing you as a threat. Be prepared for additional confrontation if you choose to advance forward now. -->
+  <BRM_EmergenceThreatWarning>Passer à l'ère suivante permettra aux factions d'une ère supérieure de commencer à vous voir comme une menace. Préparez-vous à davantage d'affrontements si vous choisissez de progresser maintenant.</BRM_EmergenceThreatWarning>
+
+  <!-- EN: To obtain research in the Animal era, select a project then perform a tribal gathering at a campfire. -->
+  <!-- Contexte: Infobulle -->
+  <BRM_AnimalResearchTip>Pour faire de la recherche à l'ère animale, choisissez un projet puis organisez un rassemblement tribal autour d'un feu de camp.</BRM_AnimalResearchTip>
+
+  <!-- EN: This project has a significantly increased cost due to it being proprietary technology. An easier method of learning this technology would be visiting the republics in person on the world map. -->
+  <!-- Contexte: Infobulle -->
+  <BRM_RepublicResearchTip>Ce projet coûte bien plus cher car il s'agit d'une technologie propriétaire. Il est plus facile de l'apprendre en se rendant soi-même dans les républiques sur la carte du monde.</BRM_RepublicResearchTip>
+
+</LanguageData>

@@ -1,0 +1,25 @@
+﻿Mod : Engine Industries for VVE [battyvanthe.eivvepatch]  — version jeu 1.6
+Entrées defs : 9, Keyed : 0
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : VVE - Deconstructable Vehicles Junk, Vanilla Ideology Expanded - Memes and Structures, Vanilla Vehicles Expanded - Tier 3, Engine Industries, Vanilla Vehicles Expanded, Vanilla Vehicles Expanded - Upgrades, ReplaceLib
+Note : Defs du mod : 9 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
+Note : Aucun dossier Languages/English/Keyed dans le mod.
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+     9  XmlExtensions.SettingsMenuDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Vehicle Framework/Paratroopers.xml: Vehicles.PatchOperationFeature
+  Vehicle Framework/VehicleTraderStock.xml: Vehicles.PatchOperationFeature
+  Engine Industries for VVE/Z-BroadPatch.xml: XmlExtensions.OptionalPatch
+  Engine Industries for VVE/Z-EngineIndustries.xml: XmlExtensions.OptionalPatch
+
+== Champs texte non marqués ignorés (top 40) ==
+       6  SettingContainer.key
+       6  KeyedSettingContainer.defaultValue
+       2  SettingsMenuDef.modId
+
+== Avertissements ==
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_Intro_Wimp.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_PawnLend.xml

@@ -1,0 +1,60 @@
+﻿Mod : Vanilla Factions Expanded - Deserters [oskarpotocki.vfe.deserters]  — version jeu 1.6
+Entrées defs : 341, Keyed : 117
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Armour Expanded, Vanilla Furniture Expanded - Security, Vanilla Weapons Expanded
+Note : Defs du mod : 339 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 2
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+   159  ThingDef
+    46  QuestScriptDef
+    24  VFED.VisibilityLevelDef
+    24  SitePartDef
+    12  VFED.DeserterServiceDef
+     9  ResearchProjectDef
+     7  FactionDef
+     7  ScenarioDef
+     6  IncidentDef
+     6  VFED.DeserterTabDef
+     6  ThoughtDef
+     4  GameConditionDef
+     4  JobDef
+     4  VFED.ImperialResponseDef
+     3  HediffDef
+     3  WorkGiverDef
+     2  DamageDef
+     2  VFED.ContrabandCategoryDef
+     2  DesignationDef
+     2  MVCF.ModDef
+     2  RulePackDef
+     2  WorldObjectDef
+     2  StorytellerDef
+     1  TransportShipDef
+     1  ResearchTabDef
+     1  ScenPartDef
+
+== Types de def introuvables (DLL absente ?) ==
+  AchievementsExpanded.AchievementDef (mod vanillaexpanded.varme) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementTabDef (mod vanillaexpanded.varme) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.Reward_EnemyRaid (mod vanillaexpanded.varme) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.Reward_MapIncident (mod vanillaexpanded.varme) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.Reward_RandomEvent (mod vanillaexpanded.varme) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.Reward_RandomQuestItem (mod vanillaexpanded.varme) : type introuvable, repli sur les champs usuels
+
+== Champs texte non marqués ignorés (top 40) ==
+     310  StructureLayoutDef.terrainGrid
+     308  StructureLayoutDef.modRequirements
+     248  StructureLayoutDef.roofGrid
+     248  SymbolDef.thing
+     164  SymbolDef.stuff
+      30  StorytellerCompProperties.enableIfAnyModActive
+      14  StructureLayoutDef.tags
+      12  DeserterServiceDef.iconPath
+      12  VisibilityLevelDef.iconPath
+       6  SkyfallerProperties.shadow
+       6  CostListForDifficulty.difficultyVar
+       4  ScenPart_PlanetLayer.tag
+       4  VerbCompProperties_Switch.switchIcon
+       2  BackstoryCategoryFilter.categories
+       2  ModDef.ActivateFeatures
+       2  StorytellerCompProperties.disableIfAnyModActive

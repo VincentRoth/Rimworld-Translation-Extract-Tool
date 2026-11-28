@@ -1,0 +1,384 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Not assigned to {0}. Do once -->
+  <!-- Conserver tels quels : {0} -->
+  <BWTNotAssignedDoOnce>Non affecté à {0}. Faire une fois</BWTNotAssignedDoOnce>
+
+  <!-- EN: Not assigned to {0}. Open work tab -->
+  <!-- Conserver tels quels : {0} -->
+  <BWTNotAssignedAssignWork>Non affecté à {0}. Ouvrir l'onglet Travail</BWTNotAssignedAssignWork>
+
+  <!-- EN: Rule Name -->
+  <BWT_RuleName>Nom de la règle</BWT_RuleName>
+
+  <!-- EN: Priority -->
+  <!-- Auto (mémoire de traduction, autre mod : andromeda.usefulmarks) : à relire -->
+  <BWT_Priority>Priorité</BWT_Priority>
+
+  <!-- EN: Target work type -->
+  <BWT_Worktype>Type de travail visé</BWT_Worktype>
+
+  <!-- EN: Allow overwriting higher priority -->
+  <BWT_AllowOverwritingHigherPriority>Remplacer une priorité plus haute</BWT_AllowOverwritingHigherPriority>
+
+  <!-- EN: Pawn has highest skill -->
+  <BWT_HasHighestSkill>A la meilleure compétence</BWT_HasHighestSkill>
+
+  <!-- EN: Skip if another pawn assigned -->
+  <BWT_SkipIfAnotherPawnAssigned>Ignorer si un autre est affecté</BWT_SkipIfAnotherPawnAssigned>
+
+  <!-- EN: Pawn is pregnant -->
+  <BWT_IsPregnant>Est enceinte</BWT_IsPregnant>
+
+  <!-- EN: Pawn is capable of violence -->
+  <BWT_IsCapableOfViolence>Est capable de violence</BWT_IsCapableOfViolence>
+
+  <!-- EN: Has fewest priorities -->
+  <BWT_AssignToPawnWithFewestWorkPriorities>A le moins de priorités</BWT_AssignToPawnWithFewestWorkPriorities>
+
+  <!-- EN: Has child on map -->
+  <BWT_HasChildOnMap>A un enfant sur la carte</BWT_HasChildOnMap>
+
+  <!-- EN: Is vanilla always assign -->
+  <BWT_IsNaturalAlwaysAssign>Affecté d'office en vanilla</BWT_IsNaturalAlwaysAssign>
+
+  <!-- EN: Random if multiple -->
+  <BWT_RandomIfMultiple>Au hasard si plusieurs</BWT_RandomIfMultiple>
+
+  <!-- EN: Ignore Worktype if Nonexistent -->
+  <BWT_IgnoreIfWorktypeNonexistent>Ignorer le travail s'il n'existe pas</BWT_IgnoreIfWorktypeNonexistent>
+
+  <!-- EN: Is top X skill -->
+  <BWT_IsTopXSkill>Fait partie des X meilleures compétences</BWT_IsTopXSkill>
+
+  <!-- EN: Is Nth best pawn -->
+  <BWT_IsNthBestPawn>Est le Ne meilleur personnage</BWT_IsNthBestPawn>
+
+  <!-- EN: Is Nth best skill -->
+  <BWT_IsNthBestSkill>Est la Ne meilleure compétence</BWT_IsNthBestSkill>
+
+  <!-- EN: Work type Limit -->
+  <BWT_LimitNumberOfWorktypes>Limite de types de travail</BWT_LimitNumberOfWorktypes>
+
+  <!-- EN: Skip if priority X already assigned -->
+  <BWT_SkipIfPriorityForThisWorktypeAreadyAssigned>Ignorer si la priorité X est déjà donnée</BWT_SkipIfPriorityForThisWorktypeAreadyAssigned>
+
+  <!-- EN: Passion level -->
+  <BWT_PassionLevel>Niveau de passion</BWT_PassionLevel>
+
+  <!-- EN: Skill level more than -->
+  <BWT_SkillLevelGreaterThan>Compétence supérieure à</BWT_SkillLevelGreaterThan>
+
+  <!-- EN: Skill level less than -->
+  <BWT_SkillLevelLessThan>Compétence inférieure à</BWT_SkillLevelLessThan>
+
+  <!-- EN: How did you find this? -->
+  <BWT_MoveSpeedGreaterThan>Comment avez-vous trouvé ça ?</BWT_MoveSpeedGreaterThan>
+
+  <!-- EN: Also how did you find this?? -->
+  <BWT_MoveSpeedLessThan>Et ça, comment l'avez-vous trouvé ??</BWT_MoveSpeedLessThan>
+
+  <!-- EN: Assign if gender is -->
+  <BWT_Gender>Affecter si le genre est</BWT_Gender>
+
+  <!-- EN: Assign if Xenotype is -->
+  <BWT_Xenotype>Affecter si le xénotype est</BWT_Xenotype>
+
+  <!-- EN: Required trait -->
+  <BWT_RequiredTrait>Trait requis</BWT_RequiredTrait>
+
+  <!-- EN: I don't want to do this one -->
+  <BWT_AssignSimilarWorktypes>Je n'ai pas envie de faire celui-là</BWT_AssignSimilarWorktypes>
+
+  <!-- EN: I also don't want to do THIS one -->
+  <BWT_FailedToApplyFallback>Ni CELUI-LÀ non plus</BWT_FailedToApplyFallback>
+
+  <!-- EN: A name to make it easier to tell what a rule does. -->
+  <!-- Contexte: Description / infobulle -->
+  <BWT_RuleName_Desc>Un nom pour reconnaître plus facilement ce que fait une règle.</BWT_RuleName_Desc>
+
+  <!-- EN: The priority to set the work type to. (Vanilla always assigns 3.) -->
+  <!-- Contexte: Description / infobulle -->
+  <BWT_Priority_Desc>La priorité à donner au type de travail. (Le vanilla donne toujours 3.)</BWT_Priority_Desc>
+
+  <!-- EN: If assigned, this will be the only work type this rule applies to. -->
+  <!-- Contexte: Description / infobulle -->
+  <BWT_Worktype_Desc>Si renseigné, c'est le seul type de travail auquel s'applique cette règle.</BWT_Worktype_Desc>
+
+  <!-- EN: By default the highest priority is kept. This allows later rules to overwrite higher priority. -->
+  <!-- Contexte: Description / infobulle -->
+  <BWT_AllowOverwritingHigherPriority_Desc>Par défaut, la priorité la plus haute est gardée. Ceci permet aux règles suivantes de remplacer une priorité plus haute.</BWT_AllowOverwritingHigherPriority_Desc>
+
+  <!-- EN: Only assign if this pawn has the highest skill. Applies to multiple pawns if tied. (Vanilla assigns one random starting pawn to every work type.) -->
+  <!-- Contexte: Description / infobulle -->
+  <BWT_HasHighestSkill_Desc>N'affecte que si ce personnage a la meilleure compétence. S'applique à plusieurs en cas d'égalité. (Le vanilla affecte un personnage de départ au hasard à chaque type de travail.)</BWT_HasHighestSkill_Desc>
+
+  <!-- EN: If another pawn is assigned, do not apply to the current pawn. -->
+  <!-- Contexte: Description / infobulle -->
+  <BWT_SkipIfAnotherPawnAssigned_Desc>Si un autre personnage est affecté, ne s'applique pas au personnage actuel.</BWT_SkipIfAnotherPawnAssigned_Desc>
+
+  <!-- EN: Only apply if the pawn is pregnant. -->
+  <!-- Contexte: Description / infobulle -->
+  <BWT_IsPregnant_Desc>Ne s'applique que si le personnage est enceinte.</BWT_IsPregnant_Desc>
+
+  <!-- EN: Only apply if the pawn is capable of violence. -->
+  <!-- Contexte: Description / infobulle -->
+  <BWT_IsCapableOfViolence_Desc>Ne s'applique que si le personnage est capable de violence.</BWT_IsCapableOfViolence_Desc>
+
+  <!-- EN: Only assign to the pawn who has the fewest assigned priorities. Applies to multiple if tied. (This needs to be double checked). -->
+  <!-- Contexte: Description / infobulle -->
+  <BWT_AssignToPawnWithFewestWorkPriorities_Desc>N'affecte qu'au personnage qui a le moins de priorités attribuées. S'applique à plusieurs en cas d'égalité. (À revérifier.)</BWT_AssignToPawnWithFewestWorkPriorities_Desc>
+
+  <!-- EN: Only apply if the pawn has a child of learning age on the map. -->
+  <!-- Contexte: Description / infobulle -->
+  <BWT_HasChildOnMap_Desc>Ne s'applique que si le personnage a un enfant en âge d'apprendre sur la carte.</BWT_HasChildOnMap_Desc>
+
+  <!-- EN: Only assign if Vanilla tags the work type as an "always assign" work type. (Vanilla always assigns these.) -->
+  <!-- Contexte: Description / infobulle -->
+  <BWT_IsNaturalAlwaysAssign_Desc>N'affecte que si le vanilla marque ce type de travail comme « toujours affecté ». (Le vanilla les affecte toujours.)</BWT_IsNaturalAlwaysAssign_Desc>
+
+  <!-- EN: If multiple pawns were assigned the work type, choose one at random to assign. -->
+  <!-- Contexte: Description / infobulle -->
+  <BWT_RandomIfMultiple_Desc>Si plusieurs personnages ont été affectés à ce type de travail, en choisit un au hasard.</BWT_RandomIfMultiple_Desc>
+
+  <!-- EN: Only assign this worktype if it exists. (Used for modded worktypes.) -->
+  <!-- Contexte: Description / infobulle -->
+  <BWT_IgnoreIfWorktypeNonexistent_Desc>N'affecte ce type de travail que s'il existe. (Pour les types de travail ajoutés par des mods.)</BWT_IgnoreIfWorktypeNonexistent_Desc>
+
+  <!-- EN: Only assign if the work type is one of the pawn's top X skills. (Vanilla automatically assigns the top 6 skills.) -->
+  <!-- Contexte: Description / infobulle -->
+  <BWT_IsTopXSkill_Desc>N'affecte que si le type de travail fait partie des X meilleures compétences du personnage. (Le vanilla affecte automatiquement les 6 meilleures.)</BWT_IsTopXSkill_Desc>
+
+  <!-- EN: Only assign if the pawn is Nth best at this work type. It must be exact. -->
+  <!-- Contexte: Description / infobulle -->
+  <BWT_IsNthBestPawn_Desc>N'affecte que si le personnage est exactement le Ne meilleur à ce type de travail.</BWT_IsNthBestPawn_Desc>
+
+  <!-- EN: Only assign if the work type is this pawn's Nth best skill. It must be exact. -->
+  <!-- Contexte: Description / infobulle -->
+  <BWT_IsNthBestSkill_Desc>N'affecte que si ce type de travail est exactement la Ne meilleure compétence du personnage.</BWT_IsNthBestSkill_Desc>
+
+  <!-- EN: Only assign if the pawn DOES NOT already have this many work types assigned. -->
+  <!-- Contexte: Description / infobulle -->
+  <BWT_LimitNumberOfWorktypes_Desc>N'affecte que si le personnage n'a PAS déjà ce nombre de types de travail attribués.</BWT_LimitNumberOfWorktypes_Desc>
+
+  <!-- EN: Only assign if this work type has not already been assigned. This may be exactly the same as skipIfAnotherPawnAssigned. -->
+  <!-- Contexte: Description / infobulle -->
+  <BWT_SkipIfPriorityForThisWorktypeAreadyAssigned_Desc>N'affecte que si ce type de travail n'a pas déjà été attribué. Peut revenir exactement au même que skipIfAnotherPawnAssigned.</BWT_SkipIfPriorityForThisWorktypeAreadyAssigned_Desc>
+
+  <!-- EN: Only assign if the pawn's passion level for the worktype is exactly this number. -->
+  <!-- Contexte: Description / infobulle -->
+  <BWT_PassionLevel_Desc>N'affecte que si le niveau de passion du personnage pour ce travail est exactement ce nombre.</BWT_PassionLevel_Desc>
+
+  <!-- EN: Only assign if the pawn's skill in the worktype is greater than this number. (Vanilla assigns skills greater than 5 to starting pawns.) -->
+  <!-- Contexte: Description / infobulle -->
+  <BWT_SkillLevelGreaterThan_Desc>N'affecte que si la compétence du personnage pour ce travail est supérieure à ce nombre. (Le vanilla affecte aux personnages de départ les compétences supérieures à 5.)</BWT_SkillLevelGreaterThan_Desc>
+
+  <!-- EN: Only assign if the pawn's skill in the worktype is less than this number. -->
+  <!-- Contexte: Description / infobulle -->
+  <BWT_SkillLevelLessThan_Desc>N'affecte que si la compétence du personnage pour ce travail est inférieure à ce nombre.</BWT_SkillLevelLessThan_Desc>
+
+  <!-- EN: You should never see this, but if you do it's because I need to update the tooltip to say 'Only assign if the pawn's move speed is greater than this number.' -->
+  <!-- Contexte: Description / infobulle -->
+  <BWT_MoveSpeedGreaterThan_Desc>Vous ne devriez jamais voir ceci, mais si c'est le cas, c'est que je dois mettre l'infobulle à jour pour dire « N'affecte que si la vitesse de déplacement du personnage est supérieure à ce nombre. »</BWT_MoveSpeedGreaterThan_Desc>
+
+  <!-- EN: You should never see this, but if you do it's because I need to update the tooltip to say 'Only assign if the pawn's move speed is less than this number.' -->
+  <!-- Contexte: Description / infobulle -->
+  <BWT_MoveSpeedLessThan_Desc>Vous ne devriez jamais voir ceci, mais si c'est le cas, c'est que je dois mettre l'infobulle à jour pour dire « N'affecte que si la vitesse de déplacement du personnage est inférieure à ce nombre. »</BWT_MoveSpeedLessThan_Desc>
+
+  <!-- EN: Only assign to pawns of this gender. -->
+  <!-- Contexte: Description / infobulle -->
+  <BWT_Gender_Desc>N'affecte qu'aux personnages de ce genre.</BWT_Gender_Desc>
+
+  <!-- EN: Only assign to pawns with this Xenotype. -->
+  <!-- Contexte: Description / infobulle -->
+  <BWT_Xenotype_Desc>N'affecte qu'aux personnages de ce xénotype.</BWT_Xenotype_Desc>
+
+  <!-- EN: Only assign to pawns with this trait. -->
+  <!-- Contexte: Description / infobulle -->
+  <BWT_RequiredTrait_Desc>N'affecte qu'aux personnages qui ont ce trait.</BWT_RequiredTrait_Desc>
+
+  <!-- EN: I don't want to do the menu for this one. But if/when I do it'll be like 'Assign this rule to worktypes that have the same relevant skill(s) as this work type.' -->
+  <!-- Contexte: Description / infobulle -->
+  <BWT_AssignSimilarWorktypes_Desc>Je n'ai pas envie de faire le menu pour celui-là. Mais si je le fais un jour, ce sera du genre « Applique cette règle aux types de travail qui ont la ou les mêmes compétences que ce type de travail. »</BWT_AssignSimilarWorktypes_Desc>
+
+  <!-- EN: I don't want to do the menu for this one either. But if/when I do the tooltip will be like 'Assign this rule instead if the main rule didn't assign any pawns.' -->
+  <!-- Contexte: Description / infobulle -->
+  <BWT_FailedToApplyFallback_Desc>Je n'ai pas envie de faire le menu pour celui-là non plus. Mais si je le fais un jour, l'infobulle dira « Applique plutôt cette règle si la règle principale n'a affecté personne. »</BWT_FailedToApplyFallback_Desc>
+
+  <!-- EN: Ruleset builder -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <BWT_RulesetBuilder_Title>Créateur de jeux de règles</BWT_RulesetBuilder_Title>
+
+  <!-- EN: No ruleset selected -->
+  <BWT_NoRuleset>Aucun jeu de règles choisi</BWT_NoRuleset>
+
+  <!-- EN: Manage rulesets -->
+  <BWT_ManageRulesets>Gérer les jeux de règles</BWT_ManageRulesets>
+
+  <!-- EN: Back -->
+  <BWT_Back>Retour</BWT_Back>
+
+  <!-- EN: Editing rules for {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <BWT_EditingRulesFor>Règles de {0}</BWT_EditingRulesFor>
+
+  <!-- EN: Add new rule -->
+  <BWT_AddNewRule>Ajouter une règle</BWT_AddNewRule>
+
+  <!-- EN: Default rulesets cannot be edited. -->
+  <BWT_CannotModifyDefault>Les jeux de règles par défaut ne sont pas modifiables.</BWT_CannotModifyDefault>
+
+  <!-- EN: No rules for this work type yet. -->
+  <BWT_NoRulesForWorkType>Aucune règle pour ce type de travail.</BWT_NoRulesForWorkType>
+
+  <!-- EN: Assign priority -->
+  <BWT_AssignPriority>Priorité à donner</BWT_AssignPriority>
+
+  <!-- EN: Disabled -->
+  <!-- Auto (mémoire de traduction, autre mod : nightmare.core) : à relire -->
+  <BWT_Disabled>Désactivé</BWT_Disabled>
+
+  <!-- EN: Set priority to {0}. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <BWT_PriorityLevel_Tooltip>Mettre la priorité à {0}.</BWT_PriorityLevel_Tooltip>
+
+  <!-- EN: Conditions -->
+  <!-- Auto (mémoire de traduction, autre mod : smashphil.vehicleframework) : à relire -->
+  <BWT_Conditions>Conditions</BWT_Conditions>
+
+  <!-- EN: Add condition -->
+  <BWT_AddCondition>Ajouter une condition</BWT_AddCondition>
+
+  <!-- EN: Select a work type to edit rules. -->
+  <BWT_SelectWorkTypeFirst>Choisissez un type de travail pour modifier ses règles.</BWT_SelectWorkTypeFirst>
+
+  <!-- EN: Select a rule or create a new one. -->
+  <BWT_SelectOrCreateRule>Choisissez une règle ou créez-en une.</BWT_SelectOrCreateRule>
+
+  <!-- EN: New Rule -->
+  <BWT_NewRule>Nouvelle règle</BWT_NewRule>
+
+  <!-- EN: Require highest skill -->
+  <BWT_Add_HasHighestSkill>Exiger la meilleure compétence</BWT_Add_HasHighestSkill>
+
+  <!-- EN: Require top X skill -->
+  <BWT_Add_IsTopXSkill>Exiger une des X meilleures</BWT_Add_IsTopXSkill>
+
+  <!-- EN: Require passion level -->
+  <BWT_Add_PassionLevel>Exiger un niveau de passion</BWT_Add_PassionLevel>
+
+  <!-- EN: Skill level greater than -->
+  <BWT_Add_SkillLevelGreaterThan>Compétence supérieure à</BWT_Add_SkillLevelGreaterThan>
+
+  <!-- EN: Skill level less than -->
+  <BWT_Add_SkillLevelLessThan>Compétence inférieure à</BWT_Add_SkillLevelLessThan>
+
+  <!-- EN: Require always-active work type -->
+  <BWT_Add_IsNaturalAlwaysAssign>Exiger un travail toujours actif</BWT_Add_IsNaturalAlwaysAssign>
+
+  <!-- EN: Require trait -->
+  <BWT_Add_RequiredTrait>Exiger un trait</BWT_Add_RequiredTrait>
+
+  <!-- EN: Require gender -->
+  <BWT_Add_Gender>Exiger un genre</BWT_Add_Gender>
+
+  <!-- EN: Require xenotype -->
+  <BWT_Add_Xenotype>Exiger un xénotype</BWT_Add_Xenotype>
+
+  <!-- EN: Require violence capable -->
+  <BWT_Add_IsCapableOfViolence>Exiger la capacité de violence</BWT_Add_IsCapableOfViolence>
+
+  <!-- EN: Require child on map -->
+  <BWT_Add_HasChildOnMap>Exiger un enfant sur la carte</BWT_Add_HasChildOnMap>
+
+  <!-- EN: Require pregnant pawn -->
+  <BWT_Add_IsPregnant>Exiger une grossesse</BWT_Add_IsPregnant>
+
+  <!-- EN: Random if multiple -->
+  <BWT_Add_RandomIfMultiple>Au hasard si plusieurs</BWT_Add_RandomIfMultiple>
+
+  <!-- EN: Allow overwriting higher priority -->
+  <BWT_Add_AllowOverwritingHigherPriority>Remplacer une priorité plus haute</BWT_Add_AllowOverwritingHigherPriority>
+
+  <!-- EN: No additional conditions available. -->
+  <BWT_NoConditionsAvailable>Aucune autre condition disponible.</BWT_NoConditionsAvailable>
+
+  <!-- EN: Work Types -->
+  <BWT_WorkTypes>Types de travail</BWT_WorkTypes>
+
+  <!-- EN: Select Work Type -->
+  <BWT_SelectWorkType>Choisir un type de travail</BWT_SelectWorkType>
+
+  <!-- EN: Matches -->
+  <BWT_Matches>Correspondances</BWT_Matches>
+
+  <!-- EN: No conditions set. Click below to add. -->
+  <BWT_NoConditions>Aucune condition. Cliquez ci-dessous pour en ajouter.</BWT_NoConditions>
+
+  <!-- EN: New Ruleset -->
+  <BWT_NewRuleset>Nouveau jeu de règles</BWT_NewRuleset>
+
+  <!-- EN: Yes -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.worldbuilder) : à relire -->
+  <BWT_Yes>Oui</BWT_Yes>
+
+  <!-- EN: No -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.worldbuilder) : à relire -->
+  <BWT_No>Non</BWT_No>
+
+  <!-- EN: None -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <BWT_None>Aucune</BWT_None>
+
+  <!-- EN: Minor -->
+  <BWT_Minor>Mineure</BWT_Minor>
+
+  <!-- EN: Major -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <BWT_Major>Commandant</BWT_Major>
+
+  <!-- EN: Select a work type -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <BWT_Step1_Title>Choisir un type de travail</BWT_Step1_Title>
+
+  <!-- EN: Pick a column to configure rules for. -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~51 car. (EN: 37) max=51 -->
+  <BWT_Step1_Subtitle>Choisissez une colonne dont configurer les règles.</BWT_Step1_Subtitle>
+
+  <!-- EN: Show only configured ({0}) -->
+  <!-- Conserver tels quels : {0} -->
+  <BWT_ShowOnlyConfigured>Configurés seulement ({0})</BWT_ShowOnlyConfigured>
+
+  <!-- EN: Only show work types that already have rules configured. -->
+  <!-- Contexte: Infobulle -->
+  <BWT_ShowOnlyConfigured_Tooltip>N'affiche que les types de travail qui ont déjà des règles.</BWT_ShowOnlyConfigured_Tooltip>
+
+  <!-- EN: No work types have rules yet. -->
+  <BWT_NoConfiguredWorkTypes>Aucun type de travail n'a encore de règles.</BWT_NoConfiguredWorkTypes>
+
+  <!-- EN: No work types match your search. -->
+  <BWT_NoMatchingWorkTypes>Aucun type de travail ne correspond à votre recherche.</BWT_NoMatchingWorkTypes>
+
+  <!-- EN: Relevant skills -->
+  <!-- Auto (mémoire de traduction, autre mod : jaxe.rimhud) : à relire -->
+  <BWT_RelevantSkills>Compétences utiles</BWT_RelevantSkills>
+
+  <!-- EN: {0} rules configured -->
+  <!-- Conserver tels quels : {0} -->
+  <BWT_RulesConfigured>{0} règles configurées</BWT_RulesConfigured>
+
+  <!-- EN: No rules configured -->
+  <BWT_NoRulesConfigured>Aucune règle configurée</BWT_NoRulesConfigured>
+
+  <!-- EN: Click to edit -->
+  <BWT_ClickToEdit>Cliquez pour modifier</BWT_ClickToEdit>
+
+  <!-- EN: Do not show again -->
+  <BWT_DoNotShowAgain>Ne plus afficher</BWT_DoNotShowAgain>
+
+</LanguageData>

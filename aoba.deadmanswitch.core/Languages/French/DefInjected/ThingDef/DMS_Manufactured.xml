@@ -1,0 +1,277 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Polyester -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <Polyester.label>polyester</Polyester.label>
+
+  <!-- EN: A type of synthetic fiber that is ugly but still widely used in textile materials such as clothing, bedding, and special fabrics for the military. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Polyester.description>Un type de fibre synthétique laide mais encore largement utilisée dans les matériaux textiles comme les vêtements, la literie et les tissus spéciaux pour l'armée.</Polyester.description>
+
+  <!-- EN: Polyester -->
+  <!-- Contexte: Adjectif de matériau placé devant le nom (ex. « en bois ») - très court | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <Polyester.stuffProps.stuffAdjective>Polyester</Polyester.stuffProps.stuffAdjective>
+
+  <!-- EN: Plastic fiber -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <Plasfiber.label>fibre plastique</Plasfiber.label>
+
+  <!-- EN: A type of synthetic fiber made with plasteel and is intrinsically resistant to sharp attacks but not blunt impacts.\n\n Plastifiber has a important role in the medical field as a biomimetic surface material as it does not produce rejection reactions from the immune system. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Plasfiber.description>Un type de fibre synthétique à base de plastacier, intrinsèquement résistante aux attaques tranchantes mais pas aux chocs contondants.\n\n La fibre plastique joue un rôle important en médecine comme matériau de surface biomimétique, car elle ne provoque pas de réaction de rejet du système immunitaire.</Plasfiber.description>
+
+  <!-- EN: Plastic fiber -->
+  <!-- Contexte: Adjectif de matériau placé devant le nom (ex. « en bois ») - très court | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <Plasfiber.stuffProps.stuffAdjective>Fibre plastique</Plasfiber.stuffProps.stuffAdjective>
+
+  <!-- EN: Tungsteel -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <Tungsteel.label>Tungsteel</Tungsteel.label>
+
+  <!-- EN: A military grade standard alloy, usually used to manufacture high-performance weapons, armor, and special mechanical parts. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Tungsteel.description>Un alliage standard de qualité militaire, généralement utilisé pour fabriquer des armes, armures et pièces mécaniques spéciales hautes performances.</Tungsteel.description>
+
+  <!-- EN: Tungsteel -->
+  <!-- Contexte: Adjectif de matériau placé devant le nom (ex. « en bois ») - très court | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <Tungsteel.stuffProps.stuffAdjective>Tungsteel</Tungsteel.stuffProps.stuffAdjective>
+
+  <!-- EN: Ceramics -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <DMS_Ceramics.label>céramique</DMS_Ceramics.label>
+
+  <!-- EN: A military standard composite ceramic plate widely used as a defensive additions for war machines.\n\nits durability is somewhat poor, but it provides excellent protection and is lightweight. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMS_Ceramics.description>Une plaque de céramique composite aux normes militaires, largement utilisée comme complément défensif des machines de guerre.\n\nSa durabilité est plutôt médiocre, mais elle offre une excellente protection et est légère.</DMS_Ceramics.description>
+
+  <!-- EN: Ceramics -->
+  <!-- Contexte: Adjectif de matériau placé devant le nom (ex. « en bois ») - très court | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <DMS_Ceramics.stuffProps.stuffAdjective>Céramique</DMS_Ceramics.stuffProps.stuffAdjective>
+
+  <!-- EN: Artificial muscle studied: {RESEARCH} unlocked -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {RESEARCH} -->
+  <Artifuscle.comps.CompAnalyzableUnlockResearch.completedLetterLabel>Muscle artificiel étudié : {RESEARCH} débloqué</Artifuscle.comps.CompAnalyzableUnlockResearch.completedLetterLabel>
+
+  <!-- EN: By studying the {PARENT_label}, {STUDIER_labelShort} has acquired the insight needed for the research project(s) {RESEARCH}.\n\nYour researchers can now use research benches to begin researching how to actually use the technology. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {PARENT_label} {STUDIER_labelShort} {RESEARCH} -->
+  <Artifuscle.comps.CompAnalyzableUnlockResearch.completedLetter>En étudiant {PARENT_label}, {STUDIER_labelShort} a acquis les connaissances nécessaires pour le ou les projets de recherche {RESEARCH}.\n\nVos chercheurs peuvent maintenant utiliser des établis de recherche pour commencer à rechercher comment utiliser réellement la technologie.</Artifuscle.comps.CompAnalyzableUnlockResearch.completedLetter>
+
+  <!-- EN: Analyze... -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <Artifuscle.comps.CompAnalyzableUnlockResearch.activateLabelString>Analyser...</Artifuscle.comps.CompAnalyzableUnlockResearch.activateLabelString>
+
+  <!-- EN: Analyze the artificial muscle -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <Artifuscle.comps.CompAnalyzableUnlockResearch.activateDescString>Analyser le muscle artificiel</Artifuscle.comps.CompAnalyzableUnlockResearch.activateDescString>
+
+  <!-- EN: Analyze the artificial muscle -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <Artifuscle.comps.CompAnalyzableUnlockResearch.jobString>Analyser le muscle artificiel</Artifuscle.comps.CompAnalyzableUnlockResearch.jobString>
+
+  <!-- EN: Choose who should analyze this -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <Artifuscle.comps.CompAnalyzableUnlockResearch.guiLabelString>Choisir qui doit analyser ceci</Artifuscle.comps.CompAnalyzableUnlockResearch.guiLabelString>
+
+  <!-- EN: Can be analyzed by a colonist. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <Artifuscle.comps.CompAnalyzableUnlockResearch.inspectString>Peut être analysé par un colon.</Artifuscle.comps.CompAnalyzableUnlockResearch.inspectString>
+
+  <!-- EN: Artifuscle -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <Artifuscle.label>artimuscle</Artifuscle.label>
+
+  <!-- EN: Artifuscle is a type of prosthetic material made from genetically enhanced lab grown muscle-fiber bundles. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Artifuscle.description>L'artimuscle est un type de matériau prothétique fabriqué à partir de faisceaux de fibres musculaires génétiquement améliorés, cultivés en laboratoire.</Artifuscle.description>
+
+  <!-- EN: Stamponent -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <ComponentStamped.label>composant embouti</ComponentStamped.label>
+
+  <!-- EN: Hydraulic integrally formed component used in products that require mass production on the assembly line. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ComponentStamped.description>Un composant hydraulique formé d'une seule pièce, utilisé dans les produits qui nécessitent une production de masse à la chaîne.</ComponentStamped.description>
+
+  <!-- EN: Wetware computer studied: {RESEARCH} unlocked -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {RESEARCH} -->
+  <Neurocomputer.comps.CompAnalyzableUnlockResearch.completedLetterLabel>Ordinateur wetware étudié : {RESEARCH} débloqué</Neurocomputer.comps.CompAnalyzableUnlockResearch.completedLetterLabel>
+
+  <!-- EN: By studying the {PARENT_label}, {STUDIER_labelShort} has acquired the insight needed for the research project(s) {RESEARCH}.\n\nYour researchers can now use research benches to begin researching how to actually use the technology. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {PARENT_label} {STUDIER_labelShort} {RESEARCH} -->
+  <Neurocomputer.comps.CompAnalyzableUnlockResearch.completedLetter>En étudiant {PARENT_label}, {STUDIER_labelShort} a acquis les connaissances nécessaires pour le ou les projets de recherche {RESEARCH}.\n\nVos chercheurs peuvent maintenant utiliser des établis de recherche pour commencer à rechercher comment utiliser réellement la technologie.</Neurocomputer.comps.CompAnalyzableUnlockResearch.completedLetter>
+
+  <!-- EN: Analyze... -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <Neurocomputer.comps.CompAnalyzableUnlockResearch.activateLabelString>Analyser...</Neurocomputer.comps.CompAnalyzableUnlockResearch.activateLabelString>
+
+  <!-- EN: Analyze the wetware computer -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <Neurocomputer.comps.CompAnalyzableUnlockResearch.activateDescString>Analyser l'ordinateur wetware</Neurocomputer.comps.CompAnalyzableUnlockResearch.activateDescString>
+
+  <!-- EN: Analyze the wetware computer -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <Neurocomputer.comps.CompAnalyzableUnlockResearch.jobString>Analyser l'ordinateur wetware</Neurocomputer.comps.CompAnalyzableUnlockResearch.jobString>
+
+  <!-- EN: Choose who should analyze this -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <Neurocomputer.comps.CompAnalyzableUnlockResearch.guiLabelString>Choisir qui doit analyser ceci</Neurocomputer.comps.CompAnalyzableUnlockResearch.guiLabelString>
+
+  <!-- EN: Can be analyzed by a colonist. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <Neurocomputer.comps.CompAnalyzableUnlockResearch.inspectString>Peut être analysé par un colon.</Neurocomputer.comps.CompAnalyzableUnlockResearch.inspectString>
+
+  <!-- EN: Wetware computer -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <Neurocomputer.label>ordinateur wetware</Neurocomputer.label>
+
+  <!-- EN: An organic computer which functions as an artificial organic brain. It fills the role of a cheap computational brain for factions without access to rare metals and precision machining. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Neurocomputer.description>Un ordinateur organique qui fonctionne comme un cerveau organique artificiel. Il tient le rôle d'un cerveau de calcul bon marché pour les factions sans accès aux métaux rares ni à l'usinage de précision.</Neurocomputer.description>
+
+  <!-- EN: T/R Component studied: {RESEARCH} unlocked -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {RESEARCH} -->
+  <ComponentTransmitter.comps.CompAnalyzableUnlockResearch.completedLetterLabel>Composant T/R étudié : {RESEARCH} débloqué</ComponentTransmitter.comps.CompAnalyzableUnlockResearch.completedLetterLabel>
+
+  <!-- EN: By studying the {PARENT_label}, {STUDIER_labelShort} has acquired the insight needed for the research project(s) {RESEARCH}.\n\nYour researchers can now use research benches to begin researching how to actually use the technology. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {PARENT_label} {STUDIER_labelShort} {RESEARCH} -->
+  <ComponentTransmitter.comps.CompAnalyzableUnlockResearch.completedLetter>En étudiant {PARENT_label}, {STUDIER_labelShort} a acquis les connaissances nécessaires pour le ou les projets de recherche {RESEARCH}.\n\nVos chercheurs peuvent maintenant utiliser des établis de recherche pour commencer à rechercher comment utiliser réellement la technologie.</ComponentTransmitter.comps.CompAnalyzableUnlockResearch.completedLetter>
+
+  <!-- EN: Analyze... -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <ComponentTransmitter.comps.CompAnalyzableUnlockResearch.activateLabelString>Analyser...</ComponentTransmitter.comps.CompAnalyzableUnlockResearch.activateLabelString>
+
+  <!-- EN: Analyze the T/R Component -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <ComponentTransmitter.comps.CompAnalyzableUnlockResearch.activateDescString>Analyser le composant T/R</ComponentTransmitter.comps.CompAnalyzableUnlockResearch.activateDescString>
+
+  <!-- EN: Analyze the T/R Component -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <ComponentTransmitter.comps.CompAnalyzableUnlockResearch.jobString>Analyser le composant T/R</ComponentTransmitter.comps.CompAnalyzableUnlockResearch.jobString>
+
+  <!-- EN: Choose who should analyze this -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <ComponentTransmitter.comps.CompAnalyzableUnlockResearch.guiLabelString>Choisir qui doit analyser ceci</ComponentTransmitter.comps.CompAnalyzableUnlockResearch.guiLabelString>
+
+  <!-- EN: Can be analyzed by a colonist. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <ComponentTransmitter.comps.CompAnalyzableUnlockResearch.inspectString>Peut être analysé par un colon.</ComponentTransmitter.comps.CompAnalyzableUnlockResearch.inspectString>
+
+  <!-- EN: T/R Component -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <ComponentTransmitter.label>composant T/R</ComponentTransmitter.label>
+
+  <!-- EN: Precision electronic components for radar and communication devices. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ComponentTransmitter.description>Des composants électroniques de précision pour radars et dispositifs de communication.</ComponentTransmitter.description>
+
+  <!-- EN: Cluster Control Chipsets -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <ComponentControlChip.label>puces de contrôle de grappe</ComponentControlChip.label>
+
+  <!-- EN: A chipset for remote machine controllers and the core of industrial machines. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ComponentControlChip.description>Un chipset pour contrôleurs de machines à distance et cœur des machines industrielles.</ComponentControlChip.description>
+
+  <!-- EN: Fire control system studied: {RESEARCH} unlocked -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {RESEARCH} -->
+  <ComponentFireControl.comps.CompAnalyzableUnlockResearch.completedLetterLabel>Système de conduite de tir étudié : {RESEARCH} débloqué</ComponentFireControl.comps.CompAnalyzableUnlockResearch.completedLetterLabel>
+
+  <!-- EN: By studying the {PARENT_label}, {STUDIER_labelShort} has acquired the insight needed for the research project(s) {RESEARCH}.\n\nYour researchers can now use research benches to begin researching how to actually use the technology. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {PARENT_label} {STUDIER_labelShort} {RESEARCH} -->
+  <ComponentFireControl.comps.CompAnalyzableUnlockResearch.completedLetter>En étudiant {PARENT_label}, {STUDIER_labelShort} a acquis les connaissances nécessaires pour le ou les projets de recherche {RESEARCH}.\n\nVos chercheurs peuvent maintenant utiliser des établis de recherche pour commencer à rechercher comment utiliser réellement la technologie.</ComponentFireControl.comps.CompAnalyzableUnlockResearch.completedLetter>
+
+  <!-- EN: Analyze... -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <ComponentFireControl.comps.CompAnalyzableUnlockResearch.activateLabelString>Analyser...</ComponentFireControl.comps.CompAnalyzableUnlockResearch.activateLabelString>
+
+  <!-- EN: Analyze the Fire Control System -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <ComponentFireControl.comps.CompAnalyzableUnlockResearch.activateDescString>Analyser le système de conduite de tir</ComponentFireControl.comps.CompAnalyzableUnlockResearch.activateDescString>
+
+  <!-- EN: Analyze the Fire Control System -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <ComponentFireControl.comps.CompAnalyzableUnlockResearch.jobString>Analyser le système de conduite de tir</ComponentFireControl.comps.CompAnalyzableUnlockResearch.jobString>
+
+  <!-- EN: Choose who should analyze this. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <ComponentFireControl.comps.CompAnalyzableUnlockResearch.guiLabelString>Choisir qui doit analyser ceci.</ComponentFireControl.comps.CompAnalyzableUnlockResearch.guiLabelString>
+
+  <!-- EN: Can be analyzed by a colonist. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <ComponentFireControl.comps.CompAnalyzableUnlockResearch.inspectString>Peut être analysé par un colon.</ComponentFireControl.comps.CompAnalyzableUnlockResearch.inspectString>
+
+  <!-- EN: Fire Control System -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <ComponentFireControl.label>système de conduite de tir</ComponentFireControl.label>
+
+  <!-- EN: A chipsets designed for weapon control assistance and trajectory tracking. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ComponentFireControl.description>Un chipset conçu pour l'assistance au contrôle des armes et le suivi de trajectoire.</ComponentFireControl.description>
+
+  <!-- EN: Attract legion threat -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <DMS_EncryptedTransmitter.comps.CompUsable.useLabel>Attirer la menace de la légion</DMS_EncryptedTransmitter.comps.CompUsable.useLabel>
+
+  <!-- EN: Encrypted Transmitter -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <DMS_EncryptedTransmitter.label>émetteur chiffré</DMS_EncryptedTransmitter.label>
+
+  <!-- EN: A high-power communication relay to be used in the colony for emergency reinforcements. The identification code of this rescue protocol has long been abandoned, so only those mechanized units that are feral will take the bait. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMS_EncryptedTransmitter.description>Un relais de communication de forte puissance à utiliser dans la colonie pour des renforts d'urgence. Le code d'identification de ce protocole de secours est abandonné depuis longtemps ; seules les unités mécanisées sauvages mordront donc à l'appât.</DMS_EncryptedTransmitter.description>
+
+  <!-- EN: Analyze the cluster control chipsets -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
+  <ComponentControlChip.comps.CompAnalyzableUnlockResearch.activateDescString>Analyser les puces de contrôle de grappe</ComponentControlChip.comps.CompAnalyzableUnlockResearch.activateDescString>
+
+  <!-- EN: Analyze... -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
+  <ComponentControlChip.comps.CompAnalyzableUnlockResearch.activateLabelString>Analyser...</ComponentControlChip.comps.CompAnalyzableUnlockResearch.activateLabelString>
+
+  <!-- EN: By studying the {PARENT_label}, {STUDIER_labelShort} has acquired the insight needed for the research project(s) {RESEARCH}.\n\nYour researchers can now use research benches to begin researching how to actually use the technology. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
+  <!-- Conserver tels quels : {PARENT_label} {STUDIER_labelShort} {RESEARCH} -->
+  <ComponentControlChip.comps.CompAnalyzableUnlockResearch.completedLetter>En étudiant {PARENT_label}, {STUDIER_labelShort} a acquis les connaissances nécessaires pour le ou les projets de recherche {RESEARCH}.\n\nVos chercheurs peuvent maintenant utiliser des établis de recherche pour commencer à rechercher comment utiliser réellement la technologie.</ComponentControlChip.comps.CompAnalyzableUnlockResearch.completedLetter>
+
+  <!-- EN: Cluster control chipsets studied: {RESEARCH} unlocked -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
+  <!-- Conserver tels quels : {RESEARCH} -->
+  <ComponentControlChip.comps.CompAnalyzableUnlockResearch.completedLetterLabel>Puces de contrôle de grappe étudiées : {RESEARCH} débloqué</ComponentControlChip.comps.CompAnalyzableUnlockResearch.completedLetterLabel>
+
+  <!-- EN: Choose who should analyze this -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
+  <ComponentControlChip.comps.CompAnalyzableUnlockResearch.guiLabelString>Choisir qui doit analyser ceci</ComponentControlChip.comps.CompAnalyzableUnlockResearch.guiLabelString>
+
+  <!-- EN: Can be analyzed by a colonist. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
+  <ComponentControlChip.comps.CompAnalyzableUnlockResearch.inspectString>Peut être analysé par un colon.</ComponentControlChip.comps.CompAnalyzableUnlockResearch.inspectString>
+
+  <!-- EN: Analyze the cluster control chipsets -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
+  <ComponentControlChip.comps.CompAnalyzableUnlockResearch.jobString>Analyser les puces de contrôle de grappe</ComponentControlChip.comps.CompAnalyzableUnlockResearch.jobString>
+
+</LanguageData>

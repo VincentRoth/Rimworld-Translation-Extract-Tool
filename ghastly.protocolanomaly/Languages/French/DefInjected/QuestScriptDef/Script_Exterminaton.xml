@@ -1,0 +1,87 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>questName->The [anomaly] [gathering]</li>
+    <li>questName->[anomaly] [gathering]</li>
+    <li>questName->[asker_nameDef] and the [gathering]</li>
+    <li>gathering->Gathering</li>
+    <li>gathering->Infestation</li>
+    <li>gathering->Convergence</li>
+    <li>gathering->Horde</li>
+    <li>gathering->Swarm</li>
+    <li>anomaly->Dark Entity</li>
+    <li>anomaly->Voidborn</li>
+    <li>anomaly->Aberration</li>
+    <li>anomaly->Disturbance</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [anomaly] [gathering] [asker_nameDef] -->
+  <Gha_ExterminateAnomalies.questNameRules.rulesStrings>
+    <li>questName-&gt;[gathering] [anomaly]</li>
+    <li>questName-&gt;[asker_nameDef] face à [gathering_the]</li>
+    <li>gathering-&gt;Rassemblement</li>
+    <li>gathering-&gt;Infestation</li>
+    <li>gathering-&gt;Convergence</li>
+    <li>gathering-&gt;Horde</li>
+    <li>gathering-&gt;Nuée</li>
+    <li>gathering_the-&gt;l'infestation</li>
+    <li>gathering_the-&gt;la horde</li>
+    <li>gathering_the-&gt;la nuée</li>
+    <li>anomaly-&gt;d'entités occultes</li>
+    <li>anomaly-&gt;d'engeances du néant</li>
+    <li>anomaly-&gt;d'aberrations</li>
+    <li>anomaly-&gt;de perturbations</li>
+  </Gha_ExterminateAnomalies.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription->[asker_nameFull], [asker_faction_leaderTitle] of [asker_faction_name], has sent us a message. A gathering of entities has been detected in a nearby location, posing a significant threat to stability in the area. \n\n[asker_label] is requesting that we exterminate the threat by eliminating all the Dark Entities inside the site. [asker_label] advises that specialized equipment may be necessary to survive the encounter.</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [asker_nameFull] [asker_faction_leaderTitle] [asker_faction_name] [asker_label] -->
+  <Gha_ExterminateAnomalies.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;[asker_nameFull], [asker_faction_leaderTitle] de [asker_faction_name], nous a envoyé un message. Un rassemblement d'entités a été repéré non loin et menace sérieusement la stabilité de la région.\n\n[asker_label] nous demande d'éradiquer la menace en éliminant toutes les entités occultes du site. [asker_label] précise qu'un équipement spécialisé pourrait être nécessaire pour survivre à l'affrontement.</li>
+  </Gha_ExterminateAnomalies.questDescriptionRules.rulesStrings>
+
+  <!-- EN: Quest expired: [resolvedQuestName] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <Gha_ExterminateAnomalies.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>Quête expirée : [resolvedQuestName]</Gha_ExterminateAnomalies.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: The gathering of entities has dissapeared. The quest [resolvedQuestName] has expired. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <Gha_ExterminateAnomalies.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>Le rassemblement d'entités a disparu. La quête [resolvedQuestName] a expiré.</Gha_ExterminateAnomalies.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
+
+  <!-- EN: Quest failed: [resolvedQuestName] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancienthydroponicfarmfacilities.mo) : à relire -->
+  <Gha_ExterminateAnomalies.root.nodes.siteDestroyed.node.nodes.Letter.label.slateRef>Quête échouée : [resolvedQuestName]</Gha_ExterminateAnomalies.root.nodes.siteDestroyed.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: After being discovered, the gathering of entities has dissapeared. The quest [resolvedQuestName] has ended. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <Gha_ExterminateAnomalies.root.nodes.siteDestroyed.node.nodes.Letter.text.slateRef>Une fois découvert, le rassemblement d'entités a disparu. La quête [resolvedQuestName] est terminée.</Gha_ExterminateAnomalies.root.nodes.siteDestroyed.node.nodes.Letter.text.slateRef>
+
+  <!-- EN: Payment arrived -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancienthydroponicfarmfacilities.mo) : à relire -->
+  <Gha_ExterminateAnomalies.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.customLetterLabel.slateRef>Paiement arrivé</Gha_ExterminateAnomalies.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.customLetterLabel.slateRef>
+
+  <!-- EN: You have defeated the entities!\n\nThe payment from [asker_faction_name] has arrived. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [asker_faction_name] -->
+  <Gha_ExterminateAnomalies.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.customLetterText.slateRef>Vous avez vaincu les entités !\n\nLe paiement de [asker_faction_name] est arrivé.</Gha_ExterminateAnomalies.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.customLetterText.slateRef>
+
+  <!-- EN: [asker_faction_royalFavorLabel] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [asker_faction_royalFavorLabel] -->
+  <Gha_ExterminateAnomalies.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.nodeIfChosenPawnSignalUsed.label.slateRef>[asker_faction_royalFavorLabel]</Gha_ExterminateAnomalies.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.nodeIfChosenPawnSignalUsed.label.slateRef>
+
+  <!-- EN: These colonists participated in the victory for the quest [resolvedQuestName]. [asker_definite] wants to know who should receive the [royalFavorReward_amount] [asker_faction_royalFavorLabel] for this service. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] [asker_definite] [royalFavorReward_amount] [asker_faction_royalFavorLabel] -->
+  <Gha_ExterminateAnomalies.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.nodeIfChosenPawnSignalUsed.text.slateRef>Ces colons ont participé à la victoire de la quête [resolvedQuestName]. [asker_definite] veut savoir qui doit recevoir les [royalFavorReward_amount] de [asker_faction_royalFavorLabel] pour ce service.</Gha_ExterminateAnomalies.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.nodeIfChosenPawnSignalUsed.text.slateRef>
+
+</LanguageData>

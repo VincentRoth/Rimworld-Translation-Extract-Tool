@@ -1,0 +1,17 @@
+﻿Mod : ProgressionLESS: Waste [cruesoe.progressionlesswaste]  — version jeu 1.6
+Entrées defs : 0, Keyed : 10
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Vehicles Expanded, Reel's Expanded Storage, Vanilla Furniture Expanded, Adaptive Storage Framework, ProgressionLESS: Storage
+Note : Defs du mod : 0 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Vehicle Framework/Paratroopers.xml: Vehicles.PatchOperationFeature
+  Vehicle Framework/VehicleTraderStock.xml: Vehicles.PatchOperationFeature
+  Adaptive Storage Framework/AdjustStoredWeaponRotation.xml: PostInheritanceOperation.Patch
+  Adaptive Storage Framework/EnhanceFixedStorageSettings.xml: PostInheritanceOperation.Patch
+
+== Types de def introuvables (DLL absente ?) ==
+  VisualProgression.ItemLooksDef (mod cruesoe.progressionlesswaste) : type introuvable, repli sur les champs usuels

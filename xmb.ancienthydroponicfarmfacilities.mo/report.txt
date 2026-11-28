@@ -1,0 +1,35 @@
+﻿Mod : Ancient hydroponic farm facilities [xmb.ancienthydroponicfarmfacilities.mo]  — version jeu 1.6
+Entrées defs : 162, Keyed : 3
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Nutrient Paste Expanded, Dubs Bad Hygiene
+Note : Defs du mod : 162 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+    64  QuestScriptDef
+    56  ThingDef
+    24  SitePartDef
+     6  RecipeDef
+     5  ScenarioDef
+     3  WorkGiverDef
+     2  ResearchProjectDef
+     1  DesignationCategoryDef
+     1  PipeSystem.PipeNetDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Dubs Bad Hygiene/HygienePatches.xml: DubsBadHygiene.PatchOperationAddDesignator  xpath=*/DesignationCategoryDef[defName = "Temperature"]/specialDesignatorClasses
+
+== Champs texte non marqués ignorés (top 40) ==
+      78  SymbolDef.thing
+      22  StructureLayoutDef.terrainGrid
+      22  StructureLayoutDef.modRequirements
+      20  StructureLayoutDef.roofGrid
+      14  SymbolDef.stuff
+      14  StructureLayoutDef.terrainColorGrid
+      10  SymbolDef.color
+       4  ScenPart_PlanetLayer.tag
+       4  SymbolDef.styleCategory
+       2  Resource.unit
+       2  Resource.offTexPath
+       2  DeconstructOption.deconstructIconPath
+       2  CompProperties_RandomBuildingGraphic.randomGraphics

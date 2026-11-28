@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: duplicate romance comment -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <GCO_DuplicateLoverComment.label>remarque sur une romance entre clones</GCO_DuplicateLoverComment.label>
+
+  <!-- EN: 
+    <li>r_logentry->[INITIATOR_nameDef] asked [RECIPIENT_nameDef] what it's like to date yourself.</li>
+    <li>r_logentry->[INITIATOR_nameDef] teased [RECIPIENT_nameDef] about being [RECIPIENT_possessive] own soulmate.</li>
+    <li>r_logentry->[INITIATOR_nameDef] admitted to [RECIPIENT_nameDef] that [RECIPIENT_possessive] relationship still confuses [INITIATOR_objective].</li>
+    <li>r_logentry->[INITIATOR_nameDef] remarked that [RECIPIENT_nameDef]'s partner can never claim they don't understand each other.</li>
+    <li>r_logentry->[INITIATOR_nameDef] wondered aloud how [RECIPIENT_nameDef] ever wins an argument with [RECIPIENT_possessive] partner.</li>
+   -->
+  <!-- Conserver tels quels : [INITIATOR_nameDef] [RECIPIENT_nameDef] [RECIPIENT_possessive] [INITIATOR_objective] -->
+  <GCO_DuplicateLoverComment.logRulesInitiator.rulesStrings>
+    <li>r_logentry->[INITIATOR_nameDef] a demandé à [RECIPIENT_nameDef] ce que ça fait de sortir avec soi-même.</li>
+    <li>r_logentry->[INITIATOR_nameDef] a taquiné [RECIPIENT_nameDef] sur le fait d'être sa propre âme sœur.</li>
+    <li>r_logentry->[INITIATOR_nameDef] a avoué à [RECIPIENT_nameDef] que sa relation [INITIATOR_objective] laisse encore perplexe.</li>
+    <li>r_logentry->[INITIATOR_nameDef] a fait remarquer que [RECIPIENT_nameDef] et son partenaire ne pourront jamais prétendre ne pas se comprendre.</li>
+    <li>r_logentry->[INITIATOR_nameDef] s'est demandé{INITIATOR_gender ? : e} à voix haute comment [RECIPIENT_nameDef] arrive à gagner une dispute contre son partenaire.</li>
+  </GCO_DuplicateLoverComment.logRulesInitiator.rulesStrings>
+
+</LanguageData>

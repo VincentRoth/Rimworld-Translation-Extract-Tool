@@ -1,0 +1,50 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Wall Charge Turret -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <WallChargeTurret.label>tourelle murale à impulsion</WallChargeTurret.label>
+
+  <!-- EN: A glitterworld enhanced turret built onto the side of a wall. Primarily used in glitterworld buildings for security against armed rebels and insurgents in high security buildings. Its barrel needs replacing after extended use. The gun itself is reinforced so it will not explode. It is best suited for short range engagements. Its dumb AI brain can't be directly controlled, so beware of friendly fire. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <WallChargeTurret.description>Une tourelle améliorée par la technologie des mondes avancés, fixée au flanc d'un mur. Surtout utilisée dans les bâtiments des mondes avancés pour se protéger des rebelles armés et des insurgés dans les bâtiments de haute sécurité. Son canon doit être remplacé après un usage prolongé. L'arme est renforcée et n'explose pas. Elle convient surtout aux combats à courte portée. Son IA rudimentaire ne peut pas être contrôlée directement : attention aux tirs amis.</WallChargeTurret.description>
+
+  <!-- EN: Shots until barrel change -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <WallChargeTurret.comps.CompRefuelable.fuelLabel>Tirs avant changement de canon</WallChargeTurret.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Barrel durability -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <WallChargeTurret.comps.CompRefuelable.fuelGizmoLabel>Durabilité du canon</WallChargeTurret.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Needs new barrel -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <WallChargeTurret.comps.CompRefuelable.outOfFuelMessage>Nécessite un nouveau canon</WallChargeTurret.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: Wall Charge Turret Bullet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <Bullet_WallChargeTurret.label>balle de tourelle murale à impulsion</Bullet_WallChargeTurret.label>
+
+  <!-- EN: Wall Charge Turret Gun -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <Wall_Charge_Turret_Gun.label>arme de tourelle murale à impulsion</Wall_Charge_Turret_Gun.label>
+
+  <!-- EN: A simple automatic gun made to be mounted on a turret. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <Wall_Charge_Turret_Gun.description>Une arme automatique simple conçue pour être montée sur une tourelle.</Wall_Charge_Turret_Gun.description>
+
+  <!-- EN: Wall Charge Turret Gun -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <Wall_Charge_Turret_Gun.verbs.Verb_Shoot.label>arme de tourelle murale à impulsion</Wall_Charge_Turret_Gun.verbs.Verb_Shoot.label>
+
+</LanguageData>

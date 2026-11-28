@@ -1,0 +1,24 @@
+﻿Mod : Amorphous style pack [xmb.amorphousstylepack.mo]  — version jeu 1.6
+Entrées defs : 18, Keyed : 0
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Ancient amorphous threat
+Note : Defs du mod : 18 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
+Note : Aucun dossier Languages/English/Keyed dans le mod.
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+    16  ThingDef
+     1  DesignatorDropdownGroupDef
+     1  StyleCategoryDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Ancient amorphous threat/Guns.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Ancient amorphous threat/Turrets.xml: CombatExtended.PatchOperationMakeGunCECompatible
+
+== Avertissements ==
+  ParentName introuvable : BaseTurretGun (def ThingDef/AT_ErodedAutocannon_B)
+  ParentName introuvable : BaseTurretGun (def ThingDef/AT_ErodedSniper_B)
+  ParentName introuvable : BaseTurretGun (def ThingDef/AT_ErodedRapidcannon_B)
+  ParentName introuvable : BaseAutoTurretGun (def ThingDef/AT_TacticalTurretGun_B)
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_Intro_Wimp.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_PawnLend.xml

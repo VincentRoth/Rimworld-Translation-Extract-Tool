@@ -1,0 +1,480 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Arrange departure: {0} -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <MRK_DD_Title>Organiser le départ : {0}</MRK_DD_Title>
+
+  <!-- EN: Choose how this colonist will leave the colony. -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~64 car. (EN: 47) max=64 -->
+  <MRK_DD_Subtitle>Choisissez comment ce colon quittera la colonie.</MRK_DD_Subtitle>
+
+  <!-- EN: Traditional banishment -->
+  <MRK_DD_ModeTraditional>Bannissement traditionnel</MRK_DD_ModeTraditional>
+
+  <!-- EN: Use the vanilla banishment process. The colonist will leave the player faction, and mood and item handling will follow the vanilla rules. -->
+  <!-- Contexte: Description / infobulle -->
+  <MRK_DD_DescTraditional>Utiliser le bannissement du jeu de base. Le colon quitte la faction du joueur ; l'humeur et le sort des objets suivent les règles du jeu de base.</MRK_DD_DescTraditional>
+
+  <!-- EN: Continue to open the vanilla confirmation window, which shows equipment, inventory, and mood effects. -->
+  <MRK_DD_TraditionalWarning>Continuer vers la fenêtre de confirmation du jeu de base, qui affiche l'équipement, l'inventaire et les effets sur l'humeur.</MRK_DD_TraditionalWarning>
+
+  <!-- EN: Continue to vanilla banishment -->
+  <MRK_DD_OpenVanilla>Continuer vers le bannissement du jeu de base</MRK_DD_OpenVanilla>
+
+  <!-- EN: Letter of introduction -->
+  <MRK_DD_ModeIntroduction>Lettre de recommandation</MRK_DD_ModeIntroduction>
+
+  <!-- EN: Introduce the colonist to an allied or neutral faction. Acceptance depends on the colonist's age, health, capacities, and traits, as well as the target faction's technology, current relations, and the property they carry. -->
+  <!-- Contexte: Description / infobulle -->
+  <MRK_DD_DescIntroduction>Présenter le colon à une faction alliée ou neutre. L'acceptation dépend de l'âge, de la santé, des capacités et des traits du colon, ainsi que de la technologie de la faction visée, des relations actuelles et des biens qu'il emporte.</MRK_DD_DescIntroduction>
+
+  <!-- EN: Dignified departure -->
+  <MRK_DD_ModeDignified>Départ dans la dignité</MRK_DD_ModeDignified>
+
+  <!-- EN: Let the colonist leave with a share of the colony's property. The required value increases with the time they have lived in the colony and the number of friends they have; more property makes the other colonists more accepting of the departure. -->
+  <!-- Contexte: Description / infobulle -->
+  <MRK_DD_DescDignified>Laisser le colon partir avec une part des biens de la colonie. La valeur requise augmente avec le temps passé dans la colonie et le nombre d'amis ; plus il emporte de biens, mieux les autres colons acceptent son départ.</MRK_DD_DescDignified>
+
+  <!-- EN: Colonist score: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MRK_DD_PawnQuality>Score du colon : {0}</MRK_DD_PawnQuality>
+
+  <!-- EN: Colonist score {0} · {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MRK_DD_PawnQualityCompact>Score du colon {0} · {1}</MRK_DD_PawnQualityCompact>
+
+  <!-- EN: Poor -->
+  <!-- Auto (mémoire de traduction, autre mod : joseasoler.tradingoptions) : à relire -->
+  <MRK_DD_QualityTierPoor>Pauvre</MRK_DD_QualityTierPoor>
+
+  <!-- EN: Modest -->
+  <MRK_DD_QualityTierModest>Modeste</MRK_DD_QualityTierModest>
+
+  <!-- EN: Good -->
+  <MRK_DD_QualityTierGood>Bon</MRK_DD_QualityTierGood>
+
+  <!-- EN: Excellent -->
+  <MRK_DD_QualityTierExcellent>Excellent</MRK_DD_QualityTierExcellent>
+
+  <!-- EN: This score affects introduction acceptance. Overall assessment: {0}. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <MRK_DD_QualitySummaryTip>Ce score influe sur l'acceptation de la recommandation. Évaluation globale : {0}.</MRK_DD_QualitySummaryTip>
+
+  <!-- EN: Colonist score: {0} ({1})\n\nCurrent condition\nAge: {2} (human equivalent {3}) · health: {4}%\nMoving/manipulation/consciousness: {5}% / {6}% / {7}% · missing parts: {8}\nSkills: average {9} · highest {10} · top-three average {11}\nBeauty: {12} · active traits: {13} · trait modifier: {14}\n\nScore breakdown\nAge and productivity {15} · health {16} · capacities {17}\nMissing parts {18} · skills {19} · beauty {20}\nTraits {21} · age cap {22} -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} {4} {5} {6} {7} {8} {9} {10} {11} {12} {13} {14} {15} {16} {17} {18} {19} {20} {21} {22} -->
+  <MRK_DD_QualityDetailsCompact>Score du colon : {0} ({1})\n\nÉtat actuel\nÂge : {2} (équivalent humain {3}) · santé : {4} %\nMouvement/manipulation/conscience : {5} % / {6} % / {7} % · parties manquantes : {8}\nCompétences : moyenne {9} · max. {10} · moyenne des trois meilleures {11}\nBeauté : {12} · traits actifs : {13} · modificateur des traits : {14}\n\nDétail du score\nÂge et productivité {15} · santé {16} · capacités {17}\nParties manquantes {18} · compétences {19} · beauté {20}\nTraits {21} · plafond d'âge {22}</MRK_DD_QualityDetailsCompact>
+
+  <!-- EN: This score affects introduction acceptance.\nBiological age: {0}; human-equivalent age: {1}\nOverall health: {2}%; moving: {3}%; manipulation: {4}%; consciousness: {5}%\nMissing parts: {6}; average skill: {7}; highest skill: {8}; top-three average: {9}\nBeauty: {10}; active traits: {11}; trait modifier: {12} -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} {4} {5} {6} {7} {8} {9} {10} {11} {12} -->
+  <MRK_DD_QualityDetails>Ce score influe sur l'acceptation de la recommandation.\nÂge biologique : {0} ; âge équivalent humain : {1}\nSanté globale : {2} % ; mouvement : {3} % ; manipulation : {4} % ; conscience : {5} %\nParties manquantes : {6} ; compétence moyenne : {7} ; compétence max. : {8} ; moyenne des trois meilleures : {9}\nBeauté : {10} ; traits actifs : {11} ; modificateur des traits : {12}</MRK_DD_QualityDetails>
+
+  <!-- EN: Colonist base score: {0}\nAge and productivity: {1}\nOverall health: {2}\nKey capacities: {3}\nMissing parts: {4}\nSkills: {5}\nBeauty: {6}\nTraits: {7}\nAge cap adjustment: {8} -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} {4} {5} {6} {7} {8} -->
+  <MRK_DD_PawnAcceptanceBreakdown>Score de base du colon : {0}\nÂge et productivité : {1}\nSanté globale : {2}\nCapacités clés : {3}\nParties manquantes : {4}\nCompétences : {5}\nBeauté : {6}\nTraits : {7}\nAjustement du plafond d'âge : {8}</MRK_DD_PawnAcceptanceBreakdown>
+
+  <!-- EN: No faction selected -->
+  <MRK_DD_NoFactionSelected>Aucune faction choisie</MRK_DD_NoFactionSelected>
+
+  <!-- EN: ally -->
+  <MRK_DD_RelationAlly>alliée</MRK_DD_RelationAlly>
+
+  <!-- EN: neutral -->
+  <MRK_DD_RelationNeutral>neutre</MRK_DD_RelationNeutral>
+
+  <!-- EN: Current relations: {0} ({1}) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MRK_DD_Goodwill>Relations actuelles : {0} ({1})</MRK_DD_Goodwill>
+
+  <!-- EN: Acceptance chance: {0}% -->
+  <!-- Conserver tels quels : {0} -->
+  <MRK_DD_AcceptanceScore>Chance d'acceptation : {0} %</MRK_DD_AcceptanceScore>
+
+  <!-- EN: Technology level: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MRK_DD_FactionTechnology>Niveau technologique : {0}</MRK_DD_FactionTechnology>
+
+  <!-- EN: Acceptance breakdown\nColonist: {0}\nTechnology level: {1}\nCurrent relations: {2}\nFaction disposition: {3}\nOverall adjustment: {4}\nCarried property: {5} -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} {4} {5} -->
+  <MRK_DD_AcceptanceBreakdown>Détail de l'acceptation\nColon : {0}\nNiveau technologique : {1}\nRelations actuelles : {2}\nDisposition de la faction : {3}\nAjustement global : {4}\nBiens emportés : {5}</MRK_DD_AcceptanceBreakdown>
+
+  <!-- EN: Estimated relations change: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MRK_DD_EstimatedGoodwill>Évolution estimée des relations : {0}</MRK_DD_EstimatedGoodwill>
+
+  <!-- EN: Estimated one-way travel time: {0}\nDestination: {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MRK_DD_TravelSummary>Durée estimée du trajet aller : {0}\nDestination : {1}</MRK_DD_TravelSummary>
+
+  <!-- EN: This colonist cannot move independently and must be escorted by a colonist capable of moving and manipulation. -->
+  <MRK_DD_EscortRequired>Ce colon ne peut pas se déplacer seul et doit être escorté par un colon capable de se déplacer et de manipuler.</MRK_DD_EscortRequired>
+
+  <!-- EN: No escort selected -->
+  <MRK_DD_NoEscortSelected>Aucune escorte choisie</MRK_DD_NoEscortSelected>
+
+  <!-- EN: Colony -->
+  <MRK_DD_GoodsSource>Colonie</MRK_DD_GoodsSource>
+
+  <!-- EN: Additional items -->
+  <MRK_DD_GoodsDestination>Objets supplémentaires</MRK_DD_GoodsDestination>
+
+  <!-- EN: Available -->
+  <MRK_DD_GoodsAvailable>Disponibles</MRK_DD_GoodsAvailable>
+
+  <!-- EN: Total property value: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MRK_DD_SelectedValue>Valeur totale des biens : {0}</MRK_DD_SelectedValue>
+
+  <!-- EN: Existing apparel, equipment, and inventory: {0}\nAdditional selected items: {1}\n\nPersonal items stay with the departing colonist. The escort's personal property is excluded. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MRK_DD_PropertyValueBreakdown>Vêtements, équipement et inventaire actuels : {0}\nObjets supplémentaires choisis : {1}\n\nLes objets personnels restent avec le colon qui part. Les biens personnels de l'escorte ne comptent pas.</MRK_DD_PropertyValueBreakdown>
+
+  <!-- EN: Additional item mass: {0} kg -->
+  <!-- Conserver tels quels : {0} -->
+  <MRK_DD_SelectedMass>Masse des objets supplémentaires : {0} kg</MRK_DD_SelectedMass>
+
+  <!-- EN: Remaining carrying capacity: {0} kg (carrier: {1}) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MRK_DD_FreeCapacity>Capacité de transport restante : {0} kg (porteur : {1})</MRK_DD_FreeCapacity>
+
+  <!-- EN: Remaining carrying capacity: unlimited (carrier: {0}) -->
+  <!-- Conserver tels quels : {0} -->
+  <MRK_DD_FreeCapacityUnlimited>Capacité de transport restante : illimitée (porteur : {0})</MRK_DD_FreeCapacityUnlimited>
+
+  <!-- EN: Insufficient arrangement: {0} has lived in the colony for {1} and has {2} friends. The current property is insufficient, and the other colonists will be slightly unhappy. A value of {3} will avoid this penalty. -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} -->
+  <MRK_DD_FarewellMeager>Arrangement insuffisant : {0} a vécu {1} dans la colonie et a {2} amis. Les biens actuels sont insuffisants, et les autres colons seront un peu mécontents. Une valeur de {3} évitera cette pénalité.</MRK_DD_FarewellMeager>
+
+  <!-- EN: Fair arrangement: {0} has lived in the colony for {1} and has {2} friends. The current property is enough for the other colonists to accept the departure. At {4}, they will be pleased with the arrangement, and revenge will not occur. -->
+  <!-- Conserver tels quels : {0} {1} {2} {4} -->
+  <MRK_DD_FarewellFair>Arrangement équitable : {0} a vécu {1} dans la colonie et a {2} amis. Les biens actuels suffisent pour que les autres colons acceptent le départ. À {4}, ils seront satisfaits de l'arrangement, et il n'y aura pas de vengeance.</MRK_DD_FarewellFair>
+
+  <!-- EN: Generous arrangement: {0} has lived in the colony for {1} and has {2} friends. The current property is more than sufficient. The other colonists will be pleased, and revenge will not occur. -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <MRK_DD_FarewellGenerous>Arrangement généreux : {0} a vécu {1} dans la colonie et a {2} amis. Les biens actuels sont plus que suffisants. Les autres colons seront satisfaits, et il n'y aura pas de vengeance.</MRK_DD_FarewellGenerous>
+
+  <!-- EN: less than a day -->
+  <MRK_DD_LessThanOneDay>moins d'un jour</MRK_DD_LessThanOneDay>
+
+  <!-- EN: Select additional items -->
+  <MRK_DD_SelectGoods>Choisir des objets supplémentaires</MRK_DD_SelectGoods>
+
+  <!-- EN: Confirm departure -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <MRK_DD_Confirm>Confirmer le départ</MRK_DD_Confirm>
+
+  <!-- EN: Cancel -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <MRK_DD_Cancel>Annuler</MRK_DD_Cancel>
+
+  <!-- EN: No allied or neutral human faction is available, or none of their settlements can be reached. -->
+  <MRK_DD_NoEligibleFaction>Aucune faction humaine alliée ou neutre n'est disponible, ou aucune de ses colonies n'est accessible.</MRK_DD_NoEligibleFaction>
+
+  <!-- EN: Cooldown: {0} days -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <MRK_DD_CooldownLabel>Temps de recharge : {0} jours</MRK_DD_CooldownLabel>
+
+  <!-- EN: This departure cannot be arranged right now. -->
+  <MRK_DD_ErrorPawnInvalid>Ce départ ne peut pas être organisé pour le moment.</MRK_DD_ErrorPawnInvalid>
+
+  <!-- EN: Select a receiving faction first. -->
+  <MRK_DD_ErrorFactionRequired>Choisissez d'abord une faction d'accueil.</MRK_DD_ErrorFactionRequired>
+
+  <!-- EN: Select a valid escort first. -->
+  <MRK_DD_ErrorEscortRequired>Choisissez d'abord une escorte valide.</MRK_DD_ErrorEscortRequired>
+
+  <!-- EN: Dignified departure requires the colonist to be able to move independently. -->
+  <MRK_DD_ErrorCannotMove>Le départ dans la dignité nécessite que le colon puisse se déplacer seul.</MRK_DD_ErrorCannotMove>
+
+  <!-- EN: Dignified departure requires property with a total value greater than zero. Existing apparel, equipment, and inventory count, so selecting additional items is optional. -->
+  <MRK_DD_ErrorNoGoods>Le départ dans la dignité nécessite des biens d'une valeur totale supérieure à zéro. Les vêtements, l'équipement et l'inventaire actuels comptent : choisir des objets supplémentaires est donc facultatif.</MRK_DD_ErrorNoGoods>
+
+  <!-- EN: The additional selected items weigh {0} kg, exceeding the carrier's remaining capacity of {1} kg. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MRK_DD_ErrorOverMass>Les objets supplémentaires choisis pèsent {0} kg, au-delà de la capacité restante du porteur ({1} kg).</MRK_DD_ErrorOverMass>
+
+  <!-- EN: This faction will not reconsider this colonist for another {0} days. -->
+  <!-- Conserver tels quels : {0} -->
+  <MRK_DD_ErrorCooldown>Cette faction ne reconsidérera pas ce colon avant {0} jours.</MRK_DD_ErrorCooldown>
+
+  <!-- EN: No settlement belonging to this faction can be reached from the current colony. -->
+  <MRK_DD_ErrorUnreachable>Aucune colonie de cette faction n'est accessible depuis la colonie actuelle.</MRK_DD_ErrorUnreachable>
+
+  <!-- EN: This colonist or escort is already involved in another departure. -->
+  <MRK_DD_ErrorAlreadyDeparting>Ce colon ou cette escorte participe déjà à un autre départ.</MRK_DD_ErrorAlreadyDeparting>
+
+  <!-- EN: No reachable path to the map edge could be found. -->
+  <MRK_DD_ErrorNoExitPath>Aucun chemin accessible jusqu'au bord de la carte.</MRK_DD_ErrorNoExitPath>
+
+  <!-- EN: The departure cannot begin right now. Make sure everyone involved is conscious and able to move. -->
+  <MRK_DD_ErrorDepartureJob>Le départ ne peut pas commencer pour le moment. Vérifiez que tous les participants sont conscients et capables de se déplacer.</MRK_DD_ErrorDepartureJob>
+
+  <!-- EN: An error occurred during the departure. Everyone involved will be recovered safely. Close the window and try again. -->
+  <MRK_DD_ErrorDepartureFailed>Une erreur est survenue pendant le départ. Tous les participants seront récupérés sains et saufs. Fermez la fenêtre et réessayez.</MRK_DD_ErrorDepartureFailed>
+
+  <!-- EN: The departure has ended. This pawn remains banished, and no further journey events will occur. -->
+  <MRK_DD_DepartureStopped>Le départ est terminé. Ce personnage reste banni, et il n'y aura plus d'événement de voyage.</MRK_DD_DepartureStopped>
+
+  <!-- EN: Departed with a letter of introduction -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~52 car. (EN: 38) max=52 -->
+  <MRK_DD_IntroDepartedLabel>Départ avec une lettre de recommandation</MRK_DD_IntroDepartedLabel>
+
+  <!-- EN: {0} has departed for a settlement belonging to {1}. Estimated one-way travel time: {2}. -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <MRK_DD_IntroDepartedText>{0} a pris la route d'une colonie de {1}. Durée estimée du trajet aller : {2}.</MRK_DD_IntroDepartedText>
+
+  <!-- EN: Introduction accepted -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <MRK_DD_IntroAcceptedLabel>Recommandation acceptée</MRK_DD_IntroAcceptedLabel>
+
+  <!-- EN: {0} has been accepted by {1} and is now a member of that faction. Relations changed by {2}. -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <MRK_DD_IntroAcceptedText>{1} a accueilli {0}, qui fait désormais partie de cette faction. Relations modifiées de {2}.</MRK_DD_IntroAcceptedText>
+
+  <!-- EN: Introduction rejected -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <MRK_DD_IntroRejectedLabel>Recommandation refusée</MRK_DD_IntroRejectedLabel>
+
+  <!-- EN: {0} was rejected by {1} and is returning. Estimated return travel time: {2}. -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <MRK_DD_IntroRejectedText>{1} a refusé {0}, qui rentre. Durée estimée du retour : {2}.</MRK_DD_IntroRejectedText>
+
+  <!-- EN: Rejected colonist returns -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <MRK_DD_IntroReturnedLabel>Retour du colon refusé</MRK_DD_IntroReturnedLabel>
+
+  <!-- EN: {0} has returned to the colony with the original property. They cannot be introduced to {1} again for some time. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MRK_DD_IntroReturnedText>{0} a regagné la colonie avec ses biens d'origine. Impossible de présenter de nouveau ce colon à {1} avant un certain temps.</MRK_DD_IntroReturnedText>
+
+  <!-- EN: Escort returned -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <MRK_DD_EscortReturnedLabel>Retour de l'escorte</MRK_DD_EscortReturnedLabel>
+
+  <!-- EN: {0} has completed the escort and returned to the colony. -->
+  <!-- Conserver tels quels : {0} -->
+  <MRK_DD_EscortReturnedText>{0} a terminé l'escorte et regagné la colonie.</MRK_DD_EscortReturnedText>
+
+  <!-- EN: Journey accident -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <MRK_DD_TravelInjuryLabel>Accident de voyage</MRK_DD_TravelInjuryLabel>
+
+  <!-- EN: {0} was injured in an accident while traveling to or from {1}. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MRK_DD_TravelInjuryText>Un accident a blessé {0} pendant le trajet vers {1} ou depuis.</MRK_DD_TravelInjuryText>
+
+  <!-- EN: A find on the road -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <MRK_DD_TravelFoundLabel>Une trouvaille en chemin</MRK_DD_TravelFoundLabel>
+
+  <!-- EN: {0} found {1} during the journey and added it to their inventory. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MRK_DD_TravelFoundText>{0} a trouvé {1} pendant le voyage et l'a ajouté à son inventaire.</MRK_DD_TravelFoundText>
+
+  <!-- EN: Death during journey -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <MRK_DD_TravelFatalLabel>Mort en voyage</MRK_DD_TravelFatalLabel>
+
+  <!-- EN: {0} died while traveling to or from {1}. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MRK_DD_TravelFatalText>{0} a trouvé la mort pendant le trajet vers {1} ou depuis.</MRK_DD_TravelFatalText>
+
+  <!-- EN: Missing -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <MRK_DD_TravelMissingLabel>Disparu</MRK_DD_TravelMissingLabel>
+
+  <!-- EN: {0} disappeared for unknown reasons. -->
+  <!-- Conserver tels quels : {0} -->
+  <MRK_DD_TravelMissingText>{0} a disparu pour des raisons inconnues.</MRK_DD_TravelMissingText>
+
+  <!-- EN: The traveler -->
+  <MRK_DD_UnknownTraveler>Le voyageur</MRK_DD_UnknownTraveler>
+
+  <!-- EN: Escort lost -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <MRK_DD_TravelStrandedLabel>Escorte perdue</MRK_DD_TravelStrandedLabel>
+
+  <!-- EN: After escort {0} died, {1}, who could not move independently, was stranded in the wilderness and did not survive. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MRK_DD_TravelStrandedText>Après la mort de l'escorte {0}, {1} n'a pas pu se déplacer sans aide en pleine nature et n'a pas survécu.</MRK_DD_TravelStrandedText>
+
+  <!-- EN: Dignified departure -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <MRK_DD_DignifiedDepartedLabel>Départ dans la dignité</MRK_DD_DignifiedDepartedLabel>
+
+  <!-- EN: {0} left the colony carrying property worth {1}. News may still arrive within the next year. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MRK_DD_DignifiedDepartedText>{0} a quitté la colonie avec des biens d'une valeur de {1}. Des nouvelles peuvent encore arriver au cours de l'année.</MRK_DD_DignifiedDepartedText>
+
+  <!-- EN: Letter from the departed -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <MRK_DD_DignifiedGoodLabel>Lettre de l'exilé</MRK_DD_DignifiedGoodLabel>
+
+  <!-- EN: {0} writes that they have settled down and sends a gift in thanks for the colony's arrangements. -->
+  <!-- Conserver tels quels : {0} -->
+  <MRK_DD_DignifiedGoodText>{0} écrit avoir trouvé un nouveau foyer et envoie un cadeau pour remercier la colonie de ses arrangements.</MRK_DD_DignifiedGoodText>
+
+  <!-- EN: Revenge of the departed -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <MRK_DD_DignifiedRevengeLabel>Vengeance de l'exilé</MRK_DD_DignifiedRevengeLabel>
+
+  <!-- EN: {0} has not forgiven the colony and has gathered a group of enemies to launch a revenge attack. -->
+  <!-- Conserver tels quels : {0} -->
+  <MRK_DD_DignifiedRevengeText>{0} n'a pas pardonné à la colonie et a réuni un groupe d'ennemis pour se venger.</MRK_DD_DignifiedRevengeText>
+
+  <!-- EN: Death of the departed -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <MRK_DD_DignifiedDeathLabel>Mort de l'exilé</MRK_DD_DignifiedDeathLabel>
+
+  <!-- EN: News confirms that {0} died after leaving the colony. -->
+  <!-- Conserver tels quels : {0} -->
+  <MRK_DD_DignifiedDeathText>Des nouvelles confirment que {0} a trouvé la mort après avoir quitté la colonie.</MRK_DD_DignifiedDeathText>
+
+  <!-- EN: Dignified Departure -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MRK_DD_SettingsCategory>Dignified Departure</MRK_DD_SettingsCategory>
+
+  <!-- EN: Introduction acceptance -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <MRK_DD_SettingsAcceptanceHeader>Acceptation des recommandations</MRK_DD_SettingsAcceptanceHeader>
+
+  <!-- EN: Overall acceptance adjustment: {0} points -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <MRK_DD_SettingsAcceptanceOffset>Ajustement global de l'acceptation : {0} points</MRK_DD_SettingsAcceptanceOffset>
+
+  <!-- EN: The overall adjustment in the acceptance breakdown. The default is +10 points. Final acceptance is limited to 0–100%. -->
+  <!-- Contexte: Infobulle -->
+  <MRK_DD_SettingsAcceptanceOffsetTip>L'ajustement global du détail de l'acceptation. Par défaut : +10 points. L'acceptation finale est limitée à 0–100 %.</MRK_DD_SettingsAcceptanceOffsetTip>
+
+  <!-- EN: Dignified departure property curve -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Limite: ~47 car. (EN: 34) max=47 -->
+  <MRK_DD_SettingsFarewellCurveHeader>Courbe des biens du départ dans la dignité</MRK_DD_SettingsFarewellCurveHeader>
+
+  <!-- EN: Easy -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MRK_DD_SettingsFarewellEasy>Facile</MRK_DD_SettingsFarewellEasy>
+
+  <!-- EN: Base 150; per year 600; per friend 60; synergy 150; generous multiplier 1.25; flat addition 150. -->
+  <!-- Contexte: Infobulle -->
+  <MRK_DD_SettingsFarewellEasyTip>Base 150 ; par an 600 ; par ami 60 ; synergie 150 ; multiplicateur généreux 1,25 ; ajout fixe 150.</MRK_DD_SettingsFarewellEasyTip>
+
+  <!-- EN: Default -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <MRK_DD_SettingsFarewellDefault>Par défaut</MRK_DD_SettingsFarewellDefault>
+
+  <!-- EN: Base 200; per year 800; per friend 80; synergy 200; generous multiplier 1.25; flat addition 200. -->
+  <!-- Contexte: Infobulle -->
+  <MRK_DD_SettingsFarewellDefaultTip>Base 200 ; par an 800 ; par ami 80 ; synergie 200 ; multiplicateur généreux 1,25 ; ajout fixe 200.</MRK_DD_SettingsFarewellDefaultTip>
+
+  <!-- EN: Hard -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MRK_DD_SettingsFarewellHard>Difficile</MRK_DD_SettingsFarewellHard>
+
+  <!-- EN: Base 250; per year 1000; per friend 100; synergy 250; generous multiplier 1.25; flat addition 250. -->
+  <!-- Contexte: Infobulle -->
+  <MRK_DD_SettingsFarewellHardTip>Base 250 ; par an 1000 ; par ami 100 ; synergie 250 ; multiplicateur généreux 1,25 ; ajout fixe 250.</MRK_DD_SettingsFarewellHardTip>
+
+  <!-- EN: Custom -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Auto (mémoire de traduction, autre mod : koth.inclusiveskintones) : à relire -->
+  <MRK_DD_SettingsFarewellCustom>Personnalisée</MRK_DD_SettingsFarewellCustom>
+
+  <!-- EN: Property curve values -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <MRK_DD_SettingsFarewellCustomHeader>Valeurs de la courbe des biens</MRK_DD_SettingsFarewellCustomHeader>
+
+  <!-- EN: Base property: {0} -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <MRK_DD_SettingsFarewellBase>Biens de base : {0}</MRK_DD_SettingsFarewellBase>
+
+  <!-- EN: Per colony year: {0} -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <MRK_DD_SettingsFarewellYear>Par année dans la colonie : {0}</MRK_DD_SettingsFarewellYear>
+
+  <!-- EN: Per friend: {0} -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <MRK_DD_SettingsFarewellFriend>Par ami : {0}</MRK_DD_SettingsFarewellFriend>
+
+  <!-- EN: Per year per friend: {0} -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <MRK_DD_SettingsFarewellSynergy>Par an et par ami : {0}</MRK_DD_SettingsFarewellSynergy>
+
+  <!-- EN: Generous multiplier: ×{0} -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <MRK_DD_SettingsFarewellGenerousMultiplier>Multiplicateur généreux : ×{0}</MRK_DD_SettingsFarewellGenerousMultiplier>
+
+  <!-- EN: Generous flat addition: {0} -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <MRK_DD_SettingsFarewellGenerousFlat>Ajout fixe généreux : {0}</MRK_DD_SettingsFarewellGenerousFlat>
+
+  <!-- EN: Departure carrying capacity -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <MRK_DD_SettingsCarryCapacityHeader>Capacité de transport au départ</MRK_DD_SettingsCarryCapacityHeader>
+
+  <!-- EN: Carrying capacity multiplier: {0} -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <MRK_DD_SettingsCarryCapacityMultiplier>Multiplicateur de capacité de transport : {0}</MRK_DD_SettingsCarryCapacityMultiplier>
+
+  <!-- EN: Adjusts the carrier's total carrying capacity for introductions and dignified departures. Existing gear and inventory still use capacity. The default is ×1; the far-right slider position is unlimited. Traditional banishment is unaffected. -->
+  <!-- Contexte: Infobulle -->
+  <MRK_DD_SettingsCarryCapacityMultiplierTip>Ajuste la capacité de transport totale du porteur pour les recommandations et les départs dans la dignité. L'équipement et l'inventaire existants occupent toujours de la place. Par défaut : ×1 ; tout à droite, la capacité est illimitée. Le bannissement traditionnel n'est pas concerné.</MRK_DD_SettingsCarryCapacityMultiplierTip>
+
+  <!-- EN: Unlimited -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MRK_DD_SettingsCarryCapacityUnlimited>Illimitée</MRK_DD_SettingsCarryCapacityUnlimited>
+
+  <!-- EN: Show numeric details -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MRK_DD_SettingsShowNumericDetails>Afficher le détail chiffré</MRK_DD_SettingsShowNumericDetails>
+
+  <!-- EN: Shows numerical breakdowns in colonist score and acceptance tooltips. -->
+  <!-- Contexte: Infobulle -->
+  <MRK_DD_SettingsShowNumericDetailsTip>Affiche le détail chiffré dans les infobulles du score du colon et de l'acceptation.</MRK_DD_SettingsShowNumericDetailsTip>
+
+  <!-- EN: Safety -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <MRK_DD_SettingsSafetyHeader>Sécurité</MRK_DD_SettingsSafetyHeader>
+
+  <!-- EN: Disable death events -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MRK_DD_SettingsDisableDeathEvents>Désactiver les événements de mort</MRK_DD_SettingsDisableDeathEvents>
+
+  <!-- EN: Reduces the chance of every death event in this mod to 0.\n\nNote that colonists can still die from other causes. -->
+  <!-- Contexte: Infobulle -->
+  <MRK_DD_SettingsDisableDeathEventsTip>Ramène à 0 la probabilité de chaque événement de mort de ce mod.\n\nLes colons peuvent toujours mourir d'autres causes.</MRK_DD_SettingsDisableDeathEventsTip>
+
+</LanguageData>

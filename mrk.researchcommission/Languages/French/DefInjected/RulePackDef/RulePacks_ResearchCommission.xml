@@ -1,0 +1,378 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>r_name(p=5)->[rc_prefix] [rc_core] [rc_field]</li>
+    <li>r_name(p=4)->[rc_core] [rc_field]</li>
+    <li>r_name(p=2)->[rc_prefix] [rc_core]</li>
+    <li>r_name(p=1.5)->[rc_core]-[rc_core] [rc_field]</li>
+    <li>r_name(p=0.8)->[rc_prefix] [rc_core]-[rc_core] [rc_field]</li>
+    <li>r_name(p=0.6)->[rc_core] [rc_field] [RomanNumeral]</li>
+    <li>r_name(p=0.4)->[rc_core] [rc_field] Mk [RomanNumeral]</li>
+    <li>r_name(p=0.5)->[AnimalBadass] [rc_core] [rc_field]</li>
+    <li>r_name(p=0.4)->[Color] [rc_core] [rc_field]</li>
+    <li>r_name(p=0.3)->[TreeType] [rc_core] [rc_field]</li>
+    <li>r_name(p=0.4)->[AdjectiveLarge] [rc_core] [rc_field]</li>
+    <li>r_name(p=0.4)->Post-[rc_core] [rc_field]</li>
+    <li>r_name(p=0.3)->Unified [rc_core] [rc_field]</li>
+    <li>r_name(p=0.4)->Proto-[rc_core] [rc_field]</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [rc_prefix] [rc_core] [rc_field] [RomanNumeral] [AnimalBadass] [Color] [TreeType] [AdjectiveLarge] -->
+  <RC_ResearchNameMaker.rulePack.rulesStrings>
+    <li>r_name(p=1.75)-&gt;[rc_field_m] [rc_prefix_m] [rc_core]</li>
+    <li>r_name(p=5.25)-&gt;[rc_field_f] [rc_prefix_f] [rc_core]</li>
+    <li>r_name(p=5.6)-&gt;[rc_field] [rc_core]</li>
+    <li>r_name(p=1.5)-&gt;[rc_field] [rc_core] et [rc_core]</li>
+    <li>r_name(p=0.2)-&gt;[rc_field_m] [rc_prefix_m] [rc_core] et [rc_core]</li>
+    <li>r_name(p=0.6)-&gt;[rc_field_f] [rc_prefix_f] [rc_core] et [rc_core]</li>
+    <li>r_name(p=0.6)-&gt;[rc_field] [rc_core] [RomanNumeral]</li>
+    <li>r_name(p=0.4)-&gt;[rc_field] [rc_core] Mk [RomanNumeral]</li>
+    <li>r_name(p=0.4)-&gt;post-[rc_field] [rc_core]</li>
+    <li>r_name(p=0.1)-&gt;[rc_field_m] unifié [rc_core]</li>
+    <li>r_name(p=0.2)-&gt;[rc_field_f] unifiée [rc_core]</li>
+    <li>r_name(p=0.4)-&gt;proto-[rc_field] [rc_core]</li>
+    <li>rc_field-&gt;[rc_field_m]</li>
+    <li>rc_field(p=3)-&gt;[rc_field_f]</li>
+  </RC_ResearchNameMaker.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>rc_prefix->ResearchCommission/Prefixes</li>
+    <li>rc_core->ResearchCommission/CoreWords</li>
+    <li>rc_field->ResearchCommission/Fields</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichiers de mots (symbole->chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : les listes traduites vont dans Strings/ au même chemin. À modifier seulement pour découper une liste (féminin, élision, pluriel), comme l'officiel (GlobalUtility : BusinessType_Feminine->Words/Nouns/BusinessTypes_Feminine), en adaptant aussi rulesStrings -->
+  <RC_ResearchNameMaker.rulePack.rulesFiles>
+    <li>rc_prefix_m-&gt;ResearchCommission/Prefixes</li>
+    <li>rc_prefix_f-&gt;ResearchCommission/Prefixes_Feminine</li>
+    <li>rc_core-&gt;ResearchCommission/CoreWords</li>
+    <li>rc_field_m-&gt;ResearchCommission/Fields_Masculine</li>
+    <li>rc_field_f-&gt;ResearchCommission/Fields_Feminine</li>
+  </RC_ResearchNameMaker.rulePack.rulesFiles>
+
+  <!-- EN: 
+    <li>r_flavor->A discipline that pairs theory with extensive field testing, mostly in service of [rc_domain].</li>
+    <li>r_flavor->Mainly concerned with efficiency in [rc_domain]; its results tend to go straight into production.</li>
+    <li>r_flavor->Searches for the best parameters through endless repeated trials. Tedious work, but the conclusions hold.</li>
+    <li>r_flavor->A set of improvements to [rc_domain], commonplace on glitterworlds but rarely mastered on the rim.</li>
+    <li>r_flavor->It sits between pure theory and engineering, and demands a solid grounding in mathematics.</li>
+    <li>r_flavor->An attempt to explain a common phenomenon that nobody ever took seriously.</li>
+    <li>r_flavor->A field known for its rigor, where every conclusion must survive several independent checks.</li>
+    <li>r_flavor->First recorded in [rc_origin]; most of the original material has since been lost.</li>
+    <li>r_flavor->The theory comes from [rc_origin] and took several generations to put into shape.</li>
+    <li>r_flavor->What survives comes mostly from [rc_origin], and much of it has yet to be verified.</li>
+    <li>r_flavor->It is said that [rc_people] stumbled upon it by accident.</li>
+    <li>r_flavor->Mentioned again and again in [rc_origin], yet never properly organized.</li>
+    <li>r_flavor->Once widely used in the old worlds, it now survives only in scattered records.</li>
+    <li>r_flavor->It began as the by-product of a failed experiment and grew into a field of its own.</li>
+    <li>r_flavor->Fashionable [rc_years] ago, it faded along with its era.</li>
+    <li>r_flavor->The difficulty lies in [rc_obstacle], so progress has always been slow.</li>
+    <li>r_flavor->The theoretical framework is largely complete; what it lacks is enough experimental data.</li>
+    <li>r_flavor->Most of the derivation is already done. What remains is mainly verification.</li>
+    <li>r_flavor->Only a handful of settlements know how to do it, and none of them are sharing.</li>
+    <li>r_flavor->It calls for patience more than talent, and is best pursued one step at a time.</li>
+    <li>r_flavor->Every step has to be recorded precisely; one slip and the whole run starts over.</li>
+    <li>r_flavor->New findings keep turning up, and the whole field is changing fast.</li>
+    <li>r_flavor->Scholars still argue over its worth, but its practical results speak for themselves.</li>
+    <li>r_flavor->Little known, yet it underpins a good number of everyday technologies.</li>
+    <li>r_flavor->Most researchers think it promising; it has simply never had the funding.</li>
+    <li>r_flavor->Most of the work happens at the research bench, with the occasional trip out to collect samples.</li>
+    <li>r_flavor->The experiments need little equipment and a great deal of patience.</li>
+    <li>r_flavor->Nobody doubts that it works; what nobody can agree on is why.</li>
+    <li>r_flavor->A breakthrough here could mean [rc_benefit].</li>
+    <li>r_flavor->The results apply directly to [rc_domain], so someone is always willing to pay for them.</li>
+    <li>r_flavor->Obscure as it seems, it does more for [rc_domain] than most people realize.</li>
+    <li>r_flavor->[rc_people] take a keen interest in it, since it promises [rc_benefit].</li>
+    <li>r_flavor->If it goes well, [rc_domain] could become a good deal more efficient.</li>
+    <li>r_flavor->A good result here would save [rc_people] a great deal of trouble.</li>
+    <li>r_flavor->Opinions within [client_name] were divided, but in the end they chose to hire outside help.</li>
+    <li>r_flavor->[client_name] has already sunk considerable resources into this and badly needs a reliable answer.</li>
+    <li>r_flavor->Scholars from [client_name] are stuck on the final step and want someone to see it through.</li>
+    <li>r_flavor->According to [client_name], next year's [Vegetable] harvest depends on it.</li>
+    <li>r_flavor->[client_name] heard your researchers know their craft and came looking for you.</li>
+    <li>r_flavor->Outlander engineers treat it as basic engineering; tribal shamans have an explanation of their own.</li>
+    <li>r_flavor->Imperial scribes list it as a subject worth watching, yet have never funded it.</li>
+    <li>r_flavor->Orbital traders sometimes sell material on it, always at absurd prices and never complete.</li>
+    <li>r_flavor->Out on the rim, people who understand this tend to be well paid.</li>
+    <li>r_flavor->Plenty of colonies have tried to research it on their own; most gave up halfway.</li>
+    <li>r_flavor->Pirate gangs have long been after material on it, for reasons nobody can work out.</li>
+    <li>r_flavor->Glitterworld children supposedly learn this at school. On the rim, it is serious scholarship.</li>
+    <li>r_flavor->Old miners swear by it. Younger researchers are still trying to work out why it works.</li>
+    <li>r_flavor->The only real expert has been in cryptosleep for decades, and nobody knows how to wake them.</li>
+    <li>r_flavor->The first prototype was powered by a deeply unwilling boomalope.</li>
+    <li>r_flavor->A mechanoid once stopped in the middle of a raid to scan a book on the subject.</li>
+    <li>r_flavor->Insects have eaten nearly every copy of the original thesis; what survives is barely legible.</li>
+    <li>r_flavor->The experiments usually reek. The researchers stopped noticing long ago.</li>
+    <li>r_flavor->It has set the lab on fire twice, and the researchers still flinch at the memory.</li>
+    <li>r_flavor->The best results were all obtained during eclipses. Nobody can explain why.</li>
+    <li>r_flavor->The standard reference work is enormously thick, and nobody has ever read it cover to cover.</li>
+    <li>r_flavor->Critics call it old ideas in new packaging; supporters say the critics never understood it.</li>
+    <li>r_flavor->It needs large numbers of samples for comparison, so researchers often spend days in the field.</li>
+    <li>r_flavor->The experiments must run at tightly controlled temperatures; any drift ruins the data.</li>
+    <li>r_flavor->The core equations are surprisingly simple. Making them hold in practice is the hard part.</li>
+    <li>r_flavor->Most of the time on a project like this goes into calibrating instruments.</li>
+    <li>r_flavor->The theory can be worked out at the bench, but final verification needs physical tests.</li>
+    <li>r_flavor->Earlier researchers left copious notes, sadly in handwriting that is hard to make out.</li>
+    <li>r_flavor->The name "[research_name]" was only recently agreed on; before that, every region called it something different.</li>
+    <li>rc_domain->crop irrigation</li>
+    <li>rc_domain->wound care</li>
+    <li>rc_domain->battery storage</li>
+    <li>rc_domain->food preservation</li>
+    <li>rc_domain->armor smithing</li>
+    <li>rc_domain->animal handling</li>
+    <li>rc_domain->deep drilling</li>
+    <li>rc_domain->solar power</li>
+    <li>rc_domain->long-range communications</li>
+    <li>rc_domain->drug synthesis</li>
+    <li>rc_domain->building insulation</li>
+    <li>rc_domain->turret calibration</li>
+    <li>rc_domain->cold storage</li>
+    <li>rc_domain->textile dyeing</li>
+    <li>rc_domain->water purification</li>
+    <li>rc_domain->steelmaking</li>
+    <li>rc_origin->glitterworld lecture notes</li>
+    <li>rc_origin->the files of urbworld back-alley clinics</li>
+    <li>rc_origin->midworld military manuals</li>
+    <li>rc_origin->the logs of a derelict orbital station</li>
+    <li>rc_origin->data cores found in ancient vaults</li>
+    <li>rc_origin->the repair manuals of a crashed starship</li>
+    <li>rc_origin->tribal oral tradition</li>
+    <li>rc_origin->the imperial court libraries</li>
+    <li>rc_origin->a pirate captain's private notes</li>
+    <li>rc_origin->technical papers leaked by orbital traders</li>
+    <li>rc_origin->the private manuscripts of a reclusive scholar</li>
+    <li>rc_origin->the memory chips of wrecked mechanoids</li>
+    <li>rc_people->outlander engineers</li>
+    <li>rc_people->tribal shamans</li>
+    <li>rc_people->imperial scribes</li>
+    <li>rc_people->orbital traders</li>
+    <li>rc_people->wandering doctors</li>
+    <li>rc_people->retired gunsmiths</li>
+    <li>rc_people->colony cooks</li>
+    <li>rc_people->pirate mechanics</li>
+    <li>rc_people->young researchers</li>
+    <li>rc_people->veteran miners</li>
+    <li>rc_benefit->steadier power</li>
+    <li>rc_benefit->food that keeps far longer</li>
+    <li>rc_benefit->fewer injuries on the job</li>
+    <li>rc_benefit->better harvests</li>
+    <li>rc_benefit->lighter armor</li>
+    <li>rc_benefit->faster healing</li>
+    <li>rc_benefit->cheaper chemfuel</li>
+    <li>rc_benefit->more reliable communications</li>
+    <li>rc_benefit->safer mining</li>
+    <li>rc_benefit->more comfortable living quarters</li>
+    <li>rc_benefit->more accurate turrets</li>
+    <li>rc_benefit->cleaner drinking water</li>
+    <li>rc_obstacle->results that are hard to reproduce</li>
+    <li>rc_obstacle->materials that are hard to refine</li>
+    <li>rc_obstacle->key equipment that has long been lost</li>
+    <li>rc_obstacle->an overly complex theory</li>
+    <li>rc_obstacle->samples that spoil quickly</li>
+    <li>rc_obstacle->very long experiment cycles</li>
+    <li>rc_obstacle->the lack of any reliable way to measure it</li>
+    <li>rc_obstacle->sources scattered across the rim</li>
+    <li>rc_years->decades</li>
+    <li>rc_years->nearly a century</li>
+    <li>rc_years->over a century</li>
+    <li>rc_years->a decade or so</li>
+    <li>rc_years->many years</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [rc_domain] [rc_origin] [rc_people] [rc_years] [rc_obstacle] [rc_benefit] [client_name] [Vegetable] [research_name] -->
+  <RC_ResearchFlavorMaker.rulePack.rulesStrings>
+    <li>r_flavor-&gt;Une discipline qui associe la théorie à de nombreux essais sur le terrain, surtout utile pour [rc_domain].</li>
+    <li>r_flavor-&gt;Elle vise surtout l'efficacité dans [rc_domain] ; ses résultats passent généralement droit en production.</li>
+    <li>r_flavor-&gt;Elle cherche les meilleurs paramètres à force d'essais répétés sans fin. Un travail fastidieux, mais les conclusions tiennent.</li>
+    <li>r_flavor-&gt;Un ensemble d'améliorations dans [rc_domain], courant sur les mondes avancés mais rarement maîtrisé sur la bordure.</li>
+    <li>r_flavor-&gt;Elle se situe entre la théorie pure et l'ingénierie, et exige de solides bases en mathématiques.</li>
+    <li>r_flavor-&gt;Une tentative d'expliquer un phénomène courant que personne n'a jamais pris au sérieux.</li>
+    <li>r_flavor-&gt;Un domaine réputé pour sa rigueur, où chaque conclusion doit survivre à plusieurs vérifications indépendantes.</li>
+    <li>r_flavor-&gt;Elle apparaît pour la première fois dans [rc_origin] ; l'essentiel des documents d'origine a depuis été perdu.</li>
+    <li>r_flavor-&gt;La théorie vient de [rc_origin] et il a fallu plusieurs générations pour lui donner forme.</li>
+    <li>r_flavor-&gt;Ce qui en reste vient surtout de [rc_origin], et une bonne partie reste à vérifier.</li>
+    <li>r_flavor-&gt;On dit que des [rc_people] l'ont découverte par hasard.</li>
+    <li>r_flavor-&gt;Mentionnée encore et encore dans [rc_origin], elle n'a pourtant jamais été correctement organisée.</li>
+    <li>r_flavor-&gt;Autrefois très utilisée dans les anciens mondes, elle ne survit plus que dans des archives éparses.</li>
+    <li>r_flavor-&gt;Née comme un sous-produit d'une expérience ratée, elle est devenue un domaine à part entière.</li>
+    <li>r_flavor-&gt;À la mode il y a [rc_years], elle a disparu avec son époque.</li>
+    <li>r_flavor-&gt;La difficulté tient à [rc_obstacle] : les progrès ont donc toujours été lents.</li>
+    <li>r_flavor-&gt;Le cadre théorique est en grande partie complet ; ce qui manque, ce sont assez de données expérimentales.</li>
+    <li>r_flavor-&gt;L'essentiel de la démonstration est déjà fait. Il reste surtout à vérifier.</li>
+    <li>r_flavor-&gt;Seule une poignée de colonies sait le faire, et aucune ne partage son savoir.</li>
+    <li>r_flavor-&gt;Elle demande plus de patience que de talent, et s'aborde pas à pas.</li>
+    <li>r_flavor-&gt;Chaque étape doit être notée avec précision ; une seule erreur et tout est à recommencer.</li>
+    <li>r_flavor-&gt;De nouvelles découvertes ne cessent d'apparaître, et tout le domaine évolue vite.</li>
+    <li>r_flavor-&gt;Les savants débattent encore de sa valeur, mais ses résultats pratiques parlent d'eux-mêmes.</li>
+    <li>r_flavor-&gt;Peu connue, elle sous-tend pourtant bon nombre de technologies du quotidien.</li>
+    <li>r_flavor-&gt;La plupart des chercheurs la jugent prometteuse ; elle n'a simplement jamais été financée.</li>
+    <li>r_flavor-&gt;L'essentiel du travail se fait au poste de recherche, avec une sortie de temps en temps pour prélever des échantillons.</li>
+    <li>r_flavor-&gt;Les expériences demandent peu de matériel et énormément de patience.</li>
+    <li>r_flavor-&gt;Personne ne doute que ça marche ; ce sur quoi personne ne s'accorde, c'est pourquoi.</li>
+    <li>r_flavor-&gt;Une percée dans ce domaine pourrait signifier [rc_benefit].</li>
+    <li>r_flavor-&gt;Ses résultats valent directement pour [rc_domain] : il y a donc toujours quelqu'un prêt à payer pour eux.</li>
+    <li>r_flavor-&gt;Aussi obscure qu'elle paraisse, elle fait plus pour [rc_domain] qu'on ne le croit.</li>
+    <li>r_flavor-&gt;Des [rc_people] s'y intéressent de près, car elle promet [rc_benefit].</li>
+    <li>r_flavor-&gt;Si tout se passe bien, [rc_domain] pourrait devenir nettement plus efficace.</li>
+    <li>r_flavor-&gt;Un bon résultat épargnerait bien des soucis à des [rc_people].</li>
+    <li>r_flavor-&gt;Les avis étaient partagés au sein de [client_name], mais on a fini par faire appel à une aide extérieure.</li>
+    <li>r_flavor-&gt;[client_name] y a déjà englouti des ressources considérables et a grand besoin d'une réponse fiable.</li>
+    <li>r_flavor-&gt;Les savants de [client_name] bloquent sur la dernière étape et veulent que quelqu'un aille jusqu'au bout.</li>
+    <li>r_flavor-&gt;D'après [client_name], la prochaine récolte de [Vegetable] en dépend.</li>
+    <li>r_flavor-&gt;[client_name] a entendu dire que vos chercheurs connaissent leur métier et est venu vous trouver.</li>
+    <li>r_flavor-&gt;Les ingénieurs étrangers y voient de l'ingénierie élémentaire ; les chamans tribaux en ont leur propre explication.</li>
+    <li>r_flavor-&gt;Les scribes impériaux la classent parmi les sujets à suivre, sans jamais l'avoir financée.</li>
+    <li>r_flavor-&gt;Les marchands orbitaux vendent parfois des documents sur le sujet, toujours à des prix absurdes et jamais complets.</li>
+    <li>r_flavor-&gt;Sur la bordure, ceux qui maîtrisent ce sujet sont généralement bien payés.</li>
+    <li>r_flavor-&gt;Bien des colonies ont tenté de l'étudier seules ; la plupart ont abandonné en chemin.</li>
+    <li>r_flavor-&gt;Les bandes de pirates cherchent depuis longtemps des documents sur le sujet, pour des raisons que personne ne comprend.</li>
+    <li>r_flavor-&gt;Sur les mondes avancés, les enfants l'apprendraient à l'école. Sur la bordure, c'est un sujet d'étude sérieux.</li>
+    <li>r_flavor-&gt;Les vieux mineurs ne jurent que par elle. Les jeunes chercheurs essaient encore de comprendre pourquoi elle marche.</li>
+    <li>r_flavor-&gt;Le seul véritable expert est en hypersommeil depuis des décennies, et personne ne sait comment le réveiller.</li>
+    <li>r_flavor-&gt;Le premier prototype était alimenté par un boomalope très peu coopératif.</li>
+    <li>r_flavor-&gt;Un mécanoïde s'est un jour arrêté en plein raid pour scanner un livre sur le sujet.</li>
+    <li>r_flavor-&gt;Les insectes ont dévoré presque tous les exemplaires de la thèse d'origine ; ce qui reste est à peine lisible.</li>
+    <li>r_flavor-&gt;Les expériences empestent généralement. Les chercheurs ont cessé de le remarquer depuis longtemps.</li>
+    <li>r_flavor-&gt;Elle a mis le feu au laboratoire deux fois, et les chercheurs tressaillent encore à ce souvenir.</li>
+    <li>r_flavor-&gt;Les meilleurs résultats ont tous été obtenus pendant des éclipses. Personne ne sait l'expliquer.</li>
+    <li>r_flavor-&gt;L'ouvrage de référence est d'une épaisseur énorme, et personne ne l'a jamais lu en entier.</li>
+    <li>r_flavor-&gt;Ses détracteurs y voient de vieilles idées dans un nouvel emballage ; ses partisans répondent que les détracteurs n'y ont jamais rien compris.</li>
+    <li>r_flavor-&gt;Elle demande de très nombreux échantillons à comparer : les chercheurs passent donc souvent des jours sur le terrain.</li>
+    <li>r_flavor-&gt;Les expériences doivent se dérouler à des températures strictement contrôlées ; le moindre écart ruine les données.</li>
+    <li>r_flavor-&gt;Les équations de base sont étonnamment simples. Les faire tenir en pratique, voilà la difficulté.</li>
+    <li>r_flavor-&gt;Sur un tel projet, l'essentiel du temps passe à étalonner les instruments.</li>
+    <li>r_flavor-&gt;La théorie peut s'établir au poste de recherche, mais la vérification finale exige des essais physiques.</li>
+    <li>r_flavor-&gt;Les chercheurs précédents ont laissé des notes abondantes, malheureusement d'une écriture difficile à déchiffrer.</li>
+    <li>r_flavor-&gt;Le nom « [research_name] » n'a été adopté que récemment ; auparavant, chaque région l'appelait autrement.</li>
+    <li>rc_domain-&gt;l'irrigation des cultures</li>
+    <li>rc_domain-&gt;le soin des plaies</li>
+    <li>rc_domain-&gt;le stockage d'énergie</li>
+    <li>rc_domain-&gt;la conservation des aliments</li>
+    <li>rc_domain-&gt;la fabrication d'armures</li>
+    <li>rc_domain-&gt;le dressage des animaux</li>
+    <li>rc_domain-&gt;le forage profond</li>
+    <li>rc_domain-&gt;l'énergie solaire</li>
+    <li>rc_domain-&gt;les communications à longue portée</li>
+    <li>rc_domain-&gt;la synthèse de drogues</li>
+    <li>rc_domain-&gt;l'isolation des bâtiments</li>
+    <li>rc_domain-&gt;le réglage des tourelles</li>
+    <li>rc_domain-&gt;la chambre froide</li>
+    <li>rc_domain-&gt;la teinture des textiles</li>
+    <li>rc_domain-&gt;la purification de l'eau</li>
+    <li>rc_domain-&gt;la sidérurgie</li>
+    <li>rc_origin-&gt;des notes de cours d'un monde avancé</li>
+    <li>rc_origin-&gt;les dossiers de cliniques clandestines d'un monde urbain</li>
+    <li>rc_origin-&gt;des manuels militaires d'un monde intermédiaire</li>
+    <li>rc_origin-&gt;le journal de bord d'une station orbitale abandonnée</li>
+    <li>rc_origin-&gt;des noyaux de données trouvés dans des chambres fortes antiques</li>
+    <li>rc_origin-&gt;les manuels de réparation d'un vaisseau écrasé</li>
+    <li>rc_origin-&gt;la tradition orale tribale</li>
+    <li>rc_origin-&gt;les bibliothèques de la cour impériale</li>
+    <li>rc_origin-&gt;les notes personnelles d'un capitaine pirate</li>
+    <li>rc_origin-&gt;des documents techniques divulgués par des marchands orbitaux</li>
+    <li>rc_origin-&gt;les manuscrits personnels d'un savant reclus</li>
+    <li>rc_origin-&gt;les puces mémoire de mécanoïdes détruits</li>
+    <li>rc_people-&gt;ingénieurs étrangers</li>
+    <li>rc_people-&gt;chamans tribaux</li>
+    <li>rc_people-&gt;scribes impériaux</li>
+    <li>rc_people-&gt;marchands orbitaux</li>
+    <li>rc_people-&gt;médecins itinérants</li>
+    <li>rc_people-&gt;armuriers à la retraite</li>
+    <li>rc_people-&gt;cuisiniers de colonie</li>
+    <li>rc_people-&gt;mécaniciens pirates</li>
+    <li>rc_people-&gt;jeunes chercheurs</li>
+    <li>rc_people-&gt;mineurs chevronnés</li>
+    <li>rc_benefit-&gt;une énergie plus stable</li>
+    <li>rc_benefit-&gt;des aliments qui se conservent bien plus longtemps</li>
+    <li>rc_benefit-&gt;moins de blessures au travail</li>
+    <li>rc_benefit-&gt;de meilleures récoltes</li>
+    <li>rc_benefit-&gt;des armures plus légères</li>
+    <li>rc_benefit-&gt;une guérison plus rapide</li>
+    <li>rc_benefit-&gt;du chemfuel moins cher</li>
+    <li>rc_benefit-&gt;des communications plus fiables</li>
+    <li>rc_benefit-&gt;une extraction minière plus sûre</li>
+    <li>rc_benefit-&gt;des logements plus confortables</li>
+    <li>rc_benefit-&gt;des tourelles plus précises</li>
+    <li>rc_benefit-&gt;une eau potable plus propre</li>
+    <li>rc_obstacle-&gt;des résultats difficiles à reproduire</li>
+    <li>rc_obstacle-&gt;des matériaux difficiles à raffiner</li>
+    <li>rc_obstacle-&gt;un équipement essentiel perdu depuis longtemps</li>
+    <li>rc_obstacle-&gt;une théorie trop complexe</li>
+    <li>rc_obstacle-&gt;des échantillons qui se gâtent vite</li>
+    <li>rc_obstacle-&gt;des cycles d'expérience très longs</li>
+    <li>rc_obstacle-&gt;l'absence de tout moyen fiable de la mesurer</li>
+    <li>rc_obstacle-&gt;des sources éparpillées sur toute la bordure</li>
+    <li>rc_years-&gt;des décennies</li>
+    <li>rc_years-&gt;près d'un siècle</li>
+    <li>rc_years-&gt;plus d'un siècle</li>
+    <li>rc_years-&gt;une dizaine d'années</li>
+    <li>rc_years-&gt;bien des années</li>
+  </RC_ResearchFlavorMaker.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>questName(p=3)->Commission: [research_name]</li>
+    <li>questName(p=2)->[faction_name]'s [rc_request]</li>
+    <li>questName->The [research_name] Contract</li>
+    <li>questName->[research_name] for [faction_name]</li>
+    <li>questName->Wanted: [research_name]</li>
+    <li>questName->[faction_name] Needs [research_name]</li>
+    <li>questName->The [research_name] Question</li>
+    <li>questName->Paid Research: [research_name]</li>
+    <li>rc_request->Research Contract</li>
+    <li>rc_request->Commission</li>
+    <li>rc_request->Research Request</li>
+    <li>rc_request->Study Contract</li>
+    <li>rc_request->Lab Job</li>
+    <li>rc_request->Scholarly Bounty</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [research_name] [faction_name] [rc_request] -->
+  <RC_QuestNameResearchForSilver.rulePack.rulesStrings>
+    <li>questName(p=3)-&gt;Commande : [research_name]</li>
+    <li>questName(p=2)-&gt;[rc_request] de [faction_name]</li>
+    <li>questName-&gt;Contrat : [research_name]</li>
+    <li>questName-&gt;[research_name] pour [faction_name]</li>
+    <li>questName-&gt;Recherché : [research_name]</li>
+    <li>questName-&gt;[faction_name] demande de l'aide : [research_name]</li>
+    <li>questName-&gt;Question ouverte : [research_name]</li>
+    <li>questName-&gt;Recherche rémunérée : [research_name]</li>
+    <li>rc_request-&gt;Contrat de recherche</li>
+    <li>rc_request-&gt;Commande</li>
+    <li>rc_request-&gt;Demande de recherche</li>
+    <li>rc_request-&gt;Contrat d'étude</li>
+    <li>rc_request-&gt;Travail de laboratoire</li>
+    <li>rc_request-&gt;Prime savante</li>
+  </RC_QuestNameResearchForSilver.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>questName(p=3)->Research for Sale: [research_name]</li>
+    <li>questName(p=2)->[faction_name]'s [rc_offer]</li>
+    <li>questName->The [research_name] Deal</li>
+    <li>questName->[research_name], Barely Used</li>
+    <li>questName->Secrets of [research_name]</li>
+    <li>questName->[faction_name] Sells [research_name]</li>
+    <li>rc_offer->Research Offer</li>
+    <li>rc_offer->Knowledge Trade</li>
+    <li>rc_offer->Technology Deal</li>
+    <li>rc_offer->Patent Sale</li>
+    <li>rc_offer->Archive Clearance</li>
+    <li>rc_offer->Trade Secret</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [research_name] [faction_name] [rc_offer] -->
+  <RC_QuestNameSilverForResearch.rulePack.rulesStrings>
+    <li>questName(p=3)-&gt;Recherche à vendre : [research_name]</li>
+    <li>questName(p=2)-&gt;[rc_offer] de [faction_name]</li>
+    <li>questName-&gt;Affaire : [research_name]</li>
+    <li>questName-&gt;Occasion : [research_name]</li>
+    <li>questName-&gt;Secrets : [research_name]</li>
+    <li>questName-&gt;En vente chez [faction_name] : [research_name]</li>
+    <li>rc_offer-&gt;Offre de recherche</li>
+    <li>rc_offer-&gt;Échange de savoir</li>
+    <li>rc_offer-&gt;Marché technologique</li>
+    <li>rc_offer-&gt;Vente de brevet</li>
+    <li>rc_offer-&gt;Liquidation d'archives</li>
+    <li>rc_offer-&gt;Secret commercial</li>
+  </RC_QuestNameSilverForResearch.rulePack.rulesStrings>
+
+</LanguageData>

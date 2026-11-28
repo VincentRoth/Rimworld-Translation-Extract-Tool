@@ -1,0 +1,211 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: drone platform -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <FFF_Info_DronePlatform.label>plateforme de drones</FFF_Info_DronePlatform.label>
+
+  <!-- EN: Stores material and spends it to deploy drones.\n\nRetracting a drone returns it to the platform and refunds the material it cost. Deployed drones obey the allowed area set on the platform, and every drone controlled by the platform shuts down if the platform is destroyed. Platforms that support several unit types let you choose which one to deploy, and can be set to deploy and recall automatically on a fixed interval. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <FFF_Info_DronePlatform.description>Stocke des matériaux et les dépense pour déployer des drones.\n\nRappeler un drone le ramène à la plateforme et rembourse son coût en matériaux. Les drones déployés respectent la zone autorisée de la plateforme, et tous ceux qu'elle contrôle s'arrêtent si elle est détruite. Les plateformes qui gèrent plusieurs types d'unités permettent de choisir lequel déployer, et peuvent déployer et rappeler automatiquement à intervalle fixe.</FFF_Info_DronePlatform.description>
+
+  <!-- EN: drone -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <FFF_Info_Drone.label>drone</FFF_Info_Drone.label>
+
+  <!-- EN: A remotely operated unit bound to its deployment platform. \n\nDrone can only be controlled while the platform is powered and under your control, or for a wearable platform, while the wearer is drafted on the same map. It runs on an internal battery and automatically returns to the platform when the charge runs low; use the return command to recall it early and recover the material it cost. Drones deployed by you drop their equipment when destroyed. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <FFF_Info_Drone.description>Une unité télécommandée liée à sa plateforme de déploiement.\n\nLe drone ne peut être contrôlé que si la plateforme est alimentée et sous votre contrôle ou, pour une plateforme portable, si son porteur est mobilisé sur la même carte. Il fonctionne sur batterie interne et retourne seul à la plateforme quand la charge baisse ; utilisez la commande de retour pour le rappeler plus tôt et récupérer son coût en matériaux. Vos drones lâchent leur équipement quand ils sont détruits.</FFF_Info_Drone.description>
+
+  <!-- EN: drone pack -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <FFF_Info_DronePack.label>pack de drones</FFF_Info_DronePack.label>
+
+  <!-- EN: A wearable drone platform. The wearer can release its drones. for NPC-controlled wearers, they will use it on their own when hostiles are present on the map. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <FFF_Info_DronePack.description>Une plateforme de drones portable. Le porteur peut libérer ses drones ; les porteurs contrôlés par l'IA s'en servent d'eux-mêmes quand des ennemis sont sur la carte.</FFF_Info_DronePack.description>
+
+  <!-- EN: contact detonation -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <FFF_Info_ExplosiveOnMelee.label>détonation au contact</FFF_Info_ExplosiveOnMelee.label>
+
+  <!-- EN: When this unit lands a melee attack it detonates every explosive it is carrying or holding, destroying itself in the process. Hostile units of this type may spawn carrying explosives. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <FFF_Info_ExplosiveOnMelee.description>Quand cette unité porte une attaque au corps à corps, elle fait exploser tous les explosifs qu'elle transporte ou tient, et se détruit. Les unités hostiles de ce type peuvent apparaître chargées d'explosifs.</FFF_Info_ExplosiveOnMelee.description>
+
+  <!-- EN: field recycling -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <FFF_Info_Recycleable.label>recyclage sur le terrain</FFF_Info_Recycleable.label>
+
+  <!-- EN: Once this unit is downed or destroyed it can be dismantled where it lies. Mark it for recycling, or order a colonist directly, and they will take it apart on the spot, dropping any gear it carried and leaving behind part of the materials it was built from. Wrecks yield less than downed units. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <FFF_Info_Recycleable.description>Une fois neutralisée ou détruite, cette unité peut être démontée sur place. Marquez-la pour recyclage, ou donnez l'ordre directement à un colon : il la démontera sur place, laissant tomber son équipement et une partie des matériaux qui la composent. Les épaves rapportent moins que les unités neutralisées.</FFF_Info_Recycleable.description>
+
+  <!-- EN: humanlike mechanoid -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <FFF_Info_HumanlikeMech.label>mécanoïde humanoïde</FFF_Info_HumanlikeMech.label>
+
+  <!-- EN: A mechanoid built on an ergonomic humanlike frame. It can wear apparel and benefits from its effects, while still counting as a mechanoid for control, repair and bandwidth. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <FFF_Info_HumanlikeMech.description>Un mécanoïde construit sur une structure ergonomique humanoïde. Il peut porter des vêtements et profiter de leurs effets, tout en restant un mécanoïde pour le contrôle, la réparation et la bande passante.</FFF_Info_HumanlikeMech.description>
+
+  <!-- EN: weapon systems -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <FFF_Info_MechWeaponUsable.label>systèmes d'armes</FFF_Info_MechWeaponUsable.label>
+
+  <!-- EN: This mechanoid can pick up and use weapons. Which weapons it accepts is limited by its model's filters — weapon tags, tech level, weapon class, or an explicit whitelist — or by the weapon's own body size requirement. The full list is shown under the mechanoid's weapon systems entry. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <FFF_Info_MechWeaponUsable.description>Ce mécanoïde peut ramasser et utiliser des armes. Les armes acceptées dépendent des filtres de son modèle (étiquettes d'arme, niveau technologique, classe d'arme ou liste explicite) ou de la taille corporelle exigée par l'arme. La liste complète figure dans l'entrée « systèmes d'armes » du mécanoïde.</FFF_Info_MechWeaponUsable.description>
+
+  <!-- EN: turret operation -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <FFF_Info_TurretMannable.label>opération de tourelle</FFF_Info_TurretMannable.label>
+
+  <!-- EN: This mechanoid can man turrets and other crewed emplacements just like a colonist; whether a given emplacement can be operated is defined by its weapon systems. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <FFF_Info_TurretMannable.description>Ce mécanoïde peut servir les tourelles et autres emplacements à équipage comme un colon ; ses systèmes d'armes déterminent quels emplacements il peut utiliser.</FFF_Info_TurretMannable.description>
+
+  <!-- EN: hibernation -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <FFF_Info_MechMothball.label>hibernation</FFF_Info_MechMothball.label>
+
+  <!-- EN: This Mechanoid can put into hibernation. It becomes a dormant structure that no longer uses bandwidth and can later be reactivated by any mechanitor with enough free bandwidth. It cannot be hibernated while downed. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <FFF_Info_MechMothball.description>Ce mécanoïde peut être mis en hibernation. Il devient une structure dormante qui n'utilise plus de bande passante et peut être réactivée plus tard par tout mechanitor disposant d'assez de bande passante libre. Il ne peut pas hiberner s'il est neutralisé.</FFF_Info_MechMothball.description>
+
+  <!-- EN: deactivated mechanoid -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <FFF_Info_DeactivatedMech.label>mécanoïde désactivé</FFF_Info_DeactivatedMech.label>
+
+  <!-- EN: A deactivated mechanoid in storage. A mechanitor with enough free bandwidth can take control of it directly; hostile or unowned units can instead be hacked by a colonist with research work enabled. A failed hack wakes the mech up hostile. It can also be scrapped. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <FFF_Info_DeactivatedMech.description>Un mécanoïde désactivé, entreposé. Un mechanitor disposant d'assez de bande passante libre peut en prendre le contrôle directement ; les unités hostiles ou sans propriétaire peuvent être piratées par un colon affecté à la recherche. Un piratage raté réveille le mécanoïde, hostile. Il peut aussi être démantelé.</FFF_Info_DeactivatedMech.description>
+
+  <!-- EN: hibernatable mechanoid -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <FFF_Info_MechCapsule.label>mécanoïde hibernable</FFF_Info_MechCapsule.label>
+
+  <!-- EN: A mechanoid that can temporary shutdown for storage. Hibernating mechs use no control bandwidth and can be restarted by a mechanitor with enough bandwidth; if it belongs to someone else it can be hacked by a colonist. Mothballed mechs found in the wild may sometimes still be holding their weapon. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <FFF_Info_MechCapsule.description>Un mécanoïde qui peut s'arrêter temporairement pour être entreposé. Les mécanoïdes en hibernation n'utilisent pas de bande passante et peuvent être redémarrés par un mechanitor qui en a assez ; s'il appartient à quelqu'un d'autre, un colon peut le pirater. Les mécanoïdes en sommeil trouvés dans la nature tiennent parfois encore leur arme.</FFF_Info_MechCapsule.description>
+
+  <!-- EN: overseer unit -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <FFF_Info_OverseerMech.label>unité superviseur</FFF_Info_OverseerMech.label>
+
+  <!-- EN: A mechanoid that commands other mechanoids on its own, with its own bandwidth and control groups, and needs no mechanitor. Mechanoids placed under its control obey it as they would a mechanitor and follow it in the field. It can restart mothballed mechanoids it comes across, and repair the mechs it oversees while they are nearby. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <FFF_Info_OverseerMech.description>Un mécanoïde qui commande seul d'autres mécanoïdes, avec sa propre bande passante et ses groupes de contrôle, sans mechanitor. Les mécanoïdes placés sous son contrôle lui obéissent comme à un mechanitor et le suivent sur le terrain. Il peut redémarrer les mécanoïdes en sommeil qu'il croise et réparer ceux qu'il supervise quand ils sont proches.</FFF_Info_OverseerMech.description>
+
+  <!-- EN: overseer core -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <FFF_Info_OverseerBuilding.label>noyau superviseur</FFF_Info_OverseerBuilding.label>
+
+  <!-- EN: A stationary command structure with its own bandwidth and control groups. Mechanoids assigned to it obey it as they would a mechanitor within its command range — some cores cover the whole map. It can restart mothballed mechanoids directly, and repair the mechs it oversees while they are nearby. Linked facilities extend its capabilities. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <FFF_Info_OverseerBuilding.description>Une structure de commandement fixe, avec sa propre bande passante et ses groupes de contrôle. Les mécanoïdes qui lui sont affectés lui obéissent comme à un mechanitor dans sa portée de commandement (certains noyaux couvrent toute la carte). Il peut redémarrer directement les mécanoïdes en sommeil et réparer ceux qu'il supervise quand ils sont proches. Les installations reliées étendent ses capacités.</FFF_Info_OverseerBuilding.description>
+
+  <!-- EN: dead man's switch -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <FFF_Info_DeadManSwitch.label>dispositif d'homme mort</FFF_Info_DeadManSwitch.label>
+
+  <!-- EN: This mechanoid carries a fail-safe that terminates it if it is ever cut off from its overseer. Units that are lost or wander off may still find their way home — but occasionally the switch fails to reset. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <FFF_Info_DeadManSwitch.description>Ce mécanoïde porte une sécurité qui le détruit s'il est coupé de son superviseur. Les unités perdues ou égarées peuvent encore retrouver leur chemin, mais il arrive que le dispositif ne se réarme pas.</FFF_Info_DeadManSwitch.description>
+
+  <!-- EN: artificial life -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <FFF_Info_ArtificialOrganism.label>vie artificielle</FFF_Info_ArtificialOrganism.label>
+
+  <!-- EN: A bio-engineered artificial living construct. Its wounds regenerate over time on their own, and when its energy runs low it can eat to recharge instead of needing a charger. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <FFF_Info_ArtificialOrganism.description>Une construction vivante artificielle issue du génie biologique. Ses blessures se régénèrent seules avec le temps et, à court d'énergie, elle peut manger pour se recharger au lieu d'utiliser un chargeur.</FFF_Info_ArtificialOrganism.description>
+
+  <!-- EN: self-repair -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <FFF_Info_MechHeal.label>autoréparation</FFF_Info_MechHeal.label>
+
+  <!-- EN: While this condition is present the mechanoid slowly repairs its own damage over time without a mechanitor. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <FFF_Info_MechHeal.description>Tant que cet état est présent, le mécanoïde répare lentement ses propres dégâts sans mechanitor.</FFF_Info_MechHeal.description>
+
+  <!-- EN: ceramic plating -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <FFF_Info_ProtectiveShield.label>blindage céramique</FFF_Info_ProtectiveShield.label>
+
+  <!-- EN: Disposable armor with its own hit points. Incoming damage is absorbed by the plating until its durability is exhausted, after which it breaks and must be replaced. Larger mechs can carry more plates. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <FFF_Info_ProtectiveShield.description>Un blindage jetable avec ses propres points de vie. Il absorbe les dégâts reçus jusqu'à épuisement de sa durabilité, puis se brise et doit être remplacé. Les méchas plus grands peuvent porter plus de plaques.</FFF_Info_ProtectiveShield.description>
+
+  <!-- EN: mech modification -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <FFF_Info_MechModification.label>modification de mécha</FFF_Info_MechModification.label>
+
+  <!-- EN: This item is a modification module for mechanoids. Open a mech's modification window, pick a body slot and queue the install; a colonist then fits it. Each slot holds one module, and some modules can be stacked or merged up to a limit. Modules can be removed later. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <FFF_Info_MechModification.description>Cet objet est un module de modification pour mécanoïdes. Ouvrez la fenêtre de modification d'un mécanoïde, choisissez un emplacement et programmez l'installation ; un colon s'en charge ensuite. Chaque emplacement accueille un module, et certains modules peuvent être cumulés ou fusionnés dans une certaine limite. Les modules peuvent être retirés plus tard.</FFF_Info_MechModification.description>
+
+  <!-- EN: command relay -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <FFF_Info_CommandRelay.label>relais de commandement</FFF_Info_CommandRelay.label>
+
+  <!-- EN: A command unit. It ignores its mechanitor's control range entirely, and other mechanoids near it are treated as within range as well. On expeditions away from the mechanitor the relay radius shrinks with distance on the world map, down to a minimum once too far away. While drafted it shows its current coverage on the map. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <FFF_Info_CommandRelay.description>Une unité de commandement. Elle ignore totalement la portée de contrôle de son mechanitor, et les autres mécanoïdes proches sont aussi considérés à portée. En expédition loin du mechanitor, le rayon du relais diminue avec la distance sur la carte du monde, jusqu'à un minimum. Mobilisée, elle affiche sa couverture sur la carte.</FFF_Info_CommandRelay.description>
+
+  <!-- EN: control relay -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <FFF_Info_SubRelay.label>relais de contrôle</FFF_Info_SubRelay.label>
+
+  <!-- EN: Extends mechanoid control range around it — for every mechanitor, not just one. As a building it works while powered, in working order and owned by your colony; as apparel it works while worn by one of your pawns. Some relays cover the whole map. The coverage ring is shown while a drafted mech is selected. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <FFF_Info_SubRelay.description>Étend la portée de contrôle des mécanoïdes autour de lui, pour tous les mechanitors. En bâtiment, il fonctionne s'il est alimenté, en état de marche et à votre colonie ; en vêtement, s'il est porté par l'un de vos personnages. Certains relais couvrent toute la carte. Le cercle de couverture s'affiche quand un mécanoïde mobilisé est sélectionné.</FFF_Info_SubRelay.description>
+
+  <!-- EN: signal attenuation -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <FFF_Info_MechanitorRange.label>atténuation du signal</FFF_Info_MechanitorRange.label>
+
+  <!-- EN: While drafted, this mechanoid's performance depends on how far it is from its mechanitor. Close by it suffers little; the further away, the heavier the penalty, reaching its worst when the mechanitor is on another map. The penalty clears as soon as the mech is undrafted. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <FFF_Info_MechanitorRange.description>Mobilisé, ce mécanoïde est d'autant moins performant qu'il est loin de son mechanitor. À proximité, il est peu pénalisé ; plus il s'éloigne, plus la pénalité est forte, et elle est maximale quand le mechanitor est sur une autre carte. Elle disparaît dès que le mécanoïde est démobilisé.</FFF_Info_MechanitorRange.description>
+
+  <!-- EN: weapon imprint -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <FFF_Info_WeaponImprint.label>empreinte d'arme</FFF_Info_WeaponImprint.label>
+
+  <!-- EN: The first weapon this mechanoid equips is imprinted into its adaptive systems. The longer it keeps using that weapon type the higher its imprint level grows, granting increasing bonuses; switching to a different weapon type discards the imprint. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <FFF_Info_WeaponImprint.description>La première arme que ce mécanoïde équipe s'imprime dans ses systèmes adaptatifs. Plus il utilise ce type d'arme, plus son niveau d'empreinte augmente, avec des bonus croissants ; changer de type d'arme efface l'empreinte.</FFF_Info_WeaponImprint.description>
+
+  <!-- EN: apparel support -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <FFF_Info_MechApparel.label>port de vêtements</FFF_Info_MechApparel.label>
+
+  <!-- EN: This mechanoid can wear apparel. Some apparel layers are blocked by its frame and cannot be equipped. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <FFF_Info_MechApparel.description>Ce mécanoïde peut porter des vêtements. Certaines couches sont bloquées par sa structure et ne peuvent pas être équipées.</FFF_Info_MechApparel.description>
+
+</LanguageData>

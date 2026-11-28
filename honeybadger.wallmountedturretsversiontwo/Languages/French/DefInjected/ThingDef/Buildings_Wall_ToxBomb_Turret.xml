@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Wall Toxic Bomb Turret -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <WallToxBombTurret.label>tourelle murale à bombes tox</WallToxBombTurret.label>
+
+  <!-- EN: A launcher designed to shoot toxic bombs over long distances, designed to impair static organic attckers. The toxic buildup is slow but will be lethal to those that stay in the cloud for too long. Worlds dominated by Wasters use these turrets for defence against invading glitterworld force. Will not explode when damaged.\n	\nThis weapon has been modified to launch shells over long distances using special rifling, its extremely effective at long ranges, but at short ranges this weapon is extremely ineffective and can cause lethal toxic-buildup to those near it. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <WallToxBombTurret.description>Un lanceur conçu pour tirer des bombes tox à longue distance, afin d'affaiblir les assaillants organiques immobiles. L'accumulation toxique est lente, mais mortelle pour ceux qui restent trop longtemps dans le nuage. Les mondes dominés par les pestilents utilisent ces tourelles pour se défendre contre les forces d'invasion des mondes avancés. N'explose pas quand elle est endommagée.\n\nCette arme a été modifiée pour tirer des obus à longue distance grâce à des rayures spéciales : elle est extrêmement efficace à longue portée, mais très inefficace à courte portée, et peut provoquer une accumulation toxique mortelle chez ceux qui sont près d'elle.</WallToxBombTurret.description>
+
+  <!-- EN: Shots until magazine empty -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <WallToxBombTurret.comps.CompRefuelable.fuelLabel>Tirs avant vidage du chargeur</WallToxBombTurret.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Toxshells shots remaining -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <WallToxBombTurret.comps.CompRefuelable.fuelGizmoLabel>Tirs d'obus toxiques restants</WallToxBombTurret.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Magazine need replacing -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <WallToxBombTurret.comps.CompRefuelable.outOfFuelMessage>Le chargeur doit être remplacé</WallToxBombTurret.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: Toxic Bomb -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <Bullet_WallToxBombTurret.label>bombe tox</Bullet_WallToxBombTurret.label>
+
+  <!-- EN: Wall Toxic Launcher Turret -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <Wall_ToxBomb_Turret_Gun.label>tourelle murale à bombes tox</Wall_ToxBomb_Turret_Gun.label>
+
+  <!-- EN: A Toxic Bomb Launcher built onto a turret. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Wall_ToxBomb_Turret_Gun.description>Un lanceur de bombes tox monté sur une tourelle.</Wall_ToxBomb_Turret_Gun.description>
+
+  <!-- EN: Wall Toxic Launcher Turret -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <Wall_ToxBomb_Turret_Gun.verbs.Verb_Shoot.label>tourelle murale à bombes tox</Wall_ToxBomb_Turret_Gun.verbs.Verb_Shoot.label>
+
+</LanguageData>

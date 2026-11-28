@@ -1,0 +1,44 @@
+﻿Mod : ProgressionLESS: Storage [cruesoe.progressionlessstorage]  — version jeu 1.6
+Entrées defs : 35, Keyed : 3
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : [sbz] Neat Storage, Hospitality: Vending machines, Adaptive Primitive Storage, Vanilla Furniture Expanded - Art, Vanilla Factions Expanded - Medieval 2, Cargo Holds, [sbz] Gravship Storage, [sbz] Fridge, Reel's Expanded Storage, More Prop Categories, Ponpeco Furnitures : Sci-Fi, ReBuild: Doors and Corners, [sbz] Bookcase, Manipulator Beam Emitter, ProgressionLESS: Furniture, Progression: Furniture, Vanilla Factions Expanded - Tribals, Vanilla Furniture Expanded
+Note : Defs du mod : 11 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 24
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 30 entrées en plus du mod seul
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+    24  ThingDef
+     8  ResearchProjectDef
+     3  StatDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Adaptive Storage Framework/AdjustStoredWeaponRotation.xml: PostInheritanceOperation.Patch
+  Adaptive Storage Framework/EnhanceFixedStorageSettings.xml: PostInheritanceOperation.Patch
+  ReBuild: Doors and Corners/Options_Patches_Doors.xml: ModSettingsFramework.PatchOperationModOption
+  ReBuild: Doors and Corners/Options_Patches_Floor.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/TerrainDef[@Name="RB_TileGrateMetalBase" or defName="RB_SterileGrateTile"]/pathCost
+  ReBuild: Doors and Corners/Options_Patches_General.xml: ModSettingsFramework.PatchOperationModOption
+  ReBuild: Doors and Corners/Options_Patches_Walls.xml: ModSettingsFramework.PatchOperationRadioButtons
+  ReBuild: Doors and Corners/Options_Patches_Walls.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/ThingDef[defName="RB_OverwallArmor"]/statBases/MaxHitPoints
+  ReBuild: Doors and Corners/Options_Patches_Walls.xml: ModSettingsFramework.PatchOperationModOption
+  ReBuild: Doors and Corners/Options_Patches_Walls.xml: ReBuildDoorsAndCorners.ReBuild_DiagonalWallToggles
+  ReBuild: Doors and Corners/Anomaly-Toggleable-Patches.xml: ModSettingsFramework.PatchOperationModOption
+  ReBuild: Doors and Corners/Toggleable-Patches_DubsSkylights.xml: ModSettingsFramework.PatchOperationModOption
+  ReBuild: Doors and Corners/Toggleable-Patches_RaiseTheRoof.xml: ModSettingsFramework.PatchOperationModOption
+
+== Types de def introuvables (DLL absente ?) ==
+  VFEProps.PropDef (mod cruesoe.progressionlessstorage) : type introuvable, repli sur les champs usuels
+  ReplaceLib.ReplacerDef (mod ferny.progressionfurniture) : type introuvable, repli sur les champs usuels
+
+== Avertissements ==
+  ParentName introuvable : OwlFridgeBase (def ThingDef/OwlFridgeVendingMachine)
+  ParentName introuvable : FridgeBase (def ThingDef/RimFridgeVendingMachine)
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchProjectDef\Patches_Core Research Projects.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchProjectDef\Patches_clocks_researchproject.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchProjectDef\Patches_royalty_researchprojects.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchProjectDef\Patches_Biotech_ResearchProjects.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchProjectDef\Patches_steves doors research project.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchProjectDef\Patches_vefurniture_researchprojects.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchProjectDef\Patches_appliances_researchprojects.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchProjectDef\Patches_ballgames_researchprojects.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchProjectDef\Patches_MergedResearch.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_Intro_Wimp.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_PawnLend.xml

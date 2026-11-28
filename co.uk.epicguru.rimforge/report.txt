@@ -1,0 +1,45 @@
+﻿Mod : RimForge [co.uk.epicguru.rimforge]  — version jeu 1.6
+Entrées defs : 274, Keyed : 198
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Achievements Expanded
+Note : Defs du mod : 274 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 71 entrées en plus du mod seul
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+   101  ThingDef
+    46  AchievementsExpanded.AchievementDef
+    27  HediffDef
+    18  RecipeDef
+    18  ThoughtDef
+    12  ResearchProjectDef
+    10  RimForge.AlloyDef
+     9  CombatExtended.AmmoDef
+     8  DamageDef
+     8  TerrainDef
+     6  TraitDef
+     2  StuffCategoryDef
+     2  ThingCategoryDef
+     2  WorkGiverDef
+     2  RimForge.Achievements.Rewards.Reward_GainFavor
+     1  StatCategoryDef
+     1  AchievementsExpanded.AchievementTabDef
+     1  CombatExtended.AmmoSetDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  RimForge/CE-Ranged-StablePistol.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  RimForge/CE-Ranged-StableRifle.xml: CombatExtended.PatchOperationMakeGunCECompatible
+
+== Types de def introuvables (DLL absente ?) ==
+  CombatExtended.AmmoSetDef (mod co.uk.epicguru.rimforge) : type introuvable, repli sur les champs usuels
+  CombatExtended.AmmoDef (mod co.uk.epicguru.rimforge) : type introuvable, repli sur les champs usuels
+
+== Champs texte non marqués ignorés (top 40) ==
+      23  AchievementDef.texPath
+       2  CompProperties_WirelessPower.buildingName
+
+== Avertissements ==
+  ParentName introuvable : SmallAmmoBase (def ThingDef/5x35mmCaselessBase)
+  ParentName introuvable : Base556x45mmNATOBullet (def ThingDef/5x35mmCaselessBaseBullet)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo5x35mmCaseless_FMJ)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo5x35mmCaseless_AP)
+  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo5x35mmCaseless_Sabot)

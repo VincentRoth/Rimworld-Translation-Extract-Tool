@@ -1,0 +1,50 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>questName->Wreck of [fleetName]</li>
+    <li>questName(skyOrbit==false)->Fall of [fleetName]</li>
+    <li>questName(skyOrbit==true)->Drift of [fleetName]</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [fleetName] -->
+  <AsuNib_Sky_LostFleet.questNameRules.rulesStrings>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+  </AsuNib_Sky_LostFleet.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription(skyTorn==false)->[skyOpening]\n\nThey were built by [colonyName], a colony from another world.\n\n[skyInstruction]</li>
+    <li>questDescription(skyTorn==true)->[skyOpening]\n\nThey were built by [colonyName], a colony from another world. The rift could not hold all of the fleet. Parts of the hulls came through. The rest is gone.\n\n[skyInstruction]</li>
+    <li>skyOpening(skyOrbit==false)->We have found a fleet that should not exist. [fleetName], [hullCount] gravships in all, came through an archotech rift together and crashed on the planet. Nothing aboard is answering.</li>
+    <li>skyOpening(skyOrbit==true)->We have found a fleet of gravships drifting in orbit. [fleetName], [hullCount] gravships in all, came through an archotech rift together and has not moved since. Nothing aboard is answering.</li>
+    <li>skyStrip(skyOrbit==false)->Strip the hulls for anything worth taking.</li>
+    <li>skyStrip(skyOrbit==true)->Fly to the wrecks and strip them.</li>
+    <li>skyInstruction(skyFleetMod==true)->[skyStrip] Claim their grav engines to fly the ships home as a fleet.</li>
+    <li>skyInstruction(skyFleetMod==false)->[skyStrip] Only one gravship can fly at a time, so these hulls are salvage. A claimed grav engine can be uninstalled and carried home.</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [skyOpening] [colonyName] [skyInstruction] [fleetName] [hullCount] [skyStrip] -->
+  <AsuNib_Sky_LostFleet.questDescriptionRules.rulesStrings>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+  </AsuNib_Sky_LostFleet.questDescriptionRules.rulesStrings>
+
+  <!-- EN: Quest expired: [resolvedQuestName] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <AsuNib_Sky_LostFleet.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>Quête expirée : [resolvedQuestName]</AsuNib_Sky_LostFleet.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: Scavengers have stripped [fleetName] bare. The quest [resolvedQuestName] has expired. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [fleetName] [resolvedQuestName] -->
+  <AsuNib_Sky_LostFleet.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>TODO</AsuNib_Sky_LostFleet.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
+
+</LanguageData>

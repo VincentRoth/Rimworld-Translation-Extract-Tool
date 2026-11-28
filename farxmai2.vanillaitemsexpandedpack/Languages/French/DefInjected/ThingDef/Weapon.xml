@@ -1,0 +1,57 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: anti-material shot -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <Bullet_FiftyCal.label>balle antimatériel</Bullet_FiftyCal.label>
+
+  <!-- EN: anti-material rifle -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <FWE_AntiMaterialRifle.label>fusil antimatériel</FWE_AntiMaterialRifle.label>
+
+  <!-- EN: The anti-material rifle first appeared in one of the distant worlds. The rifle uses 50-caliber rounds and requires precise aiming, which makes it slightly less effective against agile opponents and small targets.\n\nInitially, this model of weapon was developed for defense against the heavily armed forces of mechanoids, since one hit from this rifle can disable the chassis of the centipede. However, already in the first battles it turned out that this weapon fights no worse with the limbs of humanoids.\n\nIncredible armor penetration, demage and renge, but very low fire rate. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <FWE_AntiMaterialRifle.description>Le fusil antimatériel est apparu sur l'un des mondes lointains. Il tire des balles de calibre 50 et exige une visée précise, ce qui le rend un peu moins efficace contre les adversaires agiles et les petites cibles.\n\nCe modèle a d'abord été conçu pour se défendre contre les forces lourdement armées des mécanoïdes : un seul tir peut mettre hors d'usage le châssis d'un centipède. Dès les premières batailles, on s'est pourtant aperçu qu'il venait tout aussi bien à bout des membres des humanoïdes.\n\nPénétration d'armure, dégâts et portée incroyables, mais cadence de tir très faible.</FWE_AntiMaterialRifle.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <FWE_AntiMaterialRifle.tools.stock.label>crosse</FWE_AntiMaterialRifle.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <FWE_AntiMaterialRifle.tools.barrel.label>canon</FWE_AntiMaterialRifle.tools.barrel.label>
+
+  <!-- EN: anti-material rifle -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <FWE_AntiMaterialRifle.verbs.Verb_Shoot.label>fusil antimatériel</FWE_AntiMaterialRifle.verbs.Verb_Shoot.label>
+
+  <!-- EN: mech charge shot -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <Bullet_MechRifleCharge.label>tir à charge mécanoïde</Bullet_MechRifleCharge.label>
+
+  <!-- EN: charge mech-based rifle -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <FWE_MechRifle.label>fusil à charge mécanoïde</FWE_MechRifle.label>
+
+  <!-- EN: A rifle developed by the best minds of the Empire based on the charge lance. While retaining the basic principle of mech weapons, the engineers were able to encase the railgun in a convenient stock equipped with optics, significantly increasing the radius of destruction of targets and accelerating the projectile to the maximum possible speeds.\n\nThis weapon has significantly more damage and range than its predecessor, but takes longer to reload. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <FWE_MechRifle.description>Un fusil mis au point par les meilleurs esprits de l'Empire à partir de la lance-charges. Tout en conservant le principe de base des armes mécanoïdes, les ingénieurs ont logé le canon électromagnétique dans une crosse pratique munie d'une optique, ce qui augmente nettement la portée et accélère le projectile jusqu'à la plus grande vitesse possible.\n\nCette arme inflige bien plus de dégâts et porte bien plus loin que son prédécesseur, mais se recharge plus lentement.</FWE_MechRifle.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <FWE_MechRifle.tools.stock.label>crosse</FWE_MechRifle.tools.stock.label>
+
+  <!-- EN: charge mech-based rifle -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <FWE_MechRifle.verbs.Verb_Shoot.label>fusil à charge mécanoïde</FWE_MechRifle.verbs.Verb_Shoot.label>
+
+</LanguageData>

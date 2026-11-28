@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>sent->[RECIPIENT_nameDef] accepted [INITIATOR_nameDef]'s advances.</li>
+    <li>sent->[RECIPIENT_nameDef] returned [INITIATOR_nameDef]'s teasing.</li>
+    <li>sent->[RECIPIENT_nameDef] became aroused and agreed.</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [RECIPIENT_nameDef] [INITIATOR_nameDef] -->
+  <SEX_LovinYes.rulePack.rulesStrings>
+    <li>sent->[RECIPIENT_nameDef] a accepté les avances de [INITIATOR_nameDef].</li>
+    <li>sent->[RECIPIENT_nameDef] a répondu aux taquineries de [INITIATOR_nameDef].</li>
+    <li>sent->Émoustillé{RECIPIENT_gender ? : e}, [RECIPIENT_nameDef] a accepté.</li>
+  </SEX_LovinYes.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>sent->[RECIPIENT_nameDef] rejected [INITIATOR_nameDef]'s advances.</li>
+    <li>sent->[RECIPIENT_nameDef] ignored the advance.</li>
+    <li>sent->[RECIPIENT_nameDef] was not in the mood.</li>
+    <li>sent->[RECIPIENT_nameDef] turned [RECIPIENT_possessive] back.</li>
+    <li>sent->[RECIPIENT_nameDef] turned away.</li>
+    <li>sent->[RECIPIENT_nameDef] did not respond.</li>
+    <li>sent->[RECIPIENT_nameDef] turned [INITIATOR_objective] down.</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [RECIPIENT_nameDef] [INITIATOR_nameDef] [RECIPIENT_possessive] [INITIATOR_objective] -->
+  <SEX_LovinNo.rulePack.rulesStrings>
+    <li>sent->[RECIPIENT_nameDef] a repoussé les avances de [INITIATOR_nameDef].</li>
+    <li>sent->[RECIPIENT_nameDef] a ignoré les avances.</li>
+    <li>sent->[RECIPIENT_nameDef] n'était pas d'humeur.</li>
+    <li>sent->[RECIPIENT_nameDef] a tourné le dos.</li>
+    <li>sent->[RECIPIENT_nameDef] s'est détourné{RECIPIENT_gender ? : e}.</li>
+    <li>sent->[RECIPIENT_nameDef] n'a pas répondu.</li>
+    <li>sent->[RECIPIENT_nameDef] a éconduit [INITIATOR_nameDef].</li>
+  </SEX_LovinNo.rulePack.rulesStrings>
+
+</LanguageData>

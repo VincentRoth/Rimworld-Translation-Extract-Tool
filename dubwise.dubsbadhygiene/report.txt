@@ -1,0 +1,128 @@
+﻿Mod : Dubs Bad Hygiene [dubwise.dubsbadhygiene]  — version jeu 1.6
+Entrées defs : 500, Keyed : 234
+Note : Defs du mod : 500 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
+Note : ATTENTION traduction déjà fournie par le mod. Le mod embarque déjà une traduction (French) : 450 clés defs + 163 Keyed. Couverture des textes extraits : 473/734 (64 %) ; défs probablement couvertes par d'anciennes clés indexées : 25 ; manquantes : 236.
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+   150  ThingDef
+    63  WorkGiverDef
+    56  ThoughtDef
+    52  DubsBadHygiene.DubsModOptions
+    48  ResearchProjectDef
+    42  HediffDef
+    32  JobDef
+    14  TerrainDef
+    12  TraitDef
+     9  RecipeDef
+     6  NeedDef
+     6  StatDef
+     3  RoomRoleDef
+     2  DesignationCategoryDef
+     2  ThingCategoryDef
+     1  JoyKindDef
+     1  ResearchTabDef
+     1  DesignatorDropdownGroupDef
+
+== Traduction déjà fournie par le mod ==
+  Le mod embarque déjà une traduction (French) : 450 clés defs + 163 Keyed. Couverture des textes extraits : 473/734 (64 %) ; défs probablement couvertes par d'anciennes clés indexées : 25 ; manquantes : 236.
+  Anciennes clés indexées dans la traduction du mod : 86 (le jeu les accepte, mais elles ne suivent pas les noms de handle actuels).
+  Clés du mod ne correspondant à aucune entrée extraite (obsolètes ou noms différents) : 56
+    ~ Architect_Hygiene.description
+    ~ Architect_Hygiene.label
+    ~ BiosolidFertilizer.description
+    ~ BiosolidFertilizer.label
+    ~ BladderRateB.label
+    ~ BladderRateB.tip
+    ~ ColdBath.stages.Cold_Bath.description
+    ~ ColdBath.stages.Cold_Bath.label
+    ~ ColdShower.stages.Cold_Shower.description
+    ~ ColdShower.stages.Cold_Shower.label
+    ~ ColdWater.stages.Cold_Water.description
+    ~ ColdWater.stages.Cold_Water.label
+    ~ DrankUrine.stages.Drank_Urine.description
+    ~ DrankUrine.stages.Drank_Urine.label
+    ~ ElectricBoiler.comps.CompBoiler.GizmoLabel
+    ~ emptyLatrine.gerund
+    ~ emptyLatrine.label
+    ~ emptyLatrine.verb
+    ~ FilthFaeces.description
+    ~ GasBoiler.comps.CompBoiler.GizmoLabel
+    ~ HotBath.stages.Hot_Bath.description
+    ~ HotBath.stages.Hot_Bath.label
+    ~ HotShower.stages.Hot_Shower.description
+    ~ HotShower.stages.Hot_Shower.label
+    ~ HygieneMisc.description
+    ~ HygieneMisc.label
+    ~ HygieneRate.label
+    ~ HygieneRate.tip
+    ~ LoadFridge.reportString
+    ~ LogBoiler.comps.CompBoiler.GizmoLabel
+  Entrées extraites sans traduction dans le mod : 155 defs, 81 Keyed
+       34  ThingDef  ex: BionicBladder.label
+       24  DubsBadHygiene.DubsModOptions  ex: HygieneRateD.label
+       24  WorkGiverDef  ex: PlaceFertilizer.label
+       18  ThoughtDef  ex: DrankUrine.stages.drank_urine.label
+       17  HediffDef  ex: Washing.description
+       14  TerrainDef  ex: DBHMosaicTile.label
+        8  JobDef  ex: DrainWaterTankJob.reportString
+        6  RecipeDef  ex: InstallBionicBladder.label
+        4  ResearchProjectDef  ex: SpacerHygieneRecycling.label
+        4  TraitDef  ex: Hygienic.degreeDatas.germaphobe.labelFemale
+        1  RoomRoleDef  ex: SaunaRoom.label
+        1  DesignatorDropdownGroupDef  ex: DBH_Floor_Tile_Mosaic.label
+    Keyed : dbh.Things
+    Keyed : dbh.Terrain
+    Keyed : dbh.Environment
+    Keyed : dbh.Pollution
+    Keyed : dbh.Sewagecontamination
+    Keyed : DBH.requiresSaunaRoom
+    Keyed : DBH.HeatedPool
+    Keyed : DBH.CantUsePool
+    Keyed : DBH.PoolRaining
+    Keyed : DBH.PoolTooCold
+    Keyed : DBHPrisonWater
+    Keyed : DBHPrisonWaterEx
+    Keyed : DBHVacuum
+    Keyed : WellNeedsIce
+    Keyed : NoWaterTowers
+    Keyed : DBHExtractorFrozen
+    Keyed : MessageWaterDiseaseContaminated
+    Keyed : dbh.Animalsonly
+    Keyed : ChangeOccupancyRestriction
+    Keyed : ChangeOccupancyRestrictionDesc
+  Entrées dont la clé exacte manque mais que d'anciennes clés indexées couvrent peut-être : 25
+    ? Diarrhea.stages.major.label
+    ? Diarrhea.stages.initial.label
+    ? Dysentery.stages.minor.label
+    ? Dysentery.stages.major.label
+    ? Dysentery.stages.extreme.label
+    ? Cholera.stages.minor.label
+    ? Cholera.stages.major.label
+    ? Cholera.stages.extreme-0.label
+    ? Cholera.stages.extreme-1.label
+    ? DrankCleanWater.stages.refreshed.label
+    ? DrankCleanWater.stages.refreshed.description
+    ? DrankDirtyWater.stages.drank_filthy_water.label
+    ? DrankDirtyWater.stages.drank_filthy_water.description
+    ? HygieneLevel.stages.filthy.label
+    ? HygieneLevel.stages.filthy.description
+    ? HygieneLevel.stages.grimy.label
+    ? HygieneLevel.stages.grimy.description
+    ? HygieneLevel.stages.clean.label
+    ? HygieneLevel.stages.clean.description
+    ? HygieneLevel.stages.squeaky_clean.label
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Dubs Bad Hygiene/HygienePatches.xml: DubsBadHygiene.PatchOperationAddDesignator  xpath=*/DesignationCategoryDef[defName = "Temperature"]/specialDesignatorClasses
+
+== Champs texte non marqués ignorés (top 40) ==
+     266  DubsModOption.label
+      28  DubsModOptions.AddonPack
+      14  PollutionType.defName
+       6  Exemptions.BodyDefs
+       4  Exemptions.Hediffs
+
+== Avertissements ==
+  Traduction fournie illisible C:\Program Files (x86)\Steam\steamapps\workshop\content\294100\836308268\1.6\Languages\French\DefInjected\ThingDef\Buildings5_Floors.xml: Root element is missing.

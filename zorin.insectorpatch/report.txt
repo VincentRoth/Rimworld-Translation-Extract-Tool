@@ -1,0 +1,63 @@
+﻿Mod : VRE Insector rebalanced [zorin.insectorpatch]  — version jeu 1.6
+Entrées defs : 29, Keyed : 0
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Factions Expanded - Insectoids 2, Vanilla Gravship Expanded - Chapter 2, Alpha Animals
+Note : Defs du mod : 10 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 19
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 17 entrées en plus du mod seul
+Note : Aucun dossier Languages/English/Keyed dans le mod.
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+    25  GeneDef
+     4  HediffDef
+
+== Types de def introuvables (DLL absente ?) ==
+  AchievementsExpanded.AchievementDef (mod oskarpotocki.vfe.insectoid2) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementTabDef (mod oskarpotocki.vfe.insectoid2) : type introuvable, repli sur les champs usuels
+  VSE.Expertise.ExpertiseDef (mod vanillaexpanded.gravship) : type introuvable, repli sur les champs usuels
+  VanillaPsycastsExpanded.PsycasterPathDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.Reward_MapIncident (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
+  VSEWW.RewardDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
+
+== Champs texte non marqués ignorés (top 40) ==
+       5  GeneExtension.backgroundPathEndogenes
+       5  GeneExtension.backgroundPathXenogenes
+
+== Avertissements ==
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_VenomSpit)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SummonBlackScarab)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SummonBlackSpelopede)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_StrengthenInsect)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SummonBlackSpider)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SummonMammothWorm)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SummonBlackQueen)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SummonHive)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SummonEyeling)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_OcularSprout)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_StrikeEyes)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_EyeEruption)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SummonOcularOriginator)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SummonEyelingHorde)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_GreaterOcularSprout)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_Slice)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_ClawFrenzy)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_DisablingStrike)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_Skewer)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_Charge)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_ChargeAndSkewer)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_EmpBlow)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SpinCut)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_LegSkip)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_KO)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_FatalBlow)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_ChemfuelNodules)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_Hover)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_FungalSkin)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_WebSlinging)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_LightSustenance)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_AcidSpit)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_Laser)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_Electrify)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_Regeneration)
+  ParentName introuvable : BiomesCore_SaltWaterAnimal (def ThingDef/AA_Fangsquid)
+  ParentName introuvable : VG_ResourceBase (def ThingDef/RB_SpunSynthreadSilk)
+  ParentName introuvable : VG_ResourceBase (def ThingDef/RB_SpunHyperweaveSilk)

@@ -1,0 +1,20 @@
+﻿Mod : Progression: Vehicles [ferny.progressionvehicles]  — version jeu 1.6
+Entrées defs : 245, Keyed : 80
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Snow Crawler (Continued), Vanilla Vehicles Expanded, Vanilla Vehicles Expanded - Tier 3, Engine Industries, Progression: Furniture, Vanilla Factions Expanded - Tribals, ReplaceLib, Vanilla Vehicles Expanded - Upgrades
+Note : Defs du mod : 68 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 175
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 104 entrées en plus du mod seul
+Note : Textes pris dans la traduction anglaise du mod (absents du XML des defs) : 2
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+   152  ThingDef
+    92  ResearchProjectDef
+     1  ResearchTabDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Vehicle Framework/Paratroopers.xml: Vehicles.PatchOperationFeature
+  Vehicle Framework/VehicleTraderStock.xml: Vehicles.PatchOperationFeature
+
+== Champs texte non marqués ignorés (top 40) ==
+       2  ReplaceData.replace
+       2  ReplaceData.with

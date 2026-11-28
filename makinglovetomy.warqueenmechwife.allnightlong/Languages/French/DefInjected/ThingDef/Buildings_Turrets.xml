@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: makeshift charge turret -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <SEX_MakeshiftChargeTurret.label>tourelle à charge de fortune</SEX_MakeshiftChargeTurret.label>
+
+  <!-- EN: A mechanoid turret repurposed for human use by a mechanitor. It cannot lock onto targets at very short ranges and consumes a lot of power -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SEX_MakeshiftChargeTurret.description>Une tourelle mécanoïde réaffectée à un usage humain par un mechanitor. Elle ne peut pas viser les cibles très proches et consomme beaucoup d'énergie.</SEX_MakeshiftChargeTurret.description>
+
+  <!-- EN: Shots until capacitator change -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~41 car. (EN: 30) max=41 -->
+  <SEX_MakeshiftChargeTurret.comps.CompRefuelable.fuelLabel>Tirs avant changement de condensateur</SEX_MakeshiftChargeTurret.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Capacitator durability -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <SEX_MakeshiftChargeTurret.comps.CompRefuelable.fuelGizmoLabel>Usure du condensateur</SEX_MakeshiftChargeTurret.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Needs new capacitator -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <SEX_MakeshiftChargeTurret.comps.CompRefuelable.outOfFuelMessage>Nouveau condensateur requis</SEX_MakeshiftChargeTurret.comps.CompRefuelable.outOfFuelMessage>
+
+</LanguageData>

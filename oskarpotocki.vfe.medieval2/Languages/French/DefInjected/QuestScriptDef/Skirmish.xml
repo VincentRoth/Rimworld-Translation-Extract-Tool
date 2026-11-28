@@ -1,0 +1,89 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>questName->[askerFaction_name] requests aid</li>
+    <li>questName->[askerFaction_name]'s [skirmish]</li>
+    <li>questName->Aid [askerFaction_name] in battle</li>
+    <li>questName->[askerFaction_name] clashes with [enemy_faction_name]</li>
+    <li>questName->[askerFaction_name]'s fight</li>
+    <li>questName->Battle for [askerFaction_name]</li>
+    <li>questName->[askerFaction_name]'s call to arms</li>
+    <li>questName->Defend [askerFaction_name]</li>
+    <li>questName->Support [askerFaction_name]</li>
+    <li>questName->[askerFaction_name]'s Skirmish</li>
+    <li>skirmish->Skirmish</li>
+    <li>skirmish->Battle</li>
+    <li>skirmish->Clash</li>
+    <li>skirmish->Conflict</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [askerFaction_name] [skirmish] [enemy_faction_name] -->
+  <VFEM2_OpportunitySite_Skirmish.questNameRules.rulesStrings>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+  </VFEM2_OpportunitySite_Skirmish.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription->[asker_nameFull], [asker_faction_leaderTitle] of [asker_faction_name], has requested our help in a skirmish against [siteFaction_name].\n\nA small force from [askerFaction_name] is engaging a larger group of [siteFaction_pawnsPlural]. The friendlies will attack immediately upon arrival, but their chances of victory without our help are slim.\n\nThis is an opportunity to strengthen our bond with [askerFaction_name]. However, the enemy force is significant, and this battle will not be without risk.\n\n\nAllied forces include:\n[FriendlyUnitList]\n\n\nEnemies from [siteFaction_name]:\n[EnemyUnitList]</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [asker_nameFull] [asker_faction_leaderTitle] [asker_faction_name] [siteFaction_name] [askerFaction_name] [siteFaction_pawnsPlural] [FriendlyUnitList] [EnemyUnitList] -->
+  <VFEM2_OpportunitySite_Skirmish.questDescriptionRules.rulesStrings>
+    <li>TODO</li>
+  </VFEM2_OpportunitySite_Skirmish.questDescriptionRules.rulesStrings>
+
+  <!-- EN: Quest expired: [resolvedQuestName] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <VFEM2_OpportunitySite_Skirmish.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>Quête expirée : [resolvedQuestName]</VFEM2_OpportunitySite_Skirmish.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: The allied faction was defeated in the skirmish. The quest [resolvedQuestName] has expired. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <VFEM2_OpportunitySite_Skirmish.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>TODO</VFEM2_OpportunitySite_Skirmish.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
+
+  <!-- EN: Quest failed: [resolvedQuestName] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancienthydroponicfarmfacilities.mo) : à relire -->
+  <VFEM2_OpportunitySite_Skirmish.root.nodes.siteDestroyed.node.nodes.Letter.label.slateRef>Quête échouée : [resolvedQuestName]</VFEM2_OpportunitySite_Skirmish.root.nodes.siteDestroyed.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: After leaving the site, the battle resolved itself without your help. The quest [resolvedQuestName] has ended. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <VFEM2_OpportunitySite_Skirmish.root.nodes.siteDestroyed.node.nodes.Letter.text.slateRef>TODO</VFEM2_OpportunitySite_Skirmish.root.nodes.siteDestroyed.node.nodes.Letter.text.slateRef>
+
+  <!-- EN: Payment arrived -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancienthydroponicfarmfacilities.mo) : à relire -->
+  <VFEM2_OpportunitySite_Skirmish.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.customLetterLabel.slateRef>Paiement arrivé</VFEM2_OpportunitySite_Skirmish.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.customLetterLabel.slateRef>
+
+  <!-- EN: You have defeated the enemy forces!\n\nThe payment from [asker_faction_name] has arrived. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [asker_faction_name] -->
+  <VFEM2_OpportunitySite_Skirmish.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.customLetterText.slateRef>TODO</VFEM2_OpportunitySite_Skirmish.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.customLetterText.slateRef>
+
+  <!-- EN: [asker_faction_royalFavorLabel] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [asker_faction_royalFavorLabel] -->
+  <VFEM2_OpportunitySite_Skirmish.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.nodeIfChosenPawnSignalUsed.label.slateRef>TODO</VFEM2_OpportunitySite_Skirmish.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.nodeIfChosenPawnSignalUsed.label.slateRef>
+
+  <!-- EN: These colonists participated in the victory for the quest [resolvedQuestName]. [asker_definite] wants to know who should receive the [royalFavorReward_amount] [asker_faction_royalFavorLabel] for this service. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] [asker_definite] [royalFavorReward_amount] [asker_faction_royalFavorLabel] -->
+  <VFEM2_OpportunitySite_Skirmish.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.nodeIfChosenPawnSignalUsed.text.slateRef>TODO</VFEM2_OpportunitySite_Skirmish.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.nodeIfChosenPawnSignalUsed.text.slateRef>
+
+</LanguageData>

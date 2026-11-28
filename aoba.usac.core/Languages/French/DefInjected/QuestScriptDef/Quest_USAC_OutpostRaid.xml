@@ -1,0 +1,152 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>questName->[target] [operation]</li>
+    <li>questName->[asker_faction_name] [operation]</li>
+    <li>questName->USAC [operation]: [target]</li>
+    <li>target(targetRelation==hostile)->Hostile Outpost</li>
+    <li>target(targetRelation==hostile)->Enemy Camp</li>
+    <li>target(targetRelation==hostile)->Rogue Base</li>
+    <li>target(targetRelation==hostile)->Forward Post</li>
+    <li>target(targetRelation==neutral)->Resort Camp</li>
+    <li>target(targetRelation==neutral)->Retreat Site</li>
+    <li>target(targetRelation==neutral)->Remote Lodge</li>
+    <li>target(targetRelation==neutral)->Frontier Outpost</li>
+    <li>operation(targetRelation==hostile)->Sweep</li>
+    <li>operation(targetRelation==hostile)->Raid</li>
+    <li>operation(targetRelation==hostile)->Cleanup</li>
+    <li>operation(targetRelation==hostile)->Elimination</li>
+    <li>operation(targetRelation==hostile)->Clearance</li>
+    <li>operation(targetRelation==neutral)->Special Op</li>
+    <li>operation(targetRelation==neutral)->Disposal</li>
+    <li>operation(targetRelation==neutral)->Sanction</li>
+    <li>operation(targetRelation==neutral)->Directive</li>
+    <li>operation(targetRelation==neutral)->Clean Sweep</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [target] [operation] [asker_faction_name] -->
+  <USAC_OpportunitySite_OutpostRaid.questNameRules.rulesStrings>
+    <li>questName-&gt;[operation] : [target]</li>
+    <li>questName-&gt;[asker_faction_name] : [operation]</li>
+    <li>questName-&gt;USAC, [operation] : [target]</li>
+    <li>target(targetRelation==hostile)-&gt;avant-poste hostile</li>
+    <li>target(targetRelation==hostile)-&gt;camp ennemi</li>
+    <li>target(targetRelation==hostile)-&gt;base rebelle</li>
+    <li>target(targetRelation==hostile)-&gt;poste avancé</li>
+    <li>target(targetRelation==neutral)-&gt;camp de villégiature</li>
+    <li>target(targetRelation==neutral)-&gt;lieu de retraite</li>
+    <li>target(targetRelation==neutral)-&gt;pavillon isolé</li>
+    <li>target(targetRelation==neutral)-&gt;avant-poste frontalier</li>
+    <li>operation(targetRelation==hostile)-&gt;ratissage</li>
+    <li>operation(targetRelation==hostile)-&gt;raid</li>
+    <li>operation(targetRelation==hostile)-&gt;nettoyage</li>
+    <li>operation(targetRelation==hostile)-&gt;élimination</li>
+    <li>operation(targetRelation==hostile)-&gt;déblaiement</li>
+    <li>operation(targetRelation==neutral)-&gt;opération spéciale</li>
+    <li>operation(targetRelation==neutral)-&gt;liquidation</li>
+    <li>operation(targetRelation==neutral)-&gt;sanction</li>
+    <li>operation(targetRelation==neutral)-&gt;directive</li>
+    <li>operation(targetRelation==neutral)-&gt;grand ménage</li>
+  </USAC_OpportunitySite_OutpostRaid.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription(usacRelation==neutral)->A low-level liaison of [asker_faction_name] has contacted you via encrypted channel. A hostile outpost belonging to [siteFaction_name] has been identified near your position. Their [siteFaction_pawnsPlural] have been [hostileAction] [asker_faction_name]'s [targetAsset] in the region.\n\n[asker_faction_name] demands you to assault and eliminate all hostiles at the site. In return, they will provide compensation for the operation. According to recon data, [sitePart0_description].</li>
+    <li>questDescription(usacRelation==ally,targetRelation==hostile)->A liaison of [asker_faction_name] has contacted you via encrypted channel. A hostile outpost belonging to [siteFaction_name] has been identified near your position. Their [siteFaction_pawnsPlural] have been [hostileAction] [asker_faction_name]'s [targetAsset] in the region.\n\n[asker_faction_name] is requesting you to assault and eliminate all hostiles at the site. In return, they will provide compensation for the operation. According to recon data, [sitePart0_description].</li>
+    <li>questDescription(usacRelation==ally,targetRelation==neutral)->A senior liaison of [asker_faction_name] has contacted you via encrypted channel. An outpost belonging to [siteFaction_name] has been identified near your position. Their [siteFaction_pawnsPlural] have been assessed as a target of strategic value to [asker_faction_name].\n\n[asker_faction_name] is requesting your assistance to assault and eliminate everyone at the site. In return, they will provide compensation for the operation. According to recon data, [sitePart0_description].</li>
+    <li>hostileAction->disrupting</li>
+    <li>hostileAction->harassing</li>
+    <li>hostileAction->raiding</li>
+    <li>hostileAction->ambushing</li>
+    <li>hostileAction->intercepting</li>
+    <li>targetAsset->logistics and supply routes</li>
+    <li>targetAsset->forward outposts</li>
+    <li>targetAsset->comm relays</li>
+    <li>targetAsset->resource convoys</li>
+    <li>targetAsset->patrol units</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [asker_faction_name] [siteFaction_name] [siteFaction_pawnsPlural] [hostileAction] [targetAsset] [sitePart0_description] -->
+  <USAC_OpportunitySite_OutpostRaid.questDescriptionRules.rulesStrings>
+    <li>questDescription(usacRelation==neutral)-&gt;Un agent de liaison subalterne de [asker_faction_name] vous a contacté par canal chiffré. Un avant-poste hostile appartenant à [siteFaction_name] a été repéré près de votre position. Ses [siteFaction_pawnsPlural] [hostileAction] [targetAsset] de [asker_faction_name] dans la région.\n\n[asker_faction_name] exige que vous donniez l'assaut et éliminiez tous les hostiles sur place. En échange, l'opération sera rétribuée. D'après les données de reconnaissance, [sitePart0_description].</li>
+    <li>questDescription(usacRelation==ally,targetRelation==hostile)-&gt;Un agent de liaison de [asker_faction_name] vous a contacté par canal chiffré. Un avant-poste hostile appartenant à [siteFaction_name] a été repéré près de votre position. Ses [siteFaction_pawnsPlural] [hostileAction] [targetAsset] de [asker_faction_name] dans la région.\n\n[asker_faction_name] vous demande de donner l'assaut et d'éliminer tous les hostiles sur place. En échange, l'opération sera rétribuée. D'après les données de reconnaissance, [sitePart0_description].</li>
+    <li>questDescription(usacRelation==ally,targetRelation==neutral)-&gt;Un agent de liaison haut placé de [asker_faction_name] vous a contacté par canal chiffré. Un avant-poste appartenant à [siteFaction_name] a été repéré près de votre position. Ses [siteFaction_pawnsPlural] ont été jugés comme une cible de valeur stratégique pour [asker_faction_name].\n\n[asker_faction_name] sollicite votre aide pour donner l'assaut et éliminer tous les occupants du site. En échange, l'opération sera rétribuée. D'après les données de reconnaissance, [sitePart0_description].</li>
+    <li>hostileAction-&gt;perturbent</li>
+    <li>hostileAction-&gt;harcèlent</li>
+    <li>hostileAction-&gt;attaquent</li>
+    <li>hostileAction-&gt;prennent en embuscade</li>
+    <li>hostileAction-&gt;interceptent</li>
+    <li>targetAsset-&gt;les voies logistiques et d'approvisionnement</li>
+    <li>targetAsset-&gt;les avant-postes</li>
+    <li>targetAsset-&gt;les relais de communication</li>
+    <li>targetAsset-&gt;les convois de ressources</li>
+    <li>targetAsset-&gt;les unités de patrouille</li>
+  </USAC_OpportunitySite_OutpostRaid.questDescriptionRules.rulesStrings>
+
+  <!-- EN: Operation compromised: [resolvedQuestName] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <USAC_OpportunitySite_OutpostRaid.root.nodes.EnemyEscaped.node.nodes.Letter.label.slateRef>Opération compromise : [resolvedQuestName]</USAC_OpportunitySite_OutpostRaid.root.nodes.EnemyEscaped.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: Hostiles have escaped from the target site. The operation has been compromised. [siteFaction_name] will learn of your attack. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [siteFaction_name] -->
+  <USAC_OpportunitySite_OutpostRaid.root.nodes.EnemyEscaped.node.nodes.Letter.text.slateRef>Des hostiles se sont échappés du site visé. L'opération est compromise : [siteFaction_name] apprendra votre attaque.</USAC_OpportunitySite_OutpostRaid.root.nodes.EnemyEscaped.node.nodes.Letter.text.slateRef>
+
+  <!-- EN: Quest expired: [resolvedQuestName] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <USAC_OpportunitySite_OutpostRaid.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>Quête expirée : [resolvedQuestName]</USAC_OpportunitySite_OutpostRaid.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: The target outpost has relocated. The operation [resolvedQuestName] has been canceled. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <USAC_OpportunitySite_OutpostRaid.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>L'avant-poste visé a été déplacé. L'opération [resolvedQuestName] est annulée.</USAC_OpportunitySite_OutpostRaid.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
+
+  <!-- EN: Quest failed: [resolvedQuestName] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancienthydroponicfarmfacilities.mo) : à relire -->
+  <USAC_OpportunitySite_OutpostRaid.root.nodes.siteDestroyed.node.nodes.Letter.label.slateRef>Quête échouée : [resolvedQuestName]</USAC_OpportunitySite_OutpostRaid.root.nodes.siteDestroyed.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: The target outpost has detected your approach and dispersed. The operation [resolvedQuestName] has failed. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <USAC_OpportunitySite_OutpostRaid.root.nodes.siteDestroyed.node.nodes.Letter.text.slateRef>L'avant-poste visé a repéré votre approche et s'est dispersé. L'opération [resolvedQuestName] a échoué.</USAC_OpportunitySite_OutpostRaid.root.nodes.siteDestroyed.node.nodes.Letter.text.slateRef>
+
+  <!-- EN: USAC payment arrived -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <USAC_OpportunitySite_OutpostRaid.root.nodes.allKilledSignal.node.nodes.GiveRewards.customLetterLabel.slateRef>Paiement de l'USAC arrivé</USAC_OpportunitySite_OutpostRaid.root.nodes.allKilledSignal.node.nodes.GiveRewards.customLetterLabel.slateRef>
+
+  <!-- EN: You have eliminated the target outpost!\n\nUSAC has sent the agreed compensation from [asker_faction_name]. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [asker_faction_name] -->
+  <USAC_OpportunitySite_OutpostRaid.root.nodes.allKilledSignal.node.nodes.GiveRewards.customLetterText.slateRef>Vous avez éliminé l'avant-poste visé !\n\nL'USAC a envoyé la rétribution convenue de la part de [asker_faction_name].</USAC_OpportunitySite_OutpostRaid.root.nodes.allKilledSignal.node.nodes.GiveRewards.customLetterText.slateRef>
+
+  <!-- EN: siteFaction -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
+  <USAC_OpportunitySite_OutpostRaid.root.nodes.USAC_GetEnemyFaction.storeFactionAs.slateRef>siteFaction</USAC_OpportunitySite_OutpostRaid.root.nodes.USAC_GetEnemyFaction.storeFactionAs.slateRef>
+
+  <!-- EN: targetRelation -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
+  <USAC_OpportunitySite_OutpostRaid.root.nodes.USAC_GetEnemyFaction.storeRelationAs.slateRef>targetRelation</USAC_OpportunitySite_OutpostRaid.root.nodes.USAC_GetEnemyFaction.storeRelationAs.slateRef>
+
+  <!-- EN: sitePartDefs -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
+  <USAC_OpportunitySite_OutpostRaid.root.nodes.USAC_GetEnemyFaction.storeSitePartsAs.slateRef>sitePartDefs</USAC_OpportunitySite_OutpostRaid.root.nodes.USAC_GetEnemyFaction.storeSitePartsAs.slateRef>
+
+  <!-- EN: <rulesStrings><li TKey="USAC_SitePart_NeutralOutpost">root(priority=1,sitePart==USAC_NeutralOutpost)-&gt;there's an outpost at the site guarded by (*Threat)[enemiesCount] [enemiesLabel](/Threat)</li><li TKey="USAC_SitePart_BanditCamp">root(priority=1,sitePart==BanditCamp)-&gt;there's a bandit camp at the site guarded by (*Threat)[enemiesCount] [enemiesLabel](/Threat)</li><li TKey="USAC_SitePart_Outpost">root(priority=1,sitePart==Outpost)-&gt;there's an enemy outpost at the site guarded by (*Threat)[enemiesCount] [enemiesLabel](/Threat)</li><li TKey="USAC_SitePart_Fallback">root-&gt;there's a [label]</li></rulesStrings> -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
+  <!-- Conserver tels quels : <rulesStrings> <li TKey="USAC_SitePart_NeutralOutpost"> [enemiesCount] [enemiesLabel] </li> <li TKey="USAC_SitePart_BanditCamp"> <li TKey="USAC_SitePart_Outpost"> <li TKey="USAC_SitePart_Fallback"> [label] </rulesStrings> -->
+  <USAC_OpportunitySite_OutpostRaid.root.nodes.GenerateSite.singleSitePartRules.slateRef>
+    <rulesStrings>
+      <li>root(priority=1,sitePart==USAC_NeutralOutpost)-&gt;il y a un avant-poste gardé par (*Threat)[enemiesCount] [enemiesLabel](/Threat) dans cette zone</li>
+      <li>root(priority=1,sitePart==BanditCamp)-&gt;il y a un camp de bandits gardé par (*Threat)[enemiesCount] [enemiesLabel](/Threat) dans cette zone</li>
+      <li>root(priority=1,sitePart==Outpost)-&gt;il y a un avant-poste ennemi gardé par (*Threat)[enemiesCount] [enemiesLabel](/Threat) dans cette zone</li>
+      <li>root-&gt;on y trouve : [label]</li>
+    </rulesStrings>
+  </USAC_OpportunitySite_OutpostRaid.root.nodes.GenerateSite.singleSitePartRules.slateRef>
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <USAC_OpportunitySite_OutpostRaid.USAC_LetterLabelOutpostExpired.slateRef>Quête expirée : [resolvedQuestName]</USAC_OpportunitySite_OutpostRaid.USAC_LetterLabelOutpostExpired.slateRef> EN: Quest expired: [resolvedQuestName] -->
+
+</LanguageData>

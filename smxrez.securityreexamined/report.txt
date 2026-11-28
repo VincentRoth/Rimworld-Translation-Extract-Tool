@@ -1,0 +1,78 @@
+﻿Mod : Security: Re-Examined [smxrez.securityreexamined]  — version jeu 1.6
+Entrées defs : 32, Keyed : 0
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Weapons Expanded, Alpha Prefabs, Fortifications - Industrial, Vanilla Furniture Expanded - Security
+Note : Defs du mod : 32 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
+Note : Aucun dossier Languages/English/Keyed dans le mod.
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+    32  ThingDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Alpha Prefabs/DevModePatch.xml: AlphaPrefabs.PatchOperationModOption
+  Alpha Prefabs/noCatalogModePatch.xml: AlphaPrefabs.PatchOperationNoCatalogMode
+  Fortifications - Industrial/XMLEPatch.xml: XmlExtensions.OptionalPatch
+
+== Types de def introuvables (DLL absente ?) ==
+  AchievementsExpanded.AchievementDef (mod vanillaexpanded.vwe) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementTabDef (mod vanillaexpanded.vwe) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.Reward_EnemyRaid (mod vanillaexpanded.vwe) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.Reward_MapIncident (mod vanillaexpanded.vwe) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.Reward_RandomEvent (mod vanillaexpanded.vwe) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.Reward_RandomQuestItem (mod vanillaexpanded.vwe) : type introuvable, repli sur les champs usuels
+  CombatExtended.AmmoSetDef (mod aoba.fortress.industrial) : type introuvable, repli sur les champs usuels
+  CombatExtended.AmmoDef (mod aoba.fortress.industrial) : type introuvable, repli sur les champs usuels
+  CombatExtended.AmmoCategoryDef (mod aoba.fortress.industrial) : type introuvable, repli sur les champs usuels
+  XmlExtensions.SettingsMenuDef (mod aoba.fortress.industrial) : type introuvable, repli sur les champs usuels
+
+== Avertissements ==
+  ParentName introuvable : BaseExplosiveBullet (def ThingDef/BaseFT105mmHowitzerShell)
+  ParentName introuvable : HeavyAmmoBase (def ThingDef/128x958mmRShellBase)
+  ParentName introuvable : BaseExplosiveBullet (def ThingDef/Base128x958mmRBullet)
+  ParentName introuvable : CannonAmmoRecipeBase (def RecipeDef/MakeAmmo_128x958mmR_AP)
+  ParentName introuvable : CannonAmmoRecipeBase (def RecipeDef/MakeAmmo_128x958mmR_APHE)
+  ParentName introuvable : CannonAmmoRecipeBase (def RecipeDef/MakeAmmo_128x958mmR_HE)
+  ParentName introuvable : CannonAmmoRecipeBase (def RecipeDef/MakeAmmo_128x958mmR_EMP)
+  ParentName introuvable : BaseExplosiveBullet (def ThingDef/BaseFT155mmHowitzerShell)
+  ParentName introuvable : 15cmNebelwerferBase (def ThingDef/Ammo_15cmNebelwerfer_Smoke)
+  ParentName introuvable : 15cmNebelwerferBase (def ThingDef/Ammo_15cmNebelwerfer_EMP)
+  ParentName introuvable : 15cmNebelwerferBase (def ThingDef/Ammo_15cmNebelwerfer_Toxic)
+  ParentName introuvable : Base130mmType63 (def ThingDef/Bullet_FT_15cmNebelwerfer_HE)
+  ParentName introuvable : Base130mmType63 (def ThingDef/Bullet_FT_15cmNebelwerfer_Smoke)
+  ParentName introuvable : Base130mmType63 (def ThingDef/Bullet_FT_15cmNebelwerfer_EMP)
+  ParentName introuvable : Base130mmType63 (def ThingDef/Bullet_FT_15cmNebelwerfer_Toxic)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_15cmNebelwerfer_Smoke)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_15cmNebelwerfer_EMP)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_15cmNebelwerfer_Toxic)
+  ParentName introuvable : Ammo37x223mmRBase (def ThingDef/Ammo_37x223mmR_Canister)
+  ParentName introuvable : Ammo37x223mmRBase (def ThingDef/Ammo_37x223mmR_Shrapnel)
+  ParentName introuvable : Ammo37x223mmRBase (def ThingDef/Ammo_37x223mmR_APDS)
+  ParentName introuvable : Ammo37x223mmRBase (def ThingDef/Ammo_37x223mmR_EMP)
+  ParentName introuvable : Ammo37x223mmRBase (def ThingDef/Ammo_37x223mmR_AP-HE)
+  ParentName introuvable : Ammo37x223mmRBase (def ThingDef/Ammo_37x223mmR_Incendiary)
+  ParentName introuvable : Base37x223mmRBullet (def ThingDef/Bullet_FT_37x223mmR_AP)
+  ParentName introuvable : Base37x223mmRBullet (def ThingDef/Bullet_FT_37x223mmR_HE)
+  ParentName introuvable : Base37x223mmRBullet (def ThingDef/Bullet_FT_37x223mmR_Canister)
+  ParentName introuvable : Base37x223mmRBullet (def ThingDef/Bullet_FT_37x223mmR_Shrapnel)
+  ParentName introuvable : Base37x223mmRBullet (def ThingDef/Bullet_FT_37x223mmR_APDS)
+  ParentName introuvable : Base37x223mmRBullet (def ThingDef/Bullet_FT_37x223mmR_EMP)
+  ParentName introuvable : Base37x223mmRBullet (def ThingDef/Bullet_FT_37x223mmR_AP-HE)
+  ParentName introuvable : Base37x223mmRBullet (def ThingDef/Bullet_FT_37x223mmR_Incendiary)
+  ParentName introuvable : BaseFragment (def ThingDef/Fragment_FT_Spark)
+  ParentName introuvable : BaseFragment (def ThingDef/Fragment_FT_ShrapnelPellet)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_37x223mmR_Canister)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_37x223mmR_Shrapnel)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_37x223mmR_APDS)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_37x223mmR_EMP)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_37x223mmR_AP-HE)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_37x223mmR_Incendiary)
+  ParentName introuvable : BiomesCore_FloatingGarden (def TerrainDef/FloatinggardenConcrete)
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ThingDef\Patches_FT_Security_AutoTurrets_CE.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ThingDef\Patches_FT_Security_Deployable_CE.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ThingDef\Patches_FT_Security_Heavy_CE.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ThingDef\Patches_FT_Security_Light_CE.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ThingDef\Patches_FT_Security_Medium_CE.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_Intro_Wimp.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_PawnLend.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchProjectDef\Patches_ResearchProjects_Various.xml

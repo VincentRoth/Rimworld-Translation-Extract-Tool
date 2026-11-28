@@ -1,0 +1,43 @@
+﻿Mod : Hospitality: Storefront [adamas.storefront]  — version jeu 1.6
+Entrées defs : 39, Keyed : 20
+Note : Defs du mod : 38 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
+Note : Textes pris dans la traduction anglaise du mod (absents du XML des defs) : 1
+Note : ATTENTION traduction déjà fournie par le mod. Le mod embarque déjà une traduction (French) : 29 clés defs + 16 Keyed. Couverture des textes extraits : 30/59 (51 %) ; défs probablement couvertes par d'anciennes clés indexées : 15 ; manquantes : 14.
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+    22  ThoughtDef
+     6  WorkGiverDef
+     6  WorkTypeDef
+     4  JobDef
+     1  JoyKindDef
+
+== Traduction déjà fournie par le mod ==
+  Le mod embarque déjà une traduction (French) : 29 clés defs + 16 Keyed. Couverture des textes extraits : 30/59 (51 %) ; défs probablement couvertes par d'anciennes clés indexées : 15 ; manquantes : 14.
+  Anciennes clés indexées dans la traduction du mod : 15 (le jeu les accepte, mais elles ne suivent pas les noms de handle actuels).
+  Clés du mod ne correspondant à aucune entrée extraite (obsolètes ou noms différents) : 0
+  Entrées extraites sans traduction dans le mod : 10 defs, 4 Keyed
+        7  ThoughtDef  ex: Storefront_Serviced.stages.awful_service.labelSocial
+        2  JobDef  ex: Storefront_StandBy.reportString
+        1  JoyKindDef  ex: Shopping.label
+    Keyed : GuestBoughtItem
+    Keyed : GuestTookFreeItem
+    Keyed : SettingStandByOnlyWhenCustomers
+    Keyed : SettingStandByOnlyWhenCustomersTooltip
+  Entrées dont la clé exacte manque mais que d'anciennes clés indexées couvrent peut-être : 15
+    ? Storefront_Serviced.stages.awful_service.label
+    ? Storefront_Serviced.stages.bad_service.label
+    ? Storefront_Serviced.stages.decent_service.label
+    ? Storefront_Serviced.stages.good_service.label
+    ? Storefront_Serviced.stages.excellent_service.label
+    ? Storefront_ServicedMood.stages.had_awful_service.label
+    ? Storefront_ServicedMood.stages.had_awful_service.description
+    ? Storefront_ServicedMood.stages.had_bad_service.label
+    ? Storefront_ServicedMood.stages.had_bad_service.description
+    ? Storefront_ServicedMood.stages.had_decent_service.label
+    ? Storefront_ServicedMood.stages.had_decent_service.description
+    ? Storefront_ServicedMood.stages.had_good_service.label
+    ? Storefront_ServicedMood.stages.had_good_service.description
+    ? Storefront_ServicedMood.stages.had_excellent_service.label
+    ? Storefront_ServicedMood.stages.had_excellent_service.description

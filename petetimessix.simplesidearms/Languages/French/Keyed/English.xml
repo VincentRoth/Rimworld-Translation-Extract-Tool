@@ -1,0 +1,959 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Simple Sidearms -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <SimpleSidearms_ModTitle>Simple Sidearms</SimpleSidearms_ModTitle>
+
+  <!-- EN: First time running Simple Sidearms?\n\nThis icon indicates the mod's settings have not been configured yet. It will go away when the settings menu is first accessed.\n\nClick to go to settings now. -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <FirstTimeSettingsWarning>Première utilisation de Simple Sidearms ?\n\nCette icône indique que les réglages du mod n'ont pas encore été faits. Elle disparaîtra à la première ouverture du menu de réglages.\n\nCliquez pour ouvrir les réglages.</FirstTimeSettingsWarning>
+
+  <!-- EN:  -->
+  <!-- Contexte: Description / infobulle -->
+  <ActiveTab_desc></ActiveTab_desc>
+
+  <!-- EN: Configuration tabs -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <ActiveTab_title>Onglets de configuration</ActiveTab_title>
+
+  <!-- EN: Should pawns switch tools/weapons with statboosts for their current job? -->
+  <!-- Contexte: Description / infobulle -->
+  <ToolAutoSwitch_desc>Les colons changent-ils d'outil ou d'arme pour profiter d'un bonus dans leur travail ?</ToolAutoSwitch_desc>
+
+  <!-- EN: Tool use autoswitch -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <ToolAutoSwitch_title>Changement d'outil automatique</ToolAutoSwitch_title>
+
+  <!-- EN: Should pawns automatically switch to a higher DPS melee weapon? -->
+  <!-- Contexte: Description / infobulle -->
+  <OptimalMelee_desc>Les colons passent-ils automatiquement à une arme de mêlée au meilleur DPS ?</OptimalMelee_desc>
+
+  <!-- EN: Use best melee weapon -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <OptimalMelee_title>Meilleure arme de mêlée</OptimalMelee_title>
+
+  <!-- EN: Should pawns switch to their melee sidearms when attacked in melee? -->
+  <!-- Contexte: Description / infobulle -->
+  <CQCAutoSwitch_desc>Les colons sortent-ils leur arme de mêlée secondaire quand ils sont attaqués en mêlée ?</CQCAutoSwitch_desc>
+
+  <!-- EN: Melee combat autoswitch -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <CQCAutoSwitch_title>Changement auto. en mêlée</CQCAutoSwitch_title>
+
+  <!-- EN: Should pawns switch even when they are not using a weapon? -->
+  <!-- Contexte: Description / infobulle -->
+  <CQCFistSwitch_desc>Les colons changent-ils d'arme même s'ils n'en utilisent pas ?</CQCFistSwitch_desc>
+
+  <!-- EN: Unarmed combat autoswitch -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <CQCFistSwitch_title>Changement auto. à mains nues</CQCFistSwitch_title>
+
+  <!-- EN: Should pawns only react to attacks from their current target? -->
+  <!-- Contexte: Description / infobulle -->
+  <CQCTargetOnly_desc>Les colons réagissent-ils seulement aux attaques de leur cible actuelle ?</CQCTargetOnly_desc>
+
+  <!-- EN: Switch only on attacks from target -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~47 car. (EN: 34) max=47 -->
+  <CQCTargetOnly_title>Réagir seulement aux attaques de la cible</CQCTargetOnly_title>
+
+  <!-- EN: In which situations might pawns fumble and drop their weapon instead of moving it to their inventory? -->
+  <!-- Contexte: Description / infobulle -->
+  <DropMode_desc>Dans quelles situations les colons peuvent-ils lâcher leur arme par maladresse au lieu de la ranger ?</DropMode_desc>
+
+  <!-- EN: Weapon fumble criteria -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <DropMode_title>Quand lâcher son arme</DropMode_title>
+
+  <!-- EN: Chance to avoid weapon fumble -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~40 car. (EN: 29) max=40 -->
+  <FumbleRecoveryChance_title>Chance de ne pas lâcher son arme</FumbleRecoveryChance_title>
+
+  <!-- EN: Vertical axis is chance to avoid fumbling\nHorizontal axis is melee or ranged skill (whichever is better) -->
+  <FumbleRecoveryChance_hint>L'axe vertical est la chance de ne pas lâcher son arme\nL'axe horizontal est la compétence en mêlée ou en tir (la meilleure des deux)</FumbleRecoveryChance_hint>
+
+  <!-- EN: After having dropped a weapon, auto-re-equip it after combat once out of immediate danger. -->
+  <!-- Contexte: Description / infobulle -->
+  <ReEquipOutOfCombat_desc>Après avoir lâché une arme, la reprendre automatiquement une fois le danger immédiat passé.</ReEquipOutOfCombat_desc>
+
+  <!-- EN: Re-equip dropped weapons -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <ReEquipOutOfCombat_title>Reprendre les armes lâchées</ReEquipOutOfCombat_title>
+
+  <!-- EN: Auto-re-equip will find the best weapon available (instead of the closest) -->
+  <!-- Contexte: Description / infobulle -->
+  <ReEquipBest_desc>La reprise automatique cherche la meilleure arme disponible (au lieu de la plus proche)</ReEquipBest_desc>
+
+  <!-- EN: Re-equip best available -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <ReEquipBest_title>Reprendre la meilleure arme</ReEquipBest_title>
+
+  <!-- EN: Auto-re-equip weapons even in combat, when not actively fighting. -->
+  <!-- Contexte: Description / infobulle -->
+  <ReEquipInCombat_desc>Reprendre automatiquement les armes même en combat, hors d'un affrontement direct.</ReEquipInCombat_desc>
+
+  <!-- EN: Re-equip during combat -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <ReEquipInCombat_title>Reprendre pendant le combat</ReEquipInCombat_title>
+
+  <!-- EN: Disallow auto-equip of dangerous weapons (molotov cocktails, frag grenades, rocket launchers, etc.) -->
+  <!-- Contexte: Description / infobulle -->
+  <SkipDangerousWeapons_desc>Interdit l'équipement automatique d'armes dangereuses (cocktails Molotov, grenades à fragmentation, lance-roquettes, etc.)</SkipDangerousWeapons_desc>
+
+  <!-- EN: Skip dangerous weapons -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <SkipDangerousWeapons_title>Ignorer les armes dangereuses</SkipDangerousWeapons_title>
+
+  <!-- EN: Disallow auto-equip of EMP weapons (note that pawns will only consider auto-equipping these when fighting mechanoids anyway). -->
+  <!-- Contexte: Description / infobulle -->
+  <SkipEMPWeapons_desc>Interdit l'équipement automatique d'armes IEM (les colons ne l'envisagent de toute façon que contre les mécanoïdes).</SkipEMPWeapons_desc>
+
+  <!-- EN: Skip EMP weapons -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <SkipEMPWeapons_title>Ignorer les armes IEM</SkipEMPWeapons_title>
+
+  <!-- EN: Keep sidearms in the right inventory when returning from caravans. (Experimental, implemented by XT-0xFF @Github) -->
+  <!-- Contexte: Description / infobulle -->
+  <PreserveInventoryInCaravans_desc>Garde les armes secondaires dans le bon inventaire au retour des caravanes. (Expérimental, par XT-0xFF @Github)</PreserveInventoryInCaravans_desc>
+
+  <!-- EN: Preserve sideams through caravans -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~45 car. (EN: 33) max=45 -->
+  <PreserveInventoryInCaravans_title>Garder les armes secondaires en caravane</PreserveInventoryInCaravans_title>
+
+  <!-- EN: Hide sideams in caravan dialogs, to prevent accidentaly selling them. (Experimental, implemented by XT-0xFF @Github) -->
+  <!-- Contexte: Description / infobulle -->
+  <HideSidearmsInCaravanDialogs_desc>Masque les armes secondaires dans les fenêtres de caravane, pour éviter de les vendre par erreur. (Expérimental, par XT-0xFF @Github)</HideSidearmsInCaravanDialogs_desc>
+
+  <!-- EN: Hide sidearms in caravan dialogs -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~44 car. (EN: 32) max=44 -->
+  <HideSidearmsInCaravanDialogs_title>Masquer les armes secondaires en caravane</HideSidearmsInCaravanDialogs_title>
+
+  <!-- EN: Show alerts for colonists that remember having sidearms that they no longer have and can't find a replacement for. -->
+  <!-- Contexte: Description / infobulle -->
+  <ShowAlertsMissingSidearm_desc>Affiche une alerte pour les colons qui se souviennent d'armes secondaires qu'ils n'ont plus et ne peuvent pas remplacer.</ShowAlertsMissingSidearm_desc>
+
+  <!-- EN: Show missing sidearm alerts -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <ShowAlertsMissingSidearm_title>Alertes d'armes secondaires manquantes</ShowAlertsMissingSidearm_title>
+
+  <!-- EN: Play sounds when swapping weapons. -->
+  <!-- Contexte: Description / infobulle -->
+  <SidearmsPlaySounds_desc>Joue un son au changement d'arme.</SidearmsPlaySounds_desc>
+
+  <!-- EN: Play sounds -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <SidearmsPlaySounds_title>Jouer les sons</SidearmsPlaySounds_title>
+
+  <!-- EN: Show a dev tool gizmo that reveals the selected pawns internal state. -->
+  <!-- Contexte: Description / infobulle -->
+  <ShowBrainscope_desc>Affiche un outil de développement qui montre l'état interne du colon sélectionné.</ShowBrainscope_desc>
+
+  <!-- EN: Show Brainscope -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <ShowBrainscope_title>Afficher Brainscope</ShowBrainscope_title>
+
+  <!-- EN: Allow usage of weapons that are normally blocked (such as persona weapons, biocoded weapons, and Ideology role-restricted weapons) - see XKCD #1172 -->
+  <!-- Contexte: Description / infobulle -->
+  <AllowBlockedWeaponUse_desc>Autorise les armes normalement bloquées (armes à persona, armes biocodées, armes interdites par un rôle d'Ideology), voir XKCD n° 1172</AllowBlockedWeaponUse_desc>
+
+  <!-- EN: Allow use of blocked weapons -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~39 car. (EN: 28) max=39 -->
+  <AllowBlockedWeaponUse_title>Autoriser les armes bloquées</AllowBlockedWeaponUse_title>
+
+  <!-- EN:  -->
+  <!-- Contexte: Description / infobulle -->
+  <LimitCarryInfo_desc></LimitCarryInfo_desc>
+
+  <!-- EN: Always limited by pawn's carry capacity -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~53 car. (EN: 39) max=53 -->
+  <LimitCarryInfo_title>Toujours limité par la capacité de charge du colon</LimitCarryInfo_title>
+
+  <!-- EN:  -->
+  <!-- Contexte: Description / infobulle -->
+  <CEOverrideInfo_desc></CEOverrideInfo_desc>
+
+  <!-- EN: Disabled in favor of CE's system. -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~45 car. (EN: 33) max=45 -->
+  <CEOverrideInfo_title>Désactivé au profit du système de CE.</CEOverrideInfo_title>
+
+  <!-- EN: Total sidearms limit mode -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <LimitModeAmount_title>Limite totale d'armes secondaires</LimitModeAmount_title>
+
+  <!-- EN: Total melee sidearms limit mode -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~43 car. (EN: 31) max=43 -->
+  <LimitModeAmountMelee_title>Limite totale d'armes de mêlée secondaires</LimitModeAmountMelee_title>
+
+  <!-- EN: Total ranged sidearms limit mode -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~44 car. (EN: 32) max=44 -->
+  <LimitModeAmountRanged_title>Limite totale d'armes à distance second.</LimitModeAmountRanged_title>
+
+  <!-- EN: What restrictions are there on all sidearms. -->
+  <!-- Contexte: Description / infobulle -->
+  <LimitModeAmount_desc>Les limites de l'ensemble des armes secondaires.</LimitModeAmount_desc>
+
+  <!-- EN: What restrictions are there on all melee sidearms. -->
+  <!-- Contexte: Description / infobulle -->
+  <LimitModeAmountMelee_desc>Les limites de l'ensemble des armes de mêlée secondaires.</LimitModeAmountMelee_desc>
+
+  <!-- EN: What restrictions are there on all ranged sidearms. -->
+  <!-- Contexte: Description / infobulle -->
+  <LimitModeAmountRanged_desc>Les limites de l'ensemble des armes à distance secondaires.</LimitModeAmountRanged_desc>
+
+  <!-- EN: Single sidearm limit mode -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <LimitModeSingle_title>Limite par arme secondaire</LimitModeSingle_title>
+
+  <!-- EN: Single melee sidearm limit mode -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~43 car. (EN: 31) max=43 -->
+  <LimitModeSingleMelee_title>Limite par arme de mêlée secondaire</LimitModeSingleMelee_title>
+
+  <!-- EN: Single ranged sidearm limit mode -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~44 car. (EN: 32) max=44 -->
+  <LimitModeSingleRanged_title>Limite par arme à distance secondaire</LimitModeSingleRanged_title>
+
+  <!-- EN: What restrictions are there on individual sidearms. -->
+  <!-- Contexte: Description / infobulle -->
+  <LimitModeSingle_desc>Les limites de chaque arme secondaire.</LimitModeSingle_desc>
+
+  <!-- EN: What restrictions are there on individual melee sidearms. -->
+  <!-- Contexte: Description / infobulle -->
+  <LimitModeSingleMelee_desc>Les limites de chaque arme de mêlée secondaire.</LimitModeSingleMelee_desc>
+
+  <!-- EN: What restrictions are there on individual ranged sidearms. -->
+  <!-- Contexte: Description / infobulle -->
+  <LimitModeSingleRanged_desc>Les limites de chaque arme à distance secondaire.</LimitModeSingleRanged_desc>
+
+  <!-- EN: Total sidearms limit mode -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <LimitModeAmountTotal_title>Limite totale d'armes secondaires</LimitModeAmountTotal_title>
+
+  <!-- EN: What restrictions are there on all sidearms. -->
+  <!-- Contexte: Description / infobulle -->
+  <LimitModeAmountTotal_desc>Les limites de l'ensemble des armes secondaires.</LimitModeAmountTotal_desc>
+
+  <!-- EN: Maximum total mass of sidearms a pawn can carry. -->
+  <!-- Contexte: Description / infobulle -->
+  <MaximumMassAmountAbsolute_desc>Masse totale maximale d'armes secondaires qu'un colon peut porter.</MaximumMassAmountAbsolute_desc>
+
+  <!-- EN: Max. mass of sidearms -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <MaximumMassAmountAbsolute_title>Masse max. des armes second.</MaximumMassAmountAbsolute_title>
+
+  <!-- EN: Maximum total mass of sidearms a pawn can carry relative to their carry capacity. -->
+  <!-- Contexte: Description / infobulle -->
+  <MaximumMassAmountRelative_desc>Masse totale maximale d'armes secondaires qu'un colon peut porter, par rapport à sa capacité de charge.</MaximumMassAmountRelative_desc>
+
+  <!-- EN: Max. mass of sidearms -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <MaximumMassAmountRelative_title>Masse max. des armes second.</MaximumMassAmountRelative_title>
+
+  <!-- EN: Maximum mass of a single sidearm a pawn can carry. -->
+  <!-- Contexte: Description / infobulle -->
+  <MaximumMassSingleAbsolute_desc>Masse maximale d'une arme secondaire qu'un colon peut porter.</MaximumMassSingleAbsolute_desc>
+
+  <!-- EN: Max. mass per sidearm -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <MaximumMassSingleAbsolute_title>Masse max. par arme second.</MaximumMassSingleAbsolute_title>
+
+  <!-- EN: Maximum mass of a single sidearm a pawn can carry relative to their carry capacity. -->
+  <!-- Contexte: Description / infobulle -->
+  <MaximumMassSingleRelative_desc>Masse maximale d'une arme secondaire qu'un colon peut porter, par rapport à sa capacité de charge.</MaximumMassSingleRelative_desc>
+
+  <!-- EN: Max. mass per sidearm -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <MaximumMassSingleRelative_title>Masse max. par arme second.</MaximumMassSingleRelative_title>
+
+  <!-- EN: How many sidearms can a pawn carry. -->
+  <!-- Contexte: Description / infobulle -->
+  <MaximumSlots_desc>Nombre d'armes secondaires qu'un colon peut porter.</MaximumSlots_desc>
+
+  <!-- EN: Slots -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <MaximumSlots_title>Emplac.</MaximumSlots_title>
+
+  <!-- EN: What is the threshold after which a pawn will refuse to interrupt their attack to switch to a sidearm? -->
+  <!-- Contexte: Description / infobulle -->
+  <RangedCombatAutoSwitchMaxWarmup_desc>Le seuil à partir duquel un colon refuse d'interrompre son attaque pour changer d'arme.</RangedCombatAutoSwitchMaxWarmup_desc>
+
+  <!-- EN: Maximum warmup percentage -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <RangedCombatAutoSwitchMaxWarmup_title>Temps de visée maximal (%)</RangedCombatAutoSwitchMaxWarmup_title>
+
+  <!-- EN: Should pawns switch to range-appropriate ranged sidearms when attacking at range? -->
+  <!-- Contexte: Description / infobulle -->
+  <RangedCombatAutoSwitch_desc>Les colons qui attaquent à distance passent-ils à l'arme secondaire la mieux adaptée à la portée ?</RangedCombatAutoSwitch_desc>
+
+  <!-- EN: Use best ranged weapon -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <RangedCombatAutoSwitch_title>Meilleure arme à distance</RangedCombatAutoSwitch_title>
+
+  <!-- EN: Should melee and ranged weapons have shared or separate restrictions? -->
+  <!-- Contexte: Description / infobulle -->
+  <SeparateModes_desc>Les limites des armes de mêlée et à distance sont-elles communes ou séparées ?</SeparateModes_desc>
+
+  <!-- EN: Split melee/ranged -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <SeparateModes_title>Séparer mêlée/distance</SeparateModes_title>
+
+  <!-- EN:  -->
+  <!-- Contexte: Description / infobulle -->
+  <SidearmSelection_desc></SidearmSelection_desc>
+
+  <!-- EN: Sidearm selection -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <SidearmSelection_title>Choix des armes</SidearmSelection_title>
+
+  <!-- EN: Should pawns switch to sidearms after expending single-use weapons? -->
+  <!-- Contexte: Description / infobulle -->
+  <SingleshotAutoSwitch_desc>Les colons passent-ils à une arme secondaire après avoir utilisé une arme à usage unique ?</SingleshotAutoSwitch_desc>
+
+  <!-- EN: Singleshot autoswitch -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <SingleshotAutoSwitch_title>Changement après usage unique</SingleshotAutoSwitch_title>
+
+  <!-- EN: Pawn bias towards selecting weapons with faster attack speed. -->
+  <!-- Contexte: Description / infobulle -->
+  <SpeedSelectionBiasMelee_desc>La tendance des colons à choisir des armes à l'attaque plus rapide.</SpeedSelectionBiasMelee_desc>
+
+  <!-- EN: Speed bias (melee) -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <SpeedSelectionBiasMelee_title>Priorité vitesse (mêlée)</SpeedSelectionBiasMelee_title>
+
+  <!-- EN: Pawn bias towards selecting weapons with faster warmup. -->
+  <!-- Contexte: Description / infobulle -->
+  <SpeedSelectionBiasRanged_desc>La tendance des colons à choisir des armes au temps de visée plus court.</SpeedSelectionBiasRanged_desc>
+
+  <!-- EN: Speed bias (ranged) -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <SpeedSelectionBiasRanged_title>Priorité vitesse (distance)</SpeedSelectionBiasRanged_title>
+
+  <!-- EN: These are the weapons that match the given criteria. -->
+  <!-- Contexte: Description / infobulle -->
+  <WeaponMatch_desc>Les armes qui répondent aux critères.</WeaponMatch_desc>
+
+  <!-- EN:  -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~2 car. (EN: 0) max=2 -->
+  <WeaponMatch_title></WeaponMatch_title>
+
+  <!-- EN: Listing assumes standard carry capacity of 35 kg -->
+  <MaximumMassAmountRelative_hint>La liste suppose une capacité de charge ordinaire de 35 kg</MaximumMassAmountRelative_hint>
+
+  <!-- EN: The chance for any pawn that spawns with a weapon to also have a sidearm. -->
+  <!-- Contexte: Description / infobulle -->
+  <SidearmSpawnChance_desc>La chance qu'un personnage apparaissant avec une arme ait aussi une arme secondaire.</SidearmSpawnChance_desc>
+
+  <!-- EN: Sidearm spawn chance -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <SidearmSpawnChance_title>Chance d'arme secondaire</SidearmSpawnChance_title>
+
+  <!-- EN: The amount by which the chance to spawn a sidearm is reduced by per additional sidearm. -->
+  <!-- Contexte: Description / infobulle -->
+  <SidearmSpawnChanceDropoff_desc>La baisse de cette chance pour chaque arme secondaire de plus.</SidearmSpawnChanceDropoff_desc>
+
+  <!-- EN: Additional spawn chance reduction -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~45 car. (EN: 33) max=45 -->
+  <SidearmSpawnChanceDropoff_title>Baisse par arme supplémentaire</SidearmSpawnChanceDropoff_title>
+
+  <!-- EN: The amount of money a sidearm can be worth, based on the default primary weapon. -->
+  <!-- Contexte: Description / infobulle -->
+  <SidearmBudgetMultiplier_desc>La valeur qu'une arme secondaire peut avoir, par rapport à l'arme principale par défaut.</SidearmBudgetMultiplier_desc>
+
+  <!-- EN: Sidearm budget multiplier -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <SidearmBudgetMultiplier_title>Multiplicateur du budget</SidearmBudgetMultiplier_title>
+
+  <!-- EN: The amount by which the budget is reduced by per additional sidearm. -->
+  <!-- Contexte: Description / infobulle -->
+  <SidearmBudgetDropoff_desc>La baisse du budget pour chaque arme secondaire de plus.</SidearmBudgetDropoff_desc>
+
+  <!-- EN: Additional sidearm budget reduction -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~48 car. (EN: 35) max=48 -->
+  <SidearmBudgetDropoff_title>Baisse du budget par arme supplémentaire</SidearmBudgetDropoff_title>
+
+  <!-- EN: The default weapon preference mode for player-controlled pawns. -->
+  <!-- Contexte: Description / infobulle -->
+  <ColonistDefaultWeaponMode_desc>La préférence d'arme par défaut des personnages du joueur.</ColonistDefaultWeaponMode_desc>
+
+  <!-- EN: Colonist default weapon mode -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~39 car. (EN: 28) max=39 -->
+  <ColonistDefaultWeaponMode_title>Préférence par défaut des colons</ColonistDefaultWeaponMode_title>
+
+  <!-- EN: The default weapon preference mode for NPC pawns. -->
+  <!-- Contexte: Description / infobulle -->
+  <NPCDefaultWeaponMode_desc>La préférence d'arme par défaut des autres personnages.</NPCDefaultWeaponMode_desc>
+
+  <!-- EN: NPC default weapon mode -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <NPCDefaultWeaponMode_title>Préférence par défaut des PNJ</NPCDefaultWeaponMode_title>
+
+  <!-- EN: Ranged -->
+  <!-- Contexte: Option / entrée de menu -->
+  <PrimaryWeaponMode_option_Ranged>Distance</PrimaryWeaponMode_option_Ranged>
+
+  <!-- EN: Melee -->
+  <!-- Contexte: Option / entrée de menu -->
+  <PrimaryWeaponMode_option_Melee>Mêlée</PrimaryWeaponMode_option_Melee>
+
+  <!-- EN: By skill -->
+  <!-- Contexte: Option / entrée de menu -->
+  <PrimaryWeaponMode_option_BySkill>Par compétence</PrimaryWeaponMode_option_BySkill>
+
+  <!-- EN: By primary -->
+  <!-- Contexte: Option / entrée de menu -->
+  <PrimaryWeaponMode_option_ByGenerated>Par arme principale</PrimaryWeaponMode_option_ByGenerated>
+
+  <!-- EN: No limit -->
+  <!-- Contexte: Option / entrée de menu -->
+  <LimitModeSingle_option_None>Aucune limite</LimitModeSingle_option_None>
+
+  <!-- EN: Mass relative -->
+  <!-- Contexte: Option / entrée de menu -->
+  <LimitModeSingle_option_RelativeWeight>Masse relative</LimitModeSingle_option_RelativeWeight>
+
+  <!-- EN: Mass absolute -->
+  <!-- Contexte: Option / entrée de menu -->
+  <LimitModeSingle_option_AbsoluteWeight>Masse absolue</LimitModeSingle_option_AbsoluteWeight>
+
+  <!-- EN: Specific weapons -->
+  <!-- Contexte: Option / entrée de menu -->
+  <LimitModeSingle_option_Selection>Armes précises</LimitModeSingle_option_Selection>
+
+  <!-- EN: No limit -->
+  <!-- Contexte: Option / entrée de menu -->
+  <LimitModeAmount_option_None>Aucune limite</LimitModeAmount_option_None>
+
+  <!-- EN: Mass relative -->
+  <!-- Contexte: Option / entrée de menu -->
+  <LimitModeAmount_option_RelativeWeight>Masse relative</LimitModeAmount_option_RelativeWeight>
+
+  <!-- EN: Mass absolute -->
+  <!-- Contexte: Option / entrée de menu -->
+  <LimitModeAmount_option_AbsoluteWeight>Masse absolue</LimitModeAmount_option_AbsoluteWeight>
+
+  <!-- EN: Slots -->
+  <!-- Contexte: Option / entrée de menu -->
+  <LimitModeAmount_option_Slots>Emplac.</LimitModeAmount_option_Slots>
+
+  <!-- EN: < -->
+  <!-- Contexte: Option / entrée de menu -->
+  <ActiveTab_option_Folded>&lt;</ActiveTab_option_Folded>
+
+  <!-- EN: Presets -->
+  <!-- Contexte: Option / entrée de menu -->
+  <!-- Auto (mémoire de traduction, autre mod : telefonmast.graphicssettings) : à relire -->
+  <ActiveTab_option_Presets>Préréglages</ActiveTab_option_Presets>
+
+  <!-- EN: Triggers -->
+  <!-- Contexte: Option / entrée de menu -->
+  <ActiveTab_option_Automation>Automatismes</ActiveTab_option_Automation>
+
+  <!-- EN: Limits -->
+  <!-- Contexte: Option / entrée de menu -->
+  <ActiveTab_option_Allowances>Limites</ActiveTab_option_Allowances>
+
+  <!-- EN: Spawns -->
+  <!-- Contexte: Option / entrée de menu -->
+  <ActiveTab_option_Spawning>Apparitions</ActiveTab_option_Spawning>
+
+  <!-- EN: Misc. -->
+  <!-- Contexte: Option / entrée de menu -->
+  <ActiveTab_option_Misc>Divers</ActiveTab_option_Misc>
+
+  <!-- EN: Never -->
+  <!-- Contexte: Option / entrée de menu -->
+  <DropMode_option_Never>Jamais</DropMode_option_Never>
+
+  <!-- EN: In distress -->
+  <!-- Contexte: Option / entrée de menu -->
+  <DropMode_option_InDistress>En détresse</DropMode_option_InDistress>
+
+  <!-- EN: In combat -->
+  <!-- Contexte: Option / entrée de menu -->
+  <DropMode_option_InCombat>En combat</DropMode_option_InCombat>
+
+  <!-- EN: Always -->
+  <!-- Contexte: Option / entrée de menu -->
+  <DropMode_option_Always>Toujours</DropMode_option_Always>
+
+  <!-- EN: Fumble! -->
+  <Fumbled>Arme lâchée !</Fumbled>
+
+  <!-- EN: Fumble! ({0}) -->
+  <!-- Conserver tels quels : {0} -->
+  <Fumbled_dev>Arme lâchée ! ({0})</Fumbled_dev>
+
+  <!-- EN:  -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~2 car. (EN: 0) max=2 -->
+  <PresetExport_title></PresetExport_title>
+
+  <!-- EN:  -->
+  <!-- Contexte: Description / infobulle -->
+  <PresetExport_desc></PresetExport_desc>
+
+  <!-- EN: Copy active config to clipboard -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~43 car. (EN: 31) max=43 -->
+  <PresetExport_label>Copier la configuration</PresetExport_label>
+
+  <!-- EN: Custom -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <PresetCustom_title>Personnalisée</PresetCustom_title>
+
+  <!-- EN: Custom settings. Automatically selected upon making a change. -->
+  <!-- Contexte: Description / infobulle -->
+  <PresetCustom_desc>Réglages personnalisés. Sélectionnés automatiquement au premier changement.</PresetCustom_desc>
+
+  <!-- EN:  -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~2 car. (EN: 0) max=2 -->
+  <PresetCustom_label></PresetCustom_label>
+
+  <!-- EN: Disabled -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : nightmare.core) : à relire -->
+  <Preset0_title>Désactivé</Preset0_title>
+
+  <!-- EN: All options disabled. Good base for configurations that use only a small portion of the mod's features. -->
+  <!-- Contexte: Description / infobulle -->
+  <Preset0_desc>Toutes les options désactivées. Une bonne base pour n'utiliser qu'une petite partie du mod.</Preset0_desc>
+
+  <!-- EN:  -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~2 car. (EN: 0) max=2 -->
+  <Preset0_label></Preset0_label>
+
+  <!-- EN: Lite -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <Preset1half_title>Léger</Preset1half_title>
+
+  <!-- EN: Allows a single light weapon as a sidearm. -->
+  <!-- Contexte: Description / infobulle -->
+  <Preset1half_desc>Autorise une seule arme légère comme arme secondaire.</Preset1half_desc>
+
+  <!-- EN:  -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~2 car. (EN: 0) max=2 -->
+  <Preset1half_label></Preset1half_label>
+
+  <!-- EN: Loadout only -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <Preset1_title>Armement seul</Preset1_title>
+
+  <!-- EN: Allows equipping sidearms, but nothing else. Essentially a convenient inventory extension. -->
+  <!-- Contexte: Description / infobulle -->
+  <Preset1_desc>Permet d'équiper des armes secondaires, et rien d'autre. Une extension d'inventaire, en somme.</Preset1_desc>
+
+  <!-- EN:  -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~2 car. (EN: 0) max=2 -->
+  <Preset1_label></Preset1_label>
+
+  <!-- EN: Basic -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <Preset2_title>De base</Preset2_title>
+
+  <!-- EN: A simple setup. Pawns can use a few light weapons and will attempt to use them in appropriate situations. -->
+  <!-- Contexte: Description / infobulle -->
+  <Preset2_desc>Une configuration simple. Les colons peuvent utiliser quelques armes légères et tentent de le faire dans les situations adaptées.</Preset2_desc>
+
+  <!-- EN:  -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~2 car. (EN: 0) max=2 -->
+  <Preset2_label></Preset2_label>
+
+  <!-- EN: Advanced -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <Preset3_title>Avancé</Preset3_title>
+
+  <!-- EN: Pawns get more creative with their weapon selection, but still remain within what one would expect possible from regular people trying to survive on a dangerous rimworld. -->
+  <!-- Contexte: Description / infobulle -->
+  <Preset3_desc>Les colons sont plus inventifs dans leur choix d'armes, mais dans les limites de ce que l'on attend de gens ordinaires qui tentent de survivre sur un monde dangereux de la Bordure.</Preset3_desc>
+
+  <!-- EN:  -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~2 car. (EN: 0) max=2 -->
+  <Preset3_label></Preset3_label>
+
+  <!-- EN: Excessive -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <Preset4_title>Démesurée</Preset4_title>
+
+  <!-- EN: Bring all of it! Minigun? Bring two! Spears? I've got a whole collection in my backpack! -->
+  <!-- Contexte: Description / infobulle -->
+  <Preset4_desc>Prenez tout ! Une mitrailleuse rotative ? Prenez-en deux ! Des lances ? J'en ai toute une collection dans mon sac à dos !</Preset4_desc>
+
+  <!-- EN:  -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~2 car. (EN: 0) max=2 -->
+  <Preset4_label></Preset4_label>
+
+  <!-- EN: Brawler mode -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <Preset5_title>Mode bagarreur</Preset5_title>
+
+  <!-- EN: Melee sidearms for everyone. -->
+  <!-- Contexte: Description / infobulle -->
+  <Preset5_desc>Des armes de mêlée secondaires pour tout le monde.</Preset5_desc>
+
+  <!-- EN:  -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~2 car. (EN: 0) max=2 -->
+  <Preset5_label></Preset5_label>
+
+  <!-- EN: No free space -->
+  <SidearmPickupFail_NoFreeSpace>Pas de place</SidearmPickupFail_NoFreeSpace>
+
+  <!-- EN: Too heavy for a melee sidearm -->
+  <SidearmPickupFail_TooHeavyForSidearmMelee>Trop lourd pour une arme de mêlée secondaire</SidearmPickupFail_TooHeavyForSidearmMelee>
+
+  <!-- EN: Too heavy for a ranged sidearm -->
+  <SidearmPickupFail_TooHeavyForSidearmRanged>Trop lourd pour une arme à distance secondaire</SidearmPickupFail_TooHeavyForSidearmRanged>
+
+  <!-- EN: Too heavy for a sidearm -->
+  <SidearmPickupFail_TooHeavyForSidearm>Trop lourd pour une arme secondaire</SidearmPickupFail_TooHeavyForSidearm>
+
+  <!-- EN: Melee loadout too heavy -->
+  <SidearmPickupFail_SidearmsTooHeavyMelee>Armement de mêlée trop lourd</SidearmPickupFail_SidearmsTooHeavyMelee>
+
+  <!-- EN: Ranged loadout too heavy -->
+  <SidearmPickupFail_SidearmsTooHeavyRanged>Armement à distance trop lourd</SidearmPickupFail_SidearmsTooHeavyRanged>
+
+  <!-- EN: Loadout too heavy -->
+  <SidearmPickupFail_SidearmsTooHeavyInTotal>Armement trop lourd</SidearmPickupFail_SidearmsTooHeavyInTotal>
+
+  <!-- EN: Not a sidearm -->
+  <SidearmPickupFail_NotASidearm>Pas une arme secondaire</SidearmPickupFail_NotASidearm>
+
+  <!-- EN: Not a sidearm -->
+  <SidearmPickupFail_NotASidearmMelee>Pas une arme secondaire</SidearmPickupFail_NotASidearmMelee>
+
+  <!-- EN: Not a sidearm -->
+  <SidearmPickupFail_NotASidearmRanged>Pas une arme secondaire</SidearmPickupFail_NotASidearmRanged>
+
+  <!-- EN: Slots full -->
+  <SidearmPickupFail_AllSlotsFull>Emplacements pleins</SidearmPickupFail_AllSlotsFull>
+
+  <!-- EN: Melee slots full -->
+  <SidearmPickupFail_MeleeSlotsFull>Emplacements de mêlée pleins</SidearmPickupFail_MeleeSlotsFull>
+
+  <!-- EN: Ranged slots full -->
+  <SidearmPickupFail_RangedSlotsFull>Emplacements à distance pleins</SidearmPickupFail_RangedSlotsFull>
+
+  <!-- EN: Not a tool. {0} is incapable of violence. -->
+  <!-- Conserver tels quels : {0} -->
+  <SidearmPickupFail_NotAToolForPacifist>Pas un outil. {0} ne peut pas faire preuve de violence.</SidearmPickupFail_NotAToolForPacifist>
+
+  <!-- EN: Not yet bonded -->
+  <SidearmPickupFail_NotYetBladelinkBonded>Pas encore de lien</SidearmPickupFail_NotYetBladelinkBonded>
+
+  <!-- EN: No issue -->
+  <SidearmPickupPass>Aucun problème</SidearmPickupPass>
+
+  <!-- EN: as sidearm -->
+  <AsSidearm>en arme secondaire</AsSidearm>
+
+  <!-- EN: as tool -->
+  <AsTool>comme outil</AsTool>
+
+  <!-- EN: None -->
+  <!-- Contexte: Option / entrée de menu -->
+  <Preset_option_NoneApplied>Aucune</Preset_option_NoneApplied>
+
+  <!-- EN: Custom -->
+  <!-- Contexte: Option / entrée de menu -->
+  <Preset_option_Custom>Personnalisée</Preset_option_Custom>
+
+  <!-- EN: Lite -->
+  <!-- Contexte: Option / entrée de menu -->
+  <Preset_option_Lite>Léger</Preset_option_Lite>
+
+  <!-- EN: Disabled -->
+  <!-- Contexte: Option / entrée de menu -->
+  <!-- Auto (mémoire de traduction, autre mod : nightmare.core) : à relire -->
+  <Preset_option_Disabled>Désactivé</Preset_option_Disabled>
+
+  <!-- EN: Loadout only -->
+  <!-- Contexte: Option / entrée de menu -->
+  <Preset_option_LoadoutOnly>Armement seul</Preset_option_LoadoutOnly>
+
+  <!-- EN: Basic -->
+  <!-- Contexte: Option / entrée de menu -->
+  <Preset_option_Basic>De base</Preset_option_Basic>
+
+  <!-- EN: Advanced -->
+  <!-- Contexte: Option / entrée de menu -->
+  <Preset_option_Advanced>Avancé</Preset_option_Advanced>
+
+  <!-- EN: Excessive -->
+  <!-- Contexte: Option / entrée de menu -->
+  <Preset_option_Excessive>Démesurée</Preset_option_Excessive>
+
+  <!-- EN: Brawler -->
+  <!-- Contexte: Option / entrée de menu -->
+  <Preset_option_Brawler>Bagarreur</Preset_option_Brawler>
+
+  <!-- EN: Both -->
+  <!-- Contexte: Option / entrée de menu -->
+  <WeaponListKind_option_Both>Les deux</WeaponListKind_option_Both>
+
+  <!-- EN: Melee -->
+  <!-- Contexte: Option / entrée de menu -->
+  <WeaponListKind_option_Melee>Mêlée</WeaponListKind_option_Melee>
+
+  <!-- EN: Ranged -->
+  <!-- Contexte: Option / entrée de menu -->
+  <WeaponListKind_option_Ranged>Distance</WeaponListKind_option_Ranged>
+
+  <!-- EN: Tribal -->
+  <TribalWeapons>Tribales</TribalWeapons>
+
+  <!-- EN: Not tribal -->
+  <NonTribalWeapons>Non tribales</NonTribalWeapons>
+
+  <!-- EN: Sidearms -->
+  <ConsideredSidearms>Armes secondaires</ConsideredSidearms>
+
+  <!-- EN: Not sidearms -->
+  <NotConsideredSidearms>Pas armes secondaires</NotConsideredSidearms>
+
+  <!-- EN: Cannot autoswitch (ranged) -->
+  <LockedWeaponSwitch>Sans changement auto. (distance)</LockedWeaponSwitch>
+
+  <!-- EN: Can autoswitch (ranged) -->
+  <UnlockedWeaponSwitch>Changement auto. (distance)</UnlockedWeaponSwitch>
+
+  <!-- EN: Lock autoswitch on draw -->
+  <WeaponSwitchAutolockOn>Bloquer le changement auto. au dégainé</WeaponSwitchAutolockOn>
+
+  <!-- EN: Off -->
+  <!-- Auto (mémoire de traduction, autre mod : wvc.sergkart.biotech.moremechanoidsworkmodes) : à relire -->
+  <WeaponSwitchAutolockOff>Désactivé</WeaponSwitchAutolockOff>
+
+  <!-- EN: Sidearms -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <DrawSidearm_gizmoTitle>Armes</DrawSidearm_gizmoTitle>
+
+  <!-- EN: Use ranged weapons. -->
+  <SidearmPreference_Ranged>Utiliser des armes à distance.</SidearmPreference_Ranged>
+
+  <!-- EN: Use weapons according to own skill or passion. -->
+  <SidearmPreference_Skill>Utiliser les armes selon la compétence ou la passion.</SidearmPreference_Skill>
+
+  <!-- EN: Use melee weapons. -->
+  <SidearmPreference_Melee>Utiliser des armes de mêlée.</SidearmPreference_Melee>
+
+  <!-- EN: Left click to set {0} as default ranged weapon.\nRight click to drop {0}. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~97 car. (EN: 73) max=97 -->
+  <DrawSidearm_gizmoTooltipRanged>Clic gauche : arme à distance par défaut ({0}).\nClic droit : lâcher {0}.</DrawSidearm_gizmoTooltipRanged>
+
+  <!-- EN: Left click to set {0} as preferred melee weapon.\nRight click to drop {0}. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~99 car. (EN: 74) max=99 -->
+  <DrawSidearm_gizmoTooltipMelee>Clic gauche : arme de mêlée préférée ({0}).\nClic droit : lâcher {0}.</DrawSidearm_gizmoTooltipMelee>
+
+  <!-- EN: Left click to force use of {0}.\nRight click to unset {0} as default ranged weapon. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~110 car. (EN: 83) max=110 -->
+  <DrawSidearm_gizmoTooltipRangedDefault>Clic gauche : forcer l'usage ({0}).\nClic droit : ne plus utiliser par défaut à distance ({0}).</DrawSidearm_gizmoTooltipRangedDefault>
+
+  <!-- EN: Left click to force use of {0}.\nRight click to remove melee weapon preference of {0}. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~114 car. (EN: 86) max=114 -->
+  <DrawSidearm_gizmoTooltipMeleePreferred>Clic gauche : forcer l'usage ({0}).\nClic droit : ne plus préférer en mêlée ({0}).</DrawSidearm_gizmoTooltipMeleePreferred>
+
+  <!-- EN: Right click to remove forced use of {0}. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~54 car. (EN: 40) max=54 -->
+  <DrawSidearm_gizmoTooltipForced>Clic droit : ne plus forcer l'usage ({0}).</DrawSidearm_gizmoTooltipForced>
+
+  <!-- EN: Left click to force use of {0} until end of combat. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~69 car. (EN: 51) max=69 -->
+  <DrawSidearm_gizmoTooltipWhileDrafted>Clic gauche : forcer l'usage jusqu'à la fin du combat ({0}).</DrawSidearm_gizmoTooltipWhileDrafted>
+
+  <!-- EN: Right click to remove forced use of {0}. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~54 car. (EN: 40) max=54 -->
+  <DrawSidearm_gizmoTooltipForcedWhileDrafted>Clic droit : ne plus forcer l'usage ({0}).</DrawSidearm_gizmoTooltipForcedWhileDrafted>
+
+  <!-- EN: Right click to forget about {0}. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~44 car. (EN: 32) max=44 -->
+  <DrawSidearm_gizmoTooltipMemory>Clic droit : oublier cette arme ({0}).</DrawSidearm_gizmoTooltipMemory>
+
+  <!-- EN: No interaction while drafted. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~40 car. (EN: 29) max=40 -->
+  <DrawSidearm_gizmoTooltipMemoryWhileDrafted>Aucune action quand mobilisé.</DrawSidearm_gizmoTooltipMemoryWhileDrafted>
+
+  <!-- EN: Left click to set unarmed combat as preferred melee option. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~79 car. (EN: 59) max=79 -->
+  <DrawSidearm_gizmoTooltipUnarmed>Clic gauche : préférer les mains nues en mêlée.</DrawSidearm_gizmoTooltipUnarmed>
+
+  <!-- EN: Left click to force use of unarmed combat. \nRight click to remove unarmed combat as preferred melee option. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~143 car. (EN: 108) max=143 -->
+  <DrawSidearm_gizmoTooltipUnarmedPreferred>Clic gauche : forcer les mains nues.\nClic droit : ne plus préférer les mains nues en mêlée.</DrawSidearm_gizmoTooltipUnarmedPreferred>
+
+  <!-- EN: Right click to remove forced use of unarmed combat. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~69 car. (EN: 51) max=69 -->
+  <DrawSidearm_gizmoTooltipUnarmedForced>Clic droit : ne plus forcer les mains nues.</DrawSidearm_gizmoTooltipUnarmedForced>
+
+  <!-- EN: Left click to force use of unarmed combat until end of combat. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~83 car. (EN: 62) max=83 -->
+  <DrawSidearm_gizmoTooltipUnarmedWhileDrafted>Clic gauche : forcer les mains nues jusqu'à la fin du combat.</DrawSidearm_gizmoTooltipUnarmedWhileDrafted>
+
+  <!-- EN: Right click to remove forced use of unarmed combat. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~69 car. (EN: 51) max=69 -->
+  <DrawSidearm_gizmoTooltipUnarmedForcedWhileDrafted>Clic droit : ne plus forcer les mains nues.</DrawSidearm_gizmoTooltipUnarmedForcedWhileDrafted>
+
+  <!-- EN: Weapon unusable -->
+  <DrawSidearm_blocked>Arme inutilisable</DrawSidearm_blocked>
+
+  <!-- EN: Colonist missing sidearm -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <Alert_MissingSidearm_label>Arme secondaire manquante</Alert_MissingSidearm_label>
+
+  <!-- EN: Colonist missing primary weapon -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~43 car. (EN: 31) max=43 -->
+  <Alert_MissingPrimary_label>Arme principale manquante</Alert_MissingPrimary_label>
+
+  <!-- EN: These colonists are missing one or more of their sidearms:\n\n{0} -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <Alert_MissingSidearm_desc>Il manque à ces colons une ou plusieurs armes secondaires :\n\n{0}</Alert_MissingSidearm_desc>
+
+  <!-- EN: These colonists are missing their primary weapon:\n\n{0} -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <Alert_MissingPrimary_desc>Il manque à ces colons leur arme principale :\n\n{0}</Alert_MissingPrimary_desc>
+
+  <!-- EN: Using {0} will prevent use of {1}. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <SS_EquipWarning_CannotUseWithShield>Utiliser {0} empêchera d'utiliser {1}.</SS_EquipWarning_CannotUseWithShield>
+
+  <!-- EN: Equipping {0} will unequip offhand {1}. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <SS_EquipWarning_WillUnequipOffhand>Équiper {0} retirera {1} de la seconde main.</SS_EquipWarning_WillUnequipOffhand>
+
+  <!-- EN: Cannot equip {0} as offhand weapon - need a primary weapon to pair it with first. -->
+  <!-- Conserver tels quels : {0} -->
+  <SS_EquipOffandFail_NoPrimary>Impossible d'équiper {0} en seconde main : il faut d'abord une arme principale.</SS_EquipOffandFail_NoPrimary>
+
+  <!-- EN: Cannot equip {0} as offhand weapon - {1} is a two-handed weapon. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <SS_EquipOffandFail_PrimaryTwoHanded>Impossible d'équiper {0} en seconde main : {1} est une arme à deux mains.</SS_EquipOffandFail_PrimaryTwoHanded>
+
+  <!-- EN: Cannot equip {0} as offhand weapon - already holding {1}. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <SS_EquipOffandFail_AlreadyHoldingShield>Impossible d'équiper {0} en seconde main : {1} y est déjà.</SS_EquipOffandFail_AlreadyHoldingShield>
+
+  <!-- EN: Left click on the offhand icon to equip {0} as offhand weapon. -->
+  <!-- Conserver tels quels : {0} -->
+  <SS_EquipAsOffand>Clic gauche sur l'icône de seconde main pour y équiper {0}.</SS_EquipAsOffand>
+
+  <!-- EN: Left click on the offhand icon to equip {0} as offhand weapon. -->
+  <!-- Conserver tels quels : {0} -->
+  <SS_CanEquipAsOffand>Clic gauche sur l'icône de seconde main pour y équiper {0}.</SS_CanEquipAsOffand>
+
+  <!-- EN: In distress -->
+  <!-- Contexte: Option / entrée de menu -->
+  <DropMode_option_Panic>En détresse</DropMode_option_Panic>
+
+  <!-- EN: In combat -->
+  <!-- Contexte: Option / entrée de menu -->
+  <DropMode_option_PanicOrRange>En combat</DropMode_option_PanicOrRange>
+
+  <!-- EN: Allow more weapons to be used as sidearms by tribals. -->
+  <!-- Contexte: Description / infobulle -->
+  <SidearmsEnableNeolithicExtension_desc>Permet à plus d'armes de servir d'armes secondaires aux tribaux.</SidearmsEnableNeolithicExtension_desc>
+
+  <!-- EN: Extend neolithic sidearms -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <SidearmsEnableNeolithicExtension_title>Plus d'armes néolithiques</SidearmsEnableNeolithicExtension_title>
+
+  <!-- EN:  -->
+  <!-- Contexte: Description / infobulle -->
+  <SidearmsNeolithicExtension_desc></SidearmsNeolithicExtension_desc>
+
+  <!-- EN: Sidearms considered neolithic -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~40 car. (EN: 29) max=40 -->
+  <SidearmsNeolithicExtension_title>Armes secondaires néolithiques</SidearmsNeolithicExtension_title>
+
+</LanguageData>

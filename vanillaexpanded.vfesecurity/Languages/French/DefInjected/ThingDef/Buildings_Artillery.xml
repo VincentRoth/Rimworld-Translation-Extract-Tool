@@ -1,0 +1,94 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: automated mortar -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <VFES_Turret_AutomatedMortar.label>TODO</VFES_Turret_AutomatedMortar.label>
+
+  <!-- EN: An automated mortar that launches high-explosive shells. While it can inflict devastating damage, the mortar's inherent inaccuracy makes it more useful for attacking large fortifications than groups of enemies in the field. Due to a delicate firing mechanism, it's only calibrated to fire high-explosive shells. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFES_Turret_AutomatedMortar.description>TODO</VFES_Turret_AutomatedMortar.description>
+
+  <!-- EN: Shots until barrel change -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VFES_Turret_AutomatedMortar.comps.CompRefuelable_DualFuel.fuelLabel>Tirs avant changement de canon</VFES_Turret_AutomatedMortar.comps.CompRefuelable_DualFuel.fuelLabel>
+
+  <!-- EN: Barrel durability -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VFES_Turret_AutomatedMortar.comps.CompRefuelable_DualFuel.fuelGizmoLabel>Durabilité du canon</VFES_Turret_AutomatedMortar.comps.CompRefuelable_DualFuel.fuelGizmoLabel>
+
+  <!-- EN: Needs new reinforced barrel -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
+  <VFES_Turret_AutomatedMortar.comps.CompRefuelable_DualFuel.outOfFuelMessage>Nécessite un nouveau canon renforcé</VFES_Turret_AutomatedMortar.comps.CompRefuelable_DualFuel.outOfFuelMessage>
+
+  <!-- EN: Ammunition -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.fortress.industrial.citadel) : à relire -->
+  <VFES_Turret_AutomatedMortar.comps.CompRefuelable_DualFuel.secondaryFuelLabel>Munitions</VFES_Turret_AutomatedMortar.comps.CompRefuelable_DualFuel.secondaryFuelLabel>
+
+  <!-- EN: Shells loaded -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <VFES_Turret_AutomatedMortar.comps.CompRefuelable_DualFuel.secondaryFuelGizmoLabel>TODO</VFES_Turret_AutomatedMortar.comps.CompRefuelable_DualFuel.secondaryFuelGizmoLabel>
+
+  <!-- EN: No shells -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <VFES_Turret_AutomatedMortar.comps.CompRefuelable_DualFuel.outOfSecondaryFuelMessage>TODO</VFES_Turret_AutomatedMortar.comps.CompRefuelable_DualFuel.outOfSecondaryFuelMessage>
+
+  <!-- EN: automated mortar -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <Gun_AutomatedMortar.label>TODO</Gun_AutomatedMortar.label>
+
+  <!-- EN: automated mortar -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <Gun_AutomatedMortar.verbs.Verb_Shoot.label>TODO</Gun_AutomatedMortar.verbs.Verb_Shoot.label>
+
+  <!-- EN: artillery -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessarsenal) : à relire -->
+  <VFES_Turret_Artillery.label>artillerie</VFES_Turret_Artillery.label>
+
+  <!-- EN: A powerful, manned artillery cannon designed for long-range bombardment. Though it fires slower than a mortar, its improved targeting systems allow for far greater accuracy, making it ideal for precise strikes against enemy structures or high-value targets. Can be crewed by two people to double its firing speed. Capable of providing fire support across the world map, but only on revealed locations. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFES_Turret_Artillery.description>TODO</VFES_Turret_Artillery.description>
+
+  <!-- EN: Shots until barrel change -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VFES_Turret_Artillery.comps.CompRefuelable.fuelLabel>Tirs avant changement de canon</VFES_Turret_Artillery.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Barrel durability -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VFES_Turret_Artillery.comps.CompRefuelable.fuelGizmoLabel>Durabilité du canon</VFES_Turret_Artillery.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Needs new reinforced barrel -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
+  <VFES_Turret_Artillery.comps.CompRefuelable.outOfFuelMessage>Nécessite un nouveau canon renforcé</VFES_Turret_Artillery.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: artillery gun -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <VFES_Artillery_ArtilleryGun.label>TODO</VFES_Artillery_ArtilleryGun.label>
+
+  <!-- EN: Artillery launcher. Lobs bombs over walls. Accurate and long-ranged. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFES_Artillery_ArtilleryGun.description>TODO</VFES_Artillery_ArtilleryGun.description>
+
+  <!-- EN: artillery gun -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <VFES_Artillery_ArtilleryGun.verbs.Verb_ShootWithWorldTargeting.label>TODO</VFES_Artillery_ArtilleryGun.verbs.Verb_ShootWithWorldTargeting.label>
+
+</LanguageData>

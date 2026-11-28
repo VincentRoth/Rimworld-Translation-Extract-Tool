@@ -1,0 +1,27 @@
+﻿Mod : Intimacy - Socio Butterfly [lovelydovey.recreation.witheuterpe]  — version jeu 1.6
+Entrées defs : 27, Keyed : 81
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Furniture Expanded, Knick Knacks - Let your colonists decorate!, ReSplice: Charmweavers
+Note : Defs du mod : 22 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+     6  JobDef
+     4  TaleDef
+     4  ThoughtDef
+     4  PreceptDef
+     3  HediffDef
+     2  InteractionDef
+     2  PawnColumnDef
+     1  DutyDef
+     1  IssueDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Intimacy - Friends n' Lovers/Contraceptives.xml: LoveyDoveySexWithEuterpe.PatchOperationContraceptives
+  Intimacy - Friends n' Lovers/Genes.xml: LoveyDoveySexWithEuterpe.PatchOperationIntimacyNeed
+  Intimacy - Friends n' Lovers/Jobs.xml: LoveyDoveySexWithEuterpe.PatchOperationAggressiveNonInterrupt
+  Intimacy - Socio Butterfly/UI_Patches.xml: RecreationalSexWithEuterpe.PatchOperationAddDiningTogetherStuffIfEnabled  xpath=Defs/PawnTableDef[defName="Assign"]/columns/li[text()="FoodRestriction"]
+  Intimacy - Friends n' Lovers/VRE_Androids.xml: LoveyDoveySexWithEuterpe.PatchOperationIntimacyNeed
+
+== Champs texte non marqués ignorés (top 40) ==
+       1  IssueDef.iconPath

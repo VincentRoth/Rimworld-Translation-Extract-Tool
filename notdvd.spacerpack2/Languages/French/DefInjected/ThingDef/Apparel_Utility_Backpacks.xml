@@ -1,0 +1,91 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: woven harvestpack -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <dvd_WovenHarvestpack.label>sac de récolte tissé</dvd_WovenHarvestpack.label>
+
+  <!-- EN: A refined backpack for green thumbs. Noticeably increases the wearer's maximum carry weight when forming a caravan.\n\nGreat for travelers who rely on forage to stretch their supplies. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <dvd_WovenHarvestpack.description>Un sac à dos raffiné pour les mains vertes. Augmente nettement la capacité de charge maximale de son porteur lors de la formation d'une caravane.\n\nIdéal pour les voyageurs qui comptent sur la cueillette pour faire durer leurs provisions.</dvd_WovenHarvestpack.description>
+
+  <!-- EN: psychic foilpack -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <dvd_PsychicFoilpack.label>sac à feuille psychique</dvd_PsychicFoilpack.label>
+
+  <!-- EN: A special backpack lined with sheets of finely-tuned, psychically-absorptive foil that mildly attenuates psychic waves. Noticeably increases the wearer's maximum carry weight when forming a caravan.\n\n<color=#fc9c6b>Special:</color> Invoke traces of a psychic word of frenzy. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Conserver tels quels : <color=#fc9c6b> </color> -->
+  <dvd_PsychicFoilpack.description>Un sac à dos spécial, doublé de feuilles finement réglées qui absorbent les ondes psychiques et les atténuent légèrement. Augmente nettement la capacité de charge maximale de son porteur lors de la formation d'une caravane.\n\n&lt;color=#fc9c6b&gt;Spécial :&lt;/color&gt; invoque des traces d'un mot psychique de frénésie.</dvd_PsychicFoilpack.description>
+
+  <!-- EN: spacer pack -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <dvd_SpacerPack.label>sac spatial</dvd_SpacerPack.label>
+
+  <!-- EN: An efficient backpack modeled on the self-arranging internals of mechanoids. Tremendously increases the wearer's maximum carry weight when forming a caravan.\n\nFavored by troops equipped with cumbersome powered armor. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <dvd_SpacerPack.description>Un sac à dos efficace, inspiré de l'organisation interne autonome des mécanoïdes. Augmente énormément la capacité de charge maximale de son porteur lors de la formation d'une caravane.\n\nApprécié des troupes équipées d'encombrantes armures motorisées.</dvd_SpacerPack.description>
+
+  <!-- EN: ripper rack -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <dvd_MechanicalExopack.comps.CompApparelReloadable.chargeNoun>cartouche déchiqueteuse</dvd_MechanicalExopack.comps.CompApparelReloadable.chargeNoun>
+
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.mechanitorexosuit) : à relire -->
+  <dvd_MechanicalExopack.comps.CompApparelReloadable.cooldownGerund>en recharge</dvd_MechanicalExopack.comps.CompApparelReloadable.cooldownGerund>
+
+  <!-- EN: mechtech exopack -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <dvd_MechanicalExopack.label>exosac mécatech</dvd_MechanicalExopack.label>
+
+  <!-- EN: A mechanite technician's backpack, primarily operated by scrappers on less-established worlds, integrated with a weakly powered exoskeleton to support its heavy frame. Noticeably increases the wearer's maximum carry weight when forming a caravan.\n\nVery useful to operators with access to a long-range mineral scanner. The pack also sports a small ripper mechanite unit that is easy to misapply for violence.\n\n<color=#e67d7d>Special:</color> Launch a destabilized mechanite capsule that showers a target area with armor-shredding and wound-exacerbating mechanites. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Conserver tels quels : <color=#e67d7d> </color> -->
+  <dvd_MechanicalExopack.description>Un sac à dos de technicien en mécanites, surtout utilisé par les ferrailleurs des mondes moins développés, intégré à un exosquelette de faible puissance qui supporte sa lourde armature. Augmente nettement la capacité de charge maximale de son porteur lors de la formation d'une caravane.\n\nTrès utile à ceux qui ont accès à un scanner de minéraux longue portée. Le sac comporte aussi une petite unité de mécanites déchiqueteuses facile à détourner pour la violence.\n\n&lt;color=#e67d7d&gt;Spécial :&lt;/color&gt; lance une capsule de mécanites déstabilisées qui arrose une zone ciblée de mécanites qui déchiquettent les armures et aggravent les blessures.</dvd_MechanicalExopack.description>
+
+  <!-- EN: eject ripper rack -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <dvd_MechanicalExopack.verbs.eject_ripper_rack.label>éjecter une cartouche</dvd_MechanicalExopack.verbs.eject_ripper_rack.label>
+
+  <!-- EN: ripper blast -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <dvd_ProjectileRipperBlast.label>décharge déchiqueteuse</dvd_ProjectileRipperBlast.label>
+
+  <!-- EN: glittertech medpack -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <dvd_GlittertechMedpack.label>sac médical techno-avancé</dvd_GlittertechMedpack.label>
+
+  <!-- EN: A medical backpack fitted with multiple kit compartments and mechanical deployers designed to assist with doctoring tasks. Noticeably increases the wearer's maximum carry weight when forming a caravan.\n\nA flash mechanite injector on the inside of the backpack aids specialized paramedics who often accompany larger colony ships to distant rimworlds. It is a humanitarian endeavor, knowing well that the trip ahead will almost certainly be one-way.\n\n<color=#93e2ed>Special:</color> Inject a temporary movement-enhancing and fire-warding mechanite boon. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Conserver tels quels : <color=#93e2ed> </color> -->
+  <dvd_GlittertechMedpack.description>Un sac à dos médical doté de plusieurs compartiments de kits et de déployeurs mécaniques conçus pour assister les soins. Augmente nettement la capacité de charge maximale de son porteur lors de la formation d'une caravane.\n\nUn injecteur de mécanites éclair, à l'intérieur du sac, aide les ambulanciers spécialisés qui accompagnent souvent les grands vaisseaux coloniaux vers de lointains mondes de la bordure. Une entreprise humanitaire, sachant bien que le voyage sera presque à coup sûr sans retour.\n\n&lt;color=#93e2ed&gt;Spécial :&lt;/color&gt; injecte un bienfait temporaire de mécanites qui améliore les déplacements et protège du feu.</dvd_GlittertechMedpack.description>
+
+  <!-- EN: voidsent pulsepack -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <dvd_VoidsentPulsepack.label>sac à impulsion venu du vide</dvd_VoidsentPulsepack.label>
+
+  <!-- EN: A utility pack belonging once to a now nearly forgotten nomad, loaded with the necessary equipment to survive in extreme environments. Tremendously increases the wearer's maximum carry weight when forming a caravan.\n\nA personal barrier system within the pack, similar to the atmospheric barriers on gravships, provides a level of protection against depressurization and environmental toxins. The shielding is physically weak as it closely forms to the body, but it does permit the use of ranged weaponry.\n\n<color=#634cb9>...and so she vanished...</color>\n\n<color=#634cb9>Special:</color> Generates a slow-charging shield bubble. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Conserver tels quels : <color=#634cb9> </color> -->
+  <dvd_VoidsentPulsepack.description>Un sac utilitaire ayant appartenu à une nomade aujourd'hui presque oubliée, chargé de l'équipement nécessaire pour survivre dans des milieux extrêmes. Augmente énormément la capacité de charge maximale de son porteur lors de la formation d'une caravane.\n\nUn système de barrière personnelle intégré, semblable aux barrières atmosphériques des vaisseaux gravitationnels, offre une certaine protection contre la dépressurisation et les toxines ambiantes. Le bouclier, très près du corps, est physiquement faible, mais il permet d'utiliser des armes à distance.\n\n&lt;color=#634cb9&gt;... et c'est ainsi qu'elle disparut...&lt;/color&gt;\n\n&lt;color=#634cb9&gt;Spécial :&lt;/color&gt; génère une bulle de bouclier à rechargement lent.</dvd_VoidsentPulsepack.description>
+
+  <!-- EN: archotech skippack -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <dvd_ArchotechSkippack.label>sac de téléportation archotech</dvd_ArchotechSkippack.label>
+
+  <!-- EN: A puzzling backpack-analog of archotech design. A strange psychic intelligence resides within its skipgate core, guiding the user to stockpile items at an unknown, distant place. Extraordinarily increases the wearer's maximum carry weight when forming a caravan.\n\n<color=#ffff6f>Special:</color> Launch a psychic skip projectile that damages a small area. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Conserver tels quels : <color=#ffff6f> </color> -->
+  <dvd_ArchotechSkippack.description>Un déroutant équivalent archotech du sac à dos. Une étrange intelligence psychique réside dans son cœur de portail de téléportation et pousse l'utilisateur à stocker des objets en un lieu lointain et inconnu. Augmente extraordinairement la capacité de charge maximale de son porteur lors de la formation d'une caravane.\n\n&lt;color=#ffff6f&gt;Spécial :&lt;/color&gt; lance un projectile de téléportation psychique qui endommage une petite zone.</dvd_ArchotechSkippack.description>
+
+</LanguageData>

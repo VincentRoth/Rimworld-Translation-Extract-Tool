@@ -1,0 +1,104 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>_story->[KnownForm]，[MechAdj][MechType][MechVerb]。\n\n[Result]</li>
+    <li>KnownForm->一則截獲的通訊紀錄表明</li>
+    <li>KnownForm->根據過路人的謠傳</li>
+    <li>KnownForm->根據[Faction]的通訊</li>
+    <li>KnownForm->廣播中一則被提及的消息引起了你的注意</li>
+    <li>KnownForm->根據一位匿名發送者的消息</li>
+    <li>MechAdj->一架所屬未知的</li>
+    <li>MechAdj->一架殘破不堪的</li>
+    <li>MechAdj->一架行為異常的</li>
+    <li>MechAdj->一架神出鬼沒的</li>
+    <li>MechAdj->一架自稱[Mech]的</li>
+    <li>MechVerb->摧毀了隸屬於[Faction]的根據地[Settlement]</li>
+    <li>MechVerb->主導了一次對[Settlement]的襲擊，並在[Faction]的增援抵達前將其徹底摧毀</li>
+    <li>MechVerb->襲擊了隸屬於[Faction]的敵對根據地[Settlement]</li>
+    <li>MechVerb->隻身摧毀了[Faction]的基地[Settlement]</li>
+    <li>MechVerb->於夜間襲擊了[Settlement]，並在[Faction]反應過來前撤離了現場</li>
+    <li>Result->[Faction]正在集結武裝力量圍剿該架[MechType]</li>
+    <li>Result->根據傳言[Settlement]如今只剩下斷垣殘壁</li>
+    <li>Result->很顯然的[Settlement]不復存在</li>
+    <li>Result->很顯然的經過這次襲擊，[Faction]放棄了根據地[Settlement]</li>
+    <li>Result->[Faction]在評估損傷後放棄了根據地[Settlement]</li>
+    <li>Result->[Settlement]沒能發出幾次求救訊號便陷入了沉寂</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [KnownForm] [MechAdj] [MechType] [MechVerb] [Result] [Faction] [Mech] [Settlement] -->
+  <!-- Texte source en chinois : pas de limite de longueur calculée -->
+  <DMS_Outgoing_Attack.rulePack.rulesStrings>
+    <li>_story-&gt;[KnownForm], un [MechType] [MechAdj] [MechVerb].\n\n[Result]</li>
+    <li>KnownForm-&gt;D'après un relevé de communications intercepté</li>
+    <li>KnownForm-&gt;D'après la rumeur d'un passant</li>
+    <li>KnownForm-&gt;D'après les communications de [Faction]</li>
+    <li>KnownForm-&gt;Selon une information mentionnée dans une émission, qui a attiré votre attention</li>
+    <li>KnownForm-&gt;D'après le message d'un expéditeur anonyme</li>
+    <li>MechAdj-&gt;d'appartenance inconnue</li>
+    <li>MechAdj-&gt;en piteux état</li>
+    <li>MechAdj-&gt;au comportement anormal</li>
+    <li>MechAdj-&gt;insaisissable</li>
+    <li>MechAdj-&gt;se faisant appeler [Mech]</li>
+    <li>MechVerb-&gt;a détruit la base [Settlement] de [Faction]</li>
+    <li>MechVerb-&gt;a mené une attaque contre [Settlement] et l'a entièrement détruit avant l'arrivée des renforts de [Faction]</li>
+    <li>MechVerb-&gt;a attaqué la base hostile [Settlement] de [Faction]</li>
+    <li>MechVerb-&gt;a détruit seul la base [Settlement] de [Faction]</li>
+    <li>MechVerb-&gt;a attaqué [Settlement] de nuit et quitté les lieux avant que [Faction] ne réagisse</li>
+    <li>Result-&gt;[Faction] rassemble ses forces armées pour traquer ce [MechType]</li>
+    <li>Result-&gt;selon les rumeurs, [Settlement] n'est plus que ruines</li>
+    <li>Result-&gt;il est évident que [Settlement] n'existe plus</li>
+    <li>Result-&gt;il est évident qu'après cette attaque, [Faction] a abandonné la base [Settlement]</li>
+    <li>Result-&gt;[Faction] a abandonné la base [Settlement] après avoir évalué les dégâts</li>
+    <li>Result-&gt;[Settlement] n'a pas pu lancer plus de quelques signaux de détresse avant de sombrer dans le silence</li>
+  </DMS_Outgoing_Attack.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>_story->[SendForm]，[SendAdj]。\n\n[Result]</li>
+    <li>SendForm->一個被委託的包裹被送到了你的殖民地</li>
+    <li>SendForm->一個匿名空投被發送到了你的殖民地</li>
+    <li>SendForm->一個委託的包裹被寄送到了你的殖民地</li>
+    <li>SendForm->一個空投毫無預兆的被送到了殖民地</li>
+    <li>SendAdj->外殼上佈滿了斑駁的槍擊痕跡，但內容物似乎還保持著完好</li>
+    <li>SendAdj->根據上面的署名可以得知可能是你殖民地過去的人員所發送的</li>
+    <li>SendAdj->沒有人知道這個包裹是誰發送的，但裡面的東西十分珍貴</li>
+    <li>SendAdj->殖民者們很確定近期並沒有相關的物流排程，但包裹確實使用了殖民地內部的IFF識別碼準確空投進了你的殖民地</li>
+    <li>Result->無論這個包裹的背後有著什麼故事，如今裡面的貨物都切實送到了殖民地</li>
+    <li>Result->根據傳言，這很可能是近期在無線電通訊中反覆提及的一架[MechType]所為</li>
+    <li>Result->你的殖民者想起了[Mech]，因為殖民地確實放任了這架行為異常機械體的離去</li>
+    <li>Result->根據包裹內的訊息，這確實是來自於[Mech]的報答，如今它[Story]</li>
+    <li>Result->根據截獲的無線電通訊，這可能是來自[Mech]的報答，在通訊中提及了如今它[Story]</li>
+    <li>Story->成為了一架遊蕩的俠盜機兵，為了貫徹自己的正義而行動</li>
+    <li>Story->成為了一架自由的流浪機兵，為尋找活著的意義而旅行</li>
+    <li>Story->加入了殖民艦隊，並準備在十年後隨著艦隊一同繼續遠航</li>
+    <li>Story->短暫的停留在一個開明的聚集地，並與當地人融洽相處</li>
+    <li>Story->奔走於這片大陸上，尋找和自己一樣的覺醒機械</li>
+    <li>Story->遊蕩於這片大陸上，並發掘深埋於這顆星球之下的秘密</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [SendForm] [SendAdj] [Result] [MechType] [Mech] [Story] -->
+  <!-- Texte source en chinois : pas de limite de longueur calculée -->
+  <DMS_Outgoing_Loot.rulePack.rulesStrings>
+    <li>_story-&gt;[SendForm], [SendAdj].\n\n[Result]</li>
+    <li>SendForm-&gt;Un colis commandé a été livré à votre colonie</li>
+    <li>SendForm-&gt;Un largage anonyme a été envoyé à votre colonie</li>
+    <li>SendForm-&gt;Un colis confié a été expédié à votre colonie</li>
+    <li>SendForm-&gt;Un largage est arrivé sans prévenir à la colonie</li>
+    <li>SendAdj-&gt;son enveloppe est couverte de traces de tirs, mais le contenu semble intact</li>
+    <li>SendAdj-&gt;d'après la signature, il a peut-être été envoyé par d'anciens membres de votre colonie</li>
+    <li>SendAdj-&gt;personne ne sait qui a envoyé ce colis, mais son contenu est très précieux</li>
+    <li>SendAdj-&gt;les colons sont certains qu'aucune livraison n'était prévue récemment, mais le colis a bien été largué avec précision dans votre colonie grâce au code IFF interne de la colonie</li>
+    <li>Result-&gt;Quelle que soit l'histoire derrière ce colis, la cargaison a bel et bien été livrée à la colonie</li>
+    <li>Result-&gt;selon la rumeur, c'est très probablement l'œuvre d'un [MechType] dont on parle sans cesse à la radio ces derniers temps</li>
+    <li>Result-&gt;vos colons se sont souvenus de [Mech] : la colonie avait en effet laissé partir ce mécha au comportement anormal</li>
+    <li>Result-&gt;d'après le message dans le colis, c'est bien un remerciement de [Mech], qui [Story] désormais</li>
+    <li>Result-&gt;d'après une communication radio interceptée, ce pourrait être un remerciement de [Mech], dont la communication mentionne qu'il [Story] désormais</li>
+    <li>Story-&gt;est devenu un mécha vagabond justicier, qui agit pour faire respecter sa propre justice</li>
+    <li>Story-&gt;est devenu un mécha errant libre, qui voyage en quête d'une raison de vivre</li>
+    <li>Story-&gt;a rejoint la flotte coloniale et se prépare à repartir avec elle dans dix ans</li>
+    <li>Story-&gt;s'est brièvement arrêté dans un campement ouvert d'esprit et s'entend bien avec les habitants</li>
+    <li>Story-&gt;parcourt ce continent à la recherche de machines éveillées comme lui</li>
+    <li>Story-&gt;erre sur ce continent et déterre les secrets enfouis sous cette planète</li>
+  </DMS_Outgoing_Loot.rulePack.rulesStrings>
+
+</LanguageData>

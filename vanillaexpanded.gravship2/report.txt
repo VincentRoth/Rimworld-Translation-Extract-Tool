@@ -1,0 +1,73 @@
+﻿Mod : Vanilla Gravship Expanded - Chapter 2 [vanillaexpanded.gravship2]  — version jeu 1.6
+Entrées defs : 1102, Keyed : 114
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Factions Expanded - Insectoids 2, Vanilla Races Expanded - Insector
+Note : Defs du mod : 1100 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 2
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 73 entrées en plus du mod seul
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+   556  ThingDef
+   144  PawnKindDef
+    70  VanillaGravshipExpanded2.GravshipThreatDef
+    65  VEF.Storyteller.StructureSetDef
+    40  BodyDef
+    35  HediffDef
+    24  GeneDef
+    22  QuestScriptDef
+    22  WorldObjectDef
+    14  VanillaGravshipExpanded.StartingGravshipDef
+    14  TerrainDef
+    12  SitePartDef
+    11  MapGeneratorDef
+     7  BodyPartDef
+     7  JobDef
+     7  StatDef
+     6  ResearchProjectDef
+     6  ScenarioDef
+     5  MentalStateDef
+     4  ThoughtDef
+     3  IncidentDef
+     3  PawnsArrivalModeDef
+     3  VanillaGravshipExpanded.LaunchBoonDef
+     3  RulePackDef
+     3  RecipeDef
+     2  DamageDef
+     2  DesignationCategoryDef
+     2  HistoryAutoRecorderDef
+     2  LandingOutcomeDef
+     2  ScenPartDef
+     1  BodyPartGroupDef
+     1  HistoryAutoRecorderGroupDef
+     1  TerrainAffordanceDef
+     1  TransportShipDef
+     1  ToolCapacityDef
+     1  MentalBreakDef
+
+== Types de def introuvables (DLL absente ?) ==
+  VSE.Expertise.ExpertiseDef (mod vanillaexpanded.gravship) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementDef (mod oskarpotocki.vfe.insectoid2) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementTabDef (mod oskarpotocki.vfe.insectoid2) : type introuvable, repli sur les champs usuels
+
+== Champs texte non marqués ignorés (top 40) ==
+     136  StructureLayoutDef.terrainGrid
+     136  StructureLayoutDef.modRequirements
+      72  StructureLayoutDef.roofGrid
+      72  SymbolDef.thing
+      14  StartingGravshipDef.imagePreview
+      14  StartingGravshipDef.gravshipTags
+      12  SymbolDef.stuff
+      12  ThingDef.replaceTags
+       6  SkyfallerProperties.shadow
+       4  ExtractOptions.texPath
+       4  ExtractOptions.labelKey
+       4  ExtractOptions.descKey
+       4  ExtractOptions.disabledReasonKey
+       4  ScenPart_PlanetLayer.tag
+       4  CompProperties_InitialHediff.hediffname
+       4  GeneExtension.backgroundPathEndogenes
+       4  GeneExtension.backgroundPathXenogenes
+       3  GeneDef.exclusionTags
+       2  NestedCategoryExtension.iconTexPath
+       2  HistoryAutoRecorderDef.valueFormat
+       2  ScenPart_ChooseStartingGravship.tag
+       2  CompProperties_PointDefence.blacklistedProjectileDefs

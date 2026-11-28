@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: patient arrives -->
+  <!-- Contexte: IncidentDef : texte d'événement -->
+  <PatientArrives.label>arrivée d'un patient</PatientArrives.label>
+
+  <!-- EN: New patient arrived -->
+  <!-- Contexte: IncidentDef : titre de la lettre (icône d'alerte à droite de l'écran) - court -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <PatientArrives.letterLabel>Nouveau patient</PatientArrives.letterLabel>
+
+  <!-- EN: {PAWN_possessive} name is {0}. Diagnosis: {1} -->
+  <!-- Contexte: IncidentDef : corps de la lettre (conserver {0}, [PAWN_label] etc.) -->
+  <!-- Conserver tels quels : {PAWN_possessive} {0} {1} -->
+  <PatientArrives.letterText>Nom : {0}. Diagnostic : {1}</PatientArrives.letterText>
+
+  <!-- EN: mass casualty event -->
+  <!-- Contexte: IncidentDef : texte d'événement -->
+  <MassCasualtyEvent.label>afflux massif de blessés</MassCasualtyEvent.label>
+
+  <!-- EN: Mass casualty event -->
+  <!-- Contexte: IncidentDef : titre de la lettre (icône d'alerte à droite de l'écran) - court -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <MassCasualtyEvent.letterLabel>afflux massif de blessés</MassCasualtyEvent.letterLabel>
+
+  <!-- EN: {0} happened nearby. {1} patients are on their way to your hospital. -->
+  <!-- Contexte: IncidentDef : corps de la lettre (conserver {0}, [PAWN_label] etc.) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MassCasualtyEvent.letterText>{0} a eu lieu à proximité. {1} patients sont en route vers votre hôpital.</MassCasualtyEvent.letterText>
+
+</LanguageData>

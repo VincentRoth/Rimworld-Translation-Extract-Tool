@@ -1,0 +1,137 @@
+﻿Mod : Alpha Biomes [sarg.alphabiomes]  — version jeu 1.6
+Entrées defs : 1295, Keyed : 74
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Alpha Memes, Vanilla Furniture Expanded - Power, Vanilla Races Expanded - Phytokin, Alpha Animals, Alpha Books, Alpha Genes, Vanilla Cooking Expanded, Vanilla Landmarks Expanded, Vanilla Animals Expanded, Vanilla Animals Expanded — Waste Animals, Vanilla Plants Expanded, Vanilla Psycasts Expanded, Vanilla Helixien Gas Expanded, Vanilla Plants Expanded - Succulents, Vanilla Plants Expanded - More Plants, Geological Landforms, Biome Transitions, Vanilla Fishing Expanded, Vanilla Races Expanded - Sanguophage
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
+Note : Defs du mod : 1295 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 64 entrées en plus du mod seul
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+   560  ThingDef
+   205  TerrainDef
+   182  TileMutatorDef
+   108  HediffDef
+    32  ThoughtDef
+    24  BiomeDef
+    24  RulePackDef
+    24  WeatherDef
+    23  LandmarkDef
+    21  RecipeDef
+    17  GameConditionDef
+    17  IncidentDef
+    15  WorkGiverDef
+    12  PawnKindDef
+     9  FactionColonies.BiomeResourceDef
+     6  DamageDef
+     3  PipeSystem.ProcessDef
+     3  StuffCategoryDef
+     2  NeedDef
+     2  TaleDef
+     2  TerrainAffordanceDef
+     2  VEF.OptionalFeatures.ModDef
+     1  ChemicalDef
+     1  JobDef
+
+== Types de def introuvables (DLL absente ?) ==
+  VFEInsectoids.InsectGenelineDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
+  VFEInsectoids.InsectWaveDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementTabDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.Reward_MapIncident (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
+  VSEWW.RewardDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
+  VREAndroids.AndroidConvertableGenesDef (mod sarg.alphagenes) : type introuvable, repli sur les champs usuels
+  VREAndroids.AndroidGeneDef (mod sarg.alphagenes) : type introuvable, repli sur les champs usuels
+  VanillaRacesExpandedInsector.GenelineGeneDef (mod sarg.alphagenes) : type introuvable, repli sur les champs usuels
+  VSE.Expertise.ExpertiseDef (mod vanillaexpanded.vcooke) : type introuvable, repli sur les champs usuels
+  VCE_Fishing.BiomeTempDef (mod vanillaexpanded.vcef) : type introuvable, repli sur les champs usuels
+  VCE_Fishing.FishableTerrainDef (mod vanillaexpanded.vcef) : type introuvable, repli sur les champs usuels
+  VCE_Fishing.FishDef (mod vanillaexpanded.vcef) : type introuvable, repli sur les champs usuels
+  FactionColonies.BiomeResourceDef (mod sarg.alphabiomes) : type introuvable, repli sur les champs usuels
+
+== Champs texte non marqués ignorés (top 40) ==
+     992  MutatorAndIcon.icon
+     131  SymbolDef.thing
+      77  StructureLayoutDef.modRequirements
+      36  SpecialSpawnsDef.allowedBiome
+      30  SpecialSpawnsDef.terrainValidationAllowed
+      30  SymbolDef.styleCategory
+      24  SymbolDef.stuff
+      14  StructureLayoutDef.roofGrid
+      14  StructureLayoutDef.terrainGrid
+      12  CompProperties_AncientVentEmitter.startupMessageKey
+      12  CompProperties_AncientVentEmitter.shutdownMessageKey
+      12  CompProperties_AncientVentEmitter.activeInspectStringKey
+       9  SubSoundDef.name
+       9  PlantProperties.wildTerrainTags
+       6  CompProperties_GasProducer.gasType
+       6  SymbolDef.color
+       3  StructureToBiome.iconOverride
+       3  StructureToBiome.descOverride
+       3  StructureToBiome.labelOverride
+       3  StructureToBiome.notBuildableMessage
+       3  Resource.name
+       3  Resource.unit
+       3  Resource.offTexPath
+       3  ExtractOptions.texPath
+       3  ExtractOptions.labelKey
+       3  ExtractOptions.descKey
+       3  CompProperties_AdvancedResourceProcessor.notWorkingKey
+       3  CompProperties_CauseThoughtIfThoughtFound.foundThoughtDef
+       3  CompProperties_CauseThoughtIfThoughtFound.thoughtDef
+       3  ExpandableGraphicData.texPath
+       3  ExpandableGraphicData.texPathFadeOut
+       3  CompProperties_SpawnerPawnCustom.spawnablePawnKinds
+       3  WeatherOverlayExtension.overlayPath
+       3  WeatherOverlayExtension.copyPropertiesFrom
+       3  ModDef.Activate
+
+== Avertissements ==
+  ParentName introuvable : BiomesCore_SaltWaterAnimal (def ThingDef/AA_Fangsquid)
+  ParentName introuvable : VFEI2_BuildingInsectoidBase (def ThingDef/VFEI2_AA_BlackHive)
+  ParentName introuvable : VFEI2_BuildingInsectoidBase (def ThingDef/VFEI2_AA_ArtificialBlackHive)
+  ParentName introuvable : VFEI2_BuildingInsectoidBase (def ThingDef/VFEI2_BlackInsectoidCocoon)
+  ParentName introuvable : VFEI2_BuildingInsectoidBase (def ThingDef/AA_DarkLargeGlowPod)
+  ParentName introuvable : VFEI2_BuildingInsectoidBase (def ThingDef/AA_DarkGlowPodFormation)
+  ParentName introuvable : VFEI2_BuildingInsectoidBase (def ThingDef/AA_BlackJellyMorpher)
+  ParentName introuvable : VFEI2_BuildingInsectoidBase (def ThingDef/AA_FreezePod)
+  ParentName introuvable : VFEI2_TurretBase (def ThingDef/AA_BlackDefiler)
+  ParentName introuvable : VFEI2_InsectoidWallBase (def ThingDef/AA_BlackJellyWall)
+  ParentName introuvable : VFEI2_BuildingInsectoidBase (def ThingDef/AA_FoamBelcher)
+  ParentName introuvable : VFEI2_BuildingInsectoidBase (def ThingDef/AA_BioMechDisruptor)
+  ParentName introuvable : VFEI2_BuildingInsectoidBase (def ThingDef/AA_BlackCreeper)
+  ParentName introuvable : VFEI2_ThumperBase (def ThingDef/VFEI2_Thumper_BlackEmpress)
+  ParentName introuvable : VFEI2_PherocoreBase (def ThingDef/VFEI2_PherocoreBlack)
+  ParentName introuvable : VFEI2_BaseInsect (def ThingDef/VFEI2_BlackEmpress)
+  ParentName introuvable : VFEI2_BaseInsect (def ThingDef/VFEI2_BlackQueen)
+  ParentName introuvable : VFEI2_BaseInsect (def ThingDef/VFEI2_BlackSwarmling)
+  ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AG_WorkerDroidHead)
+  ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AG_ServantDroidHead)
+  ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AG_KillerDroidHead)
+  ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AG_HalfSyntheticHead)
+  ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AG_RoboticBodyPlastic)
+  ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AG_RoboticBodySkeletal)
+  ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AG_LEDBase)
+  ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AG_MechAntenna)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_MothAntennae)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_InsectoidAntennae)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_BeeAntennae)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_WaspAntennae)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_FormicAntennae)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_LowerAntennae)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_YellowEyes)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_Proboscis)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_PincerMandibles)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_BeetleMandibles)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_BeeMandibles)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_InsectMandibles)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_CompoundEyes)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_MothWings)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_BumbledroneWings)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_WaspWings)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_DrainerWings)
+  ParentName introuvable : VG_ResourceBase (def ThingDef/RB_SpunSynthreadSilk)
+  ParentName introuvable : VG_ResourceBase (def ThingDef/RB_SpunHyperweaveSilk)
+  ParentName introuvable : VRE_EvolutionGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_GreaterVileSpit)
+  ParentName introuvable : VRE_EvolutionGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_MechanoidRendingClaws)
+  ParentName introuvable : VRE_MutationGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_EcholocativeFeedbackLoop)
+  ParentName introuvable : VRE_MutationGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_PhotosensitiveExoskeleton)

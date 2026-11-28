@@ -1,0 +1,57 @@
+﻿Mod : Hospitality (Continued) [orion.hospitality]  — version jeu 1.6
+Entrées defs : 109, Keyed : 149
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Nutrient Paste Expanded
+Note : Defs du mod : 109 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
+Note : ATTENTION traduction déjà fournie par le mod. Le mod embarque déjà une traduction (French) : 84 clés defs + 142 Keyed. Couverture des textes extraits : 218/258 (84 %) ; défs probablement couvertes par d'anciennes clés indexées : 0 ; manquantes : 40.
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+    45  ThoughtDef
+     9  WorkGiverDef
+     8  ConceptDef
+     8  JobDef
+     7  PawnColumnDef
+     6  InteractionDef
+     6  IncidentDef
+     6  StatDef
+     5  WorkTypeDef
+     2  HistoryEventDef
+     2  MainButtonDef
+     2  RulePackDef
+     1  JoyKindDef
+     1  RoomRoleDef
+     1  TraderKindDef
+
+== Traduction déjà fournie par le mod ==
+  Le mod embarque déjà une traduction (French) : 84 clés defs + 142 Keyed. Couverture des textes extraits : 218/258 (84 %) ; défs probablement couvertes par d'anciennes clés indexées : 0 ; manquantes : 40.
+  Anciennes clés indexées dans la traduction du mod : 0 (le jeu les accepte, mais elles ne suivent pas les noms de handle actuels).
+  Clés du mod ne correspondant à aucune entrée extraite (obsolètes ou noms différents) : 3
+    ~ Faction.label
+    ~ GuestPaidFee.stages.had_to_pay_fee.description
+    ~ GuestPaidFee.stages.had_to_pay_fee.label
+  Entrées extraites sans traduction dans le mod : 27 defs, 13 Keyed
+       14  ThoughtDef  ex: GuestClaimedBed.stages.free_bed.label
+        6  IncidentDef  ex: VisitorGroupSpacerCruise.label
+        2  InteractionDef  ex: ScroungeFoodAttempt.label
+        2  JobDef  ex: ScroungeFood.reportString
+        1  JoyKindDef  ex: Shopping.label
+        1  PawnColumnDef  ex: Hospitality_Faction.label
+        1  TraderKindDef  ex: Guest.label
+    Keyed : VisitorsArrivedDontAskAgain
+    Keyed : LetterLabelPawnBecameGuest
+    Keyed : LetterLabelPawnJoinedGroup
+    Keyed : CanNeverRecruit
+    Keyed : GuestsAskForSafety
+    Keyed : GuestsAskForSafetyTooltip
+    Keyed : GuestGroupSize
+    Keyed : GuestGroupSizeDesc
+    Keyed : SilverMultiplier
+    Keyed : SilverMultiplierDesc
+    Keyed : Hospitality_RecommendedOn
+    Keyed : Hospitality_RecommendedOff
+    Keyed : Hospitality_RecommendedRange
+
+== Champs texte non marqués ignorés (top 40) ==
+       4  StockGenerator_BuyTradeTag.tag
+       2  MainButtonDef.iconPath

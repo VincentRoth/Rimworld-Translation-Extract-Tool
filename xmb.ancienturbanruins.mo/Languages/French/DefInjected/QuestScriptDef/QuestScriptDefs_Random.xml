@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>questName(p=3)->[complexAdj] [complex]</li>
+    <li>questName->[complex]</li>
+    <li>complexAdj->secret</li>
+    <li>complexAdj->ancient</li>
+    <li>complexAdj->old</li>
+    <li>complexAdj->hidden</li>
+    <li>complexAdj->dusty</li>
+    <li>complexAdj->dangerous</li>
+    <li>complexAdj->hidden</li>
+    <li>complex->construction site</li>
+    <li>complex->architectural ruins</li>
+    <li>complex->construction work site</li>
+    <li>complex->ruin</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [complexAdj] [complex] -->
+  <ACM_AncientRandomSite.questNameRules.rulesStrings>
+    <li>questName(p=3)-&gt;[complex] [complexAdj]</li>
+    <li>questName-&gt;[complex]</li>
+    <li>complexAdj-&gt;secret</li>
+    <li>complexAdj-&gt;antique</li>
+    <li>complexAdj-&gt;ancien</li>
+    <li>complexAdj-&gt;caché</li>
+    <li>complexAdj-&gt;poussiéreux</li>
+    <li>complexAdj-&gt;dangereux</li>
+    <li>complexAdj-&gt;dissimulé</li>
+    <li>complex-&gt;chantier</li>
+    <li>complex-&gt;édifice en ruine</li>
+    <li>complex-&gt;chantier de construction</li>
+    <li>complex-&gt;bâtiment en ruine</li>
+  </ACM_AncientRandomSite.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription->We've discovered the location of an abandoned construction site, rumored to hold an entrance to the ancient city's underground system. A group of guards, clad in equipment stolen from an old bunker, are stationed there. They appear oblivious to the fact that they've been discovered.</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <ACM_AncientRandomSite.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;Nous avons découvert l'emplacement d'un chantier abandonné, qui abriterait une entrée vers le sous-sol de l'ancienne ville. Un groupe de gardes, vêtus d'équipements volés dans un vieux bunker, y est posté. Ils ne semblent pas se savoir repérés.</li>
+  </ACM_AncientRandomSite.questDescriptionRules.rulesStrings>
+
+</LanguageData>

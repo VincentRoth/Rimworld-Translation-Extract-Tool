@@ -1,0 +1,29 @@
+﻿Mod : Ideology Scavenger Role [amegakull.scvrole]  — version jeu 1.6
+Entrées defs : 71, Keyed : 0
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Dubs Bad Hygiene, Vanilla Skills Expanded, Vanilla Expanded Framework, Alpha Memes, Vanilla Ideology Expanded - Memes and Structures, Questing Meme
+Note : Defs du mod : 71 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 2 entrées en plus du mod seul
+Note : Aucun dossier Languages/English/Keyed dans le mod.
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+    29  ThingDef
+    15  HediffDef
+    12  AbilityDef
+     6  RecipeDef
+     3  WeaponTraitDef
+     2  PreceptDef
+     2  DamageDef
+     2  RulePackDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Dubs Bad Hygiene/HygienePatches.xml: DubsBadHygiene.PatchOperationAddDesignator  xpath=*/DesignationCategoryDef[defName = "Temperature"]/specialDesignatorClasses
+
+== Champs texte non marqués ignorés (top 40) ==
+       8  AbilityDef.warmupMoteSocialSymbol
+       2  ApparelRequirement.requiredTags
+       2  PreceptDef.iconPath
+       2  PreceptDef.roleTags
+
+== Avertissements ==
+  ParentName introuvable : FufuBase (def ThingDef/AmeRhodefufu)

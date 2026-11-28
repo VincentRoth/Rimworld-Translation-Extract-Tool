@@ -1,0 +1,75 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: field gun -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VFEP_Turret_FieldGun.label>canon de campagne</VFEP_Turret_FieldGun.label>
+
+  <!-- EN: A manned gun that launches all kinds of shells. A variation of the mortar with all the benefits and drawbacks, however it has a 45 degree cone of direct-fire in exchange for having an effective firing rate that is twice as fast. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEP_Turret_FieldGun.description>TODO</VFEP_Turret_FieldGun.description>
+
+  <!-- EN: field gun -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VFEP_Artillery_FieldGun.label>canon de campagne</VFEP_Artillery_FieldGun.label>
+
+  <!-- EN: A manned gun that launches all kinds of shells. A variation of the mortar with all the benefits and drawbacks, however it has a 90 degree cone of direct-fire in exchange for having an effective firing rate that is twice as fast. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEP_Artillery_FieldGun.description>TODO</VFEP_Artillery_FieldGun.description>
+
+  <!-- EN: field gun -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VFEP_Artillery_FieldGun.verbs.Verb_ShootCone.label>canon de campagne</VFEP_Artillery_FieldGun.verbs.Verb_ShootCone.label>
+
+  <!-- EN: Cannonball -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <VFEP_Turret_Cannon.comps.CompRefuelable.fuelLabel>TODO</VFEP_Turret_Cannon.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Cannonball -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <VFEP_Turret_Cannon.comps.CompRefuelable.fuelGizmoLabel>TODO</VFEP_Turret_Cannon.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Cannot shoot: Needs a cannonball -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <VFEP_Turret_Cannon.comps.CompRefuelable.outOfFuelMessage>TODO</VFEP_Turret_Cannon.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: cannon -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~10 car. (EN: 6) max=10 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessarsenal) : à relire -->
+  <VFEP_Turret_Cannon.label>canon</VFEP_Turret_Cannon.label>
+
+  <!-- EN: A portable medieval cannon mounted on a 180 degree swivel that launches roughly-rounded balls of steel at a considerable range. The accuracy is rather lacking, but it is a vast improvement compared to catapults while also having a considerably faster fire rate. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEP_Turret_Cannon.description>TODO</VFEP_Turret_Cannon.description>
+
+  <!-- EN: cannon -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~10 car. (EN: 6) max=10 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessarsenal) : à relire -->
+  <VFEP_Artillery_Cannon.label>canon</VFEP_Artillery_Cannon.label>
+
+  <!-- EN: A manned gun that launches all kinds of shells. A variation of the mortar with all the benefits and drawbacks, however it has a 90 degree cone of direct-fire in exchange for having an effective firing rate that is twice as fast. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEP_Artillery_Cannon.description>TODO</VFEP_Artillery_Cannon.description>
+
+  <!-- EN: cannon -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessarsenal) : à relire -->
+  <VFEP_Artillery_Cannon.verbs.Verb_ShootCone.label>canon</VFEP_Artillery_Cannon.verbs.Verb_ShootCone.label>
+
+  <!-- EN: cannonball -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <VFEP_Bullet_Cannonball.label>TODO</VFEP_Bullet_Cannonball.label>
+
+</LanguageData>

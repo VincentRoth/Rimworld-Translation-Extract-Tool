@@ -1,0 +1,81 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Caravans Can Clean -->
+  <CaravansCanClean>Caravans Can Clean</CaravansCanClean>
+
+  <!-- EN: Clean Tile -->
+  <CaravansCanClean_CleanTileAction>Nettoyer la case</CaravansCanClean_CleanTileAction>
+
+  <!-- EN: Cleans this tile! -->
+  <!-- Contexte: Description / infobulle -->
+  <CaravansCanClean_CleanTileActionDesc>Nettoie cette case !</CaravansCanClean_CleanTileActionDesc>
+
+  <!-- EN: Start Cleaning -->
+  <CaravansCanClean_StartCleaningAction>Commencer le nettoyage</CaravansCanClean_StartCleaningAction>
+
+  <!-- EN: Starts cleaning this tile. -->
+  <!-- Contexte: Description / infobulle -->
+  <CaravansCanClean_StartCleaningActionDesc>Commence le nettoyage de cette case.</CaravansCanClean_StartCleaningActionDesc>
+
+  <!-- EN: Stop Cleaning -->
+  <CaravansCanClean_StopCleaningAction>Arrêter le nettoyage</CaravansCanClean_StopCleaningAction>
+
+  <!-- EN: Stops cleaning this tile. -->
+  <!-- Contexte: Description / infobulle -->
+  <CaravansCanClean_StopCleaningActionDesc>Arrête le nettoyage de cette case.</CaravansCanClean_StopCleaningActionDesc>
+
+  <!-- EN: Cannot clean tile - tile already fully clean. -->
+  <CaravansCanClean_CantStart_TileAlreadyClean>Impossible de nettoyer la case : elle est déjà entièrement propre.</CaravansCanClean_CantStart_TileAlreadyClean>
+
+  <!-- EN: Caravan finished cleaning - tile fully cleaned. -->
+  <CaravansCanClean_CaravanStopClean_TileCleaned>La caravane a fini le nettoyage : la case est entièrement propre.</CaravansCanClean_CaravanStopClean_TileCleaned>
+
+  <!-- EN: Cannot clean tile - caravan cannot move and clean at the same time. -->
+  <CaravansCanClean_CantStart_CaravanMoving>Impossible de nettoyer la case : la caravane ne peut pas se déplacer et nettoyer en même temps.</CaravansCanClean_CantStart_CaravanMoving>
+
+  <!-- EN: Cannot clean tile - Colonists are unable to work. -->
+  <CaravansCanClean_CantStart_ColonistsCantWork>Impossible de nettoyer la case : les colons ne peuvent pas travailler.</CaravansCanClean_CantStart_ColonistsCantWork>
+
+  <!-- EN: Cannot clean tile - caravan doesn't have storage capacity for wastepacks. -->
+  <CaravansCanClean_CantStart_CaravanTooHeavy>Impossible de nettoyer la case : la caravane n'a pas la capacité de transporter des déchets toxiques.</CaravansCanClean_CantStart_CaravanTooHeavy>
+
+  <!-- EN: Caravan stopped cleaning - running out of storage capacity for wastepacks. -->
+  <CaravansCanClean_CaravanStopClean_TooHeavy>La caravane a arrêté le nettoyage : elle n'a bientôt plus la capacité de transporter des déchets toxiques.</CaravansCanClean_CaravanStopClean_TooHeavy>
+
+  <!-- EN: Wastepacks from cleaning a 100% polluted tile: (Default is {0}) -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <CaravansCanClean_Settings_WastepacksToFullPollute>Déchets toxiques issus du nettoyage d'une case polluée à 100 % : (par défaut : {0})</CaravansCanClean_Settings_WastepacksToFullPollute>
+
+  <!-- EN: Warning - Changing this setting can be unbalanced, as vanilla Biotech behaviour is that 2000 wastepacks fully pollutes a tile. Changing this can potentially make cleaning pollution up unbalanced. -->
+  <!-- Contexte: Infobulle -->
+  <CaravansCanClean_Settings_WastepacksToFullPollute_Tooltip>Attention : modifier ce réglage peut déséquilibrer le jeu, car dans Biotech, 2000 déchets toxiques polluent entièrement une case. Le changer peut rendre la dépollution déséquilibrée.</CaravansCanClean_Settings_WastepacksToFullPollute_Tooltip>
+
+  <!-- EN: Wastepacks cleaned by a single pawn at 100% Cleaning Speed per hour: (Default is {0}) -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <CaravansCanClean_Settings_BaselinePollutionCleanedPerPawnPerHour>Déchets toxiques nettoyés par heure par un personnage à 100 % de vitesse de nettoyage : (par défaut : {0})</CaravansCanClean_Settings_BaselinePollutionCleanedPerPawnPerHour>
+
+  <!-- EN: Wastepack cleaning is affected by the Cleaning Speed stat. This setting determines how many wastepacks a pawn will clean per hour if they are at 100% Cleaning Speed and 100% General Labor Speed. -->
+  <!-- Contexte: Infobulle -->
+  <CaravansCanClean_Settings_BaselinePollutionCleanedPerPawnPerHour_Tooltip>Le nettoyage des déchets toxiques dépend de la stat Vitesse de nettoyage. Ce réglage indique combien de déchets toxiques un personnage nettoie par heure à 100 % de vitesse de nettoyage et 100 % de vitesse de travail général.</CaravansCanClean_Settings_BaselinePollutionCleanedPerPawnPerHour_Tooltip>
+
+  <!-- EN: Stop cleaning if the caravan is going to go over capacity with wastepacks? -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <CaravansCanClean_Settings_StopWhenCaravanAtCapacity>Arrêter le nettoyage si la caravane va dépasser sa capacité avec les déchets toxiques ?</CaravansCanClean_Settings_StopWhenCaravanAtCapacity>
+
+  <!-- EN: This setting will stop cleaning if the caravan is going to be at or near capacity to hold wastepacks. Disable if you don't mind your caravans going over their capacity or have other methods of travelling/carrying wastepacks which do not require for the caravan itself to be able to move. -->
+  <!-- Contexte: Infobulle -->
+  <CaravansCanClean_Settings_StopWhenCaravanAtCapacity_Tooltip>Ce réglage arrête le nettoyage si la caravane va atteindre ou approcher sa capacité de transport de déchets toxiques. Désactivez-le si cela ne vous dérange pas que vos caravanes dépassent leur capacité, ou si vous avez d'autres moyens de voyager ou de transporter les déchets qui n'exigent pas que la caravane puisse se déplacer.</CaravansCanClean_Settings_StopWhenCaravanAtCapacity_Tooltip>
+
+  <!-- EN: Stop if can only hold additional amount of wastepacks: (Default is {0}) -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <CaravansCanClean_Settings_StopWhenCantHoldWastepackAmount>S'arrêter s'il ne reste de place que pour ce nombre de déchets toxiques : (par défaut : {0})</CaravansCanClean_Settings_StopWhenCantHoldWastepackAmount>
+
+  <!-- EN: This setting determines how much space to leave before stopping cleaning from a lack of storage space. The setting is based on the weight of a wastepack, so if the setting is 2 wastepacks, if wastepacks remain at 6kg, this will stop cleaning if there's less than 12kg of storage remaining. This setting should do nothing if the setting to stop cleaning when near or at over capacity is disabled. -->
+  <!-- Contexte: Infobulle -->
+  <CaravansCanClean_Settings_StopWhenCantHoldWastepackAmount_Tooltip>Ce réglage indique la marge à laisser avant d'arrêter le nettoyage par manque de place. Il est basé sur le poids d'un déchet toxique : à 2 déchets, si un déchet pèse 6 kg, le nettoyage s'arrête quand il reste moins de 12 kg de capacité. Ce réglage est sans effet si l'arrêt en cas de dépassement de capacité est désactivé.</CaravansCanClean_Settings_StopWhenCantHoldWastepackAmount_Tooltip>
+
+</LanguageData>

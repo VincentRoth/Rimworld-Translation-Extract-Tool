@@ -1,0 +1,84 @@
+﻿Mod : VPE - Mechanitor [vpe.mechanitor.sentinel]  — version jeu 1.6
+Entrées defs : 334, Keyed : 25
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : The Dead Man's Switch, Alpha Mechs
+Note : Defs du mod : 334 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 189 entrées en plus du mod seul
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+   242  VEF.Abilities.AbilityDef
+    53  HediffDef
+    36  VanillaPsycastsExpanded.PsycasterPathDef
+     2  AbilityDef
+     1  MeditationFocusDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  The Dead Man's Switch/Security_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  The Dead Man's Switch/CiviGuns_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  The Dead Man's Switch/MiliGunsGatling_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  The Dead Man's Switch/MiliGunsHeavy_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  The Dead Man's Switch/MiliGunsLight_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  The Dead Man's Switch/MiliGunsMounted_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  The Dead Man's Switch/MiliGuns_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+
+== Types de def introuvables (DLL absente ?) ==
+  CombatExtended.AmmoSetDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
+  CombatExtended.AmmoDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
+  VREAndroids.AndroidGeneDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
+  FactionLanguages.DialectDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
+  VFEPirates.WarcasketDef (mod sarg.alphamechs) : type introuvable, repli sur les champs usuels
+
+== Champs ignorés : utilisés comme identifiant par le code (comparés, clé de dictionnaire, clé Keyed...) ==
+   Une traduction casserait la recherche (cas Facial Animation RightEyeLabel). Une traduction déjà saisie passe en OBSOLETE.
+       4  VPE_MechanitorSTNL.ModExt_BuffPawnKind.bodyPartLabel  [compare : VPE_MechanitorSTNL.Ability_BuffPawnKind+<>c__DisplayClass0_0::<Cast>b__0]  ex. modExtensions.1.bodyPartLabel = CPU
+
+== Champs texte non marqués ignorés (top 40) ==
+     161  AbilityDef.iconPath
+      12  PsycasterPathDef.background
+      12  PsycasterPathDef.altBackground
+      12  PsycasterPathDef.tab
+       4  MechUpgradeEntry.bodyPartDef
+       2  MeditationFocusExtension.icon
+
+== Avertissements ==
+  ParentName introuvable : BaseExplosiveBullet (def ThingDef/Base60mmMortarShell_DF)
+  ParentName introuvable : HeavyAmmoBase (def ThingDef/9M311Base)
+  ParentName introuvable : BaseBulletCE (def ThingDef/Bullet_9M311_SAM)
+  ParentName introuvable : LauncherAmmoRecipeBase (def RecipeDef/MakeAmmo_9M311_SAM)
+  ParentName introuvable : BaseFlamethrowerBullet (def ThingDef/Bullet_DMS_Flamethrower_Napalm)
+  ParentName introuvable : BaseFlamethrowerBullet (def ThingDef/Bullet_DMS_Flamethrower_Prometheum)
+  ParentName introuvable : BaseFlamethrowerBullet (def ThingDef/Bullet_DMS_Flamethrower_Bioferrite)
+  ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_Gecko_FlameTurret)
+  ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_Iguana_SubMachineGun)
+  ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_SubTurret_127Gatling)
+  ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_Tarbosaurus_SubMachineGun)
+  ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_Tarbosaurus_ShotgunGun)
+  ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_Dozer_KordMG)
+  ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/DMS_SyntheticSkin)
+  ParentName introuvable : VFE_MechanoidWalker (def ThingDef/VFE_Mech_Aura)
+  ParentName introuvable : VFE_MechanoidKind (def PawnKindDef/VFE_Mech_Aura)
+  ParentName introuvable : VFE_MechanoidWalker (def ThingDef/VFE_Mech_Daggersnout)
+  ParentName introuvable : VFE_MechanoidKind (def PawnKindDef/VFE_Mech_Daggersnout)
+  ParentName introuvable : VFE_Mechanoid (def ThingDef/VFE_Mech_Fireworm)
+  ParentName introuvable : VFE_MechanoidKind (def PawnKindDef/VFE_Mech_Fireworm)
+  ParentName introuvable : VFE_Mechanoid (def ThingDef/VFE_Mech_Goliath)
+  ParentName introuvable : VFE_MechanoidKind (def PawnKindDef/VFE_Mech_Goliath)
+  ParentName introuvable : VFE_Mechanoid (def ThingDef/VFE_Mech_Phalanx)
+  ParentName introuvable : VFE_MechanoidKind (def PawnKindDef/VFE_Mech_Phalanx)
+  ParentName introuvable : VFE_Mechanoid (def ThingDef/VFE_Mech_Siegebreaker)
+  ParentName introuvable : VFE_MechanoidKind (def PawnKindDef/VFE_Mech_Siegebreaker)
+  ParentName introuvable : VFE_AdvancedMechanoid (def ThingDef/VFE_Mech_Advanced_Goliath)
+  ParentName introuvable : VFE_AdvancedMechanoidKind (def PawnKindDef/VFE_Mech_Advanced_Goliath)
+  ParentName introuvable : VFE_AdvancedMechanoidWalker (def ThingDef/VFE_Mech_Advanced_Aura)
+  ParentName introuvable : VFE_AdvancedMechanoidKind (def PawnKindDef/VFE_Mech_Advanced_Aura)
+  ParentName introuvable : VFE_AdvancedMechanoidWalker (def ThingDef/VFE_Mech_Advanced_Daggersnout)
+  ParentName introuvable : VFE_AdvancedMechanoidKind (def PawnKindDef/VFE_Mech_Advanced_Daggersnout)
+  ParentName introuvable : VFE_AdvancedMechanoid (def ThingDef/VFE_Mech_Advanced_Phalanx)
+  ParentName introuvable : VFE_AdvancedMechanoidKind (def PawnKindDef/VFE_Mech_Advanced_Phalanx)
+  ParentName introuvable : VFE_AdvancedMechanoid (def ThingDef/VFE_Mech_Advanced_Fireworm)
+  ParentName introuvable : VFE_AdvancedMechanoidKind (def PawnKindDef/VFE_Mech_Advanced_Fireworm)
+  ParentName introuvable : VFE_AdvancedMechanoid (def ThingDef/VFE_Mech_Advanced_Siegebreaker)
+  ParentName introuvable : VFE_AdvancedMechanoidKind (def PawnKindDef/VFE_Mech_Advanced_Siegebreaker)
+  ParentName introuvable : VFEP_WarcasketArmorBase (def VFEPirates.WarcasketDef/VFEP_Warcasket_MechController)
+  ParentName introuvable : VFEP_WarcasketShoulderPadBase (def VFEPirates.WarcasketDef/VFEP_Warcasket_Shoulders_MechController)
+  ParentName introuvable : VFEP_WarcasketHelmetBase (def VFEPirates.WarcasketDef/VFEP_Warcasket_Helmet_MechController)

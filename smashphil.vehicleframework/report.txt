@@ -1,0 +1,39 @@
+﻿Mod : Vehicle Framework [smashphil.vehicleframework]  — version jeu 1.6
+Entrées defs : 167, Keyed : 530
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Save Our Ship 2, Carry Capacity Fixed (Continued), Rails and Roads of the Rim (Continued)
+Note : Defs du mod : 167 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+    30  WorkGiverDef
+    20  JobDef
+    18  Vehicles.VehicleStatDef
+    16  Vehicles.PatternDef
+    15  ThingDef
+    12  Vehicles.StatUpgradeCategoryDef
+    11  WorldObjectDef
+     8  SmashTools.Animations.AnimationParameterDef
+     8  HistoryEventDef
+     6  Vehicles.AerialVehicleArrivalModeDef
+     6  StatCategoryDef
+     4  TransferableSorterDef
+     3  KeyBindingDef
+     3  PawnsArrivalModeDef
+     2  Vehicles.IndicatorDef
+     1  DesignationCategoryDef
+     1  DesignationDef
+     1  IncidentDef
+     1  ScenPartDef
+     1  BodyPartDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Vehicle Framework/Paratroopers.xml: Vehicles.PatchOperationFeature
+  Vehicle Framework/VehicleTraderStock.xml: Vehicles.PatchOperationFeature
+
+== Champs texte non marqués ignorés (top 40) ==
+      32  PatternDef.path
+       6  VehicleStatDef.formatString
+       4  SkyfallerProperties.shadow
+       4  IndicatorDef.iconPath
+       2  VehicleStatPart_WeightUsage.formatString

@@ -1,0 +1,194 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Too young. -->
+  <RS.TargetTooYoung>Trop jeune.</RS.TargetTooYoung>
+
+  <!-- EN: Target is a lovehexer. -->
+  <RS.TargetIsLovehexer>La cible est un ensorceleur d'amour.</RS.TargetIsLovehexer>
+
+  <!-- EN: Thrall of {PAWN_nameDef} -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <RS.ThrallOf>Asservi de {PAWN_nameDef}</RS.ThrallOf>
+
+  <!-- EN: This happened because of {0_definite}'s death. -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Conserver tels quels : {0_definite} -->
+  <!-- Limite: ~62 car. (EN: 46) max=62 -->
+  <RS.BerserkThrallStateReason>Cela est arrivé à cause de la mort de {0_definite}.</RS.BerserkThrallStateReason>
+
+  <!-- EN: New thrall: {PAWN_nameDef} -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <RS.NewThrall>{PAWN_gender ? Nouvel asservi : Nouvelle asservie} : {PAWN_nameDef}</RS.NewThrall>
+
+  <!-- EN: {CASTER_nameDef} successfully enthralled {TARGET_nameDef}. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {CASTER_nameDef} {TARGET_nameDef} -->
+  <RS.NewThrallDesc>{CASTER_nameDef} a réussi à asservir {TARGET_nameDef}.</RS.NewThrallDesc>
+
+  <!-- EN: Default max thrall capacity -->
+  <RS.MaxThrallAmount>Capacité maximale d'asservis par défaut</RS.MaxThrallAmount>
+
+  <!-- EN: Default max thrall control group capacity -->
+  <RS.MaxThrallControlGroupAmount>Capacité maximale par défaut de groupes de contrôle d'asservis</RS.MaxThrallControlGroupAmount>
+
+  <!-- EN: Maximum simultaneous pregnancies -->
+  <RS.MaxMultiPregnancyAmount>Nombre maximal de grossesses simultanées</RS.MaxMultiPregnancyAmount>
+
+  <!-- EN: number of thralls -->
+  <RS.ThrallAmount>nombre d'asservis</RS.ThrallAmount>
+
+  <!-- EN: Already has the maximum number of thralls allowed. -->
+  <RS.AlreadyHasMaxThrallAmount>A déjà le nombre maximal d'asservis autorisé.</RS.AlreadyHasMaxThrallAmount>
+
+  <!-- EN: Cannot enthrall -->
+  <RS.CannotLovethrall>Impossible d'asservir</RS.CannotLovethrall>
+
+  <!-- EN: {PAWN_nameDef}'s thrall capacity has increased from {OLD} to {NEW}. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {PAWN_nameDef} {OLD} {NEW} -->
+  <RS.MessageLovethrallCapacityChanged>La capacité d'asservis de {PAWN_nameDef} est passée de {OLD} à {NEW}.</RS.MessageLovethrallCapacityChanged>
+
+  <!-- EN: {PAWN_nameDef}'s thrall control group capacity has increased from {OLD} to {NEW}. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {PAWN_nameDef} {OLD} {NEW} -->
+  <RS.MessageLovethrallControlGroupCapacityChanged>La capacité de groupes de contrôle d'asservis de {PAWN_nameDef} est passée de {OLD} à {NEW}.</RS.MessageLovethrallControlGroupCapacityChanged>
+
+  <!-- EN: thrall capacity -->
+  <RS.LovethrallCapacity>capacité d'asservis</RS.LovethrallCapacity>
+
+  <!-- EN: The maximum number of thralls this pawn can have.\n\nThrall capacity can be increased using thrall capacity serums. These serums can be purchased from traders. -->
+  <!-- Contexte: Description / infobulle -->
+  <RS.LovethrallCapacityDesc>Le nombre maximal d'asservis que ce colon peut avoir.\n\nLa capacité d'asservis peut être augmentée à l'aide de sérums de capacité d'asservis, qui peuvent être achetés auprès de marchands.</RS.LovethrallCapacityDesc>
+
+  <!-- EN: Psychic Enthrallment -->
+  <RS.PsychicEnthrallment>Asservissement psychique</RS.PsychicEnthrallment>
+
+  <!-- EN: Number of thralls: {0}\n\n{PAWN_nameDef} can control up to {1} love thralls.\n\nPeople with the psychic enthralling gene are able to manipulate others' minds and turn them into willing and loyal servants. This lasts until either the carrier of the gene or the enthralled person dies. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} {PAWN_nameDef} {1} -->
+  <RS.PsychicEnthrallmentDesc>Nombre d'asservis : {0}\n\n{PAWN_nameDef} peut contrôler jusqu'à {1} asservis d'amour.\n\nLes personnes ayant le gène d'asservissement psychique peuvent manipuler l'esprit des autres et en faire des serviteurs consentants et loyaux. Cela dure jusqu'à la mort du porteur du gène ou de la personne asservie.</RS.PsychicEnthrallmentDesc>
+
+  <!-- EN: Love Thralls -->
+  <RS.LoveThralls>Asservis d'amour</RS.LoveThralls>
+
+  <!-- EN: People with the psychic enthralling gene are able to manipulate others' minds and turn them into willing and loyal servants. This lasts until either the carrier of the gene or the enthralled person dies. -->
+  <!-- Contexte: Description / infobulle -->
+  <RS.LoveThrallsDesc>Les personnes ayant le gène d'asservissement psychique peuvent manipuler l'esprit des autres et en faire des serviteurs consentants et loyaux. Cela dure jusqu'à la mort du porteur du gène ou de la personne asservie.</RS.LoveThrallsDesc>
+
+  <!-- EN: {PAWN_nameDef} won't arrest {PAWN_possessive} master -->
+  <!-- Conserver tels quels : {PAWN_nameDef} {PAWN_possessive} -->
+  <RS.CannotArrestMaster>{PAWN_nameDef} n'arrêtera pas son maître</RS.CannotArrestMaster>
+
+  <!-- EN: {PAWN_nameDef} won't capture {PAWN_possessive} master -->
+  <!-- Conserver tels quels : {PAWN_nameDef} {PAWN_possessive} -->
+  <RS.CannotCaptureMaster>{PAWN_nameDef} ne capturera pas son maître</RS.CannotCaptureMaster>
+
+  <!-- EN: {PAWN_nameDef} won't attack {PAWN_possessive} master -->
+  <!-- Conserver tels quels : {PAWN_nameDef} {PAWN_possessive} -->
+  <RS.CannotAttackMaster>{PAWN_nameDef} n'attaquera pas son maître</RS.CannotAttackMaster>
+
+  <!-- EN: {PAWN_nameDef} won't use harmful abilities on {PAWN_possessive} master -->
+  <!-- Conserver tels quels : {PAWN_nameDef} {PAWN_possessive} -->
+  <RS.CannotUseHarmfulAbilitiesOnMaster>{PAWN_nameDef} n'utilisera pas de capacités nuisibles sur son maître</RS.CannotUseHarmfulAbilitiesOnMaster>
+
+  <!-- EN: Select all thralls -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <RS.CommandSelectAllThralls>Sélectionner tous les asservis</RS.CommandSelectAllThralls>
+
+  <!-- EN: Select all thralls bound to this {PAWN_xenotype}. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Conserver tels quels : {PAWN_xenotype} -->
+  <!-- Limite: ~66 car. (EN: 49) max=66 -->
+  <RS.CommandSelectAllThrallsDesc>Sélectionne tous les asservis liés à ce {PAWN_xenotype}.</RS.CommandSelectAllThrallsDesc>
+
+  <!-- EN: Select\nmaster -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <RS.CommandSelectMaster>Sélection-\nner le maître</RS.CommandSelectMaster>
+
+  <!-- EN: Select the {PAWN_xenotype} this thrall is bound to. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Conserver tels quels : {PAWN_xenotype} -->
+  <!-- Limite: ~69 car. (EN: 51) max=69 -->
+  <RS.CommandSelectMasterDesc>Sélectionne le {PAWN_xenotype} auquel cet asservi est lié.</RS.CommandSelectMasterDesc>
+
+  <!-- EN: Group -->
+  <RS.Group>Groupe</RS.Group>
+
+  <!-- EN: Groups -->
+  <RS.Groups>Groupes</RS.Groups>
+
+  <!-- EN: no thralls -->
+  <RS.NoThralls>aucun asservi</RS.NoThralls>
+
+  <!-- EN: Assign to group... -->
+  <RS.AssignToGroup>Affecter au groupe...</RS.AssignToGroup>
+
+  <!-- EN: Assign the selected thrall(s) to another control group under their current master. -->
+  <!-- Contexte: Description / infobulle -->
+  <RS.AssignToGroupDesc>Affecte le ou les asservis sélectionnés à un autre groupe de contrôle sous leur maître actuel.</RS.AssignToGroupDesc>
+
+  <!-- EN: Control group -->
+  <RS.ControlGroup>Groupe de contrôle</RS.ControlGroup>
+
+  <!-- EN: Current mode -->
+  <RS.CurrentThrallWorkMode>Mode actuel</RS.CurrentThrallWorkMode>
+
+  <!-- EN: Assigned thralls -->
+  <RS.AssignedThralls>Asservis affectés</RS.AssignedThralls>
+
+  <!-- EN: Cannot assign to control group {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <RS.CannotAssignThrallToControlGroup>Impossible d'affecter au groupe de contrôle {0}</RS.CannotAssignThrallToControlGroup>
+
+  <!-- EN: Already assigned -->
+  <RS.AssignThrallAlreadyAssigned>Déjà affecté</RS.AssignThrallAlreadyAssigned>
+
+  <!-- EN: Assign to control group {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <RS.AssignThrallToControlGroup>Affecter au groupe de contrôle {0}</RS.AssignThrallToControlGroup>
+
+  <!-- EN: Auto-adding {THRALL_nameDef} to the caravan because {THRALL_pronoun} is escorting {MASTER_nameDef}. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {THRALL_nameDef} {THRALL_pronoun} {MASTER_nameDef} -->
+  <RS.MessageCaravanAddingEscortingThrall>Ajout automatique de {THRALL_nameDef} à la caravane car {THRALL_pronoun} escorte {MASTER_nameDef}.</RS.MessageCaravanAddingEscortingThrall>
+
+  <!-- EN: Auto-removing {THRALL_nameDef} from the caravan because {THRALL_pronoun} is escorting {MASTER_nameDef}. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {THRALL_nameDef} {THRALL_pronoun} {MASTER_nameDef} -->
+  <RS.MessageCaravanRemovingEscortingThrall>Retrait automatique de {THRALL_nameDef} de la caravane car {THRALL_pronoun} escorte {MASTER_nameDef}.</RS.MessageCaravanRemovingEscortingThrall>
+
+  <!-- EN: {THRALL} was assigned to the {WORKMODE} group but is incapable of violence. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {THRALL} {WORKMODE} -->
+  <RS.MessageThrallIncapableOfWorkInGroupViolent>{THRALL} a été affecté au groupe {WORKMODE} mais est incapable de violence.</RS.MessageThrallIncapableOfWorkInGroupViolent>
+
+  <!-- EN: {THRALL} was assigned to the {WORKMODE} group but is incapable of social tasks. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {THRALL} {WORKMODE} -->
+  <RS.MessageThrallIncapableOfWorkInGroupSocial>{THRALL} a été affecté au groupe {WORKMODE} mais est incapable de tâches sociales.</RS.MessageThrallIncapableOfWorkInGroupSocial>
+
+  <!-- EN: too many current pregnancies -->
+  <RS.CannotTooPregnant>trop de grossesses en cours</RS.CannotTooPregnant>
+
+  <!-- EN: recently impregnated -->
+  <RS.CannotPregnantTooRecently>récemment fécondée</RS.CannotPregnantTooRecently>
+
+  <!-- EN: {PAWN} was released from enthrallment, but it seems that some changes caused by it still remain. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {PAWN} -->
+  <RS.EnthrallmentTraitChangesMessage>{PAWN} a été libér{PAWN_gender ? é : ée : é(e)} de l'asservissement, mais il semble que certains changements causés par celui-ci subsistent.</RS.EnthrallmentTraitChangesMessage>
+
+  <!-- EN: {PAWN_labelShort} has decided to change {PAWN_possessive} enthrallment target to {TARGET_label}. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {PAWN_labelShort} {PAWN_possessive} {TARGET_label} -->
+  <RS.MessageEnthrallerChangedTarget>{PAWN_labelShort} a décidé de changer sa cible d'asservissement pour {TARGET_label}.</RS.MessageEnthrallerChangedTarget>
+
+  <!-- EN: {PAWN_labelShort} tried to feed on {TARGET_labelShort}, but their synthetic body has no hemogen to take. The attempt left {PAWN_labelShort} retching neutroamine-laced vomit and they will not try to feed on {TARGET_possessive} blood again. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {PAWN_labelShort} {TARGET_labelShort} {TARGET_possessive} -->
+  <RS.MessageFedOnAndroid>{PAWN_labelShort} a tenté de se nourrir de {TARGET_labelShort}, mais son corps synthétique n'a pas d'hémogène à prendre. La tentative a laissé {PAWN_labelShort} à vomir un liquide imprégné de neutroamine et {PAWN_gender ? il : elle} ne tentera plus de se nourrir de son sang.</RS.MessageFedOnAndroid>
+
+</LanguageData>

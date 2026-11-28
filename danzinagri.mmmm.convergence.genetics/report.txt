@@ -1,0 +1,53 @@
+﻿Mod : Many Many Many Mods Modularized - Convergence - Genetics [danzinagri.mmmm.convergence.genetics]  — version jeu 1.6
+Entrées defs : 28, Keyed : 0
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Alpha Genes, ReSplice: Charmweavers, Biotech Expansion - Mythic, Biotech Expansion - Mammalia, Vanilla Races Expanded - Hussar, Vanilla Races Expanded - Insector, Big and Small - Framework, EBSG Framework, Vanilla Quests Expanded - Ancients, Vanilla Races Expanded - Genie, Vanilla Races Expanded - Archon, Vanilla Races Expanded - Saurid, Vanilla Races Expanded - Waster, Vanilla Races Expanded - Sanguophage, Vanilla Races Expanded - Highmate, Biotech Expansion - Core, Vanilla Races Expanded - Phytokin, Goji's Fantasy Race: Merren, Vanilla Races Expanded - Lycanthrope, Better Gene Inheritance, Vanilla Races Expanded - Pigskin, Vanilla Factions Expanded - Insectoids 2, Vanilla Expanded Framework, Vanilla Races Expanded - Starjack, Integrated Implants, HarbingerKin - Phytokin, Faction - Elves, Cherry Picker
+Note : Defs du mod : 2 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 26
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 28 entrées en plus du mod seul
+Note : Aucun dossier Languages/English/Keyed dans le mod.
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+    24  GeneDef
+     2  CherryPicker.DefList
+     2  HediffDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Big and Small - Framework/AndroidFuelDefs.xml: BigAndSmall.PatchOp_RobotsEnabled
+  Big and Small - Framework/AndroidFuelPatches.xml: BigAndSmall.PatchOp_RobotsEnabled
+  Big and Small - Framework/AndroidRecharger.xml: BigAndSmall.PatchOp_RobotsEnabled
+  Big and Small - Framework/Bionics_Legs.xml: BigAndSmall.PatchOp_AddBionics
+  Big and Small - Framework/Bionics_Spines.xml: BigAndSmall.PatchOp_AddBionics
+  Big and Small - Framework/FantasyRenamed.xml: BigAndSmall.PatchOp_SciFiEnabled
+  Big and Small - Framework/FantasyRenamed.xml: BigAndSmall.PatchOp_FantasyEnabled
+  EBSG Framework/EBSG_BiotechPatch.xml: EBSGFramework.PatchOperationSetting
+  Vanilla Races Expanded - Highmate/XenotypeDefs.xml: VanillaRacesExpandedHighmate.PatchOperationModOption
+
+== Types de def introuvables (DLL absente ?) ==
+  AchievementsExpanded.AchievementDef (mod oskarpotocki.vfe.insectoid2) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementTabDef (mod oskarpotocki.vfe.insectoid2) : type introuvable, repli sur les champs usuels
+  VREAndroids.AndroidConvertableGenesDef (mod sarg.alphagenes) : type introuvable, repli sur les champs usuels
+  VREAndroids.AndroidGeneDef (mod sarg.alphagenes) : type introuvable, repli sur les champs usuels
+  FacialAnimation.SkinTypeDef (mod redmattis.betterprerequisites) : type introuvable, repli sur les champs usuels
+  FacialAnimation.EyeballTypeDef (mod redmattis.betterprerequisites) : type introuvable, repli sur les champs usuels
+  FacialAnimation.HeadTypeDef (mod redmattis.betterprerequisites) : type introuvable, repli sur les champs usuels
+  FacialAnimation.MouthTypeDef (mod redmattis.betterprerequisites) : type introuvable, repli sur les champs usuels
+  FacialAnimation.LidTypeDef (mod redmattis.betterprerequisites) : type introuvable, repli sur les champs usuels
+  FacialAnimation.BrowTypeDef (mod redmattis.betterprerequisites) : type introuvable, repli sur les champs usuels
+  VanillaPsycastsExpanded.PsycasterPathDef (mod vanillaracesexpanded.archon) : type introuvable, repli sur les champs usuels
+
+== Champs texte non marqués ignorés (top 40) ==
+       2  DefList.defs
+
+== Avertissements ==
+  ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AG_WorkerDroidHead)
+  ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AG_ServantDroidHead)
+  ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AG_KillerDroidHead)
+  ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AG_HalfSyntheticHead)
+  ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AG_RoboticBodyPlastic)
+  ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AG_RoboticBodySkeletal)
+  ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AG_LEDBase)
+  ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AG_MechAntenna)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/VPEA_Shortskip)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/VREA_PsychicThrow)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/VREA_PsychicWarp)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/VREA_PsychicLance)

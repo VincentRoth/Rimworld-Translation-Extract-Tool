@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Kord HMG turret -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <DMS_Krepost_KordMG.label>tourelle mitrailleuse Kord</DMS_Krepost_KordMG.label>
+
+  <!-- EN: heavy machine gun for mech soldier or infantry support platform.\n\nThis weapon is designed specially for mounted use, so only specific unit can equip it. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMS_Krepost_KordMG.description>Mitrailleuse lourde pour soldat mécanique ou plateforme d'appui d'infanterie.\n\nCette arme est conçue pour être montée : seules certaines unités peuvent l'équiper.</DMS_Krepost_KordMG.description>
+
+  <!-- EN: Kord HMG turret -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <DMS_Krepost_KordMG.verbs.Verb_ShootCE.label>tourelle mitrailleuse Kord</DMS_Krepost_KordMG.verbs.Verb_ShootCE.label>
+
+  <!-- EN: ECM system -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <DMS_Krepost_ECMSystem.label>système ECM</DMS_Krepost_ECMSystem.label>
+
+  <!-- EN: A mounted energy weapon that disables electronic equipment through directional electromagnetic interference. When working, it will generate high temperature on the target, so it can also kill the enemy by igniting it. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMS_Krepost_ECMSystem.description>Une arme à énergie montée qui neutralise les équipements électroniques par interférence électromagnétique dirigée. Elle chauffe fortement la cible et peut donc aussi tuer l'ennemi en l'enflammant.</DMS_Krepost_ECMSystem.description>
+
+  <!-- EN: ECM system -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <DMS_Krepost_ECMSystem.verbs.Verb_Shoot.label>système ECM</DMS_Krepost_ECMSystem.verbs.Verb_Shoot.label>
+
+</LanguageData>

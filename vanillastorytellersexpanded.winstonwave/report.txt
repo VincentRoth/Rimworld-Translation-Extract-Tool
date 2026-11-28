@@ -1,0 +1,129 @@
+﻿Mod : Vanilla Storytellers Expanded - Winston Waves [vanillastorytellersexpanded.winstonwave]  — version jeu 1.6
+Entrées defs : 471, Keyed : 103
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Weapons Expanded, Alpha Animals, Alpha Genes, Alpha Implants, Alpha Mechs, Alpha Prefabs, Alpha Random, Vanilla Races Expanded - Android, Vanilla Races Expanded - Sanguophage, Vanilla Quests Expanded - Ancients, Vanilla Weapons Expanded - Laser, Vanilla Weapons Expanded - Heavy Weapons, Vanilla Factions Expanded - Deserters, Vanilla Factions Expanded - Insectoids 2, Vanilla Factions Expanded - Pirates, Vanilla Vehicles Expanded
+Note : Defs du mod : 471 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 96 entrées en plus du mod seul
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+   348  VSEWW.RewardDef
+    58  VSEWW.ModifierDef
+    36  HediffDef
+    16  GameConditionDef
+     4  ThingDef
+     4  IncidentDef
+     3  RecipeDef
+     2  StorytellerDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Alpha Prefabs/DevModePatch.xml: AlphaPrefabs.PatchOperationModOption
+  Alpha Prefabs/noCatalogModePatch.xml: AlphaPrefabs.PatchOperationNoCatalogMode
+  Vehicle Framework/Paratroopers.xml: Vehicles.PatchOperationFeature
+  Vehicle Framework/VehicleTraderStock.xml: Vehicles.PatchOperationFeature
+
+== Types de def introuvables (DLL absente ?) ==
+  AchievementsExpanded.AchievementDef (mod vanillaexpanded.vwe) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementTabDef (mod vanillaexpanded.vwe) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.Reward_EnemyRaid (mod vanillaexpanded.vwe) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.Reward_MapIncident (mod vanillaexpanded.vwe) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.Reward_RandomEvent (mod vanillaexpanded.vwe) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.Reward_RandomQuestItem (mod vanillaexpanded.vwe) : type introuvable, repli sur les champs usuels
+  VanillaPsycastsExpanded.PsycasterPathDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
+  VanillaRacesExpandedInsector.GenelineGeneDef (mod sarg.alphagenes) : type introuvable, repli sur les champs usuels
+  VanillaMemesExpanded.SupportedDrinksForPreceptDefs (mod oskarpotocki.vfe.pirates) : type introuvable, repli sur les champs usuels
+
+== Champs texte non marqués ignorés (top 40) ==
+     300  RewardDef.texPath
+      58  ModifierDef.texPath
+      29  StorytellerCompProperties.enableIfAnyModActive
+       7  RItemReward.tradeTag
+       5  RPawnReward.tradeTag
+       2  StorytellerCompProperties.disableIfAnyModActive
+
+== Avertissements ==
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_VenomSpit)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SummonBlackScarab)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SummonBlackSpelopede)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_StrengthenInsect)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SummonBlackSpider)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SummonMammothWorm)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SummonBlackQueen)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SummonHive)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SummonEyeling)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_OcularSprout)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_StrikeEyes)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_EyeEruption)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SummonOcularOriginator)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SummonEyelingHorde)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_GreaterOcularSprout)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_Slice)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_ClawFrenzy)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_DisablingStrike)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_Skewer)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_Charge)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_ChargeAndSkewer)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_EmpBlow)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SpinCut)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_LegSkip)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_KO)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_FatalBlow)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_ChemfuelNodules)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_Hover)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_FungalSkin)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_WebSlinging)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_LightSustenance)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_AcidSpit)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_Laser)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_Electrify)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_Regeneration)
+  ParentName introuvable : BiomesCore_SaltWaterAnimal (def ThingDef/AA_Fangsquid)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_MothAntennae)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_InsectoidAntennae)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_BeeAntennae)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_WaspAntennae)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_FormicAntennae)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_LowerAntennae)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_YellowEyes)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_Proboscis)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_PincerMandibles)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_BeetleMandibles)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_BeeMandibles)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_InsectMandibles)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_CompoundEyes)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_MothWings)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_BumbledroneWings)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_WaspWings)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_DrainerWings)
+  ParentName introuvable : VFE_MechanoidWalker (def ThingDef/VFE_Mech_Aura)
+  ParentName introuvable : VFE_MechanoidKind (def PawnKindDef/VFE_Mech_Aura)
+  ParentName introuvable : VFE_MechanoidWalker (def ThingDef/VFE_Mech_Daggersnout)
+  ParentName introuvable : VFE_MechanoidKind (def PawnKindDef/VFE_Mech_Daggersnout)
+  ParentName introuvable : VFE_Mechanoid (def ThingDef/VFE_Mech_Fireworm)
+  ParentName introuvable : VFE_MechanoidKind (def PawnKindDef/VFE_Mech_Fireworm)
+  ParentName introuvable : VFE_Mechanoid (def ThingDef/VFE_Mech_Goliath)
+  ParentName introuvable : VFE_MechanoidKind (def PawnKindDef/VFE_Mech_Goliath)
+  ParentName introuvable : VFE_Mechanoid (def ThingDef/VFE_Mech_Phalanx)
+  ParentName introuvable : VFE_MechanoidKind (def PawnKindDef/VFE_Mech_Phalanx)
+  ParentName introuvable : VFE_Mechanoid (def ThingDef/VFE_Mech_Siegebreaker)
+  ParentName introuvable : VFE_MechanoidKind (def PawnKindDef/VFE_Mech_Siegebreaker)
+  ParentName introuvable : VFE_AdvancedMechanoid (def ThingDef/VFE_Mech_Advanced_Goliath)
+  ParentName introuvable : VFE_AdvancedMechanoidKind (def PawnKindDef/VFE_Mech_Advanced_Goliath)
+  ParentName introuvable : VFE_AdvancedMechanoidWalker (def ThingDef/VFE_Mech_Advanced_Aura)
+  ParentName introuvable : VFE_AdvancedMechanoidKind (def PawnKindDef/VFE_Mech_Advanced_Aura)
+  ParentName introuvable : VFE_AdvancedMechanoidWalker (def ThingDef/VFE_Mech_Advanced_Daggersnout)
+  ParentName introuvable : VFE_AdvancedMechanoidKind (def PawnKindDef/VFE_Mech_Advanced_Daggersnout)
+  ParentName introuvable : VFE_AdvancedMechanoid (def ThingDef/VFE_Mech_Advanced_Phalanx)
+  ParentName introuvable : VFE_AdvancedMechanoidKind (def PawnKindDef/VFE_Mech_Advanced_Phalanx)
+  ParentName introuvable : VFE_AdvancedMechanoid (def ThingDef/VFE_Mech_Advanced_Fireworm)
+  ParentName introuvable : VFE_AdvancedMechanoidKind (def PawnKindDef/VFE_Mech_Advanced_Fireworm)
+  ParentName introuvable : VFE_AdvancedMechanoid (def ThingDef/VFE_Mech_Advanced_Siegebreaker)
+  ParentName introuvable : VFE_AdvancedMechanoidKind (def PawnKindDef/VFE_Mech_Advanced_Siegebreaker)
+  ParentName introuvable : VG_ResourceBase (def ThingDef/RB_SpunSynthreadSilk)
+  ParentName introuvable : VG_ResourceBase (def ThingDef/RB_SpunHyperweaveSilk)
+  ParentName introuvable : VRE_EvolutionGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_GreaterVileSpit)
+  ParentName introuvable : VRE_EvolutionGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_MechanoidRendingClaws)
+  ParentName introuvable : VRE_MutationGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_EcholocativeFeedbackLoop)
+  ParentName introuvable : VRE_MutationGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_PhotosensitiveExoskeleton)
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\BodyPartGroupDef\Patches_BodyPartGroups.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_Intro_Wimp.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_PawnLend.xml

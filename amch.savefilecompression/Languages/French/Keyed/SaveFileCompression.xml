@@ -1,0 +1,91 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Save File Compression -->
+  <SFC.Name>Save File Compression</SFC.Name>
+
+  <!-- EN: {UnCompressedSize} MiB -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {UnCompressedSize} -->
+  <SFC.CompressionStat.DescriptionUncompressed>{UnCompressedSize} Mio</SFC.CompressionStat.DescriptionUncompressed>
+
+  <!-- EN: {CompressedSize}/{UnCompressedSize} MiB -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {CompressedSize} {UnCompressedSize} -->
+  <SFC.CompressionStat.DescriptionShort>{CompressedSize}/{UnCompressedSize} Mio</SFC.CompressionStat.DescriptionShort>
+
+  <!-- EN: {CompressedSize}/{UnCompressedSize} bytes ({CompressionPercentage}, Ratio: {CompressionRatio}, Format: {CompressionFormat}） -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {CompressedSize} {UnCompressedSize} {CompressionPercentage} {CompressionRatio} {CompressionFormat} -->
+  <SFC.CompressionStat.Description>{CompressedSize}/{UnCompressedSize} octets ({CompressionPercentage}, rapport : {CompressionRatio}, format : {CompressionFormat})</SFC.CompressionStat.Description>
+
+  <!-- EN: Use Zstandard Compression -->
+  <SFC.Config.CompressionFormat.zstd>Compression Zstandard</SFC.Config.CompressionFormat.zstd>
+
+  <!-- EN: Zstandard has excellent speed and compression ratio and can be configured between level 1 and 17, where higher level means higher compression ratio but lower speed, default 11. However as a new compression algorithm, there are not many third-party software support. Currently you can manually extract the compressed files with 7-Zip-zstd (not the regular 7-Zip) or PeaZip. -->
+  <!-- Contexte: Infobulle -->
+  <SFC.Config.CompressionFormat.zstd_Tip>Zstandard offre une excellente vitesse et un très bon taux de compression, réglable du niveau 1 à 17 : plus le niveau est élevé, plus la compression est forte mais lente (par défaut 11). Comme c'est un algorithme récent, peu de logiciels tiers le prennent en charge. Pour l'instant, vous pouvez extraire les fichiers compressés à la main avec 7-Zip-zstd (pas le 7-Zip ordinaire) ou PeaZip.</SFC.Config.CompressionFormat.zstd_Tip>
+
+  <!-- EN: Use Gzip Compression -->
+  <SFC.Config.CompressionFormat.Gzip>Compression Gzip</SFC.Config.CompressionFormat.Gzip>
+
+  <!-- EN: Gzip has great compatibility while offering decent speed and compression ratio, which can be configured as level 0 (prioritize speed) or 1 (prioritize compression size, default). Most archive softwares support Gzip, and some text editors (such as Kate) allow you to edit the compressed text directly. -->
+  <!-- Contexte: Infobulle -->
+  <SFC.Config.CompressionFormat.Gzip_Tip>Gzip est très compatible et offre une vitesse et un taux de compression corrects, réglable au niveau 0 (priorité à la vitesse) ou 1 (priorité à la taille, par défaut). La plupart des logiciels d'archives prennent en charge Gzip, et certains éditeurs de texte (comme Kate) permettent de modifier directement le texte compressé.</SFC.Config.CompressionFormat.Gzip_Tip>
+
+  <!-- EN: Disable compression -->
+  <SFC.Config.CompressionFormat.None>Désactiver la compression</SFC.Config.CompressionFormat.None>
+
+  <!-- EN: Disable the compression function of this mod and use the standard XML format from the vanilla game. While the save file will be much larger, you can edit the saves directly with any text editor. -->
+  <!-- Contexte: Infobulle -->
+  <SFC.Config.CompressionFormat.None_Tip>Désactive la compression de ce mod et utilise le format XML standard du jeu vanilla. Le fichier de sauvegarde sera bien plus gros, mais vous pourrez le modifier directement avec n'importe quel éditeur de texte.</SFC.Config.CompressionFormat.None_Tip>
+
+  <!-- EN: Compression Level: {CompressionLevel} -->
+  <!-- Conserver tels quels : {CompressionLevel} -->
+  <SFC.Config.CompressionLevel>Niveau de compression : {CompressionLevel}</SFC.Config.CompressionLevel>
+
+  <!-- EN: Show compression file stats in save list -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~54 car. (EN: 40) max=54 -->
+  <SFC.Config.ShowStats>Afficher les statistiques de compression dans la liste des sauvegardes</SFC.Config.ShowStats>
+
+  <!-- EN: Show Debug Logs -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <SFC.Config.ShowDebugMsg>Afficher les journaux de débogage</SFC.Config.ShowDebugMsg>
+
+  <!-- EN: Debug Log Level: -->
+  <SFC.Config.LogLevel>Niveau du journal de débogage :</SFC.Config.LogLevel>
+
+  <!-- EN: Off -->
+  <!-- Auto (mémoire de traduction, autre mod : jaxe.bubbles) : à relire -->
+  <SFC.Config.LogLevel.Off>Désactivé</SFC.Config.LogLevel.Off>
+
+  <!-- EN: Critical -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <SFC.Config.LogLevel.Critical>Critique</SFC.Config.LogLevel.Critical>
+
+  <!-- EN: Error -->
+  <SFC.Config.LogLevel.Error>Erreur</SFC.Config.LogLevel.Error>
+
+  <!-- EN: Warning -->
+  <SFC.Config.LogLevel.Warning>Avertissement</SFC.Config.LogLevel.Warning>
+
+  <!-- EN: Information -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <SFC.Config.LogLevel.Information>information</SFC.Config.LogLevel.Information>
+
+  <!-- EN: Trace -->
+  <SFC.Config.LogLevel.Trace>Trace</SFC.Config.LogLevel.Trace>
+
+  <!-- EN: Uncompressed -->
+  <SFC.Info.Uncompressed>Non compressé</SFC.Info.Uncompressed>
+
+  <!-- EN: Compressed ({CompressionFormat} {CompressionPercentage}) -->
+  <!-- Conserver tels quels : {CompressionFormat} {CompressionPercentage} -->
+  <SFC.Info.Compressed>Compressé ({CompressionFormat} {CompressionPercentage})</SFC.Info.Compressed>
+
+  <!-- EN: Saved {FilePath} : {Description} -->
+  <!-- Conserver tels quels : {FilePath} {Description} -->
+  <SFC.Log.SavedFile>Enregistré {FilePath} : {Description}</SFC.Log.SavedFile>
+
+</LanguageData>

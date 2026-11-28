@@ -1,0 +1,67 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: foam turret -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <WallFoamTurret.label>tourelle à mousse</WallFoamTurret.label>
+
+  <!-- EN: An activatable turret for extinguishing fires. The turret stands idle until someone approaches and activates it, after which it will automatically spray large amounts of firefoam on any flames in sight. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <WallFoamTurret.description>Une tourelle activable pour éteindre les incendies. Elle reste inactive jusqu'à ce que quelqu'un s'approche et l'active, puis elle projette automatiquement de grandes quantités de mousse anti-incendie sur toutes les flammes en vue.</WallFoamTurret.description>
+
+  <!-- EN: Foam -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <WallFoamTurret.comps.CompRefuelable.fuelLabel>Mousse</WallFoamTurret.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Foam -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <WallFoamTurret.comps.CompRefuelable.fuelGizmoLabel>Mousse</WallFoamTurret.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Out of foam -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
+  <WallFoamTurret.comps.CompRefuelable.outOfFuelMessage>Plus de mousse</WallFoamTurret.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: activate -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.fortress.medieval) : à relire -->
+  <WallFoamTurret.comps.CompInteractableFoamTurret.jobString>activer</WallFoamTurret.comps.CompInteractableFoamTurret.jobString>
+
+  <!-- EN: repressurizing -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <WallFoamTurret.comps.CompInteractableFoamTurret.onCooldownString>repressurisation</WallFoamTurret.comps.CompInteractableFoamTurret.onCooldownString>
+
+  <!-- EN: foam -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~8 car. (EN: 4) max=8 soft -->
+  <!-- FR du jeu de base : mousse -->
+  <!-- Auto (officiel) : à relire -->
+  <Proj_Foam.label>mousse</Proj_Foam.label>
+
+  <!-- EN: foam sprayer -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <!-- FR du jeu de base : pulvérisateur de mousse -->
+  <!-- Auto (officiel) : à relire -->
+  <Gun_TurretFoam.label>pulvérisateur de mousse</Gun_TurretFoam.label>
+
+  <!-- EN: A high-pressure firefoam sprayer usually mounted on a turret. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- FR du jeu de base : Un pulvérisateur de mousse ignifuge à haute pression généralement monté sur une tourelle. -->
+  <!-- Auto (officiel) : à relire -->
+  <Gun_TurretFoam.description>Un pulvérisateur de mousse ignifuge à haute pression généralement monté sur une tourelle.</Gun_TurretFoam.description>
+
+  <!-- EN: foam sprayer -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <!-- FR du jeu de base : pulvérisateur de mousse -->
+  <!-- Auto (officiel) : à relire -->
+  <Gun_TurretFoam.verbs.Verb_ArcSprayProjectile.label>pulvérisateur de mousse</Gun_TurretFoam.verbs.Verb_ArcSprayProjectile.label>
+
+</LanguageData>

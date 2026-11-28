@@ -1,0 +1,367 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Spellbook -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <MRK_SpellBook_Label>Grimoire</MRK_SpellBook_Label>
+
+  <!-- EN: Organize commands into a collapsible secondary menu for a cleaner interface. -->
+  <!-- Contexte: Description / infobulle -->
+  <MRK_SpellBook_Desc>Range les commandes dans un menu secondaire repliable pour une interface plus claire.</MRK_SpellBook_Desc>
+
+  <!-- EN: Spellbook -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <MRK_SpellBook_WindowTitle>Grimoire</MRK_SpellBook_WindowTitle>
+
+  <!-- EN: {0}'s spellbook -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <MRK_SpellBook_WindowTitleFor>Grimoire de {0}</MRK_SpellBook_WindowTitleFor>
+
+  <!-- EN: {0} stored · {1} available -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <MRK_SpellBook_WindowSubtitle>{0} rangées · {1} disponibles</MRK_SpellBook_WindowSubtitle>
+
+  <!-- EN: Stored -->
+  <MRK_SpellBook_StoredTab>Rangées</MRK_SpellBook_StoredTab>
+
+  <!-- EN: Available -->
+  <MRK_SpellBook_AddTab>Disponible</MRK_SpellBook_AddTab>
+
+  <!-- EN: Stored {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MRK_SpellBook_StoredCount>Rangées {0}</MRK_SpellBook_StoredCount>
+
+  <!-- EN: Available {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MRK_SpellBook_AvailableCount>Disponibles {0}</MRK_SpellBook_AvailableCount>
+
+  <!-- EN: Search -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.traumaandintegrity) : à relire -->
+  <MRK_SpellBook_SearchPlaceholder>Rechercher</MRK_SpellBook_SearchPlaceholder>
+
+  <!-- EN: No commands stored yet -->
+  <MRK_SpellBook_EmptyStored>Aucune commande rangée</MRK_SpellBook_EmptyStored>
+
+  <!-- EN: No more commands available to add -->
+  <MRK_SpellBook_EmptyAvailable>Plus aucune commande à ajouter</MRK_SpellBook_EmptyAvailable>
+
+  <!-- EN: No matching commands -->
+  <MRK_SpellBook_EmptySearch>Aucune commande correspondante</MRK_SpellBook_EmptySearch>
+
+  <!-- EN: Remove -->
+  <!-- Auto (mémoire de traduction, autre mod : koth.inclusiveskintones) : à relire -->
+  <MRK_SpellBook_Remove>Retirer</MRK_SpellBook_Remove>
+
+  <!-- EN: Add -->
+  <!-- Auto (mémoire de traduction, autre mod : scorpio.resourcedictionary) : à relire -->
+  <MRK_SpellBook_Add>Ajouter</MRK_SpellBook_Add>
+
+  <!-- EN: Edit -->
+  <MRK_SpellBook_EditMode>Modifier</MRK_SpellBook_EditMode>
+
+  <!-- EN: Turn on to add or remove commands by clicking -->
+  <!-- Contexte: Description / infobulle -->
+  <MRK_SpellBook_EditModeDesc>Activez pour ajouter ou retirer des commandes en cliquant</MRK_SpellBook_EditModeDesc>
+
+  <!-- EN: {0}: {1} -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <MRK_SpellBook_EditGizmoHint>{0} : {1}</MRK_SpellBook_EditGizmoHint>
+
+  <!-- EN: Click to add to spellbook -->
+  <MRK_SpellBook_EditAddHint>Cliquez pour ajouter au grimoire</MRK_SpellBook_EditAddHint>
+
+  <!-- EN: Click to remove from spellbook -->
+  <MRK_SpellBook_EditRemoveHint>Cliquez pour retirer du grimoire</MRK_SpellBook_EditRemoveHint>
+
+  <!-- EN: New group... -->
+  <MRK_SpellBook_NewGroup>Nouveau groupe...</MRK_SpellBook_NewGroup>
+
+  <!-- EN: Create an empty group. Drag commands into it, or move them there from the right-click menu -->
+  <!-- Contexte: Description / infobulle -->
+  <MRK_SpellBook_NewGroupDesc>Crée un groupe vide. Faites-y glisser des commandes, ou déplacez-les depuis le menu du clic droit</MRK_SpellBook_NewGroupDesc>
+
+  <!-- EN: Drag commands here -->
+  <MRK_SpellBook_EmptyGroupDropHint>Faites glisser des commandes ici</MRK_SpellBook_EmptyGroupDropHint>
+
+  <!-- EN: Rename -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <MRK_SpellBook_RenameGroup>Renommer</MRK_SpellBook_RenameGroup>
+
+  <!-- EN: Rename this group -->
+  <!-- Contexte: Description / infobulle -->
+  <MRK_SpellBook_RenameGroupDesc>Renommer ce groupe</MRK_SpellBook_RenameGroupDesc>
+
+  <!-- EN: Enter a new group name -->
+  <MRK_SpellBook_RenameGroupPrompt>Saisissez un nouveau nom de groupe</MRK_SpellBook_RenameGroupPrompt>
+
+  <!-- EN: Delete -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <MRK_SpellBook_DeleteGroup>Supprimer</MRK_SpellBook_DeleteGroup>
+
+  <!-- EN: Delete this group and move its commands to Ungrouped -->
+  <!-- Contexte: Description / infobulle -->
+  <MRK_SpellBook_DeleteGroupDesc>Supprime ce groupe et place ses commandes dans Sans groupe</MRK_SpellBook_DeleteGroupDesc>
+
+  <!-- EN: Delete group "{0}"? Its commands will move to Ungrouped. -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <!-- Conserver tels quels : {0} -->
+  <MRK_SpellBook_DeleteGroupConfirm>Supprimer le groupe « {0} » ? Ses commandes iront dans Sans groupe.</MRK_SpellBook_DeleteGroupConfirm>
+
+  <!-- EN: Move to: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MRK_SpellBook_MoveToGroup>Déplacer vers : {0}</MRK_SpellBook_MoveToGroup>
+
+  <!-- EN: Ungrouped -->
+  <MRK_SpellBook_Ungrouped>Sans groupe</MRK_SpellBook_Ungrouped>
+
+  <!-- EN: Collapse group -->
+  <MRK_SpellBook_CollapseGroup>Replier le groupe</MRK_SpellBook_CollapseGroup>
+
+  <!-- EN: Expand group -->
+  <MRK_SpellBook_ExpandGroup>Déplier le groupe</MRK_SpellBook_ExpandGroup>
+
+  <!-- EN: Enter a group name -->
+  <MRK_SpellBook_GroupNamePrompt>Saisissez un nom de groupe</MRK_SpellBook_GroupNamePrompt>
+
+  <!-- EN: Group name cannot be empty -->
+  <MRK_SpellBook_GroupNameInvalid>Le nom du groupe ne peut pas être vide</MRK_SpellBook_GroupNameInvalid>
+
+  <!-- EN: Current order: {0}. Click to toggle A-Z / Z-A -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <MRK_SpellBook_SortModeDesc>Ordre actuel : {0}. Cliquez pour basculer A-Z / Z-A</MRK_SpellBook_SortModeDesc>
+
+  <!-- EN: Label A-Z -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <MRK_SpellBook_SortLabelAsc>Nom A-Z</MRK_SpellBook_SortLabelAsc>
+
+  <!-- EN: Label Z-A -->
+  <!-- Contexte: Description / infobulle -->
+  <MRK_SpellBook_SortLabelDesc>Nom Z-A</MRK_SpellBook_SortLabelDesc>
+
+  <!-- EN: A-Z -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~6 car. (EN: 3) max=6 -->
+  <MRK_SpellBook_SortLabelAscShort>A-Z</MRK_SpellBook_SortLabelAscShort>
+
+  <!-- EN: Z-A -->
+  <!-- Contexte: Description / infobulle -->
+  <MRK_SpellBook_SortLabelDescShort>Z-A</MRK_SpellBook_SortLabelDescShort>
+
+  <!-- EN: {0}: {1} stored, {2} available -->
+  <!-- Contexte: Option / entrée de menu -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <MRK_SpellBook_SwitchBookOption>{0} : {1} rangées, {2} disponibles</MRK_SpellBook_SwitchBookOption>
+
+  <!-- EN: Restore defaults -->
+  <MRK_SpellBook_ResetDefaults>Rétablir par défaut</MRK_SpellBook_ResetDefaults>
+
+  <!-- EN: Clear all commands -->
+  <MRK_SpellBook_ClearBook>Vider toutes les commandes</MRK_SpellBook_ClearBook>
+
+  <!-- EN: Clear custom rules -->
+  <MRK_SpellBook_ClearCustom>Effacer les règles personnalisées</MRK_SpellBook_ClearCustom>
+
+  <!-- EN: Reset window size -->
+  <MRK_SpellBook_ResetWindowSize>Rétablir la taille de la fenêtre</MRK_SpellBook_ResetWindowSize>
+
+  <!-- EN: Drag to resize the spellbook window -->
+  <MRK_SpellBook_ResizeWindow>Faites glisser pour redimensionner la fenêtre du grimoire</MRK_SpellBook_ResizeWindow>
+
+  <!-- EN: Close -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <MRK_SpellBook_ReleaseModeClose>Fermer</MRK_SpellBook_ReleaseModeClose>
+
+  <!-- EN: Toggle -->
+  <MRK_SpellBook_ReleaseModeToggle>Bascule</MRK_SpellBook_ReleaseModeToggle>
+
+  <!-- EN: Locked -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.noderesearch) : à relire -->
+  <MRK_SpellBook_ReleaseModeLocked>Verrouillés</MRK_SpellBook_ReleaseModeLocked>
+
+  <!-- EN: Off -->
+  <!-- Auto (mémoire de traduction, autre mod : jaxe.bubbles) : à relire -->
+  <MRK_SpellBook_ReleaseModeCloseShort>Désactivé</MRK_SpellBook_ReleaseModeCloseShort>
+
+  <!-- EN: Re -->
+  <MRK_SpellBook_ReleaseModeToggleShort>Ré</MRK_SpellBook_ReleaseModeToggleShort>
+
+  <!-- EN: Lock -->
+  <MRK_SpellBook_ReleaseModeLockedShort>Verrouiller</MRK_SpellBook_ReleaseModeLockedShort>
+
+  <!-- EN: Close the spellbook after casting a command. -->
+  <!-- Contexte: Description / infobulle -->
+  <MRK_SpellBook_ReleaseModeCloseDesc>Ferme le grimoire après avoir lancé une commande.</MRK_SpellBook_ReleaseModeCloseDesc>
+
+  <!-- EN: Close the spellbook after casting, then reopen it after targeting finishes. -->
+  <!-- Contexte: Description / infobulle -->
+  <MRK_SpellBook_ReleaseModeToggleDesc>Ferme le grimoire après avoir lancé une commande, puis le rouvre une fois le ciblage terminé.</MRK_SpellBook_ReleaseModeToggleDesc>
+
+  <!-- EN: Keep the spellbook open after casting a command. -->
+  <!-- Contexte: Description / infobulle -->
+  <MRK_SpellBook_ReleaseModeLockedDesc>Garde le grimoire ouvert après avoir lancé une commande.</MRK_SpellBook_ReleaseModeLockedDesc>
+
+  <!-- EN: Click to cycle: Close / Toggle / Locked. -->
+  <MRK_SpellBook_ReleaseModeCycle>Cliquez pour alterner : Fermer / Bascule / Verrouillé.</MRK_SpellBook_ReleaseModeCycle>
+
+  <!-- EN: After-cast behavior: {0}\n{1}\n{2} -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <MRK_SpellBook_ReleaseModeTip>Après le lancement : {0}\n{1}\n{2}</MRK_SpellBook_ReleaseModeTip>
+
+  <!-- EN: Choose which object types can use the spellbook and which command types are stored automatically. Custom rules are saved separately. -->
+  <!-- Contexte: Description / infobulle -->
+  <MRK_SpellBook_SettingsDesc>Choisissez les types d'objets qui peuvent utiliser le grimoire et les types de commandes rangés automatiquement. Les règles personnalisées sont enregistrées à part.</MRK_SpellBook_SettingsDesc>
+
+  <!-- EN: Enabled objects -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MRK_SpellBook_SettingsObjects>Objets concernés</MRK_SpellBook_SettingsObjects>
+
+  <!-- EN: People -->
+  <MRK_SpellBook_ObjectHumanlike>Personnes</MRK_SpellBook_ObjectHumanlike>
+
+  <!-- EN: Animals -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <MRK_SpellBook_ObjectAnimals>animaux</MRK_SpellBook_ObjectAnimals>
+
+  <!-- EN: Mechanoids -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <MRK_SpellBook_ObjectMechs>mécanoïdes</MRK_SpellBook_ObjectMechs>
+
+  <!-- EN: Buildings -->
+  <MRK_SpellBook_ObjectBuildings>Structures</MRK_SpellBook_ObjectBuildings>
+
+  <!-- EN: Items -->
+  <!-- Auto (mémoire de traduction, autre mod : andromeda.nicebilltab) : à relire -->
+  <MRK_SpellBook_ObjectItems>Objets</MRK_SpellBook_ObjectItems>
+
+  <!-- EN: Other objects -->
+  <MRK_SpellBook_ObjectOther>Autres objets</MRK_SpellBook_ObjectOther>
+
+  <!-- EN: Auto-stored command types -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MRK_SpellBook_SettingsAutoTypes>Types de commandes rangés automatiquement</MRK_SpellBook_SettingsAutoTypes>
+
+  <!-- EN: Abilities / psycasts -->
+  <MRK_SpellBook_AutoAbility>Capacités / pouvoirs psychiques</MRK_SpellBook_AutoAbility>
+
+  <!-- EN: Weapons / attack commands -->
+  <MRK_SpellBook_AutoVerb>Armes / commandes d'attaque</MRK_SpellBook_AutoVerb>
+
+  <!-- EN: Targeting commands -->
+  <MRK_SpellBook_AutoTarget>Commandes de ciblage</MRK_SpellBook_AutoTarget>
+
+  <!-- EN: Toggle commands -->
+  <MRK_SpellBook_AutoToggle>Commandes à bascule</MRK_SpellBook_AutoToggle>
+
+  <!-- EN: Action commands -->
+  <MRK_SpellBook_AutoAction>Commandes d'action</MRK_SpellBook_AutoAction>
+
+  <!-- EN: Other commands -->
+  <MRK_SpellBook_AutoOther>Autres commandes</MRK_SpellBook_AutoOther>
+
+  <!-- EN: Grouping -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MRK_SpellBook_SettingsGroups>Groupes</MRK_SpellBook_SettingsGroups>
+
+  <!-- EN: Use the same groups for everyone -->
+  <MRK_SpellBook_GroupScopeShared>Mêmes groupes pour tous</MRK_SpellBook_GroupScopeShared>
+
+  <!-- EN: When enabled, every object shares one group set. When disabled, each object has its own groups, collapsed state, and sort order. -->
+  <!-- Contexte: Description / infobulle -->
+  <MRK_SpellBook_GroupScopeSharedDesc>Si activé, tous les objets partagent un seul ensemble de groupes. Si désactivé, chaque objet a ses propres groupes, état replié et ordre de tri.</MRK_SpellBook_GroupScopeSharedDesc>
+
+  <!-- EN: Icon position -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <MRK_SpellBook_SettingsGizmoPosition>Position de l'icône</MRK_SpellBook_SettingsGizmoPosition>
+
+  <!-- EN: Follow stored commands -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <MRK_SpellBook_GizmoPositionNearStored>Suivre les commandes rangées</MRK_SpellBook_GizmoPositionNearStored>
+
+  <!-- EN: Default behavior: the spellbook icon stays near the original position of the stored commands. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~123 car. (EN: 93) max=123 -->
+  <MRK_SpellBook_GizmoPositionNearStoredDesc>Comportement par défaut : l'icône du grimoire reste près de la position d'origine des commandes rangées.</MRK_SpellBook_GizmoPositionNearStoredDesc>
+
+  <!-- EN: Pin to the left of the Gizmo bar -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~44 car. (EN: 32) max=44 -->
+  <MRK_SpellBook_GizmoPositionLeft>Épingler à gauche de la barre de boutons</MRK_SpellBook_GizmoPositionLeft>
+
+  <!-- EN: The spellbook icon is always sorted before other Gizmo icons. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~82 car. (EN: 61) max=82 -->
+  <MRK_SpellBook_GizmoPositionLeftDesc>L'icône du grimoire est toujours placée avant les autres boutons.</MRK_SpellBook_GizmoPositionLeftDesc>
+
+  <!-- EN: Pin to the right of the Gizmo bar -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~45 car. (EN: 33) max=45 -->
+  <MRK_SpellBook_GizmoPositionRight>Épingler à droite de la barre de boutons</MRK_SpellBook_GizmoPositionRight>
+
+  <!-- EN: The spellbook icon is always sorted after other Gizmo icons. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~80 car. (EN: 60) max=80 -->
+  <MRK_SpellBook_GizmoPositionRightDesc>L'icône du grimoire est toujours placée après les autres boutons.</MRK_SpellBook_GizmoPositionRightDesc>
+
+  <!-- EN: Hotkeys -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MRK_SpellBook_SettingsHotkeys>Raccourcis</MRK_SpellBook_SettingsHotkeys>
+
+  <!-- EN: Open spellbook: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MRK_SpellBook_OpenHotkeyCurrent>Ouvrir le grimoire : {0}</MRK_SpellBook_OpenHotkeyCurrent>
+
+  <!-- EN: Configure keyboard bindings... -->
+  <MRK_SpellBook_OpenHotkeyConfigure>Configurer les raccourcis clavier...</MRK_SpellBook_OpenHotkeyConfigure>
+
+  <!-- EN: unbound -->
+  <MRK_SpellBook_HotkeyUnbound>non attribué</MRK_SpellBook_HotkeyUnbound>
+
+  <!-- EN: Bulk actions -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MRK_SpellBook_SettingsActions>Actions groupées</MRK_SpellBook_SettingsActions>
+
+  <!-- EN: Current selection -->
+  <MRK_SpellBook_Unassigned>Sélection actuelle</MRK_SpellBook_Unassigned>
+
+  <!-- EN: Auto-stored -->
+  <MRK_SpellBook_DefaultRule>Rangées automatiquement</MRK_SpellBook_DefaultRule>
+
+  <!-- EN: Custom -->
+  <!-- Auto (mémoire de traduction, autre mod : koth.inclusiveskintones) : à relire -->
+  <MRK_SpellBook_CustomRule>Personnalisée</MRK_SpellBook_CustomRule>
+
+  <!-- EN: {0} items -->
+  <!-- Conserver tels quels : {0} -->
+  <MRK_SpellBook_Count>{0} éléments</MRK_SpellBook_Count>
+
+  <!-- EN: {0} items -->
+  <!-- Conserver tels quels : {0} -->
+  <MRK_SpellBook_GroupCount>{0} éléments</MRK_SpellBook_GroupCount>
+
+  <!-- EN: Import legacy owner settings into this save -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MRK_SpellBook_ImportLegacyOwnerSettings>Importer les anciens réglages des propriétaires dans cette sauvegarde</MRK_SpellBook_ImportLegacyOwnerSettings>
+
+  <!-- EN: Legacy owner settings have no save identity and are no longer applied automatically. Import groups, collapse states and sorting while the original save is loaded. Legacy records are kept; owners already customized in this save are left unchanged. Save the game after importing to preserve its identity. -->
+  <!-- Contexte: Description / infobulle -->
+  <MRK_SpellBook_ImportLegacyOwnerSettingsDesc>Les anciens réglages des propriétaires n'ont pas d'identité de sauvegarde et ne sont plus appliqués automatiquement. Importez les groupes, états repliés et tris pendant que la sauvegarde d'origine est chargée. Les anciennes données sont gardées ; les propriétaires déjà personnalisés dans cette sauvegarde ne changent pas. Enregistrez la partie après l'import pour conserver son identité.</MRK_SpellBook_ImportLegacyOwnerSettingsDesc>
+
+  <!-- EN: Legacy owner settings imported. Save the game to keep using this save's settings next time. -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MRK_SpellBook_ImportLegacyOwnerSettingsDone>Anciens réglages des propriétaires importés. Enregistrez la partie pour retrouver les réglages de cette sauvegarde la prochaine fois.</MRK_SpellBook_ImportLegacyOwnerSettingsDone>
+
+</LanguageData>

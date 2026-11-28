@@ -1,0 +1,123 @@
+﻿Mod : Fortified Features Framework [aoba.framework]  — version jeu 1.6
+Entrées defs : 261, Keyed : 506
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : The Dead Man's Switch, The Dead Man's Switch - Expedition, Alpha Genes
+Note : Defs du mod : 259 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
+Note : Textes pris dans la traduction anglaise du mod (absents du XML des defs) : 2
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+   130  Fortified.FFF_InfoDef
+    45  ThingDef
+    24  JobDef
+    12  WorkGiverDef
+    10  StatDef
+     7  HediffDef
+     6  PawnKindDef
+     6  Fortified.FFF_CamoDef
+     5  ScenPartDef
+     4  ConceptDef
+     3  MentalStateDef
+     2  DamageDef
+     2  StatCategoryDef
+     2  ThinkTreeDef
+     1  DesignatorDropdownGroupDef
+     1  DesignationCategoryDef
+     1  IncidentDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  The Dead Man's Switch/Security_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  The Dead Man's Switch/CiviGuns_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  The Dead Man's Switch/MiliGunsGatling_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  The Dead Man's Switch/MiliGunsHeavy_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  The Dead Man's Switch/MiliGunsLight_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  The Dead Man's Switch/MiliGunsMounted_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  The Dead Man's Switch/MiliGuns_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  The Dead Man's Switch - Expedition/Security_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  The Dead Man's Switch - Expedition/Weapons_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+
+== Types de def introuvables (DLL absente ?) ==
+  CombatExtended.AmmoSetDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
+  CombatExtended.AmmoDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
+  VREAndroids.AndroidGeneDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
+  FactionLanguages.DialectDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
+  CombatExtended.AmmoCategoryDef (mod aoba.deadmanswitch.expedition) : type introuvable, repli sur les champs usuels
+  VREAndroids.AndroidConvertableGenesDef (mod sarg.alphagenes) : type introuvable, repli sur les champs usuels
+  VanillaRacesExpandedInsector.GenelineGeneDef (mod sarg.alphagenes) : type introuvable, repli sur les champs usuels
+
+== Champs texte non marqués ignorés (top 40) ==
+       2  BackstoryCategoryFilter.categories
+       2  IncidentExtension_ScoutedRaid.scoutLetterLabel
+       2  IncidentExtension_ScoutedRaid.scoutLetterText
+       2  IncidentExtension_ScoutedRaid.bombardLetterLabel
+       2  IncidentExtension_ScoutedRaid.bombardLetterText
+       2  IncidentExtension_ScoutedRaid.mainRaidLetterLabel
+       2  IncidentExtension_ScoutedRaid.mainRaidLetterText
+
+== Avertissements ==
+  ParentName introuvable : BaseExplosiveBullet (def ThingDef/Base60mmMortarShell_DF)
+  ParentName introuvable : HeavyAmmoBase (def ThingDef/9M311Base)
+  ParentName introuvable : BaseBulletCE (def ThingDef/Bullet_9M311_SAM)
+  ParentName introuvable : LauncherAmmoRecipeBase (def RecipeDef/MakeAmmo_9M311_SAM)
+  ParentName introuvable : BaseFlamethrowerBullet (def ThingDef/Bullet_DMS_Flamethrower_Napalm)
+  ParentName introuvable : BaseFlamethrowerBullet (def ThingDef/Bullet_DMS_Flamethrower_Prometheum)
+  ParentName introuvable : BaseFlamethrowerBullet (def ThingDef/Bullet_DMS_Flamethrower_Bioferrite)
+  ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_Gecko_FlameTurret)
+  ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_Iguana_SubMachineGun)
+  ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_SubTurret_127Gatling)
+  ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_Tarbosaurus_SubMachineGun)
+  ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_Tarbosaurus_ShotgunGun)
+  ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_Dozer_KordMG)
+  ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/DMS_SyntheticSkin)
+  ParentName introuvable : 5x50mmCaselessBase (def ThingDef/Ammo_5x50mmCaseless_FMJ)
+  ParentName introuvable : 5x50mmCaselessBase (def ThingDef/Ammo_5x50mmCaseless_AP)
+  ParentName introuvable : 5x50mmCaselessBase (def ThingDef/Ammo_5x50mmCaseless_HP)
+  ParentName introuvable : 5x50mmCaselessBase (def ThingDef/Ammo_5x50mmCaseless_Incendiary)
+  ParentName introuvable : 5x50mmCaselessBase (def ThingDef/Ammo_5x50mmCaseless_HE)
+  ParentName introuvable : BaseBulletCE (def ThingDef/Base5x50mmCaselessBullet)
+  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_5x50mmCaseless_FMJ)
+  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_5x50mmCaseless_AP)
+  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_5x50mmCaseless_HP)
+  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_5x50mmCaseless_Incendiary)
+  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_5x50mmCaseless_HE)
+  ParentName introuvable : Base20x102mmNATOBullet (def ThingDef/DMSE_Bullet_20x102mmNATO_AP_HV)
+  ParentName introuvable : Base20x102mmNATOBullet (def ThingDef/DMSE_Bullet_20x102mmNATO_Incendiary_HV)
+  ParentName introuvable : Base20x102mmNATOBullet (def ThingDef/DMSE_Bullet_20x102mmNATO_HE_HV)
+  ParentName introuvable : Base20x102mmNATOBullet (def ThingDef/DMSE_Bullet_20x102mmNATO_Sabot_HV)
+  ParentName introuvable : 762x385mmRCannonShellBase (def ThingDef/DMSE_Ammo_762x385mmRCannonShell_PELE)
+  ParentName introuvable : Base762x385mmRCannonShell (def ThingDef/DMSE_Bullet_762x385mmRCannonShell_PELE_HV)
+  ParentName introuvable : BaseFragment (def ThingDef/DMSE_Fragment_Large)
+  ParentName introuvable : BaseFragment (def ThingDef/DMSE_Fragment_Medium)
+  ParentName introuvable : BaseFragment (def ThingDef/DMSE_Fragment_Small)
+  ParentName introuvable : Base762x385mmRCannonShell (def ThingDef/DMSE_Bullet_762x385mmRCannonShell_HEAT_HV)
+  ParentName introuvable : Base40x365mmBoforsBullet (def ThingDef/DMSE_Bullet_762x385mmRCannonShell_AP_HV)
+  ParentName introuvable : Base762x385mmRCannonShell (def ThingDef/DMSE_Bullet_762x385mmRCannonShell_HE_HV)
+  ParentName introuvable : Base40x365mmBoforsBullet (def ThingDef/DMSE_Bullet_762x385mmRCannonShell_APCR_HV)
+  ParentName introuvable : Base762x385mmRCannonShell (def ThingDef/DMSE_Bullet_762x385mmRCannonShell_EMP_HV)
+  ParentName introuvable : CannonAmmoRecipeBase (def RecipeDef/MakeDMSE_Ammo_762x385mmRCannonShell_PELE)
+  ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AG_WorkerDroidHead)
+  ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AG_ServantDroidHead)
+  ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AG_KillerDroidHead)
+  ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AG_HalfSyntheticHead)
+  ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AG_RoboticBodyPlastic)
+  ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AG_RoboticBodySkeletal)
+  ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AG_LEDBase)
+  ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AG_MechAntenna)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_MothAntennae)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_InsectoidAntennae)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_BeeAntennae)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_WaspAntennae)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_FormicAntennae)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_LowerAntennae)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_YellowEyes)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_Proboscis)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_PincerMandibles)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_BeetleMandibles)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_BeeMandibles)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_InsectMandibles)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_CompoundEyes)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_MothWings)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_BumbledroneWings)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_WaspWings)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_DrainerWings)
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\ThingDef\Example_AmmoSwitchTurret.xml

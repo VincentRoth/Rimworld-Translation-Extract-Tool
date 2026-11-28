@@ -1,0 +1,54 @@
+﻿Mod : ProgressionLESS: Production [cruesoe.progressionlessproduction]  — version jeu 1.6
+Entrées defs : 32, Keyed : 0
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Node Research, Vanilla Furniture Expanded - Production, Alpha Crafts, Vanilla Factions Expanded - Medieval 2, ProgressionLESS: Attire, Progression: Attire, Industrial Hardleather, Concrete and Cheese, Vanilla Chemfuel Expanded, Vanilla Helixien Gas Expanded, Helixien Gas Production, Manipulator Beam Emitter, Progression: Storage, ProgressionLESS: Storage, Progression: Furniture, ProgressionLESS: Furniture, Vanilla Factions Expanded - Classical, Vanilla Factions Expanded - Tribals, Generally More Research, Progression: Kitchen, ProgressionLESS: Kitchen
+Note : Defs du mod : 20 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 12
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 23 entrées en plus du mod seul
+Note : Aucun dossier Languages/English/Keyed dans le mod.
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+    29  ResearchProjectDef
+     3  ThingDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Industrial Hardleather, Concrete and Cheese/patches.xml: VEF.PatchOperationToggableSequence
+  Industrial Hardleather, Concrete and Cheese/cheese_processes.xml: XmlExtensions.Conditional  xpath=/Defs/ThingDef[defName="VCE_CheesePress"]
+  Alpha Crafts/DropdownModePatch.xml: AlphaCrafts.PatchOperation_Dropdown
+  Adaptive Storage Framework/AdjustStoredWeaponRotation.xml: PostInheritanceOperation.Patch
+  Adaptive Storage Framework/EnhanceFixedStorageSettings.xml: PostInheritanceOperation.Patch
+
+== Types de def introuvables (DLL absente ?) ==
+  VanillaCookingExpandedVariety.BlacklistedIngredientDefs (mod sarg.alphacrafts) : type introuvable, repli sur les champs usuels
+  VanillaCookingExpandedVariety.BlacklistedFoodDefs (mod sarg.alphacrafts) : type introuvable, repli sur les champs usuels
+  VSE.Expertise.ExpertiseDef (mod sarg.alphacrafts) : type introuvable, repli sur les champs usuels
+  ProcessorFramework.ProcessDef (mod ferny.progressionkitchen) : type introuvable, repli sur les champs usuels
+  VFEProps.PropDef (mod ferny.progressionstorage) : type introuvable, repli sur les champs usuels
+
+== Avertissements ==
+  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressCheeseProcess_Electric)
+  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressGoatCheeseProcess_Electric)
+  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressSheepCheeseProcess_Electric)
+  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressRoxwoodCheeseProcess_Electric)
+  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressGoldfortCheeseProcess_Electric)
+  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressMufftonCheeseProcess_Electric)
+  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressCapryakCheeseProcess_Electric)
+  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressDuskhornCheeseProcess_Electric)
+  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressAminoxBlueCheeseProcess_Electric)
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchProjectDef\Patches_Main_ResearchProjects.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchProjectDef\Patches_ve cooking projects.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchProjectDef\Patches_LemonSkin_Core_ResearchProjects.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchProjectDef\Patches_LemonSkin_VFET_ResearchProjectDefs.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchProjectDef\Patches_Core Research Projects.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchProjectDef\Patches_clocks_researchproject.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchProjectDef\Patches_royalty_researchprojects.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchProjectDef\Patches_Biotech_ResearchProjects.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchProjectDef\Patches_steves doors research project.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchProjectDef\Patches_vefurniture_researchprojects.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchProjectDef\Patches_appliances_researchprojects.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchProjectDef\Patches_ballgames_researchprojects.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchProjectDef\Patches_Core projects.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchProjectDef\Patches_mo or reel defs.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchProjectDef\Patches_manipulator beam research defs.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchProjectDef\Patches_MergedResearch.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_Intro_Wimp.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_PawnLend.xml

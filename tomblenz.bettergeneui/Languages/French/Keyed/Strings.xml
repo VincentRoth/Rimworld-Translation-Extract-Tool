@@ -1,0 +1,87 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Select intended target... -->
+  <TBGUI_SelectTargetBlank>Choisir la cible...</TBGUI_SelectTargetBlank>
+
+  <!-- EN: Target: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <TBGUI_SelectTargetFilled>Cible : {0}</TBGUI_SelectTargetFilled>
+
+  <!-- EN: None -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <TBGUI_SelectTargetNone>Aucune</TBGUI_SelectTargetNone>
+
+  <!-- EN: Changes preview -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <TBGUI_SkillsTitle>Aperçu des changements</TBGUI_SkillsTitle>
+
+  <!-- EN: Existing xenogenes will be replaced. -->
+  <!-- Contexte: Infobulle -->
+  <TBGUI_ExistingGenogeneTooltip>Les xénogènes existants seront remplacés.</TBGUI_ExistingGenogeneTooltip>
+
+  <!-- EN: Reassemble -->
+  <TBGUI_ExistingGenogeneReassemble>Réassembler</TBGUI_ExistingGenogeneReassemble>
+
+  <!-- EN: Attempts to reproduce the existing xenogerm by adding packs to your existing selection.\n\nNotes:\n- You will need to have the required genes banked. Any missing genes will not be added.\n- Only the xenogerm's genes will be selected- -if the only way to fulfil a gene is to select a pack containing an undesirable gene, it won't be added.\n- This won't replace any existing packs you have selected. Remove any existing selections first if you want a fresh reconstruction.\n- This operation uses set theory that is NP-hard; that is to say, humans haven't figured out how to do it mathematically optimally. It'll try optimise pack usage, but it might not be perfect! -->
+  <!-- Contexte: Infobulle -->
+  <TBGUI_ExistingGenogeneReassembleTip>Tente de reproduire le xénogerme existant en ajoutant des packs à votre sélection actuelle.\n\nRemarques :\n- Les gènes nécessaires doivent être en banque. Les gènes manquants ne seront pas ajoutés.\n- Seuls les gènes du xénogerme seront choisis : si le seul moyen d'obtenir un gène est de prendre un pack contenant un gène indésirable, il ne sera pas ajouté.\n- Les packs déjà choisis ne sont pas remplacés. Retirez d'abord votre sélection pour repartir de zéro.\n- Ce calcul relève d'un problème NP-difficile : personne ne sait le résoudre de façon mathématiquement optimale. L'outil essaie d'optimiser l'usage des packs, mais le résultat peut être imparfait !</TBGUI_ExistingGenogeneReassembleTip>
+
+  <!-- EN: Germline genes (retained, but can be overridden) -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Limite: ~65 car. (EN: 48) max=65 -->
+  <TBGUI_EndogeneSectionHeader>Gènes germinaux (conservés, mais remplaçables)</TBGUI_EndogeneSectionHeader>
+
+  <!-- EN: Existing xenogenes (will be replaced) -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Limite: ~51 car. (EN: 37) max=51 -->
+  <TBGUI_XenogeneSectionHeader>Xénogènes existants (seront remplacés)</TBGUI_XenogeneSectionHeader>
+
+  <!-- EN: (Filters active, showing {0}/{1} genepacks) -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- Limite: ~58 car. (EN: 43) max=58 -->
+  <TBGUI_LibraryGenepacksTitleSuffix>(filtres actifs : {0}/{1} packs de gènes affichés)</TBGUI_LibraryGenepacksTitleSuffix>
+
+  <!-- EN: Genepack library filters -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <TBGUI_FiltersTitle>Filtres de la bibliothèque de packs de gènes</TBGUI_FiltersTitle>
+
+  <!-- EN: Show genepacks containing -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <TBGUI_FiltersCategoryHeader>Afficher les packs de gènes contenant</TBGUI_FiltersCategoryHeader>
+
+  <!-- EN: Clear all -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <TBGUI_FiltersCategoryClearAllButton>Tout effacer</TBGUI_FiltersCategoryClearAllButton>
+
+  <!-- EN: Select all -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <TBGUI_FiltersCategorySelectAllButton>Tout sélectionner</TBGUI_FiltersCategorySelectAllButton>
+
+  <!-- EN: Other filters -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <TBGUI_FiltersOtherHeader>Autres filtres</TBGUI_FiltersOtherHeader>
+
+  <!-- EN: Exclude positive complexity -->
+  <TBGUI_Filter_ExcludePositive>Exclure la complexité positive</TBGUI_Filter_ExcludePositive>
+
+  <!-- EN: Exclude zero-cost complexity -->
+  <TBGUI_Filter_ExcludeZeroCost>Exclure la complexité nulle</TBGUI_Filter_ExcludeZeroCost>
+
+  <!-- EN: Exclude negative complexity -->
+  <TBGUI_Filter_ExcludeNegative>Exclure la complexité négative</TBGUI_Filter_ExcludeNegative>
+
+  <!-- EN: Exclude single-gene packs -->
+  <TBGUI_Filter_ExcludeSinglepack>Exclure les packs à un seul gène</TBGUI_Filter_ExcludeSinglepack>
+
+  <!-- EN: Exclude multi-gene packs -->
+  <TBGUI_Filter_ExcludeMultipack>Exclure les packs à plusieurs gènes</TBGUI_Filter_ExcludeMultipack>
+
+</LanguageData>

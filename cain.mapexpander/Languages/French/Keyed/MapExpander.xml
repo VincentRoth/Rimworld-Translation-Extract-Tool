@@ -1,0 +1,361 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Expand map\n\nAdd land to any side of this map: north, south, east or west. The game saves a backup first, then reloads with the bigger map and generates the new land. -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~220 car. (EN: 167) max=220 -->
+  <MapExpander_ButtonTip>Agrandir la carte\n\nAjoutez du terrain sur n'importe quel côté de cette carte : nord, sud, est ou ouest. Le jeu enregistre d'abord une sauvegarde de secours, puis recharge avec la carte agrandie et génère le nouveau terrain.</MapExpander_ButtonTip>
+
+  <!-- EN: Resize map -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <MapExpander_DialogTitle>Taille de la carte</MapExpander_DialogTitle>
+
+  <!-- EN: Current map: {0} x {1} cells. Largest allowed side: {2} (mod settings). -->
+  <!-- Contexte: Texte de dialogue -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <MapExpander_DialogCurrent>Carte actuelle : {0} x {1} cases. Côté le plus long autorisé : {2} (réglages du mod).</MapExpander_DialogCurrent>
+
+  <!-- EN: North -->
+  <MapExpander_North>Nord</MapExpander_North>
+
+  <!-- EN: South -->
+  <MapExpander_South>Sud</MapExpander_South>
+
+  <!-- EN: East -->
+  <MapExpander_East>Est</MapExpander_East>
+
+  <!-- EN: West -->
+  <MapExpander_West>Ouest</MapExpander_West>
+
+  <!-- EN: N -->
+  <MapExpander_N>N</MapExpander_N>
+
+  <!-- EN: S -->
+  <MapExpander_S>S</MapExpander_S>
+
+  <!-- EN: E -->
+  <MapExpander_E>E</MapExpander_E>
+
+  <!-- EN: W -->
+  <MapExpander_W>O</MapExpander_W>
+
+  <!-- EN: Reset -->
+  <!-- Contexte: Texte de dialogue -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaracesexpanded.starjack) : à relire -->
+  <MapExpander_DialogClear>Réinitialiser</MapExpander_DialogClear>
+
+  <!-- EN: current map -->
+  <MapExpander_PreviewOld>carte actuelle</MapExpander_PreviewOld>
+
+  <!-- EN: New size: {0} x {1} -->
+  <!-- Contexte: Texte de dialogue -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MapExpander_DialogNewSize>Nouvelle taille : {0} x {1}</MapExpander_DialogNewSize>
+
+  <!-- EN: The game saves a backup of this colony, reloads it with the bigger map and generates the new land from the same world tile, so hills and mountains carry on across the edge. Everything you have stays where it is. The new land starts unexplored where mountains seal it off. A bigger map can run slower. Loading the backup brings the old map back. -->
+  <!-- Contexte: Texte de dialogue -->
+  <MapExpander_DialogNotes>Le jeu enregistre une sauvegarde de secours de cette colonie, la recharge avec la carte agrandie et génère le nouveau terrain à partir de la même case du monde : collines et montagnes se prolongent donc au-delà du bord. Tout ce que vous avez reste en place. Le nouveau terrain reste inexploré là où des montagnes l'isolent. Une carte plus grande peut ralentir le jeu. Charger la sauvegarde de secours ramène l'ancienne carte.</MapExpander_DialogNotes>
+
+  <!-- EN: Expand when the map is calm. Expanding during raids, sieges, visits, quests or events (toxic fallout, eclipses and the like) has not been tested and may break them. If something goes wrong, load the backup save. -->
+  <!-- Contexte: Texte de dialogue -->
+  <MapExpander_DialogCaution>Agrandissez quand la carte est calme. Agrandir pendant un raid, un siège, une visite, une quête ou un événement (pluies toxiques, éclipses, etc.) n'a pas été testé et peut les perturber. En cas de problème, chargez la sauvegarde de secours.</MapExpander_DialogCaution>
+
+  <!-- EN: Not tested with what is going on right now: -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Limite: ~58 car. (EN: 43) max=58 -->
+  <MapExpander_RiskHeader>Non testé avec ce qui se passe en ce moment :</MapExpander_RiskHeader>
+
+  <!-- EN: Hostiles are active on this map. -->
+  <MapExpander_RiskHostiles>Des ennemis sont actifs sur cette carte.</MapExpander_RiskHostiles>
+
+  <!-- EN: Other groups are on this map: {0}. -->
+  <!-- Conserver tels quels : {0} -->
+  <MapExpander_RiskGroups>D'autres groupes sont sur cette carte : {0}.</MapExpander_RiskGroups>
+
+  <!-- EN: Events are running: {0}. -->
+  <!-- Conserver tels quels : {0} -->
+  <MapExpander_RiskEvents>Des événements sont en cours : {0}.</MapExpander_RiskEvents>
+
+  <!-- EN: Expanding now has not been tested with: -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <MapExpander_RiskConfirm>Agrandir maintenant n'a pas été testé avec :</MapExpander_RiskConfirm>
+
+  <!-- EN: Resize -->
+  <!-- Contexte: Texte de dialogue -->
+  <MapExpander_DialogExpand>Redimensionner</MapExpander_DialogExpand>
+
+  <!-- EN: Resize this map to {0} x {1}?\n\nThe game will save a backup, reload, and generate any added land. This takes a moment. -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MapExpander_DialogConfirm>Redimensionner cette carte en {0} x {1} ?\n\nLe jeu va enregistrer une sauvegarde de secours, recharger et générer le terrain ajouté. Cela prend un moment.</MapExpander_DialogConfirm>
+
+  <!-- EN: Generating the new land -->
+  <MapExpander_Generating>Génération du nouveau terrain</MapExpander_Generating>
+
+  <!-- EN: {0} - before map expansion {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MapExpander_BackupName>{0} - avant agrandissement {1}</MapExpander_BackupName>
+
+  <!-- EN: {0} - expanded {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MapExpander_ExpandedName>{0} - agrandie {1}</MapExpander_ExpandedName>
+
+  <!-- EN: Map resized -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <MapExpander_DoneLabel>Carte redimensionnée</MapExpander_DoneLabel>
+
+  <!-- EN: The map changed from {0} x {1} to {2} x {3}.\n\nThe colony as it was is saved as "{4}". The resized colony is saved as "{5}". -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} {4} {5} -->
+  <MapExpander_DoneText>La carte est passée de {0} x {1} à {2} x {3}.\n\nLa colonie d'origine est enregistrée sous « {4} ». La colonie redimensionnée est enregistrée sous « {5} ».</MapExpander_DoneText>
+
+  <!-- EN: Map Expander could not hook into this version of RimWorld, so expanding is switched off. See the log. -->
+  <MapExpander_ProblemPatches>Map Expander n'a pas pu s'intégrer à cette version de RimWorld : l'agrandissement est désactivé. Voir le journal.</MapExpander_ProblemPatches>
+
+  <!-- EN: There is no map to expand. -->
+  <MapExpander_ProblemNoMap>Il n'y a aucune carte à agrandir.</MapExpander_ProblemNoMap>
+
+  <!-- EN: Only player home maps on the planet's surface can be expanded (not caravan, space or pocket maps). -->
+  <MapExpander_ProblemNotHome>Seules les cartes de colonie du joueur à la surface de la planète peuvent être agrandies (pas les cartes de caravane, spatiales ou de poche).</MapExpander_ProblemNotHome>
+
+  <!-- EN: Choose how much land to add or remove on at least one side. -->
+  <MapExpander_ProblemNothing>Choisissez combien de terrain ajouter ou retirer sur au moins un côté.</MapExpander_ProblemNothing>
+
+  <!-- EN: No side may be longer than {0} cells (mod settings). -->
+  <!-- Conserver tels quels : {0} -->
+  <MapExpander_ProblemTooBig>Aucun côté ne peut dépasser {0} cases (réglages du mod).</MapExpander_ProblemTooBig>
+
+  <!-- EN: Saving is not possible right now. -->
+  <MapExpander_ProblemNoSaving>Impossible d'enregistrer pour le moment.</MapExpander_ProblemNoSaving>
+
+  <!-- EN: A map expansion is already in progress. -->
+  <MapExpander_ProblemBusy>Un agrandissement de carte est déjà en cours.</MapExpander_ProblemBusy>
+
+  <!-- EN: The backup save could not be written, so the map was not expanded. -->
+  <MapExpander_ProblemSaveFailed>La sauvegarde de secours n'a pas pu être écrite : la carte n'a pas été agrandie.</MapExpander_ProblemSaveFailed>
+
+  <!-- EN: Expansion costs {0} silver; {1} is available. Silver must be on this map, discovered and unforbidden. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MapExpander_ProblemSilver>L'agrandissement coûte {0} d'argent ; {1} disponible. L'argent doit être sur cette carte, découvert et non interdit.</MapExpander_ProblemSilver>
+
+  <!-- EN: Cost: {0} silver (available: {1}) -->
+  <!-- Contexte: Texte de dialogue -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MapExpander_DialogPrice>Coût : {0} d'argent (disponible : {1})</MapExpander_DialogPrice>
+
+  <!-- EN: Net cost: {0} silver after shrinkage credit. Payment follows successful land generation. The backup keeps your original silver. -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <!-- Conserver tels quels : {0} -->
+  <MapExpander_ConfirmPrice>Coût net : {0} d'argent après le crédit de réduction. Le paiement a lieu après la génération réussie du terrain. La sauvegarde de secours garde votre argent d'origine.</MapExpander_ConfirmPrice>
+
+  <!-- EN: Map expansion failed -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <MapExpander_FailedLabel>Échec de l'agrandissement</MapExpander_FailedLabel>
+
+  <!-- EN: The new land could not be completed. No successful expansion save was written. Load the backup "{0}" to restore your colony. See the log for the error. -->
+  <!-- Conserver tels quels : {0} -->
+  <MapExpander_FailedText>Le nouveau terrain n'a pas pu être terminé. Aucune sauvegarde d'agrandissement réussi n'a été écrite. Chargez la sauvegarde de secours « {0} » pour retrouver votre colonie. Voir le journal pour l'erreur.</MapExpander_FailedText>
+
+  <!-- EN: The map expanded, but its save could not be verified. Save the game manually before continuing. Your original colony is still in "{0}". See the log for the error. -->
+  <!-- Conserver tels quels : {0} -->
+  <MapExpander_ResultSaveFailed>La carte a été agrandie, mais sa sauvegarde n'a pas pu être vérifiée. Enregistrez la partie à la main avant de continuer. Votre colonie d'origine est toujours dans « {0} ». Voir le journal pour l'erreur.</MapExpander_ResultSaveFailed>
+
+  <!-- EN: Map Expander -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MapExpander_SettingsCategory>Map Expander</MapExpander_SettingsCategory>
+
+  <!-- EN: Optional maximum side: {0} cells (0 = no limit) -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <MapExpander_SettingsMaxSide>Côté maximal facultatif : {0} cases (0 = sans limite)</MapExpander_SettingsMaxSide>
+
+  <!-- EN: Enter your own limit, or 0 to disable it. Custom starting sizes below 100 cells are supported. Existing saved limits are kept; new settings default to no limit. Large maps cost memory and performance. Engine grid-storage limits still apply. -->
+  <!-- Contexte: Infobulle -->
+  <MapExpander_SettingsMaxSideTip>Saisissez votre propre limite, ou 0 pour la désactiver. Les tailles de départ personnalisées sous 100 cases sont prises en charge. Les limites déjà enregistrées sont gardées ; les nouveaux réglages sont sans limite par défaut. Les grandes cartes coûtent de la mémoire et des performances. Les limites de stockage de grille du moteur s'appliquent toujours.</MapExpander_SettingsMaxSideTip>
+
+  <!-- EN: no optional limit -->
+  <MapExpander_NoSizeLimit>aucune limite facultative</MapExpander_NoSizeLimit>
+
+  <!-- EN: The requested dimensions exceed the engine's integer grid-storage capacity. Choose a smaller size. -->
+  <MapExpander_ProblemGridCapacity>Les dimensions demandées dépassent la capacité de stockage de grille du moteur. Choisissez une taille plus petite.</MapExpander_ProblemGridCapacity>
+
+  <!-- EN: Wild animals move into new land -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MapExpander_SettingsWildlife>Les animaux sauvages s'installent sur le nouveau terrain</MapExpander_SettingsWildlife>
+
+  <!-- EN: Right after expanding, wild animals of the biome move into the new land, up to the biome's normal density. Off: they wander in over time, as usual.\n\nDefault: on. -->
+  <!-- Contexte: Infobulle -->
+  <MapExpander_SettingsWildlifeTip>Juste après l'agrandissement, les animaux sauvages du biome s'installent sur le nouveau terrain, jusqu'à la densité normale du biome. Désactivé : ils arrivent peu à peu, comme d'habitude.\n\nPar défaut : activé.</MapExpander_SettingsWildlifeTip>
+
+  <!-- EN: Show the expand button -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <MapExpander_SettingsButton>Afficher le bouton d'agrandissement</MapExpander_SettingsButton>
+
+  <!-- EN: Show the expand map button among the map controls in the bottom right corner.\n\nDefault: on. -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~123 car. (EN: 93) max=123 -->
+  <MapExpander_SettingsButtonTip>Afficher le bouton d'agrandissement de la carte parmi les commandes de carte en bas à droite.\n\nPar défaut : activé.</MapExpander_SettingsButtonTip>
+
+  <!-- EN: Reset to defaults -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Auto (mémoire de traduction, autre mod : akaired.rimworldcourier) : à relire -->
+  <MapExpander_SettingsReset>Rétablir les valeurs par défaut</MapExpander_SettingsReset>
+
+  <!-- EN: Reveal new open land -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MapExpander_SettingsReveal>Révéler le nouveau terrain dégagé</MapExpander_SettingsReveal>
+
+  <!-- EN: Reveal open ground and water connected to explored land or the outer edge. Sealed mountain pockets stay unexplored. Turn this off when using exploration or fog-of-war mods such as Perspective Shift / CAI 5000, so they can control discovery.\n\nDefault: on. This does not repair custom grids saved by other mods. -->
+  <!-- Contexte: Infobulle -->
+  <MapExpander_SettingsRevealTip>Révéler le sol dégagé et l'eau reliés au terrain exploré ou au bord extérieur. Les poches isolées dans la montagne restent inexplorées. Désactivez-le si vous utilisez des mods d'exploration ou de brouillard de guerre comme Perspective Shift / CAI 5000, pour qu'ils gèrent la découverte.\n\nPar défaut : activé. Cela ne répare pas les grilles personnalisées enregistrées par d'autres mods.</MapExpander_SettingsRevealTip>
+
+  <!-- EN: Pay or receive silver when resizing -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MapExpander_SettingsPaid>Payer ou recevoir de l'argent au redimensionnement</MapExpander_SettingsPaid>
+
+  <!-- EN: Added land costs silver; removed land earns silver at the same rate. The net balance is rounded once (cost up, payout down). Uses discovered, unforbidden silver on this map. The backup keeps the original map and silver. Default: off. -->
+  <!-- Contexte: Infobulle -->
+  <MapExpander_SettingsPaidTip>Le terrain ajouté coûte de l'argent ; le terrain retiré en rapporte au même tarif. Le solde net est arrondi une fois (coût vers le haut, gain vers le bas). Utilise l'argent découvert et non interdit de cette carte. La sauvegarde de secours garde la carte et l'argent d'origine. Par défaut : désactivé.</MapExpander_SettingsPaidTip>
+
+  <!-- EN: Silver per 100 cells added or removed: {0} -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <MapExpander_SettingsPrice>Argent par 100 cases ajoutées ou retirées : {0}</MapExpander_SettingsPrice>
+
+  <!-- EN: Default all sides to trimming -->
+  <MapExpander_TrimMode>Rogner tous les côtés par défaut</MapExpander_TrimMode>
+
+  <!-- EN: retained land -->
+  <MapExpander_PreviewKept>terrain conservé</MapExpander_PreviewKept>
+
+  <!-- EN: Red is discarded land, green is added land. Natural resources, wild animals, filth, loose items, corpses that are not your own and unowned ruin walls/roofs in removed strips are deleted only after review and confirmation. Protected objects and destinations must be cleared. Keep at least one cell of original land on each axis. -->
+  <MapExpander_TrimNotes>En rouge le terrain retiré, en vert le terrain ajouté. Ressources naturelles, animaux sauvages, saleté, objets au sol, cadavres qui ne sont pas les vôtres et murs/toits de ruines sans propriétaire dans les bandes retirées ne sont supprimés qu'après vérification et confirmation. Les objets et destinations protégés doivent être dégagés. Gardez au moins une case de terrain d'origine sur chaque axe.</MapExpander_TrimNotes>
+
+  <!-- EN: Each side also has its own Trim checkbox. Combine trimming and adding land in one resize. Positive custom sizes are allowed; at least one cell of original land must remain on each axis. -->
+  <!-- Contexte: Infobulle -->
+  <MapExpander_TrimTip>Chaque côté a aussi sa propre case « Rogner ». Rognez et ajoutez du terrain en un seul redimensionnement. Les tailles personnalisées positives sont autorisées ; au moins une case de terrain d'origine doit rester sur chaque axe.</MapExpander_TrimTip>
+
+  <!-- EN: The reviewed objects and land in the removed strips will be permanently deleted from the resized map. The backup keeps the original map. Quest or mod locations may still refer to removed land. Wild animals kept on the map have invalid wandering routes reset. -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <MapExpander_TrimConfirm>Les objets vérifiés et le terrain des bandes retirées seront définitivement supprimés de la carte redimensionnée. La sauvegarde de secours garde la carte d'origine. Des lieux de quêtes ou de mods peuvent encore renvoyer au terrain retiré. Les animaux sauvages gardés sur la carte voient leur trajet d'errance invalide réinitialisé.</MapExpander_TrimConfirm>
+
+  <!-- EN: Every map side must remain at least {0} cells long. -->
+  <!-- Conserver tels quels : {0} -->
+  <MapExpander_ProblemTooSmall>Chaque côté de la carte doit garder au moins {0} cases.</MapExpander_ProblemTooSmall>
+
+  <!-- EN: Trim -->
+  <MapExpander_TrimSide>Rogner</MapExpander_TrimSide>
+
+  <!-- EN: Protected objects or destinations block trimming. Open the full report to find and jump to every blocker. -->
+  <MapExpander_ProblemTrimDetailed>Des objets ou destinations protégés empêchent de rogner. Ouvrez le rapport complet pour trouver chaque obstacle et vous y rendre.</MapExpander_ProblemTrimDetailed>
+
+  <!-- EN: Map resize: objects and locations -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~45 car. (EN: 33) max=45 -->
+  <MapExpander_BlockersTitle>Redimensionnement : objets et emplacements</MapExpander_BlockersTitle>
+
+  <!-- EN: Review removed land -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <MapExpander_ReviewTitle>Vérifier le terrain retiré</MapExpander_ReviewTitle>
+
+  <!-- EN: {0} protected objects or locations block this trim. Every entry is listed below with its position. Jump to any entry, or use the letter targets to see arrows on the map. Removable entries need confirmation before deletion. -->
+  <!-- Conserver tels quels : {0} -->
+  <MapExpander_BlockersIntro>{0} objets ou emplacements protégés empêchent de rogner. Chaque entrée est listée ci-dessous avec sa position. Allez à n'importe quelle entrée, ou utilisez les cibles de la lettre pour voir des flèches sur la carte. Les entrées supprimables demandent une confirmation avant suppression.</MapExpander_BlockersIntro>
+
+  <!-- EN: Review all {0} removal or route-reset entries below. Confirming deletes natural land/resources, wild animals, filth, loose items, corpses that are not your own and unowned ruin remains inside the removed strips, and resets listed wild animal routes. Cancel leaves the map unchanged. -->
+  <!-- Conserver tels quels : {0} -->
+  <MapExpander_CleanupIntro>Vérifiez les {0} entrées de suppression ou de réinitialisation de trajet ci-dessous. Confirmer supprime le terrain et les ressources naturels, les animaux sauvages, la saleté, les objets au sol, les cadavres qui ne sont pas les vôtres et les restes de ruines sans propriétaire dans les bandes retirées, et réinitialise les trajets des animaux sauvages listés. Annuler laisse la carte intacte.</MapExpander_CleanupIntro>
+
+  <!-- EN: Remove / reset -->
+  <MapExpander_WillRemove>Supprimer / réinitialiser</MapExpander_WillRemove>
+
+  <!-- EN: Blocked -->
+  <MapExpander_MustClear>Bloqué</MapExpander_MustClear>
+
+  <!-- EN: Zone: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MapExpander_BlockZone>Zone : {0}</MapExpander_BlockZone>
+
+  <!-- EN: Area: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MapExpander_BlockArea>Zone autorisée : {0}</MapExpander_BlockArea>
+
+  <!-- EN: Designation: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MapExpander_BlockDesignation>Désignation : {0}</MapExpander_BlockDesignation>
+
+  <!-- EN: Constructed roof: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MapExpander_BlockRoof>Toit construit : {0}</MapExpander_BlockRoof>
+
+  <!-- EN: {0}: current or queued destination -->
+  <!-- Conserver tels quels : {0} -->
+  <MapExpander_BlockJob>{0} : destination actuelle ou en attente</MapExpander_BlockJob>
+
+  <!-- EN: {0}: reset wandering route (keep animal) -->
+  <!-- Conserver tels quels : {0} -->
+  <MapExpander_ResetWildJob>{0} : trajet d'errance réinitialisé (animal gardé)</MapExpander_ResetWildJob>
+
+  <!-- EN: Full trim report -->
+  <MapExpander_ShowBlockers>Rapport complet de rognage</MapExpander_ShowBlockers>
+
+  <!-- EN: Jump to -->
+  <MapExpander_Jump>Aller à</MapExpander_Jump>
+
+  <!-- EN: Confirm deletion and resize -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <MapExpander_ConfirmCleanup>Confirmer la suppression et redimensionner</MapExpander_ConfirmCleanup>
+
+  <!-- EN: Added: {0} cells. Removed: {1} cells. Shrinkage credit offsets added land before the net silver balance is rounded. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MapExpander_AreaBalance>Ajouté : {0} cases. Retiré : {1} cases. Le crédit de réduction compense le terrain ajouté avant l'arrondi du solde net en argent.</MapExpander_AreaBalance>
+
+  <!-- EN: Receive: {0} silver -->
+  <!-- Contexte: Texte de dialogue -->
+  <!-- Conserver tels quels : {0} -->
+  <MapExpander_DialogCredit>Recevoir : {0} d'argent</MapExpander_DialogCredit>
+
+  <!-- EN: You receive {0} silver for the net land removed, placed near your colonists after resizing succeeds. The same per-cell rate applies to added and removed land; a net payout is rounded down. -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <!-- Conserver tels quels : {0} -->
+  <MapExpander_ConfirmCredit>Vous recevez {0} d'argent pour le terrain net retiré, déposé près de vos colons une fois le redimensionnement réussi. Le même tarif par case s'applique au terrain ajouté et retiré ; un gain net est arrondi vers le bas.</MapExpander_ConfirmCredit>
+
+  <!-- EN: Shrinkage paid {0} silver near your colonists. -->
+  <!-- Conserver tels quels : {0} -->
+  <MapExpander_CreditPaid>La réduction a rapporté {0} d'argent, déposé près de vos colons.</MapExpander_CreditPaid>
+
+  <!-- EN: Map resize: silver settlement failed -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~49 car. (EN: 36) max=49 -->
+  <MapExpander_PaymentFailedLabel>Redimensionnement : échec du règlement en argent</MapExpander_PaymentFailedLabel>
+
+  <!-- EN: The land resize completed, but the silver charge or payout failed. No successful resized save was written. Load backup "{0}" before retrying to restore the original land and silver. See the log for the settlement error. -->
+  <!-- Conserver tels quels : {0} -->
+  <MapExpander_PaymentFailedText>Le redimensionnement du terrain a réussi, mais le paiement ou le gain en argent a échoué. Aucune sauvegarde redimensionnée réussie n'a été écrite. Chargez la sauvegarde de secours « {0} » avant de réessayer pour retrouver le terrain et l'argent d'origine. Voir le journal pour l'erreur de règlement.</MapExpander_PaymentFailedText>
+
+  <!-- EN: This As above, So below II floor layout cannot be resized by this version. No resize has started. -->
+  <MapExpander_AasbUnsupported>Cette disposition d'étages de As above, So below II ne peut pas être redimensionnée par cette version. Aucun redimensionnement n'a commencé.</MapExpander_AasbUnsupported>
+
+  <!-- EN: The resized AASB2 column exceeds its enabled cell budget. Choose smaller floors, or explicitly disable AASB2's map-size clamp in its own settings. -->
+  <MapExpander_AasbBudget>La colonne AASB2 redimensionnée dépasse son budget de cases. Choisissez des étages plus petits, ou désactivez explicitement la limite de taille de carte d'AASB2 dans ses propres réglages.</MapExpander_AasbBudget>
+
+  <!-- EN: AASB2's separator space contains objects. Clear those objects before resizing the floors. -->
+  <MapExpander_AasbGutterOccupied>L'espace de séparation d'AASB2 contient des objets. Retirez-les avant de redimensionner les étages.</MapExpander_AasbGutterOccupied>
+
+  <!-- EN: AASB2: {0} floors, each {1} × {2}. Optional largest side per floor: {3}. -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} -->
+  <MapExpander_AasbCurrent>AASB2 : {0} étages, chacun de {1} × {2}. Côté le plus long facultatif par étage : {3}.</MapExpander_AasbCurrent>
+
+  <!-- EN: All existing floors resize together. The preview shows one floor; buildings, stairs, areas and terrain on every floor move together. Silver covers playable land across all floors; empty separator space is free. Sky and underground additions use AASB2's generation. -->
+  <MapExpander_AasbNotes>Tous les étages existants sont redimensionnés ensemble. L'aperçu montre un étage ; bâtiments, escaliers, zones et terrain de chaque étage bougent ensemble. L'argent couvre le terrain jouable de tous les étages ; l'espace de séparation vide est gratuit. Les ajouts dans le ciel et sous terre utilisent la génération d'AASB2.</MapExpander_AasbNotes>
+
+  <!-- EN: This resizes all {0} AASB2 floors together and preserves the existing number of floors. The displayed dimensions are per floor. The backup preserves the entire original colony. -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <!-- Conserver tels quels : {0} -->
+  <MapExpander_AasbConfirm>Cela redimensionne ensemble les {0} étages d'AASB2 et garde le nombre d'étages existant. Les dimensions affichées sont par étage. La sauvegarde de secours conserve toute la colonie d'origine.</MapExpander_AasbConfirm>
+
+</LanguageData>

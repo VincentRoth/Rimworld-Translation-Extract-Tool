@@ -1,0 +1,142 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>r_name(p=2)->[syndicate] of [ofThing]</li>
+    <li>r_name(p=2)->The [syndicate] of [ofThing]</li>
+    <li>r_name->The Exodus [syndicate]</li>
+    <li>r_name->The Refugee [syndicate]</li>
+    <li>r_name->The Broken [syndicate]</li>
+    <li>r_name->The Shattered [syndicate]</li>
+    <li>r_name->The Fallen [syndicate]</li>
+    <li>r_name->The [Color] [syndicate]</li>
+    <li>syndicate(p=4)->Syndicate</li>
+    <li>syndicate->Consortium</li>
+    <li>syndicate->Containment Authority</li>
+    <li>syndicate->Containment Corporation</li>
+    <li>syndicate->Collective</li>
+    <li>ofThing(p=4)->[WordCorporate]</li>
+    <li>ofThing->the Stock</li>
+    <li>ofThing->the Entities</li>
+    <li>ofThing->the Void</li>
+    <li>ofThing->Containment</li>
+    <li>ofThing->Control</li>
+    <li>ofThing->Anomalies</li>
+    <li>ofThing->the Nexus</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [syndicate] [ofThing] [Color] [WordCorporate] -->
+  <Gha_NamerFactionSyndicate.rulePack.rulesStrings>
+    <li>r_name(p=2)->[syndicate] [ofThing]</li>
+    <li>r_name->[syndicate] de l'Exode</li>
+    <li>r_name->[syndicate] des réfugiés</li>
+    <li>r_name->[syndicate] brisé</li>
+    <li>r_name->[syndicate] déchu</li>
+    <li>r_name->[syndicate] [Color]</li>
+    <li>syndicate(p=4)->Syndicat</li>
+    <li>syndicate->Consortium</li>
+    <li>syndicate->Collectif</li>
+    <li>syndicate->Office de confinement</li>
+    <li>ofThing(p=4)->[WordCorporate]</li>
+    <li>ofThing->des entités</li>
+    <li>ofThing->du néant</li>
+    <li>ofThing->du confinement</li>
+    <li>ofThing->du contrôle</li>
+    <li>ofThing->des anomalies</li>
+    <li>ofThing->du Nexus</li>
+    <li>ofThing->des actions</li>
+  </Gha_NamerFactionSyndicate.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>r_name->[townname_wordgen]</li>
+    <li>r_name->[townname_fixed]</li>
+    <li>townname_wordgen->[WordImperial]</li>
+    <li>townname_wordgen->[WordImperial][townend]</li>
+    <li>townend(p=3)->ium</li>
+    <li>townend(p=3)->ior</li>
+    <li>townend(p=3)->polis</li>
+    <li>townend->nor</li>
+    <li>townend->lan</li>
+    <li>townend->lax</li>
+    <li>townend->lix</li>
+    <li>townend->lin</li>
+    <li>townend->lian</li>
+    <li>townend->phrum</li>
+    <li>townend->phor</li>
+    <li>townend->teor</li>
+    <li>townend->ople</li>
+    <li>townend->opium</li>
+    <li>townend->or</li>
+    <li>townend->aetor</li>
+    <li>townend->aeum</li>
+    <li>townend->aetium</li>
+    <li>townend->am</li>
+    <li>townend->aeum</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [townname_wordgen] [townname_fixed] [WordImperial] [townend] -->
+  <!-- FR du jeu de base : r_name->[townname_wordgen] | r_name->[townname_fixed] | townname_wordgen->[WordImperial] | townname_wordgen->[WordImperial][townend] | townend(p=3)->ium | townend(p=3)->ior | townend(p=3)->polis | townend->nor | townend->lan | townend->lax | townend->lix | townend->lin | townend->lian | townend->phrum | townend->phor | townend->teor | townend->ople | townend->opium | townend->or | townend->aetor | townend->aeum | townend->aetium | townend->am | townend->aeum -->
+  <NamerSettlementEmpire.rulePack.rulesStrings>
+    <li>r_name->[townname_wordgen]</li>
+    <li>r_name->[townname_fixed]</li>
+    <li>townname_wordgen->[WordImperial]</li>
+    <li>townname_wordgen->[WordImperial][townend]</li>
+    <li>townend(p=3)->ium</li>
+    <li>townend(p=3)->ior</li>
+    <li>townend(p=3)->polis</li>
+    <li>townend->nor</li>
+    <li>townend->lan</li>
+    <li>townend->lax</li>
+    <li>townend->lix</li>
+    <li>townend->lin</li>
+    <li>townend->lian</li>
+    <li>townend->phrum</li>
+    <li>townend->phor</li>
+    <li>townend->teor</li>
+    <li>townend->ople</li>
+    <li>townend->opium</li>
+    <li>townend->or</li>
+    <li>townend->aetor</li>
+    <li>townend->aeum</li>
+    <li>townend->aetium</li>
+    <li>townend->am</li>
+    <li>townend->aeum</li>
+  </NamerSettlementEmpire.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>townname_fixed->Names/EmpireTown</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichiers de mots (symbole->chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : les listes traduites vont dans Strings/ au même chemin. À modifier seulement pour découper une liste (féminin, élision, pluriel), comme l'officiel (GlobalUtility : BusinessType_Feminine->Words/Nouns/BusinessTypes_Feminine), en adaptant aussi rulesStrings -->
+  <NamerSettlementEmpire.rulePack.rulesFiles>
+    <li>townname_fixed->Names/EmpireTown</li>
+  </NamerSettlementEmpire.rulePack.rulesFiles>
+
+  <!-- EN: 
+    <li>r_name(p=3)->[ImperialNameFirstMale] [ImperialNameLast]</li>
+    <li>r_name(p=2)->[ImperialNameFirstMale] [WordImperial]</li>
+    <li>r_name(p=2)->[WordImperial] [WordImperial]</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [ImperialNameFirstMale] [ImperialNameLast] [WordImperial] -->
+  <!-- FR du jeu de base : r_name(p=3)->[ImperialNameFirstMale] [ImperialNameLast] | r_name(p=2)->[ImperialNameFirstMale] [WordImperial] | r_name(p=2)->[WordImperial] [WordImperial] -->
+  <NamerPersonSophian.rulePack.rulesStrings>
+    <li>r_name(p=3)->[ImperialNameFirstMale] [ImperialNameLast]</li>
+    <li>r_name(p=2)->[ImperialNameFirstMale] [WordImperial]</li>
+    <li>r_name(p=2)->[WordImperial] [WordImperial]</li>
+  </NamerPersonSophian.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>r_name(p=3)->[ImperialNameFirstFemale] [ImperialNameLast]</li>
+    <li>r_name(p=2)->[ImperialNameFirstFemale] [WordImperial]</li>
+    <li>r_name(p=2)->[WordImperial] [WordImperial]</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [ImperialNameFirstFemale] [ImperialNameLast] [WordImperial] -->
+  <!-- FR du jeu de base : r_name(p=3)->[ImperialNameFirstFemale] [ImperialNameLast] | r_name(p=2)->[ImperialNameFirstFemale] [WordImperial] | r_name(p=2)->[WordImperial] [WordImperial] -->
+  <NamerPersonSophianFemale.rulePack.rulesStrings>
+    <li>r_name(p=3)->[ImperialNameFirstFemale] [ImperialNameLast]</li>
+    <li>r_name(p=2)->[ImperialNameFirstFemale] [WordImperial]</li>
+    <li>r_name(p=2)->[WordImperial] [WordImperial]</li>
+  </NamerPersonSophianFemale.rulePack.rulesStrings>
+
+</LanguageData>

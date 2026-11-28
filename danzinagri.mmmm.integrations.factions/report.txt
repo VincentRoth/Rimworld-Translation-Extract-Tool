@@ -1,0 +1,63 @@
+﻿Mod : Many Many Many Mods Modularized - Integrations - Factions [danzinagri.mmmm.integrations.factions]  — version jeu 1.6
+Entrées defs : 6, Keyed : 0
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Factions Expanded - Empire, Vanilla Factions Expanded - Medieval 2, Rimsenal Factions (Continued), Vanilla Races Expanded - Archon, Vanilla Ideology Expanded - Memes and Structures, EBSG Framework, Vanilla Factions Expanded - Pirates, HarbingerKin - Phytokin, Vanilla Genetics Expanded, Vanilla Furniture Expanded
+Note : Defs du mod : 6 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
+Note : Aucun dossier Languages/English/Keyed dans le mod.
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+     6  PawnKindDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  EBSG Framework/EBSG_BiotechPatch.xml: EBSGFramework.PatchOperationSetting
+
+== Types de def introuvables (DLL absente ?) ==
+  VanillaPsycastsExpanded.PsycasterPathDef (mod vanillaracesexpanded.archon) : type introuvable, repli sur les champs usuels
+  RimBees.BeeCombinationDef (mod vanillaexpanded.vgeneticse) : type introuvable, repli sur les champs usuels
+  RimBees.BeeListDef (mod vanillaexpanded.vgeneticse) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementDef (mod vanillaexpanded.vgeneticse) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementTabDef (mod vanillaexpanded.vgeneticse) : type introuvable, repli sur les champs usuels
+
+== Mods manquants ==
+  Rimsenal Factions (Continued) dépend de rimsenal.core (introuvable)
+
+== Champs texte non marqués ignorés (top 40) ==
+       2  BackstoryCategoryFilter.categories
+       2  TagChance.tag
+
+== Avertissements ==
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/VPEA_Shortskip)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/VREA_PsychicThrow)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/VREA_PsychicWarp)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/VREA_PsychicLance)
+  ParentName introuvable : VWEL_Bullet_LaserGeneric (def ThingDef/VWEP_Bullet_WarcasketSalvagedLaserEradicator)
+  ParentName introuvable : VWEL_Bullet_LaserGeneric (def ThingDef/VWEL_Bullet_LaserRifle)
+  ParentName introuvable : ROM_RawCHFoodBase (def ThingDef/GR_ROM_RawCHFood_FormlessMeat)
+  ParentName introuvable : RB_ResearchPapersBase (def ThingDef/RB_ResearchPapersBaseGenetic)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_OrganicBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_CattleBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_CluckingBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_ExplodingBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_HornedBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_HoundBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_HybernatingBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_MegaspideryBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_MousyBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_PurringBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_ScalyBeeBase)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Organic_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Cattle_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Clucking_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Exploding_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Horned_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Hound_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Hybernating_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Megaspidery_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Mousy_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Purring_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Scaly_Honeycomb)
+  ParentName introuvable : RB_HoneyBase (def ThingDef/RB_GeneticHoney)
+  ParentName introuvable : RB_BeesWaxBase (def ThingDef/RB_Genewax)
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_Intro_Wimp.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_PawnLend.xml

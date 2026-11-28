@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Facial Animation Performance -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <FAPerf_SettingsCategory>Facial Animation Performance</FAPerf_SettingsCategory>
+
+  <!-- EN: Status: active — Facial Animation is running with optimized code paths. -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~95 car. (EN: 71) max=95 -->
+  <FAPerf_Status_Active>État : actif. Facial Animation tourne avec le code optimisé.</FAPerf_Status_Active>
+
+  <!-- EN: Status: NOT active — Facial Animation is missing or an incompatible version was detected. It is running with its original code. See the log for details. -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~200 car. (EN: 152) max=200 -->
+  <FAPerf_Status_Inactive>État : INACTIF. Facial Animation est absent ou d'une version incompatible. Il tourne avec son code d'origine. Voir le journal pour le détail.</FAPerf_Status_Inactive>
+
+  <!-- EN: Skip fully hidden face layers when drawing -->
+  <FAPerf_SkipHiddenLayers>Ignorer les calques de visage entièrement masqués</FAPerf_SkipHiddenLayers>
+
+  <!-- EN: Facial Animation submits invisible (fully transparent) draw calls for hidden face layers — up to ~18 per pawn when facing away from the camera. Skipping them is pixel-identical and saves CPU and GPU every frame.\n\nDisable only if a face addon renders incorrectly. -->
+  <!-- Contexte: Infobulle -->
+  <FAPerf_SkipHiddenLayers_Tip>Facial Animation envoie des appels de dessin invisibles (entièrement transparents) pour les calques de visage masqués : jusqu'à ~18 par personnage quand il tourne le dos à la caméra. Les ignorer donne une image identique au pixel près et économise processeur et carte graphique à chaque image.\n\nNe désactivez que si un module de visage s'affiche mal.</FAPerf_SkipHiddenLayers_Tip>
+
+  <!-- EN: Allow cached rendering while facing away -->
+  <FAPerf_NorthCache>Rendu en cache quand le personnage tourne le dos</FAPerf_NorthCache>
+
+  <!-- EN: When a standing pawn faces away from the camera (north), no face parts are visible, so RimWorld's cached pawn frame is pixel-identical to live rendering. Animation timers pause while the face is hidden — the same thing that already happens for off-screen pawns.\n\nDisable to force live rendering at all rotations. -->
+  <!-- Contexte: Infobulle -->
+  <FAPerf_NorthCache_Tip>Quand un personnage debout tourne le dos à la caméra (nord), aucune partie du visage n'est visible : l'image en cache de RimWorld est identique au pixel près au rendu en direct. Les animations sont en pause pendant que le visage est caché, comme pour les personnages hors de l'écran.\n\nDésactivez pour forcer le rendu en direct dans toutes les orientations.</FAPerf_NorthCache_Tip>
+
+  <!-- EN: Use cached pawn rendering when zoomed out -->
+  <FAPerf_FarZoomCache>Rendu en cache en vue éloignée</FAPerf_FarZoomCache>
+
+  <!-- EN: Extra FPS beyond the 1:1 optimizations: when the camera is zoomed out past the threshold below, pawns are drawn from RimWorld's render cache — faces pause at that distance (they are only a few pixels tall there). Zooming back in resumes animation instantly, and colonist-bar portraits keep animating regardless.\n\nOff = strictly identical behavior to Facial Animation. -->
+  <!-- Contexte: Infobulle -->
+  <FAPerf_FarZoomCache_Tip>Des images par seconde en plus des optimisations sans perte : quand la caméra est plus éloignée que le seuil ci-dessous, les personnages sont dessinés depuis le cache de rendu de RimWorld ; les visages se figent à cette distance (ils ne font que quelques pixels). En rapprochant la caméra, l'animation reprend aussitôt, et les portraits de la barre des colons restent toujours animés.\n\nDésactivé = comportement strictement identique à Facial Animation.</FAPerf_FarZoomCache_Tip>
+
+  <!-- EN: Zoom threshold -->
+  <FAPerf_FarZoomThreshold>Seuil de zoom</FAPerf_FarZoomThreshold>
+
+  <!-- EN: Camera zoom level (root size) beyond which the render cache is allowed. 18 = as soon as RimWorld itself is willing to cache pawns (mid zoom-out). 60 = only at extreme zoom-out. Lower values give more FPS but pause faces at closer zoom. -->
+  <!-- Contexte: Infobulle -->
+  <FAPerf_FarZoomThreshold_Tip>Niveau de zoom de la caméra (taille de base) au-delà duquel le cache de rendu est autorisé. 18 = dès que RimWorld accepte lui-même de mettre les personnages en cache (zoom arrière moyen). 60 = seulement en zoom arrière extrême. Une valeur basse donne plus d'images par seconde mais fige les visages plus près.</FAPerf_FarZoomThreshold_Tip>
+
+</LanguageData>

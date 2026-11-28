@@ -1,0 +1,32 @@
+﻿Mod : Vanilla Plants Expanded - More Plants [vanillaexpanded.vplantsemore]  — version jeu 1.6
+Entrées defs : 216, Keyed : 8
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Cooking Expanded, Vanilla Factions Expanded - Medieval 2, Vanilla Landmarks Expanded, Vanilla Plants Expanded - Succulents, Vanilla Cooking Expanded - Sushi
+Note : Defs du mod : 215 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 1
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 37 entrées en plus du mod seul
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+   171  ThingDef
+    21  RecipeDef
+    21  WorkGiverDef
+     2  ResearchProjectDef
+     1  ThingCategoryDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Vanilla Fishing Expanded/UseWorktypePatch.xml: VCE_Fishing.PatchOperationModOption
+
+== Types de def introuvables (DLL absente ?) ==
+  AchievementsExpanded.AchievementTabDef (mod vanillaexpanded.vcooke) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementDef (mod vanillaexpanded.vcooke) : type introuvable, repli sur les champs usuels
+  VSE.Expertise.ExpertiseDef (mod vanillaexpanded.vcooke) : type introuvable, repli sur les champs usuels
+  VCE_Fishing.BiomeTempDef (mod vanillaexpanded.vcef) : type introuvable, repli sur les champs usuels
+  VCE_Fishing.FishableTerrainDef (mod vanillaexpanded.vcef) : type introuvable, repli sur les champs usuels
+  VCE_Fishing.FishDef (mod vanillaexpanded.vcef) : type introuvable, repli sur les champs usuels
+
+== Champs texte non marqués ignorés (top 40) ==
+       2  AquaticGrowZoneTerrainsDef.allowedTerrains
+       2  SandyGrowZoneTerrainsDef.allowedTerrains
+
+== Avertissements ==
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_Intro_Wimp.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_PawnLend.xml

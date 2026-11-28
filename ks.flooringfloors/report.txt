@@ -1,0 +1,124 @@
+﻿Mod : Flooring Floors [ks.flooringfloors]  — version jeu 1.6
+Entrées defs : 10632, Keyed : 0
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : XML Extensions, Alpha Biomes, Epochs - Pottery, Fortifications - Industrial, Gemstones, Gulden Biome (Continued)
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 40
+Note : Defs du mod : 10592 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 9541 entrées en plus du mod seul
+Note : Aucun dossier Languages/English/Keyed dans le mod.
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+ 10454  TerrainDef
+   112  DesignatorDropdownGroupDef
+    40  TerrainTemplateDef
+    22  XmlExtensions.SettingsMenuDef
+     4  ThingDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Gulden Biome (Continued)/BerryFungusPatch.xml: GuldenBiome.FungusIsFungus  xpath=Defs/ThingDef[defName="GuldenRawFungus"]/ingestible/foodType
+  Gulden Biome (Continued)/LockAurelianStonePatch.xml: GuldenBiome.LockAurelianPatch  xpath=Defs/ThingDef[defName="AurelianStone"]/building
+  Gulden Biome (Continued)/LockAurelianStonePatch.xml: GuldenBiome.LockAurelianPatch  xpath=Defs/BiomeDef[defName="TemperateGuldenForest"]/extraRockTypes
+
+== Types de def introuvables (DLL absente ?) ==
+  CombatExtended.AmmoSetDef (mod aoba.fortress.industrial) : type introuvable, repli sur les champs usuels
+  CombatExtended.AmmoDef (mod aoba.fortress.industrial) : type introuvable, repli sur les champs usuels
+  CombatExtended.AmmoCategoryDef (mod aoba.fortress.industrial) : type introuvable, repli sur les champs usuels
+  GeneticRim.ExtractableAnimalsList (mod pphhyy.guldennew) : type introuvable, repli sur les champs usuels
+  FactionColonies.BiomeResourceDef (mod sarg.alphabiomes) : type introuvable, repli sur les champs usuels
+
+== Champs texte non marqués ignorés (top 40) ==
+      24  SettingContainer.tKey
+      16  SettingContainer.key
+      16  SettingContainer.tKeyTip
+      16  KeyedSettingContainer.defaultValue
+       2  SettingsMenuDef.modId
+
+== Avertissements ==
+  ParentName introuvable : BaseExplosiveBullet (def ThingDef/BaseFT105mmHowitzerShell)
+  ParentName introuvable : HeavyAmmoBase (def ThingDef/128x958mmRShellBase)
+  ParentName introuvable : BaseExplosiveBullet (def ThingDef/Base128x958mmRBullet)
+  ParentName introuvable : CannonAmmoRecipeBase (def RecipeDef/MakeAmmo_128x958mmR_AP)
+  ParentName introuvable : CannonAmmoRecipeBase (def RecipeDef/MakeAmmo_128x958mmR_APHE)
+  ParentName introuvable : CannonAmmoRecipeBase (def RecipeDef/MakeAmmo_128x958mmR_HE)
+  ParentName introuvable : CannonAmmoRecipeBase (def RecipeDef/MakeAmmo_128x958mmR_EMP)
+  ParentName introuvable : BaseExplosiveBullet (def ThingDef/BaseFT155mmHowitzerShell)
+  ParentName introuvable : 15cmNebelwerferBase (def ThingDef/Ammo_15cmNebelwerfer_Smoke)
+  ParentName introuvable : 15cmNebelwerferBase (def ThingDef/Ammo_15cmNebelwerfer_EMP)
+  ParentName introuvable : 15cmNebelwerferBase (def ThingDef/Ammo_15cmNebelwerfer_Toxic)
+  ParentName introuvable : Base130mmType63 (def ThingDef/Bullet_FT_15cmNebelwerfer_HE)
+  ParentName introuvable : Base130mmType63 (def ThingDef/Bullet_FT_15cmNebelwerfer_Smoke)
+  ParentName introuvable : Base130mmType63 (def ThingDef/Bullet_FT_15cmNebelwerfer_EMP)
+  ParentName introuvable : Base130mmType63 (def ThingDef/Bullet_FT_15cmNebelwerfer_Toxic)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_15cmNebelwerfer_Smoke)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_15cmNebelwerfer_EMP)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_15cmNebelwerfer_Toxic)
+  ParentName introuvable : Ammo37x223mmRBase (def ThingDef/Ammo_37x223mmR_Canister)
+  ParentName introuvable : Ammo37x223mmRBase (def ThingDef/Ammo_37x223mmR_Shrapnel)
+  ParentName introuvable : Ammo37x223mmRBase (def ThingDef/Ammo_37x223mmR_APDS)
+  ParentName introuvable : Ammo37x223mmRBase (def ThingDef/Ammo_37x223mmR_EMP)
+  ParentName introuvable : Ammo37x223mmRBase (def ThingDef/Ammo_37x223mmR_AP-HE)
+  ParentName introuvable : Ammo37x223mmRBase (def ThingDef/Ammo_37x223mmR_Incendiary)
+  ParentName introuvable : Base37x223mmRBullet (def ThingDef/Bullet_FT_37x223mmR_AP)
+  ParentName introuvable : Base37x223mmRBullet (def ThingDef/Bullet_FT_37x223mmR_HE)
+  ParentName introuvable : Base37x223mmRBullet (def ThingDef/Bullet_FT_37x223mmR_Canister)
+  ParentName introuvable : Base37x223mmRBullet (def ThingDef/Bullet_FT_37x223mmR_Shrapnel)
+  ParentName introuvable : Base37x223mmRBullet (def ThingDef/Bullet_FT_37x223mmR_APDS)
+  ParentName introuvable : Base37x223mmRBullet (def ThingDef/Bullet_FT_37x223mmR_EMP)
+  ParentName introuvable : Base37x223mmRBullet (def ThingDef/Bullet_FT_37x223mmR_AP-HE)
+  ParentName introuvable : Base37x223mmRBullet (def ThingDef/Bullet_FT_37x223mmR_Incendiary)
+  ParentName introuvable : BaseFragment (def ThingDef/Fragment_FT_Spark)
+  ParentName introuvable : BaseFragment (def ThingDef/Fragment_FT_ShrapnelPellet)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_37x223mmR_Canister)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_37x223mmR_Shrapnel)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_37x223mmR_APDS)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_37x223mmR_EMP)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_37x223mmR_AP-HE)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_37x223mmR_Incendiary)
+  ParentName introuvable : GothicDimondsTile (def TerrainDef/Tile_DimondAurelian)
+  ParentName introuvable : GothicRosetteTile (def TerrainDef/Tile_RosetteAurelian)
+  ParentName introuvable : GothicSmallStarsTile (def TerrainDef/Tile_SmallStarsAurelian)
+  ParentName introuvable : GothicStarsTile (def TerrainDef/Tile_StarsAurelian)
+  ParentName introuvable : BloodyGothicDimondsTile (def TerrainDef/Tile_bloodyDimondAurelian)
+  ParentName introuvable : BloodyGothicRosetteTile (def TerrainDef/Tile_BloodyRosetteAurelian)
+  ParentName introuvable : BloodyGothicSmallStarsTile (def TerrainDef/Tile_BloodySmallStarsAurelian)
+  ParentName introuvable : BloodyGothicStarsTile (def TerrainDef/Tile_BloodyStarsAurelian)
+  ParentName introuvable : TFloorBaseStoneSlabs (def TerrainDef/FloorStoneSlabsAurelian)
+  ParentName introuvable : TFloorBaseStoneStaggered (def TerrainDef/FloorStoneStaggeredAurelian)
+  ParentName introuvable : TFloorBaseStoneRough (def TerrainDef/FloorStoneRoughAurelian)
+  ParentName introuvable : TFloorBaseStoneAlternating (def TerrainDef/FloorStoneAlternatingAurelian)
+  ParentName introuvable : TFloorBaseStoneChequeredSingle (def TerrainDef/FloorStoneChequeredAurelian)
+  ParentName introuvable : TFloorBaseStoneHerringbone (def TerrainDef/FloorStoneHerringboneAurelian)
+  ParentName introuvable : TFloorBaseStoneHex (def TerrainDef/FloorStoneHexAurelian)
+  ParentName introuvable : TFloorBaseStoneDigital (def TerrainDef/FloorStoneDigitalAurelian)
+  ParentName introuvable : TFloorBaseStoneMosaic (def TerrainDef/FloorStoneMosaicAurelian)
+  ParentName introuvable : TFloorBaseStoneRandom (def TerrainDef/FloorStoneRandomAurelian)
+  ParentName introuvable : TFloorBaseStoneDiamond (def TerrainDef/FloorStoneDiamondAurelian)
+  ParentName introuvable : TFloorBaseStoneArabesque (def TerrainDef/FloorStoneArabesqueAurelian)
+  ParentName introuvable : OutlandBrickRoadBase (def TerrainDef/Outland_BrickRoad_Aurelian)
+  ParentName introuvable : OutlandBrickRoadCrackedBase (def TerrainDef/Outland_BrickRoadCracked_Aurelian)
+  ParentName introuvable : OutlandCobblestoneBase (def TerrainDef/Outland_Cobblestone_Aurelian)
+  ParentName introuvable : OutlandCrackedPatternedTilesBase (def TerrainDef/Outland_CrackedPatternedTiles_Aurelian)
+  ParentName introuvable : OutlandCrackedTilesBase (def TerrainDef/Outland_CrackedTiles_Aurelian)
+  ParentName introuvable : OutlandCrazyWeaveBase (def TerrainDef/Outland_CrazyWeave_Aurelian)
+  ParentName introuvable : OutlandCrazyWeaveMultiBase (def TerrainDef/Outland_CrazyWeaveMulti_Aurelian)
+  ParentName introuvable : OutlandSmallTilesBase (def TerrainDef/Outland_SmallTiles_Aurelian)
+  ParentName introuvable : OutlandSmallTilesMultiBase (def TerrainDef/Outland_SmallTilesMulti_Aurelian)
+  ParentName introuvable : OutlandSmallTilesMultiTriangleBase (def TerrainDef/Outland_SmallTilesMultiTriangle_Aurelian)
+  ParentName introuvable : OutlandSmallTilesTriangleBase (def TerrainDef/Outland_SmallTilesTriangle_Aurelian)
+  ParentName introuvable : OutlandTilesBase (def TerrainDef/Outland_Tiles_Aurelian)
+  ParentName introuvable : OutlandTilesMultiBase (def TerrainDef/Outland_TilesMulti_Aurelian)
+  ParentName introuvable : OutlandTilesMultiTriangleBase (def TerrainDef/Outland_TilesMultiTriangle_Aurelian)
+  ParentName introuvable : OutlandTilesTriangleBase (def TerrainDef/Outland_TilesTriangle_Aurelian)
+  ParentName introuvable : OutlandTinyTilesBase (def TerrainDef/Outland_TinyTiles_Aurelian)
+  ParentName introuvable : OutlandTinyTilesMultiBase (def TerrainDef/Outland_TinyTilesMulti_Aurelian)
+  ParentName introuvable : OutlandWeaveBase (def TerrainDef/Outland_Weave_Aurelian)
+  ParentName introuvable : OutlandWeaveMultiBase (def TerrainDef/Outland_WeaveMulti_Aurelian)
+  ParentName introuvable : OutlandWeaveMultiTriangleBase (def TerrainDef/Outland_WeaveMultiTriangle_Aurelian)
+  ParentName introuvable : OutlandWeaveTriangleBase (def TerrainDef/Outland_WeaveTriangle_Aurelian)
+  ParentName introuvable : CobblestoneBase (def TerrainDef/GU_VFEArch_CobblestoneFloorAurelian)
+  ParentName introuvable : PolishedStoneFloorBase (def TerrainDef/GU_VFEArch_PolishedStoneFloorAurelian)
+  ParentName introuvable : StoneSlabsBase (def TerrainDef/GU_VFEArch_SlabsAurelian)
+  ParentName introuvable : StoneBridgeBase (def TerrainDef/VFEArch_BridgeAurelian)
+  ParentName introuvable : RG_BoulderRockMediumBase (def ThingDef/RG_BoulderRockMediumAurelianStone)
+  ParentName introuvable : RG_BoulderRockLargeBase (def ThingDef/RG_BoulderRockLargeAurelianStone)
+  ParentName introuvable : BiomesCore_FloatingGarden (def TerrainDef/FloatinggardenConcrete)

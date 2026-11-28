@@ -1,0 +1,27 @@
+﻿Mod : Shuttles - More Variety [astryl.shuttlesmorevariety]  — version jeu 1.6
+Entrées defs : 35, Keyed : 15
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Factions Expanded - Empire, Vanilla Factions Expanded - Deserters, Orca Shuttle, Modifiable Shuttle - Trailblazer, CeleTech Arsenal - Shuttle Extension, Trystan Traveller's Shuttle Schematics
+Note : Defs du mod : 35 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 32 entrées en plus du mod seul
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+    35  ShuttlesMoreVariety.ShuttleSkinDef
+
+== Types de def introuvables (DLL absente ?) ==
+  CombatExtended.AmmoDef (mod longrange.celetech.shuttleextension) : type introuvable, repli sur les champs usuels
+  CombatExtended.AmmoSetDef (mod longrange.celetech.shuttleextension) : type introuvable, repli sur les champs usuels
+
+== Champs texte non marqués ignorés (top 40) ==
+      19  ShuttleSkinDef.incomingSkyfaller
+      19  ShuttleSkinDef.leavingSkyfaller
+       2  ShuttleSkinDef.sourceModName
+       1  ShuttleSkinDef.landedTexture
+
+== Avertissements ==
+  ParentName introuvable : SpacerSmallAmmoBase (def ThingDef/CT_ShuttleAmmo_6mmAP)
+  ParentName introuvable : SpacerMediumAmmoBase (def ThingDef/CT_ShuttleAmmo_40mmAPHE)
+  ParentName introuvable : BaseBulletCE (def ThingDef/CT_Shuttle_CE_Projectile_6mmAP)
+  ParentName introuvable : BaseBulletCE (def ThingDef/CT_Shuttle_CE_Projectile_40mmAPHE)
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_Intro_Wimp.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_PawnLend.xml

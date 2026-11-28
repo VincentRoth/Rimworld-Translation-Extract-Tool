@@ -1,0 +1,38 @@
+﻿Mod : Progression: Ammunition [ferny.progressionammunition]  — version jeu 1.6
+Entrées defs : 49, Keyed : 39
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Furniture Expanded - Factory, Vanilla Furniture Expanded - Security, Vanilla Psycasts Expanded, Vanilla Skills Expanded, Vanilla Weapons Expanded, Vanilla Weapons Expanded - Heavy Weapons, Vanilla Factions Expanded - Tribals, Vanilla Ideology Expanded - Memes and Structures, Vanilla Factions Expanded - Medieval 2, Vanilla Weapons Expanded - Tribal, Vanilla Factions Expanded - Settlers, Vanilla Factions Expanded - Pirates, Vanilla Weapons Expanded - Non-Lethal, Ushankas Biological Warfare
+Note : Defs du mod : 49 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 6 entrées en plus du mod seul
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+    21  ThingDef
+     6  RoyalTitlePermitDef
+     4  StatDef
+     4  PreceptDef
+     4  PipeSystem.ProcessDef
+     3  GeneDef
+     2  VSE.Expertise.ExpertiseDef
+     1  OrderedTakeGroupDef
+     1  JobDef
+     1  PawnColumnDef
+     1  ThingCategoryDef
+     1  IssueDef
+
+== Types de def introuvables (DLL absente ?) ==
+  AchievementsExpanded.AchievementDef (mod vanillaexpanded.vwe) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementTabDef (mod vanillaexpanded.vwe) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.Reward_EnemyRaid (mod vanillaexpanded.vwe) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.Reward_MapIncident (mod vanillaexpanded.vwe) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.Reward_RandomEvent (mod vanillaexpanded.vwe) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.Reward_RandomQuestItem (mod vanillaexpanded.vwe) : type introuvable, repli sur les champs usuels
+
+== Champs texte non marqués ignorés (top 40) ==
+       2  IssueDef.iconPath
+
+== Avertissements ==
+  ParentName introuvable : VWEL_Bullet_LaserGeneric (def ThingDef/VWEP_Bullet_WarcasketSalvagedLaserEradicator)
+  ParentName introuvable : VWEL_Bullet_LaserGeneric (def ThingDef/VWEL_Bullet_LaserRifle)
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_Intro_Wimp.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_PawnLend.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchProjectDef\Patches_ResearchProjects_Various.xml

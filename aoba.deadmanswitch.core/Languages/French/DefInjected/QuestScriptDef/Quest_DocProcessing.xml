@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>questName->Fleet Document Processing</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <DMS_ProcessDocumentQuest.questNameRules.rulesStrings>
+    <li>questName-&gt;Traitement de documents de la flotte</li>
+  </DMS_ProcessDocumentQuest.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription->The Colonial Fleet has contacted you and plans to drop off a batch of complex, backlogged documents. You must assign personnel with suitable research capabilities to process them.\n\nIf any document is destroyed, the quest will immediately fail. Keep them safe.</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <DMS_ProcessDocumentQuest.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;La flotte coloniale vous a contacté et prévoit de larguer un lot de documents complexes en retard. Vous devez affecter du personnel doté de compétences de recherche adaptées pour les traiter.\n\nSi un document est détruit, la quête échoue immédiatement. Veillez à leur sécurité.</li>
+  </DMS_ProcessDocumentQuest.questDescriptionRules.rulesStrings>
+
+  <!-- EN: Documents arrived -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <DMS_ProcessDocumentQuest.root.nodes.Letter.label.slateRef>Documents arrivés</DMS_ProcessDocumentQuest.root.nodes.Letter.label.slateRef>
+
+  <!-- EN: Classified documents from [asker_nameFull] have arrived. They have been dropped near your trade beacons or colony center. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [asker_nameFull] -->
+  <DMS_ProcessDocumentQuest.root.nodes.Letter.text.slateRef>Les documents classifiés de [asker_nameFull] sont arrivés. Ils ont été largués près de vos balises commerciales ou au centre de la colonie.</DMS_ProcessDocumentQuest.root.nodes.Letter.text.slateRef>
+
+  <!-- EN: Documents destroyed -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <DMS_ProcessDocumentQuest.root.nodes.DMS_DocTargetDestroyed.node.nodes.Letter.label.slateRef>Documents détruits</DMS_ProcessDocumentQuest.root.nodes.DMS_DocTargetDestroyed.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: Because the documents were destroyed, the quest has failed. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <DMS_ProcessDocumentQuest.root.nodes.DMS_DocTargetDestroyed.node.nodes.Letter.text.slateRef>Les documents ayant été détruits, la quête a échoué.</DMS_ProcessDocumentQuest.root.nodes.DMS_DocTargetDestroyed.node.nodes.Letter.text.slateRef>
+
+  <!-- EN: Documents processed -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <DMS_ProcessDocumentQuest.root.nodes.AllDocsProcessed.node.nodes.Letter.label.slateRef>Documents traités</DMS_ProcessDocumentQuest.root.nodes.AllDocsProcessed.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: You have successfully processed all the fleet documents. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <DMS_ProcessDocumentQuest.root.nodes.AllDocsProcessed.node.nodes.Letter.text.slateRef>Vous avez traité tous les documents de la flotte.</DMS_ProcessDocumentQuest.root.nodes.AllDocsProcessed.node.nodes.Letter.text.slateRef>
+
+</LanguageData>

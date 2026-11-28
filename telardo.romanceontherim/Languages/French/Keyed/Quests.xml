@@ -1,0 +1,302 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Quest failed: critical pawn {pawn_nameDef} lost. -->
+  <!-- Conserver tels quels : {pawn_nameDef} -->
+  <RotR_QuestFailed_CriticalPawnLost>Quête échouée : {pawn_nameDef}, personnage essentiel, a été perdu{pawn_gender ? : e}.</RotR_QuestFailed_CriticalPawnLost>
+
+  <!-- EN: Outcome -->
+  <Outcome>Résultat</Outcome>
+
+  <!-- EN: Talk with {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <RotR_Quest_TalkWith>Parler avec {0}</RotR_Quest_TalkWith>
+
+  <!-- EN: Embrace -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <RotR_Quest_BoFAcceptButtonLabel>Accueillir</RotR_Quest_BoFAcceptButtonLabel>
+
+  <!-- EN: Dismiss -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <RotR_Quest_BoFDismissButtonLabel>Renvoyer</RotR_Quest_BoFDismissButtonLabel>
+
+  <!-- EN: <i>"From the chains we break a new salvation"</i>\n\n{slave_nameDef} has joined the colony. -->
+  <!-- Conserver tels quels : <i> </i> {slave_nameDef} -->
+  <RotR_Quest_BoFAcceptedOutcome>&lt;i&gt;« De nos chaînes brisées naît un nouveau salut »&lt;/i&gt;\n\n{slave_nameDef} a rejoint la colonie.</RotR_Quest_BoFAcceptedOutcome>
+
+  <!-- EN: <i>"In a cage of sorrow love fighting to break free"</i>\n\nThe joining proposal is rejected. -->
+  <!-- Conserver tels quels : <i> </i> -->
+  <RotR_Quest_BoFRejectedOutcome>&lt;i&gt;« Dans une cage de chagrin, l'amour lutte pour se libérer »&lt;/i&gt;\n\nLa demande d'intégration est refusée.</RotR_Quest_BoFRejectedOutcome>
+
+  <!-- EN: {lover_nameDef} and {slave_nameDef} are no longer in a relationship. -->
+  <!-- Conserver tels quels : {lover_nameDef} {slave_nameDef} -->
+  <RotR_Quest_NoLongerLovers>{lover_nameDef} et {slave_nameDef} ne sont plus en couple.</RotR_Quest_NoLongerLovers>
+
+  <!-- EN: The following colonists are pleased -->
+  <RotR_Quest_Pleased>Les colons suivants sont satisfaits</RotR_Quest_Pleased>
+
+  <!-- EN: The following colonists are disappointed -->
+  <RotR_Quest_Disappointed>Les colons suivants sont déçus</RotR_Quest_Disappointed>
+
+  <!-- EN: Welcome -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <RotR_Quest_OLWelcomeButtonLabel>Accueillir</RotR_Quest_OLWelcomeButtonLabel>
+
+  <!-- EN: Host for a while -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <RotR_Quest_OLHostButtonLabel>Héberger un temps</RotR_Quest_OLHostButtonLabel>
+
+  <!-- EN: Refuse entry -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <RotR_Quest_OLRefuseButtonLabel>Refuser l'entrée</RotR_Quest_OLRefuseButtonLabel>
+
+  <!-- EN: <i>"Met in the shadow of an old oak tree\nTwo lonely hearts bound in mystery\nNo parents to guide no home to seek\nFound love in silence where words are weak"</i>\n\nYou've welcomed {boy_nameDef} and {girl_nameDef} into your colony.\n\nThe orphans are filled with joy and gratitude, seeing this as a new beginning, eagerly begin to contribute to the community. -->
+  <!-- Conserver tels quels : <i> </i> {boy_nameDef} {girl_nameDef} -->
+  <RotR_Quest_OLAcceptedOutcome>&lt;i&gt;« Rencontrés à l'ombre d'un vieux chêne,\ndeux cœurs solitaires liés par le mystère ;\nsans parents pour guider ni foyer à chercher,\nils ont trouvé l'amour dans le silence où les mots sont faibles »&lt;/i&gt;\n\nVous avez accueilli {boy_nameDef} et {girl_nameDef} dans votre colonie.\n\nPleins de joie et de gratitude, les orphelins y voient un nouveau départ et commencent avec ardeur à contribuer à la communauté.</RotR_Quest_OLAcceptedOutcome>
+
+  <!-- EN: You decide to provide a temporary shelter for {boy_nameDef} and {girl_nameDef}.\n\nThey will stay in the colony for a while. -->
+  <!-- Conserver tels quels : {boy_nameDef} {girl_nameDef} -->
+  <RotR_Quest_OLHostedOutcome>Vous décidez d'offrir un abri provisoire à {boy_nameDef} et {girl_nameDef}.\n\nIls resteront un moment dans la colonie.</RotR_Quest_OLHostedOutcome>
+
+  <!-- EN: <i>"Broken dreams but together whole\nWith every kiss mending souls\nSilent tears on rainy days\nIn your eyes I find my way"</i>\n\nYou offered {boy_nameDef} and {girl_nameDef} a much-needed pause on their journey. They express deep appreciation for the brief stay.\n\nNow they are prepared to leave and find a place they can finally call home. -->
+  <!-- Conserver tels quels : <i> </i> {boy_nameDef} {girl_nameDef} -->
+  <RotR_Quest_OLHostedLeavingOutcome>&lt;i&gt;« Rêves brisés, mais ensemble entiers,\nchaque baiser répare les âmes ;\nlarmes muettes les jours de pluie,\ndans tes yeux je trouve mon chemin »&lt;/i&gt;\n\nVous avez offert à {boy_nameDef} et {girl_nameDef} une pause bien méritée dans leur voyage. Ils vous remercient profondément pour ce court séjour.\n\nIls sont maintenant prêts à partir à la recherche d'un endroit qu'ils pourront enfin appeler leur foyer.</RotR_Quest_OLHostedLeavingOutcome>
+
+  <!-- EN: <i>"You and I the world forgot\nBut in each other's arms we fought\nAgainst the darkness holding tight\nFearless lovers through the night"</i>\n\nUpon being turned away, {boy_nameDef} and {girl_nameDef} respectfully accept your decision, expressing understanding for the colony's priorities as they continue their search for sanctuary elsewhere. -->
+  <!-- Conserver tels quels : <i> </i> {boy_nameDef} {girl_nameDef} -->
+  <RotR_Quest_OLRejectedOutcome>&lt;i&gt;« Toi et moi, le monde nous a oubliés,\nmais dans les bras l'un de l'autre nous avons lutté\ncontre les ténèbres, en nous serrant fort,\namants sans peur à travers la nuit »&lt;/i&gt;\n\nRenvoyés, {boy_nameDef} et {girl_nameDef} acceptent respectueusement votre décision et comprennent les priorités de la colonie, avant de poursuivre ailleurs leur recherche d'un refuge.</RotR_Quest_OLRejectedOutcome>
+
+  <!-- EN: Be brave -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <RotR_Quest_CrushTryRomanceButtonLabel>Oser</RotR_Quest_CrushTryRomanceButtonLabel>
+
+  <!-- EN: Just an illusion -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <RotR_Quest_CrushIgnoreButtonLabel>Simple illusion</RotR_Quest_CrushIgnoreButtonLabel>
+
+  <!-- EN: Encouraged to pursue {initiator_possessive} feelings, the smitten colonist, {initiator_nameDef}, is making a heartfelt attempt at romance towards {other_nameDef}. -->
+  <!-- Conserver tels quels : {initiator_possessive} {initiator_nameDef} {other_nameDef} -->
+  <RotR_Quest_CrushInitiatedOutcome>Encouragé{initiator_gender ? : e} à suivre ses sentiments, {initiator_nameDef}, sous le charme, tente sincèrement de séduire {other_nameDef}.</RotR_Quest_CrushInitiatedOutcome>
+
+  <!-- EN: Driven by curiosity and the allure of a hidden connection, {initiator_nameDef} takes a proactive step to uncover the feelings of {initiator_possessive} secret admirer. -->
+  <!-- Conserver tels quels : {initiator_nameDef} {initiator_possessive} -->
+  <RotR_Quest_SAInitiatedOutcome>Poussé{initiator_gender ? : e} par la curiosité et l'attrait d'un lien secret, {initiator_nameDef} prend les devants pour découvrir les sentiments de son admirateur secret.</RotR_Quest_SAInitiatedOutcome>
+
+  <!-- EN: To maintain their current relationship without complicating it with romantic undertones, {initiator_nameDef} steps back.\n\n{initiator_pronoun} needs more time to figure out whether it is a illusion forged by survival and shared experiences. -->
+  <!-- Conserver tels quels : {initiator_nameDef} {initiator_pronoun} -->
+  <RotR_Quest_CrushIgnoredOutcome>Pour préserver leur relation actuelle sans la compliquer d'une dimension romantique, {initiator_nameDef} prend du recul.\n\n{initiator_gender ? Il : Elle} a besoin de temps pour savoir si ce n'est pas une illusion née de la survie et des épreuves partagées.</RotR_Quest_CrushIgnoredOutcome>
+
+  <!-- EN: To preserve the status quo, keeping {initiator_possessive} interactions with {other_nameDef} within the comfortable boundaries of familiarity.\n\n{initiator_nameDef} choose not to act on {initiator_possessive} suspicions. -->
+  <!-- Conserver tels quels : {initiator_possessive} {other_nameDef} {initiator_nameDef} -->
+  <RotR_Quest_SAIgnoredOutcome>Pour préserver le statu quo, {initiator_nameDef} garde ses échanges avec {other_nameDef} dans les limites rassurantes de la familiarité.\n\n{initiator_nameDef} choisit de ne pas donner suite à ses soupçons.</RotR_Quest_SAIgnoredOutcome>
+
+  <!-- EN: Kidney Trade -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <RotR_Quest_KidneyTrade_Title>Trafic de reins</RotR_Quest_KidneyTrade_Title>
+
+  <!-- EN: (A weary but determined trader. {trader_possessive} eyes, shadowed beneath a weathered brow, flicker with a mix of hope and desperation.)\n\nPlease, I need your help. I've come to offer something valuable in exchange for your assistance.\n\nMy family and our settlement are in dire straits, and we desperately need the funds.\n\nHow would you like to buy a perfectly good kidney for a cheaper price? Only slightly used, I assure you.\n\n({trader_pronoun} presents it with an air of nonchalance.) -->
+  <!-- Conserver tels quels : {trader_possessive} {trader_pronoun} -->
+  <RotR_Quest_KTIntro>(Un marchand épuisé mais déterminé. Ses yeux, dans l'ombre d'un front buriné, brillent d'un mélange d'espoir et de désespoir.)\n\nS'il vous plaît, j'ai besoin de votre aide. Je viens vous offrir quelque chose de précieux en échange.\n\nMa famille et notre base sont dans une situation désespérée, et nous avons cruellement besoin d'argent.\n\nQue diriez-vous d'un rein en parfait état, à prix cassé ? À peine servi, je vous assure.\n\n({trader_gender ? Il : Elle} le présente d'un air détaché.)</RotR_Quest_KTIntro>
+
+  <!-- EN: We could use the extra organ. Let's make a deal. -->
+  <RotR_Quest_KTIntro_Trade>Un organe de plus nous serait utile. Marché conclu.</RotR_Quest_KTIntro_Trade>
+
+  <!-- EN: How do you happen to have an... extra kidney? -->
+  <RotR_Quest_KTIntro_Question>Comment se fait-il que vous ayez un... rein en trop ?</RotR_Quest_KTIntro_Question>
+
+  <!-- EN: We're not in the market for organs right now, but thanks for the offer. -->
+  <RotR_Quest_KTIntro_Refuse>Nous ne cherchons pas d'organes pour l'instant, mais merci de l'offre.</RotR_Quest_KTIntro_Refuse>
+
+  <!-- EN: Don't worry, the kidney I'm selling isn't mine. It's a... friend's. Yes, a very generous friend. -->
+  <RotR_Quest_KTExplain>Ne vous inquiétez pas, le rein que je vends n'est pas le mien. C'est celui d'un... ami. Oui, un ami très généreux.</RotR_Quest_KTExplain>
+
+  <!-- EN: A kidney is a kidney, I suppose. Let's do the trade. -->
+  <RotR_Quest_KTExplain_Trade>Un rein reste un rein, j'imagine. Faisons l'échange.</RotR_Quest_KTExplain_Trade>
+
+  <!-- EN: Tell me more about your situation. Why do you need the funds? -->
+  <RotR_Quest_KTExplain_QuestionSituation>Parlez-moi de votre situation. Pourquoi avez-vous besoin d'argent ?</RotR_Quest_KTExplain_QuestionSituation>
+
+  <!-- EN: That sounds... highly unethical. I think we'll pass. -->
+  <RotR_Quest_KTExplain_Refuse>Voilà qui semble... très contraire à l'éthique. Nous allons refuser.</RotR_Quest_KTExplain_Refuse>
+
+  <!-- EN: It's the raiders. They've been relentless, and we've exhausted all our resources just trying to keep them at bay.\n\nWe need to buy protection, repair our defenses... anything to keep my family safe. I'm out of options. -->
+  <RotR_Quest_KTExplainSituation>Ce sont les pillards. Ils sont implacables, et nous avons épuisé toutes nos ressources rien qu'à les tenir à distance.\n\nIl nous faut acheter une protection, réparer nos défenses... n'importe quoi pour protéger ma famille. Je n'ai plus d'autre choix.</RotR_Quest_KTExplainSituation>
+
+  <!-- EN: Alright, we'll do this. But only because it seems you're out of options. -->
+  <RotR_Quest_KTExplainSituation_Trade>D'accord, marché conclu. Mais seulement parce que vous semblez à court de solutions.</RotR_Quest_KTExplainSituation_Trade>
+
+  <!-- EN: It's better if you keep your kidney. Relying on such extreme measures\nwon't solve your problems in the long run. -->
+  <RotR_Quest_KTExplainSituation_Refuse>Mieux vaut garder votre rein. Recourir à des mesures aussi extrêmes\nne réglera pas vos problèmes sur le long terme.</RotR_Quest_KTExplainSituation_Refuse>
+
+  <!-- EN: Please, I understand your reservations, but this isn't just about a trade for me—it's about survival.\n\nMy settlement... we're on the brink. Without this trade, I don't know if we'll make it. -->
+  <RotR_Quest_KTRefused_LastTry>Je vous en prie, je comprends vos réserves, mais pour moi ce n'est pas qu'un échange : c'est une question de survie.\n\nNotre base est au bord du gouffre. Sans cet échange, je ne sais pas si nous tiendrons.</RotR_Quest_KTRefused_LastTry>
+
+  <!-- EN: Your situation has touched us, and we've reconsidered. We'll accept the trade -->
+  <RotR_Quest_KTRefused_LastTry_Trade>Votre situation nous a touchés, et nous avons changé d'avis. Nous acceptons l'échange.</RotR_Quest_KTRefused_LastTry_Trade>
+
+  <!-- EN: I'm sorry, but our decision is final. -->
+  <RotR_Quest_KTRefused_LastTry_Refuse>Je suis désolé, mais notre décision est définitive.</RotR_Quest_KTRefused_LastTry_Refuse>
+
+  <!-- EN: <i>"Gave a piece so they could stand"</i>\n\nThe trader's tension eased as you finalize the trade, {trader_possessive} shoulders dropping in a sigh of relief. {trader_nameDef} managed a brief, grateful smile towards your colonists before turning to leave, {trader_possessive} steps lighter than when {trader_pronoun} arrived. -->
+  <!-- Conserver tels quels : <i> </i> {trader_possessive} {trader_nameDef} {trader_pronoun} -->
+  <RotR_Quest_KTTradeOutcome>&lt;i&gt;« Il a donné une part de lui pour qu'ils tiennent debout »&lt;/i&gt;\n\nLa tension du marchand retombe quand vous concluez l'échange, et ses épaules s'affaissent dans un soupir de soulagement. {trader_nameDef} adresse un bref sourire reconnaissant à vos colons avant de repartir, d'un pas plus léger qu'à son arrivée.</RotR_Quest_KTTradeOutcome>
+
+  <!-- EN: A flash of disappointment crosses {trader_nameDef}'s face, quickly masked as {trader_pronoun} nodded in acknowledgment of your decision.\n\nWithout a backward glance, {trader_pronoun} gathered {trader_possessive} belongings and stepped away, {trader_possessive} movements deliberate and slow. -->
+  <!-- Conserver tels quels : {trader_nameDef} {trader_pronoun} {trader_possessive} -->
+  <RotR_Quest_KTRefuseOutcome>Une lueur de déception traverse le visage de {trader_nameDef}, vite masquée par un hochement de tête qui prend acte de votre décision.\n\nSans un regard en arrière, {trader_nameDef} rassemble ses affaires et s'éloigne, d'un pas lent et mesuré.</RotR_Quest_KTRefuseOutcome>
+
+  <!-- EN: Welcome to the new family -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <RotR_Quest_ACAcceptButtonLabel>Bienvenue dans ta nouvelle famille</RotR_Quest_ACAcceptButtonLabel>
+
+  <!-- EN: Maybe not a good idea -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <RotR_Quest_ACRejectButtonLabel>Peut-être pas une bonne idée</RotR_Quest_ACRejectButtonLabel>
+
+  <!-- EN: {father_nameDef} and {mother_nameDef} now becomes {child_nameDef}'s official parents. -->
+  <!-- Conserver tels quels : {father_nameDef} {mother_nameDef} {child_nameDef} -->
+  <RotR_Quest_ACAcceptOutcome>{father_nameDef} et {mother_nameDef} deviennent officiellement les parents de {child_nameDef}.</RotR_Quest_ACAcceptOutcome>
+
+  <!-- EN: {father_nameDef} and {mother_nameDef} declines to be {child_nameDef}'s official parents. -->
+  <!-- Conserver tels quels : {father_nameDef} {mother_nameDef} {child_nameDef} -->
+  <RotR_Quest_ACRejectOutcome>{father_nameDef} et {mother_nameDef} refusent de devenir officiellement les parents de {child_nameDef}.</RotR_Quest_ACRejectOutcome>
+
+  <!-- EN: Inbound Diplomatic Marriage -->
+  <RotR_DiplomaticMarriage>Mariage diplomatique entrant</RotR_DiplomaticMarriage>
+
+  <!-- EN: Outbound Diplomatic Marriage -->
+  <RotR_DiplomaticMarriageAway>Mariage diplomatique sortant</RotR_DiplomaticMarriageAway>
+
+  <!-- EN: Accept -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <RotR_DiplomaticMarriage_AcceptButton>Accepter</RotR_DiplomaticMarriage_AcceptButton>
+
+  <!-- EN: Reject -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <RotR_DiplomaticMarriage_RejectButton>Refuser</RotR_DiplomaticMarriage_RejectButton>
+
+  <!-- EN: Left click to select, right click to inspect. -->
+  <!-- Contexte: Infobulle -->
+  <RotR_DiplomaticMarriageHoveringToolTips>Clic gauche pour choisir, clic droit pour examiner.</RotR_DiplomaticMarriageHoveringToolTips>
+
+  <!-- EN: A message from the neighboring faction, the {faction_name}, has arrived. They propose a diplomatic marriage, offering to send one of their residents, {suitor_nameDef}, to join our colony as a sign of goodwill and to strengthen our bonds. -->
+  <!-- Conserver tels quels : {faction_name} {suitor_nameDef} -->
+  <RotR_DiplomaticMarriage_IntroInfo>Un message de la faction voisine, {faction_name}, est arrivé. Elle propose un mariage diplomatique et offre d'envoyer l'un de ses habitants, {suitor_nameDef}, rejoindre notre colonie, en signe de bonne volonté et pour resserrer nos liens.</RotR_DiplomaticMarriage_IntroInfo>
+
+  <!-- EN: A message from the neighboring faction, the {faction_name}, has arrived. They propose a diplomatic marriage, asking whether you would like to send a colonist to their settlement as a sign of goodwill and to strengthen the bonds.\n\nIf you accept, the chosen colonist will leave your faction and marry with {suitor_nameDef}. -->
+  <!-- Conserver tels quels : {faction_name} {suitor_nameDef} -->
+  <RotR_DiplomaticMarriageAway_IntroInfo>Un message de la faction voisine, {faction_name}, est arrivé. Elle propose un mariage diplomatique et demande si vous voulez envoyer un colon dans sa base, en signe de bonne volonté et pour resserrer vos liens.\n\nSi vous acceptez, le colon choisi quittera votre faction pour épouser {suitor_nameDef}.</RotR_DiplomaticMarriageAway_IntroInfo>
+
+  <!-- EN: You requested a diplomatic marriage from a neighboring faction, the {faction_name}. They agree to send one of their residents, {suitor_nameDef}, to join your colony as a sign of goodwill and to strengthen the bonds. -->
+  <!-- Conserver tels quels : {faction_name} {suitor_nameDef} -->
+  <RotR_DiplomaticMarriage_IntroInfo_PlayerForced>Vous avez demandé un mariage diplomatique à une faction voisine, {faction_name}. Elle accepte d'envoyer l'un de ses habitants, {suitor_nameDef}, rejoindre votre colonie, en signe de bonne volonté et pour resserrer vos liens.</RotR_DiplomaticMarriage_IntroInfo_PlayerForced>
+
+  <!-- EN: You offered a diplomatic marriage to a neighboring faction, the {faction_name}. They ask whether you would like to send a colonist to their settlement as a sign of goodwill and to strengthen the bonds.\n\nIf you accept, the chosen colonist will leave your faction and marry with {suitor_nameDef}. -->
+  <!-- Conserver tels quels : {faction_name} {suitor_nameDef} -->
+  <RotR_DiplomaticMarriageAway_IntroInfo_PlayerForced>Vous avez proposé un mariage diplomatique à une faction voisine, {faction_name}. Elle demande si vous voulez envoyer un colon dans sa base, en signe de bonne volonté et pour resserrer vos liens.\n\nSi vous acceptez, le colon choisi quittera votre faction pour épouser {suitor_nameDef}.</RotR_DiplomaticMarriageAway_IntroInfo_PlayerForced>
+
+  <!-- EN: Such a romantic connection might not be in the cards. -->
+  <RotR_DiplomaticMarriage_NotEligible>Une telle union n'est peut-être pas écrite.</RotR_DiplomaticMarriage_NotEligible>
+
+  <!-- EN: Expected goodwill: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <RotR_DiplomaticMarriageAway_ExpectedGoodWill>Relations attendues : {0}</RotR_DiplomaticMarriageAway_ExpectedGoodWill>
+
+  <!-- EN: {suitor_nameDef} will arrive in 1 day. -->
+  <!-- Conserver tels quels : {suitor_nameDef} -->
+  <RotR_DiplomaticMarriage_WaitForArrival>{suitor_nameDef} arrivera dans 1 jour.</RotR_DiplomaticMarriage_WaitForArrival>
+
+  <!-- EN: You've agreed to send {0} to {1} to marry {2}. The estimated travel time is {3} days. -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} -->
+  <RotR_Quest_DiplomaticMarriageAway_QuestInfo>Vous avez accepté d'envoyer {0} à {1} pour épouser {2}. Durée de trajet estimée : {3} jours.</RotR_Quest_DiplomaticMarriageAway_QuestInfo>
+
+  <!-- EN: Diplomatic marriage -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <RotR_DiplomaticMarriageCaravan_ActionLabel>mariage diplomatique</RotR_DiplomaticMarriageCaravan_ActionLabel>
+
+  <!-- EN: Send away the promised one for the diplomatic marriage. -->
+  <!-- Contexte: Description / infobulle -->
+  <RotR_DiplomaticMarriageCaravan_ActionDesc>Envoyer la personne promise pour le mariage diplomatique.</RotR_DiplomaticMarriageCaravan_ActionDesc>
+
+  <!-- EN: Send {betrothed_nameDef} for diplomatic marriage? {betrothed_pronoun} will join other faction. -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <!-- Conserver tels quels : {betrothed_nameDef} {betrothed_pronoun} -->
+  <RotR_DiplomaticMarriageCaravan_Confirm>Envoyer {betrothed_nameDef} pour le mariage diplomatique ? {betrothed_gender ? Il : Elle} rejoindra une autre faction.</RotR_DiplomaticMarriageCaravan_Confirm>
+
+  <!-- EN: {betrothed_nameDef} not in caravan. -->
+  <!-- Conserver tels quels : {betrothed_nameDef} -->
+  <RotR_DiplomaticMarriageCaravan_NoBetrothedInCaravan>{betrothed_nameDef} n'est pas dans la caravane.</RotR_DiplomaticMarriageCaravan_NoBetrothedInCaravan>
+
+  <!-- EN: {betrothed_nameDef} has joined {faction_name}. -->
+  <!-- Conserver tels quels : {betrothed_nameDef} {faction_name} -->
+  <RotR_DiplomaticMarriageCaravan_Join>{betrothed_nameDef} a rejoint {faction_name}.</RotR_DiplomaticMarriageCaravan_Join>
+
+  <!-- EN: {faction_name} is furious that {suitor_nameDef} perished under your colony's watch, blaming you for not ensuring {suitor_possessive} safety. -->
+  <!-- Conserver tels quels : {faction_name} {suitor_nameDef} {suitor_possessive} -->
+  <RotR_Quest_DiplomaticMarriage_Followup_SuitorKilled>{faction_name} est furieuse que {suitor_nameDef} ait péri sous la garde de votre colonie, et vous reproche de ne pas avoir assuré sa sécurité.</RotR_Quest_DiplomaticMarriage_Followup_SuitorKilled>
+
+  <!-- EN: {faction_name}, overjoyed at the sight of the newborn children {baby_nameDef}, promises to send gifts in honor of the occasion. -->
+  <!-- Conserver tels quels : {faction_name} {baby_nameDef} -->
+  <RotR_Quest_DiplomaticMarriage_Followup_NewBorn>{faction_name}, ravie de la naissance des enfants {baby_nameDef}, promet d'envoyer des cadeaux en l'honneur de l'événement.</RotR_Quest_DiplomaticMarriage_Followup_NewBorn>
+
+  <!-- EN: Love will find a way -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <RotR_Quest_AHRAcceptButtonLabel>L'amour trouvera un chemin</RotR_Quest_AHRAcceptButtonLabel>
+
+  <!-- EN: Sorry, {colonist_nameDef} -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Conserver tels quels : {colonist_nameDef} -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <RotR_Quest_AHRRejectButtonLabel>Désolé, {colonist_nameDef}</RotR_Quest_AHRRejectButtonLabel>
+
+  <!-- EN: {partner_nameDef} will work for you during {partner_possessive} temporary stay.\n\nHowever, {partner_pronoun} may choose to leave eventually.\n\nManage {partner_possessive} integration. -->
+  <!-- Conserver tels quels : {partner_nameDef} {partner_possessive} {partner_pronoun} -->
+  <RotR_Quest_AHRAcceptedOutcome>{partner_nameDef} travaillera pour vous pendant son séjour provisoire.\n\n{partner_gender ? Il : Elle} pourrait cependant choisir de partir un jour.\n\nVeillez à son intégration.</RotR_Quest_AHRAcceptedOutcome>
+
+  <!-- EN: You turned away {partner_nameDef}.\n\nWith a calm acceptance, {partner_pronoun} turn around and begin {partner_possessive} journey back, disappearing into the landscape as silently as {partner_pronoun} arrived. -->
+  <!-- Conserver tels quels : {partner_nameDef} {partner_pronoun} {partner_possessive} -->
+  <RotR_Quest_AHRRejectedOutcome>Vous avez renvoyé {partner_nameDef}.\n\nAvec une calme résignation, {partner_nameDef} fait demi-tour et reprend la route, disparaissant dans le paysage aussi silencieusement qu'à son arrivée.</RotR_Quest_AHRRejectedOutcome>
+
+  <!-- EN: {colonist_nameDef} seems surprisingly unaffected.\n\nIt appears that time and distance have cooled the once fiery emotions, leaving {colonist_objective} indifferent to the departure. -->
+  <!-- Conserver tels quels : {colonist_nameDef} {colonist_objective} -->
+  <RotR_Quest_AHRRejectedOutcome_IndifferentColonist>{colonist_nameDef} semble étonnamment peu affecté{colonist_gender ? : e}.\n\nLe temps et la distance semblent avoir refroidi des sentiments autrefois ardents : ce départ laisse {colonist_nameDef} indifférent{colonist_gender ? : e}.</RotR_Quest_AHRRejectedOutcome_IndifferentColonist>
+
+  <!-- EN: As {colonist_possessive} lover leaves, {colonist_nameDef}'s face falls, shadowed by a deep sadness.\n\nThe rejection reopens old wounds, leaving {colonist_objective} to grapple with a mix of sorrow and regret. -->
+  <!-- Conserver tels quels : {colonist_possessive} {colonist_nameDef} {colonist_objective} -->
+  <RotR_Quest_AHRRejectedOutcome_SadColonist>Au départ de l'être aimé, le visage de {colonist_nameDef} s'assombrit d'une profonde tristesse.\n\nCe refus rouvre de vieilles blessures, et {colonist_nameDef} se débat entre chagrin et regrets.</RotR_Quest_AHRRejectedOutcome_SadColonist>
+
+  <!-- EN: After a period of temporary stay, {partner_nameDef} decides to make their reunion permanent.\n\nEmbraced by the community and rekindling their past romance, they commit to a new life in the colony. -->
+  <!-- Conserver tels quels : {partner_nameDef} -->
+  <RotR_Quest_AHRHostedJoined>Après un séjour provisoire, {partner_nameDef} décide de rendre ces retrouvailles définitives.\n\nAccueillis par la communauté et ravivant leur ancienne romance, ils s'engagent dans une nouvelle vie au sein de la colonie.</RotR_Quest_AHRHostedJoined>
+
+  <!-- EN: After a heartfelt but brief reunion, {partner_nameDef} decides to leave the colony.\n\nWith mixed emotions and a final farewell, {partner_pronoun} set out once more. -->
+  <!-- Conserver tels quels : {partner_nameDef} {partner_pronoun} -->
+  <RotR_Quest_AHRHostedLeaving>Après des retrouvailles émouvantes mais brèves, {partner_nameDef} décide de quitter la colonie.\n\nPartagé{partner_gender ? : e} entre des émotions contraires, {partner_nameDef} fait un dernier adieu et reprend la route.</RotR_Quest_AHRHostedLeaving>
+
+  <!-- EN: Despite the initial joy of reunion, {partner_nameDef} and {colonist_nameDef} realize that too much has changed between them.\n\nIt's time to move forward. -->
+  <!-- Conserver tels quels : {partner_nameDef} {colonist_nameDef} -->
+  <RotR_Quest_AHRHostedBrokeUp>Malgré la joie des retrouvailles, {partner_nameDef} et {colonist_nameDef} comprennent que trop de choses ont changé entre eux.\n\nIl est temps de tourner la page.</RotR_Quest_AHRHostedBrokeUp>
+
+  <!-- EN: From the Ashes -->
+  <RotR_Quest_FromTheAshes>De nos cendres</RotR_Quest_FromTheAshes>
+
+  <!-- EN: After enduring life-threatening challenges side by side, the divorced couple, {initiator_nameFull} and {recipient_nameFull}, discovered a renewed strength and understanding in each other.\n\nWith the past grievances fading into the shadows of their trials, they have decided to remarry, vowing to support and cherish each other anew amidst the uncertainty of their world. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {initiator_nameFull} {recipient_nameFull} -->
+  <RotR_Quest_FTAReMarryMessage>Après avoir affronté côte à côte des épreuves mortelles, les ex-époux {initiator_nameFull} et {recipient_nameFull} ont retrouvé l'un dans l'autre une force et une compréhension nouvelles.\n\nLeurs griefs passés s'effaçant dans l'ombre de leurs épreuves, ils ont décidé de se remarier, en se promettant de se soutenir et de se chérir à nouveau, malgré les incertitudes de leur monde.</RotR_Quest_FTAReMarryMessage>
+
+</LanguageData>

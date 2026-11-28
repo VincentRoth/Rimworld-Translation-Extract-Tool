@@ -1,0 +1,81 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: charge -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <DMSAC_StugnaATGM.comps.CompApparelReloadable.chargeNoun>charge</DMSAC_StugnaATGM.comps.CompApparelReloadable.chargeNoun>
+
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <DMSAC_StugnaATGM.comps.CompApparelReloadable.cooldownGerund>en recharge</DMSAC_StugnaATGM.comps.CompApparelReloadable.cooldownGerund>
+
+  <!-- EN: Stugna missile launcher -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <DMSAC_StugnaATGM.label>lance-missiles Stugna</DMSAC_StugnaATGM.label>
+
+  <!-- EN: A single-use anti-tank guided missile designed to be fired and discarded. effective against heavy mechs and even tanks. however to lock on target, it requires a long aiming time and clear line of sight. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMSAC_StugnaATGM.description>Un missile antichar guidé à usage unique conçu pour être tiré puis jeté. Efficace contre les méchas lourds et même les chars. Cependant, pour verrouiller une cible, il faut un long temps de visée et une ligne de vue dégagée.</DMSAC_StugnaATGM.description>
+
+  <!-- EN: deploy turret -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <DMSAC_StugnaATGM.verbs.deploy_turret.label>déployer une tourelle</DMSAC_StugnaATGM.verbs.deploy_turret.label>
+
+  <!-- EN: stugna turret -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <DMSAC_Grenade_Stugna.label>tourelle Stugna</DMSAC_Grenade_Stugna.label>
+
+  <!-- EN: skif remote platform -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <DMSAC_Turret_StugnaATGM.label>plateforme déportée Skif</DMSAC_Turret_StugnaATGM.label>
+
+  <!-- EN: An anti-tank missile launcher platform that can be deployed and operated remotely. It will stop functioning once its battery runs out or no available rounds. If damaged sufficiently, it may explode. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMSAC_Turret_StugnaATGM.description>Une plateforme de lancement de missiles antichar qui peut être déployée et pilotée à distance. Elle cesse de fonctionner une fois sa batterie vide ou sans munition disponible. Si elle est suffisamment endommagée, elle peut exploser.</DMSAC_Turret_StugnaATGM.description>
+
+  <!-- EN: missile shots -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <DMSAC_Turret_StugnaATGM.comps.CompRefuelable.fuelLabel>tirs de missile</DMSAC_Turret_StugnaATGM.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: loaded missile -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <DMSAC_Turret_StugnaATGM.comps.CompRefuelable.fuelGizmoLabel>missile chargé</DMSAC_Turret_StugnaATGM.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Cannot fire: Needs missile round. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <DMSAC_Turret_StugnaATGM.comps.CompRefuelable.outOfFuelMessage>Tir impossible : il faut un missile.</DMSAC_Turret_StugnaATGM.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: Battery power -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <DMSAC_Turret_StugnaATGM.comps.CompMechPowerCell.labelOverride>Énergie de la batterie</DMSAC_Turret_StugnaATGM.comps.CompMechPowerCell.labelOverride>
+
+  <!-- EN: This turret has a limited battery life. Once it runs out, it will stop working entirely. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <DMSAC_Turret_StugnaATGM.comps.CompMechPowerCell.tooltipOverride>Cette tourelle a une autonomie limitée. Une fois la batterie vide, elle cessera complètement de fonctionner.</DMSAC_Turret_StugnaATGM.comps.CompMechPowerCell.tooltipOverride>
+
+  <!-- EN: Stugna ATGM -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <DMSAC_Gun_StugnaATGM.label>Stugna ATGM</DMSAC_Gun_StugnaATGM.label>
+
+  <!-- EN: A Stugna anti-tank missile system mounted on a remote aiming platform. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMSAC_Gun_StugnaATGM.description>Un système de missiles antichar Stugna monté sur une plateforme de visée déportée.</DMSAC_Gun_StugnaATGM.description>
+
+  <!-- EN: Stugna ATGM -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <DMSAC_Gun_StugnaATGM.verbs.Verb_Shoot.label>Stugna ATGM</DMSAC_Gun_StugnaATGM.verbs.Verb_Shoot.label>
+
+  <!-- EN: Stugna ATGM -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <DMSAC_Gun_StugnaATGM.verbs.Verb_LaunchProjectileStaticCE.label>Stugna ATGM</DMSAC_Gun_StugnaATGM.verbs.Verb_LaunchProjectileStaticCE.label>
+
+</LanguageData>

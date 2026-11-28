@@ -1,0 +1,135 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: ancient mini shotgun turret -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <BreadMoAM_Turret_ShotgunTurret.label>mini-tourelle fusil antique</BreadMoAM_Turret_ShotgunTurret.label>
+
+  <!-- EN: An ancient compact mini shotgun turret. Requires steel to refurbish its barrel after heavy use. May explode when damaged. Its dumb AI brain can't be directly controlled, so beware of friendly fire. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BreadMoAM_Turret_ShotgunTurret.description>Une ancienne mini-tourelle compacte à fusil à pompe. Il faut de l'acier pour remettre son canon en état après un usage intensif. Peut exploser si elle est endommagée. Son IA rudimentaire ne peut pas être contrôlée directement : attention aux tirs amis.</BreadMoAM_Turret_ShotgunTurret.description>
+
+  <!-- EN: Shots until barrel change -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <BreadMoAM_Turret_ShotgunTurret.comps.CompRefuelable.fuelLabel>Tirs avant changement de canon</BreadMoAM_Turret_ShotgunTurret.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Barrel durability -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <BreadMoAM_Turret_ShotgunTurret.comps.CompRefuelable.fuelGizmoLabel>Durabilité du canon</BreadMoAM_Turret_ShotgunTurret.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Needs new barrel -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BreadMoAM_Turret_ShotgunTurret.comps.CompRefuelable.outOfFuelMessage>Nécessite un nouveau canon</BreadMoAM_Turret_ShotgunTurret.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: mini-turret bullet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <BreadMoAM_Bullet_ShotgunTurret.label>balle de mini-tourelle</BreadMoAM_Bullet_ShotgunTurret.label>
+
+  <!-- EN: shotgun bullet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <BreadMoAM_Bullet_AMShotgunPellet.label>plomb de fusil à pompe</BreadMoAM_Bullet_AMShotgunPellet.label>
+
+  <!-- EN: ancient mini-turret shotgun -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <BreadMoAM_Gun_ShotgunTurret.label>ancien fusil à pompe de mini-tourelle</BreadMoAM_Gun_ShotgunTurret.label>
+
+  <!-- EN: A simple automatic gun made to be mounted on a turret. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BreadMoAM_Gun_ShotgunTurret.description>Une arme automatique simple conçue pour être montée sur une tourelle.</BreadMoAM_Gun_ShotgunTurret.description>
+
+  <!-- EN: ancient mini-turret shotgun -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <BreadMoAM_Gun_ShotgunTurret.verbs.Verb_Shoot.label>ancien fusil à pompe de mini-tourelle</BreadMoAM_Gun_ShotgunTurret.verbs.Verb_Shoot.label>
+
+  <!-- EN: mini shotgun turret -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <BreadMoAM_Turret_ShotgunTurretN.label>mini-tourelle fusil</BreadMoAM_Turret_ShotgunTurretN.label>
+
+  <!-- EN: An ancient compact mini shotgun turret. Requires steel to refurbish its barrel after heavy use. May explode when damaged. Its dumb AI brain can't be directly controlled, so beware of friendly fire. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BreadMoAM_Turret_ShotgunTurretN.description>Une ancienne mini-tourelle compacte à fusil à pompe. Il faut de l'acier pour remettre son canon en état après un usage intensif. Peut exploser si elle est endommagée. Son IA rudimentaire ne peut pas être contrôlée directement : attention aux tirs amis.</BreadMoAM_Turret_ShotgunTurretN.description>
+
+  <!-- EN: Shots until barrel change -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <BreadMoAM_Turret_ShotgunTurretN.comps.CompRefuelable.fuelLabel>Tirs avant changement de canon</BreadMoAM_Turret_ShotgunTurretN.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Barrel durability -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <BreadMoAM_Turret_ShotgunTurretN.comps.CompRefuelable.fuelGizmoLabel>Durabilité du canon</BreadMoAM_Turret_ShotgunTurretN.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Needs new barrel -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BreadMoAM_Turret_ShotgunTurretN.comps.CompRefuelable.outOfFuelMessage>Nécessite un nouveau canon</BreadMoAM_Turret_ShotgunTurretN.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: mini-turret shotgun -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <BreadMoAM_Gun_ShotgunTurretN.label>fusil à pompe de mini-tourelle</BreadMoAM_Gun_ShotgunTurretN.label>
+
+  <!-- EN: A simple automatic gun made to be mounted on a turret. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BreadMoAM_Gun_ShotgunTurretN.description>Une arme automatique simple conçue pour être montée sur une tourelle.</BreadMoAM_Gun_ShotgunTurretN.description>
+
+  <!-- EN: mini-turret shotgun -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <BreadMoAM_Gun_ShotgunTurretN.verbs.Verb_Shoot.label>fusil à pompe de mini-tourelle</BreadMoAM_Gun_ShotgunTurretN.verbs.Verb_Shoot.label>
+
+  <!-- EN: large caliber shotgun turret -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <BreadMoAM_Turret_LargeShotgun.label>tourelle à fusil à pompe de gros calibre</BreadMoAM_Turret_LargeShotgun.label>
+
+  <!-- EN: A large caliber shotgun turret, powerful enough to pose a destructive threat at medium to close range. Capable of punching through insectoid chitin with ease, it is a genuine insectoid killing machine usually deployed for defending military excavation sites. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BreadMoAM_Turret_LargeShotgun.description>Une tourelle à fusil à pompe de gros calibre, assez puissante pour être destructrice à moyenne et courte portée. Elle perce sans peine la chitine des insectoïdes : une vraie machine à tuer les insectoïdes, généralement déployée pour défendre les sites d'excavation militaires.</BreadMoAM_Turret_LargeShotgun.description>
+
+  <!-- EN: Shots until barrel change -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <BreadMoAM_Turret_LargeShotgun.comps.CompRefuelable.fuelLabel>Tirs avant changement de canon</BreadMoAM_Turret_LargeShotgun.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Barrel durability -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <BreadMoAM_Turret_LargeShotgun.comps.CompRefuelable.fuelGizmoLabel>Durabilité du canon</BreadMoAM_Turret_LargeShotgun.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Needs new barrel -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <BreadMoAM_Turret_LargeShotgun.comps.CompRefuelable.outOfFuelMessage>Nécessite un nouveau canon</BreadMoAM_Turret_LargeShotgun.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: large shotgun shell -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <BreadMoAM_Bullet_LargeShotgunTurret.label>grosse cartouche de fusil à pompe</BreadMoAM_Bullet_LargeShotgunTurret.label>
+
+  <!-- EN: shotgun bullet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <BreadMoAM_BIGBullet_AMShotgunPellet.label>plomb de fusil à pompe</BreadMoAM_BIGBullet_AMShotgunPellet.label>
+
+  <!-- EN: large shotgun turret -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <BreadMoAM_Gun_LargeShotgunTurret.label>grosse tourelle à fusil à pompe</BreadMoAM_Gun_LargeShotgunTurret.label>
+
+  <!-- EN: A self-loading large-bore shotcannon designed to be attached to a turret. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BreadMoAM_Gun_LargeShotgunTurret.description>Un canon à grenaille de gros calibre à chargement automatique, conçu pour être monté sur une tourelle.</BreadMoAM_Gun_LargeShotgunTurret.description>
+
+  <!-- EN: large shotgun turret -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BreadMoAM_Gun_LargeShotgunTurret.verbs.Verb_Shoot.label>grosse tourelle à fusil à pompe</BreadMoAM_Gun_LargeShotgunTurret.verbs.Verb_Shoot.label>
+
+</LanguageData>

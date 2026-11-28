@@ -1,0 +1,124 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: complete -->
+  <LimbComplete>complet</LimbComplete>
+
+  <!-- EN: segment -->
+  <LimbSegment>segment</LimbSegment>
+
+  <!-- EN: simple -->
+  <LimbSimple>simple</LimbSimple>
+
+  <!-- EN: version -->
+  <LimbVersion>version</LimbVersion>
+
+  <!-- EN: compatible -->
+  <LimbCompatible>compatible</LimbCompatible>
+
+  <!-- EN: not compatible -->
+  <LimbIncompatible>non compatible</LimbIncompatible>
+
+  <!-- EN: (current version) -->
+  <LimbSelected>(version actuelle)</LimbSelected>
+
+  <!-- EN: make {0} segment -->
+  <!-- Conserver tels quels : {0} -->
+  <RecipeMakeSegment>fabriquer le segment {0}</RecipeMakeSegment>
+
+  <!-- EN: assemble {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <RecipeMakeUpgrade>assembler {0}</RecipeMakeUpgrade>
+
+  <!-- EN: make complete {0} ({1}) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <RecipeMakeForLimb>fabriquer {0} complet ({1})</RecipeMakeForLimb>
+
+  <!-- EN: make complete {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <RecipeMakeForLimbNoComparison>fabriquer {0} complet</RecipeMakeForLimbNoComparison>
+
+  <!-- EN: Make {0} {1}. It will be installable on the following races: {2}. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <RecipeMakeForLimbDescription>Fabrique {0} {1}. Installable sur les races suivantes : {2}.</RecipeMakeForLimbDescription>
+
+  <!-- EN: Making {0} ({1}). -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <RecipeMakeForLimbJobString>Fabrique {0} ({1}).</RecipeMakeForLimbJobString>
+
+  <!-- EN: Includes {0}: {1} -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <StatsReport_ValueOfSubParts>Comprend {0} : {1}</StatsReport_ValueOfSubParts>
+
+  <!-- EN: Contains {0}: {1} -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <StatsReport_MassOfSubParts>Contient {0} : {1}</StatsReport_MassOfSubParts>
+
+  <!-- EN: Includes {0} direct subparts. -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
+  <!-- Conserver tels quels : {0} -->
+  <CompIncludedChildParts_InspectStringIncludes>Comprend {0} sous-parties directes.</CompIncludedChildParts_InspectStringIncludes>
+
+  <!-- EN: Version: {0} -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
+  <!-- Conserver tels quels : {0} -->
+  <CompIncludedChildParts_InspectStringTarget>Version : {0}</CompIncludedChildParts_InspectStringTarget>
+
+  <!-- EN: ({0} missing parts) -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
+  <!-- Conserver tels quels : {0} -->
+  <CompIncludedChildParts_InspectStringMissing>({0} pièces manquantes)</CompIncludedChildParts_InspectStringMissing>
+
+  <!-- EN: Included subparts -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <CompIncludedChildParts_StatIncludedParts_Label>Sous-parties incluses</CompIncludedChildParts_StatIncludedParts_Label>
+
+  <!-- EN: When implanted it will also install theese: -->
+  <!-- Contexte: Description / infobulle -->
+  <CompIncludedChildParts_StatIncludedParts_Description>Une fois implantée, elle installera aussi celles-ci :</CompIncludedChildParts_StatIncludedParts_Description>
+
+  <!-- EN: Compatibile versions -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <CompIncludedChildParts_StatCompatibility_Label>Versions compatibles</CompIncludedChildParts_StatCompatibility_Label>
+
+  <!-- EN: {0} of {1} -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <CompIncludedChildParts_StatCompatibility_Value>{0} sur {1}</CompIncludedChildParts_StatCompatibility_Value>
+
+  <!-- EN: Missing parts -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <CompIncludedChildParts_StatMissing_Label>Pièces manquantes</CompIncludedChildParts_StatMissing_Label>
+
+  <!-- EN: The following parts are missing: -->
+  <!-- Contexte: Description / infobulle -->
+  <CompIncludedChildParts_StatMissing_Description>Les pièces suivantes sont manquantes :</CompIncludedChildParts_StatMissing_Description>
+
+  <!-- EN: No parts are missing. -->
+  <!-- Contexte: Description / infobulle -->
+  <CompIncludedChildParts_StatMissing_Desc_None>Aucune pièce ne manque.</CompIncludedChildParts_StatMissing_Desc_None>
+
+  <!-- EN: Module slots -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <ModuleHolder_Compatible_Label>Emplacements de module</ModuleHolder_Compatible_Label>
+
+  <!-- EN: The following modules can be installed in slots belonging to this bionic: -->
+  <ModuleHolder_Compatible_ReportText>Les modules suivants peuvent être installés dans les emplacements de cette bionique :</ModuleHolder_Compatible_ReportText>
+
+  <!-- EN: Allow installation of incomplete prostheses. -->
+  <Bill_MedicalLimbAware_AllowIncomplete>Autoriser l'installation de prothèses incomplètes.</Bill_MedicalLimbAware_AllowIncomplete>
+
+  <!-- EN: Only allow installation of compatible prostheses. -->
+  <Bill_MedicalLimbAware_OnlyComplete>N'autoriser que l'installation de prothèses compatibles.</Bill_MedicalLimbAware_OnlyComplete>
+
+</LanguageData>

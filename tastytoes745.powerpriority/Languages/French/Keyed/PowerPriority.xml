@@ -1,0 +1,202 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Axen's Power Priority -->
+  <PowerPriority_ModName>Axen's Power Priority</PowerPriority_ModName>
+
+  <!-- EN: Critical -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <PowerPriority_Level_Critical>Critique</PowerPriority_Level_Critical>
+
+  <!-- EN: High -->
+  <PowerPriority_Level_High>Haute</PowerPriority_Level_High>
+
+  <!-- EN: Normal -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <PowerPriority_Level_Normal>Normal</PowerPriority_Level_Normal>
+
+  <!-- EN: Low -->
+  <PowerPriority_Level_Low>Basse</PowerPriority_Level_Low>
+
+  <!-- EN: Mixed -->
+  <PowerPriority_Mixed>Mixte</PowerPriority_Mixed>
+
+  <!-- EN: automatic -->
+  <PowerPriority_AutomaticShort>automatique</PowerPriority_AutomaticShort>
+
+  <!-- EN: manual -->
+  <PowerPriority_ManualShort>manuelle</PowerPriority_ManualShort>
+
+  <!-- EN: Priority -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : andromeda.usefulmarks) : à relire -->
+  <PowerPriority_Gizmo_Label>Priorité</PowerPriority_Gizmo_Label>
+
+  <!-- EN: Set this building's power priority. Left-click cycles priorities; right-click opens the full menu. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~130 car. (EN: 98) max=130 -->
+  <PowerPriority_Gizmo_Description>Définir la priorité d'énergie de ce bâtiment. Clic gauche : passer d'une priorité à l'autre ; clic droit : ouvrir le menu complet.</PowerPriority_Gizmo_Description>
+
+  <!-- EN: Power priority: {0}. Left-click cycles priorities; right-click opens the full menu. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~110 car. (EN: 83) max=110 -->
+  <PowerPriority_Gizmo_DescriptionCurrent>Priorité d'énergie : {0}. Clic gauche : passer d'une priorité à l'autre ; clic droit : ouvrir le menu complet.</PowerPriority_Gizmo_DescriptionCurrent>
+
+  <!-- EN: Power management… -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <PowerPriority_Gizmo_Management>Gestion de l'énergie...</PowerPriority_Gizmo_Management>
+
+  <!-- EN: Reset to default: {0} -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <PowerPriority_Gizmo_Reset>Rétablir la valeur par défaut : {0}</PowerPriority_Gizmo_Reset>
+
+  <!-- EN: Power priority: {0} ({1}) -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <PowerPriority_InspectPriority>Priorité d'énergie : {0} ({1})</PowerPriority_InspectPriority>
+
+  <!-- EN: Suspended by Axen's Power Priority: {0} -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
+  <!-- Conserver tels quels : {0} -->
+  <PowerPriority_InspectSuspendedReason>Délesté par Axen's Power Priority : {0}</PowerPriority_InspectSuspendedReason>
+
+  <!-- EN: generation shortage -->
+  <PowerPriority_SuspensionReason_GenerationShortage>production insuffisante</PowerPriority_SuspensionReason_GenerationShortage>
+
+  <!-- EN: battery exhausted -->
+  <PowerPriority_SuspensionReason_BatteryExhausted>batterie épuisée</PowerPriority_SuspensionReason_BatteryExhausted>
+
+  <!-- EN: Power management -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <PowerPriority_Management_Label>Gestion de l'énergie</PowerPriority_Management_Label>
+
+  <!-- EN: Manage priority-based power allocation for this power grid. -->
+  <!-- Contexte: Description / infobulle -->
+  <PowerPriority_Management_Description>Gérer la répartition de l'énergie par priorité pour ce réseau électrique.</PowerPriority_Management_Description>
+
+  <!-- EN: Power management — -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <PowerPriority_Management_TitlePrefix>Gestion de l'énergie :</PowerPriority_Management_TitlePrefix>
+
+  <!-- EN: Grid {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <PowerPriority_Grid_DefaultName>Réseau {0}</PowerPriority_Grid_DefaultName>
+
+  <!-- EN: No grid -->
+  <PowerPriority_Grid_NoGrid>Aucun réseau</PowerPriority_Grid_NoGrid>
+
+  <!-- EN: Click the grid name to rename it. -->
+  <!-- Contexte: Infobulle -->
+  <PowerPriority_Grid_RenameTip>Cliquez sur le nom du réseau pour le renommer.</PowerPriority_Grid_RenameTip>
+
+  <!-- EN: Let lower priorities use otherwise unavailable power -->
+  <PowerPriority_Management_AllowBypass>Laisser les priorités basses utiliser l'énergie inutilisée</PowerPriority_Management_AllowBypass>
+
+  <!-- EN: On this grid, a higher-priority device that needs more power than is currently available will be skipped so lower-priority devices that fit can run. Higher priorities are still considered first. This is enabled by default; when disabled, a waiting higher-priority device blocks every lower tier. -->
+  <!-- Contexte: Infobulle -->
+  <PowerPriority_Management_AllowBypassTip>Sur ce réseau, un appareil de priorité plus haute qui demande plus d'énergie que disponible est ignoré, pour que les appareils de priorité plus basse qui tiennent dans le budget puissent fonctionner. Les priorités hautes restent servies en premier. Activé par défaut ; désactivé, un appareil de priorité haute en attente bloque tous les niveaux inférieurs.</PowerPriority_Management_AllowBypassTip>
+
+  <!-- EN: Normal service -->
+  <PowerPriority_Management_Normal>Service normal</PowerPriority_Management_Normal>
+
+  <!-- EN: Priority allocation — power shortage -->
+  <PowerPriority_Management_Shortage>Répartition par priorité : manque d'énergie</PowerPriority_Management_Shortage>
+
+  <!-- EN: Selected grid — {0} -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <PowerPriority_Management_GridStatusMode>Réseau choisi : {0}</PowerPriority_Management_GridStatusMode>
+
+  <!-- EN: Generation\n{0} W -->
+  <!-- Conserver tels quels : {0} -->
+  <PowerPriority_Management_Generation>Production\n{0} W</PowerPriority_Management_Generation>
+
+  <!-- EN: Demand\n{0} W -->
+  <!-- Conserver tels quels : {0} -->
+  <PowerPriority_Management_Demand>Demande\n{0} W</PowerPriority_Management_Demand>
+
+  <!-- EN: Net balance\n{0} W -->
+  <!-- Conserver tels quels : {0} -->
+  <PowerPriority_Management_Balance>Bilan net\n{0} W</PowerPriority_Management_Balance>
+
+  <!-- EN: Suspended — Critical: {0}, High: {1}, Normal: {2}, Low: {3} -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} -->
+  <PowerPriority_Management_Suspended>Délestés (critique : {0}, haute : {1}, normale : {2}, basse : {3})</PowerPriority_Management_Suspended>
+
+  <!-- EN: Critical loads are currently suspended -->
+  <PowerPriority_Management_CriticalSuspended>Des consommateurs critiques sont actuellement délestés</PowerPriority_Management_CriticalSuspended>
+
+  <!-- EN: No connected power grid was found for this selection. -->
+  <PowerPriority_Management_NoGrid>Aucun réseau électrique relié n'a été trouvé pour cette sélection.</PowerPriority_Management_NoGrid>
+
+  <!-- EN: Recheck power allocation now -->
+  <PowerPriority_Management_RestoreNow>Revérifier la répartition de l'énergie maintenant</PowerPriority_Management_RestoreNow>
+
+  <!-- EN: The power grid cannot support all Critical consumers. Axen's Power Priority has suspended at least one Critical load as a last resort. -->
+  <PowerPriority_CriticalWarning>Le réseau électrique ne peut pas alimenter tous les consommateurs critiques. Axen's Power Priority a délesté au moins un consommateur critique en dernier recours.</PowerPriority_CriticalWarning>
+
+  <!-- EN: Intentionally suspended by Axen's Power Priority. -->
+  <!-- Contexte: Infobulle -->
+  <PowerPriority_Overlay_SuspendedTip>Délesté volontairement par Axen's Power Priority.</PowerPriority_Overlay_SuspendedTip>
+
+  <!-- EN: Default priorities -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <PowerPriority_Settings_Title>Priorités par défaut</PowerPriority_Settings_Title>
+
+  <!-- EN: Search by name, defName, or source mod… -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <PowerPriority_Settings_Search>Chercher par nom, defName ou mod d'origine...</PowerPriority_Settings_Search>
+
+  <!-- EN: Consumer -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <PowerPriority_Settings_Consumer>Consommateur</PowerPriority_Settings_Consumer>
+
+  <!-- EN: Source -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.noderesearch) : à relire -->
+  <PowerPriority_Settings_Source>Source</PowerPriority_Settings_Source>
+
+  <!-- EN: Default priority -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <PowerPriority_Settings_Default>Priorité par défaut</PowerPriority_Settings_Default>
+
+  <!-- EN: All -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Auto (mémoire de traduction, autre mod : bodlosh.weaponstats) : à relire -->
+  <PowerPriority_Settings_Filter_All>Tout</PowerPriority_Settings_Filter_All>
+
+  <!-- EN: Vanilla & DLC -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <PowerPriority_Settings_Filter_Official>Jeu de base et DLC</PowerPriority_Settings_Filter_Official>
+
+  <!-- EN: Modded -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <PowerPriority_Settings_Filter_Modded>Mods</PowerPriority_Settings_Filter_Modded>
+
+  <!-- EN: Customized -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <PowerPriority_Settings_Filter_Customized>Personnalisé</PowerPriority_Settings_Filter_Customized>
+
+  <!-- EN: Restore the shipped default for this building type. -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <PowerPriority_Settings_ResetRow>Rétablir la valeur par défaut d'origine pour ce type de bâtiment.</PowerPriority_Settings_ResetRow>
+
+  <!-- EN: Reset all default priorities ({0} customized) -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <PowerPriority_Settings_ResetAll>Rétablir toutes les priorités par défaut ({0} personnalisée(s))</PowerPriority_Settings_ResetAll>
+
+  <!-- EN: Reset every customized building-type default? Per-building manual priorities will not be changed. -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <PowerPriority_Settings_ResetAllConfirm>Rétablir toutes les valeurs par défaut personnalisées des types de bâtiments ? Les priorités manuelles de chaque bâtiment ne seront pas modifiées.</PowerPriority_Settings_ResetAllConfirm>
+
+</LanguageData>

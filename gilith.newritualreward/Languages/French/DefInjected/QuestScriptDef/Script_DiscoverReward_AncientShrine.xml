@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>questName->Ancient shrine</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <DiscoverReward_AncientShrine.questNameRules.rulesStrings>
+    <li>questName->Autel antique</li>
+  </DiscoverReward_AncientShrine.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription->A nearby ancient shrine has been detected near [map_definite]. It may contain cryptosleep caskets, mechanoid defenders, and valuable relics.</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [map_definite] -->
+  <DiscoverReward_AncientShrine.questDescriptionRules.rulesStrings>
+    <li>questDescription->Un autel antique a été détecté près de [map_definite]. Il pourrait contenir des caissons d'hypersommeil, des défenseurs mécanoïdes et de précieuses reliques.</li>
+  </DiscoverReward_AncientShrine.questDescriptionRules.rulesStrings>
+
+  <!-- EN: Quest expired: [resolvedQuestName] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <DiscoverReward_AncientShrine.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>Quête expirée : [resolvedQuestName]</DiscoverReward_AncientShrine.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: The ancient shrine has crumbled and is no longer accessible. The quest [resolvedQuestName] has expired. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <DiscoverReward_AncientShrine.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>L'autel antique s'est effondré et n'est plus accessible. La quête [resolvedQuestName] a expiré.</DiscoverReward_AncientShrine.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
+
+</LanguageData>

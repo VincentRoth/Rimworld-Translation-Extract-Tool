@@ -1,0 +1,176 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Random Spawning Genes -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <HALI_RSG_Settings_Title>Random Spawning Genes</HALI_RSG_Settings_Title>
+
+  <!-- EN: Minimum amount of genes to be added -->
+  <HALI_RSG_AmtGenes>Nombre minimum de gènes ajoutés</HALI_RSG_AmtGenes>
+
+  <!-- EN: Maximum -->
+  <HALI_RSG_AmtGenesMax>Maximum</HALI_RSG_AmtGenesMax>
+
+  <!-- EN: Chance genes will be added: {0}% -->
+  <!-- Conserver tels quels : {0} -->
+  <HALI_RSG_GeneChance>Chance d'ajouter des gènes : {0} %</HALI_RSG_GeneChance>
+
+  <!-- EN: Allow starting pawns to get genes? -->
+  <HALI_RGS_AllowStartingPawns>Les colons de départ peuvent-ils recevoir des gènes ?</HALI_RGS_AllowStartingPawns>
+
+  <!-- EN: Allow babies to spawn with random genes? -->
+  <HALI_RSG_AllowBabies>Les bébés peuvent-ils naître avec des gènes aléatoires ?</HALI_RSG_AllowBabies>
+
+  <!-- EN: Allow archite Genes to appear? -->
+  <HALI_RSG_AllowArchite>Autoriser les gènes archites ?</HALI_RSG_AllowArchite>
+
+  <!-- EN: Allow genes that have 0 metabolism to appear. This would occur if you are at or near your ideal metabolism. -->
+  <HALI_RSG_AllowNoMetabolism>Autoriser les gènes à 0 de métabolisme. Cela arrive quand vous êtes au métabolisme idéal ou près de lui.</HALI_RSG_AllowNoMetabolism>
+
+  <!-- EN: Stop early if desired metabolism is reached. (one gene minimum will be added) -->
+  <HALI_RSG_StopEarly>S'arrêter dès que le métabolisme voulu est atteint (au moins un gène sera ajouté).</HALI_RSG_StopEarly>
+
+  <!-- EN: How should genes be added? -->
+  <HALI_RSG_GeneLocation_Text>Comment ajouter les gènes ?</HALI_RSG_GeneLocation_Text>
+
+  <!-- EN: Add as Germline -->
+  <HALI_RSG_GeneLocation_0>En gènes germinaux</HALI_RSG_GeneLocation_0>
+
+  <!-- EN: Add as Xenogene -->
+  <HALI_RSG_GeneLocation_1>En xénogènes</HALI_RSG_GeneLocation_1>
+
+  <!-- EN: Follow Xenotype inheritance -->
+  <HALI_RSG_GeneLocation_2>Suivre l'hérédité du xénotype</HALI_RSG_GeneLocation_2>
+
+  <!-- EN: Inverse of Xenotype inheritance -->
+  <HALI_RSG_GeneLocation_3>Inverse de l'hérédité du xénotype</HALI_RSG_GeneLocation_3>
+
+  <!-- EN: What metabolism level should try to be reached? -->
+  <HALI_RSG_IdealMetabolism>Quel niveau de métabolisme viser ?</HALI_RSG_IdealMetabolism>
+
+  <!-- EN: How to handle genes with prerequisites? -->
+  <HALI_RSG_GenePrereqs_Text>Que faire des gènes à prérequis ?</HALI_RSG_GenePrereqs_Text>
+
+  <!-- EN: Do not add genes with prerequisites -->
+  <HALI_RSG_GenePrereqs_0>Ne pas ajouter les gènes à prérequis</HALI_RSG_GenePrereqs_0>
+
+  <!-- EN: Add genes and their prerequisites (may impact total metabolism) -->
+  <HALI_RSG_GenePrereqs_1>Ajouter les gènes et leurs prérequis (peut modifier le métabolisme total)</HALI_RSG_GenePrereqs_1>
+
+  <!-- EN: Add genes, ignore their prerequisites (may lead to bugs) -->
+  <HALI_RSG_GenePrereqs_2>Ajouter les gènes sans leurs prérequis (peut causer des bugs)</HALI_RSG_GenePrereqs_2>
+
+  <!-- EN: Only add the gene if the pawn has it's prerequisite -->
+  <HALI_RSG_GenePrereqs_3>N'ajouter le gène que si le colon a son prérequis</HALI_RSG_GenePrereqs_3>
+
+  <!-- EN: Exclude items that contain any of the below. These are case-sensitive. -->
+  <HALI_RSG_GenesToExclude>Exclure les éléments contenant l'un des textes ci-dessous (sensible à la casse).</HALI_RSG_GenesToExclude>
+
+  <!-- EN: Add gene manually -->
+  <HALI_RSG_AddToFilter>Ajouter un gène manuellement</HALI_RSG_AddToFilter>
+
+  <!-- EN: Add gene via defName -->
+  <HALI_RSG_AddByDropdown>Ajouter un gène par defName</HALI_RSG_AddByDropdown>
+
+  <!-- EN: Add gene via exclusion tag -->
+  <HALI_RSG_AddExclusionByDropdown>Ajouter un gène par tag d'exclusion</HALI_RSG_AddExclusionByDropdown>
+
+  <!-- EN: Add mod exclusion -->
+  <HALI_RSG_AddModExclusion>Ajouter un mod exclu</HALI_RSG_AddModExclusion>
+
+  <!-- EN: Add gene via label -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <HALI_RSG_AddByDefLabel>Ajouter un gène par nom</HALI_RSG_AddByDefLabel>
+
+  <!-- EN: Add xenotype to exclude -->
+  <HALI_RSG_AddByXeno>Ajouter un xénotype à exclure</HALI_RSG_AddByXeno>
+
+  <!-- EN: Add race to exclude -->
+  <HALI_RSG_AddByRace>Ajouter une race à exclure</HALI_RSG_AddByRace>
+
+  <!-- EN: Add gene category to exclude -->
+  <HALI_RSG_AddByCategory>Ajouter une catégorie de gènes à exclure</HALI_RSG_AddByCategory>
+
+  <!-- EN: Add recommended -->
+  <HALI_RSG_AddDefault>Ajouter les recommandés</HALI_RSG_AddDefault>
+
+  <!-- EN: Will exclude genes that are likely to cause pawns to spawn downed or cause graphical issues. -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~122 car. (EN: 92) max=122 -->
+  <HALI_RSG_AddDefault_Label>Exclut les gènes susceptibles de faire apparaître des colons à terre ou de causer des problèmes graphiques.</HALI_RSG_AddDefault_Label>
+
+  <!-- EN: Remove -->
+  <!-- Auto (mémoire de traduction, autre mod : koth.inclusiveskintones) : à relire -->
+  <HALI_RSG_Remove>Retirer</HALI_RSG_Remove>
+
+  <!-- EN: defName (loose) -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <RSG_LabelText_0>defName (approchant)</RSG_LabelText_0>
+
+  <!-- EN: defName (strict) -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <RSG_LabelText_1>defName (exact)</RSG_LabelText_1>
+
+  <!-- EN: Gene Exclusion Tag -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <RSG_LabelText_2>Tag d'exclusion de gène</RSG_LabelText_2>
+
+  <!-- EN: Mod Package Id -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <RSG_LabelText_3>Package ID du mod</RSG_LabelText_3>
+
+  <!-- EN: Xenotype -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : andromeda.usefulmarks) : à relire -->
+  <RSG_LabelText_4>Xénotype</RSG_LabelText_4>
+
+  <!-- EN: Race -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <RSG_LabelText_5>Race</RSG_LabelText_5>
+
+  <!-- EN: Gene Category -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <RSG_LabelText_6>Catégorie de gène</RSG_LabelText_6>
+
+  <!-- EN: Filler -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <RSG_LabelText_99>Neutre</RSG_LabelText_99>
+
+  <!-- EN: Exclude any gene that contains the same text in its defName. -->
+  <RSG_HighlightText_0>Exclut tout gène dont le defName contient ce texte.</RSG_HighlightText_0>
+
+  <!-- EN: Exclude any gene whose defName matches this. -->
+  <RSG_HighlightText_1>Exclut tout gène dont le defName est celui-ci.</RSG_HighlightText_1>
+
+  <!-- EN: Exclude any gene that has the same exclusionTag. -->
+  <RSG_HighlightText_2>Exclut tout gène ayant ce même exclusionTag.</RSG_HighlightText_2>
+
+  <!-- EN: Exclude any gene from a mod with matching package ID. Must be lowercase. -->
+  <RSG_HighlightText_3>Exclut tout gène d'un mod ayant ce package ID. À écrire en minuscules.</RSG_HighlightText_3>
+
+  <!-- EN: Exclude any xenotype whose defName matches this from receiving genes. -->
+  <RSG_HighlightText_4>Empêche le xénotype dont le defName est celui-ci de recevoir des gènes.</RSG_HighlightText_4>
+
+  <!-- EN: Exclude any race whose defName matches this from receiving genes. -->
+  <RSG_HighlightText_5>Empêche la race dont le defName est celui-ci de recevoir des gènes.</RSG_HighlightText_5>
+
+  <!-- EN: Exclude any gene whose gene category matches this. -->
+  <RSG_HighlightText_6>Exclut tout gène de cette catégorie.</RSG_HighlightText_6>
+
+  <!-- EN: A filler value. Will not actually do anything. Made as a way to "turn off" a filter -->
+  <RSG_HighlightText_99>Valeur neutre, sans effet. Sert à « désactiver » un filtre</RSG_HighlightText_99>
+
+  <!-- EN: Log genes being generated through this mod. (For testing) -->
+  <HALI_RSG_LogGeneGeneration>Journaliser les gènes générés par ce mod (pour les tests).</HALI_RSG_LogGeneGeneration>
+
+</LanguageData>

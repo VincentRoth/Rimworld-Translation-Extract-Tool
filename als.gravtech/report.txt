@@ -1,0 +1,55 @@
+﻿Mod : GravTech [als.gravtech]  — version jeu 1.6
+Entrées defs : 324, Keyed : 31
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Gravship Expanded - Chapter 1, Vanilla Chemfuel Expanded, Save Our Ship 2, Cerebrex Node Unleashed, Vanilla Expanded Framework, EBSG Framework
+Note : Defs du mod : 303 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 11
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 42 entrées en plus du mod seul
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+   149  ThingDef
+    60  RecipeDef
+    40  HediffDef
+    19  AbilityDef
+    14  ResearchProjectDef
+    12  DamageDef
+     8  CombatExtended.AmmoDef
+     6  RitualOutcomeEffectDef
+     4  DesignationCategoryDef
+     3  WorkGiverDef
+     2  TerrainDef
+     2  WorldObjectDef
+     2  ThingCategoryDef
+     2  CombatExtended.AmmoSetDef
+     1  TerrainAffordanceDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  EBSG Framework/EBSG_BiotechPatch.xml: EBSGFramework.PatchOperationSetting
+  GravTech/CE_Patch_GravTech.xml: CombatExtended.PatchOperationMakeGunCECompatible
+
+== Types de def introuvables (DLL absente ?) ==
+  VSE.Expertise.ExpertiseDef (mod vanillaexpanded.gravship) : type introuvable, repli sur les champs usuels
+  CombatExtended.AmmoSetDef (mod als.gravtech) : type introuvable, repli sur les champs usuels
+  CombatExtended.AmmoDef (mod als.gravtech) : type introuvable, repli sur les champs usuels
+
+== Champs texte non marqués ignorés (top 40) ==
+       6  ThingDef.replaceTags
+       4  SkyfallerProperties.shadow
+       2  NestedCategoryExtension.iconTexPath
+       1  ExtractOptions.texPath
+       1  ExtractOptions.labelKey
+       1  ExtractOptions.descKey
+       1  ExtractOptions.disabledReasonKey
+
+== Avertissements ==
+  ParentName introuvable : SpacerAmmoBase (def ThingDef/GravBlasterSpares)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/GravBlasterSparesRec)
+  ParentName introuvable : SpacerAmmoBase (def ThingDef/Ammo_GravRifle_AP)
+  ParentName introuvable : BaseBulletCE (def ThingDef/Bullet_GravRifle_AP)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/GravRifle_AP_Rec)
+  ParentName introuvable : SpacerAmmoBase (def ThingDef/Ammo_GravRifle_HP)
+  ParentName introuvable : BaseBulletCE (def ThingDef/Bullet_GravRifle_HP)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/GravRifle_HP_Rec)
+  ParentName introuvable : SpacerAmmoBase (def ThingDef/Ammo_GravRifle_HE)
+  ParentName introuvable : BaseBulletCE (def ThingDef/Bullet_GravRifle_HE)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/GravRifle_HE_Rec)
+  ParentName introuvable : BaseBulletCE (def ThingDef/Bullet_GravRifleDistant_CE)

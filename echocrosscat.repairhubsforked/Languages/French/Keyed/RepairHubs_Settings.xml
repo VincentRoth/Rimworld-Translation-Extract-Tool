@@ -1,0 +1,224 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Repair Hubs (LTS) -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <RH_Settings_Category>Repair Hubs (LTS)</RH_Settings_Category>
+
+  <!-- EN: Repair Hubs equipment options -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Limite: ~40 car. (EN: 29) max=40 -->
+  <RH_Settings_Header>Options d'équipement des stations de réparation</RH_Settings_Header>
+
+  <!-- EN: Equipment repair options -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <RH_Equipment_Header>Options de réparation de l'équipement</RH_Equipment_Header>
+
+  <!-- EN: Click for an explanation of this setting. -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~56 car. (EN: 41) max=56 -->
+  <RH_InfoButton_Tooltip>Cliquez pour une explication de ce réglage.</RH_InfoButton_Tooltip>
+
+  <!-- EN: Repair Hub Stats Customization -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Limite: ~41 car. (EN: 30) max=41 -->
+  <RH_Stats_Header>Personnalisation des stations de réparation</RH_Stats_Header>
+
+  <!-- EN: Repair hub type -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <RH_PanelSelector_Header>Type de station de réparation</RH_PanelSelector_Header>
+
+  <!-- EN: Enable equipment repairs by repair hubs -->
+  <RH_EnableEquipRepairs>Réparation de l'équipement par les stations</RH_EnableEquipRepairs>
+
+  <!-- EN: Repair gear on ground and in storage areas -->
+  <RH_RepairItemsInRadius>Réparer l'équipement au sol et en stock</RH_RepairItemsInRadius>
+
+  <!-- EN: Repair worn and equipped items on pawns in radius -->
+  <RH_RepairEquippedOnPawns>Réparer l'équipement porté dans le rayon</RH_RepairEquippedOnPawns>
+
+  <!-- EN: Require line of sight for pawn repairs -->
+  <RH_RequireLOS>Ligne de vue requise pour les personnes</RH_RequireLOS>
+
+  <!-- EN: When enabled, repair hubs also repair equipment such as apparel and weapons in addition to structures. -->
+  <!-- Contexte: Infobulle -->
+  <RH_EnableEquipRepairs_Tooltip>Activé, les stations de réparation réparent aussi l'équipement, comme les vêtements et les armes, en plus des structures.</RH_EnableEquipRepairs_Tooltip>
+
+  <!-- EN: When enabled, repair hubs repair qualifying apparel and weapons that are on the ground or stored within the hub's repair radius. -->
+  <!-- Contexte: Infobulle -->
+  <RH_RepairItemsInRadius_Tooltip>Activé, les stations de réparation réparent les vêtements et les armes admissibles posés au sol ou stockés dans leur rayon de réparation.</RH_RepairItemsInRadius_Tooltip>
+
+  <!-- EN: When enabled, repair hubs repair worn apparel and the primary weapon of allied pawns inside the hub's repair radius. -->
+  <!-- Contexte: Infobulle -->
+  <RH_RepairEquippedOnPawns_Tooltip>Activé, les stations de réparation réparent les vêtements portés et l'arme principale des alliés présents dans leur rayon de réparation.</RH_RepairEquippedOnPawns_Tooltip>
+
+  <!-- EN: When enabled, equipped items on pawns can only be repaired when the hub has line of sight to the pawn. Building repairs and ground-item repairs are not affected. -->
+  <!-- Contexte: Infobulle -->
+  <RH_RequireLOS_Tooltip>Activé, l'équipement porté ne peut être réparé que si la station a une ligne de vue sur la personne. Sans effet sur la réparation des bâtiments et des objets au sol.</RH_RequireLOS_Tooltip>
+
+  <!-- EN: Gear repair strength: {0}% -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <RH_GearEfficiency_Label>Force de réparation de l'équipement : {0} %</RH_GearEfficiency_Label>
+
+  <!-- EN: Controls how much HP a repair hub restores to equipment compared with its normal structure repair amount.\n\nMinimum: {0}%. Maximum: {1}%.\n\nThis setting affects equipment repaired by hubs, not repair belts or implants. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <RH_GearEfficiency_Tooltip>Règle les PV qu'une station de réparation rend à l'équipement, par rapport à la réparation normale des structures.\n\nMinimum : {0} %. Maximum : {1} %.\n\nCe réglage concerne l'équipement réparé par les stations, pas les ceintures ni les implants de réparation.</RH_GearEfficiency_Tooltip>
+
+  <!-- EN: Reset to defaults -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <!-- Auto (mémoire de traduction, autre mod : akaired.rimworldcourier) : à relire -->
+  <RH_Button_ResetAll>Rétablir les valeurs par défaut</RH_Button_ResetAll>
+
+  <!-- EN: Restore every Repair Hubs setting to its original default value. -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~86 car. (EN: 64) max=86 -->
+  <RH_Button_ResetAll_Tooltip>Rétablir tous les réglages de Repair Hubs à leur valeur par défaut.</RH_Button_ResetAll_Tooltip>
+
+  <!-- EN: Warning: this will overwrite all current Repair Hubs settings and restore their saved default values. Your current customization will be lost. This action cannot be undone. -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <RH_ResetAll_Confirmation>Attention : tous les réglages actuels de Repair Hubs seront remplacés par leurs valeurs par défaut. Votre personnalisation sera perdue. Cette action est irréversible.</RH_ResetAll_Confirmation>
+
+  <!-- EN: Repair Hubs settings reset to defaults. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <RH_Message_ResetDefaults>Réglages de Repair Hubs rétablis par défaut.</RH_Message_ResetDefaults>
+
+  <!-- EN: Reset panel to default -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <RH_Button_Reset>Réinitialiser le panneau</RH_Button_Reset>
+
+  <!-- EN: Restore the settings in this panel to their original default values. -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~91 car. (EN: 68) max=91 -->
+  <RH_Button_Reset_Tooltip>Rétablir les réglages de ce panneau à leur valeur par défaut.</RH_Button_Reset_Tooltip>
+
+  <!-- EN: Ticks between repair pulses -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <RH_Stat_Ticks>Ticks entre deux impulsions de réparation</RH_Stat_Ticks>
+
+  <!-- EN: Repair radius -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <RH_Stat_Radius>Rayon de réparation</RH_Stat_Radius>
+
+  <!-- EN: HP repaired per pulse -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <RH_Stat_HP>PV réparés par impulsion</RH_Stat_HP>
+
+  <!-- EN: Power consumption -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <RH_Stat_Power>Consommation d'énergie</RH_Stat_Power>
+
+  <!-- EN: Regeneration -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <RH_Stat_Regen>Régénération</RH_Stat_Regen>
+
+  <!-- EN: Mild regeneration -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <RH_Stat_MildRegen>Régénération légère</RH_Stat_MildRegen>
+
+  <!-- EN: Moderate regeneration -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <RH_Stat_ModerateRegen>Régénération modérée</RH_Stat_ModerateRegen>
+
+  <!-- EN: Extreme regeneration -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <RH_Stat_ExtremeRegen>Régénération extrême</RH_Stat_ExtremeRegen>
+
+  <!-- EN: Mutation interval (MTB days) -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~39 car. (EN: 28) max=39 -->
+  <RH_Stat_MtbDays>Intervalle de mutation (jours, MTB)</RH_Stat_MtbDays>
+
+  <!-- EN: Regeneration radius -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <RH_Stat_RegenRadius>Rayon de régénération</RH_Stat_RegenRadius>
+
+  <!-- EN: Controls the number of game ticks between repair pulses.\n\nMinimum: {0} ticks. Maximum: {1} ticks.\n\nLower values make the repair effect occur more often. The current interval is approximately {2} in real time and {3} in game time. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} -->
+  <RH_Stat_Ticks_Tooltip>Règle le nombre de ticks entre deux impulsions de réparation.\n\nMinimum : {0} ticks. Maximum : {1} ticks.\n\nPlus la valeur est basse, plus la réparation est fréquente. L'intervalle actuel est d'environ {2} en temps réel et {3} en temps de jeu.</RH_Stat_Ticks_Tooltip>
+
+  <!-- EN: Controls the horizontal radius affected by the repair effect.\n\nMinimum: {0} tiles. Maximum: {1} tiles.\n\nThe radius is also used for the hub's displayed operating area. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <RH_Stat_Radius_Tooltip>Règle le rayon horizontal de l'effet de réparation.\n\nMinimum : {0} case(s). Maximum : {1} cases.\n\nCe rayon sert aussi à afficher la zone d'action de la station.</RH_Stat_Radius_Tooltip>
+
+  <!-- EN: Controls how many hit points are restored by each repair pulse.\n\nMinimum: {0} HP. Maximum: {1} HP.\n\nValues apply per successful repair pulse. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <RH_Stat_HP_Tooltip>Règle le nombre de points de vie rendus par chaque impulsion de réparation.\n\nMinimum : {0} PV. Maximum : {1} PV.\n\nLes valeurs s'appliquent à chaque impulsion réussie.</RH_Stat_HP_Tooltip>
+
+  <!-- EN: Controls the building's base power consumption.\n\nMinimum: {0} W. Maximum: {1} W.\n\nResearch-based power upgrades are still applied by the game to the configured base value. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <RH_Stat_Power_Tooltip>Règle la consommation d'énergie de base du bâtiment.\n\nMinimum : {0} W. Maximum : {1} W.\n\nLes améliorations d'énergie issues de la recherche s'appliquent toujours à cette valeur de base.</RH_Stat_Power_Tooltip>
+
+  <!-- EN: Controls the regeneration amount for this regeneration stage.\n\nMinimum: {0}. Maximum: {1}.\n\nHigher values increase regeneration while the relevant stage is active. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <RH_Stat_Regen_Tooltip>Règle la quantité de régénération de ce stade.\n\nMinimum : {0}. Maximum : {1}.\n\nPlus la valeur est élevée, plus la régénération est forte quand ce stade est actif.</RH_Stat_Regen_Tooltip>
+
+  <!-- EN: Controls the mutation component's mtbDays value.\n\nMinimum: {0} day. Maximum: {1} days.\n\nThe current implementation schedules mutation attempts using this value as its maximum interval. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <RH_Stat_MtbDays_Tooltip>Règle la valeur mtbDays du composant de mutation.\n\nMinimum : {0} jour. Maximum : {1} jours.\n\nLes tentatives de mutation sont programmées avec cette valeur comme intervalle maximal.</RH_Stat_MtbDays_Tooltip>
+
+  <!-- EN: Controls the radius in which the Fleshweaver Obelisk refreshes its fleshweaving effect.\n\nMinimum: {0} tile. Maximum: {1} tiles.\n\nThe same configured radius is used by the building's noise-source overlay and the regeneration check. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <RH_Stat_RegenRadius_Tooltip>Règle le rayon dans lequel l'obélisque tisseur de chair renouvelle son effet de tissage de chair.\n\nMinimum : {0} case. Maximum : {1} cases.\n\nCe même rayon sert à l'affichage de la zone du bâtiment et au test de régénération.</RH_Stat_RegenRadius_Tooltip>
+
+  <!-- EN: {0}s -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessstorage) : à relire -->
+  <RH_Time_Seconds>{0} s</RH_Time_Seconds>
+
+  <!-- EN: {0}m {1}s -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <RH_Time_Minutes>{0} min {1} s</RH_Time_Minutes>
+
+  <!-- EN: {0}m in-game -->
+  <!-- Conserver tels quels : {0} -->
+  <RH_Time_GameMinutes>{0} min en jeu</RH_Time_GameMinutes>
+
+  <!-- EN: {0}h {1}m in-game -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <RH_Time_GameHours>{0} h {1} min en jeu</RH_Time_GameHours>
+
+  <!-- EN: {0}d {1}h in-game -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <RH_Time_GameDays>{0} j {1} h en jeu</RH_Time_GameDays>
+
+  <!-- EN: No panel selected. -->
+  <RH_NoPanelSelected>Aucun panneau choisi.</RH_NoPanelSelected>
+
+  <!-- EN: Unknown repair hub type -->
+  <RH_UnknownPanel>Type de station de réparation inconnu</RH_UnknownPanel>
+
+  <!-- EN: Fleshweaver mutation -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <RH_Fleshweaver_MutationLetterTitle>Mutation du tissage de chair</RH_Fleshweaver_MutationLetterTitle>
+
+  <!-- EN: {0} felt odd pains as {1} body changed. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <RH_Fleshweaver_MutationLetterText>{0} a ressenti d'étranges douleurs pendant que son corps changeait.</RH_Fleshweaver_MutationLetterText>
+
+</LanguageData>

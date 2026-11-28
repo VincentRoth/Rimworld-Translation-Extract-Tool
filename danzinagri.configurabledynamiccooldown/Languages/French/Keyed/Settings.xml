@@ -1,0 +1,60 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Configurable Dynamic Cooldown -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~40 car. (EN: 29) max=40 -->
+  <ConfigurableDynamicCooldownTitle>Configurable Dynamic Cooldown</ConfigurableDynamicCooldownTitle>
+
+  <!-- EN: Ranged Cooldown Patch -->
+  <ConfigurableDynamicCooldown.RangedCooldownFactor>Patch du délai à distance</ConfigurableDynamicCooldown.RangedCooldownFactor>
+
+  <!-- EN: If enabled, ranged cooldown is modified by manipulation. -->
+  <!-- Contexte: Description / infobulle -->
+  <ConfigurableDynamicCooldown.RangedCooldownFactor.Desc>Activé, le délai entre deux tirs dépend de la manipulation.</ConfigurableDynamicCooldown.RangedCooldownFactor.Desc>
+
+  <!-- EN: Melee Cooldown Patch -->
+  <ConfigurableDynamicCooldown.MeleeeCooldownFactor>Patch du délai au corps à corps</ConfigurableDynamicCooldown.MeleeeCooldownFactor>
+
+  <!-- EN: If enabled, melee cooldown is modified by manipulation. -->
+  <!-- Contexte: Description / infobulle -->
+  <ConfigurableDynamicCooldown.MeleeeCooldownFactor.Desc>Activé, le délai entre deux coups au corps à corps dépend de la manipulation.</ConfigurableDynamicCooldown.MeleeeCooldownFactor.Desc>
+
+  <!-- EN: Cooldown Scale -->
+  <ConfigurableDynamicCooldown.Scale>Échelle du délai</ConfigurableDynamicCooldown.Scale>
+
+  <!-- EN: Diminishing Returns -->
+  <ConfigurableDynamicCooldown.DiminishingReturns>Rendements décroissants</ConfigurableDynamicCooldown.DiminishingReturns>
+
+  <!-- EN: Melee Diminishing Return Rate -->
+  <ConfigurableDynamicCooldown.MeleeDiminishingReturns>Taux de rendement décroissant au corps à corps</ConfigurableDynamicCooldown.MeleeDiminishingReturns>
+
+  <!-- EN: Ranged Diminishing Return Rate -->
+  <ConfigurableDynamicCooldown.RangedDiminishingReturns>Taux de rendement décroissant à distance</ConfigurableDynamicCooldown.RangedDiminishingReturns>
+
+  <!-- EN: How much we begin to diminsh the further beyond 100% manipulation we get. -->
+  <!-- Contexte: Description / infobulle -->
+  <ConfigurableDynamicCooldown.DiminishingReturns.Desc>À quel point l'effet diminue au-delà de 100 % de manipulation.</ConfigurableDynamicCooldown.DiminishingReturns.Desc>
+
+  <!-- EN: Curve Mode (how manipulation maps to cooldown): -->
+  <ConfigurableDynamicCooldown.CurveMode>Mode de courbe (effet de la manipulation sur le délai) :</ConfigurableDynamicCooldown.CurveMode>
+
+  <!-- EN: Diminishing Returns (default) -->
+  <ConfigurableDynamicCooldown.CurveMode.Diminishing>Rendements décroissants (par défaut)</ConfigurableDynamicCooldown.CurveMode.Diminishing>
+
+  <!-- EN: Inverse Manipulation (cooldown = 1 / manipulation^strength) -->
+  <ConfigurableDynamicCooldown.CurveMode.Inverse>Manipulation inverse (délai = 1 / manipulation^force)</ConfigurableDynamicCooldown.CurveMode.Inverse>
+
+  <!-- EN: Linear (no curve) -->
+  <ConfigurableDynamicCooldown.CurveMode.Linear>Linéaire (sans courbe)</ConfigurableDynamicCooldown.CurveMode.Linear>
+
+  <!-- EN: Cooldown multiplier = Manipulation^(-strength). At strength 1.0: 100% manipulation = 100% cooldown, 200% = 50%, 500% = 20%, 1000% = 10%. Higher strength rewards manipulation more aggressively. -->
+  <ConfigurableDynamicCooldown.InverseInfo>Multiplicateur de délai = manipulation^(-force). À force 1,0 : 100 % de manipulation = 100 % de délai, 200 % = 50 %, 500 % = 20 %, 1 000 % = 10 %. Une force plus élevée récompense davantage la manipulation.</ConfigurableDynamicCooldown.InverseInfo>
+
+  <!-- EN: Ranged Inverse Strength -->
+  <ConfigurableDynamicCooldown.RangedInverseStrength>Force inverse à distance</ConfigurableDynamicCooldown.RangedInverseStrength>
+
+  <!-- EN: Melee Inverse Strength -->
+  <ConfigurableDynamicCooldown.MeleeInverseStrength>Force inverse au corps à corps</ConfigurableDynamicCooldown.MeleeInverseStrength>
+
+</LanguageData>

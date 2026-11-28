@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: hardiman powered unit -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <USAC_Apparel_ExoSkeleton.label>unité motorisée Hardiman</USAC_Apparel_ExoSkeleton.label>
+
+  <!-- EN: A powered exoskeleton suit driven by an electric motor. It lets its wearer lift and operate heavy weapons and equipment, and features bulletproof plate mounting points for protection. The design traces back to the Cold War on ancient Earth, and may be the earliest known prototype of a powered exoskeleton. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <USAC_Apparel_ExoSkeleton.description>Un exosquelette motorisé mû par un moteur électrique. Il permet à son porteur de soulever et d'utiliser des armes et équipements lourds, et dispose de points de fixation pour des plaques pare-balles. Sa conception remonte à la guerre froide de l'ancienne Terre ; c'est peut-être le plus ancien prototype d'exosquelette motorisé connu.</USAC_Apparel_ExoSkeleton.description>
+
+  <!-- EN: exosuit top -->
+  <!-- Contexte: ThingDef : texte associé à l'objet | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
+  <USAC_Apparel_ExoSkeleton.apparel.renderNodeProperties.0.debugLabel>haut de l'exosquelette</USAC_Apparel_ExoSkeleton.apparel.renderNodeProperties.0.debugLabel>
+
+  <!-- EN: exosuit bottom -->
+  <!-- Contexte: ThingDef : texte associé à l'objet | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
+  <USAC_Apparel_ExoSkeleton.apparel.renderNodeProperties.1.debugLabel>bas de l'exosquelette</USAC_Apparel_ExoSkeleton.apparel.renderNodeProperties.1.debugLabel>
+
+  <!-- EN: adds {0} to covered body parts. The plates lose durability as they take damage.
+{1} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <USAC_Apparel_ExoSkeleton.comps.CompBulletproofPlate.durabilityDescKey>ajoute {0} aux parties du corps couvertes. Les plaques perdent en durabilité en encaissant des dégâts. {1}</USAC_Apparel_ExoSkeleton.comps.CompBulletproofPlate.durabilityDescKey>
+
+  <!-- EN: Durability can be replenished with {0}, restoring {1} points per unit. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <USAC_Apparel_ExoSkeleton.comps.CompBulletproofPlate.refillDescKey>La durabilité se restaure avec {0}, à raison de {1} points par unité.</USAC_Apparel_ExoSkeleton.comps.CompBulletproofPlate.refillDescKey>
+
+  <!-- EN: replenish plates {0} ({1}x {2}) -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <USAC_Apparel_ExoSkeleton.comps.CompBulletproofPlate.refillVerbKey>restaurer les plaques {0} ({1}x {2})</USAC_Apparel_ExoSkeleton.comps.CompBulletproofPlate.refillVerbKey>
+
+</LanguageData>

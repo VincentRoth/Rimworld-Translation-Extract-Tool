@@ -1,0 +1,77 @@
+﻿Mod : Ancient urban ruins [xmb.ancienturbanruins.mo]  — version jeu 1.6
+Entrées defs : 1411, Keyed : 37
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : ReBuild: Doors and Corners, Vanilla Vehicles Expanded, Vanilla Plants Expanded
+Note : Defs du mod : 1403 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 48 entrées en plus du mod seul
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+   983  ThingDef
+   138  PawnKindDef
+    58  AncientMarket_Libraray.CustomMapDataDef
+    50  BackstoryDef
+    34  HediffDef
+    24  RecipeDef
+    20  SitePartDef
+    18  QuestScriptDef
+    13  FactionDef
+    12  ScenarioDef
+     9  TraitDef
+     7  JobDef
+     7  TerrainDef
+     6  WorkGiverDef
+     6  ThingCategoryDef
+     4  SpecialThingFilterDef
+     4  ThoughtDef
+     3  CombatExtended.AmmoCategoryDef
+     2  BiomeDef
+     2  WeatherDef
+     2  MainButtonDef
+     2  ResearchProjectDef
+     1  ApparelLayerDef
+     1  AncientMarket_Libraray.DialogTreeDef
+     1  MapGeneratorDef
+     1  ScenPartDef
+     1  DesignationCategoryDef
+     1  CombatExtended.AmmoSetDef
+     1  CombatExtended.AmmoDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Ancient urban ruins/InventoryStockGroup.xml: AncientMarket_Libraray.PatchOperationConditionModSetting
+  Ancient urban ruins/PatchesReplace.xml: AncientMarket_Libraray.PatchOperationConditionModSetting
+  ReBuild: Doors and Corners/Options_Patches_Doors.xml: ModSettingsFramework.PatchOperationModOption
+  ReBuild: Doors and Corners/Options_Patches_Floor.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/TerrainDef[@Name="RB_TileGrateMetalBase" or defName="RB_SterileGrateTile"]/pathCost
+  ReBuild: Doors and Corners/Options_Patches_Walls.xml: ModSettingsFramework.PatchOperationRadioButtons
+  ReBuild: Doors and Corners/Options_Patches_Walls.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/ThingDef[defName="RB_OverwallArmor"]/statBases/MaxHitPoints
+  ReBuild: Doors and Corners/Options_Patches_Walls.xml: ReBuildDoorsAndCorners.ReBuild_DiagonalWallToggles
+  ReBuild: Doors and Corners/Anomaly-Toggleable-Patches.xml: ModSettingsFramework.PatchOperationModOption
+  Ancient urban ruins/Weapons_Guns.xml: CombatExtended.PatchOperationMakeGunCECompatible
+
+== Types de def introuvables (DLL absente ?) ==
+  CombatExtended.AmmoCategoryDef (mod xmb.ancienturbanruins.mo) : type introuvable, repli sur les champs usuels
+  CombatExtended.AmmoSetDef (mod xmb.ancienturbanruins.mo) : type introuvable, repli sur les champs usuels
+  CombatExtended.AmmoDef (mod xmb.ancienturbanruins.mo) : type introuvable, repli sur les champs usuels
+
+== Champs ignorés : utilisés comme identifiant par le code (comparés, clé de dictionnaire, clé Keyed...) ==
+   Une traduction casserait la recherche (cas Facial Animation RightEyeLabel). Une traduction déjà saisie passe en OBSOLETE.
+       4  RimWorld.ScenPart_GameStartDialog.textKey  [nom en *Key, valeur d'un mot (clé Keyed)]  ex. scenario.parts.GameStartDialog.textKey = GameStartDialog
+
+== Champs texte non marqués ignorés (top 40) ==
+   13594  ThingData.def
+    1415  ThingData.stuff
+      28  CustomMapDataDef.faction
+      18  StockGenerator_BuyTradeTag.tag
+      12  BackstoryCategoryFilter.categories
+       8  BuildingProperties.storageGroupTag
+       6  TraitDef.exclusionTags
+       4  TagChance.tag
+       4  ScenPart_PlanetLayer.tag
+       4  SpecialThingFilterDef.saveKey
+       4  CompPropertiesFillPortal.gizmoPath
+       2  DialogTreeDef.dialogReportKey
+       2  CompProperties_Explosive.extraInspectStringKey
+
+== Avertissements ==
+  ParentName introuvable : 556x45mmNATOBase (def ThingDef/Ammo_556x45mmNATO_SSAAP)
+  ParentName introuvable : Base556x45mmNATOBullet (def ThingDef/Bullet_556x45mmNATO_SSAAP)
+  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_556x45mmNATO_SSAAP)

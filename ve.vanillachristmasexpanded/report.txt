@@ -1,0 +1,45 @@
+﻿Mod : Vanilla Christmas Expanded [ve.vanillachristmasexpanded]  — version jeu 1.6
+Entrées defs : 279, Keyed : 20
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Cooking Expanded, Vanilla Plants Expanded
+Note : Defs du mod : 276 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 3
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 9 entrées en plus du mod seul
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+   116  ThingDef
+    54  ThoughtDef
+    26  RitualOutcomeEffectDef
+    24  PawnKindDef
+    22  RecipeDef
+     5  GameConditionDef
+     5  RitualBehaviorDef
+     4  RulePackDef
+     4  PreceptDef
+     2  QuestScriptDef
+     2  StorytellerDef
+     2  WeatherDef
+     2  InteractionDef
+     2  RitualPatternDef
+     2  StuffCategoryDef
+     2  SitePartDef
+     2  PipeSystem.ProcessDef
+     1  OrderedTakeGroupDef
+     1  TransportShipDef
+     1  JobDef
+
+== Types de def introuvables (DLL absente ?) ==
+  AchievementsExpanded.AchievementTabDef (mod vanillaexpanded.vcooke) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementDef (mod vanillaexpanded.vcooke) : type introuvable, repli sur les champs usuels
+  VSE.Expertise.ExpertiseDef (mod vanillaexpanded.vcooke) : type introuvable, repli sur les champs usuels
+
+== Champs texte non marqués ignorés (top 40) ==
+      42  GraphicsByQuality.texturePaths
+      28  StorytellerCompProperties.enableIfAnyModActive
+       4  PreceptDef.iconPath
+       4  RitualOutcomeComp_RolePresentNotSubstituted.roleId
+       2  StorytellerCompProperties.disableIfAnyModActive
+       2  SkyfallerProperties.shadow
+       2  JobGiver_GotoTravelDestination.ritualTagOnArrival
+       2  RitualRoleTag.tag
+       1  ProcessDef.noPowerDestroysMessage
+       1  ProcessDef.noPowerDestroysInitialWarning

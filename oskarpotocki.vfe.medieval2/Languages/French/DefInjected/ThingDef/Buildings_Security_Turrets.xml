@@ -1,0 +1,83 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: wall-mounted arbalest -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <VFEM2_Turret_WallMountedArbalest.label>TODO</VFEM2_Turret_WallMountedArbalest.label>
+
+  <!-- EN: A stationary heavy arbalest mounted on a low castle wall to grant cover. While reload speed leaves a lot to be desired, arbalest has an extremely long range, provided there is line of sight on the target. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEM2_Turret_WallMountedArbalest.description>TODO</VFEM2_Turret_WallMountedArbalest.description>
+
+  <!-- EN: Arbalest bolts loaded -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <VFEM2_Turret_WallMountedArbalest.comps.CompRefuelable.fuelLabel>TODO</VFEM2_Turret_WallMountedArbalest.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Arbalest bolts -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <VFEM2_Turret_WallMountedArbalest.comps.CompRefuelable.fuelGizmoLabel>TODO</VFEM2_Turret_WallMountedArbalest.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Cannot shoot: Needs reloading -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <VFEM2_Turret_WallMountedArbalest.comps.CompRefuelable.outOfFuelMessage>TODO</VFEM2_Turret_WallMountedArbalest.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: arbalest bolt -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <VFEM2_Bolt_ArbalestTurret.label>TODO</VFEM2_Bolt_ArbalestTurret.label>
+
+  <!-- EN: arbalest -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <VFEM2_Gun_ArbalestTurret.label>TODO</VFEM2_Gun_ArbalestTurret.label>
+
+  <!-- EN: A stationary heavy arbalest mounted on a low castle wall to grant cover. While reload speed leaves a lot to be desired, arbalest has an extremely long range, provided there is line of sight on the target. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEM2_Gun_ArbalestTurret.description>TODO</VFEM2_Gun_ArbalestTurret.description>
+
+  <!-- EN: arbalest -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <VFEM2_Gun_ArbalestTurret.verbs.Verb_Shoot.label>TODO</VFEM2_Gun_ArbalestTurret.verbs.Verb_Shoot.label>
+
+  <!-- EN: wall-mounted arquebus -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <VFEM2_Turret_WallMountedArquebus.label>TODO</VFEM2_Turret_WallMountedArquebus.label>
+
+  <!-- EN: A stationary arquebus mounted on a low castle wall to grant cover. Because of the added stability, the wall-mounted arquebus can fire much further than normal. The lead balls lose velocity and damage with distance, and are extremely ineffective against armor. Due to the chempowder reaction when firing the arquebus, plumes of blindsmoke are ejected from the barrel. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEM2_Turret_WallMountedArquebus.description>TODO</VFEM2_Turret_WallMountedArquebus.description>
+
+  <!-- EN: Shots until barrel change -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <VFEM2_Turret_WallMountedArquebus.comps.CompRefuelable.fuelLabel>Tirs avant changement de canon</VFEM2_Turret_WallMountedArquebus.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Barrel durability -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <VFEM2_Turret_WallMountedArquebus.comps.CompRefuelable.fuelGizmoLabel>Durabilité du canon</VFEM2_Turret_WallMountedArquebus.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Needs new barrel -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <VFEM2_Turret_WallMountedArquebus.comps.CompRefuelable.outOfFuelMessage>Nécessite un nouveau canon</VFEM2_Turret_WallMountedArquebus.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: arquebus -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <VFEM2_Gun_ArquebusTurret.label>arquebuse</VFEM2_Gun_ArquebusTurret.label>
+
+  <!-- EN: A stationary arquebus mounted on a low castle wall to grant cover. Because of the added stability, the wall-mounted arquebus can fire much further than normal. The lead balls lose velocity and damage with distance, and are extremely ineffective against armor. Due to the chempowder reaction when firing the arquebus, plumes of blindsmoke are ejected from the barrel. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEM2_Gun_ArquebusTurret.description>TODO</VFEM2_Gun_ArquebusTurret.description>
+
+  <!-- EN: arquebus -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <VFEM2_Gun_ArquebusTurret.verbs.Verb_ShootWithSmoke.label>arquebuse</VFEM2_Gun_ArquebusTurret.verbs.Verb_ShootWithSmoke.label>
+
+</LanguageData>

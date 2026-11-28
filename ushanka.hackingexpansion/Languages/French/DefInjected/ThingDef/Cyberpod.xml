@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: cyberpod -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <USH_Cyberpod.label>cybercapsule</USH_Cyberpod.label>
+
+  <!-- EN: A specialized capsule with built-in neural ports for use by hackers with cyberlinks. It can help establish very high synchronization levels with cyberspace, allowing long-range hacking; however, it is more sensitive to interference, reducing base hacking speed and stealth.\n\nDespite unmatched range the link only allows sending simple instructions and can't transfer execs or crack black ICE. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <USH_Cyberpod.description>Une capsule spécialisée aux ports neuronaux intégrés, destinée aux pirates dotés d'un cyberlien. Elle aide à établir un très haut niveau de synchronisation avec le cyberespace et permet le piratage à longue distance ; elle est cependant plus sensible aux interférences, ce qui réduit la vitesse et la discrétion de piratage de base.\n\nMalgré sa portée inégalée, la liaison ne permet d'envoyer que des instructions simples : elle ne peut ni transférer d'exécutables ni casser de l'ICE noire.</USH_Cyberpod.description>
+
+  <!-- EN: Hack points -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <USH_Cyberpod.comps.CompRefuelable.fuelGizmoLabel>Points de piratage</USH_Cyberpod.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Out of hack points -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <USH_Cyberpod.comps.CompRefuelable.outOfFuelMessage>Plus de points de piratage</USH_Cyberpod.comps.CompRefuelable.outOfFuelMessage>
+
+</LanguageData>

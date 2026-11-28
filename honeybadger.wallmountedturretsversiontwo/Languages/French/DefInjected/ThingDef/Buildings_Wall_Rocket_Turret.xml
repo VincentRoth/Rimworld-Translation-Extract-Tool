@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Wall Rocket Turret -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <WallRocketTurret.label>tourelle murale lance-roquettes</WallRocketTurret.label>
+
+  <!-- EN: A four-barreled rocket launcher mounted onto the wall and controlled autonamously with a simple AI. The barrel is reinforced so it does not need replacing, however it has limited number of rockets that can prematurely detonate and cause the turret to explode if the turret takes too much damage, and the rocket chambers will need reloading when empty. Its dumb AI brain can't be directly controlled, so beware of friendly fire. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <WallRocketTurret.description>Un lance-roquettes à quatre tubes fixé au mur et contrôlé seul par une IA simple. Le canon est renforcé et n'a pas besoin d'être remplacé, mais il dispose d'un nombre limité de roquettes qui peuvent exploser prématurément et faire sauter la tourelle si elle subit trop de dégâts ; les chambres à roquettes doivent être rechargées une fois vides. Son IA rudimentaire ne peut pas être contrôlée directement : attention aux tirs amis.</WallRocketTurret.description>
+
+  <!-- EN: Shots until rocket chambers empty -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~45 car. (EN: 33) max=45 -->
+  <WallRocketTurret.comps.CompRefuelable.fuelLabel>Tirs avant vidage des chambres à roquettes</WallRocketTurret.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Rockets remaining -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <WallRocketTurret.comps.CompRefuelable.fuelGizmoLabel>Roquettes restantes</WallRocketTurret.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Rocket chambers need refilling -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <WallRocketTurret.comps.CompRefuelable.outOfFuelMessage>Les chambres à roquettes doivent être remplies</WallRocketTurret.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: mini-turret bullet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <Bullet_WallRocketTurret.label>balle de mini-tourelle</Bullet_WallRocketTurret.label>
+
+  <!-- EN: Wall Rocket Turret Gun -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <Wall_Rocket_Turret_Gun.label>arme de tourelle murale lance-roquettes</Wall_Rocket_Turret_Gun.label>
+
+  <!-- EN: A four barreled rocket launcher built onto a turret. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Wall_Rocket_Turret_Gun.description>Un lance-roquettes à quatre tubes monté sur une tourelle.</Wall_Rocket_Turret_Gun.description>
+
+  <!-- EN: Wall Rocket Turret Gun -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <Wall_Rocket_Turret_Gun.verbs.Verb_Shoot.label>arme de tourelle murale lance-roquettes</Wall_Rocket_Turret_Gun.verbs.Verb_Shoot.label>
+
+</LanguageData>

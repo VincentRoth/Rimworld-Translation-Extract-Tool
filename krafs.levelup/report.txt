@@ -1,0 +1,44 @@
+﻿Mod : Level Up! [krafs.levelup]  — version jeu 1.6
+Entrées defs : 44, Keyed : 15
+Note : Defs du mod : 22 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
+Note : Textes pris dans la traduction anglaise du mod (absents du XML des defs) : 22
+Note : ATTENTION traduction déjà fournie par le mod. Le mod embarque déjà une traduction (French) : 0 clés defs + 2 Keyed. Couverture des textes extraits : 2/59 (3 %) ; défs probablement couvertes par d'anciennes clés indexées : 0 ; manquantes : 57.
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+    10  SoundDef
+    10  SoundDefs
+     8  LevelUp.ActionDef
+     8  LevelUp.ActionDefs
+     4  FleckDef
+     4  FleckDefs
+
+== Traduction déjà fournie par le mod ==
+  Le mod embarque déjà une traduction (French) : 0 clés defs + 2 Keyed. Couverture des textes extraits : 2/59 (3 %) ; défs probablement couvertes par d'anciennes clés indexées : 0 ; manquantes : 57.
+  Anciennes clés indexées dans la traduction du mod : 0 (le jeu les accepte, mais elles ne suivent pas les noms de handle actuels).
+  Clés du mod ne correspondant à aucune entrée extraite (obsolètes ou noms différents) : 0
+  Entrées extraites sans traduction dans le mod : 44 defs, 13 Keyed
+       10  SoundDef  ex: LevelUpSound_Ding.label
+       10  SoundDefs  ex: LevelUpSound_Classic.label
+        8  LevelUp.ActionDef  ex: LevelUpActionDef_Sound.label
+        8  LevelUp.ActionDefs  ex: LevelUpActionDef_Sound.label
+        4  FleckDef  ex: LevelUpAnimation_Radiance.label
+        4  FleckDefs  ex: LevelUpAnimation_Radiance.label
+    Keyed : LevelUp.LevelUpActionsLabel
+    Keyed : LevelUp.LevelDownActionsLabel
+    Keyed : LevelUp.LevelUpActionHeaderDescription
+    Keyed : LevelUp.LevelDownActionHeaderDescription
+    Keyed : LevelUp.HistoricalLabel
+    Keyed : LevelUp.HistoricalDescription
+    Keyed : LevelUp.InjectableValuesLabel
+    Keyed : LevelUp.FormattingLabel
+    Keyed : LevelUp.FormattingBoldLabel
+    Keyed : LevelUp.FormattingItalicLabel
+    Keyed : LevelUp.FormattingColorLabel
+    Keyed : LevelUp.DefaultLevelUpOverheadMessage
+    Keyed : LevelUp.DefaultLevelDownOverheadMessage
+
+== Avertissements ==
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_Intro_Wimp.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_PawnLend.xml

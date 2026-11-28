@@ -1,0 +1,75 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Aquarium compact temperature control -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~49 car. (EN: 36) max=49 soft -->
+  <Aqua_CompactTemperatureControl.label>contrôle de température compact d'aquarium</Aqua_CompactTemperatureControl.label>
+
+  <!-- EN: A compact device that sits in an aquarium tank to heat or cool the water. Shuts down when too many tanks are in a network. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Aqua_CompactTemperatureControl.description>Un appareil compact placé dans un aquarium pour chauffer ou refroidir l'eau. S'arrête quand le réseau compte trop d'aquariums.</Aqua_CompactTemperatureControl.description>
+
+  <!-- EN: Aquarium temperature control -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <Aqua_TemperatureControl.label>contrôle de température d'aquarium</Aqua_TemperatureControl.label>
+
+  <!-- EN: A self-contained control unit to change and maintain the temperature for linked fish tanks. Can both heat and cool, depending on what is needed.\n\nOne unit can only manage a certain amount of tank units, exceeding this limit will drastically increase power consumption.\n\nFish tank water adapts to its environmental air temperature, but doesn't spread its own temperature to the air. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Aqua_TemperatureControl.description>Une unité de contrôle autonome qui règle et maintient la température des aquariums raccordés. Peut chauffer comme refroidir, selon les besoins.\n\nUne unité ne peut gérer qu'un certain nombre d'aquariums ; au-delà, sa consommation d'énergie augmente fortement.\n\nL'eau des aquariums prend la température de l'air ambiant, mais ne transmet pas sa propre température à l'air.</Aqua_TemperatureControl.description>
+
+  <!-- EN: Aquarium compact nutrition control -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~47 car. (EN: 34) max=47 soft -->
+  <Aqua_CompactNutritionControl.label>contrôle de nutrition compact d'aquarium</Aqua_CompactNutritionControl.label>
+
+  <!-- EN: A rotating chamber filled with fish food that rotates on a schedule to feed fish in connected tanks. Must be clamped onto the edge of a fish tank. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Aqua_CompactNutritionControl.description>Une chambre rotative remplie de nourriture pour poissons, qui tourne à heures fixes pour nourrir les poissons des aquariums raccordés. Doit être fixée sur le bord d'un aquarium.</Aqua_CompactNutritionControl.description>
+
+  <!-- EN: Aquarium nutrition control -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <Aqua_NutritionControl.label>contrôle de nutrition d'aquarium</Aqua_NutritionControl.label>
+
+  <!-- EN: Takes ingredients for fish food from adjacent hoppers and converts it into a nutrient solution that is dispersed throughout the entire tank network.\n\nPulls from the hoppers whenever its internal storage hits 0, consuming as many items as needed to fill the reservoir. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Aqua_NutritionControl.description>Prend les ingrédients de la nourriture pour poissons dans les trémies adjacentes et les transforme en solution nutritive, diffusée dans tout le réseau d'aquariums.\n\nPuise dans les trémies dès que sa réserve interne tombe à 0, en consommant autant d'objets qu'il faut pour la remplir.</Aqua_NutritionControl.description>
+
+  <!-- EN: fish food hopper -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <Aqua_Hopper.label>trémie à nourriture pour poissons</Aqua_Hopper.label>
+
+  <!-- EN: Holds ingredients for fish food for usage by an adjacent aquarium nutrition control. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Aqua_Hopper.description>Contient les ingrédients de la nourriture pour poissons, utilisés par un contrôle de nutrition d'aquarium adjacent.</Aqua_Hopper.description>
+
+  <!-- EN: greens -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <Aqua_Hopper.building.fixedStorageSettings.filter.customSummary>légumes verts</Aqua_Hopper.building.fixedStorageSettings.filter.customSummary>
+
+  <!-- EN: greens -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <Aqua_Hopper.building.defaultStorageSettings.filter.customSummary>légumes verts</Aqua_Hopper.building.defaultStorageSettings.filter.customSummary>
+
+  <!-- EN: Aquarium filter -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <Aqua_Filter.label>filtre d'aquarium</Aqua_Filter.label>
+
+  <!-- EN: Passively filters the water in a connected tank net, reducing the decrease rate of hygiene. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Aqua_Filter.description>Filtre en continu l'eau d'un réseau d'aquariums raccordés, ce qui ralentit la baisse de l'hygiène.</Aqua_Filter.description>
+
+  <!-- EN: Aquarium auto cleaner -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <Aqua_AutoCleaner.label>nettoyeur automatique d'aquarium</Aqua_AutoCleaner.label>
+
+  <!-- EN: When passing a certain hygiene threshold, this sends out cleaning bots into the connected tank net, actively increasing hygiene while draining power. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Aqua_AutoCleaner.description>Quand l'hygiène passe sous un certain seuil, envoie des robots de nettoyage dans le réseau d'aquariums raccordés, ce qui augmente l'hygiène mais consomme de l'énergie.</Aqua_AutoCleaner.description>
+
+</LanguageData>

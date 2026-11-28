@@ -1,0 +1,85 @@
+﻿Mod : ProgressionLESS: Attire [cruesoe.progressionlessattire]  — version jeu 1.6
+Entrées defs : 105, Keyed : 0
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Factions Expanded - Medieval 2, Vanilla Armour Expanded, Vanilla Apparel Expanded, Vanilla Factions Expanded - Classical, Vanilla Factions Expanded - Tribals, Node Research, Vanilla Factions Expanded - Empire, Vanilla Factions Expanded - Pirates, Vanilla Factions Expanded - Settlers, Vanilla Quests Expanded - The Generator, Vanilla Quests Expanded - Cryptoforge, Vanilla Quests Expanded - Ancients, Vanilla Quests Expanded - Deadlife, Vanilla Races Expanded - Fungoid, Vanilla Gravship Expanded - Chapter 1, Vanilla Anomaly Expanded - Insanity, Vanilla Psycasts Expanded, Vanilla Ideology Expanded - Hats and Rags, Alpha Genes, Altered Carbon 2: ReSleeved, [TW1.6]幻彩林地 Rainbow forest, Gravship Captain Set, Roo's Painting Expansion, Prisoner Jumpsuits, Stylized Slave Collars and Headgears, Ancient urban ruins, Biomes! Fossils, More Hunter Drones, Ushankas Biological Warfare, Cat's Boots and Gloves, River's Tribal Shoes, Better Architect Menu, Dresses in the Rim, Ancient amorphous threat, ReSplice: Charmweavers, Imperial Attires, River's Tribal Mittens, Progression: Furniture, ProgressionLESS: Furniture
+Note : Defs du mod : 70 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 35
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 47 entrées en plus du mod seul
+Note : Aucun dossier Languages/English/Keyed dans le mod.
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+    48  ThingCategoryDef
+    38  ThingDef
+    19  ResearchProjectDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Altered Carbon 2: ReSleeved/Toggleable-Patches.xml: AlteredCarbon.AlteredCarbonSettingsWorker_General
+  Altered Carbon 2: ReSleeved/Toggleable-Patches.xml: ModSettingsFramework.PatchOperationModOption
+  Altered Carbon 2: ReSleeved/Toggleable-Patches.xml: AlteredCarbon.AlteredCarbonSettingsWorker_SleeveGrowing
+  Altered Carbon 2: ReSleeved/Toggleable-Patches.xml: AlteredCarbon.AlteredCarbonSettingsWorker_EditStack
+  Ancient urban ruins/InventoryStockGroup.xml: AncientMarket_Libraray.PatchOperationConditionModSetting
+  Ancient urban ruins/PatchesReplace.xml: AncientMarket_Libraray.PatchOperationConditionModSetting
+  Ancient urban ruins/Weapons_Guns.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Ancient amorphous threat/Guns.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Ancient amorphous threat/Turrets.xml: CombatExtended.PatchOperationMakeGunCECompatible
+
+== Types de def introuvables (DLL absente ?) ==
+  AchievementsExpanded.AchievementDef (mod vanillaexpanded.varme) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementTabDef (mod vanillaexpanded.varme) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.Reward_EnemyRaid (mod vanillaexpanded.varme) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.Reward_MapIncident (mod vanillaexpanded.varme) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.Reward_RandomEvent (mod vanillaexpanded.varme) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.Reward_RandomQuestItem (mod vanillaexpanded.varme) : type introuvable, repli sur les champs usuels
+  VanillaMemesExpanded.SupportedDrinksForPreceptDefs (mod oskarpotocki.vfe.pirates) : type introuvable, repli sur les champs usuels
+  VSE.Expertise.ExpertiseDef (mod vanillaexpanded.gravship) : type introuvable, repli sur les champs usuels
+  VREAndroids.AndroidConvertableGenesDef (mod sarg.alphagenes) : type introuvable, repli sur les champs usuels
+  VREAndroids.AndroidGeneDef (mod sarg.alphagenes) : type introuvable, repli sur les champs usuels
+  VanillaRacesExpandedInsector.GenelineGeneDef (mod sarg.alphagenes) : type introuvable, repli sur les champs usuels
+  ReplaceLib.ReplacerDef (mod ferny.progressionfurniture) : type introuvable, repli sur les champs usuels
+
+== Avertissements ==
+  ParentName introuvable : VWEL_Bullet_LaserGeneric (def ThingDef/VWEP_Bullet_WarcasketSalvagedLaserEradicator)
+  ParentName introuvable : VWEL_Bullet_LaserGeneric (def ThingDef/VWEL_Bullet_LaserRifle)
+  ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AG_WorkerDroidHead)
+  ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AG_ServantDroidHead)
+  ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AG_KillerDroidHead)
+  ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AG_HalfSyntheticHead)
+  ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AG_RoboticBodyPlastic)
+  ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AG_RoboticBodySkeletal)
+  ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AG_LEDBase)
+  ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AG_MechAntenna)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_MothAntennae)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_InsectoidAntennae)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_BeeAntennae)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_WaspAntennae)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_FormicAntennae)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_LowerAntennae)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_YellowEyes)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_Proboscis)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_PincerMandibles)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_BeetleMandibles)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_BeeMandibles)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_InsectMandibles)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_CompoundEyes)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_MothWings)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_BumbledroneWings)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_WaspWings)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_DrainerWings)
+  ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AC_NeuralModule)
+  ParentName introuvable : 556x45mmNATOBase (def ThingDef/Ammo_556x45mmNATO_SSAAP)
+  ParentName introuvable : Base556x45mmNATOBullet (def ThingDef/Bullet_556x45mmNATO_SSAAP)
+  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_556x45mmNATO_SSAAP)
+  ParentName introuvable : BaseTurretGun (def ThingDef/AT_ErodedAutocannon_B)
+  ParentName introuvable : BaseTurretGun (def ThingDef/AT_ErodedSniper_B)
+  ParentName introuvable : BaseTurretGun (def ThingDef/AT_ErodedRapidcannon_B)
+  ParentName introuvable : BaseAutoTurretGun (def ThingDef/AT_TacticalTurretGun_B)
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchProjectDef\Patches_Core Research Projects.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchProjectDef\Patches_clocks_researchproject.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchProjectDef\Patches_royalty_researchprojects.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchProjectDef\Patches_Biotech_ResearchProjects.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchProjectDef\Patches_steves doors research project.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchProjectDef\Patches_vefurniture_researchprojects.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchProjectDef\Patches_appliances_researchprojects.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchProjectDef\Patches_ballgames_researchprojects.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchProjectDef\Patches_MergedResearch.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_Intro_Wimp.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_PawnLend.xml

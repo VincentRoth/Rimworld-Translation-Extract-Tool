@@ -1,0 +1,40 @@
+﻿Mod : Linked Planters [rswallen.linkedplanters]  — version jeu 1.6
+Entrées defs : 0, Keyed : 8
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Furniture Expanded - Farming, Biomes! Caverns
+Note : Defs du mod : 0 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Biomes! Caverns/MOPatchesForCompat.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+
+== Types de def introuvables (DLL absente ?) ==
+  VanillaPlantsExpandedMorePlants.AquaticGrowZoneTerrainsDef (mod biomesteam.biomescore) : type introuvable, repli sur les champs usuels
+  BiomeVariantDef (mod biomesteam.biomescaverns) : type introuvable, repli sur les champs usuels
+  VBE.BackgroundImageDef (mod biomesteam.biomescaverns) : type introuvable, repli sur les champs usuels
+  ItemProcessor.CombinationDef (mod biomesteam.biomescaverns) : type introuvable, repli sur les champs usuels
+  MusicExpanded.ThemeDef (mod biomesteam.biomescaverns) : type introuvable, repli sur les champs usuels
+  MusicExpanded.TrackDef (mod biomesteam.biomescaverns) : type introuvable, repli sur les champs usuels
+  SeedsPlease.SeedDef (mod biomesteam.biomescaverns) : type introuvable, repli sur les champs usuels
+
+== Avertissements ==
+  ParentName introuvable : DankPyon_MakeTimberBase (def RecipeDef/BMT_MushroomLog_Make_Planks)
+  ParentName introuvable : DankPyon_MakeTimberBase (def RecipeDef/BMT_MushroomLog_Make_PlanksBulk)
+  ParentName introuvable : DankPyon_MakeTimberBase (def RecipeDef/BMT_MushroomLog_Make_PlanksBulkExtra)
+  ParentName introuvable : SeedBase (def SeedsPlease.SeedDef/BMT_BrightbellsSeed)
+  ParentName introuvable : SeedBase (def SeedsPlease.SeedDef/BMT_GleamcapSeed)
+  ParentName introuvable : ExtractSeed (def RecipeDef/BMT_ExtractSeed_Gleamcap)
+  ParentName introuvable : SeedBase (def SeedsPlease.SeedDef/BMT_ShimmershroomSeed)
+  ParentName introuvable : ExtractSeed (def RecipeDef/BMT_ExtractSeed_Shimmershroom)
+  ParentName introuvable : SeedBase (def SeedsPlease.SeedDef/BMT_GlowbulbSeed)
+  ParentName introuvable : ExtractSeed (def RecipeDef/BMT_ExtractSeed_Glowbulb)
+  ParentName introuvable : SeedBase (def SeedsPlease.SeedDef/BMT_GreyfieldsSeed)
+  ParentName introuvable : ExtractSeed (def RecipeDef/BMT_ExtractSeed_Greyfields)
+  ParentName introuvable : SeedBase (def SeedsPlease.SeedDef/BMT_RoyalBracketSeed)
+  ParentName introuvable : ExtractSeed (def RecipeDef/BMT_ExtractSeed_RoyalBracket)
+  ParentName introuvable : VBE_MixJuiceBase (def RecipeDef/BMT_BlendShimmersmoothie)
+  ParentName introuvable : SweetSodaBase (def RecipeDef/BMT_BlendShimmersmoothie)
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_Intro_Wimp.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_PawnLend.xml

@@ -1,0 +1,92 @@
+﻿Mod : Alpha Crafts [sarg.alphacrafts]  — version jeu 1.6
+Entrées defs : 661, Keyed : 44
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Plants Expanded - More Plants, Vanilla Plants Expanded, Vanilla Brewing Expanded - Coffees and Teas, Vanilla Cooking Expanded - Sushi, Vanilla Factions Expanded - Medieval 2, Vanilla Cooking Expanded, Vanilla Fishing Expanded, Vanilla Brewing Expanded, Dubs Bad Hygiene, Vanilla Food Variety Expanded, Vanilla Skills Expanded, Alpha Animals, Alpha Biomes, Vanilla Factions Expanded - Insectoids 2
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
+Note : Defs du mod : 663 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 207 entrées en plus du mod seul
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+   188  ThingDef
+   163  RecipeDef
+   108  HediffDef
+    84  PipeSystem.ProcessDef
+    62  ThoughtDef
+    27  ResearchProjectDef
+    15  WorkGiverDef
+     6  QuestScriptDef
+     2  StatDef
+     2  VSE.Expertise.ExpertiseDef
+     1  DesignatorDropdownGroupDef
+     1  JobDef
+     1  ResearchTabDef
+     1  ThingCategoryDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Dubs Bad Hygiene/HygienePatches.xml: DubsBadHygiene.PatchOperationAddDesignator  xpath=*/DesignationCategoryDef[defName = "Temperature"]/specialDesignatorClasses
+
+== Types de def introuvables (DLL absente ?) ==
+  AchievementsExpanded.AchievementTabDef (mod vanillaexpanded.vbrewe) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementDef (mod vanillaexpanded.vbrewe) : type introuvable, repli sur les champs usuels
+  VCE_Fishing.BiomeTempDef (mod vanillaexpanded.vcef) : type introuvable, repli sur les champs usuels
+  VCE_Fishing.FishableTerrainDef (mod vanillaexpanded.vcef) : type introuvable, repli sur les champs usuels
+  VCE_Fishing.FishDef (mod vanillaexpanded.vcef) : type introuvable, repli sur les champs usuels
+  VanillaPsycastsExpanded.PsycasterPathDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.Reward_MapIncident (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
+  VSEWW.RewardDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
+  VanillaRacesExpandedInsector.GenelineGeneDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
+  FactionColonies.BiomeResourceDef (mod sarg.alphabiomes) : type introuvable, repli sur les champs usuels
+
+== Champs texte non marqués ignorés (top 40) ==
+      57  AnimalStatExtension.statToAdd
+      57  AnimalStatExtension.statValues
+      57  AnimalStatExtension.statDescriptions
+       6  CompProperties_AdvancedResourceProcessor.notWorkingKey
+       6  CompProperties_LabelByIngredients_Inverted.prefix
+       3  HediffCompProperties_WhileHavingThoughts.hediffReduction
+       3  CompProperties_AdvancedResourceProcessor.inProgressTexture
+       3  CompProperties_AdvancedResourceProcessor.finishedTexture
+
+== Avertissements ==
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_VenomSpit)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SummonBlackScarab)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SummonBlackSpelopede)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_StrengthenInsect)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SummonBlackSpider)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SummonMammothWorm)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SummonBlackQueen)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SummonHive)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SummonEyeling)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_OcularSprout)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_StrikeEyes)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_EyeEruption)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SummonOcularOriginator)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SummonEyelingHorde)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_GreaterOcularSprout)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_Slice)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_ClawFrenzy)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_DisablingStrike)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_Skewer)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_Charge)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_ChargeAndSkewer)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_EmpBlow)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SpinCut)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_LegSkip)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_KO)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_FatalBlow)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_ChemfuelNodules)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_Hover)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_FungalSkin)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_WebSlinging)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_LightSustenance)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_AcidSpit)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_Laser)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_Electrify)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_Regeneration)
+  ParentName introuvable : BiomesCore_SaltWaterAnimal (def ThingDef/AA_Fangsquid)
+  ParentName introuvable : VG_ResourceBase (def ThingDef/RB_SpunSynthreadSilk)
+  ParentName introuvable : VG_ResourceBase (def ThingDef/RB_SpunHyperweaveSilk)
+  ParentName introuvable : VRE_EvolutionGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_GreaterVileSpit)
+  ParentName introuvable : VRE_EvolutionGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_MechanoidRendingClaws)
+  ParentName introuvable : VRE_MutationGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_EcholocativeFeedbackLoop)
+  ParentName introuvable : VRE_MutationGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_PhotosensitiveExoskeleton)

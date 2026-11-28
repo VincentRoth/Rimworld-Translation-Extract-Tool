@@ -1,0 +1,91 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Keep Converting -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <KC_GizmoKeepConvertingLabel>Keep Converting</KC_GizmoKeepConvertingLabel>
+
+  <!-- EN: Set target to automatically re-use Convert on, until their ideology matches yours. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~109 car. (EN: 82) max=109 -->
+  <KC_GizmoKeepConvertingDesc>Désigner une cible sur laquelle réutiliser automatiquement Convertir, jusqu'à ce que son idéologie corresponde à la vôtre.</KC_GizmoKeepConvertingDesc>
+
+  <!-- EN: Keep Converting: {0} -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <KC_GizmoKeepConvertingCancelLabel>Continuer à convertir : {0}</KC_GizmoKeepConvertingCancelLabel>
+
+  <!-- EN: Click to cancel the target for Keep Converting. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~64 car. (EN: 47) max=64 -->
+  <KC_GizmoKeepConvertingCancelDesc>Cliquez pour annuler la cible de la conversion continue.</KC_GizmoKeepConvertingCancelDesc>
+
+  <!-- EN: Auto-convert cancelled: Target is not human. -->
+  <KC_RemoveTargetNoHumanlike>Conversion auto. annulée : la cible n'est pas humaine.</KC_RemoveTargetNoHumanlike>
+
+  <!-- EN: Auto-convert cancelled: Can not be applied to self. -->
+  <KC_RemoveTargetSelf>Conversion auto. annulée : impossible sur soi-même.</KC_RemoveTargetSelf>
+
+  <!-- EN: Auto-convert cancelled: Target is dead. -->
+  <KC_RemoveTargetDeadTarget>Conversion auto. annulée : la cible est morte.</KC_RemoveTargetDeadTarget>
+
+  <!-- EN: Auto-convert cancelled: Target is in cryptosleep. -->
+  <KC_RemoveTargetCryptosleepTarget>Conversion auto. annulée : la cible est en hypersommeil.</KC_RemoveTargetCryptosleepTarget>
+
+  <!-- EN: Auto-convert cancelled: Target must not be hostile. -->
+  <KC_RemoveTargetHostileTarget>Conversion auto. annulée : la cible ne doit pas être hostile.</KC_RemoveTargetHostileTarget>
+
+  <!-- EN: Auto-convert cancelled: Target has the same ideology now. -->
+  <KC_RemoveTargetTargetHasSameIdeology>Conversion auto. annulée : la cible a maintenant la même idéologie.</KC_RemoveTargetTargetHasSameIdeology>
+
+  <!-- EN: Keep Converting -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <KC_SettingsTitle>Keep Converting</KC_SettingsTitle>
+
+  <!-- EN: Ticks Between Checks: {0} -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <KC_SettingsTicksBetweenChecksLabel>Ticks entre deux vérifications : {0}</KC_SettingsTicksBetweenChecksLabel>
+
+  <!-- EN: (2500 = 1 in-game hour, 60000 = 1 in-game day) -->
+  <!-- Contexte: Description / infobulle -->
+  <KC_SettingsTicksBetweenChecksDesc>(2500 = 1 heure de jeu, 60000 = 1 jour de jeu)</KC_SettingsTicksBetweenChecksDesc>
+
+  <!-- EN: Limit Distance to Trigger Auto Convert -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~52 car. (EN: 38) max=52 -->
+  <KC_SettingsEnableMaxDistanceLabel>Limiter la distance de déclenchement de la conversion auto.</KC_SettingsEnableMaxDistanceLabel>
+
+  <!-- EN: If the Moral Guide is greater than the specified distance away from the Target, they will ignore the Convert action for this check. This is to avoid having the Moral Guide run all over the map to use Convert. -->
+  <!-- Contexte: Description / infobulle -->
+  <KC_SettingsEnableMaxDistanceDesc>Si le guide spirituel est plus loin de la cible que la distance indiquée, il ignore l'action Convertir pour cette vérification. Cela évite que le guide spirituel traverse toute la carte pour convertir.</KC_SettingsEnableMaxDistanceDesc>
+
+  <!-- EN: Max Distance to Target to Trigger Auto Convert (in tiles): {0} -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~83 car. (EN: 62) max=83 -->
+  <KC_SettingsMaxDistanceLabel>Distance max. à la cible pour déclencher la conversion auto. (en cases) : {0}</KC_SettingsMaxDistanceLabel>
+
+  <!-- EN: Allow waking up target -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <KC_SettingsAllowWakeupLabel>Autoriser à réveiller la cible</KC_SettingsAllowWakeupLabel>
+
+  <!-- EN: If unchecked, Moral Guide won't attempt to Convert target, if target is sleeping. -->
+  <!-- Contexte: Description / infobulle -->
+  <KC_SettingsAllowWakeupDesc>Si décoché, le guide spirituel ne tente pas de convertir la cible si elle dort.</KC_SettingsAllowWakeupDesc>
+
+  <!-- EN: Skip Convert if Conversion ritual is ready -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~57 car. (EN: 42) max=57 -->
+  <KC_SettingsSkipWhenConversionRitualOffPenaltyLabel>Ignorer Convertir si le rituel de conversion est prêt</KC_SettingsSkipWhenConversionRitualOffPenaltyLabel>
+
+  <!-- EN: Conversion Ritual has a 20 day penalty period after being held. Enabling this option will disable auto-converting while Conversion Ritual is off penalty. Please note that Conversion Rituals are not automated. -->
+  <!-- Contexte: Description / infobulle -->
+  <KC_SettingsSkipWhenConversionRitualOffPenaltyDesc>Le rituel de conversion a une période de pénalité de 20 jours après avoir été tenu. Activer cette option désactive la conversion auto. tant que le rituel de conversion est hors pénalité. Les rituels de conversion ne sont pas automatisés.</KC_SettingsSkipWhenConversionRitualOffPenaltyDesc>
+
+</LanguageData>

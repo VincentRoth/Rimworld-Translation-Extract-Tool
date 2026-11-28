@@ -1,0 +1,569 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: {0} upset {1} {2}x in a row. -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <RecruitAngerMultiple>{0} a fâché {1} {2} fois de suite.</RecruitAngerMultiple>
+
+  <!-- EN: {0} of {1} is upset with you for recruiting {2} ({3}). -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} -->
+  <RecruitFactionAnger>{0}, de {1}, vous reproche d'avoir recruté {2} ({3}).</RecruitFactionAnger>
+
+  <!-- EN: The members of {0} never heard back of their delegation ({2}). -->
+  <!-- Conserver tels quels : {0} {2} -->
+  <RecruitFactionAngerLeaderless>Les membres de {0} n'ont jamais eu de nouvelles de leur délégation ({2}).</RecruitFactionAngerLeaderless>
+
+  <!-- EN: {0} of {1} never heard back of this delegation ({2}). -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <LostGroupFactionAnger>{0}, de {1}, n'a jamais eu de nouvelles de cette délégation ({2}).</LostGroupFactionAnger>
+
+  <!-- EN: The members of {0} are upset with you for recruiting ({1}). -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <LostGroupFactionAngerLeaderless>Les membres de {0} vous reprochent un recrutement ({1}).</LostGroupFactionAngerLeaderless>
+
+  <!-- EN: {0} of {1} is glad that you took {2} off his hands ({3}). -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} -->
+  <RecruitFactionPlease>{0}, de {1}, se réjouit d'être débarrassé de {2} ({3}).</RecruitFactionPlease>
+
+  <!-- EN: The members of {0} are glad that you took {1} off their hands ({2}). -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <RecruitFactionPleaseLeaderless>Les membres de {0} se réjouissent d'être débarrassés de {1} ({2}).</RecruitFactionPleaseLeaderless>
+
+  <!-- EN: {0} happily decided to join your colony! -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0} -->
+  <MessageGuestRecruitSuccess>{0} a décidé avec joie de rejoindre votre colonie !</MessageGuestRecruitSuccess>
+
+  <!-- EN: {0} has been forced to join your colony! -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0} -->
+  <MessageGuestForcedRecruit>{0} a dû rejoindre votre colonie de force !</MessageGuestForcedRecruit>
+
+  <!-- EN: Chief angered -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <LetterLabelRecruitFactionChiefAnger>Chef fâché</LetterLabelRecruitFactionChiefAnger>
+
+  <!-- EN: Faction angered -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <LetterLabelRecruitFactionAnger>Faction fâchée</LetterLabelRecruitFactionAnger>
+
+  <!-- EN: Chief pleased -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <LetterLabelRecruitFactionChiefPlease>Chef satisfait</LetterLabelRecruitFactionChiefPlease>
+
+  <!-- EN: Faction pleased -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <LetterLabelRecruitFactionPlease>Faction satisfaite</LetterLabelRecruitFactionPlease>
+
+  <!-- EN: {PAWN_labelShort} has enough friends now to be recruited. -->
+  <!-- Conserver tels quels : {PAWN_labelShort} -->
+  <GuestCanBeRecruitedNow>{PAWN_labelShort} a maintenant assez d'amis pour être recruté{PAWN_gender ? : e}.</GuestCanBeRecruitedNow>
+
+  <!-- EN: Offended -->
+  <TextMote_CharmFail>Vexation</TextMote_CharmFail>
+
+  <!-- EN: Charmed -->
+  <TextMote_CharmSuccess>Charme</TextMote_CharmSuccess>
+
+  <!-- EN: They are absolutely amazed by your hospitality! (Score: {1}) -->
+  <!-- Conserver tels quels : {1} -->
+  <VisitorsLeavingGreat>Votre hospitalité les a émerveillés ! (Note : {1})</VisitorsLeavingGreat>
+
+  <!-- EN: They really enjoyed their stay! (Score: {1}) -->
+  <!-- Conserver tels quels : {1} -->
+  <VisitorsLeavingGood>Ils ont vraiment apprécié leur séjour ! (Note : {1})</VisitorsLeavingGood>
+
+  <!-- EN: Their stay was okay. (Score: {1}) -->
+  <!-- Conserver tels quels : {1} -->
+  <VisitorsLeavingNormal>Leur séjour s'est bien passé. (Note : {1})</VisitorsLeavingNormal>
+
+  <!-- EN: They expected more from you. (Score: {1}) -->
+  <!-- Conserver tels quels : {1} -->
+  <VisitorsLeavingBad>Ils attendaient mieux de vous. (Note : {1})</VisitorsLeavingBad>
+
+  <!-- EN: They were awfully disappointed by their stay. (Score: {1}) -->
+  <!-- Conserver tels quels : {1} -->
+  <VisitorsLeavingAwful>Leur séjour les a terriblement déçus. (Note : {1})</VisitorsLeavingAwful>
+
+  <!-- EN: The visitors from {0} are leaving again because it is too cold. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0} -->
+  <MessageVisitorsLeavingCold>Les visiteurs de {0} repartent, car il fait trop froid.</MessageVisitorsLeavingCold>
+
+  <!-- EN: You have sent them away. -->
+  <VisitorsSentAway>Vous les avez congédiés.</VisitorsSentAway>
+
+  <!-- EN: They will visit again in a few days. -->
+  <VisitorsReturnSoon>Ils reviendront dans quelques jours.</VisitorsReturnSoon>
+
+  <!-- EN: They will visit again in a while. -->
+  <VisitorsReturnWhile>Ils reviendront dans un moment.</VisitorsReturnWhile>
+
+  <!-- EN: They won't come back any time soon. -->
+  <VisitorsReturnNotSoon>Ils ne reviendront pas de sitôt.</VisitorsReturnNotSoon>
+
+  <!-- EN: They've had enough of you. -->
+  <VisitorsReturnNot>Ils en ont assez de vous.</VisitorsReturnNot>
+
+  <!-- EN: Visitors from {FACTION_name} have arrived at {WORLDOBJECT_label} (from {1}) -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Conserver tels quels : {FACTION_name} {WORLDOBJECT_label} {1} -->
+  <!-- Limite: ~100 car. (EN: 75) max=100 -->
+  <VisitorsArrivedTitle>Des visiteurs ({FACTION_name}, {1}) sont arrivés : {WORLDOBJECT_label}</VisitorsArrivedTitle>
+
+  <!-- EN: They are afraid to enter your territory for the following reasons:\n{1}\n\nIf you send them away they might stay in the area and come back later. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {1} -->
+  <VisitorsArrivedDesc>Ils ont peur d'entrer sur votre territoire pour les raisons suivantes :\n{1}\n\nSi vous les congédiez, ils resteront peut-être dans les environs et reviendront plus tard.</VisitorsArrivedDesc>
+
+  <!-- EN: Assure safety -->
+  <VisitorsArrivedAccept>Garantir leur sécurité</VisitorsArrivedAccept>
+
+  <!-- EN: Send away -->
+  <VisitorsArrivedRefuse>Renvoyer</VisitorsArrivedRefuse>
+
+  <!-- EN: Refuse visitors until I have guest beds -->
+  <VisitorsArrivedRefuseUntilBeds>Refuser les visiteurs jusqu'à avoir des lits d'invités</VisitorsArrivedRefuseUntilBeds>
+
+  <!-- EN: No guest beds -->
+  <VisitorsArrivedReasonNoBeds>Pas de lit d'invité</VisitorsArrivedReasonNoBeds>
+
+  <!-- EN: Always let them come (don't ask this again) -->
+  <VisitorsArrivedDontAskAgain>Toujours les laisser venir (ne plus demander)</VisitorsArrivedDontAskAgain>
+
+  <!-- EN: {PAWN_labelShort} became a guest -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {PAWN_labelShort} -->
+  <!-- Limite: ~44 car. (EN: 32) max=44 -->
+  <LetterLabelPawnBecameGuest>{PAWN_labelShort} : nouvel invité</LetterLabelPawnBecameGuest>
+
+  <!-- EN: {PAWN_labelShort} joined guests -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {PAWN_labelShort} -->
+  <!-- Limite: ~43 car. (EN: 31) max=43 -->
+  <LetterLabelPawnJoinedGroup>{PAWN_labelShort} rejoint les invités</LetterLabelPawnJoinedGroup>
+
+  <!-- EN: {PAWN_nameDef}, who you rescued, is now a guest and {PAWN_pronoun} will stay for a few more hours. You can wait, send {PAWN_objective} home or recruit {PAWN_objective}.\n\nWhen {PAWN_labelShort} leaves the map safely, {PAWN_possessive} faction will be grateful. -->
+  <!-- Conserver tels quels : {PAWN_nameDef} {PAWN_pronoun} {PAWN_objective} {PAWN_labelShort} {PAWN_possessive} -->
+  <RescuedPawnBecameGuest>{PAWN_nameDef}, à qui vous avez porté secours, fait maintenant partie de vos invités et restera encore quelques heures. Vous pouvez attendre, congédier cette personne ou la recruter.\n\nQuand {PAWN_labelShort} quittera la carte en sécurité, sa faction vous en sera reconnaissante.</RescuedPawnBecameGuest>
+
+  <!-- EN: {PAWN_nameDef}, who you rescued, has joined a visiting group of {PAWN_possessive} faction. When {PAWN_pronoun} leaves the map with them safely, they will be grateful. -->
+  <!-- Conserver tels quels : {PAWN_nameDef} {PAWN_possessive} {PAWN_pronoun} -->
+  <RescuedPawnJoinedGroup>{PAWN_nameDef}, à qui vous avez porté secours, a rejoint un groupe de visiteurs de sa faction. Quand {PAWN_pronoun} quittera la carte avec eux en sécurité, ils vous en seront reconnaissants.</RescuedPawnJoinedGroup>
+
+  <!-- EN: {PAWN_nameDef} is now a guest and {PAWN_pronoun} will stay for a few more hours. You can wait, send {PAWN_objective} home or recruit {PAWN_objective}. -->
+  <!-- Conserver tels quels : {PAWN_nameDef} {PAWN_pronoun} {PAWN_objective} -->
+  <DownedPawnBecameGuest>{PAWN_nameDef} fait maintenant partie de vos invités et restera encore quelques heures. Vous pouvez attendre, congédier cette personne ou la recruter.</DownedPawnBecameGuest>
+
+  <!-- EN: {PAWN_nameDef} has joined a visiting group of {PAWN_possessive} faction. -->
+  <!-- Conserver tels quels : {PAWN_nameDef} {PAWN_possessive} -->
+  <DownedPawnJoinedGroup>{PAWN_nameDef} a rejoint un groupe de visiteurs de sa faction.</DownedPawnJoinedGroup>
+
+  <!-- EN: {PAWN_labelShort} wants to stay -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {PAWN_labelShort} -->
+  <!-- Limite: ~43 car. (EN: 31) max=43 -->
+  <LetterLabelHappyGuestJoins>{PAWN_labelShort} veut rester</LetterLabelHappyGuestJoins>
+
+  <!-- EN: {PAWN_labelShort} of {0} made a deal with {PAWN_possessive} faction to let them join you as an ambassador. It will not worsen the relationship with {PAWN_possessive} faction.\n\nYou have time to decide until they leave. -->
+  <!-- Conserver tels quels : {PAWN_labelShort} {0} {PAWN_possessive} -->
+  <HappyGuestJoins>{PAWN_labelShort}, de {0}, a obtenu de sa faction la permission de vous rejoindre à titre d'ambassade. Cela ne dégradera pas vos relations avec sa faction.\n\nVous avez jusqu'à son départ pour décider.</HappyGuestJoins>
+
+  <!-- EN: A member of {FACTION_name} has bought {ITEM_label} for {1} silver. -->
+  <!-- Conserver tels quels : {FACTION_name} {ITEM_label} {1} -->
+  <GuestBoughtItem>Un membre de {FACTION_name} a acheté {ITEM_label} pour {1} d'argent.</GuestBoughtItem>
+
+  <!-- EN: A member of {FACTION_name} has taken {ITEM_label} for free. -->
+  <!-- Conserver tels quels : {FACTION_name} {ITEM_label} -->
+  <GuestTookFreeItem>Un membre de {FACTION_name} a pris {ITEM_label} gratuitement.</GuestTookFreeItem>
+
+  <!-- EN: Invite for a visit -->
+  <InviteGuests>Inviter en visite</InviteGuests>
+
+  <!-- EN: can't be hostile -->
+  <GuestsCantBeHostile>ne doit pas être hostile</GuestsCantBeHostile>
+
+  <!-- EN: currently not interested in visiting you -->
+  <GuestsDontWantToCome>pas d'envie de vous rendre visite pour l'instant</GuestsDontWantToCome>
+
+  <!-- EN: are already on their way and will arrive in {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <GuestsAlreadyComing>déjà en route, arrivée dans {0}</GuestsAlreadyComing>
+
+  <!-- EN: They are sending a delegation. Expect them to arrive in {0}. -->
+  <!-- Conserver tels quels : {0} -->
+  <GuestsOnTheirWay>Ils envoient une délégation. Elle arrivera dans {0}.</GuestsOnTheirWay>
+
+  <!-- EN: Allowed area -->
+  <AreaToStay>Zone autorisée</AreaToStay>
+
+  <!-- EN: Shopping area -->
+  <AreaToBuy>Zone d'achat</AreaToBuy>
+
+  <!-- EN: No shopping -->
+  <AreaNoShopping>Pas d'achats</AreaNoShopping>
+
+  <!-- EN: This is where guests may sleep and hang out. -->
+  <!-- Contexte: Infobulle -->
+  <AreaToStayTooltip>L'endroit où les invités peuvent dormir et passer le temps.</AreaToStayTooltip>
+
+  <!-- EN: Guests may buy items in this zone. Has to be inside the area of accommodation. -->
+  <!-- Contexte: Infobulle -->
+  <AreaToBuyTooltip>Les invités peuvent acheter des objets dans cette zone. Elle doit se trouver dans la zone de séjour.</AreaToBuyTooltip>
+
+  <!-- EN: Enough friends to recruit: {0}/{1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <FriendsRequirement>Amis requis pour recruter : {0}/{1}</FriendsRequirement>
+
+  <!-- EN: Enough royal friend ranks to recruit: {0}/{1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <SeniorityRequirement>Rangs royaux d'amis requis pour recruter : {0}/{1}</SeniorityRequirement>
+
+  <!-- EN: Relationship damage when recruited: {0} ({1} forced) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <RecruitmentPenalty>Coût du recrutement (relations) : {0} ({1} de force)</RecruitmentPenalty>
+
+  <!-- EN: Try to entertain -->
+  <ImproveRelationship>Tenter de divertir</ImproveRelationship>
+
+  <!-- EN: Try to create friendships -->
+  <MakeFriends>Tenter de créer des amitiés</MakeFriends>
+
+  <!-- EN: Leave alone -->
+  <LeaveAlone>Laisser tranquille</LeaveAlone>
+
+  <!-- EN: Faction goodwill -->
+  <FactionGoodwill>Relations avec la faction</FactionGoodwill>
+
+  <!-- EN: Hospitality -->
+  <Hospitality>Hospitalité</Hospitality>
+
+  <!-- EN: Make Default -->
+  <MakeDefault>Par défaut</MakeDefault>
+
+  <!-- EN: Send away... -->
+  <SendAway>Congédier...</SendAway>
+
+  <!-- EN: Are you sure you want to send the visitors from {FACTION_name} away?\nIf you send them away immediately after appearing, this will have no effect on relations. -->
+  <!-- Conserver tels quels : {FACTION_name} -->
+  <SendAwayQuestion>Voulez-vous vraiment congédier les visiteurs de {FACTION_name} ?\nSi vous les congédiez dès leur arrivée, vos relations n'en souffriront pas.</SendAwayQuestion>
+
+  <!-- EN: Recruit... -->
+  <Recruit>Recruter...</Recruit>
+
+  <!-- EN: This guest can not be recruited (right now). -->
+  <CantRecruit>Cet invité ne peut pas être recruté (pour l'instant).</CantRecruit>
+
+  <!-- EN: This guest can not be recruited by force. -->
+  <CantForceRecruit>Cet invité ne peut pas être recruté de force.</CantForceRecruit>
+
+  <!-- EN: You can recruit {PAWN_nameDef} now.\n\nBecause {PAWN_pronoun} has enough friends, this only costs you {0} points of relationship with {PAWN_possessive} faction.{1}\n\n\nAre you sure you want to recruit {PAWN_objective}? -->
+  <!-- Conserver tels quels : {PAWN_nameDef} {PAWN_pronoun} {0} {PAWN_possessive} {1} {PAWN_objective} -->
+  <RecruitQuestion>Vous pouvez recruter {PAWN_nameDef} maintenant.\n\nComme {PAWN_pronoun} a assez d'amis, cela ne vous coûte que {0} points de relations avec sa faction.{1}\n\n\nVoulez-vous vraiment recruter cette personne ?</RecruitQuestion>
+
+  <!-- EN: Force recruit... -->
+  <ForceRecruit>Recruter de force...</ForceRecruit>
+
+  <!-- EN: You can recruit {PAWN_nameDef} immediately.\n\nBecause {PAWN_pronoun} doesn't have enough friends yet to join you on {PAWN_possessive} own accord, this costs you {0} points of relationship with {PAWN_possessive} faction. This will be less if {PAWN_pronoun} has more friends. {1}{2}\n\n\nAre you sure? -->
+  <!-- Conserver tels quels : {PAWN_nameDef} {PAWN_pronoun} {PAWN_possessive} {0} {1} {2} -->
+  <ForceRecruitQuestion>Vous pouvez recruter {PAWN_nameDef} immédiatement.\n\nComme {PAWN_pronoun} n'a pas encore assez d'amis pour vous rejoindre de son plein gré, cela vous coûte {0} points de relations avec sa faction. Ce coût baisse avec le nombre d'amis. {1}{2}\n\n\nVoulez-vous continuer ?</ForceRecruitQuestion>
+
+  <!-- EN: \n\nThis will cause them to become hostile immediately. -->
+  <ForceRecruitWarning>\n\nSa faction deviendra immédiatement hostile.</ForceRecruitWarning>
+
+  <!-- EN: \n\nThey will trigger {PAWN_possessive} death acidifier. -->
+  <!-- Conserver tels quels : {PAWN_possessive} -->
+  <ForceAcidifierWarning>\n\nSa faction déclenchera son acidificateur mortel.</ForceAcidifierWarning>
+
+  <!-- EN: [PAWN_nameDef] does not like enough of your colonists (opinion > {0}). -->
+  <!-- Conserver tels quels : [PAWN_nameDef] {0} -->
+  <NotEnoughFriends>[PAWN_nameDef] n'apprécie pas assez de vos colons (opinion &gt; {0}).</NotEnoughFriends>
+
+  <!-- EN: [PAWN_nameDef] can now be recruited. -->
+  <!-- Conserver tels quels : [PAWN_nameDef] -->
+  <CanNowBeRecruited>Recrutement possible : [PAWN_nameDef].</CanNowBeRecruited>
+
+  <!-- EN: [PAWN_nameDef] will only join by force. -->
+  <!-- Conserver tels quels : [PAWN_nameDef] -->
+  <OnlyJoinsByForce>[PAWN_nameDef] ne vous rejoindra que de force.</OnlyJoinsByForce>
+
+  <!-- EN: [PAWN_nameDef] can not be recruited. -->
+  <!-- Conserver tels quels : [PAWN_nameDef] -->
+  <CanNeverRecruit>Recrutement impossible : [PAWN_nameDef].</CanNeverRecruit>
+
+  <!-- EN: [PAWN_nameDef] is part of a trading caravan and not a guest. -->
+  <!-- Conserver tels quels : [PAWN_nameDef] -->
+  <IsATrader>[PAWN_nameDef] fait partie d'une caravane marchande et n'est pas un invité.</IsATrader>
+
+  <!-- EN: Your diplomats will try to temporarily improve the guest's mood. Good diplomats are more effective at this. Bad diplomats can anger the guest. -->
+  <!-- Contexte: Infobulle -->
+  <ImproveTooltip>Vos diplomates tentent d'améliorer pour un temps l'humeur de l'invité. Les bons diplomates y arrivent mieux. Les mauvais peuvent le fâcher.</ImproveTooltip>
+
+  <!-- EN: Your diplomats will try to befriend the guest with your other colonists. Good diplomats are more effective at this. Bad diplomats can anger the guest. When the guest has enough friends, he will join your colony. -->
+  <!-- Contexte: Infobulle -->
+  <TryRecruitTooltip>Vos diplomates tentent de lier l'invité d'amitié avec vos autres colons. Les bons diplomates y arrivent mieux. Les mauvais peuvent le fâcher. Quand l'invité aura assez d'amis, il rejoindra votre colonie.</TryRecruitTooltip>
+
+  <!-- EN: Your guest has enough friendships in the colony and can be recruited now. Recruiting causes damage to your relationship with this faction, though. -->
+  <!-- Contexte: Infobulle -->
+  <RecruitTooltip>Votre invité a assez d'amis dans la colonie et peut être recruté maintenant. Le recrutement dégrade toutefois vos relations avec sa faction.</RecruitTooltip>
+
+  <!-- EN: Applies the areas and the entertain settings to all current and future visitors. -->
+  <!-- Contexte: Infobulle -->
+  <MakeDefaultTooltip>Applique les zones et les réglages de divertissement à tous les visiteurs, actuels et futurs.</MakeDefaultTooltip>
+
+  <!-- EN: Instead of waiting for your diplomats to convince this guest, you can also force them to stay. The relationship damage with this faction will be much higher, though. -->
+  <!-- Contexte: Infobulle -->
+  <ForceRecruitTooltip>Au lieu d'attendre que vos diplomates convainquent cet invité, vous pouvez aussi le forcer à rester. Vos relations avec sa faction se dégraderont toutefois bien plus.</ForceRecruitTooltip>
+
+  <!-- EN: Ask the group of this guest to go home again. -->
+  <!-- Contexte: Infobulle -->
+  <SendAwayTooltip>Demande au groupe de cet invité de rentrer chez lui.</SendAwayTooltip>
+
+  <!-- EN: Beds in use: {0}/{1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <BedsFilled>Lits occupés : {0}/{1}</BedsFilled>
+
+  <!-- EN: Map settings... -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MapSettings>Réglages de la carte...</MapSettings>
+
+  <!-- EN: Allow new guests -->
+  <GuestsWelcome>Accepter de nouveaux invités</GuestsWelcome>
+
+  <!-- EN: If you turn this off, no new guest groups will arrive at this colony. -->
+  <!-- Contexte: Infobulle -->
+  <GuestsWelcomeTooltip>Si désactivé, aucun nouveau groupe d'invités n'arrivera dans cette colonie.</GuestsWelcomeTooltip>
+
+  <!-- EN: Refuse guests until guest beds are built -->
+  <RefuseGuestsUntilBeds>Refuser les invités tant qu'il n'y a pas de lits</RefuseGuestsUntilBeds>
+
+  <!-- EN: If you turn this on, no new guest groups will arrive, until you've built guest beds. -->
+  <!-- Contexte: Infobulle -->
+  <RefuseGuestsUntilBedsTooltip>Si activé, aucun nouveau groupe d'invités n'arrivera tant que vous n'aurez pas construit de lits d'invités.</RefuseGuestsUntilBedsTooltip>
+
+  <!-- EN: Guests may take food for free -->
+  <GuestsCanTakeFoodForFree>Nourriture gratuite pour les invités</GuestsCanTakeFoodForFree>
+
+  <!-- EN: If you turn this on, guests may take and eat food from your stockpile for free. -->
+  <!-- Contexte: Infobulle -->
+  <GuestsCanTakeFoodForFreeTooltip>Si activé, les invités peuvent prendre et manger gratuitement la nourriture de vos réserves.</GuestsCanTakeFoodForFreeTooltip>
+
+  <!-- EN: Guests ask if it is safe to come -->
+  <GuestsAskForSafety>Les invités demandent s'ils peuvent venir</GuestsAskForSafety>
+
+  <!-- EN: If you turn this off, guests will not ask if they may come if there is danger present. -->
+  <!-- Contexte: Infobulle -->
+  <GuestsAskForSafetyTooltip>Si désactivé, les invités ne demandent pas s'ils peuvent venir en cas de danger.</GuestsAskForSafetyTooltip>
+
+  <!-- EN: Missing friends -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <StatsReport_MissingFriends>Amis manquants</StatsReport_MissingFriends>
+
+  <!-- EN: Vending machine -->
+  <Hospitality_VendingMachine>Distributeur automatique</Hospitality_VendingMachine>
+
+  <!-- EN: Price: -->
+  <Hospitality_VendingMachinePrice>Prix :</Hospitality_VendingMachinePrice>
+
+  <!-- EN: Contains: -->
+  <Hospitality_VendingMachineContains>Contenu :</Hospitality_VendingMachineContains>
+
+  <!-- EN: Allow guests to use this facility. -->
+  <!-- Contexte: Description / infobulle -->
+  <Hospitality_VendingMachineToggleDesc>Autoriser les invités à utiliser cet équipement.</Hospitality_VendingMachineToggleDesc>
+
+  <!-- EN: Empty at: -->
+  <Hospitality_VendingMachineThreshold>Vider à :</Hospitality_VendingMachineThreshold>
+
+  <!-- EN: Content -->
+  <!-- Auto (mémoire de traduction, autre mod : jaxe.rimhud) : à relire -->
+  <Hospitality_VendingMachineContent>Contenu</Hospitality_VendingMachineContent>
+
+  <!-- EN: guest {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <GuestBedFormat>{0} d'invité</GuestBedFormat>
+
+  <!-- EN: For guests -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <CommandBedSetAsGuestLabel>Pour les invités</CommandBedSetAsGuestLabel>
+
+  <!-- EN: Whether this bed is for guests. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~43 car. (EN: 31) max=43 -->
+  <CommandBedSetAsGuestDesc>Réserve ou non ce lit aux invités.</CommandBedSetAsGuestDesc>
+
+  <!-- EN: Attractiveness: -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <BedGizmoAttractiveness>Attrait :</BedGizmoAttractiveness>
+
+  <!-- EN: These royal titles will accept this bed: -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~54 car. (EN: 40) max=54 -->
+  <BedSatisfiedTitles>Les titres royaux qui accepteront ce lit :</BedSatisfiedTitles>
+
+  <!-- EN: Only one bed -->
+  <BedroomMustBeSingle>Un seul lit</BedroomMustBeSingle>
+
+  <!-- EN: Requirements for the next title:\n- {0} -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~53 car. (EN: 39) max=53 -->
+  <NextTitleRequirements>Conditions du titre suivant :\n- {0}</NextTitleRequirements>
+
+  <!-- EN: Guest can't claim bed -->
+  <!-- Contexte: Alerte (à gauche, sous l'écran) -->
+  <AlertCantClaimBed>Invité sans lit</AlertCantClaimBed>
+
+  <!-- EN: These guests can't afford to claim a bed:\n\n{0}\nProvide cheaper or free beds or gift the guests some silver.\nFactions with a better relationship will bring more silver. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <AlertCantClaimBedDesc>Ces invités n'ont pas les moyens de prendre un lit :\n\n{0}\nProposez des lits moins chers ou gratuits, ou offrez-leur de l'argent.\nLes factions avec de meilleures relations apportent plus d'argent.</AlertCantClaimBedDesc>
+
+  <!-- EN: Not enough guest beds -->
+  <!-- Contexte: Alerte (à gauche, sous l'écran) -->
+  <AlertNotEnoughBeds>Pas assez de lits d'invités</AlertNotEnoughBeds>
+
+  <!-- EN: There are not enough beds for the following pawns:\n\n{0}\nYou should provide more beds for guests. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <AlertNotEnoughBedsDesc>Il n'y a pas assez de lits pour ces personnes :\n\n{0}\nVous devriez prévoir plus de lits d'invités.</AlertNotEnoughBedsDesc>
+
+  <!-- EN: Guest has nothing to eat -->
+  <!-- Contexte: Alerte (à gauche, sous l'écran) -->
+  <AlertHasNoFood>Invité sans nourriture</AlertHasNoFood>
+
+  <!-- EN: These guests have nothing to eat:\n\n{0}\nPut some food on sale, set up a nutrient dispenser as a vending machine or gift the guests some silver or rations. You can also allow guests to take food for free.\nFactions with a better relationship will bring more silver. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <AlertHasNoFoodDesc>Ces invités n'ont rien à manger :\n\n{0}\nMettez de la nourriture en vente, transformez un distributeur de nourriture en distributeur automatique, ou offrez-leur de l'argent ou des rations. Vous pouvez aussi leur donner la nourriture gratuitement.\nLes factions avec de meilleures relations apportent plus d'argent.</AlertHasNoFoodDesc>
+
+  <!-- EN: Disable option limits -->
+  <DisableLimits>Désactiver les limites des options</DisableLimits>
+
+  <!-- EN: When this option is turned on, you can tweak the settings further than recommended for a fair game. -->
+  <!-- Contexte: Description / infobulle -->
+  <DisableLimitsDesc>Si activé, vous pouvez pousser les réglages plus loin que ce qui est conseillé pour un jeu équitable.</DisableLimitsDesc>
+
+  <!-- EN: Disable visitors -->
+  <DisableVisitors>Désactiver les visiteurs</DisableVisitors>
+
+  <!-- EN: You actually hate visitors and wonder why you even have this mod. -->
+  <!-- Contexte: Description / infobulle -->
+  <DisableVisitorsDesc>En fait, vous détestez les visiteurs et vous vous demandez pourquoi vous avez ce mod.</DisableVisitorsDesc>
+
+  <!-- EN: Disable guests helping -->
+  <DisableGuestsHelping>Désactiver l'aide des invités</DisableGuestsHelping>
+
+  <!-- EN: When checked, guests will not perform any work in your colony. -->
+  <!-- Contexte: Description / infobulle -->
+  <DisableGuestsHelpingDesc>Si activé, les invités ne font aucun travail dans votre colonie.</DisableGuestsHelpingDesc>
+
+  <!-- EN: Disable guests helping with art and crafting -->
+  <DisableArtAndCraft>Désactiver l'aide en art et artisanat</DisableArtAndCraft>
+
+  <!-- EN: When checked, guests will not perform any artistic or crafting tasks. -->
+  <!-- Contexte: Description / infobulle -->
+  <DisableArtAndCraftDesc>Si activé, les invités ne font aucune tâche d'art ou d'artisanat.</DisableArtAndCraftDesc>
+
+  <!-- EN: Disable guests helping with operations -->
+  <DisableOperations>Désactiver l'aide aux opérations</DisableOperations>
+
+  <!-- EN: When checked, guests will not perform any medical operations. -->
+  <!-- Contexte: Description / infobulle -->
+  <DisableOperationsDesc>Si activé, les invités n'effectuent aucune opération médicale.</DisableOperationsDesc>
+
+  <!-- EN: Disable guests healing pawns -->
+  <DisableMedical>Désactiver les soins par les invités</DisableMedical>
+
+  <!-- EN: When checked, guests will not perform any tending work. -->
+  <!-- Contexte: Description / infobulle -->
+  <DisableMedicalDesc>Si activé, les invités ne soignent personne.</DisableMedicalDesc>
+
+  <!-- EN: Disable guests leaving gifts -->
+  <DisableGifts>Désactiver les cadeaux des invités</DisableGifts>
+
+  <!-- EN: When checked, guests will never leave items behind when satisfied. -->
+  <!-- Contexte: Description / infobulle -->
+  <DisableGiftsDesc>Si activé, les invités satisfaits ne laissent jamais d'objets derrière eux.</DisableGiftsDesc>
+
+  <!-- EN: Minimum skill for work -->
+  <MinGuestWorkSkill>Compétence minimale pour travailler</MinGuestWorkSkill>
+
+  <!-- EN: The minimum skill a guest needs to have to perform a task when helping out. (recommended: 7) -->
+  <!-- Contexte: Description / infobulle -->
+  <MinGuestWorkSkillDesc>La compétence minimale qu'un invité doit avoir pour aider à une tâche. (conseillé : 7)</MinGuestWorkSkillDesc>
+
+  <!-- EN: Guest group size -->
+  <GuestGroupSize>Taille des groupes d'invités</GuestGroupSize>
+
+  <!-- EN: The size a group of guests can be. (recommended: 1-16) -->
+  <!-- Contexte: Description / infobulle -->
+  <GuestGroupSizeDesc>Le nombre d'invités que peut compter un groupe. (conseillé : 1-16)</GuestGroupSizeDesc>
+
+  <!-- EN: Maximum groups within 3 days -->
+  <MaxIncidentsPer3Days>Groupes maximum en 3 jours</MaxIncidentsPer3Days>
+
+  <!-- EN: The maximum amount of guest groups that can come within 3 days. (recommended: 5) -->
+  <!-- Contexte: Description / infobulle -->
+  <MaxIncidentsPer3DaysDesc>Le nombre maximal de groupes d'invités qui peuvent venir en 3 jours. (conseillé : 5)</MaxIncidentsPer3DaysDesc>
+
+  <!-- EN: Silver multiplier -->
+  <SilverMultiplier>Multiplicateur d'argent</SilverMultiplier>
+
+  <!-- EN: Scales up how much silver guests bring. Higher faction relationship still means more silver. (recommended: 1) -->
+  <!-- Contexte: Description / infobulle -->
+  <SilverMultiplierDesc>Multiplie l'argent qu'apportent les invités. De meilleures relations avec la faction donnent toujours plus d'argent. (conseillé : 1)</SilverMultiplierDesc>
+
+  <!-- EN: Disable guests tab -->
+  <DisableGuestsTab>Désactiver l'onglet des invités</DisableGuestsTab>
+
+  <!-- EN: Hide the guests tab from the main tab bar. -->
+  <!-- Contexte: Description / infobulle -->
+  <DisableGuestsTabDesc>Masque l'onglet des invités dans la barre d'onglets principale.</DisableGuestsTabDesc>
+
+  <!-- EN: Enable purchase notification -->
+  <EnableBuyNotification>Notification d'achat</EnableBuyNotification>
+
+  <!-- EN: Receive a message when a guest buys something. Can be reviewed in the message history. -->
+  <!-- Contexte: Description / infobulle -->
+  <EnableBuyNotificationDesc>Affiche un message quand un invité achète quelque chose. Il reste consultable dans l'historique des messages.</EnableBuyNotificationDesc>
+
+  <!-- EN: Enable enough friends notification -->
+  <EnableRecruitNotification>Notification d'amis suffisants</EnableRecruitNotification>
+
+  <!-- EN: Receive a message when a guest has enough friends to be recruited. -->
+  <!-- Contexte: Description / infobulle -->
+  <EnableRecruitNotificationDesc>Affiche un message quand un invité a assez d'amis pour être recruté.</EnableRecruitNotificationDesc>
+
+  <!-- EN: No friendly inventory spill -->
+  <DisableFriendlyGearDrops>Garder l'inventaire des amis à terre</DisableFriendlyGearDrops>
+
+  <!-- EN: When a friendly pawn is downed, they will no longer drop their inventory. -->
+  <!-- Contexte: Description / infobulle -->
+  <DisableFriendlyGearDropsDesc>Quand une personne amicale est à terre, elle ne lâche plus son inventaire.</DisableFriendlyGearDropsDesc>
+
+  <!-- EN: Show guest tab icon -->
+  <UseIcon>Icône de l'onglet des invités</UseIcon>
+
+  <!-- EN: Show an icon on the guests tab instead of text -->
+  <!-- Contexte: Description / infobulle -->
+  <UseIconDesc>Affiche une icône au lieu du texte sur l'onglet des invités</UseIconDesc>
+
+  <!-- EN: It is recommended to leave this setting on. -->
+  <Hospitality_RecommendedOn>Il est conseillé de laisser ce réglage activé.</Hospitality_RecommendedOn>
+
+  <!-- EN: It is recommended to leave this setting off. -->
+  <Hospitality_RecommendedOff>Il est conseillé de laisser ce réglage désactivé.</Hospitality_RecommendedOff>
+
+  <!-- EN: It is recommended to leave this setting between {0} and {1}. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <Hospitality_RecommendedRange>Il est conseillé de laisser ce réglage entre {0} et {1}.</Hospitality_RecommendedRange>
+
+</LanguageData>

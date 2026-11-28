@@ -1,0 +1,191 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>questName(beggarCount==1)->Saving [beggarSingle]</li>
+    <li>questName(beggarCount==1)->The Salvation of a [beggarSingle]</li>
+    <li>questName(beggarCount>=2)->Helping [beggarPlural]</li>
+    <li>questName(beggarCount>=2)->[beggarPlural] Chased by [enemyFaction_pawnsPlural]</li>
+    <li>beggarSingle->beggar</li>
+    <li>beggarSingle->vagabond</li>
+    <li>beggarSingle->drifter</li>
+    <li>beggarSingle->traveler</li>
+    <li>beggarPlural->[beggarSingle]s</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [beggarSingle] [beggarPlural] [enemyFaction_pawnsPlural] -->
+  <Beggars_Chased.questNameRules.rulesStrings>
+    <li>questName(beggarCount==1)-&gt;Sauver un [beggarSingle]</li>
+    <li>questName(beggarCount==1)-&gt;Le salut d'un [beggarSingle]</li>
+    <li>questName(beggarCount&gt;=2)-&gt;Aider des [beggarPlural]</li>
+    <li>questName(beggarCount&gt;=2)-&gt;Des [beggarPlural] traqués par des [enemyFaction_pawnsPlural]</li>
+    <li>beggarSingle-&gt;mendiant</li>
+    <li>beggarSingle-&gt;vagabond</li>
+    <li>beggarSingle-&gt;errant</li>
+    <li>beggarSingle-&gt;voyageur</li>
+    <li>beggarPlural-&gt;[beggarSingle]s</li>
+  </Beggars_Chased.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>beggarLabelPlural->beggars</li>
+    <li>beggarLabelSingle->beggar</li>
+    <li>travelerInfo(beggarCount==1)->This [beggarLabelSingle] is</li>
+    <li>travelerInfo(beggarCount>=2)->These [beggarLabelPlural] are</li>
+    <li>traverObjective(beggarCount==1)->[beggars0_objective]</li>
+    <li>traverObjective(beggarCount>=2)->them</li>
+    <li>questDescription->[approachInfo].[chaseInfo].[claimInfo].\n\n[moveOnInfo].\n\n[travelerInfo] not part of any faction. If you wish, you can choose to kill, arrest, sell, or harvest [traverObjective], without diplomatic consequences.</li>
+    <li>approachInfo(beggarCount==1)->A poor [beggarLabelSingle] named [beggars0_nameDef] is calling from nearby</li>
+    <li>approachInfo(beggarCount>=2)->A group of poor [beggarLabelPlural] are calling from nearby</li>
+    <li>chaseInfo(beggarCount==1)-> [beggars0_pronoun] is being chased by [enemyFaction_pawnsPlural] from [enemyFaction_name], and begs for safety</li>
+    <li>chaseInfo(beggarCount>=2)-> They are being chased by [enemyFaction_pawnsPlural] from [enemyFaction_name], and they beg for safety</li>
+    <li>claimInfo(beggarCount==1)-> If you accept, you'll have to fight off [enemyFaction_pawnsPluralDef] on [beggars0_possessive] tail</li>
+    <li>claimInfo(beggarCount>=2)-> If you accept, you'll have to fight off [enemyFaction_pawnsPluralDef] on their tail</li>
+    <li>moveOnInfo(beggarCount==1)->[beggars0_nameDef] will stay with you for [stayDurationTicks_duration], then move on</li>
+    <li>moveOnInfo(beggarCount>=2)->The [beggarLabelPlural] will stay with you for [stayDurationTicks_duration], then move on</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [beggarLabelSingle] [beggarLabelPlural] [beggars0_objective] [approachInfo] [chaseInfo] [claimInfo] [moveOnInfo] [travelerInfo] [traverObjective] [beggars0_nameDef] [beggars0_pronoun] [enemyFaction_pawnsPlural] [enemyFaction_name] [enemyFaction_pawnsPluralDef] [beggars0_possessive] [stayDurationTicks_duration] -->
+  <Beggars_Chased.questDescriptionRules.rulesStrings>
+    <li>beggarLabelPlural-&gt;mendiants</li>
+    <li>beggarLabelSingle-&gt;mendiant</li>
+    <li>travelerInfo(beggarCount==1)-&gt;Ce [beggarLabelSingle] n'appartient</li>
+    <li>travelerInfo(beggarCount&gt;=2)-&gt;Ces [beggarLabelPlural] n'appartiennent</li>
+    <li>traverObjective(beggarCount==1)-&gt;[beggars0_nameDef]</li>
+    <li>traverObjective(beggarCount&gt;=2)-&gt;ces [beggarLabelPlural]</li>
+    <li>questDescription-&gt;[approachInfo].[chaseInfo].[claimInfo].\n\n[moveOnInfo].\n\n[travelerInfo] à aucune faction. Si vous le souhaitez, vous pouvez choisir de tuer, d'arrêter, de vendre [traverObjective] ou d'en prélever les organes, sans conséquence diplomatique.</li>
+    <li>approachInfo(beggarCount==1)-&gt;Un pauvre [beggarLabelSingle] nommé [beggars0_nameDef] vous appelle depuis les environs</li>
+    <li>approachInfo(beggarCount&gt;=2)-&gt;Un groupe de pauvres [beggarLabelPlural] vous appelle depuis les environs</li>
+    <li>chaseInfo(beggarCount==1)-&gt; Des [enemyFaction_pawnsPlural] de [enemyFaction_name] sont à ses trousses, et [beggars0_pronoun] vous supplie de lui offrir un refuge</li>
+    <li>chaseInfo(beggarCount&gt;=2)-&gt; Des [enemyFaction_pawnsPlural] de [enemyFaction_name] sont à leurs trousses, et ils vous supplient de leur offrir un refuge</li>
+    <li>claimInfo(beggarCount==1)-&gt; Si vous acceptez, vous devrez repousser [enemyFaction_pawnsPluralDef] lancés à sa poursuite</li>
+    <li>claimInfo(beggarCount&gt;=2)-&gt; Si vous acceptez, vous devrez repousser [enemyFaction_pawnsPluralDef] lancés à leur poursuite</li>
+    <li>moveOnInfo(beggarCount==1)-&gt;[beggars0_nameDef] restera chez vous [stayDurationTicks_duration], puis reprendra la route</li>
+    <li>moveOnInfo(beggarCount&gt;=2)-&gt;Les [beggarLabelPlural] resteront chez vous [stayDurationTicks_duration], puis reprendront la route</li>
+  </Beggars_Chased.questDescriptionRules.rulesStrings>
+
+  <!-- EN: 
+    <li>beggarsPronoun(beggarCount==1)->[beggars0_pronoun]</li>
+    <li>beggarsPronoun(beggarCount>=2)->they</li>
+    <li>beggarsObjective(beggarCount==1)->[beggars0_objective]</li>
+    <li>beggarsObjective(beggarCount>=2)->them</li>
+    <li>hasHave(beggarCount==1)->has</li>
+    <li>hasHave(beggarCount>=2)->have</li>
+    <li>wasWere(beggarCount==1)->was</li>
+    <li>wasWere(beggarCount>=2)->were</li>
+    <li>beggarsLabel->beggar</li>
+    <li>beggarsLabelPlural->beggars</li>
+    <li>beggarLabelSingleOrPlural(beggarCount==1)->beggar</li>
+    <li>beggarLabelSingleOrPlural(beggarCount>=2)->beggars</li>
+    <li>charityUnhappy->Colonists with charitable beliefs will be unhappy.</li>
+    <li>lastOrNot(beggarCount==1)-></li>
+    <li>lastOrNot(beggarCount>=2)->last</li>
+    <li>letterLabelBeggarsBetrayed->[beggarLabelSingleOrPlural] betrayed</li>
+    <li>letterTextBeggarsBetrayed->The [beggarLabelSingleOrPlural] who [wasWere] seeking your charity [hasHave] been betrayed. Colonists with charitable beliefs will be unhappy.</li>
+    <li>beggarsArriveLetterLabel->[beggarLabelSingleOrPlural] arrived</li>
+    <li>beggarsArriveLetterText->The [beggarLabelSingleOrPlural] [hasHave] arrived, and the [enemyFaction_pawnsPlural] are close behind [beggarsObjective]. [beggarsPronoun] will stay with you for [stayDurationTicks_duration] so [beggarsPronoun] can rest and repay you with labor.</li>
+    <li>appalledButNoAction->The {PAWNSALIVECOUNT_multiple ? others seem : last [beggarsLabel] is} appalled at this, but {PAWNSALIVECOUNT_multiple ? are: is} not taking action against you.</li>
+    <li>othersWillNotAccept->The {PAWNSALIVECOUNT_multiple ? others are : last [beggarsLabel] is} not willing to accept this</li>
+    <li>turnedViolent->[othersWillNotAccept], and {PAWNSALIVECOUNT_multiple ? have : has } turned violently against you.</li>
+    <li>decidedToLeave->[othersWillNotAccept], and {PAWNSALIVECOUNT_multiple ? have : has } decided to leave.</li>
+    <li>whoAskedToStay->who asked to stay with you</li>
+    <li>oneOfThe->one of the desperate [beggarFaction_pawnsPlural] who asked to stay with you</li>
+    <li>questOver->The quest '[resolvedQuestName]' is over.</li>
+    <li>letterIntroDeath->{SUBJECT_definite}, [oneOfThe] has died.</li>
+    <li>beggarDiedMemoryThoughtLetterLabel->[beggarsLabel] died: Anger</li>
+    <li>beggarDiedMemoryThoughtLetterText->[letterIntroDeath] [charityUnhappy]\n\n[appalledButNoAction]</li>
+    <li>beggarDiedAttackPlayerLetterLabel->[beggarsLabel] died: Revenge</li>
+    <li>beggarDiedAttackPlayerLetterText->[letterIntroDeath] [charityUnhappy]\n\n[turnedViolent]</li>
+    <li>beggarDiedLeaveMapLetterLabel->[beggarsLabel] died: Departure</li>
+    <li>beggarDiedLeaveMapLetterText->[letterIntroDeath] [charityUnhappy]\n\n[decidedToLeave]</li>
+    <li>beggarsAllDiedLetterLabel->Quest failed</li>
+    <li>beggarsAllDiedLetterText->{SUBJECT_definite}, the [lastOrNot] desperate [beggarFaction_pawnSingular] [whoAskedToStay], has died. [charityUnhappy]\n\n[questOver]</li>
+    <li>letterIntroArrested->You arrested {SUBJECT_definite}, [oneOfThe].</li>
+    <li>beggarArrestedMemoryThoughtLetterLabel->[beggarsLabel] arrested: Anger</li>
+    <li>beggarArrestedMemoryThoughtLetterText->[letterIntroArrested] [charityUnhappy]\n\n[appalledButNoAction]</li>
+    <li>beggarArrestedAttackPlayerLetterLabel->[beggarsLabel] arrested: Revenge</li>
+    <li>beggarArrestedAttackPlayerLetterText->[letterIntroArrested] [charityUnhappy]\n\n[turnedViolent]</li>
+    <li>beggarArrestedLeaveMapLetterLabel->[beggarsLabel] arrested: Departure</li>
+    <li>beggarArrestedLeaveMapLetterText->[letterIntroArrested] [charityUnhappy]\n\n[decidedToLeave]</li>
+    <li>beggarsAllArrestedLetterLabel->Quest failed</li>
+    <li>beggarsAllArrestedLetterText->You arrested {SUBJECT_definite}, the [lastOrNot] desperate [beggarFaction_pawnSingular] [whoAskedToStay]. [charityUnhappy]\n\n[questOver]</li>
+    <li>letterIntroViolated->{SUBJECT_definite}, [oneOfThe], was violated by surgery. Colonists with charitable beliefs will be unhappy.</li>
+    <li>beggarViolatedMemoryThoughtLetterLabel->[beggarsLabel] violated: Anger</li>
+    <li>beggarViolatedMemoryThoughtLetterText->[letterIntroViolated] [charityUnhappy]\n\n[appalledButNoAction]</li>
+    <li>beggarViolatedAttackPlayerLetterLabel->[beggarsLabel] violated: Revenge</li>
+    <li>beggarViolatedAttackPlayerLetterText->[letterIntroViolated] [charityUnhappy]\n\n[turnedViolent]</li>
+    <li>beggarViolatedLeaveMapLetterLabel->[beggarsLabel] arrested: Departure</li>
+    <li>beggarViolatedLeaveMapLetterText->[letterIntroViolated] [charityUnhappy]\n\n[decidedToLeave]</li>
+    <li>beggarsLeavingLetterLabel->[beggarLabelSingleOrPlural] leaving</li>
+    <li>beggarsLeavingLetterText->[beggars0_nameDef] thanks you for keeping [beggarsObjective] safe and allowing [beggarsObjective] to stay at [map_definite] for these [stayDurationTicks_duration]. [beggars0_pronoun] is now moving on with [beggars0_possessive] people.\n\n[beggars0_nameDef] says [beggars0_pronoun] won't forget what you've done.</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [beggars0_pronoun] [beggars0_objective] [beggarLabelSingleOrPlural] [wasWere] [hasHave] [enemyFaction_pawnsPlural] [beggarsObjective] [beggarsPronoun] [stayDurationTicks_duration] {PAWNSALIVECOUNT_multiple ? others seem : last [beggarsLabel] is} {PAWNSALIVECOUNT_multiple ? are: is} {PAWNSALIVECOUNT_multiple ? others are : last [beggarsLabel] is} [othersWillNotAccept] {PAWNSALIVECOUNT_multiple ? have : has } [beggarFaction_pawnsPlural] [resolvedQuestName] {SUBJECT_definite} [oneOfThe] [beggarsLabel] [letterIntroDeath] [charityUnhappy] [appalledButNoAction] [turnedViolent] [decidedToLeave] [lastOrNot] [beggarFaction_pawnSingular] [whoAskedToStay] [questOver] [letterIntroArrested] [letterIntroViolated] [beggars0_nameDef] [map_definite] [beggars0_possessive] -->
+  <Beggars_Chased.questContentRules.rulesStrings>
+    <li>beggarsPronoun(beggarCount==1)-&gt;[beggars0_pronoun]</li>
+    <li>beggarsPronoun(beggarCount&gt;=2)-&gt;ils</li>
+    <li>beggarsObjective(beggarCount==1)-&gt;[beggars0_objective]</li>
+    <li>beggarsObjective(beggarCount&gt;=2)-&gt;eux</li>
+    <li>hasHave(beggarCount==1)-&gt;a</li>
+    <li>hasHave(beggarCount&gt;=2)-&gt;ont</li>
+    <li>wasWere(beggarCount==1)-&gt;était venu</li>
+    <li>wasWere(beggarCount&gt;=2)-&gt;étaient venus</li>
+    <li>leLes(beggarCount==1)-&gt;Le</li>
+    <li>leLes(beggarCount&gt;=2)-&gt;Les</li>
+    <li>sPl(beggarCount==1)-&gt;</li>
+    <li>sPl(beggarCount&gt;=2)-&gt;s</li>
+    <li>estSont(beggarCount==1)-&gt;est</li>
+    <li>estSont(beggarCount&gt;=2)-&gt;sont</li>
+    <li>resterVerb(beggarCount==1)-&gt;restera</li>
+    <li>resterVerb(beggarCount&gt;=2)-&gt;resteront</li>
+    <li>pouvoirVerb(beggarCount==1)-&gt;pourra</li>
+    <li>pouvoirVerb(beggarCount&gt;=2)-&gt;pourront</li>
+    <li>sesLeurs(beggarCount==1)-&gt;ses</li>
+    <li>sesLeurs(beggarCount&gt;=2)-&gt;leurs</li>
+    <li>beggarsLabel-&gt;mendiant</li>
+    <li>beggarsLabelPlural-&gt;mendiants</li>
+    <li>beggarLabelSingleOrPlural(beggarCount==1)-&gt;mendiant</li>
+    <li>beggarLabelSingleOrPlural(beggarCount&gt;=2)-&gt;mendiants</li>
+    <li>charityUnhappy-&gt;Les colons aux croyances charitables seront mécontents.</li>
+    <li>lastOrNot(beggarCount==1)-&gt;</li>
+    <li>lastOrNot(beggarCount&gt;=2)-&gt;dernier</li>
+    <li>letterLabelBeggarsBetrayed-&gt;[beggarLabelSingleOrPlural] trahi[sPl]</li>
+    <li>letterTextBeggarsBetrayed-&gt;[leLes] [beggarLabelSingleOrPlural] qui [wasWere] chercher votre charité [hasHave] été trahi[sPl]. Les colons aux croyances charitables seront mécontents.</li>
+    <li>beggarsArriveLetterLabel-&gt;Arrivée de [beggarLabelSingleOrPlural]</li>
+    <li>beggarsArriveLetterText-&gt;[leLes] [beggarLabelSingleOrPlural] [estSont] arrivé[sPl], et [enemyFaction_pawnsPluralDef] sont sur [sesLeurs] talons. [beggarsPronoun] [resterVerb] chez vous [stayDurationTicks_duration] pour se reposer et vous rendre la pareille en travaillant.</li>
+    <li>appalledButNoAction-&gt;{PAWNSALIVECOUNT_multiple ? Les autres semblent consternés, mais ne s'en prennent : Le dernier [beggarsLabel] est consterné, mais ne s'en prend} pas à vous.</li>
+    <li>othersWillNotAccept-&gt;{PAWNSALIVECOUNT_multiple ? Les autres refusent : Le dernier [beggarsLabel] refuse} de l'accepter</li>
+    <li>turnedViolent-&gt;[othersWillNotAccept], et {PAWNSALIVECOUNT_multiple ? se sont retournés : s'est retourné} violemment contre vous.</li>
+    <li>decidedToLeave-&gt;[othersWillNotAccept], et {PAWNSALIVECOUNT_multiple ? ont : a} décidé de partir.</li>
+    <li>whoAskedToStay-&gt;qui avait demandé à rester chez vous</li>
+    <li>oneOfThe-&gt;l'un des [beggarFaction_pawnsPlural] désespérés qui avaient demandé à rester chez vous</li>
+    <li>questOver-&gt;La quête « [resolvedQuestName] » est terminée.</li>
+    <li>letterIntroDeath-&gt;{SUBJECT_definite}, [oneOfThe], est mort.</li>
+    <li>beggarDiedMemoryThoughtLetterLabel-&gt;[beggarsLabel] mort : colère</li>
+    <li>beggarDiedMemoryThoughtLetterText-&gt;[letterIntroDeath] [charityUnhappy]\n\n[appalledButNoAction]</li>
+    <li>beggarDiedAttackPlayerLetterLabel-&gt;[beggarsLabel] mort : vengeance</li>
+    <li>beggarDiedAttackPlayerLetterText-&gt;[letterIntroDeath] [charityUnhappy]\n\n[turnedViolent]</li>
+    <li>beggarDiedLeaveMapLetterLabel-&gt;[beggarsLabel] mort : départ</li>
+    <li>beggarDiedLeaveMapLetterText-&gt;[letterIntroDeath] [charityUnhappy]\n\n[decidedToLeave]</li>
+    <li>beggarsAllDiedLetterLabel-&gt;Quête échouée</li>
+    <li>beggarsAllDiedLetterText-&gt;{SUBJECT_definite}, [lastOrNot] [beggarFaction_pawnSingular] désespéré [whoAskedToStay], est mort. [charityUnhappy]\n\n[questOver]</li>
+    <li>letterIntroArrested-&gt;Vous avez arrêté {SUBJECT_definite}, [oneOfThe].</li>
+    <li>beggarArrestedMemoryThoughtLetterLabel-&gt;[beggarsLabel] arrêté : colère</li>
+    <li>beggarArrestedMemoryThoughtLetterText-&gt;[letterIntroArrested] [charityUnhappy]\n\n[appalledButNoAction]</li>
+    <li>beggarArrestedAttackPlayerLetterLabel-&gt;[beggarsLabel] arrêté : vengeance</li>
+    <li>beggarArrestedAttackPlayerLetterText-&gt;[letterIntroArrested] [charityUnhappy]\n\n[turnedViolent]</li>
+    <li>beggarArrestedLeaveMapLetterLabel-&gt;[beggarsLabel] arrêté : départ</li>
+    <li>beggarArrestedLeaveMapLetterText-&gt;[letterIntroArrested] [charityUnhappy]\n\n[decidedToLeave]</li>
+    <li>beggarsAllArrestedLetterLabel-&gt;Quête échouée</li>
+    <li>beggarsAllArrestedLetterText-&gt;Vous avez arrêté {SUBJECT_definite}, [lastOrNot] [beggarFaction_pawnSingular] désespéré [whoAskedToStay]. [charityUnhappy]\n\n[questOver]</li>
+    <li>letterIntroViolated-&gt;{SUBJECT_definite}, [oneOfThe], a subi une opération contre son gré. Les colons aux croyances charitables seront mécontents.</li>
+    <li>beggarViolatedMemoryThoughtLetterLabel-&gt;[beggarsLabel] opéré de force : colère</li>
+    <li>beggarViolatedMemoryThoughtLetterText-&gt;[letterIntroViolated] [charityUnhappy]\n\n[appalledButNoAction]</li>
+    <li>beggarViolatedAttackPlayerLetterLabel-&gt;[beggarsLabel] opéré de force : vengeance</li>
+    <li>beggarViolatedAttackPlayerLetterText-&gt;[letterIntroViolated] [charityUnhappy]\n\n[turnedViolent]</li>
+    <li>beggarViolatedLeaveMapLetterLabel-&gt;[beggarsLabel] opéré de force : départ</li>
+    <li>beggarViolatedLeaveMapLetterText-&gt;[letterIntroViolated] [charityUnhappy]\n\n[decidedToLeave]</li>
+    <li>beggarsLeavingLetterLabel-&gt;Départ de [beggarLabelSingleOrPlural]</li>
+    <li>beggarsLeavingLetterText-&gt;[beggars0_nameDef] vous remercie d'avoir assuré [sesLeurs] sécurité et de [beggarsObjective] avoir laissé séjourner à [map_definite] pendant [stayDurationTicks_duration]. [beggars0_pronoun] reprend maintenant la route avec les siens.\n\n[beggars0_nameDef] assure n'oublier jamais ce que vous avez fait.</li>
+  </Beggars_Chased.questContentRules.rulesStrings>
+
+</LanguageData>

@@ -1,0 +1,102 @@
+﻿Mod : Mighty Persona Bond Forge Patch Mod [daria40k.mightypersonabondforgepatch]  — version jeu 1.6
+Entrées defs : 8300, Keyed : 0
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Persona Bond Forge, XML Extensions, Vanilla Expanded Framework
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
+Note : Defs du mod : 8308 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 8258 entrées en plus du mod seul
+Note : Aucun dossier Languages/English/Keyed dans le mod.
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+  5022  RecipeDef
+  3019  ThingDef
+   228  XmlExtensions.SettingsMenuDef
+    12  ThingCategoryDef
+     7  OgsLasers.LaserBeamDef
+     4  FlangoHediffBullets.ThingDef_HediffBullet
+     3  WorkGiverDef
+     3  VOV_SmokeTrail.BulletWithTrailDef
+     2  VOV_Raygun.WeapRayDef
+
+== Types de def introuvables (DLL absente ?) ==
+  Rimlaser.LaserGunDef (mod statistno1.personabond) : type introuvable, repli sur les champs usuels
+  Rimlaser.LaserBeamDef (mod statistno1.personabond) : type introuvable, repli sur les champs usuels
+  Rimlaser.SpinningLaserGunDef (mod statistno1.personabond) : type introuvable, repli sur les champs usuels
+  OgsLasers.LaserBeamDef (mod daria40k.mightypersonabondforgepatch) : type introuvable, repli sur les champs usuels
+  FlangoHediffBullets.ThingDef_HediffBullet (mod daria40k.mightypersonabondforgepatch) : type introuvable, repli sur les champs usuels
+  VOV_SmokeTrail.BulletWithTrailDef (mod daria40k.mightypersonabondforgepatch) : type introuvable, repli sur les champs usuels
+  VOV_Raygun.WeapRayDef (mod daria40k.mightypersonabondforgepatch) : type introuvable, repli sur les champs usuels
+
+== Champs texte non marqués ignorés (top 40) ==
+     439  SettingContainer.key
+     439  KeyedSettingContainer.defaultValue
+      18  SettingContainer.tKey
+       9  Tab.tKey
+       4  VerbProperties.commandIcon
+       4  VerbCompProperties_Switch.switchIcon
+       3  SettingsMenuDef.modId
+
+== Avertissements ==
+  Patch illisible C:\Program Files (x86)\Steam\steamapps\workshop\content\294100\2802598983\1.6\Patches\Destiny2ExoticWeapons.xml: Invalid character in the given encoding. Line 80, position 97.
+  Patch illisible C:\Program Files (x86)\Steam\steamapps\workshop\content\294100\2802598983\1.6\Patches\Destiny2WeaponPackageFusionRifle.xml: Invalid character in the given encoding. Line 16, position 23.
+  Patch illisible C:\Program Files (x86)\Steam\steamapps\workshop\content\294100\2802598983\1.6\Patches\PlanetSideEndeavorWeapons.xml: Invalid character in the given encoding. Line 115, position 26.
+  Patch illisible C:\Program Files (x86)\Steam\steamapps\workshop\content\294100\2802598983\1.6\Patches\VanillaWeaponsExpandedBioferrite.xml: Invalid character in the given encoding. Line 235, position 132.
+  Patch illisible C:\Program Files (x86)\Steam\steamapps\workshop\content\294100\2802598983\Mods\1.6\PersonaBondForge\Patches\RecipeDef\PBF_Destiny2WeaponPackageFusionRifle.xml: Invalid character in the given encoding. Line 16, position 20.
+  Patch illisible C:\Program Files (x86)\Steam\steamapps\workshop\content\294100\2802598983\Mods\1.6\PersonaBondForge\Patches\RecipeDef\PBF_MoritzsLegendaryWeaponsContinued.xml: Invalid character in the given encoding. Line 131, position 26.
+  Patch illisible C:\Program Files (x86)\Steam\steamapps\workshop\content\294100\2802598983\Mods\1.6\PersonaBondForge\Patches\RecipeDef\PBF_PlanetSideEndeavorWeapons.xml: Invalid character in the given encoding. Line 68, position 23.
+  Patch illisible C:\Program Files (x86)\Steam\steamapps\workshop\content\294100\2802598983\Mods\1.6\ObsidiaExpansion\Patches\RecipeDef\OE_Destiny2WeaponPackageFusionRifle.xml: Invalid character in the given encoding. Line 16, position 20.
+  Patch illisible C:\Program Files (x86)\Steam\steamapps\workshop\content\294100\2802598983\Mods\1.6\ObsidiaExpansion\Patches\RecipeDef\OE_MoritzsLegendaryWeaponsContinued.xml: Invalid character in the given encoding. Line 246, position 26.
+  Patch illisible C:\Program Files (x86)\Steam\steamapps\workshop\content\294100\2802598983\Mods\1.6\ObsidiaExpansion\Patches\RecipeDef\OE_PlanetSideEndeavorWeapons.xml: Invalid character in the given encoding. Line 120, position 23.
+  ParentName introuvable : JDSExiledDawnBullet (def ThingDef/PBF_ThingDef_Bullet_Low_Plasma)
+  ParentName introuvable : JDSExiledDawnBullet (def ThingDef/Bonded_Mid_Density_Plasma_Bullet)
+  ParentName introuvable : JDSExiledDawnBullet (def ThingDef/Bonded_High_Density_Plasma_Bullet)
+  ParentName introuvable : JDSExiledDawnBullet (def ThingDef/Bonded_Rail_Plasma_Bullet)
+  ParentName introuvable : JDSExiledDawnBullet (def ThingDef/Bonded_Mini_Plasma_Bullet)
+  ParentName introuvable : BaseLaserGun (def ThingDef/PBF_ThingDef_Weapon_Rimlaser_LaserRifle)
+  ParentName introuvable : Bullet_LaserColored (def ThingDef/PBF_ThingDef_Bullet_LaserRifle)
+  ParentName introuvable : BaseLaserGun (def ThingDef/PBF_ThingDef_Weapon_Rimlaser_LaserPistol)
+  ParentName introuvable : Bullet_LaserColored (def ThingDef/PBF_ThingDefBullet_LaserPistol)
+  ParentName introuvable : BaseLaserGun (def ThingDef/PBF_ThingDef_Weapon_Rimlaser_LaserHeavy)
+  ParentName introuvable : Bullet_LaserColored (def ThingDef/PBF_ThingDefBullet_LaserHeavy)
+  ParentName introuvable : BaseLaserGun (def ThingDef/PBF_ThingDef_Weapon_Rimlaser_LaserIncendiary)
+  ParentName introuvable : Bullet_LaserInc (def ThingDef/PBF_ThingDef_Bullet_LaserIncendiary)
+  ParentName introuvable : BaseLaserGun (def ThingDef/PBF_ThingDef_Weapon_Rimlaser_LaserSniper)
+  ParentName introuvable : Bullet_LaserColored (def ThingDef/PBF_ThingDef_Bullet_LaserSniper)
+  ParentName introuvable : BaseLaserGun (def ThingDef/PBF_ThingDef_Weapon_Rimlaser_LaserMinigun)
+  ParentName introuvable : Bullet_LaserColored (def ThingDef/PBF_ThingDef_Bullet_LaserMinigun)
+  ParentName introuvable : BaseNonMakeableLaserGun (def ThingDef/PBF_ThingDef_Weapon_Rimlaser_DeathRay)
+  ParentName introuvable : Bullet_LaserDeathRay (def ThingDef/PBF_ThingDef_Bullet_DeathRay)
+  ParentName introuvable : BaseLaserGun (def ThingDef/PBF_ThingDef_Weapon_Rimlaser_TeslaGun)
+  ParentName introuvable : Bullet_LaserGeneric (def ThingDef/PBF_ThingDef_Bullet_Tesla)
+  ParentName introuvable : VWEL_Bullet_LaserGeneric (def ThingDef/PBF_ThingDef_VWEL_Bullet_LaserRifle)
+  ParentName introuvable : VWEL_Bullet_LaserGeneric (def ThingDef/PBF_ThingDef_VWEL_Bullet_LaserShotgun)
+  ParentName introuvable : VWEL_Bullet_LaserGeneric (def ThingDef/PBF_ThingDef_VWEL_Bullet_LaserSniperRifle)
+  ParentName introuvable : VWEL_Bullet_LaserGeneric (def ThingDef/PBF_ThingDef_VWEL_Bullet_LaserMinigun)
+  ParentName introuvable : VWEL_Bullet_LaserGeneric (def ThingDef/PBF_ThingDef_VWEL_Bullet_TeslaGun)
+  ParentName introuvable : MPBFPM_ShellBase (def ThingDef/MPBFPM_MakeableShellBase_AT)
+  ParentName introuvable : Laser_Guns_Bullet (def ThingDef/Bullet_Laser_Pistol_Bond)
+  ParentName introuvable : Laser_Guns_Bullet (def ThingDef/Bullet_Laser_SMG_Bond)
+  ParentName introuvable : Laser_Guns_Bullet (def ThingDef/Bullet_Laser_Rifle_Bond)
+  ParentName introuvable : Laser_Guns_Bullet (def ThingDef/Bullet_Laser_Sniper_Bond)
+  ParentName introuvable : Laser_Guns_Bullet (def ThingDef/Bullet_Laser_LMG_Bond)
+  ParentName introuvable : Laser_Guns_Bullet (def ThingDef/Bullet_Laser_MG_Bond)
+  ParentName introuvable : BS_RandyRayShot (def ThingDef/BS_RandyRayShotMKII_Bond)
+  ParentName introuvable : Bullet_LaserGeneric (def ThingDef/Bullet_LaserBeam_Bond)
+  ParentName introuvable : Bullet_LaserGeneric (def ThingDef/Bullet_LaserPistolBeam_Bond)
+  ParentName introuvable : Bullet_LaserGeneric (def ThingDef/Bullet_LaserLanceBeam_Bond)
+  ParentName introuvable : Bullet_LaserGeneric (def ThingDef/Bullet_GraserBeam_Bond)
+  ParentName introuvable : Bullet_LaserGeneric (def ThingDef/Bullet_GraserPistolBeam_Bond)
+  ParentName introuvable : VOV_Typhon_Ray (def ThingDef/VOV_Typhon_Ray_L_Bond)
+  ParentName introuvable : VOV_Typhon_Ray (def ThingDef/VOV_Typhon_Ray_M_Bond)
+  ParentName introuvable : VOV_Typhon_Ray (def ThingDef/VOV_Typhon_Ray_H_Bond)
+  ParentName introuvable : VOV_Taurus_Ray (def ThingDef/VOV_Taurus_Ray_L_Bond)
+  ParentName introuvable : VOV_Taurus_Ray (def ThingDef/VOV_Taurus_Ray_M_Bond)
+  ParentName introuvable : VOV_Taurus_Ray (def ThingDef/VOV_Taurus_Ray_H_Bond)
+  ParentName introuvable : VOV_Triton_Ray (def ThingDef/VOV_Triton_Ray_L_Bond)
+  ParentName introuvable : VOV_Triton_Ray (def ThingDef/VOV_Triton_Ray_M_Bond)
+  ParentName introuvable : VOV_Triton_Ray (def ThingDef/VOV_Triton_Ray_H_Bond)
+  ParentName introuvable : VOV_Tigris_Ray (def ThingDef/VOV_Tigris_Ray_L_Bond)
+  ParentName introuvable : VOV_Tigris_Ray (def ThingDef/VOV_Tigris_Ray_M_Bond)
+  ParentName introuvable : VOV_Tigris_Ray (def ThingDef/VOV_Tigris_Ray_H_Bond)
+  ParentName introuvable : VOV_Tapir_Ray (def ThingDef/VOV_Tapir_Ray_L_Bond)
+  ParentName introuvable : VOV_Tapir_Ray (def ThingDef/VOV_Tapir_Ray_M_Bond)

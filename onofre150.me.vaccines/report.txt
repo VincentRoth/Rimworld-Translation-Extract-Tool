@@ -1,0 +1,56 @@
+﻿Mod : Medical Expansion - Vaccines [onofre150.me.vaccines]  — version jeu 1.6
+Entrées defs : 2350, Keyed : 47
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Ushankas Biological Warfare, More Archotech Garbage (Continued), Adaptive Storage Framework
+Note : Defs du mod : 2350 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 1517 entrées en plus du mod seul
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+   903  RecipeDef
+   694  ThingDef
+   650  HediffDef
+    38  ThoughtDef
+    31  ResearchProjectDef
+    10  PreceptDef
+     9  MedicalExpansionVaccines.EpidemiologyCampaignDef
+     4  ThingCategoryDef
+     3  TraitDef
+     3  WorkGiverDef
+     2  MainButtonDef
+     1  JobDef
+     1  ResearchTabDef
+     1  IssueDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Adaptive Storage Framework/AdjustStoredWeaponRotation.xml: PostInheritanceOperation.Patch
+  Adaptive Storage Framework/EnhanceFixedStorageSettings.xml: PostInheritanceOperation.Patch
+
+== Types de def introuvables (DLL absente ?) ==
+  SaveOurShip2.ArchoGiftDef (mod zal.morearchotechgarbage) : type introuvable, repli sur les champs usuels
+
+== Champs texte non marqués ignorés (top 40) ==
+     126  HediffCompProperties_VaccineEffect.linkedDiseaseDefName
+      15  HediffCompProperties_ArchoTrojanWatcher.hostileHediffDefName
+       9  IngestionOutcomeDoer_MechaniteJailbreak.hostileHediffDefName
+       7  HediffCompProperties_StabilizerTrigger.hostileHediffDefName
+       7  HediffCompProperties_StabilizerProgression.hostileHediffDefName
+       6  VaccineTarget.linkedDiseaseDefName
+       4  HediffCompProperties_ArchoTrojanWatcher.activationLetterLabelKey
+       4  HediffCompProperties_ArchoTrojanWatcher.activationLetterDescKey
+       2  MainButtonDef.iconPath
+       2  TraitDef.exclusionTags
+       2  IssueDef.iconPath
+       2  HediffCompProperties_MetalhorrorEmerge.emergenceLetterLabelKey
+       2  HediffCompProperties_MetalhorrorEmerge.emergenceLetterDescKey
+
+== Avertissements ==
+  ParentName introuvable : RB_HoneyBase (def ThingDef/MAG_RB_ArchotechHoney)
+  ParentName introuvable : SmallShipChunkBase (def ThingDef/ShipChunk_MAG_large)
+  ParentName introuvable : LargeShipChunkBase (def ThingDef/ShipChunk_MAG_small)
+  ParentName introuvable : AbstractHeronDoorBase (def ThingDef/PH_MAG_DoorDouble)
+  ParentName introuvable : AbstractHeronDoorBase (def ThingDef/PH_MAG_DoorTriple)
+  ParentName introuvable : BasedWaterTower (def ThingDef/MAG_ArchotechWaterThing)
+  ParentName introuvable : LWM_DeepStorage (def ThingDef/MAG_LWM_BoxOne)
+  ParentName introuvable : VCE_CookGourmetMealBase (def RecipeDef/MAG_CookArchotechUncookedSoup)
+  ParentName introuvable : BuildingShipBase (def ThingDef/MAG_Ship_Engine_Small)
+  ParentName introuvable : VBE_DrugToolBase (def ThingDef/MAG_ArchotechSoda)

@@ -1,0 +1,61 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: AI core takeover -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <CoreTakeover.label>prise de contrôle par le noyau d'IA</CoreTakeover.label>
+
+  <!-- EN: 
+    <li>tale_noun->[PAWN_nameDef] overwhelmed by the AI</li>
+    <li>image->[PAWN_nameFull] flying into a berserk rage [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] becoming madly, violently insane [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] stumbling forward with a psychotic look on [PAWN_possessive] face [circumstance_group]</li>
+    <li>circumstance_phrase->while attempting to disrobe</li>
+    <li>circumstance_phrase->with a desperate look on [PAWN_possessive] face</li>
+    <li>circumstance_phrase->as others cower in fear</li>
+    <li>circumstance_phrase->as a friend flees</li>
+    <li>circumstance_phrase->because of the AI core</li>
+    <li>circumstance_phrase->while trying to fight against it</li>
+    <li>desc_sentence->[PAWN_pronoun] loses control over the AI in [PAWN_possessive] head.</li>
+    <li>desc_sentence->[PAWN_possessive] teeth are bared in a deadly snarl.</li>
+    <li>desc_sentence->[PAWN_possessive] eyes are glowing brightly red.</li>
+    <li>desc_sentence->Spittle is flying from [PAWN_possessive] mouth as [PAWN_possessive] screams with insane rage and pain.</li>
+    <li>desc_sentence->[PAWN_pronoun] has lost part of [PAWN_possessive] clothing.</li>
+    <li>desc_sentence->[PAWN_pronoun] is grimacing in misery.</li>
+    <li>desc_sentence->[PAWN_pronoun] has lost control over his body.</li>
+    <li>desc_sentence->[PAWN_pronoun] is depicted with the snarling face of a [Animal].</li>
+    <li>desc_sentence->[Animal]s symbolically surround [PAWN_possessive] head.</li>
+    <li>desc_sentence->[PAWN_pronoun] has a murderous glint in [PAWN_possessive] eye.</li>
+    <li>desc_sentence->[PAWN_possessive] entire body seems to be trembling with hatred.</li>
+    <li>desc_sentence->[PAWN_possessive] face is set in a look of twisted serenity.</li>
+    <li>desc_sentence->A single tear rolls down [PAWN_possessive] face.</li>
+   -->
+  <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_nameFull] [circumstance_group] [PAWN_possessive] [PAWN_pronoun] [Animal] -->
+  <CoreTakeover.rulePack.rulesStrings>
+    <li>tale_noun-&gt;[PAWN_nameDef] submergé{PAWN_gender ? : e} par l'IA</li>
+    <li>image-&gt;[PAWN_nameFull] entrant dans une folie furieuse [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] sombrant dans une folie furieuse et violente [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] avançant en titubant, un regard psychotique sur le visage [circumstance_group]</li>
+    <li>circumstance_phrase-&gt;en tentant de se déshabiller</li>
+    <li>circumstance_phrase-&gt;un air désespéré sur le visage</li>
+    <li>circumstance_phrase-&gt;tandis que les autres se recroquevillent de peur</li>
+    <li>circumstance_phrase-&gt;tandis qu'un ami s'enfuit</li>
+    <li>circumstance_phrase-&gt;à cause du noyau d'IA</li>
+    <li>circumstance_phrase-&gt;en essayant de lutter contre lui</li>
+    <li>desc_sentence-&gt;[PAWN_pronoun] perd le contrôle de l'IA dans sa tête.</li>
+    <li>desc_sentence-&gt;Ses dents sont découvertes en un grognement mortel.</li>
+    <li>desc_sentence-&gt;Ses yeux brillent d'un rouge vif.</li>
+    <li>desc_sentence-&gt;De la salive jaillit de sa bouche tandis qu'{PAWN_gender ? il : elle} hurle de rage folle et de douleur.</li>
+    <li>desc_sentence-&gt;[PAWN_pronoun] a perdu une partie de ses vêtements.</li>
+    <li>desc_sentence-&gt;[PAWN_pronoun] grimace de souffrance.</li>
+    <li>desc_sentence-&gt;[PAWN_pronoun] a perdu le contrôle de son corps.</li>
+    <li>desc_sentence-&gt;[PAWN_pronoun] est représenté{PAWN_gender ? : e} avec le visage grondant d'un [Animal].</li>
+    <li>desc_sentence-&gt;Des [Animal]s entourent symboliquement sa tête.</li>
+    <li>desc_sentence-&gt;[PAWN_pronoun] a une lueur meurtrière dans le regard.</li>
+    <li>desc_sentence-&gt;Tout son corps semble trembler de haine.</li>
+    <li>desc_sentence-&gt;Son visage affiche une sérénité tordue.</li>
+    <li>desc_sentence-&gt;Une unique larme roule sur son visage.</li>
+  </CoreTakeover.rulePack.rulesStrings>
+
+</LanguageData>

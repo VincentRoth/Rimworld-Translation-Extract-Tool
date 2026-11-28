@@ -1,0 +1,45 @@
+﻿Mod : Hospital [adamas.hospital]  — version jeu 1.6
+Entrées defs : 20, Keyed : 63
+Note : Defs du mod : 20 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
+Note : ATTENTION traduction déjà fournie par le mod. Le mod embarque déjà une traduction (French) : 20 clés defs + 27 Keyed. Couverture des textes extraits : 40/83 (48 %) ; défs probablement couvertes par d'anciennes clés indexées : 0 ; manquantes : 43.
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+    10  PawnColumnDef
+     6  IncidentDef
+     2  MainButtonDef
+     2  ThingDef
+
+== Traduction déjà fournie par le mod ==
+  Le mod embarque déjà une traduction (French) : 20 clés defs + 27 Keyed. Couverture des textes extraits : 40/83 (48 %) ; défs probablement couvertes par d'anciennes clés indexées : 0 ; manquantes : 43.
+  Anciennes clés indexées dans la traduction du mod : 0 (le jeu les accepte, mais elles ne suivent pas les noms de handle actuels).
+  Clés du mod ne correspondant à aucune entrée extraite (obsolètes ou noms différents) : 3
+    ~ PatientLandingSpot_Blueprint.label
+    ~ PatientLandingSpot_Frame.description
+    ~ PatientLandingSpot_Frame.label
+  Entrées extraites sans traduction dans le mod : 3 defs, 40 Keyed
+        3  IncidentDef  ex: MassCasualtyEvent.label
+    Keyed : HospitalPatientLeaves
+    Keyed : HospitalPatientLeavesNoFaction
+    Keyed : HospitalPatientDied
+    Keyed : HospitalSurgeryFailed
+    Keyed : HospitalPatientDismissed
+    Keyed : HospitalBlacklisted
+    Keyed : Blacklists
+    Keyed : BlacklistHint
+    Keyed : BlacklistSurgeries
+    Keyed : BlacklistDiseases
+    Keyed : BlacklistFactions
+    Keyed : BlacklistSurgeriesTitle
+    Keyed : BlacklistDiseasesTitle
+    Keyed : BlacklistFactionsTitle
+    Keyed : DifficultySettings
+    Keyed : GoodwillGainMultiplier
+    Keyed : GoodwillGainMultiplierTooltip
+    Keyed : DeathGoodwillPenalty
+    Keyed : DeathGoodwillPenaltyTooltip
+    Keyed : SurgeryFailGoodwillPenalty
+
+== Champs texte non marqués ignorés (top 40) ==
+       2  MainButtonDef.iconPath

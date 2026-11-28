@@ -1,0 +1,223 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>r_name-> [BrigadeNum0][BrigadeNum1][BrigadeNum2] [BrigadeType] [complex]</li>
+    <li>complex->Division</li>
+    <li>complex->Convoy</li>
+    <li>complex->Fleet</li>
+    <li>BrigadeType->Assault</li>
+    <li>BrigadeType->Explore</li>
+    <li>BrigadeType->Transport</li>
+    <li>BrigadeType->Logistic</li>
+    <li>BrigadeNum0->1</li>
+    <li>BrigadeNum0->2</li>
+    <li>BrigadeNum0->3</li>
+    <li>BrigadeNum0->4</li>
+    <li>BrigadeNum0->5</li>
+    <li>BrigadeNum0->6</li>
+    <li>BrigadeNum0->7</li>
+    <li>BrigadeNum0->8</li>
+    <li>BrigadeNum0->9</li>
+    <li>BrigadeNum1->0</li>
+    <li>BrigadeNum1->1</li>
+    <li>BrigadeNum1->2</li>
+    <li>BrigadeNum1->3</li>
+    <li>BrigadeNum1->4</li>
+    <li>BrigadeNum1->5</li>
+    <li>BrigadeNum1->6</li>
+    <li>BrigadeNum1->7</li>
+    <li>BrigadeNum1->8</li>
+    <li>BrigadeNum1->9</li>
+    <li>BrigadeNum2->0th</li>
+    <li>BrigadeNum2->1st</li>
+    <li>BrigadeNum2->2nd</li>
+    <li>BrigadeNum2->3rd</li>
+    <li>BrigadeNum2->4th</li>
+    <li>BrigadeNum2->5th</li>
+    <li>BrigadeNum2->6th</li>
+    <li>BrigadeNum2->7th</li>
+    <li>BrigadeNum2->8th</li>
+    <li>BrigadeNum2->9th</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [BrigadeNum0] [BrigadeNum1] [BrigadeNum2] [BrigadeType] [complex] -->
+  <Cinder_LanternFleet.rulePack.rulesStrings>
+    <li>r_name-&gt;[complex] [BrigadeType] [BrigadeNum0][BrigadeNum1][BrigadeNum2]</li>
+    <li>complex-&gt;Division</li>
+    <li>complex-&gt;Convoi</li>
+    <li>complex-&gt;Flotte</li>
+    <li>BrigadeType-&gt;d'assaut</li>
+    <li>BrigadeType-&gt;d'exploration</li>
+    <li>BrigadeType-&gt;de transport</li>
+    <li>BrigadeType-&gt;de logistique</li>
+    <li>BrigadeNum0-&gt;1</li>
+    <li>BrigadeNum0-&gt;2</li>
+    <li>BrigadeNum0-&gt;3</li>
+    <li>BrigadeNum0-&gt;4</li>
+    <li>BrigadeNum0-&gt;5</li>
+    <li>BrigadeNum0-&gt;6</li>
+    <li>BrigadeNum0-&gt;7</li>
+    <li>BrigadeNum0-&gt;8</li>
+    <li>BrigadeNum0-&gt;9</li>
+    <li>BrigadeNum1-&gt;0</li>
+    <li>BrigadeNum1-&gt;1</li>
+    <li>BrigadeNum1-&gt;2</li>
+    <li>BrigadeNum1-&gt;3</li>
+    <li>BrigadeNum1-&gt;4</li>
+    <li>BrigadeNum1-&gt;5</li>
+    <li>BrigadeNum1-&gt;6</li>
+    <li>BrigadeNum1-&gt;7</li>
+    <li>BrigadeNum1-&gt;8</li>
+    <li>BrigadeNum1-&gt;9</li>
+    <li>BrigadeNum2-&gt;0e</li>
+    <li>BrigadeNum2-&gt;1e</li>
+    <li>BrigadeNum2-&gt;2e</li>
+    <li>BrigadeNum2-&gt;3e</li>
+    <li>BrigadeNum2-&gt;4e</li>
+    <li>BrigadeNum2-&gt;5e</li>
+    <li>BrigadeNum2-&gt;6e</li>
+    <li>BrigadeNum2-&gt;7e</li>
+    <li>BrigadeNum2-&gt;8e</li>
+    <li>BrigadeNum2-&gt;9e</li>
+  </Cinder_LanternFleet.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>r_name->[BrigadeType] [complex]</li>
+    <li>complex->Cradle</li>
+    <li>complex->Garden</li>
+    <li>BrigadeType->Withering</li>
+    <li>BrigadeType->Ember</li>
+    <li>BrigadeType->Ashe</li>
+    <li>BrigadeType->Tranquil</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [BrigadeType] [complex] -->
+  <Cinder_Cradle.rulePack.rulesStrings>
+    <li>r_name-&gt;[complex] [BrigadeType]</li>
+    <li>complex-&gt;Berceau</li>
+    <li>complex-&gt;Jardin</li>
+    <li>BrigadeType-&gt;flétri</li>
+    <li>BrigadeType-&gt;de braise</li>
+    <li>BrigadeType-&gt;de cendres</li>
+    <li>BrigadeType-&gt;tranquille</li>
+  </Cinder_Cradle.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>r_name->[Number][Number] [complexAdj] [Type]</li>
+    <li>Type->Assault Ship</li>
+    <li>Type->Recon Ship</li>
+    <li>Type->Bomber Ship</li>
+    <li>Type->Supply Ship</li>
+    <li>Type->Covert Ops</li>
+    <li>Type->Heavy Interdictor</li>
+    <li>Type->Carrier</li>
+    <li>Type->Dreadnought</li>
+    <li>Type->Ironclad</li>
+    <li>Type->Industrial flagship</li>
+    <li>complexAdj->secret</li>
+    <li>complexAdj->ancient</li>
+    <li>complexAdj->old</li>
+    <li>complexAdj->hidden</li>
+    <li>complexAdj->dusty</li>
+    <li>complexAdj->dangerous</li>
+    <li>complexAdj->hidden</li>
+    <li>Number->0</li>
+    <li>Number->1</li>
+    <li>Number->2</li>
+    <li>Number->3</li>
+    <li>Number->4</li>
+    <li>Number->5</li>
+    <li>Number->6</li>
+    <li>Number->7</li>
+    <li>Number->8</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [Number] [complexAdj] [Type] -->
+  <Cinder_LanternFleetBase.rulePack.rulesStrings>
+    <li>r_name-&gt;[Type] [complexAdj] [Number][Number]</li>
+    <li>Type-&gt;Vaisseau d'assaut</li>
+    <li>Type-&gt;Vaisseau de reconnaissance</li>
+    <li>Type-&gt;Bombardier</li>
+    <li>Type-&gt;Vaisseau de ravitaillement</li>
+    <li>Type-&gt;Commando</li>
+    <li>Type-&gt;Intercepteur lourd</li>
+    <li>Type-&gt;Porte-avions</li>
+    <li>Type-&gt;Dreadnought</li>
+    <li>Type-&gt;Navire blindé</li>
+    <li>Type-&gt;Vaisseau amiral industriel</li>
+    <li>complexAdj-&gt;secret</li>
+    <li>complexAdj-&gt;ancien</li>
+    <li>complexAdj-&gt;vieux</li>
+    <li>complexAdj-&gt;caché</li>
+    <li>complexAdj-&gt;poussiéreux</li>
+    <li>complexAdj-&gt;dangereux</li>
+    <li>complexAdj-&gt;dissimulé</li>
+    <li>Number-&gt;0</li>
+    <li>Number-&gt;1</li>
+    <li>Number-&gt;2</li>
+    <li>Number-&gt;3</li>
+    <li>Number-&gt;4</li>
+    <li>Number-&gt;5</li>
+    <li>Number-&gt;6</li>
+    <li>Number-&gt;7</li>
+    <li>Number-&gt;8</li>
+  </Cinder_LanternFleetBase.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>r_ideoName->[CinderIdeoFirst]</li>
+    <li>CinderIdeoFirst->lights</li>
+    <li>CinderIdeoFirst->Redemption</li>
+    <li>CinderIdeoFirst->Afterglow</li>
+    <li>CinderIdeoFirst->Ember</li>
+    <li>CinderIdeoFirst->Starlight</li>
+    <li>CinderIdeoFirst->Spark</li>
+    <li>CinderIdeoFirst->Charcoal fire</li>
+    <li>CinderIdeoFirst->Glow</li>
+    <li>CinderIdeoFirst->Shimmer</li>
+    <li>r_ideoAdjective->[CinderIdeoFirst]ic</li>
+    <li>hyphenPrefix->Depleted</li>
+    <li>r_memberName->Follower</li>
+    <li>r_memberName->Believer</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [CinderIdeoFirst] -->
+  <Cinder_NamerIdeo.rulePack.rulesStrings>
+    <li>r_ideoName-&gt;[CinderIdeoFirst]</li>
+    <li>CinderIdeoFirst-&gt;Lumières</li>
+    <li>CinderIdeoFirst-&gt;Rédemption</li>
+    <li>CinderIdeoFirst-&gt;Rougeoiement</li>
+    <li>CinderIdeoFirst-&gt;Braise</li>
+    <li>CinderIdeoFirst-&gt;Lueur stellaire</li>
+    <li>CinderIdeoFirst-&gt;Étincelle</li>
+    <li>CinderIdeoFirst-&gt;Feu de charbon</li>
+    <li>CinderIdeoFirst-&gt;Lueur</li>
+    <li>CinderIdeoFirst-&gt;Scintillement</li>
+    <li>r_ideoAdjective-&gt;[CinderIdeoFirst]</li>
+    <li>hyphenPrefix-&gt;Épuisé</li>
+    <li>r_memberName-&gt;Disciple</li>
+    <li>r_memberName-&gt;Croyant</li>
+  </Cinder_NamerIdeo.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>r_leaderTitle->[CinderLeader]</li>
+    <li>CinderLeader->Instigator</li>
+    <li>CinderLeader->Lantern Bearer</li>
+    <li>CinderLeader->Navigator</li>
+    <li>CinderLeader->Fire Keeper</li>
+    <li>CinderLeader->Torchbearer</li>
+    <li>CinderLeader->Redeemer</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [CinderLeader] -->
+  <Cinder_NamerLeader.rulePack.rulesStrings>
+    <li>r_leaderTitle-&gt;[CinderLeader]</li>
+    <li>CinderLeader-&gt;Instigateur</li>
+    <li>CinderLeader-&gt;Porte-lanterne</li>
+    <li>CinderLeader-&gt;Navigateur</li>
+    <li>CinderLeader-&gt;Gardien du feu</li>
+    <li>CinderLeader-&gt;Porte-flambeau</li>
+    <li>CinderLeader-&gt;Rédempteur</li>
+  </Cinder_NamerLeader.rulePack.rulesStrings>
+
+</LanguageData>

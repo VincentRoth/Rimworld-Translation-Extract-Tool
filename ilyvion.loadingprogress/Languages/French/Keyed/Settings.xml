@@ -1,0 +1,201 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Patch late-loading initialization code to show loading progress -->
+  <LoadingProgress.PatchInitialization>Patcher le code d'initialisation tardive pour afficher la progression</LoadingProgress.PatchInitialization>
+
+  <!-- EN: When enabled, the mod will patch the part during RimWorld's startup process where the game typically hangs to make it more responsive. This allows the mod to track and display loading progress for each static constructor. This should not cause any problems unless you are running mods that very specifically have targeted this code and is very timing sensitive.\n\nIf you experience any issues with Loading Progress, try disabling this setting to see if it resolves the issue. -->
+  <!-- Contexte: Infobulle -->
+  <LoadingProgress.PatchInitialization.Tip>Si activé, le mod patche l'étape du démarrage de RimWorld où le jeu se fige souvent, pour la rendre plus réactive. Le mod peut ainsi suivre et afficher la progression de chaque constructeur statique. Cela ne devrait poser aucun problème, sauf avec des mods qui visent très précisément ce code et sont très sensibles au minutage.\n\nEn cas de problème avec Loading Progress, désactivez ce réglage pour voir si cela le résout.</LoadingProgress.PatchInitialization.Tip>
+
+  <!-- EN: Patch content loading code to show loading progress -->
+  <LoadingProgress.PatchReloadContent>Patcher le code de chargement du contenu pour afficher la progression</LoadingProgress.PatchReloadContent>
+
+  <!-- EN: When enabled, the mod will replace the method that loads mod content to track and display loading progress for each content pack being reloaded. This should not cause any problems unless you are running mods that very specifically have targeted this code. The mod will log a warning if it detects any other mods patching this code.\n\nIf you experience any issues with Loading Progress, try disabling this setting to see if it resolves the issue. Feel free to report any problems you encounter with mods that triggered the warning message. -->
+  <!-- Contexte: Infobulle -->
+  <LoadingProgress.PatchReloadContent.Tip>Si activé, le mod remplace la méthode qui charge le contenu des mods pour suivre et afficher la progression de chaque mod rechargé. Cela ne devrait poser aucun problème, sauf avec des mods qui visent très précisément ce code. Le mod écrit un avertissement s'il détecte d'autres mods qui patchent ce code.\n\nEn cas de problème avec Loading Progress, désactivez ce réglage pour voir si cela le résout. N'hésitez pas à signaler les problèmes rencontrés avec les mods qui ont déclenché l'avertissement.</LoadingProgress.PatchReloadContent.Tip>
+
+  <!-- EN: Repaint the loading window immediately on stage changes and content reload steps -->
+  <LoadingProgress.ForceImmediateRepaints>Redessiner la fenêtre de chargement à chaque étape</LoadingProgress.ForceImmediateRepaints>
+
+  <!-- EN: When enabled, the loading window is repainted as soon as the loading stage changes and before each step of reloading a mod's content, so the label shown always matches the step that is actually running, even when that step is slow.\n\nThis can slow down loading, since it makes the screen repaint a lot more often while assets are being loaded.\n\nRequires a restart to take effect. -->
+  <!-- Contexte: Infobulle -->
+  <LoadingProgress.ForceImmediateRepaints.Tip>Si activé, la fenêtre de chargement est redessinée dès que l'étape de chargement change et avant chaque étape du rechargement du contenu d'un mod : le texte affiché correspond toujours à l'étape en cours, même lente.\n\nCela peut ralentir le chargement, car l'écran est redessiné bien plus souvent pendant le chargement des ressources.\n\nNécessite un redémarrage.</LoadingProgress.ForceImmediateRepaints.Tip>
+
+  <!-- EN: Show loading progress during in-game generation/loading -->
+  <LoadingProgress.ShowInGameLoadingProgress>Afficher la progression pendant la génération ou le chargement en jeu</LoadingProgress.ShowInGameLoadingProgress>
+
+  <!-- EN: When enabled, the mod shows a loading window during in-game long operations too, such as generating a new world, generating the map for a new game, and loading a save. -->
+  <!-- Contexte: Infobulle -->
+  <LoadingProgress.ShowInGameLoadingProgress.Tip>Si activé, le mod affiche aussi une fenêtre de chargement pendant les longues opérations en jeu : génération d'un nouveau monde, génération de la carte d'une nouvelle partie, chargement d'une sauvegarde.</LoadingProgress.ShowInGameLoadingProgress.Tip>
+
+  <!-- EN: Patch in-game renderer regeneration to keep the loading window responsive -->
+  <LoadingProgress.PatchInGameDeferredRepaint>Patcher la régénération du rendu en jeu pour garder la fenêtre réactive</LoadingProgress.PatchInGameDeferredRepaint>
+
+  <!-- EN: When enabled, the mod also makes the map/world renderer regeneration that happens after generating or loading finishes (part of the process that otherwise freezes the loading window for its whole duration) run in smaller pieces with repaints in between, so the window keeps updating instead of appearing to hang. This applies to new games, loaded saves, settling or generating maps in-play, and world generation.\n\nIf you experience any issues with Loading Progress, try disabling this setting to see if it resolves the issue. -->
+  <!-- Contexte: Infobulle -->
+  <LoadingProgress.PatchInGameDeferredRepaint.Tip>Si activé, le mod découpe aussi en petits morceaux, avec des rafraîchissements entre eux, la régénération du rendu de la carte et du monde qui suit la génération ou le chargement (étape qui fige sinon la fenêtre de chargement pendant toute sa durée) : la fenêtre continue de se mettre à jour au lieu de sembler bloquée. Concerne les nouvelles parties, les sauvegardes chargées, l'installation ou la génération de cartes en cours de partie et la génération du monde.\n\nEn cas de problème avec Loading Progress, désactivez ce réglage pour voir si cela le résout.</LoadingProgress.PatchInGameDeferredRepaint.Tip>
+
+  <!-- EN: Show loading time -->
+  <LoadingProgress.LastLoadingTime>Afficher le temps de chargement</LoadingProgress.LastLoadingTime>
+
+  <!-- EN: When enabled, the mod will display the time elapsed so far. Once the game has loaded at least once, it will store it for next time, and use it as the estimated loading time for the next loading session. -->
+  <!-- Contexte: Infobulle -->
+  <LoadingProgress.LastLoadingTime.Tip>Si activé, le mod affiche le temps écoulé. Une fois le jeu chargé au moins une fois, il garde ce temps pour s'en servir comme estimation du prochain chargement.</LoadingProgress.LastLoadingTime.Tip>
+
+  <!-- EN: Estimates to store: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <LoadingProgress.LoadingTimesCapacity>Estimations gardées : {0}</LoadingProgress.LoadingTimesCapacity>
+
+  <!-- EN: How many previous load times to remember when calculating the estimated loading time.\n\nThe estimate is a weighted average that gives the 10 most recent launches progressively more influence (from 1× for the 10th-most-recent up to 10× for the most recent). Any launches beyond those 10 all receive equal weight (1×), so they are never completely ignored no matter how many you store.\n\nA higher value produces a more stable estimate by smoothing out one-off slow or fast loads. -->
+  <!-- Contexte: Infobulle -->
+  <LoadingProgress.LoadingTimesCapacity.Tip>Nombre de temps de chargement précédents gardés pour calculer l'estimation.\n\nL'estimation est une moyenne pondérée qui donne de plus en plus de poids aux 10 lancements les plus récents (de 1× pour le 10e plus récent à 10× pour le plus récent). Les lancements au-delà de ces 10 ont tous le même poids (1×) : ils ne sont jamais complètement ignorés, quel que soit le nombre gardé.\n\nUne valeur haute donne une estimation plus stable en lissant les chargements exceptionnellement lents ou rapides.</LoadingProgress.LoadingTimesCapacity.Tip>
+
+  <!-- EN: Clear estimates when mod list changes -->
+  <LoadingProgress.ClearEstimatesOnModListChange>Effacer les estimations si la liste des mods change</LoadingProgress.ClearEstimatesOnModListChange>
+
+  <!-- EN: When enabled, the stored load time history is cleared whenever the mod list changes. This ensures that the estimate always reflects your current mod setup.\n\nDisable this if you want the estimate to persist across mod list changes, for example if you frequently add or remove mods and still want a rough baseline. -->
+  <!-- Contexte: Infobulle -->
+  <LoadingProgress.ClearEstimatesOnModListChange.Tip>Si activé, l'historique des temps de chargement est effacé à chaque changement de la liste des mods. L'estimation correspond ainsi toujours à vos mods actuels.\n\nDésactivez-le pour garder l'estimation malgré les changements de mods, par exemple si vous ajoutez ou retirez souvent des mods et voulez quand même un ordre de grandeur.</LoadingProgress.ClearEstimatesOnModListChange.Tip>
+
+  <!-- EN: Show loading time as countdown -->
+  <LoadingProgress.LoadingTimeAsCountDown>Temps de chargement en compte à rebours</LoadingProgress.LoadingTimeAsCountDown>
+
+  <!-- EN: When enabled, the mod will display the loading time as a countdown, starting from the estimated loading time. This is useful to see how much time is left until the game is fully loaded. -->
+  <!-- Contexte: Infobulle -->
+  <LoadingProgress.LoadingTimeAsCountDown.Tip>Si activé, le mod affiche le temps de chargement en compte à rebours à partir du temps estimé. Pratique pour voir combien de temps il reste avant que le jeu soit chargé.</LoadingProgress.LoadingTimeAsCountDown.Tip>
+
+  <!-- EN: - Show loading time progress bar -->
+  <LoadingProgress.LastLoadingTimeProgressBar>- Barre de progression du temps de chargement</LoadingProgress.LastLoadingTimeProgressBar>
+
+  <!-- EN: When enabled, the mod will show a progress bar during loading that indicates how much time has passed since the game started loading compared to the expected time. -->
+  <!-- Contexte: Infobulle -->
+  <LoadingProgress.LastLoadingTimeProgressBar.Tip>Si activé, le mod affiche pendant le chargement une barre qui compare le temps écoulé depuis le début du chargement au temps attendu.</LoadingProgress.LastLoadingTimeProgressBar.Tip>
+
+  <!-- EN: Show loading time in bottom-right corner of the main menu -->
+  <LoadingProgress.LastLoadingTimeInCorner>Temps de chargement en bas à droite du menu principal</LoadingProgress.LastLoadingTimeInCorner>
+
+  <!-- EN: When enabled, the mod will show the time it took to load the game in the bottom-right corner of the main menu. -->
+  <!-- Contexte: Infobulle -->
+  <LoadingProgress.LastLoadingTimeInCorner.Tip>Si activé, le mod affiche le temps de chargement du jeu en bas à droite du menu principal.</LoadingProgress.LastLoadingTimeInCorner.Tip>
+
+  <!-- EN: Show memory usage -->
+  <LoadingProgress.ShowMemoryUsage>Afficher l'utilisation de la mémoire</LoadingProgress.ShowMemoryUsage>
+
+  <!-- EN: When enabled, the loading window shows the current managed (Mono) heap size and the game process's total memory usage (working set).\n\nThe process figure is the more useful one for judging overall RAM pressure; the heap figure is a narrower measure of only the .NET-managed portion of memory. -->
+  <!-- Contexte: Infobulle -->
+  <LoadingProgress.ShowMemoryUsage.Tip>Si activé, la fenêtre de chargement affiche la taille actuelle du tas géré (Mono) et la mémoire totale utilisée par le processus du jeu (plage de travail).\n\nLe chiffre du processus est le plus utile pour juger la charge globale de la RAM ; celui du tas ne mesure que la part de la mémoire gérée par .NET.</LoadingProgress.ShowMemoryUsage.Tip>
+
+  <!-- EN: Show Faster Game Loading's early mod content loading progress -->
+  <LoadingProgress.ShowFasterGameLoadingEarlyModContentLoading>Progression du chargement anticipé de Faster Game Loading</LoadingProgress.ShowFasterGameLoadingEarlyModContentLoading>
+
+  <!-- EN: When enabled, and Faster Game Loading is active, the mod will show an additional loading indicator for mod content that is loaded early during the game startup process. -->
+  <!-- Contexte: Infobulle -->
+  <LoadingProgress.ShowFasterGameLoadingEarlyModContentLoading.Tip>Si activé, et si Faster Game Loading est actif, le mod affiche un indicateur de chargement supplémentaire pour le contenu des mods chargé en avance au démarrage du jeu.</LoadingProgress.ShowFasterGameLoadingEarlyModContentLoading.Tip>
+
+  <!-- EN: Track startup loading impact -->
+  <LoadingProgress.TrackStartupLoadingImpact>Suivre l'impact du chargement au démarrage</LoadingProgress.TrackStartupLoadingImpact>
+
+  <!-- EN: When enabled, the mod will track the impact of startup loading impact from mods and the base game allowing you to see a detailed breakdown of what is causing the biggest delays during the loading process. -->
+  <!-- Contexte: Infobulle -->
+  <LoadingProgress.TrackStartupLoadingImpact.Tip>Si activé, le mod suit l'impact des mods et du jeu de base sur le chargement au démarrage, avec le détail de ce qui cause les plus gros délais.</LoadingProgress.TrackStartupLoadingImpact.Tip>
+
+  <!-- EN: - Time other mods' Harmony patches separately -->
+  <LoadingProgress.TimeHarmonyHooks>- Chronométrer à part les patchs Harmony des autres mods</LoadingProgress.TimeHarmonyHooks>
+
+  <!-- EN: When enabled, the time each Harmony patch takes while the game loads is credited to the mod the patch belongs to, under 'Harmony hooks on' and the patched method's name. When disabled, a patch's time goes to whatever step was running when it ran.\n\nOn some setups, having this on has kept saved games from loading, so it is off by default. If your saves don't load with it on, turn it off and leave it off. It takes effect at the next startup. -->
+  <!-- Contexte: Infobulle -->
+  <LoadingProgress.TimeHarmonyHooks.Tip>Si activé, le temps de chaque patch Harmony pendant le chargement est attribué au mod auquel il appartient, sous « Crochets Harmony sur » et le nom de la méthode patchée. Si désactivé, le temps d'un patch va à l'étape en cours quand il s'exécute.\n\nSur certaines configurations, cette option a empêché le chargement de sauvegardes : elle est donc désactivée par défaut. Si vos sauvegardes ne se chargent pas avec elle, désactivez-la pour de bon. Elle prend effet au prochain démarrage.</LoadingProgress.TimeHarmonyHooks.Tip>
+
+  <!-- EN: - Automatically save startup impact report -->
+  <LoadingProgress.AutoSaveStartupImpactReport>- Enregistrer automatiquement le rapport d'impact</LoadingProgress.AutoSaveStartupImpactReport>
+
+  <!-- EN: When enabled, the startup impact report is automatically saved to StartupImpactData.xml in your RimWorld save data folder after every game startup, without having to open the startup impact window and press Save.\n\nThis lets external tools, such as the RimSort mod manager, show each mod's startup load time. -->
+  <!-- Contexte: Infobulle -->
+  <LoadingProgress.AutoSaveStartupImpactReport.Tip>Si activé, le rapport d'impact au démarrage est enregistré automatiquement dans StartupImpactData.xml, dans le dossier des données de sauvegarde de RimWorld, après chaque démarrage, sans ouvrir la fenêtre d'impact ni appuyer sur Enregistrer.\n\nDes outils externes, comme le gestionnaire de mods RimSort, peuvent ainsi afficher le temps de chargement de chaque mod.</LoadingProgress.AutoSaveStartupImpactReport.Tip>
+
+  <!-- EN: - Show base game's background-thread startup impact -->
+  <LoadingProgress.ShowBaseGameOffThreadImpact>- Impact des tâches de fond du jeu de base</LoadingProgress.ShowBaseGameOffThreadImpact>
+
+  <!-- EN: When enabled, the startup impact window shows a second bar under the base game's impact bar, breaking down the time the base game spent doing work on background threads during startup, separately from its main thread work.\n\nThis is off by default because most people won't find it particularly informative, but it's here if you want the extra detail. -->
+  <!-- Contexte: Infobulle -->
+  <LoadingProgress.ShowBaseGameOffThreadImpact.Tip>Si activé, la fenêtre d'impact affiche une seconde barre sous celle du jeu de base, qui détaille le temps passé par le jeu de base sur des tâches de fond au démarrage, à part de son travail principal.\n\nDésactivé par défaut car peu instructif pour la plupart des gens, mais disponible si vous voulez ce détail.</LoadingProgress.ShowBaseGameOffThreadImpact.Tip>
+
+  <!-- EN: - Show startup impact times in seconds and milliseconds only -->
+  <LoadingProgress.ShowStartupImpactTimesInSecondsOnly>- Temps d'impact en secondes et millisecondes seulement</LoadingProgress.ShowStartupImpactTimesInSecondsOnly>
+
+  <!-- EN: When enabled, the startup impact window and exported reports show every time in seconds or milliseconds, such as 324.3 s.\n\nWhen disabled, times of a minute or longer also include minutes, and hours from an hour up, such as 5:24.3 or 1:02:05.4. -->
+  <!-- Contexte: Infobulle -->
+  <LoadingProgress.ShowStartupImpactTimesInSecondsOnly.Tip>Si activé, la fenêtre d'impact et les rapports exportés affichent tous les temps en secondes ou millisecondes, comme 324,3 s.\n\nSi désactivé, les temps d'une minute ou plus incluent aussi les minutes, et les heures au-delà d'une heure, comme 5:24,3 ou 1:02:05,4.</LoadingProgress.ShowStartupImpactTimesInSecondsOnly.Tip>
+
+  <!-- EN: Progress bar color -->
+  <LoadingProgress.ProgressBarColor>Couleur de la barre de progression</LoadingProgress.ProgressBarColor>
+
+  <!-- EN: The color of the main progress bar in the loading progress window. -->
+  <!-- Contexte: Infobulle -->
+  <LoadingProgress.ProgressBarColor.Tip>Couleur de la barre de progression principale de la fenêtre de chargement.</LoadingProgress.ProgressBarColor.Tip>
+
+  <!-- EN: Progress bar sub-stage color -->
+  <LoadingProgress.SmallBarColor>Couleur des sous-étapes</LoadingProgress.SmallBarColor>
+
+  <!-- EN: The color of the sub-stage indicator on the main progress bar in the loading progress window. -->
+  <!-- Contexte: Infobulle -->
+  <LoadingProgress.SmallBarColor.Tip>Couleur de l'indicateur de sous-étape sur la barre de progression principale de la fenêtre de chargement.</LoadingProgress.SmallBarColor.Tip>
+
+  <!-- EN: Reset -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaracesexpanded.starjack) : à relire -->
+  <LoadingProgress.Reset>Réinitialiser</LoadingProgress.Reset>
+
+  <!-- EN: Loading window placement -->
+  <LoadingProgress.LoadingWindowPlacement>Position de la fenêtre de chargement</LoadingProgress.LoadingWindowPlacement>
+
+  <!-- EN: Top -->
+  <LoadingProgress.Top>Haut</LoadingProgress.Top>
+
+  <!-- EN: Middle -->
+  <LoadingProgress.Middle>Milieu</LoadingProgress.Middle>
+
+  <!-- EN: Middle (inverted) -->
+  <LoadingProgress.MiddleInverted>Milieu (inversé)</LoadingProgress.MiddleInverted>
+
+  <!-- EN: Bottom -->
+  <!-- Auto (mémoire de traduction, autre mod : andromeda.usefulmarks) : à relire -->
+  <LoadingProgress.Bottom>Bas</LoadingProgress.Bottom>
+
+  <!-- EN: Custom -->
+  <!-- Auto (mémoire de traduction, autre mod : koth.inclusiveskintones) : à relire -->
+  <LoadingProgress.Custom>Personnalisée</LoadingProgress.Custom>
+
+  <!-- EN: Set custom position... -->
+  <LoadingProgress.EditCustomPlacement>Position personnalisée...</LoadingProgress.EditCustomPlacement>
+
+  <!-- EN: Drag this window to where you want the loading window to appear, then close it. It can't be dragged off-screen, and its position is kept relative to your screen size, so it stays in the same relative spot if you change resolution. -->
+  <!-- Contexte: Infobulle -->
+  <LoadingProgress.CustomPlacementPreview.Tip>Faites glisser cette fenêtre là où la fenêtre de chargement doit apparaître, puis fermez-la. Elle ne peut pas sortir de l'écran, et sa position est relative à la taille de l'écran : elle reste au même endroit relatif si vous changez de résolution.</LoadingProgress.CustomPlacementPreview.Tip>
+
+  <!-- EN: - Sessions to keep: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <LoadingProgress.SessionsToKeep>- Sessions gardées : {0}</LoadingProgress.SessionsToKeep>
+
+  <!-- EN: How many past startup impact sessions to keep on disk.\n\nA session costs roughly 950 bytes per mod, so on a 230-mod list each one is around 220 KB. The oldest session drops off once the limit is reached.\n\nThis is separate from 'Estimates to store' above, which counts loading time samples feeding the estimate rather than sessions on disk. -->
+  <!-- Contexte: Infobulle -->
+  <LoadingProgress.SessionsToKeep.Tip>Nombre de sessions d'impact au démarrage gardées sur le disque.\n\nUne session occupe environ 950 octets par mod : avec 230 mods, environ 220 Ko chacune. La plus ancienne est supprimée une fois la limite atteinte.\n\nCe réglage est distinct de « Estimations gardées » ci-dessus, qui compte les temps de chargement servant à l'estimation et non les sessions sur le disque.</LoadingProgress.SessionsToKeep.Tip>
+
+  <!-- EN: - Keep pinned sessions past that limit -->
+  <LoadingProgress.KeepPinnedSessions>- Garder les sessions épinglées au-delà de la limite</LoadingProgress.KeepPinnedSessions>
+
+  <!-- EN: When enabled, a pinned session is never the one dropped when the limit is reached, and does not occupy one of the slots.\n\nTurn this off to have pinned sessions age out like any other, with the pin affecting only where they appear in the list. -->
+  <!-- Contexte: Infobulle -->
+  <LoadingProgress.KeepPinnedSessions.Tip>Si activé, une session épinglée n'est jamais celle supprimée quand la limite est atteinte, et n'occupe pas de place.\n\nDésactivez-le pour que les sessions épinglées vieillissent comme les autres, l'épingle ne jouant que sur leur place dans la liste.</LoadingProgress.KeepPinnedSessions.Tip>
+
+  <!-- EN: - Keep sessions from startups that never finished -->
+  <LoadingProgress.KeepUnfinishedBoots>- Garder les sessions des démarrages inachevés</LoadingProgress.KeepUnfinishedBoots>
+
+  <!-- EN: A startup that hangs or crashes partway through writes no report at all today, which loses the runs with the most diagnostic value.\n\nWhen enabled, a small marker is kept while the game loads and removed once it finishes. One still present at the next startup becomes a history entry recording when that startup began and which loading stage it reached. There is no per-mod breakdown for such a run, because the game stopped before there was one. -->
+  <!-- Contexte: Infobulle -->
+  <LoadingProgress.KeepUnfinishedBoots.Tip>Un démarrage qui se fige ou plante en cours de route n'écrit aujourd'hui aucun rapport : on perd les lancements les plus utiles au diagnostic.\n\nSi activé, un petit marqueur est gardé pendant le chargement et retiré à la fin. S'il est encore là au démarrage suivant, il devient une entrée d'historique qui note quand ce démarrage a commencé et quelle étape il a atteinte. Pas de détail par mod pour un tel lancement : le jeu s'est arrêté avant.</LoadingProgress.KeepUnfinishedBoots.Tip>
+
+  <!-- EN: Manage saved sessions... -->
+  <LoadingProgress.ManageSessions>Gérer les sessions enregistrées...</LoadingProgress.ManageSessions>
+
+</LanguageData>

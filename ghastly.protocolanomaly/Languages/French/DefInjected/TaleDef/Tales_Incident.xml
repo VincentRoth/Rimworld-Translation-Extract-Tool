@@ -1,0 +1,64 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: fleshbeast attack -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <!-- Auto (mémoire de traduction, même mod) : à relire -->
+  <FleshbeastsAttackWalkin.label>attaque d'abomination de chair</FleshbeastsAttackWalkin.label>
+
+  <!-- EN: 
+    <li>tale_noun->flesh creatures menacing [PAWN_nameDef]'s [Community]</li>
+    <li>tale_noun->[PAWN_nameDef]'s [Community] being attacked by flesh creatures</li>
+    <li>image->a horde of [Animal]s [circumstance_phrase]</li>
+    <li>image->[Quantity_adjphrase] [Animal]s [circumstance_phrase]</li>
+    <li>image->a [AdjectiveLarge] [Animal] [circumstance_phrase]</li>
+    <li>image->[Quantity_adjphrase] shadowy figures [circumstance_phrase]</li>
+    <li>image->[Quantity_adjphrase] shadowy quadrupeds [circumstance_phrase]</li>
+    <li>circumstance_phrase->advancing over a [TerrainFeature]</li>
+    <li>circumstance_phrase->completely encircling a [Community]</li>
+    <li>circumstance_phrase->attacking [Quantity_adjphrase] [PersonJob]s</li>
+    <li>circumstance_phrase->slaughtering [Quantity_adjphrase] [Animal]s</li>
+    <li>circumstance_phrase->covered in [Gore]</li>
+    <li>hate_emotion->hatred</li>
+    <li>hate_emotion->anger</li>
+    <li>hate_emotion->fury</li>
+    <li>desc_sentence->[PAWN_nameDef] organizes a resistance.</li>
+    <li>desc_sentence->[PAWN_nameDef] wields a [Weapon] defensively.</li>
+    <li>desc_sentence->[PAWN_nameDef] lies on the ground, wounded.</li>
+    <li>desc_sentence->[PAWN_nameDef] retaliates with [PAWN_possessive] [Weapon].</li>
+    <li>desc_sentence->[PAWN_nameDef] wears a [AdjectiveBadass] expression.</li>
+    <li>desc_sentence->[PAWN_nameDef] wears a [AdjectiveAngsty] expression.</li>
+    <li>desc_sentence->The ground is coated in [Gore].</li>
+    <li>desc_sentence->[Quantity_adjphrase] [PersonJob]s flee the area.</li>
+    <li>desc_sentence->[Quantity_adjphrase] [Animal]s flee the area.</li>
+   -->
+  <!-- Conserver tels quels : [PAWN_nameDef] [Community] [Animal] [circumstance_phrase] [Quantity_adjphrase] [AdjectiveLarge] [TerrainFeature] [PersonJob] [Gore] [Weapon] [PAWN_possessive] [AdjectiveBadass] [AdjectiveAngsty] -->
+  <FleshbeastsAttackWalkin.rulePack.rulesStrings>
+    <li>tale_noun->des créatures de chair menaçant [Community] de [PAWN_nameDef]</li>
+    <li>tale_noun->l'attaque de [Community] de [PAWN_nameDef] par des créatures de chair</li>
+    <li>image->une horde de [Animal] [circumstance_phrase]</li>
+    <li>image->[Quantity_adjphrase] [Animal] [circumstance_phrase]</li>
+    <li>image->un [Animal] [AdjectiveLarge] [circumstance_phrase]</li>
+    <li>image->[Quantity_adjphrase] silhouettes obscures [circumstance_phrase]</li>
+    <li>image->[Quantity_adjphrase] quadrupèdes obscurs [circumstance_phrase]</li>
+    <li>circumstance_phrase->avançant sur [TerrainFeature]</li>
+    <li>circumstance_phrase->encerclant complètement [Community]</li>
+    <li>circumstance_phrase->attaquant [Quantity_adjphrase] [PersonJob]</li>
+    <li>circumstance_phrase->massacrant [Quantity_adjphrase] [Animal]</li>
+    <li>circumstance_phrase->couverts de [Gore]</li>
+    <li>hate_emotion->haine</li>
+    <li>hate_emotion->colère</li>
+    <li>hate_emotion->fureur</li>
+    <li>desc_sentence->[PAWN_nameDef] organise la résistance.</li>
+    <li>desc_sentence->[PAWN_nameDef] brandit [Weapon] pour se défendre.</li>
+    <li>desc_sentence->[PAWN_nameDef] gît au sol, blessé{PAWN_gender ? : e}.</li>
+    <li>desc_sentence->[PAWN_nameDef] riposte avec [Weapon].</li>
+    <li>desc_sentence->[PAWN_nameDef] affiche une expression [AdjectiveBadass].</li>
+    <li>desc_sentence->[PAWN_nameDef] affiche une expression [AdjectiveAngsty].</li>
+    <li>desc_sentence->Le sol est couvert de [Gore].</li>
+    <li>desc_sentence->[Quantity_adjphrase] [PersonJob] fuient les lieux.</li>
+    <li>desc_sentence->[Quantity_adjphrase] [Animal] fuient les lieux.</li>
+  </FleshbeastsAttackWalkin.rulePack.rulesStrings>
+
+</LanguageData>

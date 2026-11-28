@@ -1,0 +1,77 @@
+﻿Mod : Unique Melee Weapons [shunter.uniquemeleeweapons]  — version jeu 1.6
+Entrées defs : 354, Keyed : 78
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Textures Expanded, Vanilla Factions Expanded - Pirates, Vanilla Traits Expanded
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
+Note : Defs du mod : 354 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 20 entrées en plus du mod seul
+Note : ATTENTION traduction déjà fournie par le mod. Le mod embarque déjà une traduction (French, French, French) : 349 clés defs + 78 Keyed. Couverture des textes extraits : 380/432 (88 %) ; défs probablement couvertes par d'anciennes clés indexées : 49 ; manquantes : 3.
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+   165  WeaponTraitDef
+   103  ThingDef
+    39  HediffDef
+    10  DamageDef
+     7  ColorDef
+     7  FactionDef
+     6  ThoughtDef
+     6  WeaponCategoryDef
+     4  AbilityDef
+     3  QuestScriptDef
+     2  RulePackDef
+     2  SitePartDef
+
+== Traduction déjà fournie par le mod ==
+  Le mod embarque déjà une traduction (French, French, French) : 349 clés defs + 78 Keyed. Couverture des textes extraits : 380/432 (88 %) ; défs probablement couvertes par d'anciennes clés indexées : 49 ; manquantes : 3.
+  Anciennes clés indexées dans la traduction du mod : 160 (le jeu les accepte, mais elles ne suivent pas les noms de handle actuels).
+  Clés du mod ne correspondant à aucune entrée extraite (obsolètes ou noms différents) : 0
+  Entrées extraites sans traduction dans le mod : 3 defs, 0 Keyed
+        2  HediffDef  ex: UMW_Rallied.labelNoun
+        1  FactionDef  ex: UMW_Warband.leaderTitleFemale
+  Entrées dont la clé exacte manque mais que d'anciennes clés indexées couvrent peut-être : 49
+    ? UMW_Cut_Ragged.comps.HediffComp_TendDuration.labelTendedWell
+    ? UMW_Cut_Ragged.comps.HediffComp_TendDuration.labelTendedWellInner
+    ? UMW_Cut_Ragged.comps.HediffComp_TendDuration.labelSolidTendedWell
+    ? UMW_Cut_Ragged.comps.HediffComp_GetsPermanent.permanentLabel
+    ? UMW_SedativeBuildup.stages.dosed.label
+    ? UMW_SedativeBuildup.stages.woozy.label
+    ? UMW_SedativeBuildup.stages.sedated.label
+    ? UMW_Stab_Ragged.comps.HediffComp_TendDuration.labelTendedWell
+    ? UMW_Stab_Ragged.comps.HediffComp_TendDuration.labelTendedWellInner
+    ? UMW_Stab_Ragged.comps.HediffComp_TendDuration.labelSolidTendedWell
+    ? UMW_Stab_Ragged.comps.HediffComp_GetsPermanent.permanentLabel
+    ? UMW_VenomousStab.comps.HediffComp_TendDuration.labelTendedWell
+    ? UMW_VenomousStab.comps.HediffComp_TendDuration.labelTendedWellInner
+    ? UMW_VenomousStab.comps.HediffComp_TendDuration.labelSolidTendedWell
+    ? UMW_VenomousStab.comps.HediffComp_GetsPermanent.permanentLabel
+    ? UMW_Gladius_Unique.comps.CompUniqueWeapon.namerLabels.0
+    ? UMW_Gladius_Unique.comps.CompUniqueWeapon.namerLabels.1
+    ? UMW_Gladius_Unique.comps.CompUniqueWeapon.namerLabels.2
+    ? UMW_Gladius_Unique.comps.CompUniqueWeapon.namerLabels.3
+    ? UMW_Knife_Unique.comps.CompUniqueWeapon.namerLabels.0
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Vanilla Textures Expanded/Special-Patches.xml: VanillaTexturesExpanded.VanillaTexturesExpandedSettings
+
+== Types de def introuvables (DLL absente ?) ==
+  VanillaMemesExpanded.SupportedDrinksForPreceptDefs (mod oskarpotocki.vfe.pirates) : type introuvable, repli sur les champs usuels
+
+== Champs texte non marqués ignorés (top 40) ==
+      87  WeaponTraitDef.exclusionTags
+       4  HeavyWeapon.supportedTraits
+       4  HeavyWeapon.disableOptionLabelKey
+       3  BackstoryCategoryFilter.categories
+
+== Avertissements ==
+  ParentName introuvable : MeleeWeapon_BreachAxe (def ThingDef/UMW_BreachAxe_Unique)
+  ParentName introuvable : MeleeWeapon_Gladius (def ThingDef/UMW_Gladius_Unique)
+  ParentName introuvable : MeleeWeapon_Knife (def ThingDef/UMW_Knife_Unique)
+  ParentName introuvable : MeleeWeapon_LongSword (def ThingDef/UMW_LongSword_Unique)
+  ParentName introuvable : MeleeWeapon_Mace (def ThingDef/UMW_Mace_Unique)
+  ParentName introuvable : MeleeWeapon_Spear (def ThingDef/UMW_Spear_Unique)
+  ParentName introuvable : MeleeWeapon_Axe (def ThingDef/UMW_Axe_Unique)
+  ParentName introuvable : MeleeWeapon_Warhammer (def ThingDef/UMW_Warhammer_Unique)
+  ParentName introuvable : VWEL_Bullet_LaserGeneric (def ThingDef/VWEP_Bullet_WarcasketSalvagedLaserEradicator)
+  ParentName introuvable : VWEL_Bullet_LaserGeneric (def ThingDef/VWEL_Bullet_LaserRifle)
+  ParentName introuvable : VFEP_WarcasketMeleeWeapon_Broadsword (def ThingDef/UMW_WarcasketBroadsword_Unique)
+  ParentName introuvable : VFEP_WarcasketMeleeWeapon_GravityHammer (def ThingDef/UMW_WarcasketGravityHammer_Unique)

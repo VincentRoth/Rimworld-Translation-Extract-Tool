@@ -1,0 +1,705 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: All stats -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <BIU.AllStats>Toutes les stats</BIU.AllStats>
+
+  <!-- EN: Sections -->
+  <BIU.Sections>Sections</BIU.Sections>
+
+  <!-- EN: Search all stats... -->
+  <BIU.SearchPlaceholder>Rechercher dans toutes les stats...</BIU.SearchPlaceholder>
+
+  <!-- EN: Pinned -->
+  <BIU.Pinned>Épinglées</BIU.Pinned>
+
+  <!-- EN: Description -->
+  <!-- Contexte: Description / infobulle -->
+  <BIU.Description>Description</BIU.Description>
+
+  <!-- EN: Stat detail -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <BIU.StatDetail>Détail de la stat</BIU.StatDetail>
+
+  <!-- EN: Stat detail — hover a row -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <BIU.StatDetailHint>Détail : survolez une ligne</BIU.StatDetailHint>
+
+  <!-- EN: Hover or click a stat to see what it does. -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~57 car. (EN: 42) max=57 -->
+  <BIU.HoverAStat>Survolez ou cliquez sur une stat pour voir son effet.</BIU.HoverAStat>
+
+  <!-- EN: No stat matches the current filter. -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~48 car. (EN: 35) max=48 -->
+  <BIU.NoStatsMatch>Aucune stat ne correspond au filtre actuel.</BIU.NoStatsMatch>
+
+  <!-- EN: Clear pins -->
+  <BIU.ClearPins>Retirer les épingles</BIU.ClearPins>
+
+  <!-- EN: Switch to the vanilla info card.\n\nReopening the menu brings the improved UI back. -->
+  <BIU.SwitchToVanilla>Passer à la fiche d'information du jeu de base.\n\nRouvrir le menu rétablit l'interface améliorée.</BIU.SwitchToVanilla>
+
+  <!-- EN: Switch back to the improved info card. -->
+  <BIU.SwitchToImproved>Revenir à la fiche d'information améliorée.</BIU.SwitchToImproved>
+
+  <!-- EN: Always show the description -->
+  <!-- Contexte: Description / infobulle -->
+  <BIU.SettingAlwaysShowDescription>Toujours afficher la description</BIU.SettingAlwaysShowDescription>
+
+  <!-- EN: Keep the item's description pinned above the stat detail in the right-hand pane at all times.\n\nWhen off, the pane shows the description only while nothing is hovered, and gives the whole pane to whichever stat you are looking at. The description stays in its stat card either way. -->
+  <!-- Contexte: Infobulle -->
+  <BIU.SettingAlwaysShowDescriptionTip>Garde la description de l'objet épinglée au-dessus du détail de la stat, dans le panneau de droite, en permanence.\n\nDésactivé, le panneau n'affiche la description que lorsque rien n'est survolé, et laisse toute la place à la stat que vous regardez. La description reste dans sa carte de stats dans les deux cas.</BIU.SettingAlwaysShowDescriptionTip>
+
+  <!-- EN: Compact mode (single column) -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <BIU.SettingCompactMode>Mode compact (une colonne)</BIU.SettingCompactMode>
+
+  <!-- EN: Drop the second column of stat cards and narrow the info card to match, so it takes up less of the screen.\n\nThe same stats are shown, in one column, with more scrolling. -->
+  <!-- Contexte: Infobulle -->
+  <BIU.SettingCompactModeTip>Supprime la deuxième colonne de cartes de stats et réduit d'autant la fiche d'information, pour qu'elle prenne moins de place à l'écran.\n\nLes mêmes stats sont affichées, sur une seule colonne, avec plus de défilement.</BIU.SettingCompactModeTip>
+
+  <!-- EN: Opening the info card won't pause the game -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <BIU.SettingDontPause>Ouvrir la fiche d'information ne met pas le jeu en pause</BIU.SettingDontPause>
+
+  <!-- EN: Leave the game running at its current speed while an info card is open, instead of pausing it.\n\nThe rest of the game still ignores clicks behind the card, so nothing can be given orders until you close it. -->
+  <!-- Contexte: Infobulle -->
+  <BIU.SettingDontPauseTip>Laisse le jeu tourner à sa vitesse actuelle pendant qu'une fiche d'information est ouverte, au lieu de le mettre en pause.\n\nLe reste du jeu ignore toujours les clics derrière la fiche : aucun ordre ne peut être donné tant que vous ne l'avez pas fermée.</BIU.SettingDontPauseTip>
+
+  <!-- EN: Damage per second -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <BIU.StatDps>Dégâts par seconde</BIU.StatDps>
+
+  <!-- EN: Damage dealt per second against an unarmoured target, assuming every shot hits.\n\nCounts one full burst: aiming time, the shots themselves, and the cooldown afterwards. -->
+  <!-- Contexte: Description / infobulle -->
+  <BIU.StatDpsDesc>Dégâts infligés par seconde à une cible sans armure, en supposant que chaque tir touche.\n\nCompte une rafale complète : le temps de visée, les tirs eux-mêmes et le temps de recharge qui suit.</BIU.StatDpsDesc>
+
+  <!-- EN: DPS with accuracy -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <BIU.StatDpsa>DPS avec précision</BIU.StatDpsa>
+
+  <!-- EN: Damage per second adjusted for this weapon's average accuracy of {0}, which is a more realistic measure of its output than raw DPS.\n\nAveraged over only the ranges this weapon can actually fire at. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <BIU.StatDpsaDesc>Dégâts par seconde corrigés de la précision moyenne de cette arme ({0}) : une mesure plus réaliste de son efficacité que les DPS bruts.\n\nMoyenne calculée sur les seules portées auxquelles cette arme peut tirer.</BIU.StatDpsaDesc>
+
+  <!-- EN: How this is worked out: -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <BIU.DpsBreakdownHeader>Comment c'est calculé :</BIU.DpsBreakdownHeader>
+
+  <!-- EN: Damage per shot -->
+  <BIU.DpsDamagePerShot>Dégâts par tir</BIU.DpsDamagePerShot>
+
+  <!-- EN: Shots per burst -->
+  <BIU.DpsShotsPerBurst>Tirs par rafale</BIU.DpsShotsPerBurst>
+
+  <!-- EN: Damage per burst -->
+  <BIU.DpsDamagePerBurst>Dégâts par rafale</BIU.DpsDamagePerBurst>
+
+  <!-- EN: Aiming time -->
+  <BIU.DpsWarmup>Temps de visée</BIU.DpsWarmup>
+
+  <!-- EN: Cooldown -->
+  <BIU.DpsCooldown>Récupération</BIU.DpsCooldown>
+
+  <!-- EN: Between shots -->
+  <BIU.DpsBetweenShots>Entre les tirs</BIU.DpsBetweenShots>
+
+  <!-- EN: Time per burst -->
+  <BIU.DpsCycleTime>Durée d'une rafale</BIU.DpsCycleTime>
+
+  <!-- EN: {0} damage / {1} seconds = {2} DPS -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <BIU.DpsResult>{0} dégâts / {1} secondes = {2} DPS</BIU.DpsResult>
+
+  <!-- EN: {0}s -->
+  <!-- Conserver tels quels : {0} -->
+  <BIU.DpsSeconds>{0} s</BIU.DpsSeconds>
+
+  <!-- EN: {0}s x{1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <BIU.DpsTimesCount>{0} s x{1}</BIU.DpsTimesCount>
+
+  <!-- EN: How this is worked out: -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <BIU.DpsaBreakdownHeader>Comment c'est calculé :</BIU.DpsaBreakdownHeader>
+
+  <!-- EN: Accuracy at each range this weapon can fire at: -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Limite: ~64 car. (EN: 47) max=64 -->
+  <BIU.DpsaBandsHeader>Précision à chaque portée de tir de cette arme :</BIU.DpsaBandsHeader>
+
+  <!-- EN: Average accuracy -->
+  <BIU.DpsaMeanAccuracy>Précision moyenne</BIU.DpsaMeanAccuracy>
+
+  <!-- EN: {0} DPS x {1} = {2} DPS with accuracy -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <BIU.DpsaResult>{0} DPS x {1} = {2} DPS avec précision</BIU.DpsaResult>
+
+  <!-- EN: Touch (3 cells) -->
+  <BIU.DpsaBandTouch>Contact (3 cases)</BIU.DpsaBandTouch>
+
+  <!-- EN: Short (12 cells) -->
+  <BIU.DpsaBandShort>Courte (12 cases)</BIU.DpsaBandShort>
+
+  <!-- EN: Medium (25 cells) -->
+  <BIU.DpsaBandMedium>Moyenne (25 cases)</BIU.DpsaBandMedium>
+
+  <!-- EN: Long (40 cells) -->
+  <BIU.DpsaBandLong>Longue (40 cases)</BIU.DpsaBandLong>
+
+  <!-- EN: Ingredients (per unit) -->
+  <BIU.IngredientsPerUnit>Ingrédients (par unité)</BIU.IngredientsPerUnit>
+
+  <!-- EN: What one {0} costs, worked out from a recipe that makes {1} at a time.\n\nA single craft consumes the full amounts below and yields {1}. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <BIU.IngredientsPerUnitDesc>Ce que coûte un(e) {0}, calculé d'après une recette qui en produit {1} à la fois.\n\nUne fabrication consomme la totalité des quantités ci-dessous et produit {1}.</BIU.IngredientsPerUnitDesc>
+
+  <!-- EN: Per craft (makes {0}): -->
+  <!-- Conserver tels quels : {0} -->
+  <BIU.IngredientsPerCraft>Par fabrication ({0} produits) :</BIU.IngredientsPerCraft>
+
+  <!-- EN: Deconstruct yield -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <BIU.StatDeconstructYield>Rendement au démontage</BIU.StatDeconstructYield>
+
+  <!-- EN: The resources recovered by deconstructing this, {0} of what it cost to build. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <BIU.StatDeconstructYieldDesc>Les ressources récupérées en démontant ceci : {0} de son coût de construction.</BIU.StatDeconstructYieldDesc>
+
+  <!-- EN: Destroy yield -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <BIU.StatDestroyYield>Restes à la destruction</BIU.StatDestroyYield>
+
+  <!-- EN: The resources left behind if this is destroyed rather than deconstructed, {0} of what it cost to build. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <BIU.StatDestroyYieldDesc>Les ressources laissées si ceci est détruit plutôt que démonté : {0} de son coût de construction.</BIU.StatDestroyYieldDesc>
+
+  <!-- EN: The resources left behind when this is destroyed. -->
+  <!-- Contexte: Description / infobulle -->
+  <BIU.StatDestroyYieldDescFlat>Les ressources laissées quand ceci est détruit.</BIU.StatDestroyYieldDescFlat>
+
+  <!-- EN: Recently viewed -->
+  <BIU.RecentlyViewed>Vus récemment</BIU.RecentlyViewed>
+
+  <!-- EN: Compare -->
+  <BIU.Compare>Comparer</BIU.Compare>
+
+  <!-- EN: Comparing {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <BIU.CompareWithCount>Comparaison : {0}</BIU.CompareWithCount>
+
+  <!-- EN: Comparing {0} (max) -->
+  <!-- Conserver tels quels : {0} -->
+  <BIU.CompareWithCountMax>Comparaison : {0} (max.)</BIU.CompareWithCountMax>
+
+  <!-- EN: Comparing the maximum of {0} items. Untick one to swap it out. -->
+  <!-- Conserver tels quels : {0} -->
+  <BIU.CompareFull>Comparaison du maximum de {0} objets. Décochez-en un pour le remplacer.</BIU.CompareFull>
+
+  <!-- EN: Tick two to compare -->
+  <BIU.CompareHint>Cochez-en deux pour comparer</BIU.CompareHint>
+
+  <!-- EN: Stat -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <BIU.CompareStat>Stat</BIU.CompareStat>
+
+  <!-- EN: Showing only the stats every selected item has in common. -->
+  <BIU.CompareNote>Seules les stats communes à tous les objets sélectionnés sont affichées.</BIU.CompareNote>
+
+  <!-- EN: Showing every stat any selected item has. "—" means that item has no value for it. -->
+  <BIU.CompareNoteAll>Toutes les stats des objets sélectionnés sont affichées. « — » : l'objet n'a pas de valeur pour cette stat.</BIU.CompareNoteAll>
+
+  <!-- EN: Show all stats -->
+  <BIU.CompareShowAll>Afficher toutes les stats</BIU.CompareShowAll>
+
+  <!-- EN: Show every stat that any of the compared items has, with "—" where an item has no value for it.\n\nWhen off, only the stats all of them share are listed. -->
+  <!-- Contexte: Infobulle -->
+  <BIU.CompareShowAllTip>Affiche toutes les stats de l'un ou l'autre des objets comparés, avec « — » quand un objet n'a pas de valeur.\n\nDésactivé, seules les stats qu'ils ont tous en commun sont listées.</BIU.CompareShowAllTip>
+
+  <!-- EN: These items share no stats to compare. -->
+  <BIU.CompareNothingShared>Ces objets n'ont aucune stat commune à comparer.</BIU.CompareNothingShared>
+
+  <!-- EN: Nothing to compare yet. Open a few items, then tick them under "recently viewed". -->
+  <BIU.CompareEmpty>Rien à comparer pour l'instant. Ouvrez quelques objets, puis cochez-les sous « Vus récemment ».</BIU.CompareEmpty>
+
+  <!-- EN: Compare the {0} selected items side by side. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <BIU.CompareSelectedTip>Comparer côte à côte les {0} objets sélectionnés.</BIU.CompareSelectedTip>
+
+  <!-- EN: Select at most {0} things to compare them. {1} are selected. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <BIU.CompareSelectedTooMany>Sélectionnez au plus {0} éléments pour les comparer. {1} sont sélectionnés.</BIU.CompareSelectedTooMany>
+
+  <!-- EN: These things have no stats to compare. -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~52 car. (EN: 38) max=52 -->
+  <BIU.CompareSelectedNoStats>Ces éléments n'ont aucune stat à comparer.</BIU.CompareSelectedNoStats>
+
+  <!-- EN: This place belongs to {0}. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <BIU.FactionOwnerDesc>Ce lieu appartient à {0}.</BIU.FactionOwnerDesc>
+
+  <!-- EN: Faction -->
+  <BIU.FactionCategory>Faction</BIU.FactionCategory>
+
+  <!-- EN: Faction -->
+  <BIU.FactionName>Faction</BIU.FactionName>
+
+  <!-- EN: {0} - {1}. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <BIU.FactionNameDesc>{0} - {1}.</BIU.FactionNameDesc>
+
+  <!-- EN: Relations -->
+  <BIU.Relation>Relations</BIU.Relation>
+
+  <!-- EN: Where your colony stands with them: {0}, at {1} goodwill. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <BIU.RelationDesc>Position de votre colonie envers eux : {0}, à {1} de niveau de relations.</BIU.RelationDesc>
+
+  <!-- EN: Left alone, their goodwill settles back towards {0}. -->
+  <!-- Conserver tels quels : {0} -->
+  <BIU.RelationNatural>Livré à lui-même, leur niveau de relations revient vers {0}.</BIU.RelationNatural>
+
+  <!-- EN: Leader -->
+  <BIU.Leader>Chef</BIU.Leader>
+
+  <!-- EN: {0} (leader) -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <BIU.LeaderLabel>{0} (chef)</BIU.LeaderLabel>
+
+  <!-- EN: {0} is the {1} of {2}. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <BIU.LeaderDesc>{0} est {1} de {2}.</BIU.LeaderDesc>
+
+  <!-- EN: Tech level -->
+  <BIU.TechLevel>Niveau technologique</BIU.TechLevel>
+
+  <!-- EN: {0} is a {1} society. Their people carry what a society at that level can make, and rarely trade in anything beyond it. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <BIU.TechLevelDesc>{0} est une société de niveau {1}. Ses membres portent ce qu'une société de ce niveau sait produire, et commercent rarement au-delà.</BIU.TechLevelDesc>
+
+  <!-- EN: They live as animals do, taking what the land offers. Nothing is built, kept or traded. -->
+  <BIU.TechLevelDetail_Animal>Ils vivent comme des bêtes, prenant ce que la terre leur offre. Ils ne construisent, ne conservent et n'échangent rien.</BIU.TechLevelDetail_Animal>
+
+  <!-- EN: They live off what they hunt, herd or forage, sheltering in what they raise by hand. Their tools are stone, wood and hide, and a scrap of metal is worth fighting over. -->
+  <BIU.TechLevelDetail_Neolithic>Ils vivent de chasse, d'élevage et de cueillette, et s'abritent dans ce qu'ils bâtissent de leurs mains. Leurs outils sont de pierre, de bois et de peau, et un bout de métal vaut qu'on se batte.</BIU.TechLevelDetail_Neolithic>
+
+  <!-- EN: They live off worked land and settled craft, iron shaped at the forge. Their smiths make plate, blade and bow, and they light their nights by flame rather than wire. -->
+  <BIU.TechLevelDetail_Medieval>Ils vivent de la terre cultivée et de l'artisanat sédentaire, du fer façonné à la forge. Leurs forgerons font armures de plates, lames et arcs, et ils éclairent leurs nuits à la flamme plutôt qu'à l'électricité.</BIU.TechLevelDetail_Medieval>
+
+  <!-- EN: They live in settlements wired for power, fed by machines and mined fuel. Their workshops turn out rifles, engines and milled parts by the crate. -->
+  <BIU.TechLevelDetail_Industrial>Ils vivent dans des colonies électrifiées, nourries par les machines et le combustible extrait du sol. Leurs ateliers produisent fusils, moteurs et pièces usinées à la caisse.</BIU.TechLevelDetail_Industrial>
+
+  <!-- EN: They were born to starflight and think little of crossing worlds. Charged weapons, powered armour and medicine that mends near-fatal wounds are ordinary things to them. -->
+  <BIU.TechLevelDetail_Spacer>Nés pour le voyage spatial, ils ne s'émeuvent guère de passer d'un monde à l'autre. Armes à charge, armures énergétiques et médecine capable de guérir des blessures presque mortelles sont pour eux des choses ordinaires.</BIU.TechLevelDetail_Spacer>
+
+  <!-- EN: They live at the far edge of human industry, bodies rebuilt to suit and shielded against most of what a planet can throw at them. Little they carry can be matched here. -->
+  <BIU.TechLevelDetail_Ultra>Ils vivent aux confins de l'industrie humaine, le corps remodelé à leur guise et protégé contre presque tout ce qu'une planète peut leur opposer. Rien ici ne vaut ce qu'ils portent.</BIU.TechLevelDetail_Ultra>
+
+  <!-- EN: What they carry came from archotech minds, not human hands. No one here could explain such work, let alone build it. -->
+  <BIU.TechLevelDetail_Archotech>Ce qu'ils portent vient d'esprits archotech, non de mains humaines. Personne ici ne saurait expliquer un tel ouvrage, encore moins le reproduire.</BIU.TechLevelDetail_Archotech>
+
+  <!-- EN: Members -->
+  <BIU.Members>Membres</BIU.Members>
+
+  <!-- EN: Members of {0} are known as {1}. Most you meet will be {2}. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <BIU.MembersDesc>Les membres de {0} sont appelés {1}. La plupart de ceux que vous rencontrerez seront {2}.</BIU.MembersDesc>
+
+  <!-- EN: Ideoligion -->
+  <BIU.Ideoligion>Idéologie</BIU.Ideoligion>
+
+  <!-- EN: {0} follows {1}. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <BIU.IdeoDesc>{0} suit {1}.</BIU.IdeoDesc>
+
+  <!-- EN: Memes: -->
+  <BIU.IdeoMemes>Mèmes :</BIU.IdeoMemes>
+
+  <!-- EN: Xenotypes -->
+  <BIU.Xenotypes>Xénotypes</BIU.Xenotypes>
+
+  <!-- EN: The xenotypes found among {0}, and how common each is: -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <BIU.XenotypesDesc>Les xénotypes présents parmi {0}, et leur fréquence :</BIU.XenotypesDesc>
+
+  <!-- EN: Caravans -->
+  <BIU.Caravans>Caravanes</BIU.Caravans>
+
+  <!-- EN: The trade caravans {0} sends: -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <BIU.CaravansDesc>Les caravanes commerciales envoyées par {0} :</BIU.CaravansDesc>
+
+  <!-- EN: Allies and enemies -->
+  <BIU.OtherRelations>Alliés et ennemis</BIU.OtherRelations>
+
+  <!-- EN: Who {0} counts as allies and enemies on this world. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <BIU.OtherRelationsDesc>Ceux que {0} considère comme alliés et ennemis sur ce monde.</BIU.OtherRelationsDesc>
+
+  <!-- EN: Allies -->
+  <BIU.OtherRelationsAllies>Alliés</BIU.OtherRelationsAllies>
+
+  <!-- EN: Enemies -->
+  <BIU.OtherRelationsEnemies>Ennemis</BIU.OtherRelationsEnemies>
+
+  <!-- EN: {0} allied, {1} hostile -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <BIU.OtherRelationsSummary>{0} alliés, {1} hostiles</BIU.OtherRelationsSummary>
+
+  <!-- EN: Settlements -->
+  <BIU.Settlements>Colonies</BIU.Settlements>
+
+  <!-- EN: {0} holds {1} settlements on this world, nearest first: -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <BIU.SettlementsDesc>{0} possède {1} bases sur ce monde, de la plus proche à la plus lointaine :</BIU.SettlementsDesc>
+
+  <!-- EN: {0} holds a single settlement on this world: -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <BIU.SettlementsDescOne>{0} possède une seule base sur ce monde :</BIU.SettlementsDescOne>
+
+  <!-- EN: Other bases -->
+  <BIU.OtherBases>Autres bases</BIU.OtherBases>
+
+  <!-- EN: {0} holds {1} other settlements on this world, nearest first: -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <BIU.OtherBasesDesc>{0} possède {1} autres bases sur ce monde, de la plus proche à la plus lointaine :</BIU.OtherBasesDesc>
+
+  <!-- EN: {0} holds one other settlement on this world: -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <BIU.OtherBasesDescOne>{0} possède une autre base sur ce monde :</BIU.OtherBasesDescOne>
+
+  <!-- EN: Biome -->
+  <BIU.Biome>Biome</BIU.Biome>
+
+  <!-- EN: Terrain: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <BIU.PlaceTerrain>Terrain : {0}</BIU.PlaceTerrain>
+
+  <!-- EN: Elevation: {0} m -->
+  <!-- Conserver tels quels : {0} -->
+  <BIU.PlaceElevation>Altitude : {0} m</BIU.PlaceElevation>
+
+  <!-- EN: Rainfall: {0} mm/yr -->
+  <!-- Conserver tels quels : {0} -->
+  <BIU.PlaceRainfall>Précipitations : {0} mm/an</BIU.PlaceRainfall>
+
+  <!-- EN: Distance -->
+  <BIU.Distance>Distance</BIU.Distance>
+
+  <!-- EN: {0} tiles -->
+  <!-- Conserver tels quels : {0} -->
+  <BIU.DistanceTiles>{0} cases</BIU.DistanceTiles>
+
+  <!-- EN: {0} lies about {1} tiles from your colony, as the crow flies. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <BIU.DistanceDesc>{0} se trouve à environ {1} cases de votre colonie, à vol d'oiseau.</BIU.DistanceDesc>
+
+  <!-- EN: Show -->
+  <BIU.JumpToTile>Afficher</BIU.JumpToTile>
+
+  <!-- EN: Find {0} on the world map. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <BIU.JumpToTileTip>Trouver {0} sur la carte du monde.</BIU.JumpToTileTip>
+
+  <!-- EN: Biome -->
+  <BIU.BiomeCategory>Biome</BIU.BiomeCategory>
+
+  <!-- EN: Wildlife and weather -->
+  <BIU.BiomeLifeCategory>Faune, flore et météo</BIU.BiomeLifeCategory>
+
+  <!-- EN: Settleable -->
+  <BIU.BiomeSettleable>Colonisable</BIU.BiomeSettleable>
+
+  <!-- EN: You can found a colony in {0}. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <BIU.BiomeSettleYesDesc>Vous pouvez fonder une colonie dans ce biome ({0}).</BIU.BiomeSettleYesDesc>
+
+  <!-- EN: You cannot found a colony in {0}. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <BIU.BiomeSettleNoDesc>Vous ne pouvez pas fonder de colonie dans ce biome ({0}).</BIU.BiomeSettleNoDesc>
+
+  <!-- EN: Roads: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <BIU.BiomeAllowsRoads>Routes : {0}</BIU.BiomeAllowsRoads>
+
+  <!-- EN: Rivers: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <BIU.BiomeAllowsRivers>Rivières : {0}</BIU.BiomeAllowsRivers>
+
+  <!-- EN: Farming camps: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <BIU.BiomeAllowsFarmCamps>Camps agricoles : {0}</BIU.BiomeAllowsFarmCamps>
+
+  <!-- EN: Animal density -->
+  <BIU.BiomeAnimalDensity>Densité animale</BIU.BiomeAnimalDensity>
+
+  <!-- EN: How much wildlife this biome supports ({0}). Higher means more animals spawn and respawn on maps here. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <BIU.BiomeAnimalDensityDesc>La quantité de faune que ce biome peut nourrir ({0}). Plus elle est élevée, plus d'animaux apparaissent et réapparaissent sur les cartes d'ici.</BIU.BiomeAnimalDensityDesc>
+
+  <!-- EN: Plant density -->
+  <BIU.BiomePlantDensity>Densité végétale</BIU.BiomePlantDensity>
+
+  <!-- EN: How densely wild plants grow here ({0}). Higher means more ground cover and more to harvest. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <BIU.BiomePlantDensityDesc>La densité des plantes sauvages ici ({0}). Plus elle est élevée, plus il y a de végétation et de récoltes.</BIU.BiomePlantDensityDesc>
+
+  <!-- EN: Forageability -->
+  <BIU.BiomeForageability>Possibilité de cueillette</BIU.BiomeForageability>
+
+  <!-- EN: Caravans travelling through this biome forage at {0} efficiency. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <BIU.BiomeForageabilityDesc>Les caravanes qui traversent ce biome cueillent avec une efficacité de {0}.</BIU.BiomeForageabilityDesc>
+
+  <!-- EN: Foraged food: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <BIU.BiomeForagedFood>Nourriture cueillie : {0}</BIU.BiomeForagedFood>
+
+  <!-- EN: Movement difficulty -->
+  <BIU.BiomeMovement>Difficulté de mouvement</BIU.BiomeMovement>
+
+  <!-- EN: Caravans cross this biome at {0} the base travel time. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <BIU.BiomeMovementDesc>Les caravanes traversent ce biome en {0} du temps de trajet de base.</BIU.BiomeMovementDesc>
+
+  <!-- EN: Impassable -->
+  <BIU.BiomeImpassable>Infranchissable</BIU.BiomeImpassable>
+
+  <!-- EN: Caravans cannot travel through {0}. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <BIU.BiomeImpassableDesc>Les caravanes ne peuvent pas traverser ce biome ({0}).</BIU.BiomeImpassableDesc>
+
+  <!-- EN: {0} days -->
+  <!-- Conserver tels quels : {0} -->
+  <BIU.BiomeDays>{0} jours</BIU.BiomeDays>
+
+  <!-- EN: Plant regrowth -->
+  <BIU.BiomeRegrowDays>Repousse des plantes</BIU.BiomeRegrowDays>
+
+  <!-- EN: Harvested or destroyed wild plants take about {0} days to grow back here. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <BIU.BiomeRegrowDaysDesc>Les plantes sauvages récoltées ou détruites mettent environ {0} jours à repousser ici.</BIU.BiomeRegrowDaysDesc>
+
+  <!-- EN: Disease interval -->
+  <BIU.BiomeDiseaseMtb>Intervalle entre maladies</BIU.BiomeDiseaseMtb>
+
+  <!-- EN: A colonist here catches a disease every {0} days on average. Longer is safer. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <BIU.BiomeDiseaseMtbDesc>Un colon attrape ici une maladie tous les {0} jours en moyenne. Plus c'est long, plus c'est sûr.</BIU.BiomeDiseaseMtbDesc>
+
+  <!-- EN: Tree density -->
+  <BIU.BiomeTreeDensity>Densité d'arbres</BIU.BiomeTreeDensity>
+
+  <!-- EN: Share of plant cover here that is trees ({0}). -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <BIU.BiomeTreeDensityDesc>Part des arbres dans la végétation ici ({0}).</BIU.BiomeTreeDensityDesc>
+
+  <!-- EN: A caravan passing through spots roughly {0} trees per hour. -->
+  <!-- Conserver tels quels : {0} -->
+  <BIU.BiomeTreeSightings>Une caravane de passage repère environ {0} arbres par heure.</BIU.BiomeTreeSightings>
+
+  <!-- EN: Notes -->
+  <BIU.BiomeNotes>Remarques</BIU.BiomeNotes>
+
+  <!-- EN: Things worth knowing about {0}: -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <BIU.BiomeNotesDesc>À savoir sur ce biome ({0}) :</BIU.BiomeNotesDesc>
+
+  <!-- EN: This is an extreme biome. Surviving here is a serious challenge. -->
+  <BIU.BiomeNoteExtreme>C'est un biome extrême. Y survivre est un vrai défi.</BIU.BiomeNoteExtreme>
+
+  <!-- EN: extreme -->
+  <BIU.BiomeNoteExtremeShort>extrême</BIU.BiomeNoteExtremeShort>
+
+  <!-- EN: There is no atmosphere here. Pawns need vacuum protection. -->
+  <BIU.BiomeNoteVacuum>Il n'y a pas d'atmosphère ici. Les personnages ont besoin d'une protection contre le vide.</BIU.BiomeNoteVacuum>
+
+  <!-- EN: vacuum -->
+  <BIU.BiomeNoteVacuumShort>Vide</BIU.BiomeNoteVacuumShort>
+
+  <!-- EN: This biome is open water. -->
+  <BIU.BiomeNoteWater>Ce biome est une étendue d'eau.</BIU.BiomeNoteWater>
+
+  <!-- EN: water -->
+  <BIU.BiomeNoteWaterShort>eau</BIU.BiomeNoteWaterShort>
+
+  <!-- EN: Nothing edible grows here on its own, so grazing animals cannot feed themselves. -->
+  <BIU.BiomeNoteNoVirtualPlants>Rien de comestible ne pousse ici naturellement : les animaux qui broutent ne peuvent pas se nourrir.</BIU.BiomeNoteNoVirtualPlants>
+
+  <!-- EN: no grazing -->
+  <BIU.BiomeNoteNoVirtualPlantsShort>pas de pâture</BIU.BiomeNoteNoVirtualPlantsShort>
+
+  <!-- EN: Wild plants here grow as cave plants, without needing light. -->
+  <BIU.BiomeNoteCavePlants>Les plantes sauvages poussent ici comme des plantes de caverne, sans avoir besoin de lumière.</BIU.BiomeNoteCavePlants>
+
+  <!-- EN: cave plants -->
+  <BIU.BiomeNoteCavePlantsShort>plantes de caverne</BIU.BiomeNoteCavePlantsShort>
+
+  <!-- EN: Caravans cannot leave a map in this biome on foot. -->
+  <BIU.BiomeNoteNoExit>Les caravanes ne peuvent pas quitter à pied une carte de ce biome.</BIU.BiomeNoteNoExit>
+
+  <!-- EN: no exit -->
+  <BIU.BiomeNoteNoExitShort>pas de sortie</BIU.BiomeNoteNoExitShort>
+
+  <!-- EN: Wild animals here have a {0} chance of carrying scaria. -->
+  <!-- Conserver tels quels : {0} -->
+  <BIU.BiomeNoteScaria>Les animaux sauvages ont ici {0} de risque de porter la scaria.</BIU.BiomeNoteScaria>
+
+  <!-- EN: scaria -->
+  <BIU.BiomeNoteScariaShort>scaria</BIU.BiomeNoteScariaShort>
+
+  <!-- EN: Maps here generate with a {0} pollution offset. -->
+  <!-- Conserver tels quels : {0} -->
+  <BIU.BiomeNotePollution>Les cartes d'ici sont générées avec une pollution de {0}.</BIU.BiomeNotePollution>
+
+  <!-- EN: polluted -->
+  <BIU.BiomeNotePollutionShort>pollué</BIU.BiomeNotePollutionShort>
+
+  <!-- EN: Steam geysers appear at {0} the usual rate. -->
+  <!-- Conserver tels quels : {0} -->
+  <BIU.BiomeNoteGeysers>Les geysers apparaissent ici à {0} du taux habituel.</BIU.BiomeNoteGeysers>
+
+  <!-- EN: geysers -->
+  <BIU.BiomeNoteGeysersShort>geysers</BIU.BiomeNoteGeysersShort>
+
+  <!-- EN: The outdoor temperature here is always {0}. -->
+  <!-- Conserver tels quels : {0} -->
+  <BIU.BiomeNoteConstantTemp>La température extérieure est toujours de {0} ici.</BIU.BiomeNoteConstantTemp>
+
+  <!-- EN: fixed temperature -->
+  <BIU.BiomeNoteConstantTempShort>température fixe</BIU.BiomeNoteConstantTempShort>
+
+  <!-- EN: ...and {0} more -->
+  <!-- Conserver tels quels : {0} -->
+  <BIU.BiomeAndMore>...et {0} de plus</BIU.BiomeAndMore>
+
+  <!-- EN: Flora -->
+  <BIU.BiomeFlora>Flore</BIU.BiomeFlora>
+
+  <!-- EN: {1} wild plants grow in {0}, most common first: -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {1} {0} -->
+  <BIU.BiomeFloraDesc>{1} plantes sauvages poussent dans ce biome ({0}), de la plus courante à la plus rare :</BIU.BiomeFloraDesc>
+
+  <!-- EN: Fauna -->
+  <BIU.BiomeFauna>Faune</BIU.BiomeFauna>
+
+  <!-- EN: {1} wild animals live in {0}, most common first: -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {1} {0} -->
+  <BIU.BiomeFaunaDesc>{1} animaux sauvages vivent dans ce biome ({0}), du plus courant au plus rare :</BIU.BiomeFaunaDesc>
+
+  <!-- EN: Polluted fauna -->
+  <BIU.BiomeFaunaPolluted>Faune polluée</BIU.BiomeFaunaPolluted>
+
+  <!-- EN: On polluted maps in {0}, these {1} animals may spawn instead: -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <BIU.BiomeFaunaPollutedDesc>Sur les cartes polluées de ce biome ({0}), ces {1} animaux peuvent apparaître à la place :</BIU.BiomeFaunaPollutedDesc>
+
+  <!-- EN: Coastal fauna -->
+  <BIU.BiomeFaunaCoastal>Faune côtière</BIU.BiomeFaunaCoastal>
+
+  <!-- EN: These {1} animals also appear on coastal maps in {0}: -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {1} {0} -->
+  <BIU.BiomeFaunaCoastalDesc>Ces {1} animaux apparaissent aussi sur les cartes côtières de ce biome ({0}) :</BIU.BiomeFaunaCoastalDesc>
+
+  <!-- EN: Diseases -->
+  <BIU.BiomeDiseases>Maladies</BIU.BiomeDiseases>
+
+  <!-- EN: {1} diseases can strike in {0}, most likely first: -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {1} {0} -->
+  <BIU.BiomeDiseasesDesc>{1} maladies peuvent frapper dans ce biome ({0}), de la plus probable à la moins probable :</BIU.BiomeDiseasesDesc>
+
+  <!-- EN: Common weather -->
+  <BIU.BiomeWeather>Météo courante</BIU.BiomeWeather>
+
+  <!-- EN: How often each kind of weather occurs in {0}: -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <BIU.BiomeWeatherDesc>Fréquence de chaque type de météo dans ce biome ({0}) :</BIU.BiomeWeatherDesc>
+
+  <!-- EN: Max fish population -->
+  <BIU.BiomeFish>Population maximale de poissons</BIU.BiomeFish>
+
+  <!-- EN: Waters in {0} support up to {1} fish. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <BIU.BiomeFishDesc>Les eaux de ce biome ({0}) peuvent abriter jusqu'à {1} poissons.</BIU.BiomeFishDesc>
+
+  <!-- EN: Freshwater, common -->
+  <BIU.BiomeFishFreshCommon>Eau douce, courant</BIU.BiomeFishFreshCommon>
+
+  <!-- EN: Freshwater, uncommon -->
+  <BIU.BiomeFishFreshUncommon>Eau douce, peu courant</BIU.BiomeFishFreshUncommon>
+
+  <!-- EN: Saltwater, common -->
+  <BIU.BiomeFishSaltCommon>Eau salée, courant</BIU.BiomeFishSaltCommon>
+
+  <!-- EN: Saltwater, uncommon -->
+  <BIU.BiomeFishSaltUncommon>Eau salée, peu courant</BIU.BiomeFishSaltUncommon>
+
+  <!-- EN: Rock types -->
+  <BIU.BiomeRocks>Types de roches</BIU.BiomeRocks>
+
+  <!-- EN: Maps in {0} always generate with these rock types: -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <BIU.BiomeRocksForcedDesc>Les cartes de ce biome ({0}) sont toujours générées avec ces types de roches :</BIU.BiomeRocksForcedDesc>
+
+  <!-- EN: Maps in {0} can generate these rock types in addition to the usual ones: -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <BIU.BiomeRocksExtraDesc>Les cartes de ce biome ({0}) peuvent générer ces types de roches en plus des types habituels :</BIU.BiomeRocksExtraDesc>
+
+</LanguageData>

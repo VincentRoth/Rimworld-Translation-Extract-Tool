@@ -1,0 +1,108 @@
+﻿Mod : Vanilla Furniture Expanded - Props and Decor [vanillaexpanded.vfepropsanddecor]  — version jeu 1.6
+Entrées defs : 4397, Keyed : 16
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Genetics Expanded, Vanilla Factions Expanded - Empire, Vanilla Factions Expanded - Deserters, Vanilla Factions Expanded - Classical, Alpha Genes, Vanilla Brewing Expanded, Vanilla Brewing Expanded - Coffees and Teas, Vanilla Cooking Expanded, Vanilla Cooking Expanded - Stews, Vanilla Cooking Expanded - Sushi, Vanilla Chemfuel Expanded, Vanilla Plants Expanded, Vanilla Plants Expanded - More Plants, Vanilla Plants Expanded - Succulents, Vanilla Plants Expanded - Mushrooms, Vanilla Vehicles Expanded, Vanilla Vehicles Expanded - Tier 3, Alpha Vehicles - Neolithic, Alpha Vehicles - Age of Sail, Alpha Vehicles - Early Cars, Alpha Memes, Alpha Biomes, Vanilla Ideology Expanded - Memes and Structures, Vanilla Furniture Expanded - Architect, Ancient hydroponic farm facilities, Ancient mining industry, Ancient urban ruins, Vanilla Factions Expanded - Insectoids 2, Vanilla Temperature Expanded, Vanilla Quests Expanded - Ancients, Vanilla Plants Expanded - Flowers, Vanilla Gravship Expanded - Chapter 1, Vanilla Cooking Expanded - Bakery
+Note : Defs du mod : 4397 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 2020 entrées en plus du mod seul
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+  4044  ThingDef
+   273  VFEProps.PropDef
+    80  VFEProps.PropCategoryDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Alpha Biomes/DesignatorsPatch.xml: AlphaBiomes.PatchOperationModOption
+  Vanilla Fishing Expanded/UseWorktypePatch.xml: VCE_Fishing.PatchOperationModOption
+  Vehicle Framework/Paratroopers.xml: Vehicles.PatchOperationFeature
+  Vehicle Framework/VehicleTraderStock.xml: Vehicles.PatchOperationFeature
+  Ancient mining industry/Buildings_Security.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Ancient urban ruins/InventoryStockGroup.xml: AncientMarket_Libraray.PatchOperationConditionModSetting
+  Ancient urban ruins/PatchesReplace.xml: AncientMarket_Libraray.PatchOperationConditionModSetting
+  Ancient urban ruins/Weapons_Guns.xml: CombatExtended.PatchOperationMakeGunCECompatible
+
+== Types de def introuvables (DLL absente ?) ==
+  RimBees.BeeCombinationDef (mod vanillaexpanded.vgeneticse) : type introuvable, repli sur les champs usuels
+  RimBees.BeeListDef (mod vanillaexpanded.vgeneticse) : type introuvable, repli sur les champs usuels
+  VREAndroids.AndroidConvertableGenesDef (mod sarg.alphagenes) : type introuvable, repli sur les champs usuels
+  VREAndroids.AndroidGeneDef (mod sarg.alphagenes) : type introuvable, repli sur les champs usuels
+  VanillaRacesExpandedInsector.GenelineGeneDef (mod sarg.alphagenes) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementTabDef (mod vanillaexpanded.vbrewe) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementDef (mod vanillaexpanded.vbrewe) : type introuvable, repli sur les champs usuels
+  VSE.Expertise.ExpertiseDef (mod vanillaexpanded.vcooke) : type introuvable, repli sur les champs usuels
+  VCE_Fishing.BiomeTempDef (mod vanillaexpanded.vcef) : type introuvable, repli sur les champs usuels
+  VCE_Fishing.FishableTerrainDef (mod vanillaexpanded.vcef) : type introuvable, repli sur les champs usuels
+  VCE_Fishing.FishDef (mod vanillaexpanded.vcef) : type introuvable, repli sur les champs usuels
+  CombatExtended.AmmoSetDef (mod xmb.ancientminingindustry.mo) : type introuvable, repli sur les champs usuels
+  CombatExtended.AmmoDef (mod xmb.ancientminingindustry.mo) : type introuvable, repli sur les champs usuels
+  CombatExtended.AmmoCategoryDef (mod xmb.ancienturbanruins.mo) : type introuvable, repli sur les champs usuels
+  FactionColonies.BiomeResourceDef (mod sarg.alphabiomes) : type introuvable, repli sur les champs usuels
+
+== Champs texte non marqués ignorés (top 40) ==
+      80  PropCategoryDef.icon
+      15  DrawTurretExtension.turretToDraw
+       2  CompProperties_Explosive.extraInspectStringKey
+
+== Avertissements ==
+  ParentName introuvable : ROM_RawCHFoodBase (def ThingDef/GR_ROM_RawCHFood_FormlessMeat)
+  ParentName introuvable : RB_ResearchPapersBase (def ThingDef/RB_ResearchPapersBaseGenetic)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_OrganicBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_CattleBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_CluckingBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_ExplodingBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_HornedBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_HoundBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_HybernatingBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_MegaspideryBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_MousyBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_PurringBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_ScalyBeeBase)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Organic_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Cattle_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Clucking_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Exploding_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Horned_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Hound_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Hybernating_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Megaspidery_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Mousy_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Purring_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Scaly_Honeycomb)
+  ParentName introuvable : RB_HoneyBase (def ThingDef/RB_GeneticHoney)
+  ParentName introuvable : RB_BeesWaxBase (def ThingDef/RB_Genewax)
+  ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AG_WorkerDroidHead)
+  ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AG_ServantDroidHead)
+  ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AG_KillerDroidHead)
+  ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AG_HalfSyntheticHead)
+  ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AG_RoboticBodyPlastic)
+  ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AG_RoboticBodySkeletal)
+  ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AG_LEDBase)
+  ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AG_MechAntenna)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_MothAntennae)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_InsectoidAntennae)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_BeeAntennae)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_WaspAntennae)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_FormicAntennae)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_LowerAntennae)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_YellowEyes)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_Proboscis)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_PincerMandibles)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_BeetleMandibles)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_BeeMandibles)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_InsectMandibles)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_CompoundEyes)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_MothWings)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_BumbledroneWings)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_WaspWings)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_DrainerWings)
+  ParentName introuvable : Ammo40x311mmRBase (def ThingDef/Ammo_40x311mmR_Canister)
+  ParentName introuvable : Base40x311mmRBullet (def ThingDef/Bullet_40x311mmR_Canister)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_40x311mmR_Canister)
+  ParentName introuvable : Ammo40x311mmRBase (def ThingDef/Ammo_Autocannon_Canister)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_Autocannon_Canister)
+  ParentName introuvable : 556x45mmNATOBase (def ThingDef/Ammo_556x45mmNATO_SSAAP)
+  ParentName introuvable : Base556x45mmNATOBullet (def ThingDef/Bullet_556x45mmNATO_SSAAP)
+  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_556x45mmNATO_SSAAP)
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ThingDef\Patches_Buildings_IdeoFurniture.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\BodyPartGroupDef\Patches_BodyPartGroups.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_Intro_Wimp.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_PawnLend.xml

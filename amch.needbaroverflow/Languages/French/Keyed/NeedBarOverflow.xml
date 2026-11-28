@@ -1,0 +1,636 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Need Bar Overflow -->
+  <NBO.Name>Need Bar Overflow</NBO.Name>
+
+  <!-- EN: (Restart Required) -->
+  <NBO.RestartReq>(Redémarrage requis)</NBO.RestartReq>
+
+  <!-- EN: (Restart Not Required) -->
+  <NBO.RestartNReq>(Sans redémarrage)</NBO.RestartNReq>
+
+  <!-- EN: Some changes require game restart to take effect. Before that they may partially function. -->
+  <!-- Contexte: Infobulle -->
+  <NBO.RestartReq_Tip>Certains changements nécessitent un redémarrage du jeu. D'ici là, ils peuvent ne marcher qu'en partie.</NBO.RestartReq_Tip>
+
+  <!-- EN: All changes are applied upon closing settings window. Game restart is not necessary unless otherwise noted. -->
+  <!-- Contexte: Infobulle -->
+  <NBO.RestartNReq_Tip>Tous les changements s'appliquent à la fermeture de la fenêtre. Aucun redémarrage n'est nécessaire, sauf indication contraire.</NBO.RestartNReq_Tip>
+
+  <!-- EN: Show Settings to Disable Need Overflow -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <NBO.NoOverf.ShowSettings>Afficher les réglages qui désactivent le dépassement</NBO.NoOverf.ShowSettings>
+
+  <!-- EN: You can disable Need Overflow for pawns under certain conditions. Note that this checkbox only hides/unhides the settings. -->
+  <!-- Contexte: Infobulle -->
+  <NBO.NoOverf.ShowSettings_Tip>Vous pouvez désactiver le dépassement des besoins dans certaines conditions. Cette case ne fait qu'afficher ou masquer les réglages.</NBO.NoOverf.ShowSettings_Tip>
+
+  <!-- EN: Maximum Update Frequency: Every {0} ticks -->
+  <!-- Conserver tels quels : {0} -->
+  <NBO.NoOverf.checkIntervalTicks>Fréquence maximale de mise à jour : tous les {0} ticks</NBO.NoOverf.checkIntervalTicks>
+
+  <!-- EN: One second is equal to 60 ticks at normal speed. Update would only be done as needed, so the real update frequency may be lower. -->
+  <!-- Contexte: Infobulle -->
+  <NBO.NoOverf.checkIntervalTicks_Tip>Une seconde équivaut à 60 ticks à vitesse normale. La mise à jour n'a lieu qu'au besoin, sa fréquence réelle peut donc être plus basse.</NBO.NoOverf.checkIntervalTicks_Tip>
+
+  <!-- EN: Allow Colonists' Needs to Overflow -->
+  <NBO.AllowOverf.AllowColonists>Autoriser le dépassement pour les colons</NBO.AllowOverf.AllowColonists>
+
+  <!-- EN: Allow Colony Slaves' Needs to Overflow -->
+  <NBO.AllowOverf.AllowColonySlaves>Autoriser le dépassement pour les esclaves de la colonie</NBO.AllowOverf.AllowColonySlaves>
+
+  <!-- EN: Allow Colony Guests' Needs to Overflow -->
+  <NBO.AllowOverf.AllowColonyGuests>Autoriser le dépassement pour les invités de la colonie</NBO.AllowOverf.AllowColonyGuests>
+
+  <!-- EN: Allow Colony Prisoners' Needs to Overflow -->
+  <NBO.AllowOverf.AllowColonyPrisoners>Autoriser le dépassement pour les prisonniers de la colonie</NBO.AllowOverf.AllowColonyPrisoners>
+
+  <!-- EN: Allow Other Humanlikes' Needs to Overflow -->
+  <NBO.AllowOverf.AllowOtherHumans>Autoriser le dépassement pour les autres humanoïdes</NBO.AllowOverf.AllowOtherHumans>
+
+  <!-- EN: Allow Colony Animals' Needs to Overflow -->
+  <NBO.AllowOverf.AllowPlayerAnimals>Autoriser le dépassement pour les animaux de la colonie</NBO.AllowOverf.AllowPlayerAnimals>
+
+  <!-- EN: Allow Wildlives' Needs to Overflow -->
+  <NBO.AllowOverf.AllowWildAnimals>Autoriser le dépassement pour la faune sauvage</NBO.AllowOverf.AllowWildAnimals>
+
+  <!-- EN: Allow Other Animals' Needs to Overflow -->
+  <NBO.AllowOverf.AllowOtherAnimals>Autoriser le dépassement pour les autres animaux</NBO.AllowOverf.AllowOtherAnimals>
+
+  <!-- EN: Allow Colony Mutants' Needs to Overflow -->
+  <NBO.AllowOverf.AllowPlayerMutants>Autoriser le dépassement pour les mutants de la colonie</NBO.AllowOverf.AllowPlayerMutants>
+
+  <!-- EN: Allow Other Mutants' Needs to Overflow -->
+  <NBO.AllowOverf.AllowOtherMutants>Autoriser le dépassement pour les autres mutants</NBO.AllowOverf.AllowOtherMutants>
+
+  <!-- EN: Allow Other Colony Pawns' Needs to Overflow -->
+  <NBO.AllowOverf.AllowPlayerOthers>Autoriser le dépassement pour le reste de la colonie</NBO.AllowOverf.AllowPlayerOthers>
+
+  <!-- EN: Allow All Other Pawns' Needs to Overflow -->
+  <NBO.AllowOverf.AllowOthers>Autoriser le dépassement pour tous les autres</NBO.AllowOverf.AllowOthers>
+
+  <!-- EN: The following condition would disable the listed Needs from overflowing due to XML settings:{0} -->
+  <!-- Conserver tels quels : {0} -->
+  <NBO.NoOverf.ListDefs>La condition suivante empêche le dépassement des besoins listés, à cause des réglages XML :{0}</NBO.NoOverf.ListDefs>
+
+  <!-- EN: XML settings require game restart, but allow for detailed configuration of which need overflow to disable, while the textboxes below only allow for blanket disabling of all needs from overflowing. -->
+  <!-- Contexte: Infobulle -->
+  <NBO.NoOverf.ListDefs_Tip>Les réglages XML nécessitent un redémarrage, mais permettent de choisir en détail les besoins concernés ; les champs de texte ci-dessous désactivent le dépassement de tous les besoins.</NBO.NoOverf.ListDefs_Tip>
+
+  <!-- EN: (No XML setting was found) -->
+  <NBO.NoOverf.NoDefsFound>(Aucun réglage XML trouvé)</NBO.NoOverf.NoDefsFound>
+
+  <!-- EN: Pawns of these races: -->
+  <NBO.NoOverf.OfRace>Les personnages de ces races :</NBO.NoOverf.OfRace>
+
+  <!-- EN: Pawns wearing these apparel: -->
+  <NBO.NoOverf.OfApparel>Les personnages portant ces vêtements :</NBO.NoOverf.OfApparel>
+
+  <!-- EN: Pawns with these bionics/health conditions: -->
+  <NBO.NoOverf.OfHediff>Les personnages ayant ces implants ou états de santé :</NBO.NoOverf.OfHediff>
+
+  <!-- EN: Pawns with these genes active: -->
+  <NBO.NoOverf.OfGene>Les personnages ayant ces gènes actifs :</NBO.NoOverf.OfGene>
+
+  <!-- EN: Pawns with these VFE - Ancients powers active: -->
+  <NBO.NoOverf.OfVFEAPower>Les personnages ayant ces pouvoirs VFE - Ancients actifs :</NBO.NoOverf.OfVFEAPower>
+
+  <!-- EN: Disable Need Overflow for some races -->
+  <NBO.NoOverf.Race>Désactiver le dépassement pour certaines races</NBO.NoOverf.Race>
+
+  <!-- EN: Races with defNames (preferred) or full names (in the game's current language) listed below cannot overflow their need bars. The list is comma-separated and case-insensitive. Names recognized by the mod will be highlighted. -->
+  <!-- Contexte: Infobulle -->
+  <NBO.NoOverf.Race_Tip>Les races dont le defName (de préférence) ou le nom complet (dans la langue du jeu) figure ci-dessous ne peuvent pas dépasser leurs barres de besoins. Liste séparée par des virgules, sans distinction de majuscules. Les noms reconnus sont mis en évidence.</NBO.NoOverf.Race_Tip>
+
+  <!-- EN: Disable Need Overflow with some apparel -->
+  <NBO.NoOverf.Apparel>Désactiver le dépassement avec certains vêtements</NBO.NoOverf.Apparel>
+
+  <!-- EN: Pawns wearing apparel with defNames (preferred) or full names (in the game's current language) listed below cannot overflow their need bars. The list is comma-separated and case-insensitive. Names recognized by the mod will be highlighted. -->
+  <!-- Contexte: Infobulle -->
+  <NBO.NoOverf.Apparel_Tip>Les personnages portant un vêtement dont le defName (de préférence) ou le nom complet (dans la langue du jeu) figure ci-dessous ne peuvent pas dépasser leurs barres de besoins. Liste séparée par des virgules, sans distinction de majuscules. Les noms reconnus sont mis en évidence.</NBO.NoOverf.Apparel_Tip>
+
+  <!-- EN: Disable Need Overflow with some health conditions -->
+  <NBO.NoOverf.Hediff>Désactiver le dépassement avec certains états de santé</NBO.NoOverf.Hediff>
+
+  <!-- EN: Pawns with health conditions with defNames (preferred) or full names (in the game's current language) listed below cannot overflow their need bars. The list is comma-separated and case-insensitive. Names recognized by the mod will be highlighted. -->
+  <!-- Contexte: Infobulle -->
+  <NBO.NoOverf.Hediff_Tip>Les personnages ayant un état de santé dont le defName (de préférence) ou le nom complet (dans la langue du jeu) figure ci-dessous ne peuvent pas dépasser leurs barres de besoins. Liste séparée par des virgules, sans distinction de majuscules. Les noms reconnus sont mis en évidence.</NBO.NoOverf.Hediff_Tip>
+
+  <!-- EN: Disable Need Overflow with some genes -->
+  <NBO.NoOverf.Gene>Désactiver le dépassement avec certains gènes</NBO.NoOverf.Gene>
+
+  <!-- EN: Pawns with active genes with defNames (preferred) or full names (in the game's current language) listed below cannot overflow their need bars. Inactive genes have no effect. The list is comma-separated and case-insensitive. Names recognized by the mod will be highlighted. -->
+  <!-- Contexte: Infobulle -->
+  <NBO.NoOverf.Gene_Tip>Les personnages ayant un gène actif dont le defName (de préférence) ou le nom complet (dans la langue du jeu) figure ci-dessous ne peuvent pas dépasser leurs barres de besoins. Les gènes inactifs sont sans effet. Liste séparée par des virgules, sans distinction de majuscules. Les noms reconnus sont mis en évidence.</NBO.NoOverf.Gene_Tip>
+
+  <!-- EN: Enable Food Overflow -->
+  <NBO.Need_Food.OverfEnabled>Activer le dépassement de la nourriture</NBO.Need_Food.OverfEnabled>
+
+  <!-- EN: Allow pawns' food bars to overflow. -->
+  <!-- Contexte: Infobulle -->
+  <NBO.Need_Food.OverfEnabled_Tip>Permet à la barre de nourriture de dépasser son maximum.</NBO.Need_Food.OverfEnabled_Tip>
+
+  <!-- EN: Food Overflow Multiplier: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <NBO.Need_Food.OverfPerc>Multiplicateur de dépassement de la nourriture : {0}</NBO.Need_Food.OverfPerc>
+
+  <!-- EN: A pawn can reach max {0} food. The higher resulting value of this and the Food Overflow Bonus will apply. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <NBO.Need_Food.OverfPerc_Tip>Un personnage peut atteindre {0} de nourriture au maximum. La valeur la plus élevée entre ce réglage et le bonus de dépassement s'applique.</NBO.Need_Food.OverfPerc_Tip>
+
+  <!-- EN: Food Overflow Bonus: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <NBO.Need_Food.OverflowBonus>Bonus de dépassement de la nourriture : {0}</NBO.Need_Food.OverflowBonus>
+
+  <!-- EN: A pawn can consume {0} extra units of food. The higher resulting value of this and the Food Overflow Multiplier will apply.\n -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <NBO.Need_Food.OverflowBonus_Tip>Un personnage peut consommer {0} unités de nourriture de plus. La valeur la plus élevée entre ce réglage et le multiplicateur de dépassement s'applique.\n</NBO.Need_Food.OverflowBonus_Tip>
+
+  <!-- EN: Disallow Eating Above {0} Full -->
+  <!-- Conserver tels quels : {0} -->
+  <NBO.Need_Food.DisableEating>Interdire de manger au-dessus de {0}</NBO.Need_Food.DisableEating>
+
+  <!-- EN: If a pawn's food level is above {0}, the player cannot order the pawn to consume any more food. The pawn can still use drugs of 0 nutrition, and pawns under mental break can still eat in a food binge. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <NBO.Need_Food.DisableEating_Tip>Si la nourriture d'un personnage dépasse {0}, le joueur ne peut plus lui ordonner de manger. Il peut encore prendre des drogues sans valeur nutritive, et se gaver lors d'une crise mentale.</NBO.Need_Food.DisableEating_Tip>
+
+  <!-- EN: Full -->
+  <!-- Auto (mémoire de traduction, autre mod : smashphil.vehicleframework) : à relire -->
+  <NBO.Disabled_FoodFull>Trop-plein</NBO.Disabled_FoodFull>
+
+  <!-- EN: Show Health Effect Customization -->
+  <NBO.Need_Food.HealthDetails>Afficher le réglage des effets sur la santé</NBO.Need_Food.HealthDetails>
+
+  <!-- EN: These customizations will be applied as long as the relevant checkboxes are ticked, this just shows/hides the settings. -->
+  <!-- Contexte: Infobulle -->
+  <NBO.Need_Food.HealthDetails_Tip>Ces réglages s'appliquent tant que leurs cases sont cochées ; celle-ci ne fait que les afficher ou les masquer.</NBO.Need_Food.HealthDetails_Tip>
+
+  <!-- EN: Food Drain Faster When Full -->
+  <NBO.Need_Food.HealthEnable.HungerFactor>Faim plus rapide en cas de trop-plein</NBO.Need_Food.HealthEnable.HungerFactor>
+
+  <!-- EN: If a pawn's food level is above 100%, their food need may drop faster. -->
+  <!-- Contexte: Infobulle -->
+  <NBO.Need_Food.HealthEnable.HungerFactor_Tip>Si la nourriture d'un personnage dépasse 100 %, elle peut baisser plus vite.</NBO.Need_Food.HealthEnable.HungerFactor_Tip>
+
+  <!-- EN: Heal Faster When Full -->
+  <NBO.Need_Food.HealthEnable.HealingFactor>Guérison plus rapide en cas de trop-plein</NBO.Need_Food.HealthEnable.HealingFactor>
+
+  <!-- EN: If a pawn's food level is above 100%, their wounds heal slightly faster. -->
+  <!-- Contexte: Infobulle -->
+  <NBO.Need_Food.HealthEnable.HealingFactor_Tip>Si la nourriture d'un personnage dépasse 100 %, ses blessures guérissent un peu plus vite.</NBO.Need_Food.HealthEnable.HealingFactor_Tip>
+
+  <!-- EN: Move Slower When Full -->
+  <NBO.Need_Food.HealthEnable.MovingOffset>Déplacement plus lent en cas de trop-plein</NBO.Need_Food.HealthEnable.MovingOffset>
+
+  <!-- EN: If a pawn's food level is above 100%, they will move slower. -->
+  <!-- Contexte: Infobulle -->
+  <NBO.Need_Food.HealthEnable.MovingOffset_Tip>Si la nourriture d'un personnage dépasse 100 %, il se déplace plus lentement.</NBO.Need_Food.HealthEnable.MovingOffset_Tip>
+
+  <!-- EN: Eat Slower When Full -->
+  <NBO.Need_Food.HealthEnable.EatingOffset>Repas plus lents en cas de trop-plein</NBO.Need_Food.HealthEnable.EatingOffset>
+
+  <!-- EN: If a pawn's food level is above 100%, they will eat slower. -->
+  <!-- Contexte: Infobulle -->
+  <NBO.Need_Food.HealthEnable.EatingOffset_Tip>Si la nourriture d'un personnage dépasse 100 %, il mange plus lentement.</NBO.Need_Food.HealthEnable.EatingOffset_Tip>
+
+  <!-- EN: Occasional Vomit When Full -->
+  <NBO.Need_Food.HealthEnable.VomitFreq>Vomissements en cas de trop-plein</NBO.Need_Food.HealthEnable.VomitFreq>
+
+  <!-- EN: If a pawn's food level is above 100%, they may occasionally vomit as a result. -->
+  <!-- Contexte: Infobulle -->
+  <NBO.Need_Food.HealthEnable.VomitFreq_Tip>Si la nourriture d'un personnage dépasse 100 %, il peut lui arriver de vomir.</NBO.Need_Food.HealthEnable.VomitFreq_Tip>
+
+  <!-- EN: Non-Humanlike Effect Multiplier: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <NBO.Need_Food.NonHumanMult>Multiplicateur d'effet des non-humanoïdes : {0}</NBO.Need_Food.NonHumanMult>
+
+  <!-- EN: When non-humanlikes' food level is above 100%, they receive reduced effects from food overflow, as if they are overflowing by {0} as much. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <NBO.Need_Food.NonHumanMult_Tip>Quand la nourriture d'un non-humanoïde dépasse 100 %, les effets sont réduits, comme si son dépassement était multiplié par {0}.</NBO.Need_Food.NonHumanMult_Tip>
+
+  <!-- EN: Gourmand Effect Multiplier: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <NBO.Need_Food.GourmandMult>Multiplicateur d'effet des boulimiques : {0}</NBO.Need_Food.GourmandMult>
+
+  <!-- EN: When gourmand pawns' food level is above 100%, they receive reduced effects from food overflow, as if they are overflowing by {0} as much. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <NBO.Need_Food.GourmandMult_Tip>Quand la nourriture d'un boulimique dépasse 100 %, les effets sont réduits, comme si son dépassement était multiplié par {0}.</NBO.Need_Food.GourmandMult_Tip>
+
+  <!-- EN: Effects visible when above {0} full -->
+  <!-- Conserver tels quels : {0} -->
+  <NBO.Need_Food.ShowHediffLvl>Effets visibles au-dessus de {0}</NBO.Need_Food.ShowHediffLvl>
+
+  <!-- EN: Food overflow's health effects are visible when the pawn is above {0} full, this takes into account the previous two settings so those pawns may need to overflow more to show visible effects. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <NBO.Need_Food.ShowHediffLvl_Tip>Les effets sur la santé sont visibles quand la nourriture dépasse {0}. Les deux réglages précédents sont pris en compte : ces personnages doivent parfois dépasser davantage pour que les effets soient visibles.</NBO.Need_Food.ShowHediffLvl_Tip>
+
+  <!-- EN: When a pawn is at least {0} full... -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~48 car. (EN: 35) max=48 -->
+  <NBO.Need_Food.HealthStat.Level>Quand un personnage atteint au moins {0}...</NBO.Need_Food.HealthStat.Level>
+
+  <!-- EN: Pawn's food level will drain at {0} speed -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~56 car. (EN: 41) max=56 -->
+  <NBO.Need_Food.HealthStat.HungerFactor>Sa nourriture baisse à une vitesse de {0}</NBO.Need_Food.HealthStat.HungerFactor>
+
+  <!-- EN: Pawn's wounds heal at {0} speed -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~43 car. (EN: 31) max=43 -->
+  <NBO.Need_Food.HealthStat.HealingFactor>Ses blessures guérissent à {0}</NBO.Need_Food.HealthStat.HealingFactor>
+
+  <!-- EN: Pawn's moving ability will decrease by {0} -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~57 car. (EN: 42) max=57 -->
+  <NBO.Need_Food.HealthStat.MovingOffset>Sa capacité de déplacement baisse de {0}</NBO.Need_Food.HealthStat.MovingOffset>
+
+  <!-- EN: Pawn will vomit on average {0} times per day -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~60 car. (EN: 44) max=60 -->
+  <NBO.Need_Food.HealthStat.VomitFreq>Il vomit en moyenne {0} fois par jour</NBO.Need_Food.HealthStat.VomitFreq>
+
+  <!-- EN: Pawn's eating speed will decrease by {0} -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~54 car. (EN: 40) max=54 -->
+  <NBO.Need_Food.HealthStat.EatingOffset>Sa vitesse d'alimentation baisse de {0}</NBO.Need_Food.HealthStat.EatingOffset>
+
+  <!-- EN: Enable Sleep Level Overflow -->
+  <NBO.Need_Rest.OverfEnabled>Activer le dépassement du sommeil</NBO.Need_Rest.OverfEnabled>
+
+  <!-- EN: Allow pawns' sleep bars to overflow -->
+  <!-- Contexte: Infobulle -->
+  <NBO.Need_Rest.OverfEnabled_Tip>Permet à la barre de sommeil de dépasser son maximum</NBO.Need_Rest.OverfEnabled_Tip>
+
+  <!-- EN: Sleep Overflow Multiplier: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <NBO.Need_Rest.OverfPerc>Multiplicateur de dépassement du sommeil : {0}</NBO.Need_Rest.OverfPerc>
+
+  <!-- EN: The maximum sleep level a pawn can reach is {0}. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <NBO.Need_Rest.OverfPerc_Tip>Un personnage peut atteindre {0} de sommeil au maximum.</NBO.Need_Rest.OverfPerc_Tip>
+
+  <!-- EN: Lose Sleep Level Faster When Fully Rested: {0} Effect -->
+  <!-- Conserver tels quels : {0} -->
+  <NBO.Need_Rest.FastDrain>Perte de sommeil plus rapide en cas de dépassement : effet {0}</NBO.Need_Rest.FastDrain>
+
+  <!-- EN: When a pawn's sleep level is above 100%, their sleep level will drop ({0} × Overflow Amount) faster when awake. The higher the sleep level and this setting is, the faster sleep level falls. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <NBO.Need_Rest.FastDrain_Tip>Quand le sommeil d'un personnage dépasse 100 %, il baisse ({0} × dépassement) plus vite à l'état de veille. Plus le sommeil et ce réglage sont élevés, plus il baisse vite.</NBO.Need_Rest.FastDrain_Tip>
+
+  <!-- EN: Gain Sleep Level Slower When Fully Rested: {0} Effect -->
+  <!-- Conserver tels quels : {0} -->
+  <NBO.Need_Rest.SlowGain>Gain de sommeil plus lent en cas de dépassement : effet {0}</NBO.Need_Rest.SlowGain>
+
+  <!-- EN: When a pawn's sleep level is above 100%, their sleep level will recover at the normal rate ÷ (100% + {0} × Overflow Amount) when sleeping. The higher the sleep level and this setting is, the less effective is oversleeping. This only affects sleeping activities and not other means of gaining sleep such as drug use. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <NBO.Need_Rest.SlowGain_Tip>Quand le sommeil d'un personnage dépasse 100 %, il remonte en dormant à la vitesse normale ÷ (100 % + {0} × dépassement). Plus le sommeil et ce réglage sont élevés, moins il est efficace de trop dormir. Ne concerne que le sommeil, pas les autres moyens d'en gagner comme les drogues.</NBO.Need_Rest.SlowGain_Tip>
+
+  <!-- EN: Enable Recreation Level Overflow -->
+  <NBO.Need_Joy.OverfEnabled>Activer le dépassement du plaisir</NBO.Need_Joy.OverfEnabled>
+
+  <!-- EN: Allow pawns' recreation bars to overflow -->
+  <!-- Contexte: Infobulle -->
+  <NBO.Need_Joy.OverfEnabled_Tip>Permet à la barre de plaisir de dépasser son maximum</NBO.Need_Joy.OverfEnabled_Tip>
+
+  <!-- EN: Recreation Overflow Multiplier: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <NBO.Need_Joy.OverfPerc>Multiplicateur de dépassement du plaisir : {0}</NBO.Need_Joy.OverfPerc>
+
+  <!-- EN: The maximum recreation level a pawn can reach is {0}. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <NBO.Need_Joy.OverfPerc_Tip>Un personnage peut atteindre {0} de plaisir au maximum.</NBO.Need_Joy.OverfPerc_Tip>
+
+  <!-- EN: Lose Recreation Faster When Overjoyed: {0} Effect -->
+  <!-- Conserver tels quels : {0} -->
+  <NBO.Need_Joy.FastDrain>Perte de plaisir plus rapide en cas de dépassement : effet {0}</NBO.Need_Joy.FastDrain>
+
+  <!-- EN: When a pawn's recreation level is above 100%, their recreation level will drop ({0} × Overflow Amount) faster. The higher the recreation level and this setting is, the faster recreation level falls. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <NBO.Need_Joy.FastDrain_Tip>Quand le plaisir d'un personnage dépasse 100 %, il baisse ({0} × dépassement) plus vite. Plus le plaisir et ce réglage sont élevés, plus il baisse vite.</NBO.Need_Joy.FastDrain_Tip>
+
+  <!-- EN: Gain Recreation Slower When Overjoyed: {0} Effect -->
+  <!-- Conserver tels quels : {0} -->
+  <NBO.Need_Joy.SlowGain>Gain de plaisir plus lent en cas de dépassement : effet {0}</NBO.Need_Joy.SlowGain>
+
+  <!-- EN: When a pawn's recreation level is above 100%, their recreation level will recover at the normal rate ÷ (100% + {0} × Overflow Amount). The higher the recreation level and this setting is, the less will be gained. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <NBO.Need_Joy.SlowGain_Tip>Quand le plaisir d'un personnage dépasse 100 %, il remonte à la vitesse normale ÷ (100 % + {0} × dépassement). Plus le plaisir et ce réglage sont élevés, moins il augmente.</NBO.Need_Joy.SlowGain_Tip>
+
+  <!-- EN: Enable Mood Level Overflow -->
+  <NBO.Need_Mood.OverfEnabled>Activer le dépassement de l'humeur</NBO.Need_Mood.OverfEnabled>
+
+  <!-- EN: Allow pawns' mood bars to overflow -->
+  <!-- Contexte: Infobulle -->
+  <NBO.Need_Mood.OverfEnabled_Tip>Permet à la barre d'humeur de dépasser son maximum</NBO.Need_Mood.OverfEnabled_Tip>
+
+  <!-- EN: Mood Overflow Multiplier: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <NBO.Need_Mood.OverfPerc>Multiplicateur de dépassement de l'humeur : {0}</NBO.Need_Mood.OverfPerc>
+
+  <!-- EN: The maximum mood a pawn can reach is {0}. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <NBO.Need_Mood.OverfPerc_Tip>Un personnage peut atteindre {0} d'humeur au maximum.</NBO.Need_Mood.OverfPerc_Tip>
+
+  <!-- EN: Enable Beauty Level Overflow -->
+  <NBO.Need_Beauty.OverfEnabled>Activer le dépassement de la beauté</NBO.Need_Beauty.OverfEnabled>
+
+  <!-- EN: Allow pawns' beauty bars to overflow -->
+  <!-- Contexte: Infobulle -->
+  <NBO.Need_Beauty.OverfEnabled_Tip>Permet à la barre de beauté de dépasser son maximum</NBO.Need_Beauty.OverfEnabled_Tip>
+
+  <!-- EN: Beauty Level Overflow Multiplier: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <NBO.Need_Beauty.OverfPerc>Multiplicateur de dépassement de la beauté : {0}</NBO.Need_Beauty.OverfPerc>
+
+  <!-- EN: The maximum beauty level a pawn can reach is {0}. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <NBO.Need_Beauty.OverfPerc_Tip>Un personnage peut atteindre {0} de beauté au maximum.</NBO.Need_Beauty.OverfPerc_Tip>
+
+  <!-- EN: Enable Comfort Level Overflow -->
+  <NBO.Need_Comfort.OverfEnabled>Activer le dépassement du confort</NBO.Need_Comfort.OverfEnabled>
+
+  <!-- EN: Allow pawns' comfort bars to overflow -->
+  <!-- Contexte: Infobulle -->
+  <NBO.Need_Comfort.OverfEnabled_Tip>Permet à la barre de confort de dépasser son maximum</NBO.Need_Comfort.OverfEnabled_Tip>
+
+  <!-- EN: Comfort Level Overflow Multiplier: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <NBO.Need_Comfort.OverfPerc>Multiplicateur de dépassement du confort : {0}</NBO.Need_Comfort.OverfPerc>
+
+  <!-- EN: The maximum comfort level a pawn can reach is {0}. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <NBO.Need_Comfort.OverfPerc_Tip>Un personnage peut atteindre {0} de confort au maximum.</NBO.Need_Comfort.OverfPerc_Tip>
+
+  <!-- EN: Enable Chemical(Addiction) Level Overflow -->
+  <NBO.Need_Chemical.OverfEnabled>Activer le dépassement des substances (dépendance)</NBO.Need_Chemical.OverfEnabled>
+
+  <!-- EN: Allow pawns' chemical bars to overflow, this kind of need usually require some special category of drugs and are often caused by an addiction. -->
+  <!-- Contexte: Infobulle -->
+  <NBO.Need_Chemical.OverfEnabled_Tip>Permet à la barre de substances de dépasser son maximum. Ce besoin concerne en général une catégorie de drogues et vient souvent d'une dépendance.</NBO.Need_Chemical.OverfEnabled_Tip>
+
+  <!-- EN: Chemical(Addiction) Level Overflow Multiplier: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <NBO.Need_Chemical.OverfPerc>Multiplicateur de dépassement des substances (dépendance) : {0}</NBO.Need_Chemical.OverfPerc>
+
+  <!-- EN: The maximum chemical level a pawn can reach is {0}. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <NBO.Need_Chemical.OverfPerc_Tip>Un personnage peut atteindre {0} de substances au maximum.</NBO.Need_Chemical.OverfPerc_Tip>
+
+  <!-- EN: Enable Chemical(Traits) Level Overflow -->
+  <NBO.Need_Chemical_Any.OverfEnabled>Activer le dépassement des substances (traits)</NBO.Need_Chemical_Any.OverfEnabled>
+
+  <!-- EN: Allow pawns' chemical bars to overflow, this kind of need usually does not distinguish drugs and are often caused by pawns' traits. -->
+  <!-- Contexte: Infobulle -->
+  <NBO.Need_Chemical_Any.OverfEnabled_Tip>Permet à la barre de substances de dépasser son maximum. Ce besoin ne distingue en général pas les drogues et vient souvent des traits du personnage.</NBO.Need_Chemical_Any.OverfEnabled_Tip>
+
+  <!-- EN: Chemical(Traits) Level Overflow Multiplier: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <NBO.Need_Chemical_Any.OverfPerc>Multiplicateur de dépassement des substances (traits) : {0}</NBO.Need_Chemical_Any.OverfPerc>
+
+  <!-- EN: The maximum chemical level a pawn can reach is {0}. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <NBO.Need_Chemical_Any.OverfPerc_Tip>Un personnage peut atteindre {0} de substances au maximum.</NBO.Need_Chemical_Any.OverfPerc_Tip>
+
+  <!-- EN: Enable Outdoors Level Overflow -->
+  <NBO.Need_Outdoors.OverfEnabled>Activer le dépassement de l'extérieur</NBO.Need_Outdoors.OverfEnabled>
+
+  <!-- EN: Allow pawns' outdoors bars to overflow -->
+  <!-- Contexte: Infobulle -->
+  <NBO.Need_Outdoors.OverfEnabled_Tip>Permet à la barre d'extérieur de dépasser son maximum</NBO.Need_Outdoors.OverfEnabled_Tip>
+
+  <!-- EN: Outdoors Overflow Multiplier: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <NBO.Need_Outdoors.OverfPerc>Multiplicateur de dépassement de l'extérieur : {0}</NBO.Need_Outdoors.OverfPerc>
+
+  <!-- EN: The maximum outdoors level a pawn can reach is {0}. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <NBO.Need_Outdoors.OverfPerc_Tip>Un personnage peut atteindre {0} d'extérieur au maximum.</NBO.Need_Outdoors.OverfPerc_Tip>
+
+  <!-- EN: Enable Indoors Level Overflow -->
+  <NBO.Need_Indoors.OverfEnabled>Activer le dépassement de l'intérieur</NBO.Need_Indoors.OverfEnabled>
+
+  <!-- EN: Allow pawns' indoors bars to overflow -->
+  <!-- Contexte: Infobulle -->
+  <NBO.Need_Indoors.OverfEnabled_Tip>Permet à la barre d'intérieur de dépasser son maximum</NBO.Need_Indoors.OverfEnabled_Tip>
+
+  <!-- EN: Indoors Overflow Multiplier: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <NBO.Need_Indoors.OverfPerc>Multiplicateur de dépassement de l'intérieur : {0}</NBO.Need_Indoors.OverfPerc>
+
+  <!-- EN: The maximum indoors level a pawn can reach is {0}. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <NBO.Need_Indoors.OverfPerc_Tip>Un personnage peut atteindre {0} d'intérieur au maximum.</NBO.Need_Indoors.OverfPerc_Tip>
+
+  <!-- EN: Enable Suppression Level Overflow -->
+  <NBO.Need_Suppression.OverfEnabled>Activer le dépassement de la répression</NBO.Need_Suppression.OverfEnabled>
+
+  <!-- EN: Allow slaves' suppression bars to overflow, though there is no vanilla way to overflow this bar. -->
+  <!-- Contexte: Infobulle -->
+  <NBO.Need_Suppression.OverfEnabled_Tip>Permet à la barre de répression des esclaves de dépasser son maximum, même si rien ne le permet dans le jeu de base.</NBO.Need_Suppression.OverfEnabled_Tip>
+
+  <!-- EN: Suppression Overflow Multiplier: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <NBO.Need_Suppression.OverfPerc>Multiplicateur de dépassement de la répression : {0}</NBO.Need_Suppression.OverfPerc>
+
+  <!-- EN: The maximum suppression level a slave can reach is {0}. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <NBO.Need_Suppression.OverfPerc_Tip>Un esclave peut atteindre {0} de répression au maximum.</NBO.Need_Suppression.OverfPerc_Tip>
+
+  <!-- EN: Enable Room Size Level Overflow -->
+  <NBO.Need_RoomSize.OverfEnabled>Activer le dépassement de l'espace</NBO.Need_RoomSize.OverfEnabled>
+
+  <!-- EN: Allow pawns' room size bars to overflow, though there is no vanilla method to overflow this bar. -->
+  <!-- Contexte: Infobulle -->
+  <NBO.Need_RoomSize.OverfEnabled_Tip>Permet à la barre d'espace de dépasser son maximum, même si rien ne le permet dans le jeu de base.</NBO.Need_RoomSize.OverfEnabled_Tip>
+
+  <!-- EN: Room Size Overflow Multiplier: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <NBO.Need_RoomSize.OverfPerc>Multiplicateur de dépassement de l'espace : {0}</NBO.Need_RoomSize.OverfPerc>
+
+  <!-- EN: The maximum room size level a pawn can reach is {0}. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <NBO.Need_RoomSize.OverfPerc_Tip>Un personnage peut atteindre {0} d'espace au maximum.</NBO.Need_RoomSize.OverfPerc_Tip>
+
+  <!-- EN: Enable Deathrest Level Overflow -->
+  <NBO.Need_Deathrest.OverfEnabled>Activer le dépassement du repos de la mort</NBO.Need_Deathrest.OverfEnabled>
+
+  <!-- EN: Allow pawns' deathrest bars to overflow -->
+  <!-- Contexte: Infobulle -->
+  <NBO.Need_Deathrest.OverfEnabled_Tip>Permet à la barre de repos de la mort de dépasser son maximum</NBO.Need_Deathrest.OverfEnabled_Tip>
+
+  <!-- EN: Deathrest Overflow Multiplier: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <NBO.Need_Deathrest.OverfPerc>Multiplicateur de dépassement du repos de la mort : {0}</NBO.Need_Deathrest.OverfPerc>
+
+  <!-- EN: The maximum deathrest level a pawn can reach is {0}. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <NBO.Need_Deathrest.OverfPerc_Tip>Un personnage peut atteindre {0} de repos de la mort au maximum.</NBO.Need_Deathrest.OverfPerc_Tip>
+
+  <!-- EN: Enable Kill Satiety Level Overflow -->
+  <NBO.Need_KillThirst.OverfEnabled>Activer le dépassement de la satiété de meurtre</NBO.Need_KillThirst.OverfEnabled>
+
+  <!-- EN: Allow pawns' kill satiety bars to overflow -->
+  <!-- Contexte: Infobulle -->
+  <NBO.Need_KillThirst.OverfEnabled_Tip>Permet à la barre de satiété de meurtre de dépasser son maximum</NBO.Need_KillThirst.OverfEnabled_Tip>
+
+  <!-- EN: Kill Satiety Overflow Multiplier: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <NBO.Need_KillThirst.OverfPerc>Multiplicateur de dépassement de la satiété de meurtre : {0}</NBO.Need_KillThirst.OverfPerc>
+
+  <!-- EN: The maximum kill satiety a pawn can reach is {0}. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <NBO.Need_KillThirst.OverfPerc_Tip>Un personnage peut atteindre {0} de satiété de meurtre au maximum.</NBO.Need_KillThirst.OverfPerc_Tip>
+
+  <!-- EN: Kill Satiety Drain Faster When Overflowing: {0} Effect -->
+  <!-- Conserver tels quels : {0} -->
+  <NBO.Need_KillThirst.FastDrain>Perte de satiété de meurtre plus rapide en cas de dépassement : effet {0}</NBO.Need_KillThirst.FastDrain>
+
+  <!-- EN: When a pawn's kill satiety is above 100%, their kill satiety will drop ({0} × Overflow Amount) faster. The higher the kill satiety and this setting is, the faster it falls. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <NBO.Need_KillThirst.FastDrain_Tip>Quand la satiété de meurtre d'un personnage dépasse 100 %, elle baisse ({0} × dépassement) plus vite. Plus la satiété et ce réglage sont élevés, plus elle baisse vite.</NBO.Need_KillThirst.FastDrain_Tip>
+
+  <!-- EN: Kill Satiated Less When Overflowing: {0} Effect -->
+  <!-- Conserver tels quels : {0} -->
+  <NBO.Need_KillThirst.SlowGain>Gain de satiété de meurtre réduit en cas de dépassement : effet {0}</NBO.Need_KillThirst.SlowGain>
+
+  <!-- EN: When a pawn's kill satiety is above 100%, additional kills will only satiate by 100% ÷ (100% + {0} × Overflow Amount). The higher the kill satiety and this setting is, the less will be satiated. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <NBO.Need_KillThirst.SlowGain_Tip>Quand la satiété de meurtre d'un personnage dépasse 100 %, chaque meurtre ne rassasie que de 100 % ÷ (100 % + {0} × dépassement). Plus la satiété et ce réglage sont élevés, moins elle augmente.</NBO.Need_KillThirst.SlowGain_Tip>
+
+  <!-- EN: Enable Mechanoid Energy Overflow -->
+  <NBO.Need_MechEnergy.OverfEnabled>Activer le dépassement de l'énergie des mécanoïdes</NBO.Need_MechEnergy.OverfEnabled>
+
+  <!-- EN: Allow mechanoids' energy bars to overflow -->
+  <!-- Contexte: Infobulle -->
+  <NBO.Need_MechEnergy.OverfEnabled_Tip>Permet à la barre d'énergie des mécanoïdes de dépasser son maximum</NBO.Need_MechEnergy.OverfEnabled_Tip>
+
+  <!-- EN: Mechanoid Energy Overflow Multiplier: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <NBO.Need_MechEnergy.OverfPerc>Multiplicateur de dépassement de l'énergie des mécanoïdes : {0}</NBO.Need_MechEnergy.OverfPerc>
+
+  <!-- EN: The maximum energy level a mechanoid can reach is {0}. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <NBO.Need_MechEnergy.OverfPerc_Tip>Un mécanoïde peut atteindre {0} d'énergie au maximum.</NBO.Need_MechEnergy.OverfPerc_Tip>
+
+  <!-- EN: Enable Learning Level Overflow -->
+  <NBO.Need_Learning.OverfEnabled>Activer le dépassement de l'apprentissage</NBO.Need_Learning.OverfEnabled>
+
+  <!-- EN: Allow children' learning bars to overflow, though there is no vanilla method to overflow this bar. -->
+  <!-- Contexte: Infobulle -->
+  <NBO.Need_Learning.OverfEnabled_Tip>Permet à la barre d'apprentissage des enfants de dépasser son maximum, même si rien ne le permet dans le jeu de base.</NBO.Need_Learning.OverfEnabled_Tip>
+
+  <!-- EN: Learning Overflow Multiplier: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <NBO.Need_Learning.OverfPerc>Multiplicateur de dépassement de l'apprentissage : {0}</NBO.Need_Learning.OverfPerc>
+
+  <!-- EN: The maximum learning level a child can reach is {0}. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <NBO.Need_Learning.OverfPerc_Tip>Un enfant peut atteindre {0} d'apprentissage au maximum.</NBO.Need_Learning.OverfPerc_Tip>
+
+  <!-- EN: Enable Play Level Overflow -->
+  <NBO.Need_Play.OverfEnabled>Activer le dépassement des jeux</NBO.Need_Play.OverfEnabled>
+
+  <!-- EN: Allow babies' play bars to overflow, though there is no vanilla method to overflow this bar. -->
+  <!-- Contexte: Infobulle -->
+  <NBO.Need_Play.OverfEnabled_Tip>Permet à la barre de jeux des bébés de dépasser son maximum, même si rien ne le permet dans le jeu de base.</NBO.Need_Play.OverfEnabled_Tip>
+
+  <!-- EN: Play Overflow Multiplier: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <NBO.Need_Play.OverfPerc>Multiplicateur de dépassement des jeux : {0}</NBO.Need_Play.OverfPerc>
+
+  <!-- EN: The maximum play level a baby can reach is {0}. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <NBO.Need_Play.OverfPerc_Tip>Un bébé peut atteindre {0} de jeux au maximum.</NBO.Need_Play.OverfPerc_Tip>
+
+  <!-- EN: Show Unrecommended Overflow Settings -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <NBO.ShowHiddenSettings>Afficher les réglages déconseillés</NBO.ShowHiddenSettings>
+
+  <!-- EN: The settings below either aren't implemented in vanilla or are inherently buggy, so you might want to keep them off. Note that this checkbox only hides/unhides the settings and you still need to turn them off individually if they are on. -->
+  <!-- Contexte: Infobulle -->
+  <NBO.ShowHiddenSettings_Tip>Les réglages ci-dessous ne sont pas prévus dans le jeu de base ou comportent des bogues : mieux vaut les laisser désactivés. Cette case ne fait que les afficher ou les masquer ; s'ils sont activés, il faut les désactiver un par un.</NBO.ShowHiddenSettings_Tip>
+
+  <!-- EN: Enable Default Needs Overflow -->
+  <NBO.Need.OverfEnabled>Activer le dépassement des autres besoins</NBO.Need.OverfEnabled>
+
+  <!-- EN: Allow pawns' any kind of currently unsupported needs to overflow. This may lead to many unexpected behaviors/bugs, but this is the only option if you really want some modded need bars to overflow. -->
+  <!-- Contexte: Infobulle -->
+  <NBO.Need.OverfEnabled_Tip>Permet à tout besoin non pris en charge de dépasser son maximum. Cela peut causer des comportements inattendus ou des bogues, mais c'est la seule solution si vous tenez au dépassement de certains besoins de mods.</NBO.Need.OverfEnabled_Tip>
+
+  <!-- EN: Default Needs Overflow Multiplier: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <NBO.Need.OverfPerc>Multiplicateur de dépassement des autres besoins : {0}</NBO.Need.OverfPerc>
+
+  <!-- EN: Of any currently unsupported needs, the maximum need level a pawn can reach is {0}. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <NBO.Need.OverfPerc_Tip>Pour tout besoin non pris en charge, un personnage peut atteindre {0} au maximum.</NBO.Need.OverfPerc_Tip>
+
+  <!-- EN: Enable Authority Level Overflow -->
+  <NBO.Need_Authority.OverfEnabled>Activer le dépassement de l'autorité</NBO.Need_Authority.OverfEnabled>
+
+  <!-- EN: Allow pawns' authority bars to overflow, though this is just a dummy need so it likely doesn't do anything. -->
+  <!-- Contexte: Infobulle -->
+  <NBO.Need_Authority.OverfEnabled_Tip>Permet à la barre d'autorité de dépasser son maximum ; ce besoin est factice et ne fait sans doute rien.</NBO.Need_Authority.OverfEnabled_Tip>
+
+  <!-- EN: Authority Overflow Multiplier: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <NBO.Need_Authority.OverfPerc>Multiplicateur de dépassement de l'autorité : {0}</NBO.Need_Authority.OverfPerc>
+
+  <!-- EN: The maximum authority level a pawn can reach is {0}. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <NBO.Need_Authority.OverfPerc_Tip>Un personnage peut atteindre {0} d'autorité au maximum.</NBO.Need_Authority.OverfPerc_Tip>
+
+  <!-- EN: Enable Sadism Level Overflow -->
+  <NBO.Need_Sadism.OverfEnabled>Activer le dépassement du sadisme</NBO.Need_Sadism.OverfEnabled>
+
+  <!-- EN: Allow pawns' sadism bars to overflow, this need is not complete in the vanilla game so it likely doesn't do anything. -->
+  <!-- Contexte: Infobulle -->
+  <NBO.Need_Sadism.OverfEnabled_Tip>Permet à la barre de sadisme de dépasser son maximum ; ce besoin est inachevé dans le jeu de base et ne fait sans doute rien.</NBO.Need_Sadism.OverfEnabled_Tip>
+
+  <!-- EN: Sadism Overflow Multiplier: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <NBO.Need_Sadism.OverfPerc>Multiplicateur de dépassement du sadisme : {0}</NBO.Need_Sadism.OverfPerc>
+
+  <!-- EN: The maximum sadism level a pawn can reach is {0}. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <NBO.Need_Sadism.OverfPerc_Tip>Un personnage peut atteindre {0} de sadisme au maximum.</NBO.Need_Sadism.OverfPerc_Tip>
+
+</LanguageData>

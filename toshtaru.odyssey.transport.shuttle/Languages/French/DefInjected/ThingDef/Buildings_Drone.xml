@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: transport drone -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <TransportDrone.label>drone de transport</TransportDrone.label>
+
+  <!-- EN: Drone for longer journeys and reaching orbit. Requires a shuttle engine, which can only be obtained from orbital traders and missions. Compared to a regular Shuttle, it has worse cargo capacity, faster recharge time before departure, and more efficient fuel consumption. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <TransportDrone.description>Un drone pour les longs trajets et l'accès à l'orbite. Il nécessite un moteur de navette, qu'on ne peut obtenir qu'auprès des marchands orbitaux et lors de missions. Par rapport à une navette ordinaire, sa capacité de chargement est moindre, mais il se recharge plus vite avant le départ et consomme moins de carburant.</TransportDrone.description>
+
+  <!-- EN: {0} is ready to launch again. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <TransportDrone.comps.CompLaunchable.cooldownEndedMessage>{0} peut de nouveau décoller.</TransportDrone.comps.CompLaunchable.cooldownEndedMessage>
+
+  <!-- EN: Chemfuel -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <TransportDrone.comps.CompRefuelable.fuelLabel>Carburant</TransportDrone.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Chemfuel -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <TransportDrone.comps.CompRefuelable.fuelGizmoLabel>Carburant</TransportDrone.comps.CompRefuelable.fuelGizmoLabel>
+
+</LanguageData>

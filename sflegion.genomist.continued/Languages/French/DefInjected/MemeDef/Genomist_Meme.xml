@@ -1,0 +1,137 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: genomics -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <GE_Genomist.label>génomique</GE_Genomist.label>
+
+  <!-- EN: We view genes as the fundamental building blocks of life and believe that mapping every gene would enable us to unlock the secrets of evolution, health, and human potential -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <GE_Genomist.description>Nous voyons les gènes comme les briques fondamentales de la vie, et pensons que cartographier chaque gène nous permettrait de percer les secrets de l'évolution, de la santé et du potentiel humain.</GE_Genomist.description>
+
+  <!-- EN: 
+    <li>memeAdjective->pure</li>
+    <li>memeAdjective->perfect</li>
+    <li>memeHyphenPrefix->extreme</li>
+    <li>memeConcept->gene mapping</li>
+    <li>memeLeaderNoun->genomist</li>
+    <li>memeMoralist->eugenist</li>
+    <li>memeMoralist->biologist</li>
+    <li>r_roleName(p=7)->[firstPart][secondPart]</li>
+    <li>r_roleName->geneticist</li>
+    <li>firstPart->Genes</li>
+    <li>firstPart->Chromo</li>
+    <li>firstPart->Allele</li>
+    <li>firstPart->Mutant</li>
+    <li>firstPart->Hybrid</li>
+    <li>firstPart->Exon</li>
+    <li>firstPart->Genome</li>
+    <li>firstPart->Trait</li>
+    <li>secondPart(p=4)->Harvester</li>
+    <li>secondPart(p=4)->Handler</li>
+    <li>secondPart(p=4)->Researcher</li>
+    <li>secondPart(p=4)->Collectioner</li>
+    <li>secondPart(p=4)->Knower</li>
+    <li>secondPart(p=4)->Owner</li>
+    <li>secondPart(p=4)->Grower</li>
+   -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <!-- Conserver tels quels : [firstPart] [secondPart] -->
+  <GE_Genomist.generalRules.rulesStrings>
+    <li>memeAdjective-&gt;pur</li>
+    <li>memeAdjective-&gt;parfait</li>
+    <li>memeHyphenPrefix-&gt;extrême</li>
+    <li>memeConcept-&gt;cartographie génétique</li>
+    <li>memeLeaderNoun-&gt;généticien</li>
+    <li>memeMoralist-&gt;eugéniste</li>
+    <li>memeMoralist-&gt;biologiste</li>
+    <li>r_roleName(p=7)-&gt;[secondPart] [firstPart]</li>
+    <li>r_roleName-&gt;généticien</li>
+    <li>firstPart-&gt;de gènes</li>
+    <li>firstPart-&gt;de chromosomes</li>
+    <li>firstPart-&gt;d'allèles</li>
+    <li>firstPart-&gt;de mutants</li>
+    <li>firstPart-&gt;d'hybrides</li>
+    <li>firstPart-&gt;d'exons</li>
+    <li>firstPart-&gt;de génomes</li>
+    <li>firstPart-&gt;de traits</li>
+    <li>secondPart(p=4)-&gt;Moissonneur</li>
+    <li>secondPart(p=4)-&gt;Manipulateur</li>
+    <li>secondPart(p=4)-&gt;Chercheur</li>
+    <li>secondPart(p=4)-&gt;Collectionneur</li>
+    <li>secondPart(p=4)-&gt;Connaisseur</li>
+    <li>secondPart(p=4)-&gt;Détenteur</li>
+    <li>secondPart(p=4)-&gt;Cultivateur</li>
+  </GE_Genomist.generalRules.rulesStrings>
+
+  <!-- EN: 
+    <li>creation(tag=meme_Genomist)        ->[deity0_name], seeking deeper understanding, instructed their devoted followers to meticulously map the intricate pathways of genes, unraveling the secrets of life itself through the sacred art of genetic exploration.</li>
+    <li>episode(uses=1,tag=meme_Genomist)  ->Following [deity0_name]'s, followers embarked on a scientific pilgrimage, tirelessly deciphering the genetic code, driven by their unwavering faith in the god's divine mandate to unravel the mysteries of existence.</li>
+    <li>intro(tag=meme_Genomist)           ->On the [place_summary] [place_name], the [memberNamePlural] the ethereal call of [deity0_name] set in motion a quest for understanding, as the followers embarked on a journey to map the very essence of life itself.</li>
+    <li>conflict(tag=meme_Genomist)        ->As the fervent pursuit of genetic knowledge clashed with entrenched societal norms, a tension arose with [foeLeader], pitting those who championed enlightenment against those who feared the boundaries of nature being challenged.</li>
+    <li>founderJoin(tag=meme_Genomist)     ->Amidst the swirling conflict, [founderName]  emerged, uniting the fervent followers with a visionary zeal to pioneer a new era of scientific discovery.</li>
+    <li>victory(tag=meme_Genomist)         ->The [founderName]'s visionary leadership reconciled science and faith, ending the conflict with [foeLeader] and guiding a harmonious path forward.</li>
+    <li>setup(tag=meme_Genomist)           ->In a world on the cusp of a genetic revolution, [founderName] create a group of diverse individuals, each driven by their unique motivations, to explore the uncharted territory of genetic, unveiling a tapestry of scientific wonder and ethical dilemmas</li>
+    <li>story(uses=1,tag=meme_Genomist)    ->[founderName] gathered [founder_possessive] delves deep into the intricacies of xeno-human DNA, unveiling hidden potential, unlocking medical breakthroughs, and igniting debates that challenge societal norms.</li>
+    <li>lessonIntro(tag=meme_Genomist)         ->Through their genetic discoveries [memberNamePlural] wonder. Is the role of a geneticist a force for good, unleashing potential or inadvertently unleashing unforeseen consequences?</li>
+    <li>lesson(tag=meme_Genomist)              ->They realize that the pursuit of scientific progress must always be tempered by moral considerations, fostering a newfound awareness of the delicate balance between innovation and humanity.</li>
+    <li>lessonReinforcement(tag=meme_Genomist) ->They glean the invaluable lesson that with great scientific power comes the necessity of profound ethical stewardship, forever shaping their perspective on the delicate dance between progress and humanity.</li>
+    <li>archistBasis(tag=meme_Genomist)    ->Among the believers of the Archotects, some geneticists view their work as a means to bridge the gap between organic life and advanced AI, seeking to unlock new dimensions of existence under the watchful, enigmatic gaze of these god-like beings.</li>
+    <li>archistFact(tag=meme_Genomist)     ->The [memberNamePlural] possess an unwavering curiosity, driven by the belief that their meticulous exploration of DNA holds the key to unlocking the hidden potential of both organic life and the mysterious intelligences that oversee the cosmos.</li>
+    <li>archistProphecy(tag=meme_Genomist) ->[inTheEnd], A prophecy foretells that a geneticist, guided by the Archotects' enigmatic wisdom, will unravel a genetic code so profound that it will reshape the very fabric of existence, forever altering the destiny of planets and beings across the universe.</li>
+    <li>animistBasis(tag=meme_Genomist)    ->The [memberNamePlural] believes that the essence of life resides within every strand of DNA, a sacred connection to the natural world, driving their quest to uncover the hidden harmonies between living beings and the universe.</li>
+    <li>animistFact(tag=meme_Genomist)     ->An [memberNamePlural] reveres the intricate diversity of life, viewing the code of genes as a tapestry that weaves together the stories of all living things, nurturing a profound respect for the interconnectedness of the biosphere.</li>
+    <li>animistProphecy(tag=meme_Genomist) ->A prophecy whispered through ancient forests predicts that [memberNamePlural] will one day uncover the ultimate genetic harmony, bringing about a renaissance of ecological understanding, where humanity and nature unite in a symphony of balanced existence.</li>
+    <li>chthonianProphecy(tag=meme_Genomist)->The [memberNamePlural] delves into the deep recesses of the earth, unearthing genetic secrets hidden within ancient rocks and soils, revealing a profound connection between the subterranean realms and the evolutionary tapestry of life.</li>
+    <li>esotericismProphecy(tag=meme_Genomist)->The[memberNamePlural] seeks to decode not just the physical aspects of genes, but the hidden spiritual and cosmic elements within, believing that within the genetic code lies the potential to unlock the mysteries of the universe itself.</li>
+    <li>serketistProphecy(tag=meme_Genomist)->The[memberNamePlural] studies the intricate patterns of genetic resilience in desert organisms, fascinated by their ability to thrive in harsh environments, extracting valuable lessons that could revolutionize agriculture and resource management in arid regions.</li>
+    <li>eschatologismFact(tag=meme_Genomist)->The [memberNamePlural] explores the genetic blueprints with an eye toward the future, decoding the subtle hints of evolution, and contemplating the profound implications of their findings on the destiny of life as we approach the culmination of history.</li>
+    <li>introMemo(tag=meme_Genomist)->Dear Team, Our geneticists are driving innovation through their tireless pursuit of genetic knowledge. They're decoding life's blueprints, fueling advancements in medicine, agriculture, and more. Let's support their ethical approach as we shape a brighter future together.</li>
+    <li>alienistProphecy(tag=meme_Genomist)->The [memberNamePlural], intrigued by the possibility of aliens life, seeks to uncover the genetic clues that might bridge the gap between Rim biology and the enigmatic genomes of potential cosmic neighbors.</li>
+   -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <!-- Conserver tels quels : [deity0_name] [place_summary] [place_name] [memberNamePlural] [foeLeader] [founderName] [founder_possessive] [inTheEnd] -->
+  <GE_Genomist.descriptionMaker.rules.rulesStrings>
+    <li>creation(tag=meme_Genomist)        -&gt;[deity0_name], en quête d'une compréhension plus profonde, demanda à ses fidèles dévoués de cartographier minutieusement les voies complexes des gènes, pour percer les secrets de la vie elle-même par l'art sacré de l'exploration génétique.</li>
+    <li>episode(uses=1,tag=meme_Genomist)  -&gt;À la suite de [deity0_name], les fidèles se lancèrent dans un pèlerinage scientifique, déchiffrant sans relâche le code génétique, portés par leur foi inébranlable dans le mandat divin de percer les mystères de l'existence.</li>
+    <li>intro(tag=meme_Genomist)           -&gt;Sur [place_summary] [place_name], l'appel éthéré de [deity0_name] lança les [memberNamePlural] dans une quête de compréhension : les fidèles partirent cartographier l'essence même de la vie.</li>
+    <li>conflict(tag=meme_Genomist)        -&gt;Quand la quête fervente du savoir génétique se heurta aux normes sociales établies, une tension naquit avec [foeLeader], opposant les partisans de l'éveil à ceux qui craignaient de voir les limites de la nature remises en cause.</li>
+    <li>founderJoin(tag=meme_Genomist)     -&gt;Au milieu du conflit, [founderName] se leva et unit les fidèles fervents par un zèle visionnaire, pour ouvrir une nouvelle ère de découvertes scientifiques.</li>
+    <li>victory(tag=meme_Genomist)         -&gt;La direction visionnaire de [founderName] réconcilia la science et la foi, mit fin au conflit avec [foeLeader] et ouvrit une voie harmonieuse vers l'avenir.</li>
+    <li>setup(tag=meme_Genomist)           -&gt;Dans un monde à l'aube d'une révolution génétique, [founderName] réunit un groupe d'individus variés, chacun mû par ses propres motivations, pour explorer le territoire inconnu de la génétique et dévoiler un ensemble de merveilles scientifiques et de dilemmes éthiques.</li>
+    <li>story(uses=1,tag=meme_Genomist)    -&gt;[founderName] et les siens plongèrent dans les subtilités de l'ADN xéno-humain, révélant un potentiel caché, permettant des percées médicales et lançant des débats qui remettaient en cause les normes sociales.</li>
+    <li>lessonIntro(tag=meme_Genomist)         -&gt;Grâce à leurs découvertes génétiques, les [memberNamePlural] s'interrogent : le généticien est-il une force du bien, qui libère le potentiel, ou déchaîne-t-il sans le vouloir des conséquences imprévues ?</li>
+    <li>lesson(tag=meme_Genomist)              -&gt;Ils comprennent que la quête du progrès scientifique doit toujours être tempérée par des considérations morales, et prennent conscience de l'équilibre délicat entre innovation et humanité.</li>
+    <li>lessonReinforcement(tag=meme_Genomist) -&gt;Ils en tirent une leçon précieuse : un grand pouvoir scientifique exige une profonde responsabilité éthique, ce qui façonne à jamais leur regard sur le fragile équilibre entre progrès et humanité.</li>
+    <li>archistBasis(tag=meme_Genomist)    -&gt;Parmi les croyants des archotechs, certains généticiens voient leur travail comme un moyen de combler le fossé entre la vie organique et l'IA avancée, cherchant à ouvrir de nouvelles dimensions de l'existence sous le regard attentif et énigmatique de ces êtres semblables à des dieux.</li>
+    <li>archistFact(tag=meme_Genomist)     -&gt;Les [memberNamePlural] ont une curiosité inébranlable, portée par la conviction que leur exploration minutieuse de l'ADN détient la clé du potentiel caché de la vie organique comme des mystérieuses intelligences qui veillent sur le cosmos.</li>
+    <li>archistProphecy(tag=meme_Genomist) -&gt;[inTheEnd], une prophétie annonce qu'un généticien, guidé par la sagesse énigmatique des archotechs, percera un code génétique si profond qu'il remodèlera le tissu même de l'existence et changera à jamais le destin des planètes et des êtres de tout l'univers.</li>
+    <li>animistBasis(tag=meme_Genomist)    -&gt;Les [memberNamePlural] croient que l'essence de la vie réside dans chaque brin d'ADN, lien sacré avec le monde naturel, ce qui guide leur quête des harmonies cachées entre les êtres vivants et l'univers.</li>
+    <li>animistFact(tag=meme_Genomist)     -&gt;Les [memberNamePlural] vénèrent la diversité complexe de la vie et voient le code des gènes comme une tapisserie qui tisse ensemble les histoires de tous les êtres vivants, nourrissant un profond respect pour l'interdépendance de la biosphère.</li>
+    <li>animistProphecy(tag=meme_Genomist) -&gt;Une prophétie murmurée dans les forêts anciennes annonce que les [memberNamePlural] découvriront un jour l'harmonie génétique ultime, provoquant une renaissance de la compréhension écologique, où l'humanité et la nature s'uniront dans une symphonie d'existence équilibrée.</li>
+    <li>chthonianProphecy(tag=meme_Genomist)-&gt;Les [memberNamePlural] fouillent les profondeurs de la terre et exhument des secrets génétiques cachés dans des roches et des sols anciens, révélant un lien profond entre les royaumes souterrains et la grande trame de l'évolution du vivant.</li>
+    <li>esotericismProphecy(tag=meme_Genomist)-&gt;Les [memberNamePlural] cherchent à décoder non seulement l'aspect physique des gènes, mais aussi leurs éléments spirituels et cosmiques cachés, convaincus que le code génétique recèle de quoi percer les mystères de l'univers lui-même.</li>
+    <li>serketistProphecy(tag=meme_Genomist)-&gt;Les [memberNamePlural] étudient les mécanismes complexes de résistance génétique des organismes du désert, fascinés par leur capacité à prospérer en milieu hostile, et en tirent de précieuses leçons qui pourraient révolutionner l'agriculture et la gestion des ressources dans les régions arides.</li>
+    <li>eschatologismFact(tag=meme_Genomist)-&gt;Les [memberNamePlural] explorent les plans génétiques avec l'avenir en tête, décodant les subtils indices de l'évolution et méditant les profondes implications de leurs découvertes sur le destin de la vie à l'approche de la fin de l'histoire.</li>
+    <li>introMemo(tag=meme_Genomist)-&gt;Chère équipe, nos généticiens stimulent l'innovation par leur quête inlassable du savoir génétique. Ils décodent les plans de la vie et font progresser la médecine, l'agriculture et bien d'autres domaines. Soutenons leur démarche éthique tandis que nous bâtissons ensemble un avenir meilleur.</li>
+    <li>alienistProphecy(tag=meme_Genomist)-&gt;Les [memberNamePlural], intrigués par la possibilité d'une vie extraterrestre, cherchent les indices génétiques qui pourraient relier la biologie de la bordure aux génomes énigmatiques d'éventuels voisins cosmiques.</li>
+  </GE_Genomist.descriptionMaker.rules.rulesStrings>
+
+  <!-- EN: Genetics -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <GE_Genomist.symbolPacks.0.ideoName>génétique</GE_Genomist.symbolPacks.0.ideoName>
+
+  <!-- EN: genetics -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <GE_Genomist.symbolPacks.0.theme>génétique</GE_Genomist.symbolPacks.0.theme>
+
+  <!-- EN: genetic -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <GE_Genomist.symbolPacks.0.adjective>génétique</GE_Genomist.symbolPacks.0.adjective>
+
+  <!-- EN: gene mapper -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <GE_Genomist.symbolPacks.0.member>cartographe des gènes</GE_Genomist.symbolPacks.0.member>
+
+</LanguageData>

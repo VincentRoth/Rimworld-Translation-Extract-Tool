@@ -1,0 +1,170 @@
+﻿Mod : More Archotech Garbage (Continued) [zal.morearchotechgarbage]  — version jeu 1.6
+Entrées defs : 953, Keyed : 4
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Furniture Expanded, Vanilla Furniture Expanded - Farming, Vanilla Fishing Expanded, Various Space Ship Chunk (Continued), Dubs Bad Hygiene, Vanilla Cooking Expanded, Vanilla Expanded Framework, Save Our Ship 2, Adaptive Storage Framework, Vanilla Genetics Expanded, Vanilla Furniture Expanded - Art, Vanilla Furniture Expanded - Power, Vanilla Furniture Expanded - Security, More Utility Packs (Continued), Rimsential - Spaceports (Continued), Medical System Expansion 2, VFE Insectoids Equipment, Gene Ripper, Proximity (Continued), Vanilla Brewing Expanded, Vanilla Ideology Expanded - Memes and Structures, Vanilla Factions Expanded - Settlers, Vanilla Cooking Expanded - Sushi, Vanilla Cooking Expanded - Stews
+Note : Defs du mod : 949 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 559 entrées en plus du mod seul
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+   414  RecipeDef
+   255  ThingDef
+   112  HediffDef
+    66  PipeSystem.ProcessDef
+    28  ThoughtDef
+    24  PawnKindDef
+    15  TerrainDef
+    15  WorkGiverDef
+    14  ResearchProjectDef
+     4  QuestScriptDef
+     2  JobDef
+     2  DesignationCategoryDef
+     1  ResearchTabDef
+     1  HistoryEventDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Dubs Bad Hygiene/HygienePatches.xml: DubsBadHygiene.PatchOperationAddDesignator  xpath=*/DesignationCategoryDef[defName = "Temperature"]/specialDesignatorClasses
+  Adaptive Storage Framework/AdjustStoredWeaponRotation.xml: PostInheritanceOperation.Patch
+  Adaptive Storage Framework/EnhanceFixedStorageSettings.xml: PostInheritanceOperation.Patch
+  Medical System Expansion 2/Bionics.xml: PatchOperationAddOrMergeCopy  xpath=/Defs/RecipeDef[@ParentName="SurgeryFleshAnimal"][defName="InstallBionicPawAnimal" or defName="InstallBionicHoofAnimal"]
+  Medical System Expansion 2/Bionics.xml: PatchOperationAddOrMergeCopy  xpath=/Defs/RecipeDef[@ParentName="MSE_SurgeryInstallModuleBase"][defName="InstallPowerClawAnimal"]
+  Medical System Expansion 2/Bionics.xml: PatchOperationAddOrMerge  xpath=/Defs/HediffDef[@ParentName="addedPartAnimal"][defName="BionicLegAnimal" or defName="BionicArmAnimal"]
+  Medical System Expansion 2/Simple.xml: PatchOperationAddOrMergeCopy  xpath=
+			/Defs/RecipeDef[@ParentName="SurgeryFleshAnimal"]
+			[defName="InstallSimpleProstheticPawAnimal" or defName="InstallSimpleProstheticHoofAnimal" or defName="InstallSimpleProstheticFootAnimal" or defName="InstallSimpleProstheticToeAnimal"]
+		
+  Medical System Expansion 2/Copies.xml: PatchOperationAddOrMergeCopy  xpath=/Defs/ThingDef[@Name="CombatAdvancedBionicsBase_Module"]
+  Medical System Expansion 2/Copies.xml: PatchOperationAddOrMergeCopy  xpath=/Defs/HediffDef[@ParentName="MSE_ModuleAddedBionic"][defName="CONN_hediff_OuterBlade"]
+  Medical System Expansion 2/Copies.xml: PatchOperationAddOrMergeCopy  xpath=/Defs/ThingDef[@Name="CombatBionicsBase_Module"]
+  Medical System Expansion 2/Copies.xml: PatchOperationAddOrMergeCopy  xpath=/Defs/HediffDef[@ParentName="MSE_ModuleAddedBionic"][defName="CONN_hediff_EnergyFist"]
+  Medical System Expansion 2/Copies.xml: PatchOperationAddOrMergeCopy  xpath=/Defs/ThingDef[@Name="ProductiveBionicsBase_Module"]
+  Medical System Expansion 2/Hediffs_Local_AddedParts.xml: PatchOperationAddOrMerge  xpath=/Defs/ThingDef[@ParentName="AA_BodyPartMutantBase"][defName="AA_MutantLeg"]
+  Medical System Expansion 2/Hediffs_Local_AddedParts.xml: PatchOperationAddOrMerge  xpath=/Defs/ThingDef[@ParentName="AA_BodyPartMutantBase"][defName="AA_MutantArm"]
+  Medical System Expansion 2/Hediffs_Local_AddedParts.xml: PatchOperationAddCopy  xpath=/Defs/HediffDef[@ParentName="AA_MutantAddedBodyPartBase"][defName="AA_MutantHand"]/comps
+  Medical System Expansion 2/Hediffs_CyberNet_BodyParts.xml: PatchOperationAddCopy  xpath=/Defs/HediffDef[defName="CNNetworkedHand"]
+  Medical System Expansion 2/Hediffs_CyberNet_BodyParts.xml: PatchOperationAddCopy  xpath=/Defs/HediffDef[defName="CNNetworkedHandPart" or defName="CNNetworkedHand"]/comps
+  Medical System Expansion 2/Hediffs_CyberNet_BodyParts.xml: PatchOperationAddCopy  xpath=/Defs/HediffDef[defName="CNAdvancedNetworkedHand"]
+  Medical System Expansion 2/Hediffs_CyberNet_BodyParts.xml: PatchOperationAddCopy  xpath=/Defs/HediffDef[defName="CNAdvancedNetworkedHand"]/comps
+  Medical System Expansion 2/Hediffs_CyberNet_BodyParts.xml: PatchOperationAddOrMerge  xpath=/Defs/HediffDef[@ParentName="CNHediffProsthetic"][defName="CNAdvancedNetworkedArm" or defName="CNNetworkedArm"]
+  Medical System Expansion 2/Hediffs_CyberNet_BodyParts.xml: PatchOperationAddOrMerge  xpath=/Defs/HediffDef[@ParentName="CNHediffProsthetic"][defName="CNAdvancedNetworkedLeg" or defName="CNNetworkedLeg"]
+  Medical System Expansion 2/Bones.xml: PatchOperationAddOrMerge  xpath=/Defs/HediffDef[@Abstract="True" and @Name="AddedBodyPart_Bone_Prosthetic"]
+  Medical System Expansion 2/Bones.xml: PatchOperationAddOrMerge  xpath=/Defs/HediffDef[@Abstract="True" and @Name="AddedBodyPart_Bone_Bionic"]
+  Medical System Expansion 2/LimbParts.xml: PatchOperationAddOrMerge  xpath=/Defs/HediffDef[@Abstract="True" and @Name="AddedBodyPart_Limb_Bionic"]
+  Medical System Expansion 2/LimbParts.xml: PatchOperationAddOrMerge  xpath=/Defs/HediffDef[@Abstract="True" and @Name="AddedBodyPart_Limb_Archotech"]
+  Medical System Expansion 2/Items_BodyParts_AdvancedArchotech.xml: PatchOperationAddOrMerge  xpath=/Defs/HediffDef[@ParentName="AddedBodyPart_Limb_AdvancedArchotech"][defName="AdvancedArchotechHand"]
+  Medical System Expansion 2/Items_BodyParts_AdvancedArchotech.xml: PatchOperationAddCopy  xpath=/Defs/HediffDef[@ParentName="AddedBodyPart_Limb_AdvancedArchotech"][defName="AdvancedArchotechHand"]/comps
+  Medical System Expansion 2/Modules_AdvancedArchotech.xml: PatchOperationAddOrMergeCopy  xpath=/Defs/HediffDef[@ParentName="MSE_ModuleAddedArchotech"][defName="ArchotechObliterator"]
+  Medical System Expansion 2/Modules_AdvancedArchotech.xml: PatchOperationAddOrMergeCopy  xpath=/Defs/HediffDef[@ParentName="MSE_ModuleAddedArchotech"][defName="ArchotechDeathClaw"]
+  Medical System Expansion 2/Royalty.xml: PatchOperationAddOrMerge  xpath=Defs/ThingDef[defName="FSFBionicDrillArm"]
+  Medical System Expansion 2/HediffDefs_Bionic.xml: PatchOperationAddOrMergeCopy  xpath=/Defs/ThingDef[@Name="BodyPartBionic_Limb" or @Name="BodyPartBionic_Bone"]
+  Medical System Expansion 2/HediffDefs_Simple.xml: PatchOperationAddCopy  xpath=/Defs/HediffDef[@Name="AddedBodyPart_Limb_Simple" or @Name="AddedBodyPart_Bone_Prosthetic"]
+  Medical System Expansion 2/HediffDefs_Simple.xml: PatchOperationAddOrMergeCopy  xpath=/Defs/ThingDef[@Name="BodyPartProsthetic_Limb" or @Name="BodyPartProsthetic_Bone"]
+  Medical System Expansion 2/HediffDefs_Bionics.xml: PatchOperationAddCopy  xpath=/Defs/HediffDef[@Name="AddedBodyPart_Limb_Bionic" or @Name="AddedBodyPart_Bone_Bionic"]
+  Medical System Expansion 2/HediffDefs_SimpleProsthetics.xml: PatchOperationAddCopy  xpath=/Defs/HediffDef[@Name="AddedBodyPart_Limb_Simple" or @Name="AddedBodyPart_Bone_Prosthetic"]
+  Medical System Expansion 2/HediffDefs_Bionic.xml: PatchOperationAddCopy  xpath=/Defs/HediffDef[@Name="AddedBodyPart_Limb_Bionic" or @Name="AddedBodyPart_Bone_Bionic"]
+  Medical System Expansion 2/BodyParts.xml: PatchOperationAddOrMergeCopy  xpath=/Defs/HediffDef[@ParentName="MSE_ModuleAddedBionic"][defName="HandTalonModule"]
+  Medical System Expansion 2/BodyParts.xml: PatchOperationAddOrMergeCopy  xpath=/Defs/HediffDef[@ParentName="MSE_ModuleAddedBionic"][defName="ElbowBladeModule"]
+  Medical System Expansion 2/BodyParts.xml: PatchOperationAddOrMergeCopy  xpath=/Defs/HediffDef[@ParentName="MSE_ModuleAddedBionic"][defName="KneeSpikeModule"]
+  Medical System Expansion 2/BodyParts.xml: PatchOperationAddOrMergeCopy  xpath=/Defs/HediffDef[@ParentName="MSE_ModuleAddedBionic"][defName="VenomTalonModule"]
+  Medical System Expansion 2/BodyParts.xml: PatchOperationAddOrMerge  xpath=/Defs/ThingDef[defName="HandTalon"]
+  Medical System Expansion 2/BodyParts.xml: PatchOperationAddOrMerge  xpath=/Defs/ThingDef[defName="ElbowBlade"]
+  Medical System Expansion 2/BodyParts.xml: PatchOperationAddOrMerge  xpath=/Defs/ThingDef[defName="KneeSpike"]
+  Medical System Expansion 2/BodyParts.xml: PatchOperationAddOrMerge  xpath=/Defs/ThingDef[defName="VenomTalon"]
+  Medical System Expansion 2/BodyParts.xml: PatchOperationAddCopy  xpath=/Defs/ThingDef[defName="HandTalon" or defName="ElbowBlade" or defName="KneeSpike" or defName="VenomTalon"]
+  Medical System Expansion 2/Hediffs_AddedParts_BionicSpecial.xml: PatchOperationAddOrMergeCopy  xpath=/Defs/HediffDef[@ParentName="MSE_ModuleAddedBionic"][defName="PowerClaw"]
+  Medical System Expansion 2/Items_BodyParts_Archotech.xml: PatchOperationAddOrMerge  xpath=/Defs/HediffDef[@ParentName="AddedBodyPart_Limb_Archotech"][defName="ArchotechHand"]
+  Medical System Expansion 2/Items_BodyParts_Archotech.xml: PatchOperationAddCopy  xpath=/Defs/HediffDef[@ParentName="AddedBodyPart_Limb_Archotech"][defName="ArchotechHand"]/comps
+  Medical System Expansion 2/Items_BodyParts_Bionic.xml: PatchOperationAddOrMerge  xpath=/Defs/HediffDef[@ParentName="AddedBodyPart_Limb_Bionic"][defName="BionicHand"]
+  Medical System Expansion 2/Items_BodyParts_Bionic.xml: PatchOperationAddCopy  xpath=/Defs/HediffDef[@ParentName="AddedBodyPart_Limb_Bionic"][defName="BionicHand"]/comps
+  Medical System Expansion 2/StatPart.xml: PatchOperationAddOrMerge  xpath=/Defs/StatDef[defName="MarketValue"]
+  Medical System Expansion 2/StatPart.xml: PatchOperationAddOrMerge  xpath=/Defs/StatDef[defName="Mass"]
+
+== Types de def introuvables (DLL absente ?) ==
+  VCE_Fishing.BiomeTempDef (mod vanillaexpanded.vcef) : type introuvable, repli sur les champs usuels
+  VCE_Fishing.FishableTerrainDef (mod vanillaexpanded.vcef) : type introuvable, repli sur les champs usuels
+  VCE_Fishing.FishDef (mod vanillaexpanded.vcef) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementTabDef (mod vanillaexpanded.vcooke) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementDef (mod vanillaexpanded.vcooke) : type introuvable, repli sur les champs usuels
+  VSE.Expertise.ExpertiseDef (mod vanillaexpanded.vcooke) : type introuvable, repli sur les champs usuels
+  RimBees.BeeCombinationDef (mod vanillaexpanded.vgeneticse) : type introuvable, repli sur les champs usuels
+  RimBees.BeeListDef (mod vanillaexpanded.vgeneticse) : type introuvable, repli sur les champs usuels
+
+== Champs texte non marqués ignorés (top 40) ==
+      22  ProximityDefs.ProxHediff
+       2  ThingDef.replaceTags
+       1  CompProperties_ThoughtEffecter.thoughtDef
+       1  BuildingProperties.storageGroupTag
+
+== Avertissements ==
+  ParentName introuvable : ROM_RawCHFoodBase (def ThingDef/GR_ROM_RawCHFood_FormlessMeat)
+  ParentName introuvable : RB_ResearchPapersBase (def ThingDef/RB_ResearchPapersBaseGenetic)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_OrganicBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_CattleBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_CluckingBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_ExplodingBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_HornedBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_HoundBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_HybernatingBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_MegaspideryBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_MousyBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_PurringBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_ScalyBeeBase)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Organic_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Cattle_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Clucking_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Exploding_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Horned_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Hound_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Hybernating_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Megaspidery_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Mousy_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Purring_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Scaly_Honeycomb)
+  ParentName introuvable : RB_HoneyBase (def ThingDef/RB_GeneticHoney)
+  ParentName introuvable : RB_BeesWaxBase (def ThingDef/RB_Genewax)
+  ParentName introuvable : BodyPartBionicBaseADS (def ThingDef/BionicLegAnimal)
+  ParentName introuvable : BodyPartBionicBaseADS (def ThingDef/BionicPawAnimal)
+  ParentName introuvable : addedPartAnimal (def HediffDef/BionicPawAnimal)
+  ParentName introuvable : SurgeryFleshAnimal (def RecipeDef/InstallBionicPawAnimal)
+  ParentName introuvable : BodyPartBionicBaseADS (def ThingDef/BionicHoofAnimal)
+  ParentName introuvable : addedPartAnimal (def HediffDef/BionicHoofAnimal)
+  ParentName introuvable : SurgeryFleshAnimal (def RecipeDef/InstallBionicHoofAnimal)
+  ParentName introuvable : BodyPartProstheticBaseADS (def ThingDef/SimpleProstheticLegAnimal)
+  ParentName introuvable : BodyPartProstheticBaseADS (def ThingDef/SimpleProstheticPawAnimal)
+  ParentName introuvable : addedPartAnimal (def HediffDef/SimpleProstheticPawAnimal)
+  ParentName introuvable : SurgeryFleshAnimal (def RecipeDef/InstallSimpleProstheticPawAnimal)
+  ParentName introuvable : BodyPartProstheticBaseADS (def ThingDef/SimpleProstheticHoofAnimal)
+  ParentName introuvable : addedPartAnimal (def HediffDef/SimpleProstheticHoofAnimal)
+  ParentName introuvable : SurgeryFleshAnimal (def RecipeDef/InstallSimpleProstheticHoofAnimal)
+  ParentName introuvable : BodyPartProstheticBaseADS (def ThingDef/SimpleProstheticFootAnimal)
+  ParentName introuvable : addedPartAnimal (def HediffDef/SimpleProstheticFootAnimal)
+  ParentName introuvable : SurgeryFleshAnimal (def RecipeDef/InstallSimpleProstheticFootAnimal)
+  ParentName introuvable : BodyPartProstheticBaseADS (def ThingDef/SimpleProstheticToeAnimal)
+  ParentName introuvable : addedPartAnimal (def HediffDef/SimpleProstheticToeAnimal)
+  ParentName introuvable : SurgeryFleshAnimal (def RecipeDef/InstallSimpleProstheticToeAnimal)
+  ParentName introuvable : AA_MutantAddedBodyPartBase (def HediffDef/AA_MutantBone)
+  ParentName introuvable : AA_BodyPartMutantBase (def ThingDef/AA_MutantBone)
+  ParentName introuvable : AA_MutantAddedBodyPartBase (def HediffDef/AA_MutantFoot)
+  ParentName introuvable : AA_BodyPartMutantBase (def ThingDef/AA_MutantFoot)
+  ParentName introuvable : AA_MutantAddedBodyPartBase (def HediffDef/AA_MutantToe)
+  ParentName introuvable : AA_BodyPartMutantBase (def ThingDef/AA_MutantToe)
+  ParentName introuvable : AA_MutantAddedBodyPartBase (def HediffDef/AA_MutantHand)
+  ParentName introuvable : AA_BodyPartMutantBase (def ThingDef/AA_MutantHand)
+  ParentName introuvable : AA_MutantAddedBodyPartBase (def HediffDef/AA_MutantFinger)
+  ParentName introuvable : AA_BodyPartMutantBase (def ThingDef/AA_MutantFinger)
+  ParentName introuvable : CyberNetProsthetic (def ThingDef/CNAdvancedNetworkedArm)
+  ParentName introuvable : CNHediffProsthetic (def HediffDef/CNAdvancedNetworkedHand)
+  ParentName introuvable : CyberNetProsthetic (def ThingDef/CNAdvancedNetworkedHand)
+  ParentName introuvable : CyberNetSurgery (def RecipeDef/CNInstallAdvancedNetworkedHand)
+  ParentName introuvable : CyberNetProsthetic (def ThingDef/CNAdvancedNetworkedLeg)
+  ParentName introuvable : CyberNetProsthetic (def ThingDef/CNNetworkedArm)
+  ParentName introuvable : CNHediffProsthetic (def HediffDef/CNNetworkedHand)
+  ParentName introuvable : CyberNetProsthetic (def ThingDef/CNNetworkedHand)
+  ParentName introuvable : CyberNetSurgery (def RecipeDef/CNInstallNetworkedHand)
+  ParentName introuvable : CyberNetProsthetic (def ThingDef/CNNetworkedLeg)
+  ParentName introuvable : CyberNetProsthetic (def ThingDef/CyberNetProsthetic_Subsegment)
+  ParentName introuvable : CyberNetSurgery (def RecipeDef/CyberNetSurgery_Subsegment)
+  ParentName introuvable : ArchotechBase (def ThingDef/BodyPartAchotech_Limb)
+  ParentName introuvable : RB_HoneyBase (def ThingDef/MAG_RB_ArchotechHoney)
+  ParentName introuvable : AbstractHeronDoorBase (def ThingDef/PH_MAG_DoorDouble)
+  ParentName introuvable : AbstractHeronDoorBase (def ThingDef/PH_MAG_DoorTriple)
+  ParentName introuvable : LWM_DeepStorage (def ThingDef/MAG_LWM_BoxOne)

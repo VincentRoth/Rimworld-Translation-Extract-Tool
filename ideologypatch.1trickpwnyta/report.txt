@@ -1,0 +1,26 @@
+﻿Mod : 1trickPwnyta's Ideology Patch [ideologypatch.1trickpwnyta]  — version jeu 1.6
+Entrées defs : 0, Keyed : 28
+Note : Defs du mod : 0 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  1trickPwnyta's Ideology Patch/Patch_FloorCoverings.xml: IdeologyPatch.PatchOperationAddIf  xpath=/Defs/ThingDef[@Name="BuildingFloorCoveringBase"]/building
+  1trickPwnyta's Ideology Patch/Patch_FloorCoverings.xml: IdeologyPatch.PatchOperationAddIf  xpath=/Defs/ThingDef[defName="RusticRug_Medium"]/building
+  1trickPwnyta's Ideology Patch/Patch_FloorCoverings.xml: IdeologyPatch.PatchOperationAddIf  xpath=/Defs/ThingDef[defName="RusticRug_Broad"]/building
+  1trickPwnyta's Ideology Patch/Patch_Precepts_Corpses.xml: IdeologyPatch.PatchOperationAddIf  xpath=/Defs/PreceptDef[defName="Corpses_DontCare"]/associatedMemes
+  1trickPwnyta's Ideology Patch/Patch_Precepts_Corpses.xml: IdeologyPatch.PatchOperationAddIf  xpath=/Defs/PreceptDef[defName="Corpses_DontCare"]/requiredMemes
+  1trickPwnyta's Ideology Patch/Patch_Precepts_Lovin.xml: IdeologyPatch.PatchOperationRemoveIf  xpath=/Defs/PreceptDef[defName="Lovin_SpouseOnly_Strict"]/defaultSelectionWeight
+  1trickPwnyta's Ideology Patch/Patch_Precepts_Lovin.xml: IdeologyPatch.PatchOperationRemoveIf  xpath=/Defs/PreceptDef[defName="Lovin_SpouseOnly_Moderate"]/defaultSelectionWeight
+  1trickPwnyta's Ideology Patch/Patch_Precepts_Lovin.xml: IdeologyPatch.PatchOperationRemoveIf  xpath=/Defs/PreceptDef[defName="Lovin_SpouseOnly_Mild"]/defaultSelectionWeight
+  1trickPwnyta's Ideology Patch/Patch_Precepts_Nudity.xml: IdeologyPatch.PatchOperationAddIf  xpath=/Defs/PreceptDef[defName="Nudity_Female_UncoveredGroinDisapproved"]
+  1trickPwnyta's Ideology Patch/Patch_Precepts_Nudity.xml: IdeologyPatch.PatchOperationRemoveIf  xpath=/Defs/PreceptDef[defName="Nudity_Female_UncoveredGroinOrChestDisapproved"]/defaultSelectionWeight
+  1trickPwnyta's Ideology Patch/Patch_Precepts_Nudity.xml: IdeologyPatch.PatchOperationReplaceIf  xpath=/Defs/PreceptDef[defName="Nudity_Male_CoveringAnythingButGroinDisapproved"]/label
+  1trickPwnyta's Ideology Patch/Patch_Precepts_Nudity.xml: IdeologyPatch.PatchOperationReplaceIf  xpath=/Defs/PreceptDef[defName="Nudity_Female_CoveringAnythingButGroinDisapproved"]/label
+  1trickPwnyta's Ideology Patch/Patch_Terrain_Floors.xml: IdeologyPatch.PatchOperationAddIf  xpath=/Defs/TerrainDef[defName="Plates_Spikecore"]
+
+== Avertissements ==
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_Intro_Wimp.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_PawnLend.xml

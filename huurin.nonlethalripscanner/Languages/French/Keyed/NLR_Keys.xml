@@ -1,0 +1,64 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Nonlethal Ripscanner -->
+  <NLR_ModName>Nonlethal Ripscanner</NLR_ModName>
+
+  <!-- EN: Nonlethal scan material multiplier: x{0} -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <NLR_Settings_MaterialMultiplier>Multiplicateur de matériaux du scan non létal : x{0}</NLR_Settings_MaterialMultiplier>
+
+  <!-- EN: Multiplies the steel and component cost of a normal ripscan. The default value is x3. -->
+  <!-- Contexte: Description / infobulle -->
+  <NLR_Settings_MaterialMultiplierDesc>Multiplie le coût en acier et en composants d'une extrusion normale. Par défaut : x3.</NLR_Settings_MaterialMultiplierDesc>
+
+  <!-- EN: Operation mode: Standard ripscan -->
+  <NLR_Mode_Lethal>Mode : extrusion standard</NLR_Mode_Lethal>
+
+  <!-- EN: The scanner is currently configured for a standard ripscan. The subject's brain will be destroyed to produce a high subcore. Click to switch to nonlethal scanning. -->
+  <!-- Contexte: Description / infobulle -->
+  <NLR_Mode_LethalDesc>Le scanner est réglé pour une extrusion standard. Le cerveau du sujet sera détruit pour produire un sous-noyau supérieur. Cliquez pour passer au scan non létal.</NLR_Mode_LethalDesc>
+
+  <!-- EN: Operation mode: Nonlethal scan -->
+  <NLR_Mode_Nonlethal>Mode : scan non létal</NLR_Mode_Nonlethal>
+
+  <!-- EN: The scanner is currently configured for nonlethal scanning. It is intended to produce a high subcore without killing the subject. Required materials: {0}. Click to switch to standard ripscanning. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <NLR_Mode_NonlethalDesc>Le scanner est réglé pour un scan non létal, qui produit un sous-noyau supérieur sans tuer le sujet. Matériaux nécessaires : {0}. Cliquez pour passer à l'extrusion standard.</NLR_Mode_NonlethalDesc>
+
+  <!-- EN: The operating mode cannot be changed after the scanner has been activated. Cancel the current loading process first. -->
+  <NLR_Mode_Locked>Le mode ne peut plus être changé une fois le scanner activé. Annulez d'abord le chargement en cours.</NLR_Mode_Locked>
+
+  <!-- EN: The nonlethal scan has been completed. The subject remains alive. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <NLR_MessageCompleted>Le scan non létal est terminé. Le sujet est toujours en vie.</NLR_MessageCompleted>
+
+  <!-- EN: A neural pattern has already been extracted from this subject. -->
+  <NLR_PawnAlreadyScanned>Un schéma neuronal a déjà été extrait de ce sujet.</NLR_PawnAlreadyScanned>
+
+  <!-- EN: Select a subject for nonlethal scanning. The subject will survive, but will permanently lose the ability to walk when the procedure is completed. -->
+  <!-- Contexte: Description / infobulle -->
+  <NLR_InsertNonlethalDesc>Choisissez un sujet pour le scan non létal. Le sujet survivra, mais perdra définitivement la capacité de marcher à la fin de l'opération.</NLR_InsertNonlethalDesc>
+
+  <!-- EN: Cancel the nonlethal scan and eject the subject. The subject will not receive permanent injuries, but all loaded materials will be lost. -->
+  <!-- Contexte: Description / infobulle -->
+  <NLR_CancelNonlethalDesc>Annule le scan non létal et éjecte le sujet. Le sujet ne subira pas de blessure permanente, mais tous les matériaux chargés seront perdus.</NLR_CancelNonlethalDesc>
+
+  <!-- EN: Place {0} into the scanner for a nonlethal ripscan.\n\nThe subject will survive, but will permanently lose all mobility and become unable to walk. The subject will also be marked as having had their neural pattern extracted and cannot undergo either kind of ripscan again.\n\nThe subject will receive the “Received humane treatment” mood penalty.\n\nProceed? -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <!-- Conserver tels quels : {0} -->
+  <NLR_ConfirmNonlethalScan>Placer {0} dans le scanner pour une extrusion non létale ?\n\nLe sujet survivra, mais perdra définitivement toute mobilité et ne pourra plus marcher. Il sera aussi marqué comme ayant subi l'extraction de son schéma neuronal et ne pourra plus subir aucune extrusion.\n\nLe sujet recevra le malus d'humeur « traité avec humanité ».\n\nContinuer ?</NLR_ConfirmNonlethalScan>
+
+  <!-- EN: Cancel the nonlethal scan and eject {0}.\n\nThe subject will survive and will not receive Motor Pathway Burnout or Neural Pattern Extracted. However, all loaded materials will be lost.\n\nCancel the scan? -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <!-- Conserver tels quels : {0} -->
+  <NLR_ConfirmCancelNonlethal>Annuler le scan non létal et éjecter {0} ?\n\nLe sujet survivra et ne subira ni « destruction des voies motrices » ni « schéma neuronal extrait ». Tous les matériaux chargés seront cependant perdus.\n\nAnnuler le scan ?</NLR_ConfirmCancelNonlethal>
+
+  <!-- EN: {0} was ejected because the nonlethal scanner was removed or destroyed. The scan was not completed. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0} -->
+  <NLR_MessageEmergencyEjection>{0} a été éjecté, car le scanner non létal a été retiré ou détruit. Le scan n'est pas terminé.</NLR_MessageEmergencyEjection>
+
+</LanguageData>

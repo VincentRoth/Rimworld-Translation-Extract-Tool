@@ -1,0 +1,28 @@
+﻿Mod : Titan Vehicles (Continued) [zal.spacervehicleshal]  — version jeu 1.6
+Entrées defs : 334, Keyed : 21
+Note : Defs du mod : 334 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+   248  ThingDef
+    44  Vehicles.VehicleTurretDef
+    16  ResearchProjectDef
+    12  HediffDef
+    12  DamageDef
+     2  ResearchTabDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Vehicle Framework/Paratroopers.xml: Vehicles.PatchOperationFeature
+  Vehicle Framework/VehicleTraderStock.xml: Vehicles.PatchOperationFeature
+
+== Champs texte non marqués ignorés (top 40) ==
+      80  VehicleComponentProperties.tags
+      52  VehicleRole.key
+      36  VehicleTurret.key
+      32  FireMode.texPath
+      28  VehicleRole.turretIds
+
+== Avertissements ==
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_Intro_Wimp.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_PawnLend.xml

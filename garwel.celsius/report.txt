@@ -1,0 +1,40 @@
+﻿Mod : Celsius [garwel.celsius]  — version jeu 1.6
+Entrées defs : 54, Keyed : 55
+Note : Defs du mod : 23 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 31
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+    38  TipSetDef
+     8  StatDef
+     3  HediffDef
+     2  KeyBindingCategoryDef
+     2  DamageDef
+     1  KeyBindingDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Celsius/Ignition.xml: XmlExtensions.PatchOperationSafeAdd  xpath=Defs/ThingDef[defName="WoodLog"]
+  Celsius/Ignition.xml: XmlExtensions.PatchOperationSafeAdd  xpath=Defs/ThingDef[defName="Cloth"]
+  Celsius/Ignition.xml: XmlExtensions.PatchOperationSafeAdd  xpath=Defs/ThingDef[defName="Synthread"]
+  Celsius/Ignition.xml: XmlExtensions.PatchOperationSafeAdd  xpath=Defs/ThingDef[@Name="WoolBase"]
+  Celsius/Ignition.xml: XmlExtensions.PatchOperationSafeAdd  xpath=Defs/ThingDef[@Name="LeatherBase"]
+  Celsius/AlphaAnimals.xml: XmlExtensions.PatchOperationSafeAdd  xpath=Defs/ThingDef[defName="AA_BlueGelBattery"]
+  Celsius/AlphaAnimals.xml: XmlExtensions.PatchOperationSafeAdd  xpath=Defs/ThingDef[defName="AA_HexaGelBattery"]
+  Celsius/AlphaAnimals.xml: XmlExtensions.PatchOperationSafeAdd  xpath=Defs/ThingDef[defName="GU_RedWood"]
+  Celsius/AlphaAnimals.xml: XmlExtensions.PatchOperationSafeAdd  xpath=Defs/ThingDef[defName="AA_BlueGel"]
+  Celsius/AlphaAnimals.xml: XmlExtensions.PatchOperationSafeAdd  xpath=Defs/ThingDef[defName="AA_Hexagel"]
+  Celsius/AlphaAnimals.xml: XmlExtensions.PatchOperationSafeAdd  xpath=Defs/ThingDef[defName="AA_HexagelCore"]
+  Celsius/Insulation.xml: XmlExtensions.PatchOperationSafeAdd  xpath=Defs/ThingDef[defName="INSSlab_Biomass"]
+  Celsius/Insulation.xml: XmlExtensions.PatchOperationSafeAdd  xpath=Defs/ThingDef[defName="INSSlab_Fibre"]
+  Celsius/Insulation.xml: XmlExtensions.PatchOperationSafeAdd  xpath=Defs/ThingDef[defName="INSSlab_Polymer"]
+  Celsius/Layered Wall Destruction.xml: XmlExtensions.PatchOperationSafeReplace  xpath=Defs/ThingDef[defName="VFEArch_LogWall_Destr_Shootable"]/modExtensions/li[@Class="Celsius.ThingThermalProperties"]
+  Celsius/Primitive Workbenches.xml: XmlExtensions.PatchOperationSafeAdd  xpath=Defs/ThingDef[defName="VBY_HayDoor"]
+  Celsius/Primitive Workbenches.xml: XmlExtensions.PatchOperationSafeAdd  xpath=Defs/ThingDef[defName="VBY_Hay_Wall"]
+  Celsius/Primitive Workbenches.xml: XmlExtensions.PatchOperationSafeAdd  xpath=Defs/ThingDef[defName="VBY_Haycloth"]
+  Celsius/VFE Architect.xml: XmlExtensions.PatchOperationSafeAdd  xpath=Defs/ThingDef[defName="VFEArch_LogWall"]
+  Celsius/VFE Architect.xml: XmlExtensions.PatchOperationSafeAdd  xpath=Defs/ThingDef[defName="VFEArch_HedgeWall"]
+  Celsius/VFE Architect.xml: XmlExtensions.PatchOperationSafeAdd  xpath=Defs/ThingDef[defName="FakeWoodBase"]
+  Celsius/VFE Security.xml: XmlExtensions.PatchOperationSafeAdd  xpath=Defs/ThingDef[defName="VFES_ChemfuelBarrel"]
+  Celsius/VFE Security.xml: XmlExtensions.PatchOperationSafeAdd  xpath=Defs/ThingDef[defName="VFES_Landmine"]
+  Celsius/VFE Security.xml: XmlExtensions.PatchOperationSafeAdd  xpath=Defs/ThingDef[defName="VFES_AmmoCrate"]
+  Celsius/VFE Security.xml: XmlExtensions.PatchOperationSafeAdd  xpath=Defs/ThingDef[defName="VFES_CavalrySpikes"]

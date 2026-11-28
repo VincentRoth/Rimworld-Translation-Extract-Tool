@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Wall Charge Sniper Turret -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <WallChargeSniperTurret.label>tourelle murale de précision à impulsion</WallChargeSniperTurret.label>
+
+  <!-- EN: A glitterworld enhanced sniper turret built onto the side of a wall and used to defend military bases from insurgents. Its best suited in long hallways and large open rooms. Its ammunition needs reloading after use. The gun itself is reinforced so it will not explode. Its dumb AI brain can't be directly controlled, so beware of friendly fire. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <WallChargeSniperTurret.description>Une tourelle de précision améliorée par la technologie des mondes avancés, fixée au flanc d'un mur pour défendre les bases militaires contre les insurgés. Elle convient surtout aux longs couloirs et aux grandes pièces dégagées. Ses munitions doivent être rechargées après usage. L'arme est renforcée et n'explose pas. Son IA rudimentaire ne peut pas être contrôlée directement : attention aux tirs amis.</WallChargeSniperTurret.description>
+
+  <!-- EN: Shots until rearm -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <WallChargeSniperTurret.comps.CompRefuelable.fuelLabel>Tirs avant réarmement</WallChargeSniperTurret.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Shots -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <WallChargeSniperTurret.comps.CompRefuelable.fuelGizmoLabel>Tirs</WallChargeSniperTurret.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Needs rearming -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <WallChargeSniperTurret.comps.CompRefuelable.outOfFuelMessage>Doit être réarmée</WallChargeSniperTurret.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: Charge sniper bullet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <Bullet_ChargeWallSniperTurret.label>balle de précision à impulsion</Bullet_ChargeWallSniperTurret.label>
+
+  <!-- EN: Wall Sniper Turret Gun -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <Wall_Charge_Sniper_Turret_Gun.label>arme de tourelle murale de précision</Wall_Charge_Sniper_Turret_Gun.label>
+
+  <!-- EN: A smaller charge sniper rifle attached to a wall mounted base. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Wall_Charge_Sniper_Turret_Gun.description>Un petit fusil de précision à impulsion fixé sur un socle mural.</Wall_Charge_Sniper_Turret_Gun.description>
+
+  <!-- EN: Wall Sniper Turret Gun -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <Wall_Charge_Sniper_Turret_Gun.verbs.Verb_Shoot.label>arme de tourelle murale de précision</Wall_Charge_Sniper_Turret_Gun.verbs.Verb_Shoot.label>
+
+</LanguageData>

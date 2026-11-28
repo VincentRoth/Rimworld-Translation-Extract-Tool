@@ -1,0 +1,70 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>questName(challengeRating==1)->[asker_faction_name]'s call for help.</li>
+    <li>questName(challengeRating==2)->[asker_faction_name]'s call for help.</li>
+    <li>questName(challengeRating==3)->[asker_faction_name]'s call for help.</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [asker_faction_name] -->
+  <BQ_OpportunitySite_AttackOnEnemyBase.questNameRules.rulesStrings>
+    <li>questName(challengeRating==1)-&gt;Appel à l'aide de [asker_faction_name]</li>
+    <li>questName(challengeRating==2)-&gt;Appel à l'aide de [asker_faction_name]</li>
+    <li>questName(challengeRating==3)-&gt;Appel à l'aide de [asker_faction_name]</li>
+  </BQ_OpportunitySite_AttackOnEnemyBase.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription(challengeRating==1)->The [asker_faction_name] requests your assistance in destroying [site_label]'s [siteFaction_name] base.</li>
+    <li>questDescription(challengeRating==2)->The [asker_faction_name] requests your assistance in destroying [site_label]'s [siteFaction_name] base.</li>
+    <li>questDescription(challengeRating==3)->The [asker_faction_name] requests your assistance in destroying [site_label]'s [siteFaction_name] base.</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [asker_faction_name] [site_label] [siteFaction_name] -->
+  <BQ_OpportunitySite_AttackOnEnemyBase.questDescriptionRules.rulesStrings>
+    <li>questDescription(challengeRating==1)-&gt;[asker_faction_name] vous demande de l'aide pour détruire la base de [siteFaction_name] à [site_label].</li>
+    <li>questDescription(challengeRating==2)-&gt;[asker_faction_name] vous demande de l'aide pour détruire la base de [siteFaction_name] à [site_label].</li>
+    <li>questDescription(challengeRating==3)-&gt;[asker_faction_name] vous demande de l'aide pour détruire la base de [siteFaction_name] à [site_label].</li>
+  </BQ_OpportunitySite_AttackOnEnemyBase.questDescriptionRules.rulesStrings>
+
+  <!-- EN: Quest expired: [resolvedQuestName] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <BQ_OpportunitySite_AttackOnEnemyBase.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>Quête expirée : [resolvedQuestName]</BQ_OpportunitySite_AttackOnEnemyBase.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: The bandit camp has packed up and moved on. The quest [resolvedQuestName] has expired. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <BQ_OpportunitySite_AttackOnEnemyBase.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>Le camp de bandits a plié bagage et s'en est allé. La quête [resolvedQuestName] a expiré.</BQ_OpportunitySite_AttackOnEnemyBase.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
+
+  <!-- EN: Reward arrived -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <BQ_OpportunitySite_AttackOnEnemyBase.root.nodes.siteAllEnemiesDefeated.node.customLetterLabel.slateRef>Récompense arrivée</BQ_OpportunitySite_AttackOnEnemyBase.root.nodes.siteAllEnemiesDefeated.node.customLetterLabel.slateRef>
+
+  <!-- EN: You have defeated the enemy base!\n\nThe reward from [asker_faction_name] has arrived. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [asker_faction_name] -->
+  <BQ_OpportunitySite_AttackOnEnemyBase.root.nodes.siteAllEnemiesDefeated.node.customLetterText.slateRef>Vous avez vaincu la base ennemie !\n\nLa récompense de [asker_faction_name] est arrivée.</BQ_OpportunitySite_AttackOnEnemyBase.root.nodes.siteAllEnemiesDefeated.node.customLetterText.slateRef>
+
+  <!-- EN: [asker_faction_royalFavorLabel] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [asker_faction_royalFavorLabel] -->
+  <BQ_OpportunitySite_AttackOnEnemyBase.root.nodes.siteAllEnemiesDefeated.node.nodeIfChosenPawnSignalUsed.label.slateRef>[asker_faction_royalFavorLabel]</BQ_OpportunitySite_AttackOnEnemyBase.root.nodes.siteAllEnemiesDefeated.node.nodeIfChosenPawnSignalUsed.label.slateRef>
+
+  <!-- EN: These colonists participated in the victory for the quest [resolvedQuestName]. [asker_definite] wants to know who should receive the [royalFavorReward_amount] [asker_faction_royalFavorLabel] for this service. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] [asker_definite] [royalFavorReward_amount] [asker_faction_royalFavorLabel] -->
+  <BQ_OpportunitySite_AttackOnEnemyBase.root.nodes.siteAllEnemiesDefeated.node.nodeIfChosenPawnSignalUsed.text.slateRef>Ces colons ont participé à la victoire de la quête [resolvedQuestName]. [asker_definite] veut savoir qui doit recevoir les [royalFavorReward_amount] [asker_faction_royalFavorLabel] pour ce service.</BQ_OpportunitySite_AttackOnEnemyBase.root.nodes.siteAllEnemiesDefeated.node.nodeIfChosenPawnSignalUsed.text.slateRef>
+
+  <!-- EN: Quest failed: [resolvedQuestName] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancienthydroponicfarmfacilities.mo) : à relire -->
+  <BQ_OpportunitySite_AttackOnEnemyBase.root.nodes.siteDestroyed.node.nodes.Letter.label.slateRef>Quête échouée : [resolvedQuestName]</BQ_OpportunitySite_AttackOnEnemyBase.root.nodes.siteDestroyed.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: After being discovered, the bandit camp has dispersed. The quest [resolvedQuestName] has ended. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <BQ_OpportunitySite_AttackOnEnemyBase.root.nodes.siteDestroyed.node.nodes.Letter.text.slateRef>Après avoir été découvert, le camp de bandits s'est dispersé. La quête [resolvedQuestName] est terminée.</BQ_OpportunitySite_AttackOnEnemyBase.root.nodes.siteDestroyed.node.nodes.Letter.text.slateRef>
+
+</LanguageData>

@@ -1,0 +1,181 @@
+﻿Mod : Ascension Megacorp [aoba.usac.core]  — version jeu 1.6
+Entrées defs : 1067, Keyed : 392
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : The Dead Man's Switch, Fortifications - Industrial, Fortification Industrial - Citadel, Vanilla Weapons Expanded - Heavy Weapons, Hospitality (Continued), Ancient urban ruins, Fortification Industrial -Nuclear Dawn
+Note : Defs du mod : 991 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 36 entrées en plus du mod seul
+Note : Textes pris dans la traduction anglaise du mod (absents du XML des defs) : 75
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+   216  PawnKindDef
+   206  ThingDef
+   135  BackstoryDef
+   120  BodyDef
+    78  USAC.USACProductDef
+    40  HediffDef
+    36  RecipeDef
+    25  QuestScriptDef
+    24  RulePackDef
+    20  SitePartDef
+    20  TipSetDef
+    20  RoyalTitlePermitDef
+    18  RoyalTitleDef
+    15  FactionDef
+    12  PawnRenderTreeDef
+     8  AbilityDef
+     6  IncidentDef
+     6  ConceptDef
+     6  BodyPartDef
+     5  JobDef
+     5  ScenarioDef
+     5  CombatExtended.AmmoDef
+     4  DamageDef
+     4  NeedDef
+     3  Fortified.AirSupportDef
+     3  HistoryEventDef
+     3  WorkGiverDef
+     3  CombatExtended.AmmoCategoryDef
+     3  AmmoCategoryDef
+     2  WorldObjectDef
+     2  Fortified.FFF_OverlayDef
+     2  ScenPartDef
+     2  StorytellerDef
+     2  BodyPartGroupDef
+     2  TraderKindDef
+     2  CultureDef
+     1  ChemicalDef
+     1  ThingCategoryDef
+     1  LifeStageDef
+     1  StyleCategoryDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  The Dead Man's Switch/Security_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  The Dead Man's Switch/CiviGuns_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  The Dead Man's Switch/MiliGunsGatling_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  The Dead Man's Switch/MiliGunsHeavy_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  The Dead Man's Switch/MiliGunsLight_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  The Dead Man's Switch/MiliGunsMounted_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  The Dead Man's Switch/MiliGuns_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Ancient urban ruins/InventoryStockGroup.xml: AncientMarket_Libraray.PatchOperationConditionModSetting
+  Ancient urban ruins/PatchesReplace.xml: AncientMarket_Libraray.PatchOperationConditionModSetting
+  Ancient urban ruins/Weapons_Guns.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Ascension Megacorp/MiliGunsMounted_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Ascension Megacorp/Weapon_RangeHeavy_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Ascension Megacorp/Weapon_RangeLight_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Ascension Megacorp/Weapon_RangeMedium_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+
+== Types de def introuvables (DLL absente ?) ==
+  CombatExtended.AmmoSetDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
+  CombatExtended.AmmoDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
+  VREAndroids.AndroidGeneDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
+  FactionLanguages.DialectDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
+  CombatExtended.AmmoCategoryDef (mod aoba.fortress.industrial) : type introuvable, repli sur les champs usuels
+  XmlExtensions.SettingsMenuDef (mod aoba.fortress.industrial) : type introuvable, repli sur les champs usuels
+
+== Champs texte non marqués ignorés (top 40) ==
+      52  USACProductDef.category
+      43  CrateLootItem.thingDef
+      28  StorytellerCompProperties.enableIfAnyModActive
+       6  BackstoryCategoryFilter.categories
+       6  CompProperties_VisualPawnContainer.overlayTexPath
+       6  MechWeaponExtension.UsableWeaponTags
+       4  WorldObjectCompProperties_PeriodicAirSupport.messageText
+       4  WorldObjectCompProperties_PeriodicAirSupport.letterLabel
+       4  WorldObjectCompProperties_PeriodicAirSupport.letterText
+       4  ScenPart_PlanetLayer.tag
+       4  SkyfallerProperties.shadow
+       4  ModExtension_CorpseBagTrader.corpseBagDefName
+       2  CompProperties_ActiveProtectionSystem.interceptThings
+       2  FactionDef.royalTitleTags
+       2  WorldObjectCompProperties_PeriodicRaid.letterLabel
+       2  WorldObjectCompProperties_PeriodicRaid.letterText
+       2  ScenPart_GameStartDialog.textKey
+       2  StorytellerCompProperties.disableIfAnyModActive
+       2  CultureDef.iconPath
+
+== Avertissements ==
+  ParentName introuvable : BaseExplosiveBullet (def ThingDef/Base60mmMortarShell_DF)
+  ParentName introuvable : HeavyAmmoBase (def ThingDef/9M311Base)
+  ParentName introuvable : BaseBulletCE (def ThingDef/Bullet_9M311_SAM)
+  ParentName introuvable : LauncherAmmoRecipeBase (def RecipeDef/MakeAmmo_9M311_SAM)
+  ParentName introuvable : BaseFlamethrowerBullet (def ThingDef/Bullet_DMS_Flamethrower_Napalm)
+  ParentName introuvable : BaseFlamethrowerBullet (def ThingDef/Bullet_DMS_Flamethrower_Prometheum)
+  ParentName introuvable : BaseFlamethrowerBullet (def ThingDef/Bullet_DMS_Flamethrower_Bioferrite)
+  ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_Gecko_FlameTurret)
+  ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_Iguana_SubMachineGun)
+  ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_SubTurret_127Gatling)
+  ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_Tarbosaurus_SubMachineGun)
+  ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_Tarbosaurus_ShotgunGun)
+  ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_Dozer_KordMG)
+  ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/DMS_SyntheticSkin)
+  ParentName introuvable : BaseExplosiveBullet (def ThingDef/BaseFT105mmHowitzerShell)
+  ParentName introuvable : HeavyAmmoBase (def ThingDef/128x958mmRShellBase)
+  ParentName introuvable : BaseExplosiveBullet (def ThingDef/Base128x958mmRBullet)
+  ParentName introuvable : CannonAmmoRecipeBase (def RecipeDef/MakeAmmo_128x958mmR_AP)
+  ParentName introuvable : CannonAmmoRecipeBase (def RecipeDef/MakeAmmo_128x958mmR_APHE)
+  ParentName introuvable : CannonAmmoRecipeBase (def RecipeDef/MakeAmmo_128x958mmR_HE)
+  ParentName introuvable : CannonAmmoRecipeBase (def RecipeDef/MakeAmmo_128x958mmR_EMP)
+  ParentName introuvable : BaseExplosiveBullet (def ThingDef/BaseFT155mmHowitzerShell)
+  ParentName introuvable : 15cmNebelwerferBase (def ThingDef/Ammo_15cmNebelwerfer_Smoke)
+  ParentName introuvable : 15cmNebelwerferBase (def ThingDef/Ammo_15cmNebelwerfer_EMP)
+  ParentName introuvable : 15cmNebelwerferBase (def ThingDef/Ammo_15cmNebelwerfer_Toxic)
+  ParentName introuvable : Base130mmType63 (def ThingDef/Bullet_FT_15cmNebelwerfer_HE)
+  ParentName introuvable : Base130mmType63 (def ThingDef/Bullet_FT_15cmNebelwerfer_Smoke)
+  ParentName introuvable : Base130mmType63 (def ThingDef/Bullet_FT_15cmNebelwerfer_EMP)
+  ParentName introuvable : Base130mmType63 (def ThingDef/Bullet_FT_15cmNebelwerfer_Toxic)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_15cmNebelwerfer_Smoke)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_15cmNebelwerfer_EMP)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_15cmNebelwerfer_Toxic)
+  ParentName introuvable : Ammo37x223mmRBase (def ThingDef/Ammo_37x223mmR_Canister)
+  ParentName introuvable : Ammo37x223mmRBase (def ThingDef/Ammo_37x223mmR_Shrapnel)
+  ParentName introuvable : Ammo37x223mmRBase (def ThingDef/Ammo_37x223mmR_APDS)
+  ParentName introuvable : Ammo37x223mmRBase (def ThingDef/Ammo_37x223mmR_EMP)
+  ParentName introuvable : Ammo37x223mmRBase (def ThingDef/Ammo_37x223mmR_AP-HE)
+  ParentName introuvable : Ammo37x223mmRBase (def ThingDef/Ammo_37x223mmR_Incendiary)
+  ParentName introuvable : Base37x223mmRBullet (def ThingDef/Bullet_FT_37x223mmR_AP)
+  ParentName introuvable : Base37x223mmRBullet (def ThingDef/Bullet_FT_37x223mmR_HE)
+  ParentName introuvable : Base37x223mmRBullet (def ThingDef/Bullet_FT_37x223mmR_Canister)
+  ParentName introuvable : Base37x223mmRBullet (def ThingDef/Bullet_FT_37x223mmR_Shrapnel)
+  ParentName introuvable : Base37x223mmRBullet (def ThingDef/Bullet_FT_37x223mmR_APDS)
+  ParentName introuvable : Base37x223mmRBullet (def ThingDef/Bullet_FT_37x223mmR_EMP)
+  ParentName introuvable : Base37x223mmRBullet (def ThingDef/Bullet_FT_37x223mmR_AP-HE)
+  ParentName introuvable : Base37x223mmRBullet (def ThingDef/Bullet_FT_37x223mmR_Incendiary)
+  ParentName introuvable : BaseFragment (def ThingDef/Fragment_FT_Spark)
+  ParentName introuvable : BaseFragment (def ThingDef/Fragment_FT_ShrapnelPellet)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_37x223mmR_Canister)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_37x223mmR_Shrapnel)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_37x223mmR_APDS)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_37x223mmR_EMP)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_37x223mmR_AP-HE)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_37x223mmR_Incendiary)
+  ParentName introuvable : Base130mmType63 (def ThingDef/Bullet_FT_132mmM13_HE_arty)
+  ParentName introuvable : BaseFlamethrowerBullet (def ThingDef/Bullet_FT_Flamethrower_Napalm)
+  ParentName introuvable : BaseFlamethrowerBullet (def ThingDef/Bullet_FT_Flamethrower_Prometheum)
+  ParentName introuvable : BaseFlamethrowerBullet (def ThingDef/Bullet_FT_Flamethrower_Bioferrite)
+  ParentName introuvable : 556x45mmNATOBase (def ThingDef/Ammo_556x45mmNATO_SSAAP)
+  ParentName introuvable : Base556x45mmNATOBullet (def ThingDef/Bullet_556x45mmNATO_SSAAP)
+  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_556x45mmNATO_SSAAP)
+  ParentName introuvable : HeavyAmmoBase (def ThingDef/FT_Shell_NuclearWarhead)
+  ParentName introuvable : Base155mmHowitzerShell (def ThingDef/FT_Bullet_NuclearWarhead_CE)
+  ParentName introuvable : Base155mmHowitzerShellDirectfire (def ThingDef/FT_Bullet_NuclearWarhead_CE_directfire)
+  ParentName introuvable : Base155mmHowitzerShell (def ThingDef/FT_Bullet_NuclearWarhead_CEAmmoDetonation)
+  ParentName introuvable : 105x607mmRShellBase (def ThingDef/Ammo_105x607mmRCannonShell_FT_Nuke)
+  ParentName introuvable : Base105x607mmRShell (def ThingDef/Projectile_105x607mmRCannonShell_FT_Nuke)
+  ParentName introuvable : BaseRPG7Grenade (def ThingDef/Projectile_Rocket_FT_Nuke)
+  ParentName introuvable : 277FuryBase (def ThingDef/USAC_Ammo_277Fury_DU)
+  ParentName introuvable : Base277FuryBullet (def ThingDef/USAC_Bullet_277Fury_DU)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeUSAC_Ammo_277Fury_DU)
+  ParentName introuvable : 762x51mmNATOBase (def ThingDef/USAC_Ammo_762x51mmNATO_DU)
+  ParentName introuvable : Base762x51mmNATOBullet (def ThingDef/USAC_Bullet_762x51mmNATO_DU)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeUSAC_Ammo_762x51mmNATO_DU)
+  ParentName introuvable : Ammo338LapuaBase (def ThingDef/USAC_Ammo_338Lapua_DU)
+  ParentName introuvable : Base338LapuaBullet (def ThingDef/USAC_Bullet_338Lapua_DU)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeUSAC_Ammo_338Lapua_DU)
+  ParentName introuvable : Ammo20x102mmNATOBase (def ThingDef/USAC_Ammo_20x102mmNATO_DU)
+  ParentName introuvable : Base20x102mmNATOBullet (def ThingDef/USAC_Bullet_20x102mmNATO_DU)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeUSAC_Ammo_20x102mmNATO_DU)
+  ParentName introuvable : Ammo35x228mmNATOBase (def ThingDef/USAC_Ammo_35x228mmNATO_DU)
+  ParentName introuvable : Base35x228mmNATOBullet (def ThingDef/USAC_Bullet_35x228mmNATO_DU)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeUSAC_Ammo_35x228mmNATO_DU)
+  ParentName introuvable : ApparelCarryGearBase (def ThingDef/USAC_Apparel_Backpack)
+  ParentName introuvable : BiomesCore_FloatingGarden (def TerrainDef/FloatinggardenConcrete)

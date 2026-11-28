@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Wall Stun Turret -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <WallStunTurret.label>tourelle murale paralysante</WallStunTurret.label>
+
+  <!-- EN: A electrical dischargement weapon attached to a turret base and given an autonamous AI. It doesn't use bullets so it can't explode. Industrial prisons primarily use this to assist in containing riots and deal with unruly inmates. Uses low power, so it can only stun for about a second. Has a weak body. Its dumb AI brain can't be directly controlled, so beware of friendly fire. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <WallStunTurret.description>Une arme à décharge électrique montée sur un socle de tourelle et dotée d'une IA autonome. Elle n'utilise pas de balles et ne peut donc pas exploser. Les prisons industrielles s'en servent surtout pour aider à contenir les émeutes et gérer les détenus récalcitrants. Faible consommation électrique : elle n'étourdit qu'une seconde environ. Structure fragile. Son IA rudimentaire ne peut pas être contrôlée directement : attention aux tirs amis.</WallStunTurret.description>
+
+  <!-- EN: Shots until needs rearming -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <WallStunTurret.comps.CompRefuelable.fuelLabel>Tirs avant réarmement</WallStunTurret.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Ammunition remaining -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <WallStunTurret.comps.CompRefuelable.fuelGizmoLabel>Munitions restantes</WallStunTurret.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Needs rearming -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <WallStunTurret.comps.CompRefuelable.outOfFuelMessage>Doit être réarmée</WallStunTurret.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: Stun turret bullet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <Bullet_WallStunTurret.label>balle de tourelle paralysante</Bullet_WallStunTurret.label>
+
+  <!-- EN: Wall Stun Turret Gun -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <Wall_Stun_Turret_Gun.label>arme de tourelle murale paralysante</Wall_Stun_Turret_Gun.label>
+
+  <!-- EN: A simple automatic gun made to be mounted on a turret. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <Wall_Stun_Turret_Gun.description>Une arme automatique simple conçue pour être montée sur une tourelle.</Wall_Stun_Turret_Gun.description>
+
+  <!-- EN: Wall Stun Turret Gun -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <Wall_Stun_Turret_Gun.verbs.Verb_Shoot.label>arme de tourelle murale paralysante</Wall_Stun_Turret_Gun.verbs.Verb_Shoot.label>
+
+</LanguageData>

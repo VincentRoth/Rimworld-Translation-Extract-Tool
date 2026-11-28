@@ -1,0 +1,241 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>discoveryMethod(pulseDetected==false,traderMentioned==false)->Local scouts shared knowledge regarding</li>
+    <li>discoveryMethod(pulseDetected==false,traderMentioned==false)->Reviewing local maps alerted us to the existence of</li>
+    <li>discoveryMethod(pulseDetected==false,traderMentioned==false)->A wandering traveler mentioned</li>
+    <li>discoveryMethod(pulseDetected==false,traderMentioned==false)->Intercepted communications revealed</li>
+    <li>discoveryMethod(pulseDetected==false,traderMentioned==false)->Displaced refugees reported</li>
+    <li>discoveryMethod(pulseDetected==false,traderMentioned==false)->Roadside toll collectors were spotted at</li>
+    <li>discoveryMethod(pulseDetected==false,traderMentioned==false)->A deserter told us the location of</li>
+    <li>discoveryMethod(pulseDetected==false,traderMentioned==false)->Captured personnel revealed</li>
+    <li>discoveryMethod(pulseDetected==false,traderMentioned==false)->A wounded traveler spoke of</li>
+    <li>discoveryMethod(pulseDetected==false,traderMentioned==false)->Guards openly challenge passersby at</li>
+    <li>discoveryMethod(pulseDetected==false,traderMentioned==false)->A drunken drifter let slip the location of</li>
+    <li>discoveryMethod(pulseDetected==false,traderMentioned==false)->Unusual traffic along the road suggests</li>
+    <li>discoveryMethod(pulseDetected==false,traderMentioned==false)->Workers were seen hauling goods at</li>
+    <li>discoveryMethod(pulseDetected==true)->Our pulse emitter detected</li>
+    <li>discoveryMethod(pulseDetected==true)->The pulse emitter's scan revealed</li>
+    <li>discoveryMethod(pulseDetected==true)->The pulse emitter's output have confirmed</li>
+    <li>discoveryMethod(pulseDetected==true)->The emitter returned the location of</li>
+    <li>discoveryMethod(pulseDetected==true)->The pulse we emitted has located</li>
+    <li>discoveryMethod(traderMentioned==true)->A passing trader mentioned</li>
+    <li>discoveryMethod(traderMentioned==true)->A wandering merchant revealed the location of</li>
+    <li>discoveryMethod(traderMentioned==true)->While trading, a caravan driver told us they recently bought wares at</li>
+    <li>discoveryMethod(traderMentioned==true)->A local trader told us they recently completed a trade at</li>
+    <li>discoveryMethod(traderMentioned==true)->A merchant passing through mentioned</li>
+    <li>questDescription(isFirstQuest==true)->[sender_article] [senderColor][sender_label]</color> has contacted you [contactMethod].\n\n[introText]\n\nYou can raid work sites by locating them on the world map.\n\nIn order to [reason], they are willing to share the location of a [siteType] near [map_definite]. [intelReport][factionDescriptor]\n\n[factionWarning]\n\n[rewardHint]</li>
+    <li>senderColor-><color=#6495ED></li>
+    <li>senderColor-><color=#FFA500></li>
+    <li>senderColor-><color=#FF4444></li>
+    <li>introText->Megacorporations, local warlords, and colonists use mercenaries and salvaged ultratech to secure their holdings, making them dangerous as adversaries and valuable as spare parts.</li>
+    <li>introText->Offworld corporations, criminal syndicates, and local enclaves control resources and trade routes. Their private armies and weaponry make them dangerous as adversaries and valuable as spare parts.</li>
+    <li>introText->Rival corporations, pirates, and settlers are always competing for territory, wealth, and opportunities. Their military hardware and fortresses make them dangerous as adversaries and valuable as spare parts.</li>
+    <li>reason->disrupt a rival faction's operations</li>
+    <li>reason->weaken their competitors and advance their political career</li>
+    <li>reason->climb the corporate ladder by eliminating their rivals</li>
+    <li>reason->simply cause chaos</li>
+    <li>factionWarning(faction_temporary==false,isPirate==true)->[enemyFaction_name] have enslaved the population here.</li>
+    <li>factionWarning(faction_temporary==false,isPirate==false)->This site is a subsidiary of [enemyFaction_name]. Attacking it will have diplomatic consequences with their faction.</li>
+    <li>factionWarning(faction_temporary==false,isPirate==false)->This site is a tributary holding of [enemyFaction_name]. Attacking it will result in diplomatic consequences with their wider domain.</li>
+    <li>factionWarning(faction_temporary==false,isPirate==false)->This site belongs to [enemyFaction_name]. Any attack will be an overtly hostile act.</li>
+    <li>factionWarning(faction_temporary==false,isPirate==false)->[enemyFaction_name] manage this facility. Any hostile action will be considered an act of war against them.</li>
+    <li>factionWarning(faction_temporary==false,isPirate==false)->This operation falls under [enemyFaction_name]'s protection. Raiding it will damage your relationship with them.</li>
+    <li>factionWarning(faction_temporary==false,isPirate==false)->This operation runs under charter from [enemyFaction_name]. Raiding it will violate their claims and result in diplomatic consequences.</li>
+    <li>factionWarning(faction_temporary==true)->Since this is just a small, independent group, you can attack them without any broader diplomatic consequences.</li>
+    <li>factionWarning(faction_temporary==true)->Since it is an independent operation with no ties to any major factions, attacking them will not affect your other relationships.</li>
+    <li>factionWarning(faction_temporary==true)->Intelligence suggests this group operates independently. You can engage them without risking broader diplomatic consequences.</li>
+    <li>factionWarning(faction_temporary==true)->The target is an unaffiliated organisation with no powerful allies. Attacking them carries no wider diplomatic risk.</li>
+    <li>factionWarning(faction_temporary==true)->The opposing force is unaffiliated with any larger organization. Any conflict will be treated as a private dispute.</li>
+    <li>factionWarning(faction_temporary==true)->The local garrison appears to be operating off the books. Any conflict can be dismissed as an internal loss.</li>
+    <li>factionWarning(faction_temporary==true)->This site is run by a disposable shell organization without any apparent parent organisation. Attacking them should not escalate beyond the site itself.</li>
+    <li>factionWarning(faction_temporary==true)->No major faction has declared interest in this facility. If anyone is involved, they will deny it.</li>
+    <li>factionWarning(faction_temporary==true)->The workers here belong to an emerging organization with limited resources. The destruction of this site will wipe them out entirely.</li>
+    <li>factionWarning(faction_temporary==true)->This group has no more holdings. Destroying this site will also destroy their entire faction.</li>
+    <li>factionWarning(faction_temporary==true)->This group has no other presence on this world. Destroying this site will wipe them out entirely.</li>
+    <li>factionWarning(faction_temporary==true)->This is a fragile and final foothold. If it falls, the entire faction will disappear with it.</li>
+    <li>questDescription(isFirstQuest==false)->[discoveryMethod] a [siteType] in orbit above [map_definite]. [intelReport][factionDescriptor]\n\n[factionWarning]\n\n[rewardHint]\n\nYou can reach the platform peacefully with transport pods or a shuttle. Piloting your gravship here would be a hostile act.</li>
+    <li>siteType->orbital waystation</li>
+    <li>siteType->orbital platform</li>
+    <li>siteType->orbital habitat</li>
+    <li>siteType->spaceborne complex</li>
+    <li>siteType->orbital freeport</li>
+    <li>siteType->space arcology</li>
+    <li>siteType->overcrowded orbital settlement</li>
+    <li>intelReport->The orbital platform floats in a busy trade route. [enemyFaction_name] has a heavy presence in the docking bays and command decks, but residents, orbital traders, and gamblers crowd the inner decks.</li>
+    <li>intelReport->[enemyFaction_name] govern an orbital arcology here. The platform is a freeport where merchants, mercenaries, and drifters haggle in pressurized neighbourhoods.</li>
+    <li>intelReport->The orbital city is a waypoint for much of the gravship traffic in this region and regulated by [enemyFaction_name]. Its markets run on a mix of permanent residents and transient crews offloading salvage, picking up contracts, hiring mercenaries, selling cargo, and moving on. The whole economy is built around the constant churn of gravships.</li>
+    <li>intelReport->The floating city above [map_definite] is with no registered authority, its permanent population and passing gravship traffic are folded into the same continuous open markets.</li>
+    <li>intelReport->[enemyFaction_name]'s busy waystation is open to anyone moving between rimworlds. Orbital traders, mercenaries, fixers, and those looking to escape justice frequent this waystation.</li>
+    <li>intelReport->The platform above this rimworld is a meeting point for mercenaries and independent contractors in this star system. [enemyFaction_name] recently moved in to tax the markets, putting them at odds with the platform's other occupants.</li>
+    <li>intelReport->The crowded orbital platform is frequented by mercenaries, fixers running jobs out of bars, and gamblers. [enemyFaction_name] recently seized control of the depot and now levies a fuel surcharge on all gravships.</li>
+    <li>rewardHint->The platform is open to peaceful traffic. You can dock here to refuel, purchase spacecraft parts, find contracts, get augmentations, or gamble. Trying to take this platform by force means fighting [enemyFaction_name]'s security and every armed mercenary crew currently berthed, as well as the on-board weapons system.</li>
+    <li>rewardHint->The platform is open to anyone docking peacefully to find work, gamble or get augmented; but the cargo bays contain a mix of legitimate cargo and rare goods. Whoever controls the docking ring controls access to all of it. Nothing you have raided will have prepared you for this.</li>
+    <li>rewardHint->You can dock here to refuel, purchase spacecraft parts, hire additional crew, get augmentations, or gamble. Raiding this orbital platforms means weapons firing at close range, corridor by corridor, no air and no retreat. This is the most lucrative raid, but also the most dangerous.</li>
+    <li>rewardHint->Gravships are continously docking here to refuel, restock, and purchase new components. Close-quarters combat, shipboard weapons, and no way out means you would need every able body you have to raid this.</li>
+    <li>rewardHint->The station runs a lively economy. Rare goods, spacer tech and silver move through in mass amounts. The platform at any given time holds more combined firepower than a small army.</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [sender_article] [senderColor] [sender_label] </color> [contactMethod] [introText] [reason] [siteType] [map_definite] [intelReport] [factionDescriptor] [factionWarning] [rewardHint] <color=#6495ED> <color=#FFA500> <color=#FF4444> [enemyFaction_name] [discoveryMethod] -->
+  <OpportunitySite_OrbitalPlatform.questDescriptionRules.rulesStrings>
+    <li>discoveryMethod(pulseDetected==false,traderMentioned==false)-&gt;Des éclaireurs locaux nous ont renseignés sur</li>
+    <li>discoveryMethod(pulseDetected==false,traderMentioned==false)-&gt;L'examen des cartes locales nous a révélé qu'il existe</li>
+    <li>discoveryMethod(pulseDetected==false,traderMentioned==false)-&gt;Un voyageur de passage a mentionné</li>
+    <li>discoveryMethod(pulseDetected==false,traderMentioned==false)-&gt;Des communications interceptées ont révélé</li>
+    <li>discoveryMethod(pulseDetected==false,traderMentioned==false)-&gt;Des réfugiés déplacés ont signalé</li>
+    <li>discoveryMethod(pulseDetected==false,traderMentioned==false)-&gt;Des péagers de bord de route ont été repérés devant</li>
+    <li>discoveryMethod(pulseDetected==false,traderMentioned==false)-&gt;Un déserteur nous a indiqué où se trouve</li>
+    <li>discoveryMethod(pulseDetected==false,traderMentioned==false)-&gt;Du personnel capturé a révélé</li>
+    <li>discoveryMethod(pulseDetected==false,traderMentioned==false)-&gt;Un voyageur blessé nous a signalé</li>
+    <li>discoveryMethod(pulseDetected==false,traderMentioned==false)-&gt;Des gardes interpellent ouvertement les passants devant</li>
+    <li>discoveryMethod(pulseDetected==false,traderMentioned==false)-&gt;Un vagabond ivre a laissé échapper où se trouve</li>
+    <li>discoveryMethod(pulseDetected==false,traderMentioned==false)-&gt;Un trafic inhabituel sur la route laisse penser qu'il existe</li>
+    <li>discoveryMethod(pulseDetected==false,traderMentioned==false)-&gt;Des ouvriers ont été vus transportant des marchandises vers</li>
+    <li>discoveryMethod(pulseDetected==true)-&gt;Notre émetteur d'impulsions a détecté</li>
+    <li>discoveryMethod(pulseDetected==true)-&gt;Le balayage de l'émetteur d'impulsions a révélé</li>
+    <li>discoveryMethod(pulseDetected==true)-&gt;Les relevés de l'émetteur d'impulsions ont confirmé</li>
+    <li>discoveryMethod(pulseDetected==true)-&gt;L'émetteur nous a indiqué où se trouve</li>
+    <li>discoveryMethod(pulseDetected==true)-&gt;L'impulsion que nous avons émise a localisé</li>
+    <li>discoveryMethod(traderMentioned==true)-&gt;Un marchand de passage a mentionné</li>
+    <li>discoveryMethod(traderMentioned==true)-&gt;Un marchand itinérant a révélé où se trouve</li>
+    <li>discoveryMethod(traderMentioned==true)-&gt;Lors d'un échange, un caravanier nous a dit avoir récemment acheté des marchandises dans</li>
+    <li>discoveryMethod(traderMentioned==true)-&gt;Un marchand local nous a dit avoir récemment conclu une transaction dans</li>
+    <li>discoveryMethod(traderMentioned==true)-&gt;Un marchand de passage a mentionné</li>
+    <li>questDescription(isFirstQuest==true)-&gt;[sender_article] [senderColor][sender_label]&lt;/color&gt; vous a contacté [contactMethod].\n\n[introText]\n\nVous pouvez attaquer des sites de travail en les localisant sur la carte du monde.\n\nAfin de [reason], ils sont prêts à vous indiquer où se trouve [siteType] près de [map_definite]. [intelReport][factionDescriptor]\n\n[factionWarning]\n\n[rewardHint]</li>
+    <li>senderColor-&gt;&lt;color=#6495ED&gt;</li>
+    <li>senderColor-&gt;&lt;color=#FFA500&gt;</li>
+    <li>senderColor-&gt;&lt;color=#FF4444&gt;</li>
+    <li>introText-&gt;Les mégacorporations, les seigneurs de guerre locaux et les colons recourent à des mercenaires et à de l'ultratech récupéré pour protéger leurs possessions : ils sont dangereux comme adversaires et précieux comme sources de pièces détachées.</li>
+    <li>introText-&gt;Des corporations extraplanétaires, des syndicats criminels et des enclaves locales contrôlent les ressources et les routes commerciales. Leurs armées privées et leur armement en font des adversaires dangereux et des sources précieuses de pièces détachées.</li>
+    <li>introText-&gt;Corporations rivales, pirates et colons se disputent sans cesse territoires, richesses et opportunités. Leur matériel militaire et leurs forteresses en font des adversaires dangereux et des sources précieuses de pièces détachées.</li>
+    <li>reason-&gt;perturber les opérations d'une faction rivale</li>
+    <li>reason-&gt;affaiblir leurs concurrents et faire avancer leur carrière politique</li>
+    <li>reason-&gt;gravir les échelons de la corporation en éliminant leurs rivaux</li>
+    <li>reason-&gt;simplement semer le chaos</li>
+    <li>factionWarning(faction_temporary==false,isPirate==true)-&gt;[enemyFaction_name] a asservi la population locale.</li>
+    <li>factionWarning(faction_temporary==false,isPirate==false)-&gt;Ce site est une filiale de [enemyFaction_name]. L'attaquer aura des conséquences diplomatiques avec cette faction.</li>
+    <li>factionWarning(faction_temporary==false,isPirate==false)-&gt;Ce site est une possession tributaire de [enemyFaction_name]. L'attaquer entraînera des conséquences diplomatiques avec l'ensemble de leur domaine.</li>
+    <li>factionWarning(faction_temporary==false,isPirate==false)-&gt;Ce site appartient à [enemyFaction_name]. Toute attaque sera un acte ouvertement hostile.</li>
+    <li>factionWarning(faction_temporary==false,isPirate==false)-&gt;[enemyFaction_name] gère cette installation. Toute action hostile sera considérée comme un acte de guerre contre cette faction.</li>
+    <li>factionWarning(faction_temporary==false,isPirate==false)-&gt;Cette exploitation est placée sous la protection de [enemyFaction_name]. L'attaquer nuira à vos relations avec cette faction.</li>
+    <li>factionWarning(faction_temporary==false,isPirate==false)-&gt;Cette exploitation fonctionne sous charte de [enemyFaction_name]. L'attaquer violera leurs revendications et entraînera des conséquences diplomatiques.</li>
+    <li>factionWarning(faction_temporary==true)-&gt;Comme il ne s'agit que d'un petit groupe indépendant, vous pouvez l'attaquer sans conséquences diplomatiques plus larges.</li>
+    <li>factionWarning(faction_temporary==true)-&gt;Comme il s'agit d'une opération indépendante sans lien avec une grande faction, l'attaquer n'affectera pas vos autres relations.</li>
+    <li>factionWarning(faction_temporary==true)-&gt;Les renseignements indiquent que ce groupe agit de façon indépendante. Vous pouvez l'affronter sans risquer de conséquences diplomatiques plus larges.</li>
+    <li>factionWarning(faction_temporary==true)-&gt;La cible est une organisation non affiliée, sans alliés puissants. L'attaquer ne comporte aucun risque diplomatique plus large.</li>
+    <li>factionWarning(faction_temporary==true)-&gt;La force adverse n'est affiliée à aucune organisation plus vaste. Tout conflit sera traité comme un différend privé.</li>
+    <li>factionWarning(faction_temporary==true)-&gt;La garnison locale semble opérer en marge des registres. Tout conflit pourra être présenté comme une perte interne.</li>
+    <li>factionWarning(faction_temporary==true)-&gt;Ce site est géré par une société écran jetable sans organisation mère apparente. L'attaquer ne devrait pas dépasser le cadre du site lui-même.</li>
+    <li>factionWarning(faction_temporary==true)-&gt;Aucune grande faction ne s'est déclarée intéressée par cette installation. Si quelqu'un est impliqué, il le niera.</li>
+    <li>factionWarning(faction_temporary==true)-&gt;Les ouvriers d'ici appartiennent à une organisation émergente aux ressources limitées. La destruction de ce site l'anéantira complètement.</li>
+    <li>factionWarning(faction_temporary==true)-&gt;Ce groupe ne possède plus d'autres avoirs. Détruire ce site détruira aussi toute sa faction.</li>
+    <li>factionWarning(faction_temporary==true)-&gt;Ce groupe n'a aucune autre présence dans ce monde. Détruire ce site l'anéantira complètement.</li>
+    <li>factionWarning(faction_temporary==true)-&gt;C'est un dernier point d'appui fragile. S'il tombe, toute la faction disparaîtra avec lui.</li>
+    <li>questDescription(isFirstQuest==false)-&gt;[discoveryMethod] [siteType] en orbite au-dessus de [map_definite]. [intelReport][factionDescriptor]\n\n[factionWarning]\n\n[rewardHint]\n\nVous pouvez rejoindre la plateforme pacifiquement avec des capsules de transport ou une navette. Y piloter votre vaisseau gravitationnel serait un acte hostile.</li>
+    <li>siteType-&gt;un poste d'étape orbital</li>
+    <li>siteType-&gt;une plateforme orbitale</li>
+    <li>siteType-&gt;un habitat orbital</li>
+    <li>siteType-&gt;un complexe spatial</li>
+    <li>siteType-&gt;un port franc orbital</li>
+    <li>siteType-&gt;une arcologie spatiale</li>
+    <li>siteType-&gt;une colonie orbitale surpeuplée</li>
+    <li>intelReport-&gt;La plateforme orbitale flotte sur une route commerciale très fréquentée. [enemyFaction_name] est fortement présent dans les baies d'amarrage et sur les ponts de commandement, mais résidents, marchands orbitaux et joueurs se pressent sur les ponts intérieurs.</li>
+    <li>intelReport-&gt;[enemyFaction_name] gouverne ici une arcologie orbitale. La plateforme est un port franc où marchands, mercenaires et vagabonds marchandent dans des quartiers pressurisés.</li>
+    <li>intelReport-&gt;La cité orbitale est une étape pour une grande partie du trafic de vaisseaux gravitationnels de la région et dépend de [enemyFaction_name]. Ses marchés vivent d'un mélange de résidents permanents et d'équipages de passage qui déchargent des biens récupérés, prennent des contrats, engagent des mercenaires, vendent leur cargaison, puis repartent. Toute l'économie repose sur le va-et-vient constant des vaisseaux gravitationnels.</li>
+    <li>intelReport-&gt;La cité flottante au-dessus de [map_definite] ne relève d'aucune autorité enregistrée : sa population permanente et le trafic de vaisseaux gravitationnels de passage se fondent dans les mêmes marchés ouverts en continu.</li>
+    <li>intelReport-&gt;Le poste d'étape très fréquenté de [enemyFaction_name] est ouvert à quiconque circule entre les mondes périphériques. Marchands orbitaux, mercenaires, intermédiaires et fuyards de la justice le fréquentent.</li>
+    <li>intelReport-&gt;La plateforme au-dessus de ce monde périphérique est un point de rencontre pour mercenaires et prestataires indépendants du système stellaire. [enemyFaction_name] vient de s'y installer pour taxer les marchés, ce qui le met en conflit avec les autres occupants de la plateforme.</li>
+    <li>intelReport-&gt;Cette plateforme orbitale bondée est fréquentée par des mercenaires, des intermédiaires qui montent des contrats dans les bars et des joueurs. [enemyFaction_name] vient de prendre le contrôle du dépôt et prélève désormais une surtaxe de carburant sur tous les vaisseaux gravitationnels.</li>
+    <li>rewardHint-&gt;La plateforme est ouverte au trafic pacifique. Vous pouvez vous y amarrer pour faire le plein, acheter des pièces de vaisseau, trouver des contrats, vous faire poser des augmentations ou jouer. Prendre cette plateforme par la force signifie affronter la sécurité de [enemyFaction_name] et chaque équipage de mercenaires armés actuellement à quai, ainsi que le système d'armement de bord.</li>
+    <li>rewardHint-&gt;La plateforme est ouverte à quiconque s'amarre pacifiquement pour trouver du travail, jouer ou se faire augmenter ; mais les soutes renferment un mélange de cargaisons légitimes et de biens rares. Celui qui contrôle l'anneau d'amarrage contrôle l'accès à tout cela. Rien de ce que vous avez déjà attaqué ne vous aura préparé à ceci.</li>
+    <li>rewardHint-&gt;Vous pouvez vous y amarrer pour faire le plein, acheter des pièces de vaisseau, engager des membres d'équipage supplémentaires, vous faire poser des augmentations ou jouer. Attaquer cette plateforme orbitale, c'est des tirs à bout portant, couloir après couloir, sans air et sans retraite. C'est le raid le plus lucratif, mais aussi le plus dangereux.</li>
+    <li>rewardHint-&gt;Des vaisseaux gravitationnels s'y amarrent en permanence pour se ravitailler en carburant, se réapprovisionner et acheter de nouveaux composants. Combat rapproché, armes de bord et aucune issue : il vous faudrait tous les bras valides dont vous disposez pour attaquer cet endroit.</li>
+    <li>rewardHint-&gt;La station connaît une économie florissante. Biens rares, technologie spatiale et argent y transitent en quantités massives. La plateforme concentre à tout moment plus de puissance de feu cumulée qu'une petite armée.</li>
+  </OpportunitySite_OrbitalPlatform.questDescriptionRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questName(isFirstQuest==false)->The [adjective] [platformType]</li>
+    <li>questName(isFirstQuest==false)->[platformType] [detected]</li>
+    <li>questName(isFirstQuest==false)->[enemyFaction_name]'s [platformType]</li>
+    <li>questName(isFirstQuest==false)->[adjective] Orbital [hubType]</li>
+    <li>questName(isFirstQuest==false)->The [platformType] of [enemyFaction_name]</li>
+    <li>adjective->Drifting</li>
+    <li>adjective->Contested</li>
+    <li>adjective->Unregistered</li>
+    <li>adjective->Free</li>
+    <li>adjective->Independent</li>
+    <li>adjective->Orbital</li>
+    <li>adjective->Overcrowded</li>
+    <li>platformType->Orbital Platform</li>
+    <li>platformType->Cargo Bay</li>
+    <li>platformType->Transit Hub</li>
+    <li>platformType->Waystation</li>
+    <li>platformType->Loading Bay</li>
+    <li>platformType->Orbital Habitat</li>
+    <li>platformType->Arcology</li>
+    <li>hubType->Waystation</li>
+    <li>hubType->Freeport</li>
+    <li>hubType->Relay</li>
+    <li>hubType->Berth</li>
+    <li>detected->Detected</li>
+    <li>detected->Discovered</li>
+    <li>detected->Located</li>
+    <li>detected->Charted</li>
+    <li>detected->Scanned</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [adjective] [platformType] [detected] [enemyFaction_name] [hubType] -->
+  <OpportunitySite_OrbitalPlatform.questNameRules.rulesStrings>
+    <li>questName(isFirstQuest==false)-&gt;[platformType] [adjective]</li>
+    <li>questName(isFirstQuest==false)-&gt;[detected] : [platformType]</li>
+    <li>questName(isFirstQuest==false)-&gt;[platformType] de [enemyFaction_name]</li>
+    <li>questName(isFirstQuest==false)-&gt;[hubType] orbital [adjective]</li>
+    <li>questName(isFirstQuest==false)-&gt;[platformType] de [enemyFaction_name]</li>
+    <li>adjective-&gt;à la dérive</li>
+    <li>adjective-&gt;en litige</li>
+    <li>adjective-&gt;hors registre</li>
+    <li>adjective-&gt;libre</li>
+    <li>adjective-&gt;autonome</li>
+    <li>adjective-&gt;en orbite</li>
+    <li>adjective-&gt;comble</li>
+    <li>platformType-&gt;Plateforme orbitale</li>
+    <li>platformType-&gt;Soute</li>
+    <li>platformType-&gt;Hub de transit</li>
+    <li>platformType-&gt;Poste d'étape</li>
+    <li>platformType-&gt;Baie de chargement</li>
+    <li>platformType-&gt;Habitat orbital</li>
+    <li>platformType-&gt;Arcologie</li>
+    <li>hubType-&gt;Poste d'étape</li>
+    <li>hubType-&gt;Port franc</li>
+    <li>hubType-&gt;Relais</li>
+    <li>hubType-&gt;Poste d'amarrage</li>
+    <li>detected-&gt;Détection</li>
+    <li>detected-&gt;Découverte</li>
+    <li>detected-&gt;Localisation</li>
+    <li>detected-&gt;Cartographie</li>
+    <li>detected-&gt;Scan</li>
+  </OpportunitySite_OrbitalPlatform.questNameRules.rulesStrings>
+
+  <!-- EN: Quest expired: [resolvedQuestName] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <OpportunitySite_OrbitalPlatform.root.nodes.WorkSiteTimeout.node.nodes.Letter.label.slateRef>Quête expirée : [resolvedQuestName]</OpportunitySite_OrbitalPlatform.root.nodes.WorkSiteTimeout.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: The platform operated by [enemyFaction_name] entered higher orbit, out of docking range, for an unknown reason. The quest [resolvedQuestName] has expired. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [enemyFaction_name] [resolvedQuestName] -->
+  <OpportunitySite_OrbitalPlatform.root.nodes.WorkSiteTimeout.node.nodes.Letter.text.slateRef>La plateforme tenue par [enemyFaction_name] est passée sur une orbite plus haute, hors de portée d'amarrage, pour une raison inconnue. La quête [resolvedQuestName] a expiré.</OpportunitySite_OrbitalPlatform.root.nodes.WorkSiteTimeout.node.nodes.Letter.text.slateRef>
+
+  <!-- EN: Quest failed: [resolvedQuestName] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancienthydroponicfarmfacilities.mo) : à relire -->
+  <OpportunitySite_OrbitalPlatform.root.nodes.siteDestroyed.node.nodes.Letter.label.slateRef>Quête échouée : [resolvedQuestName]</OpportunitySite_OrbitalPlatform.root.nodes.siteDestroyed.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: You have been excommunicated by [enemyFaction_name]. Their fighter gravships have standing orders to intercept and destroy any gravship of yours on approach. The quest [resolvedQuestName] has ended. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [enemyFaction_name] [resolvedQuestName] -->
+  <OpportunitySite_OrbitalPlatform.root.nodes.siteDestroyed.node.nodes.Letter.text.slateRef>[enemyFaction_name] vous a excommunié. Ses vaisseaux gravitationnels de chasse ont ordre d'intercepter et de détruire tout vaisseau gravitationnel à vous qui s'approcherait. La quête [resolvedQuestName] est terminée.</OpportunitySite_OrbitalPlatform.root.nodes.siteDestroyed.node.nodes.Letter.text.slateRef>
+
+</LanguageData>

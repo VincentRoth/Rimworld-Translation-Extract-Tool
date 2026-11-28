@@ -1,0 +1,394 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Pilot -->
+  <WG_GetIn>Piloter</WG_GetIn>
+
+  <!-- EN: After leaving the frame, {0} cannot equip and dropped the weapon. -->
+  <!-- Conserver tels quels : {0} -->
+  <WG_WeaponDropped>Après avoir quitté le châssis, {0} ne peut pas équiper l'arme et l'a lâchée.</WG_WeaponDropped>
+
+  <!-- EN: {0} is too bulky to pilot this Exosuit -->
+  <!-- Conserver tels quels : {0} -->
+  <WG_TooBigForPilot>La corpulence de {0} est trop grande pour piloter cet exosuit</WG_TooBigForPilot>
+
+  <!-- EN: {0} is too young to pilot this Exosuit -->
+  <!-- Conserver tels quels : {0} -->
+  <WG_TooYoungToPilot>{0} est trop jeune pour piloter cet exosuit</WG_TooYoungToPilot>
+
+  <!-- EN: {0} doesn't wearing a proper pilot suit for this Exosuit -->
+  <!-- Conserver tels quels : {0} -->
+  <WG_RequirePilotSuit>{0} ne porte pas de combinaison de pilote adaptée à cet exosuit</WG_RequirePilotSuit>
+
+  <!-- EN: {0} doesn't have the proper implant to pilot this Exosuit -->
+  <!-- Conserver tels quels : {0} -->
+  <WG_RequireBionic>{0} n'a pas l'implant adéquat pour piloter cet exosuit</WG_RequireBionic>
+
+  <!-- EN: {0} refused to take off gear that does not fit in this Exosuit -->
+  <!-- Conserver tels quels : {0} -->
+  <WG_ApparelLayerTaken>{0} a refusé de retirer l'équipement qui ne rentre pas dans cet exosuit</WG_ApparelLayerTaken>
+
+  <!-- EN: {0} already piloting -->
+  <!-- Conserver tels quels : {0} -->
+  <WG_Disabled_AlreadyHasCoreFrame>{0} pilote déjà</WG_Disabled_AlreadyHasCoreFrame>
+
+  <!-- EN: No frame at this gantry -->
+  <WG_Disabled_NoCoreFrame>Aucun châssis sur cette baie</WG_Disabled_NoCoreFrame>
+
+  <!-- EN: No available module -->
+  <WG_NoModuleForSlot>Aucun module disponible</WG_NoModuleForSlot>
+
+  <!-- EN: Haul to gantry -->
+  <WG_Job_TakeToMaintenanceBay>Transporter à la baie</WG_Job_TakeToMaintenanceBay>
+
+  <!-- EN: Disassemble downed Exosuit -->
+  <WG_Job_DisassembleFrame>Démonter l'exosuit à terre</WG_Job_DisassembleFrame>
+
+  <!-- EN: Cannot carry: No available gantry -->
+  <WG_Disabled_NoMaintenanceBay>Impossible de porter : aucune baie disponible</WG_Disabled_NoMaintenanceBay>
+
+  <!-- EN: Cannot use: Need Drafted -->
+  <WG_Disabled_NeedControlledAndDrafted>Impossible d'utiliser : doit être mobilisé</WG_Disabled_NeedControlledAndDrafted>
+
+  <!-- EN: Safty lock -->
+  <WG_SafetyLock>Verrou de sécurité</WG_SafetyLock>
+
+  <!-- EN: Safety device to prevent misuse -->
+  <!-- Contexte: Description / infobulle -->
+  <WG_SafetyLock_Desc>Dispositif de sécurité pour éviter les mauvaises manipulations</WG_SafetyLock_Desc>
+
+  <!-- EN: Emergency Eject -->
+  <WG_EmergencyEject>Éjection d'urgence</WG_EmergencyEject>
+
+  <!-- EN: Activating the escape protocol, solid propellant rockets will eject pilot to a designated location within range and destroyed the frame. -->
+  <!-- Contexte: Description / infobulle -->
+  <WG_EmergencyEject_Desc>Active le protocole d'évasion : des fusées à propergol solide éjectent le pilote vers un emplacement désigné à portée et détruisent le châssis.</WG_EmergencyEject_Desc>
+
+  <!-- EN: Aerial long range launch -->
+  <WG_EjectToTile>Lancement aérien longue portée</WG_EjectToTile>
+
+  <!-- EN: Pilot: -->
+  <WG_PilotInBuilding>Pilote :</WG_PilotInBuilding>
+
+  <!-- EN: Occupied -->
+  <WG_Occupied>Occupé</WG_Occupied>
+
+  <!-- EN: Require Exosuit -->
+  <WG_RequireMechsuit>Nécessite un exosuit</WG_RequireMechsuit>
+
+  <!-- EN: Piloting Exosuit -->
+  <WG_PilotingFrame>Pilote un exosuit</WG_PilotingFrame>
+
+  <!-- EN: Finalized -->
+  <WG_Finalized>Terminé</WG_Finalized>
+
+  <!-- EN: Occupied module slot(s): -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <WG_Stats_TakingSlotsOf>Emplacements occupés :</WG_Stats_TakingSlotsOf>
+
+  <!-- EN: Disabled module slot(s): -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <WG_Stats_DisableSlotsOf>Emplacements désactivés :</WG_Stats_DisableSlotsOf>
+
+  <!-- EN: Structural integrity -->
+  <WG_StructurePoint>Intégrité structurelle</WG_StructurePoint>
+
+  <!-- EN: The overall structure point of an Exosuit, which negates damage effects on hits to protect Exosuit pilot. But if it is lower than 25%, there is a 25% chance of penetrating the outer armor and causing damage to pilot. Once the structure value drops to zero, the Exosuit will completely disabled and trap its pilot in the destroyed wreckage. \n\nTo restore structural points, the Exosuit needs to be docked at a maintenance gantry. Colonists with crafting capabilities will be able to repair damaged core frame and sub-modules. -->
+  <!-- Contexte: Infobulle -->
+  <WG_StructurePoint.Tooltip>Les points de structure globaux d'un exosuit, qui annulent les effets des dégâts pour protéger le pilote. Mais s'ils tombent sous 25 %, il y a 25 % de chances que l'armure extérieure soit percée et que le pilote subisse des dégâts. Une fois la valeur de structure à zéro, l'exosuit est totalement hors service et piège son pilote dans l'épave détruite. \n\nPour restaurer les points de structure, l'exosuit doit être amarré à une baie de maintenance. Les colons capables de fabriquer pourront réparer le châssis de base et les sous-modules endommagés.</WG_StructurePoint.Tooltip>
+
+  <!-- EN: Exosuit -->
+  <WG_TabMechGear>Exosuit</WG_TabMechGear>
+
+  <!-- EN: Click core slot to access modules in linked shelves -->
+  <!-- Contexte: Infobulle -->
+  <WG_BayTip>Cliquez sur l'emplacement du noyau pour accéder aux modules des étagères reliées</WG_BayTip>
+
+  <!-- EN: Customize -->
+  <WG_MechSolution>Personnaliser</WG_MechSolution>
+
+  <!-- EN: [Overloaded] -->
+  <!-- Conserver tels quels : [Overloaded] -->
+  <WG_Overload>[Surchargé]</WG_Overload>
+
+  <!-- EN: Payload capacity: -->
+  <WG_Performance>Charge utile :</WG_Performance>
+
+  <!-- EN: Structure point -->
+  <WG_OverallArmor>Points de structure</WG_OverallArmor>
+
+  <!-- EN: Exosuit moving speed: -->
+  <WG_ArmorSpeed>Vitesse de l'exosuit :</WG_ArmorSpeed>
+
+  <!-- EN: Pilot exosuit move speed: -->
+  <WG_PilotExosuitMoveSpeed>Vitesse du pilote en exosuit :</WG_PilotExosuitMoveSpeed>
+
+  <!-- EN: Dead weight: -->
+  <WG_ArmorDeadWeight>Poids mort :</WG_ArmorDeadWeight>
+
+  <!-- EN: Payload capacity: -->
+  <WG_ArmorCapacity>Charge utile :</WG_ArmorCapacity>
+
+  <!-- EN: Module on armed -->
+  <WG_HasMechWeapon>Module armé</WG_HasMechWeapon>
+
+  <!-- EN: Cannot rescue: injury in Exosuit. -->
+  <WG_Disabled_VictimInWalkerCore>Impossible de secourir : blessé dans l'exosuit.</WG_Disabled_VictimInWalkerCore>
+
+  <!-- EN: Auto repair -->
+  <WG_AutoRepair>Réparation auto</WG_AutoRepair>
+
+  <!-- EN: Toggles whether colonists should automatically repair damaged modules in this gantry. -->
+  <!-- Contexte: Description / infobulle -->
+  <WG_AutoRepair_Desc>Active ou désactive la réparation automatique des modules endommagés par les colons dans cette baie.</WG_AutoRepair_Desc>
+
+  <!-- EN: Default: pilot weapon -->
+  <WG_PreferModuleWeapon_Idle_Pilot>Par défaut : arme du pilote</WG_PreferModuleWeapon_Idle_Pilot>
+
+  <!-- EN: Default: module weapon -->
+  <WG_PreferModuleWeapon_Idle_Module>Par défaut : arme du module</WG_PreferModuleWeapon_Idle_Module>
+
+  <!-- EN: Switch to module weapon -->
+  <WG_PreferModuleWeapon_Hover_ToModule>Passer à l'arme du module</WG_PreferModuleWeapon_Hover_ToModule>
+
+  <!-- EN: Switch to pilot weapon -->
+  <WG_PreferModuleWeapon_Hover_ToPilot>Passer à l'arme du pilote</WG_PreferModuleWeapon_Hover_ToPilot>
+
+  <!-- EN: When the pilot mounts the exosuit, choose which weapon to equip by default. -->
+  <!-- Contexte: Description / infobulle -->
+  <WG_PreferModuleWeapon_Desc>Quand le pilote monte dans l'exosuit, choisit l'arme équipée par défaut.</WG_PreferModuleWeapon_Desc>
+
+  <!-- EN: Default: melee module -->
+  <WG_PreferMeleeModuleWeapon_Idle_Melee>Par défaut : module de mêlée</WG_PreferMeleeModuleWeapon_Idle_Melee>
+
+  <!-- EN: Default: ranged module -->
+  <WG_PreferMeleeModuleWeapon_Idle_Ranged>Par défaut : module à distance</WG_PreferMeleeModuleWeapon_Idle_Ranged>
+
+  <!-- EN: Switch to melee module -->
+  <WG_PreferMeleeModuleWeapon_Hover_ToMelee>Passer au module de mêlée</WG_PreferMeleeModuleWeapon_Hover_ToMelee>
+
+  <!-- EN: Switch to ranged module -->
+  <WG_PreferMeleeModuleWeapon_Hover_ToRanged>Passer au module à distance</WG_PreferMeleeModuleWeapon_Hover_ToRanged>
+
+  <!-- EN: When both melee and ranged module weapons are installed, choose which one to equip on mount. -->
+  <!-- Contexte: Description / infobulle -->
+  <WG_PreferMeleeModuleWeapon_Desc>Quand des armes de module de mêlée et à distance sont toutes deux installées, choisit celle à équiper à l'embarquement.</WG_PreferMeleeModuleWeapon_Desc>
+
+  <!-- EN: Available modules for this slot -->
+  <WG_AvailableModuleForThisSlot>Modules disponibles pour cet emplacement</WG_AvailableModuleForThisSlot>
+
+  <!-- EN: Change module color -->
+  <WG_ChangeModuleColor>Changer la couleur du module</WG_ChangeModuleColor>
+
+  <!-- EN: No pilot available -->
+  <WG_NoAvailablePilot>Aucun pilote disponible</WG_NoAvailablePilot>
+
+  <!-- EN: get in gantry -->
+  <WG_GetInAssigned>monter à la baie</WG_GetInAssigned>
+
+  <!-- EN: Bay occupied -->
+  <WG_BayOccupied>Baie occupée</WG_BayOccupied>
+
+  <!-- EN: No core frame -->
+  <WG_BayHasNoCore>Aucun châssis</WG_BayHasNoCore>
+
+  <!-- EN: Switch module weapon -->
+  <WG_ToggleModuleWeapon>Changer l'arme du module</WG_ToggleModuleWeapon>
+
+  <!-- EN: none -->
+  <WG_BareHands>aucune</WG_BareHands>
+
+  <!-- EN: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <WG_TakeOutModuleWeapon>{0}</WG_TakeOutModuleWeapon>
+
+  <!-- EN: assign pilot -->
+  <WG_AssignPilot>assigner un pilote</WG_AssignPilot>
+
+  <!-- EN: toggle turret -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <WG_CommandToggleTurret>basculer tourelle</WG_CommandToggleTurret>
+
+  <!-- EN: Command toggle turret -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <WG_CommandToggleTurretDesc>Bascule la tourelle</WG_CommandToggleTurretDesc>
+
+  <!-- EN: sub turret -->
+  <WG_SubTurret>sous-tourelle</WG_SubTurret>
+
+  <!-- EN: a sub turret attached on this frame -->
+  <!-- Contexte: Description / infobulle -->
+  <WG_SubTurretDesc>une sous-tourelle fixée sur ce châssis</WG_SubTurretDesc>
+
+  <!-- EN: Request install: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <WG_RequestInstall>Demander l'installation : {0}</WG_RequestInstall>
+
+  <!-- EN: Request replace: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <WG_RequestReplace>Demander le remplacement : {0}</WG_RequestReplace>
+
+  <!-- EN: Replace core (remove all modules): {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <WG_RequestReplaceCoreRemoveAll>Remplacer le noyau (retirer tous les modules) : {0}</WG_RequestReplaceCoreRemoveAll>
+
+  <!-- EN: Replace core (keep modules): {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <WG_RequestReplaceCoreKeepModules>Remplacer le noyau (garder les modules) : {0}</WG_RequestReplaceCoreKeepModules>
+
+  <!-- EN: Request remove: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <WG_RequestRemove>Demander le retrait : {0}</WG_RequestRemove>
+
+  <!-- EN: Cancel install: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <WG_CancelInstall>Annuler l'installation : {0}</WG_CancelInstall>
+
+  <!-- EN: Cancel remove: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <WG_CancelRemove>Annuler le retrait : {0}</WG_CancelRemove>
+
+  <!-- EN: Cancel replace: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <WG_CancelReplace>Annuler le remplacement : {0}</WG_CancelReplace>
+
+  <!-- EN: Pending -->
+  <WG_Pending>En attente</WG_Pending>
+
+  <!-- EN: Removing -->
+  <WG_PendingRemove>Retrait</WG_PendingRemove>
+
+  <!-- EN: Replacing -->
+  <WG_PendingReplace>Remplacement</WG_PendingReplace>
+
+  <!-- EN: Core work in progress, cannot operate -->
+  <WG_CoreWorkInProgress>Travaux sur le noyau en cours, impossible de fonctionner</WG_CoreWorkInProgress>
+
+  <!-- EN: Cancel core work -->
+  <WG_CancelCoreWork>Annuler les travaux sur le noyau</WG_CancelCoreWork>
+
+  <!-- EN: Weapon -->
+  <WG_WeaponModule>Arme</WG_WeaponModule>
+
+  <!-- EN: Weapon provided by this module, can be switch when exosuit is in active. -->
+  <!-- Contexte: Description / infobulle -->
+  <WG_WeaponModule_Desc>Arme fournie par ce module, modifiable lorsque l'exosuit est actif.</WG_WeaponModule_Desc>
+
+  <!-- EN: Fuel -->
+  <WG_FuelCell_Fuel>Carburant</WG_FuelCell_Fuel>
+
+  <!-- EN: Fuel cell provides extra energy for the exosuit, consumed while piloting.\nColonists will automatically haul chemfuel to refill it. -->
+  <!-- Contexte: Infobulle -->
+  <WG_FuelCell_Tip>La pile à carburant fournit de l'énergie supplémentaire à l'exosuit, consommée pendant le pilotage.\nLes colons apportent automatiquement du chemfuel pour la remplir.</WG_FuelCell_Tip>
+
+  <!-- EN: Fuel amount -->
+  <WG_FuelCell_FuelPercent>Quantité de carburant</WG_FuelCell_FuelPercent>
+
+  <!-- EN: Current remaining fuel percentage in the module. -->
+  <!-- Contexte: Description / infobulle -->
+  <WG_FuelCell_FuelPercent_Desc>Pourcentage de carburant restant dans le module.</WG_FuelCell_FuelPercent_Desc>
+
+  <!-- EN: Fuel capacity -->
+  <WG_FuelCell_FuelCapacity>Capacité en carburant</WG_FuelCell_FuelCapacity>
+
+  <!-- EN: Maximum fuel capacity that can be stored in the module. -->
+  <!-- Contexte: Description / infobulle -->
+  <WG_FuelCell_FuelCapacity_Desc>Capacité maximale de carburant stockable dans le module.</WG_FuelCell_FuelCapacity_Desc>
+
+  <!-- EN: Refill per unit -->
+  <WG_FuelCell_FuelPerUnit>Recharge par unité</WG_FuelCell_FuelPerUnit>
+
+  <!-- EN: Fuel value that can be refilled per unit of fuel. -->
+  <!-- Contexte: Description / infobulle -->
+  <WG_FuelCell_FuelPerUnit_Desc>Valeur de carburant rechargeable par unité de carburant.</WG_FuelCell_FuelPerUnit_Desc>
+
+  <!-- EN: Daily fuel consumption -->
+  <WG_FuelCell_FuelConsumptionPerDay>Consommation quotidienne</WG_FuelCell_FuelConsumptionPerDay>
+
+  <!-- EN: Amount of fuel consumed per day while operating. -->
+  <!-- Contexte: Description / infobulle -->
+  <WG_FuelCell_FuelConsumptionPerDay_Desc>Quantité de carburant consommée par jour de fonctionnement.</WG_FuelCell_FuelConsumptionPerDay_Desc>
+
+  <!-- EN: Movement speed bonus provided by this exosuit module when fuel is sufficient. -->
+  <!-- Contexte: Description / infobulle -->
+  <WG_FuelCell_MoveSpeedOffset_Desc>Bonus de vitesse de déplacement fourni par ce module d'exosuit quand le carburant est suffisant.</WG_FuelCell_MoveSpeedOffset_Desc>
+
+  <!-- EN: Status effect -->
+  <WG_FuelCell_Hediff>Effet de statut</WG_FuelCell_Hediff>
+
+  <!-- EN: Hediff applied when this module is enabled. -->
+  <!-- Contexte: Description / infobulle -->
+  <WG_FuelCell_Hediff_Desc>Affection appliquée quand ce module est activé.</WG_FuelCell_Hediff_Desc>
+
+  <!-- EN: Payload: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <WG_ModuleInfo_Load>Charge utile : {0}</WG_ModuleInfo_Load>
+
+  <!-- EN: Will replace: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <WG_ModuleInfo_Slots>Remplacera : {0}</WG_ModuleInfo_Slots>
+
+  <!-- EN: Module mass: {0} kg\nPayload after install: {1} / {2} -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <WG_ModuleInfo_LoadTip>Masse du module : {0} kg\nCharge utile après installation : {1} / {2}</WG_ModuleInfo_LoadTip>
+
+  <!-- EN: Warning: Will exceed payload capacity! -->
+  <WG_ModuleInfo_OverloadWarning>Attention : dépassera la capacité de charge utile !</WG_ModuleInfo_OverloadWarning>
+
+  <!-- EN: No maintenance gantry detected -->
+  <WG_AutoRepair_NoTarget>Aucune baie de maintenance détectée</WG_AutoRepair_NoTarget>
+
+  <!-- EN: Target gantry has no exosuit -->
+  <WG_AutoRepair_NoCore>La baie ciblée n'a pas d'exosuit</WG_AutoRepair_NoCore>
+
+  <!-- EN: Exosuit fully repaired -->
+  <WG_AutoRepair_NoDamage>Exosuit entièrement réparé</WG_AutoRepair_NoDamage>
+
+  <!-- EN: Repairing... -->
+  <WG_AutoRepair_Working>Réparation...</WG_AutoRepair_Working>
+
+  <!-- EN: This side already has a repair arm -->
+  <WG_AutoRepair_SideOccupied>Ce côté a déjà un bras de réparation</WG_AutoRepair_SideOccupied>
+
+  <!-- EN: Stop attacking -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <WG_CommandStopAttack>Arrêter l'attaque</WG_CommandStopAttack>
+
+  <!-- EN: Stop the current forced attack and return to auto-fire mode. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~80 car. (EN: 60) max=80 -->
+  <WG_CommandStopAttackDesc>Arrête l'attaque forcée en cours et revient au tir automatique.</WG_CommandStopAttackDesc>
+
+  <!-- EN: Manual Attack ({0}) -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <WG_CommandManualAttack>Attaque manuelle ({0})</WG_CommandManualAttack>
+
+  <!-- EN: Order this turret to attack a specific target. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~62 car. (EN: 46) max=62 -->
+  <WG_CommandManualAttackDesc>Ordonne à cette tourelle d'attaquer une cible précise.</WG_CommandManualAttackDesc>
+
+  <!-- EN: Order this assigned pilot to walk to their maintenance bay and gear up - the exosuit is donned automatically on arrival. -->
+  <!-- Contexte: Description / infobulle -->
+  <WG_GetInDesc>Ordonne à ce pilote assigné de marcher jusqu'à sa baie de maintenance et de s'équiper : l'exosuit est enfilé automatiquement à l'arrivée.</WG_GetInDesc>
+
+  <!-- EN: Return to bay -->
+  <WG_GetOff>Retour à la baie</WG_GetOff>
+
+  <!-- EN: Order this pilot to walk back to their assigned maintenance bay - the exosuit is doffed automatically on arrival. -->
+  <!-- Contexte: Description / infobulle -->
+  <WG_GetOffDesc>Ordonne à ce pilote de retourner à sa baie de maintenance assignée : l'exosuit est retiré automatiquement à l'arrivée.</WG_GetOffDesc>
+
+  <!-- EN: {0} was depleted and jettisoned from {1}'s exosuit. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MF_ModuleEjected>{0} s'est épuisé et a été éjecté de l'exosuit de {1}.</MF_ModuleEjected>
+
+</LanguageData>

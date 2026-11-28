@@ -1,0 +1,660 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Running mod constructor -->
+  <LoadingProgress.StartupImpact.ModConstructor>Exécution du constructeur du mod</LoadingProgress.StartupImpact.ModConstructor>
+
+  <!-- EN: Loading defs -->
+  <LoadingProgress.StartupImpact.LoadDefs>Chargement des defs</LoadingProgress.StartupImpact.LoadDefs>
+
+  <!-- EN: Combining XML into a single XML document -->
+  <LoadingProgress.StartupImpact.CombineXml>Assemblage du XML en un seul document</LoadingProgress.StartupImpact.CombineXml>
+
+  <!-- EN: Translation key system parsing -->
+  <LoadingProgress.StartupImpact.TKeySystemParse>Analyse du système de clés de traduction</LoadingProgress.StartupImpact.TKeySystemParse>
+
+  <!-- EN: Parsing and processing XML -->
+  <LoadingProgress.StartupImpact.LoadedModManagerParseAndProcessXML>Analyse et traitement du XML</LoadingProgress.StartupImpact.LoadedModManagerParseAndProcessXML>
+
+  <!-- EN: Error checking patches -->
+  <LoadingProgress.StartupImpact.ErrorCheckPatches>Vérification des erreurs des patchs</LoadingProgress.StartupImpact.ErrorCheckPatches>
+
+  <!-- EN: Loading patches -->
+  <LoadingProgress.StartupImpact.LoadPatches>Chargement des patchs</LoadingProgress.StartupImpact.LoadPatches>
+
+  <!-- EN: Applying patches -->
+  <LoadingProgress.StartupImpact.ApplyPatches>Application des patchs</LoadingProgress.StartupImpact.ApplyPatches>
+
+  <!-- EN: Registering XML inheritance -->
+  <LoadingProgress.StartupImpact.RegisterXmlInheritance>Enregistrement de l'héritage XML</LoadingProgress.StartupImpact.RegisterXmlInheritance>
+
+  <!-- EN: Resolving XML inheritance -->
+  <LoadingProgress.StartupImpact.ResolveXmlInheritance>Résolution de l'héritage XML</LoadingProgress.StartupImpact.ResolveXmlInheritance>
+
+  <!-- EN: Clearing cached patches -->
+  <LoadingProgress.StartupImpact.ClearCachedPatches>Effacement des patchs en cache</LoadingProgress.StartupImpact.ClearCachedPatches>
+
+  <!-- EN: Clearing cached XML inheritance -->
+  <LoadingProgress.StartupImpact.ClearCachedXmlInheritance>Effacement de l'héritage XML en cache</LoadingProgress.StartupImpact.ClearCachedXmlInheritance>
+
+  <!-- EN: Loading language metadata -->
+  <LoadingProgress.StartupImpact.LanguageDatabaseInitAllMetadata>Chargement des métadonnées des langues</LoadingProgress.StartupImpact.LanguageDatabaseInitAllMetadata>
+
+  <!-- EN: Copying all Defs from mods to global databases -->
+  <LoadingProgress.StartupImpact.DefDatabaseAddAllInMods>Copie de toutes les defs des mods dans les bases globales</LoadingProgress.StartupImpact.DefDatabaseAddAllInMods>
+
+  <!-- EN: Resolving cross-references between non-implied Defs -->
+  <LoadingProgress.StartupImpact.ResolveAllWantedCrossReferences.NonImplied>Résolution des références croisées entre defs non implicites</LoadingProgress.StartupImpact.ResolveAllWantedCrossReferences.NonImplied>
+
+  <!-- EN: Rebinding DefOfs (early) -->
+  <LoadingProgress.StartupImpact.DefOfHelperRebindAllDefOfs.Early>Nouvelle liaison des DefOf (anticipée)</LoadingProgress.StartupImpact.DefOfHelperRebindAllDefOfs.Early>
+
+  <!-- EN: Translation key system mapping -->
+  <LoadingProgress.StartupImpact.TKeySystemBuildMappings>Correspondances du système de clés de traduction</LoadingProgress.StartupImpact.TKeySystemBuildMappings>
+
+  <!-- EN: Loading and injecting legacy backstory translations -->
+  <LoadingProgress.StartupImpact.BackStoryTranslationUtilityLoadAndInjectBackstoryData>Chargement et injection des anciennes traductions d'histoires</LoadingProgress.StartupImpact.BackStoryTranslationUtilityLoadAndInjectBackstoryData>
+
+  <!-- EN: Loading audio clips -->
+  <LoadingProgress.StartupImpact.ModContentPackReloadContentInt.AudioClips>Chargement des sons</LoadingProgress.StartupImpact.ModContentPackReloadContentInt.AudioClips>
+
+  <!-- EN: Loading textures -->
+  <LoadingProgress.StartupImpact.ModContentPackReloadContentInt.Textures>Chargement des textures</LoadingProgress.StartupImpact.ModContentPackReloadContentInt.Textures>
+
+  <!-- EN: Loading strings -->
+  <LoadingProgress.StartupImpact.ModContentPackReloadContentInt.Strings>Chargement des textes</LoadingProgress.StartupImpact.ModContentPackReloadContentInt.Strings>
+
+  <!-- EN: Loading asset bundles -->
+  <LoadingProgress.StartupImpact.ModContentPackReloadContentInt.AssetBundles>Chargement des asset bundles</LoadingProgress.StartupImpact.ModContentPackReloadContentInt.AssetBundles>
+
+  <!-- EN: Injecting selected language data into game data (early pass) -->
+  <LoadingProgress.StartupImpact.LoadedLanguageInjectIntoDataBeforeImpliedDefs>Injection des données de la langue choisie (passe anticipée)</LoadingProgress.StartupImpact.LoadedLanguageInjectIntoDataBeforeImpliedDefs>
+
+  <!-- EN: Running global operations (early pass) -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~52 car. (EN: 38) max=52 -->
+  <LoadingProgress.StartupImpact.ColoredTextResetStaticData>Opérations globales (passe anticipée)</LoadingProgress.StartupImpact.ColoredTextResetStaticData>
+
+  <!-- EN: Generating implied Defs (pre-resolve) -->
+  <LoadingProgress.StartupImpact.DefGeneratorGenerateImpliedDefsPreResolve>Génération des defs implicites (avant résolution)</LoadingProgress.StartupImpact.DefGeneratorGenerateImpliedDefsPreResolve>
+
+  <!-- EN: Resolving cross-references between Defs made by the implied defs -->
+  <LoadingProgress.StartupImpact.ResolveAllWantedCrossReferences.Implied>Résolution des références croisées entre defs créées par les defs implicites</LoadingProgress.StartupImpact.ResolveAllWantedCrossReferences.Implied>
+
+  <!-- EN: Rebinding DefOfs (final) -->
+  <LoadingProgress.StartupImpact.DefOfHelperRebindAllDefOfs.Final>Nouvelle liaison des DefOf (finale)</LoadingProgress.StartupImpact.DefOfHelperRebindAllDefOfs.Final>
+
+  <!-- EN: Other def binding, resetting and global operations (pre-resolve) -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~86 car. (EN: 64) max=86 -->
+  <LoadingProgress.StartupImpact.PlayDataLoaderResetStaticDataPre>Autres liaisons de defs, réinitialisations et opérations globales (avant résolution)</LoadingProgress.StartupImpact.PlayDataLoaderResetStaticDataPre>
+
+  <!-- EN: Resolving references -->
+  <LoadingProgress.StartupImpact.ResolveReferences>Résolution des références</LoadingProgress.StartupImpact.ResolveReferences>
+
+  <!-- EN: Generating implied Defs (post-resolve) -->
+  <LoadingProgress.StartupImpact.DefGeneratorGenerateImpliedDefsPostResolve>Génération des defs implicites (après résolution)</LoadingProgress.StartupImpact.DefGeneratorGenerateImpliedDefsPostResolve>
+
+  <!-- EN: Other def binding, resetting and global operations (post-resolve) -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~87 car. (EN: 65) max=87 -->
+  <LoadingProgress.StartupImpact.PlayDataLoaderResetStaticDataPost>Autres liaisons de defs, réinitialisations et opérations globales (après résolution)</LoadingProgress.StartupImpact.PlayDataLoaderResetStaticDataPost>
+
+  <!-- EN: Error checking all defs -->
+  <LoadingProgress.StartupImpact.ErrorCheckAllDefs>Vérification des erreurs de toutes les defs</LoadingProgress.StartupImpact.ErrorCheckAllDefs>
+
+  <!-- EN: Loading keyboard preferences -->
+  <LoadingProgress.StartupImpact.KeyPrefsInit>Chargement des préférences du clavier</LoadingProgress.StartupImpact.KeyPrefsInit>
+
+  <!-- EN: Short hash giving -->
+  <LoadingProgress.StartupImpact.ShortHashGiverGiveAllShortHashes>Attribution des hachages courts</LoadingProgress.StartupImpact.ShortHashGiverGiveAllShortHashes>
+
+  <!-- EN: Running delayed initialization task {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <LoadingProgress.StartupImpact.ExecuteToExecuteWhenFinished>Tâche d'initialisation différée {0}</LoadingProgress.StartupImpact.ExecuteToExecuteWhenFinished>
+
+  <!-- EN: Running delayed initialization tasks -->
+  <LoadingProgress.StartupImpact.ExecuteToExecuteWhenFinished.Grouped>Tâches d'initialisation différées</LoadingProgress.StartupImpact.ExecuteToExecuteWhenFinished.Grouped>
+
+  <!-- EN: Loading all bios -->
+  <LoadingProgress.StartupImpact.SolidBioDatabaseLoadAllBios>Chargement de toutes les biographies</LoadingProgress.StartupImpact.SolidBioDatabaseLoadAllBios>
+
+  <!-- EN: Injecting selected language data into game data -->
+  <LoadingProgress.StartupImpact.LoadedLanguageInjectIntoDataAfterImpliedDefs>Injection des données de la langue choisie</LoadingProgress.StartupImpact.LoadedLanguageInjectIntoDataAfterImpliedDefs>
+
+  <!-- EN: Running static constructors -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <LoadingProgress.StartupImpact.StaticConstructorOnStartupUtilityCallAll>Exécution des constructeurs statiques</LoadingProgress.StartupImpact.StaticConstructorOnStartupUtilityCallAll>
+
+  <!-- EN: Static constructor pass for other mods' hooks -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~61 car. (EN: 45) max=61 -->
+  <LoadingProgress.StartupImpact.StaticConstructorOnStartupUtilityCallAllPass>Passe des constructeurs statiques pour les crochets d'autres mods</LoadingProgress.StartupImpact.StaticConstructorOnStartupUtilityCallAllPass>
+
+  <!-- EN: Static constructor pass for other mods' hooks, with hooks not timed on their own: {0} -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~113 car. (EN: 85) max=113 -->
+  <LoadingProgress.StartupImpact.StaticConstructorOnStartupUtilityCallAllPassWithUntimedHooks>Passe des constructeurs statiques pour les crochets d'autres mods, crochets non chronométrés à part : {0}</LoadingProgress.StartupImpact.StaticConstructorOnStartupUtilityCallAllPassWithUntimedHooks>
+
+  <!-- EN: Hook on the static constructor pass: {0} -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~54 car. (EN: 40) max=54 -->
+  <LoadingProgress.StartupImpact.StaticConstructorOnStartupUtilityCallAllHook>Crochet sur la passe des constructeurs statiques : {0}</LoadingProgress.StartupImpact.StaticConstructorOnStartupUtilityCallAllHook>
+
+  <!-- EN: Hooks on the static constructor pass -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~49 car. (EN: 36) max=49 -->
+  <LoadingProgress.StartupImpact.StaticConstructorOnStartupUtilityCallAllHook.Grouped>Crochets sur la passe des constructeurs statiques</LoadingProgress.StartupImpact.StaticConstructorOnStartupUtilityCallAllHook.Grouped>
+
+  <!-- EN: Harmony hooks on {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <LoadingProgress.StartupImpact.HarmonyHook>Crochets Harmony sur {0}</LoadingProgress.StartupImpact.HarmonyHook>
+
+  <!-- EN: Harmony hooks -->
+  <LoadingProgress.StartupImpact.HarmonyHook.Grouped>Crochets Harmony</LoadingProgress.StartupImpact.HarmonyHook.Grouped>
+
+  <!-- EN: {0} (replaced by {1}) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <LoadingProgress.StartupImpact.ReplacedBy>{0} (remplacé par {1})</LoadingProgress.StartupImpact.ReplacedBy>
+
+  <!-- EN: Checking for missing StaticConstructorOnStartup attributes (development mode) -->
+  <LoadingProgress.StartupImpact.ReportProbablyMissingAttributes>Recherche des attributs StaticConstructorOnStartup manquants (mode développeur)</LoadingProgress.StartupImpact.ReportProbablyMissingAttributes>
+
+  <!-- EN: Initializing float menu maker map -->
+  <!-- Contexte: Entrée de menu contextuel -->
+  <LoadingProgress.StartupImpact.FloatMenuMakerMapInit>Initialisation de la table des menus contextuels</LoadingProgress.StartupImpact.FloatMenuMakerMapInit>
+
+  <!-- EN: Texture atlas baking -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <LoadingProgress.StartupImpact.GlobalTextureAtlasManagerBakeStaticAtlases>Création de l'atlas de textures</LoadingProgress.StartupImpact.GlobalTextureAtlasManagerBakeStaticAtlases>
+
+  <!-- EN: Clearing filesystem cache -->
+  <LoadingProgress.StartupImpact.AbstractFilesystemClearAllCache>Vidage du cache du système de fichiers</LoadingProgress.StartupImpact.AbstractFilesystemClearAllCache>
+
+  <!-- EN: Garbage collection and asset unload -->
+  <LoadingProgress.StartupImpact.GarbageCollection>Nettoyage de la mémoire et déchargement des ressources</LoadingProgress.StartupImpact.GarbageCollection>
+
+  <!-- EN: Early game launch -->
+  <LoadingProgress.StartupImpact.Total.EarlyLaunch>Début du lancement</LoadingProgress.StartupImpact.Total.EarlyLaunch>
+
+  <!-- EN: From the moment the game was started until Loading Progress began timing: starting the engine, reading the mod list, loading the mods' code, and running the constructors of mods loaded before Loading Progress. -->
+  <!-- Contexte: Infobulle -->
+  <LoadingProgress.StartupImpact.Total.EarlyLaunch.Tip>Du démarrage du jeu au début du chronométrage par Loading Progress : lancement du moteur, lecture de la liste des mods, chargement du code des mods et exécution des constructeurs des mods chargés avant Loading Progress.</LoadingProgress.StartupImpact.Total.EarlyLaunch.Tip>
+
+  <!-- EN: Mods -->
+  <!-- Auto (mémoire de traduction, autre mod : yoann.somemorejobs) : à relire -->
+  <LoadingProgress.StartupImpact.Total.Mods>Mods</LoadingProgress.StartupImpact.Total.Mods>
+
+  <!-- EN: Hidden mods -->
+  <LoadingProgress.StartupImpact.Total.ModsHidden>Mods masqués</LoadingProgress.StartupImpact.Total.ModsHidden>
+
+  <!-- EN: Not directly related to mods -->
+  <LoadingProgress.StartupImpact.Total.BaseGame>Sans lien direct avec les mods</LoadingProgress.StartupImpact.Total.BaseGame>
+
+  <!-- EN: Remaining -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.usac.core) : à relire -->
+  <LoadingProgress.StartupImpact.Total.Others>Reste</LoadingProgress.StartupImpact.Total.Others>
+
+  <!-- EN: Remaining time by loading stage, largest first: -->
+  <LoadingProgress.StartupImpact.Remaining.ByStage>Temps restant par étape de chargement, du plus long au plus court :</LoadingProgress.StartupImpact.Remaining.ByStage>
+
+  <!-- EN: After loading, until the main menu was usable -->
+  <LoadingProgress.StartupImpact.Remaining.AfterLoading>Après le chargement, jusqu'à ce que le menu principal soit utilisable</LoadingProgress.StartupImpact.Remaining.AfterLoading>
+
+  <!-- EN: Setting up and removing the timing of hooks on the static constructor pass -->
+  <LoadingProgress.StartupImpact.Remaining.CallAllHookTiming>Mise en place et retrait du chronométrage des crochets sur la passe des constructeurs statiques</LoadingProgress.StartupImpact.Remaining.CallAllHookTiming>
+
+  <!-- EN: {0} (second pass) -->
+  <!-- Conserver tels quels : {0} -->
+  <LoadingProgress.StartupImpact.Remaining.SecondPass>{0} (seconde passe)</LoadingProgress.StartupImpact.Remaining.SecondPass>
+
+  <!-- EN: Remaining time: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <LoadingProgress.StartupImpact.StartupRemaining>Temps restant : {0}</LoadingProgress.StartupImpact.StartupRemaining>
+
+  <!-- EN: After loading: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <LoadingProgress.StartupImpact.PostLoadLongEvent>Après le chargement : {0}</LoadingProgress.StartupImpact.PostLoadLongEvent>
+
+  <!-- EN: After loading -->
+  <LoadingProgress.StartupImpact.PostLoadLongEvent.Grouped>Après le chargement</LoadingProgress.StartupImpact.PostLoadLongEvent.Grouped>
+
+  <!-- EN: {0} s -->
+  <!-- Conserver tels quels : {0} -->
+  <LoadingProgress.StartupImpact.Seconds>{0} s</LoadingProgress.StartupImpact.Seconds>
+
+  <!-- EN: {0} ms -->
+  <!-- Conserver tels quels : {0} -->
+  <LoadingProgress.StartupImpact.Milliseconds>{0} ms</LoadingProgress.StartupImpact.Milliseconds>
+
+  <!-- EN: Startup time: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <LoadingProgress.StartupImpact.StartupTime>Temps de démarrage : {0}</LoadingProgress.StartupImpact.StartupTime>
+
+  <!-- EN: Saved run from {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <LoadingProgress.StartupImpact.ShowingSaved>Lancement enregistré du {0}</LoadingProgress.StartupImpact.ShowingSaved>
+
+  <!-- EN: {0} defs parsed, {1} patch operations applied, {2} mods loaded -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <!-- Limite: ~83 car. (EN: 62) max=83 -->
+  <LoadingProgress.StartupImpact.SessionStats>{0} defs analysées, {1} opérations de patch appliquées, {2} mods chargés</LoadingProgress.StartupImpact.SessionStats>
+
+  <!-- EN: Mods startup impact: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <LoadingProgress.StartupImpact.StartupMods>Impact des mods au démarrage : {0}</LoadingProgress.StartupImpact.StartupMods>
+
+  <!-- EN: Not directly related to mods: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <LoadingProgress.StartupImpact.StartupNonmods>Sans lien direct avec les mods : {0}</LoadingProgress.StartupImpact.StartupNonmods>
+
+  <!-- EN: Not directly related to mods, largest steps first: -->
+  <LoadingProgress.StartupImpact.Nonmods.BySteps>Sans lien direct avec les mods, étapes les plus longues d'abord :</LoadingProgress.StartupImpact.Nonmods.BySteps>
+
+  <!-- EN: {0} on other threads -->
+  <!-- Conserver tels quels : {0} -->
+  <LoadingProgress.StartupImpact.Section.OnOtherThreads>{0} sur d'autres fils</LoadingProgress.StartupImpact.Section.OnOtherThreads>
+
+  <!-- EN: Click to open or close this section. -->
+  <!-- Contexte: Infobulle -->
+  <LoadingProgress.StartupImpact.Section.Tip>Cliquez pour ouvrir ou fermer cette section.</LoadingProgress.StartupImpact.Section.Tip>
+
+  <!-- EN: On other threads, summed across them -->
+  <!-- Contexte: Infobulle -->
+  <LoadingProgress.StartupImpact.OnOtherThreads.Tip>Sur d'autres fils, cumulé</LoadingProgress.StartupImpact.OnOtherThreads.Tip>
+
+  <!-- EN: And {0} more -->
+  <!-- Conserver tels quels : {0} -->
+  <LoadingProgress.StartupImpact.Breakdown.More>Et {0} de plus</LoadingProgress.StartupImpact.Breakdown.More>
+
+  <!-- EN: Use logarithmic scale -->
+  <LoadingProgress.StartupImpact.LogarithmicScale>Échelle logarithmique</LoadingProgress.StartupImpact.LogarithmicScale>
+
+  <!-- EN: When this is enabled, the startup impact values will be displayed on a logarithmic scale, compressing large differences in impact so they are easier to compare. Use the Detail slider that appears next to this option to fine-tune how strong the compression is. -->
+  <!-- Contexte: Infobulle -->
+  <LoadingProgress.StartupImpact.LogarithmicScale.Tip>Si activé, les valeurs d'impact au démarrage sont affichées sur une échelle logarithmique, qui compresse les grands écarts pour faciliter la comparaison. Le curseur Détail qui apparaît à côté de cette option règle la force de la compression.</LoadingProgress.StartupImpact.LogarithmicScale.Tip>
+
+  <!-- EN: Detail: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <LoadingProgress.StartupImpact.ScaleDetail>Détail : {0}</LoadingProgress.StartupImpact.ScaleDetail>
+
+  <!-- EN: Impact values below this amount of time are shown close to their true proportions; values above it get compressed more heavily so a single very slow mod does not drown out the rest of the bar. Lower this to make small differences between fast mods easier to see; raise it to keep large impacts looking proportionally larger. -->
+  <!-- Contexte: Infobulle -->
+  <LoadingProgress.StartupImpact.ScaleDetail.Tip>Les valeurs d'impact inférieures à cette durée sont affichées près de leurs vraies proportions ; au-delà, elles sont davantage compressées pour qu'un seul mod très lent n'écrase pas le reste de la barre. Baissez-la pour mieux voir les petits écarts entre mods rapides ; montez-la pour que les gros impacts restent proportionnellement plus grands.</LoadingProgress.StartupImpact.ScaleDetail.Tip>
+
+  <!-- EN: Toggle the visibility of this mod's impact on startup performance. If this is currently the mod with the highest impact, its impact will no longer be used as a reference point for other mods, but instead the next highest impact mod will be used. -->
+  <!-- Contexte: Infobulle -->
+  <LoadingProgress.StartupImpact.ToggleModVisibility.Tip>Affiche ou masque l'impact de ce mod sur les performances au démarrage. Si c'est le mod au plus gros impact, il ne sert plus de référence aux autres : le mod suivant prend sa place.</LoadingProgress.StartupImpact.ToggleModVisibility.Tip>
+
+  <!-- EN: Filter: -->
+  <LoadingProgress.StartupImpact.FilterMods>Filtre :</LoadingProgress.StartupImpact.FilterMods>
+
+  <!-- EN: Filter by mod name or package ID -->
+  <LoadingProgress.StartupImpact.FilterMods.Placeholder>Filtrer par nom de mod ou packageId</LoadingProgress.StartupImpact.FilterMods.Placeholder>
+
+  <!-- EN: Mod -->
+  <LoadingProgress.StartupImpact.ColumnName>Mod</LoadingProgress.StartupImpact.ColumnName>
+
+  <!-- EN: Impact -->
+  <LoadingProgress.StartupImpact.ColumnImpact>Impact</LoadingProgress.StartupImpact.ColumnImpact>
+
+  <!-- EN: Loading phase -->
+  <LoadingProgress.StartupImpact.ColumnPhase>Étape de chargement</LoadingProgress.StartupImpact.ColumnPhase>
+
+  <!-- EN: Grouping: by mod -->
+  <LoadingProgress.StartupImpact.GroupByMod>Regroupement : par mod</LoadingProgress.StartupImpact.GroupByMod>
+
+  <!-- EN: Grouping: by loading phase -->
+  <LoadingProgress.StartupImpact.GroupByPhase>Regroupement : par étape de chargement</LoadingProgress.StartupImpact.GroupByPhase>
+
+  <!-- EN: Switch between showing each mod's impact, and showing the total time all mods together spent in each loading phase. -->
+  <!-- Contexte: Infobulle -->
+  <LoadingProgress.StartupImpact.Grouping.Tip>Bascule entre l'impact de chaque mod et le temps total passé par l'ensemble des mods dans chaque étape de chargement.</LoadingProgress.StartupImpact.Grouping.Tip>
+
+  <!-- EN: Export HTML -->
+  <LoadingProgress.StartupImpact.ExportHtml>Exporter en HTML</LoadingProgress.StartupImpact.ExportHtml>
+
+  <!-- EN: Export this session's startup impact data as a self-contained HTML report you can open in a browser or share with others, without needing this game running. -->
+  <!-- Contexte: Infobulle -->
+  <LoadingProgress.StartupImpact.ExportHtml.Tip>Exporte les données d'impact au démarrage de cette session dans un rapport HTML autonome, à ouvrir dans un navigateur ou à partager, sans que le jeu tourne.</LoadingProgress.StartupImpact.ExportHtml.Tip>
+
+  <!-- EN: Exported successfully -->
+  <LoadingProgress.StartupImpact.Exported>Export réussi</LoadingProgress.StartupImpact.Exported>
+
+  <!-- EN: Saved to {0} -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <LoadingProgress.StartupImpact.Exported.Tip>Enregistré dans {0}</LoadingProgress.StartupImpact.Exported.Tip>
+
+  <!-- EN: Export failed: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <LoadingProgress.StartupImpact.ExportFailed>Échec de l'export : {0}</LoadingProgress.StartupImpact.ExportFailed>
+
+  <!-- EN: Saved successfully -->
+  <LoadingProgress.StartupImpact.Saved>Enregistrement réussi</LoadingProgress.StartupImpact.Saved>
+
+  <!-- EN: Saving failed: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <LoadingProgress.StartupImpact.SaveFailed>Échec de l'enregistrement : {0}</LoadingProgress.StartupImpact.SaveFailed>
+
+  <!-- EN: Startup loading impact tracking was off when the game started, so there's no data to show for this session. -->
+  <LoadingProgress.StartupImpact.DisabledAtStartup>Le suivi de l'impact au démarrage était désactivé au lancement du jeu : aucune donnée pour cette session.</LoadingProgress.StartupImpact.DisabledAtStartup>
+
+  <!-- EN: Enable startup loading impact tracking -->
+  <LoadingProgress.StartupImpact.EnableTracking>Activer le suivi de l'impact au démarrage</LoadingProgress.StartupImpact.EnableTracking>
+
+  <!-- EN: Enable it below to track it the next time the game starts. -->
+  <LoadingProgress.StartupImpact.EnableTrackingHint>Activez-le ci-dessous pour le suivre au prochain démarrage du jeu.</LoadingProgress.StartupImpact.EnableTrackingHint>
+
+  <!-- EN: It's now enabled, so it'll be tracked the next time the game starts. -->
+  <LoadingProgress.StartupImpact.WillTrackNextStartup>Il est maintenant activé : il sera suivi au prochain démarrage du jeu.</LoadingProgress.StartupImpact.WillTrackNextStartup>
+
+  <!-- EN: Startup Impact Report -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <LoadingProgress.StartupImpact.HtmlReport.Title>Rapport d'impact au démarrage</LoadingProgress.StartupImpact.HtmlReport.Title>
+
+  <!-- EN: Generated by Loading Progress on {0}. -->
+  <!-- Conserver tels quels : {0} -->
+  <LoadingProgress.StartupImpact.HtmlReport.Footer>Généré par Loading Progress le {0}.</LoadingProgress.StartupImpact.HtmlReport.Footer>
+
+  <!-- EN: Startup impact history -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <LoadingProgress.StartupImpact.History.Title>Historique de l'impact au démarrage</LoadingProgress.StartupImpact.History.Title>
+
+  <!-- EN: When -->
+  <LoadingProgress.StartupImpact.History.Column.When>Quand</LoadingProgress.StartupImpact.History.Column.When>
+
+  <!-- EN: Time -->
+  <LoadingProgress.StartupImpact.History.Column.Load>Durée</LoadingProgress.StartupImpact.History.Column.Load>
+
+  <!-- EN: Mods -->
+  <!-- Auto (mémoire de traduction, autre mod : yoann.somemorejobs) : à relire -->
+  <LoadingProgress.StartupImpact.History.Column.Mods>Mods</LoadingProgress.StartupImpact.History.Column.Mods>
+
+  <!-- EN: List -->
+  <LoadingProgress.StartupImpact.History.Column.List>Liste</LoadingProgress.StartupImpact.History.Column.List>
+
+  <!-- EN: Notes -->
+  <!-- Auto (mémoire de traduction, autre mod : kaamalauppias.infocardplus) : à relire -->
+  <LoadingProgress.StartupImpact.History.Column.Notes>Remarques</LoadingProgress.StartupImpact.History.Column.Notes>
+
+  <!-- EN: Pinned -->
+  <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsmintmenus) : à relire -->
+  <LoadingProgress.StartupImpact.History.Group.Pinned>Épinglées</LoadingProgress.StartupImpact.History.Group.Pinned>
+
+  <!-- EN: Recent -->
+  <LoadingProgress.StartupImpact.History.Group.Recent>Récents</LoadingProgress.StartupImpact.History.Group.Recent>
+
+  <!-- EN: Baseline -->
+  <LoadingProgress.StartupImpact.History.Group.Baseline>Référence</LoadingProgress.StartupImpact.History.Group.Baseline>
+
+  <!-- EN: Nothing pinned. A pinned session is kept even once it falls outside the limit. -->
+  <LoadingProgress.StartupImpact.History.Empty.Pinned>Rien d'épinglé. Une session épinglée est gardée même au-delà de la limite.</LoadingProgress.StartupImpact.History.Empty.Pinned>
+
+  <!-- EN: No sessions saved yet. -->
+  <LoadingProgress.StartupImpact.History.Empty.Recent>Aucune session enregistrée.</LoadingProgress.StartupImpact.History.Empty.Recent>
+
+  <!-- EN: No baseline chosen. A baseline is kept whatever the limit is set to. -->
+  <LoadingProgress.StartupImpact.History.Empty.Baseline>Aucune référence choisie. Une référence est gardée quelle que soit la limite.</LoadingProgress.StartupImpact.History.Empty.Baseline>
+
+  <!-- EN: Choose a baseline -->
+  <LoadingProgress.StartupImpact.History.ChooseBaseline>Choisir une référence</LoadingProgress.StartupImpact.History.ChooseBaseline>
+
+  <!-- EN: Pin -->
+  <LoadingProgress.StartupImpact.History.Pin>Épingler</LoadingProgress.StartupImpact.History.Pin>
+
+  <!-- EN: Unpin -->
+  <LoadingProgress.StartupImpact.History.Unpin>Désépingler</LoadingProgress.StartupImpact.History.Unpin>
+
+  <!-- EN: Clear -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.worldbuilder) : à relire -->
+  <LoadingProgress.StartupImpact.History.ClearBaseline>Effacer</LoadingProgress.StartupImpact.History.ClearBaseline>
+
+  <!-- EN: Set as baseline -->
+  <LoadingProgress.StartupImpact.History.SetBaseline>Définir comme référence</LoadingProgress.StartupImpact.History.SetBaseline>
+
+  <!-- EN: Load -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <LoadingProgress.StartupImpact.History.Load>Charger</LoadingProgress.StartupImpact.History.Load>
+
+  <!-- EN: Delete -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <LoadingProgress.StartupImpact.History.Delete>Supprimer</LoadingProgress.StartupImpact.History.Delete>
+
+  <!-- EN: none -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <LoadingProgress.StartupImpact.History.NoLoadTime>aucun</LoadingProgress.StartupImpact.History.NoLoadTime>
+
+  <!-- EN: This startup never finished, so there is no per-mod breakdown to show. -->
+  <LoadingProgress.StartupImpact.History.NoBreakdown>Ce démarrage ne s'est jamais terminé : pas de détail par mod à afficher.</LoadingProgress.StartupImpact.History.NoBreakdown>
+
+  <!-- EN: Never finished -->
+  <LoadingProgress.StartupImpact.History.Note.Unfinished>Jamais terminé</LoadingProgress.StartupImpact.History.Note.Unfinished>
+
+  <!-- EN: Stopped at {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <LoadingProgress.StartupImpact.History.Note.UnfinishedAt>Arrêté à {0}</LoadingProgress.StartupImpact.History.Note.UnfinishedAt>
+
+  <!-- EN: Stopped after loading, before the main menu was usable -->
+  <LoadingProgress.StartupImpact.History.Note.UnfinishedAfterLoading>Arrêté après le chargement, avant que le menu principal soit utilisable</LoadingProgress.StartupImpact.History.Note.UnfinishedAfterLoading>
+
+  <!-- EN: Different mod list, not comparable -->
+  <LoadingProgress.StartupImpact.History.Note.DifferentList>Liste de mods différente, pas comparable</LoadingProgress.StartupImpact.History.Note.DifferentList>
+
+  <!-- EN: Not timed to the main menu -->
+  <LoadingProgress.StartupImpact.History.Note.ToEndOfLoading>Pas chronométré jusqu'au menu principal</LoadingProgress.StartupImpact.History.Note.ToEndOfLoading>
+
+  <!-- EN: Pinned. -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <LoadingProgress.StartupImpact.History.Status.Pinned>Épinglée.</LoadingProgress.StartupImpact.History.Status.Pinned>
+
+  <!-- EN: Unpinned. -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <LoadingProgress.StartupImpact.History.Status.Unpinned>Désépinglée.</LoadingProgress.StartupImpact.History.Status.Unpinned>
+
+  <!-- EN: Baseline set. -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <LoadingProgress.StartupImpact.History.Status.BaselineSet>Référence définie.</LoadingProgress.StartupImpact.History.Status.BaselineSet>
+
+  <!-- EN: Baseline cleared. No session holds the role until you choose another. -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~92 car. (EN: 69) max=92 -->
+  <LoadingProgress.StartupImpact.History.Status.BaselineCleared>Référence effacée. Aucune session n'a ce rôle tant que vous n'en choisissez pas une autre.</LoadingProgress.StartupImpact.History.Status.BaselineCleared>
+
+  <!-- EN: Session deleted. -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <LoadingProgress.StartupImpact.History.Status.Deleted>Session supprimée.</LoadingProgress.StartupImpact.History.Status.Deleted>
+
+  <!-- EN: Showing the run from {0}. -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <LoadingProgress.StartupImpact.History.Status.Loaded>Affichage du lancement du {0}.</LoadingProgress.StartupImpact.History.Status.Loaded>
+
+  <!-- EN: That session's data could not be read. -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~52 car. (EN: 38) max=52 -->
+  <LoadingProgress.StartupImpact.History.Status.LoadFailed>Impossible de lire les données de cette session.</LoadingProgress.StartupImpact.History.Status.LoadFailed>
+
+  <!-- EN: {0} saved, keeping up to {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <LoadingProgress.StartupImpact.History.Summary>{0} enregistrées, jusqu'à {1} gardées</LoadingProgress.StartupImpact.History.Summary>
+
+  <!-- EN: Delete the saved session from {0}? -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <!-- Conserver tels quels : {0} -->
+  <LoadingProgress.StartupImpact.History.Confirm.Delete>Supprimer la session enregistrée du {0} ?</LoadingProgress.StartupImpact.History.Confirm.Delete>
+
+  <!-- EN: History -->
+  <LoadingProgress.StartupImpact.History>Historique</LoadingProgress.StartupImpact.History>
+
+  <!-- EN: This is the baseline. Deleting it leaves no baseline until you choose another. -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <LoadingProgress.StartupImpact.History.Confirm.Baseline>C'est la référence. La supprimer ne laisse aucune référence tant que vous n'en choisissez pas une autre.</LoadingProgress.StartupImpact.History.Confirm.Baseline>
+
+  <!-- EN: Compare -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : kaamalauppias.infocardplus) : à relire -->
+  <LoadingProgress.StartupImpact.Compare.Button>Comparer</LoadingProgress.StartupImpact.Compare.Button>
+
+  <!-- EN: Compare with... -->
+  <LoadingProgress.StartupImpact.Compare.With>Comparer avec...</LoadingProgress.StartupImpact.Compare.With>
+
+  <!-- EN: There is no other saved session with a breakdown to compare this one with. -->
+  <LoadingProgress.StartupImpact.Compare.NothingToCompare>Aucune autre session enregistrée avec un détail à comparer avec celle-ci.</LoadingProgress.StartupImpact.Compare.NothingToCompare>
+
+  <!-- EN: Compare startups -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <LoadingProgress.StartupImpact.Compare.Title>Comparer les démarrages</LoadingProgress.StartupImpact.Compare.Title>
+
+  <!-- EN: Reference -->
+  <LoadingProgress.StartupImpact.Compare.Reference>Référence</LoadingProgress.StartupImpact.Compare.Reference>
+
+  <!-- EN: Compared -->
+  <LoadingProgress.StartupImpact.Compare.Compared>Comparée</LoadingProgress.StartupImpact.Compare.Compared>
+
+  <!-- EN: Change -->
+  <!-- Auto (mémoire de traduction, autre mod : sandy.rpgstyleinventory.avilmask.revamped) : à relire -->
+  <LoadingProgress.StartupImpact.Compare.Change>Modifier</LoadingProgress.StartupImpact.Compare.Change>
+
+  <!-- EN: Swap -->
+  <LoadingProgress.StartupImpact.Compare.Swap>Échanger</LoadingProgress.StartupImpact.Compare.Swap>
+
+  <!-- EN: Swap the reference and the compared session. -->
+  <!-- Contexte: Infobulle -->
+  <LoadingProgress.StartupImpact.Compare.Swap.Tip>Échange la session de référence et la session comparée.</LoadingProgress.StartupImpact.Compare.Swap.Tip>
+
+  <!-- EN: {0} (baseline) -->
+  <!-- Conserver tels quels : {0} -->
+  <LoadingProgress.StartupImpact.Compare.BaselineSession>{0} (référence)</LoadingProgress.StartupImpact.Compare.BaselineSession>
+
+  <!-- EN: Loading time: {0} → {1} ({2}) -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <LoadingProgress.StartupImpact.Compare.Headline>Temps de chargement : {0} → {1} ({2})</LoadingProgress.StartupImpact.Compare.Headline>
+
+  <!-- EN: Overview -->
+  <LoadingProgress.StartupImpact.Compare.Tab.Overview>Vue d'ensemble</LoadingProgress.StartupImpact.Compare.Tab.Overview>
+
+  <!-- EN: Stages -->
+  <LoadingProgress.StartupImpact.Compare.Tab.Stages>Phases</LoadingProgress.StartupImpact.Compare.Tab.Stages>
+
+  <!-- EN: Mods -->
+  <!-- Auto (mémoire de traduction, autre mod : yoann.somemorejobs) : à relire -->
+  <LoadingProgress.StartupImpact.Compare.Tab.Mods>Mods</LoadingProgress.StartupImpact.Compare.Tab.Mods>
+
+  <!-- EN: Steps -->
+  <LoadingProgress.StartupImpact.Compare.Tab.Steps>Étapes</LoadingProgress.StartupImpact.Compare.Tab.Steps>
+
+  <!-- EN: Loading time -->
+  <LoadingProgress.StartupImpact.Compare.LoadingTime>Temps de chargement</LoadingProgress.StartupImpact.Compare.LoadingTime>
+
+  <!-- EN: Startup time -->
+  <LoadingProgress.StartupImpact.Compare.StartupTime>Temps de démarrage</LoadingProgress.StartupImpact.Compare.StartupTime>
+
+  <!-- EN: Time to the main menu -->
+  <!-- Contexte: Entrée de menu contextuel -->
+  <LoadingProgress.StartupImpact.Compare.TimeToMenu>Temps jusqu'au menu principal</LoadingProgress.StartupImpact.Compare.TimeToMenu>
+
+  <!-- EN: Mods loaded -->
+  <LoadingProgress.StartupImpact.Compare.ModsLoaded>Mods chargés</LoadingProgress.StartupImpact.Compare.ModsLoaded>
+
+  <!-- EN: Defs parsed -->
+  <LoadingProgress.StartupImpact.Compare.DefsParsed>Defs analysées</LoadingProgress.StartupImpact.Compare.DefsParsed>
+
+  <!-- EN: Patch operations applied -->
+  <LoadingProgress.StartupImpact.Compare.PatchOperations>Opérations de patch appliquées</LoadingProgress.StartupImpact.Compare.PatchOperations>
+
+  <!-- EN: Mod list -->
+  <LoadingProgress.StartupImpact.Compare.ModList>Liste des mods</LoadingProgress.StartupImpact.Compare.ModList>
+
+  <!-- EN: Mods only in the compared session -->
+  <LoadingProgress.StartupImpact.Compare.AddedMods>Mods seulement dans la session comparée</LoadingProgress.StartupImpact.Compare.AddedMods>
+
+  <!-- EN: Mods only in the reference session -->
+  <LoadingProgress.StartupImpact.Compare.RemovedMods>Mods seulement dans la session de référence</LoadingProgress.StartupImpact.Compare.RemovedMods>
+
+  <!-- EN: Mod load order -->
+  <LoadingProgress.StartupImpact.Compare.ModOrder>Ordre de chargement des mods</LoadingProgress.StartupImpact.Compare.ModOrder>
+
+  <!-- EN: Harmony patches timed separately -->
+  <LoadingProgress.StartupImpact.Compare.HarmonyHooks>Patchs Harmony chronométrés à part</LoadingProgress.StartupImpact.Compare.HarmonyHooks>
+
+  <!-- EN: same -->
+  <LoadingProgress.StartupImpact.Compare.Same>identique</LoadingProgress.StartupImpact.Compare.Same>
+
+  <!-- EN: different -->
+  <LoadingProgress.StartupImpact.Compare.Different>différent</LoadingProgress.StartupImpact.Compare.Different>
+
+  <!-- EN: changed -->
+  <LoadingProgress.StartupImpact.Compare.Changed>modifié</LoadingProgress.StartupImpact.Compare.Changed>
+
+  <!-- EN: on -->
+  <LoadingProgress.StartupImpact.Compare.On>activé</LoadingProgress.StartupImpact.Compare.On>
+
+  <!-- EN: off -->
+  <LoadingProgress.StartupImpact.Compare.Off>désactivé</LoadingProgress.StartupImpact.Compare.Off>
+
+  <!-- EN: unknown -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancientthreat.mo) : à relire -->
+  <LoadingProgress.StartupImpact.Compare.Unknown>inconnu</LoadingProgress.StartupImpact.Compare.Unknown>
+
+  <!-- EN: not loaded -->
+  <LoadingProgress.StartupImpact.Compare.NotLoaded>non chargé</LoadingProgress.StartupImpact.Compare.NotLoaded>
+
+  <!-- EN: varies -->
+  <LoadingProgress.StartupImpact.Compare.Noisy>variable</LoadingProgress.StartupImpact.Compare.Noisy>
+
+  <!-- EN: This is known to vary a lot between runs even when nothing has changed, so a change here may be noise. -->
+  <!-- Contexte: Infobulle -->
+  <LoadingProgress.StartupImpact.Compare.Noisy.Tip>Cette valeur varie beaucoup d'un lancement à l'autre même sans changement : un écart ici peut n'être que du bruit.</LoadingProgress.StartupImpact.Compare.Noisy.Tip>
+
+  <!-- EN: Most of this mod's change is in steps known to vary a lot between runs even when nothing has changed, so it may be noise. -->
+  <!-- Contexte: Infobulle -->
+  <LoadingProgress.StartupImpact.Compare.Noisy.ModTip>L'essentiel de l'écart de ce mod est dans des étapes qui varient beaucoup d'un lancement à l'autre même sans changement : ce peut n'être que du bruit.</LoadingProgress.StartupImpact.Compare.Noisy.ModTip>
+
+  <!-- EN: Largest changes: -->
+  <LoadingProgress.StartupImpact.Compare.ModDetails>Plus gros écarts :</LoadingProgress.StartupImpact.Compare.ModDetails>
+
+  <!-- EN: The stages make up the loading time, and are not affected by how time is split between mods. Their changes add up to {0}. -->
+  <!-- Conserver tels quels : {0} -->
+  <LoadingProgress.StartupImpact.Compare.Summary.Stages>Les phases composent le temps de chargement et ne dépendent pas de la répartition du temps entre les mods. Leurs écarts totalisent {0}.</LoadingProgress.StartupImpact.Compare.Summary.Stages>
+
+  <!-- EN: Each mod's time. A setting that changes what time is credited to whom can move time from one mod to another, so use these to explain a stage's change rather than as a result on their own. -->
+  <LoadingProgress.StartupImpact.Compare.Summary.Mods>Temps de chaque mod. Un réglage qui change l'attribution du temps peut déplacer du temps d'un mod à un autre : servez-vous-en pour expliquer l'écart d'une phase plutôt que comme un résultat en soi.</LoadingProgress.StartupImpact.Compare.Summary.Mods>
+
+  <!-- EN: Time per step, the base game's and all mods' together. A setting that changes what time is credited to whom can move time from one step to another, so use these to explain a stage's change rather than as a result on their own. -->
+  <LoadingProgress.StartupImpact.Compare.Summary.Steps>Temps par étape, jeu de base et mods réunis. Un réglage qui change l'attribution du temps peut déplacer du temps d'une étape à une autre : servez-vous-en pour expliquer l'écart d'une phase plutôt que comme un résultat en soi.</LoadingProgress.StartupImpact.Compare.Summary.Steps>
+
+  <!-- EN: Times vary from run to run, sometimes by seconds. A change is only likely to be real when it shows up every time you compare runs with and without it. -->
+  <LoadingProgress.StartupImpact.Compare.NoiseHint>Les temps varient d'un lancement à l'autre, parfois de plusieurs secondes. Un écart n'est probablement réel que s'il apparaît à chaque comparaison de lancements avec et sans le changement.</LoadingProgress.StartupImpact.Compare.NoiseHint>
+
+  <!-- EN: These sessions ran with different mod lists, so their times are not directly comparable. -->
+  <LoadingProgress.StartupImpact.Compare.Issue.DifferentModList>Ces sessions ont tourné avec des listes de mods différentes : leurs temps ne sont pas directement comparables.</LoadingProgress.StartupImpact.Compare.Issue.DifferentModList>
+
+  <!-- EN: The mods were loaded in a different order. -->
+  <LoadingProgress.StartupImpact.Compare.Issue.ModOrderChanged>Les mods ont été chargés dans un ordre différent.</LoadingProgress.StartupImpact.Compare.Issue.ModOrderChanged>
+
+  <!-- EN: 'Time other mods' Harmony patches separately' differs between these sessions. It moves time out of the steps the patches ran in and onto the mods they belong to, so per-mod and per-step changes can be moves rather than costs. -->
+  <LoadingProgress.StartupImpact.Compare.Issue.HarmonyHookTimingDiffers>« Chronométrer à part les patchs Harmony des autres mods » diffère entre ces sessions. Ce réglage déplace du temps des étapes où les patchs tournaient vers les mods auxquels ils appartiennent : les écarts par mod et par étape peuvent être des déplacements plutôt que des coûts.</LoadingProgress.StartupImpact.Compare.Issue.HarmonyHookTimingDiffers>
+
+  <!-- EN: At least one of these sessions was saved before Loading Progress recorded whether Harmony patches were timed separately. -->
+  <LoadingProgress.StartupImpact.Compare.Issue.HarmonyHookTimingUnknown>Au moins une de ces sessions a été enregistrée avant que Loading Progress note si les patchs Harmony étaient chronométrés à part.</LoadingProgress.StartupImpact.Compare.Issue.HarmonyHookTimingUnknown>
+
+  <!-- EN: Only one of these sessions was timed to the main menu, so their startup times cover different spans. Compare their loading times instead. -->
+  <!-- Contexte: Entrée de menu contextuel -->
+  <LoadingProgress.StartupImpact.Compare.Issue.NotBothTimedToMenu>Une seule de ces sessions a été chronométrée jusqu'au menu principal : leurs temps de démarrage couvrent des durées différentes. Comparez plutôt leurs temps de chargement.</LoadingProgress.StartupImpact.Compare.Issue.NotBothTimedToMenu>
+
+</LanguageData>

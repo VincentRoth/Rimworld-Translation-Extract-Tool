@@ -1,0 +1,93 @@
+﻿Mod : Biotech for Gravship [als.biotechgravship]  — version jeu 1.6
+Entrées defs : 280, Keyed : 55
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Alpha Mechs, Vanilla Gravship Expanded - Chapter 1, Save Our Ship 2, Craftable Mechtech Chips and Cores, Vanilla Expanded Framework, Better Architect Menu, GravTech, Vanilla Races Expanded - Sanguophage, Vanilla Races Expanded - Starjack, Vanilla Psycasts Expanded, Vanilla Races Expanded - Android
+Note : Defs du mod : 276 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 15 entrées en plus du mod seul
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+   114  ThingDef
+    39  GeneDef
+    36  PawnKindDef
+    35  BodyDef
+    20  HediffDef
+     8  BodyPartGroupDef
+     6  RecipeDef
+     6  WorkGiverDef
+     4  AbilityDef
+     4  BodyPartDef
+     4  ResearchProjectDef
+     2  DamageDef
+     1  DesignationCategoryDef
+     1  MeditationFocusDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Vehicle Framework/Paratroopers.xml: Vehicles.PatchOperationFeature
+  Vehicle Framework/VehicleTraderStock.xml: Vehicles.PatchOperationFeature
+  GravTech/CE_Patch_GravTech.xml: CombatExtended.PatchOperationMakeGunCECompatible
+
+== Types de def introuvables (DLL absente ?) ==
+  VSE.Expertise.ExpertiseDef (mod vanillaexpanded.gravship) : type introuvable, repli sur les champs usuels
+  CombatExtended.AmmoSetDef (mod als.gravtech) : type introuvable, repli sur les champs usuels
+  CombatExtended.AmmoDef (mod als.gravtech) : type introuvable, repli sur les champs usuels
+  VFEPirates.WarcasketDef (mod sarg.alphamechs) : type introuvable, repli sur les champs usuels
+
+== Champs texte non marqués ignorés (top 40) ==
+       6  GeneDef.exclusionTags
+       1  NestedCategoryExtension.iconTexPath
+       1  MeditationFocusExtension.icon
+
+== Avertissements ==
+  ParentName introuvable : DeathrestCasket (def ThingDef/BfG_DeathrestCasket)
+  ParentName introuvable : MechGestator (def ThingDef/BfG_MechGestator)
+  ParentName introuvable : LargeMechGestator (def ThingDef/BfG_LargeMechGestator)
+  ParentName introuvable : SubcoreEncoder (def ThingDef/BfG_SubcoreEncoder)
+  ParentName introuvable : SubcoreSoftscanner (def ThingDef/BfG_SubcoreSoftscanner)
+  ParentName introuvable : SubcoreRipscanner (def ThingDef/BfG_SubcoreRipscanner)
+  ParentName introuvable : VFE_MechanoidWalker (def ThingDef/VFE_Mech_Aura)
+  ParentName introuvable : VFE_MechanoidKind (def PawnKindDef/VFE_Mech_Aura)
+  ParentName introuvable : VFE_MechanoidWalker (def ThingDef/VFE_Mech_Daggersnout)
+  ParentName introuvable : VFE_MechanoidKind (def PawnKindDef/VFE_Mech_Daggersnout)
+  ParentName introuvable : VFE_Mechanoid (def ThingDef/VFE_Mech_Fireworm)
+  ParentName introuvable : VFE_MechanoidKind (def PawnKindDef/VFE_Mech_Fireworm)
+  ParentName introuvable : VFE_Mechanoid (def ThingDef/VFE_Mech_Goliath)
+  ParentName introuvable : VFE_MechanoidKind (def PawnKindDef/VFE_Mech_Goliath)
+  ParentName introuvable : VFE_Mechanoid (def ThingDef/VFE_Mech_Phalanx)
+  ParentName introuvable : VFE_MechanoidKind (def PawnKindDef/VFE_Mech_Phalanx)
+  ParentName introuvable : VFE_Mechanoid (def ThingDef/VFE_Mech_Siegebreaker)
+  ParentName introuvable : VFE_MechanoidKind (def PawnKindDef/VFE_Mech_Siegebreaker)
+  ParentName introuvable : VFE_AdvancedMechanoid (def ThingDef/VFE_Mech_Advanced_Goliath)
+  ParentName introuvable : VFE_AdvancedMechanoidKind (def PawnKindDef/VFE_Mech_Advanced_Goliath)
+  ParentName introuvable : VFE_AdvancedMechanoidWalker (def ThingDef/VFE_Mech_Advanced_Aura)
+  ParentName introuvable : VFE_AdvancedMechanoidKind (def PawnKindDef/VFE_Mech_Advanced_Aura)
+  ParentName introuvable : VFE_AdvancedMechanoidWalker (def ThingDef/VFE_Mech_Advanced_Daggersnout)
+  ParentName introuvable : VFE_AdvancedMechanoidKind (def PawnKindDef/VFE_Mech_Advanced_Daggersnout)
+  ParentName introuvable : VFE_AdvancedMechanoid (def ThingDef/VFE_Mech_Advanced_Phalanx)
+  ParentName introuvable : VFE_AdvancedMechanoidKind (def PawnKindDef/VFE_Mech_Advanced_Phalanx)
+  ParentName introuvable : VFE_AdvancedMechanoid (def ThingDef/VFE_Mech_Advanced_Fireworm)
+  ParentName introuvable : VFE_AdvancedMechanoidKind (def PawnKindDef/VFE_Mech_Advanced_Fireworm)
+  ParentName introuvable : VFE_AdvancedMechanoid (def ThingDef/VFE_Mech_Advanced_Siegebreaker)
+  ParentName introuvable : VFE_AdvancedMechanoidKind (def PawnKindDef/VFE_Mech_Advanced_Siegebreaker)
+  ParentName introuvable : SpacerAmmoBase (def ThingDef/GravBlasterSpares)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/GravBlasterSparesRec)
+  ParentName introuvable : SpacerAmmoBase (def ThingDef/Ammo_GravRifle_AP)
+  ParentName introuvable : BaseBulletCE (def ThingDef/Bullet_GravRifle_AP)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/GravRifle_AP_Rec)
+  ParentName introuvable : SpacerAmmoBase (def ThingDef/Ammo_GravRifle_HP)
+  ParentName introuvable : BaseBulletCE (def ThingDef/Bullet_GravRifle_HP)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/GravRifle_HP_Rec)
+  ParentName introuvable : SpacerAmmoBase (def ThingDef/Ammo_GravRifle_HE)
+  ParentName introuvable : BaseBulletCE (def ThingDef/Bullet_GravRifle_HE)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/GravRifle_HE_Rec)
+  ParentName introuvable : BaseBulletCE (def ThingDef/Bullet_GravRifleDistant_CE)
+  ParentName introuvable : BaseBloodCharger (def ThingDef/BfG_BasicBloodRecharger)
+  ParentName introuvable : BaseBloodCharger (def ThingDef/BfG_StandardBloodRecharger)
+  ParentName introuvable : HemoGestatorBase (def ThingDef/BfG_HemoGestator)
+  ParentName introuvable : HemoGestatorBase (def ThingDef/BfG_LargeHemoGestator)
+  ParentName introuvable : VFEP_WarcasketArmorBase (def VFEPirates.WarcasketDef/VFEP_Warcasket_MechController)
+  ParentName introuvable : VFEP_WarcasketShoulderPadBase (def VFEPirates.WarcasketDef/VFEP_Warcasket_Shoulders_MechController)
+  ParentName introuvable : VFEP_WarcasketHelmetBase (def VFEPirates.WarcasketDef/VFEP_Warcasket_Helmet_MechController)
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ThingDef\Patches_Buildings_Ship.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchProjectDef\Patches_ResearchProjects_5_Ship.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_Intro_Wimp.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_PawnLend.xml

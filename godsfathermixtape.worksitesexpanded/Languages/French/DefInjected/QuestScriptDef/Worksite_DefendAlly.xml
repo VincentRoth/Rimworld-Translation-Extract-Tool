@@ -1,0 +1,72 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>questName->Defend [worksiteName]</li>
+    <li>questName->[worksiteName] calls for aid</li>
+    <li>questName->Aid [worksiteName]</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [worksiteName] -->
+  <Worksite_DefendAlly.questNameRules.rulesStrings>
+    <li>questName-&gt;Défendre [worksiteName]</li>
+    <li>questName-&gt;[worksiteName] appelle à l'aide</li>
+    <li>questName-&gt;Porter secours à [worksiteName]</li>
+  </Worksite_DefendAlly.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription->[wordReached] [threatWarning].\n\n[instruction]\n\n[allyReward]</li>
+    <li>wordReached->You have received word from [worksiteFaction_name] that</li>
+    <li>wordReached->Word has reached you that</li>
+    <li>wordReached->[worksiteFaction_name] has sent word that</li>
+    <li>threatWarning(attackerKind==Pirates)->[attackerName] intends to overrun [worksiteFaction_name]</li>
+    <li>threatWarning(attackerKind==Pirates)->[attackerName] is marching on their [siteType]</li>
+    <li>threatWarning(attackerKind==Pirates)->[attackerName] has fixed on their [siteType] and will not be bought off</li>
+    <li>threatWarning(attackerKind==Vigilantes)->[reputationClause], [attackerName] intends to destroy [worksiteFaction_name]</li>
+    <li>threatWarning(attackerKind==Vigilantes)->[reputationClause], [attackerName] means to put an end to their [siteType]</li>
+    <li>threatWarning(attackerKind==Vigilantes)->[reputationClause], [attackerName] wants to burn the site to the ground</li>
+    <li>threatWarning(priority=-1)->[attackerName] is closing on their [siteType] and they cannot hold it alone</li>
+    <li>worksiteFaction_name(priority=-1)->[worksiteName]</li>
+    <li>reputationClause(worksiteAlignment==Chaotic)->because of their reputation for causing chaos</li>
+    <li>reputationClause(priority=-1)->because of their [reputation] reputation</li>
+    <li>reputation->bloodstained</li>
+    <li>reputation->notorious</li>
+    <li>reputation->foul</li>
+    <li>instruction->Form a caravan and travel to the site, or drop your colonists in by transport pod or shuttle if you have the range. Arrive before the attackers do and you will have twelve to thirty-six hours on the ground to dig in.</li>
+    <li>instruction->The site is marked on the world map. Walk your people there overland, or land them directly by pod or shuttle. Whichever way they come, they get half a day at most to prepare the ground before the first shot.</li>
+    <li>instruction->Get colonists onto that tile however you can, by caravan, by pod, or by shuttle. Reach it ahead of the attackers and you fight from inside the walls instead of outside them.</li>
+    <li>allyReward->What the attackers bring with them stays where it falls. Prisoners are yours to take, bodies are yours to strip, and the defenders will not contest a single item of it.</li>
+    <li>allyReward->Stand in the line with them and the ledger changes. They trade at better rates afterward, and they talk instead of shooting when you come back.</li>
+    <li>allyReward->Or you could arrive, hold your fire, and watch the walls come down. Whatever is left standing at [worksiteFaction_name] afterward will be in no condition to stop [colonyName] taking it.</li>
+    <li>siteType->worksite</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [wordReached] [threatWarning] [instruction] [allyReward] [worksiteFaction_name] [attackerName] [siteType] [reputationClause] [worksiteName] [reputation] [colonyName] -->
+  <Worksite_DefendAlly.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;[wordReached] [threatWarning].\n\n[instruction]\n\n[allyReward]</li>
+    <li>wordReached-&gt;Vous avez reçu un message de [worksiteFaction_name] :</li>
+    <li>wordReached-&gt;Vous avez appris la nouvelle :</li>
+    <li>wordReached-&gt;[worksiteFaction_name] vous a fait parvenir ce message :</li>
+    <li>threatWarning(attackerKind==Pirates)-&gt;[attackerName] a l'intention de submerger [worksiteFaction_name]</li>
+    <li>threatWarning(attackerKind==Pirates)-&gt;[attackerName] marche sur leur [siteType]</li>
+    <li>threatWarning(attackerKind==Pirates)-&gt;[attackerName] a jeté son dévolu sur leur [siteType] et ne se laissera pas acheter</li>
+    <li>threatWarning(attackerKind==Vigilantes)-&gt;[reputationClause], [attackerName] a l'intention de détruire [worksiteFaction_name]</li>
+    <li>threatWarning(attackerKind==Vigilantes)-&gt;[reputationClause], [attackerName] compte mettre fin à leur [siteType]</li>
+    <li>threatWarning(attackerKind==Vigilantes)-&gt;[reputationClause], [attackerName] veut réduire le site en cendres</li>
+    <li>threatWarning(priority=-1)-&gt;[attackerName] se rapproche de leur [siteType] et ils ne pourront pas le défendre seuls</li>
+    <li>worksiteFaction_name(priority=-1)-&gt;[worksiteName]</li>
+    <li>reputationClause(worksiteAlignment==Chaotic)-&gt;en raison de leur réputation de semeurs de chaos</li>
+    <li>reputationClause(priority=-1)-&gt;en raison de leur réputation [reputation]</li>
+    <li>reputation-&gt;sanglante</li>
+    <li>reputation-&gt;notoire</li>
+    <li>reputation-&gt;exécrable</li>
+    <li>instruction-&gt;Formez une caravane et rendez-vous sur le site, ou larguez vos colons par capsule de transport ou navette si vous êtes à portée. Arrivez avant les assaillants et vous disposerez de douze à trente-six heures sur place pour vous retrancher.</li>
+    <li>instruction-&gt;Le site est indiqué sur la carte du monde. Envoyez vos gens par voie terrestre, ou posez-les directement en capsule ou en navette. Quel que soit le moyen, ils disposeront au mieux d'une demi-journée pour préparer le terrain avant le premier coup de feu.</li>
+    <li>instruction-&gt;Amenez des colons sur cette case par tous les moyens : caravane, capsule ou navette. Arrivez avant les assaillants et vous combattrez derrière les murs plutôt que devant.</li>
+    <li>allyReward-&gt;Ce que les assaillants apportent reste là où il tombe. Vous pouvez prendre les prisonniers et dépouiller les corps, et les défenseurs ne contesteront rien.</li>
+    <li>allyReward-&gt;Tenez la ligne à leurs côtés et le bilan change. Ils commercent ensuite à de meilleurs tarifs, et ils parlent au lieu de tirer quand vous revenez.</li>
+    <li>allyReward-&gt;Vous pouvez aussi arriver, tenir votre feu et regarder les murs s'effondrer. Ce qui restera debout chez [worksiteFaction_name] ensuite ne sera pas en état d'empêcher [colonyName] de s'en emparer.</li>
+    <li>siteType-&gt;site de travail</li>
+  </Worksite_DefendAlly.questDescriptionRules.rulesStrings>
+
+</LanguageData>

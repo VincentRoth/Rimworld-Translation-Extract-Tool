@@ -1,0 +1,34 @@
+﻿Mod : Progression: Storage [ferny.progressionstorage]  — version jeu 1.6
+Entrées defs : 71, Keyed : 3
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Recycling Expanded, Vanilla Furniture Expanded, Vanilla Furniture Expanded - Spacer Module, Hospitality: Vending machines, Alpha Books, Adaptive Primitive Storage, [sbz] Neat Storage, Vanilla Factions Expanded - Medieval 2, Vanilla Furniture Expanded - Art, Cargo Holds, [sbz] Gravship Storage, [sbz] Fridge, Reel's Expanded Storage, More Prop Categories, Ponpeco Furnitures : Sci-Fi, ReBuild: Doors and Corners, [sbz] Bookcase, Manipulator Beam Emitter, Gerrymon's Misc Props: Market, Adaptive Storage Framework, Vanilla Factions Expanded - Tribals
+Note : Defs du mod : 47 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 24
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 64 entrées en plus du mod seul
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+    44  ResearchProjectDef
+    24  ThingDef
+     3  StatDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Adaptive Storage Framework/AdjustStoredWeaponRotation.xml: PostInheritanceOperation.Patch
+  Adaptive Storage Framework/EnhanceFixedStorageSettings.xml: PostInheritanceOperation.Patch
+  ReBuild: Doors and Corners/Options_Patches_Doors.xml: ModSettingsFramework.PatchOperationModOption
+  ReBuild: Doors and Corners/Options_Patches_Floor.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/TerrainDef[@Name="RB_TileGrateMetalBase" or defName="RB_SterileGrateTile"]/pathCost
+  ReBuild: Doors and Corners/Options_Patches_General.xml: ModSettingsFramework.PatchOperationModOption
+  ReBuild: Doors and Corners/Options_Patches_Walls.xml: ModSettingsFramework.PatchOperationRadioButtons
+  ReBuild: Doors and Corners/Options_Patches_Walls.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/ThingDef[defName="RB_OverwallArmor"]/statBases/MaxHitPoints
+  ReBuild: Doors and Corners/Options_Patches_Walls.xml: ModSettingsFramework.PatchOperationModOption
+  ReBuild: Doors and Corners/Options_Patches_Walls.xml: ReBuildDoorsAndCorners.ReBuild_DiagonalWallToggles
+  ReBuild: Doors and Corners/Anomaly-Toggleable-Patches.xml: ModSettingsFramework.PatchOperationModOption
+  ReBuild: Doors and Corners/Toggleable-Patches_DubsSkylights.xml: ModSettingsFramework.PatchOperationModOption
+  ReBuild: Doors and Corners/Toggleable-Patches_RaiseTheRoof.xml: ModSettingsFramework.PatchOperationModOption
+
+== Types de def introuvables (DLL absente ?) ==
+  VFEProps.PropDef (mod ferny.progressionstorage) : type introuvable, repli sur les champs usuels
+
+== Avertissements ==
+  ParentName introuvable : OwlFridgeBase (def ThingDef/OwlFridgeVendingMachine)
+  ParentName introuvable : FridgeBase (def ThingDef/RimFridgeVendingMachine)
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_Intro_Wimp.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_PawnLend.xml

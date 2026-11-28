@@ -1,0 +1,99 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Pin owner -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <BedOwnershipTools.CommandToggleIsAssignmentPinned>Épingler</BedOwnershipTools.CommandToggleIsAssignmentPinned>
+
+  <!-- EN: Pinning a building's assignment prevents its owners from changing outside of player action or major game events. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~148 car. (EN: 112) max=148 -->
+  <BedOwnershipTools.CommandToggleIsAssignmentPinnedDesc>Épingler l'attribution d'une structure empêche ses propriétaires de changer, sauf par une action du joueur ou un événement majeur.</BedOwnershipTools.CommandToggleIsAssignmentPinnedDesc>
+
+  <!-- EN: Communal -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <BedOwnershipTools.CommandToggleIsAssignedToCommunity>Commun</BedOwnershipTools.CommandToggleIsAssignedToCommunity>
+
+  <!-- EN: Communal: Anybody may use this building. Click to restrict to assigned owners. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~104 car. (EN: 78) max=104 -->
+  <BedOwnershipTools.CommandToggleIsAssignedToCommunityCommunalDesc>Commun : tout le monde peut utiliser cette structure. Cliquez pour la réserver aux propriétaires attribués.</BedOwnershipTools.CommandToggleIsAssignedToCommunityCommunalDesc>
+
+  <!-- EN: Non-communal: Only assigned owners may use this building. Click to mark for communal use. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~118 car. (EN: 89) max=118 -->
+  <BedOwnershipTools.CommandToggleIsAssignedToCommunityNonCommunalDesc>Non commun : seuls les propriétaires attribués peuvent utiliser cette structure. Cliquez pour la rendre commune.</BedOwnershipTools.CommandToggleIsAssignedToCommunityNonCommunalDesc>
+
+  <!-- EN: Assign group -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <!-- Auto (mémoire de traduction, autre mod : wvc.sergkart.biotech.moremechanoidsworkmodes) : à relire -->
+  <BedOwnershipTools.CommandSetAssignmentGroup>Affecter un groupe</BedOwnershipTools.CommandSetAssignmentGroup>
+
+  <!-- EN: Set an assignment group for this building. Colonists may own multiple buildings, if each is from a different assignment group. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~166 car. (EN: 126) max=166 -->
+  <BedOwnershipTools.CommandSetAssignmentGroupDesc>Choisit le groupe d'attribution de cette structure. Un colon peut posséder plusieurs structures si chacune est d'un groupe d'attribution différent.</BedOwnershipTools.CommandSetAssignmentGroupDesc>
+
+  <!-- EN: Auto-d.rest -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <BedOwnershipTools.Command_SetAutomaticDeathrestMode>Repos auto</BedOwnershipTools.Command_SetAutomaticDeathrestMode>
+
+  <!-- EN: Set a schedule that {PAWN_nameDef} will follow for automatic deathrest.\n\nCurrent schedule: {SCHEDULE}\n\n{SCHEDULEDESC} -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Conserver tels quels : {PAWN_nameDef} {SCHEDULE} {SCHEDULEDESC} -->
+  <!-- Limite: ~160 car. (EN: 121) max=160 -->
+  <BedOwnershipTools.Command_SetAutomaticDeathrestModeDesc>Choisit l'emploi du temps que {PAWN_nameDef} suivra pour son repos de la mort automatique.\n\nEmploi du temps actuel : {SCHEDULE}\n\n{SCHEDULEDESC}</BedOwnershipTools.Command_SetAutomaticDeathrestModeDesc>
+
+  <!-- EN: {PAWN_nameDef} will only deathrest if ordered to do so. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <!-- Limite: ~74 car. (EN: 55) max=74 -->
+  <BedOwnershipTools.Command_SetAutomaticDeathrestModeManualScheduleDesc>{PAWN_nameDef} ne prendra son repos de la mort que sur ordre.</BedOwnershipTools.Command_SetAutomaticDeathrestModeManualScheduleDesc>
+
+  <!-- EN: {PAWN_nameDef} will attempt to deathrest in the scheduled time before exhaustion. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <!-- Limite: ~108 car. (EN: 81) max=108 -->
+  <BedOwnershipTools.Command_SetAutomaticDeathrestModeExhaustionScheduleDesc>{PAWN_nameDef} essaiera de prendre son repos de la mort à l'heure prévue avant l'épuisement.</BedOwnershipTools.Command_SetAutomaticDeathrestModeExhaustionScheduleDesc>
+
+  <!-- EN: {PAWN_nameDef} will attempt to deathrest at the scheduled times of year, or if {PAWN_pronoun} is near exhaustion. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Conserver tels quels : {PAWN_nameDef} {PAWN_pronoun} -->
+  <!-- Limite: ~149 car. (EN: 113) max=149 -->
+  <BedOwnershipTools.Command_SetAutomaticDeathrestModeCalendarScheduleDesc>{PAWN_nameDef} essaiera de prendre son repos de la mort aux périodes prévues de l'année, ou quand {PAWN_pronoun} approche de l'épuisement.</BedOwnershipTools.Command_SetAutomaticDeathrestModeCalendarScheduleDesc>
+
+  <!-- EN: Unbind -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <BedOwnershipTools.Command_UnbindDeathrestBindable>Délier</BedOwnershipTools.Command_UnbindDeathrestBindable>
+
+  <!-- EN: Unbind this building's user. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~39 car. (EN: 28) max=39 -->
+  <BedOwnershipTools.Command_UnbindDeathrestBindableDesc>Délie l'utilisateur de cette structure.</BedOwnershipTools.Command_UnbindDeathrestBindableDesc>
+
+  <!-- EN: This building is not currently bound. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~51 car. (EN: 37) max=51 -->
+  <BedOwnershipTools.Command_UnbindDeathrestBindableDisabledNoBindeeReason>Cette structure n'est liée à personne.</BedOwnershipTools.Command_UnbindDeathrestBindableDisabledNoBindeeReason>
+
+  <!-- EN: This command is unavailable. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~39 car. (EN: 28) max=39 -->
+  <BedOwnershipTools.Command_GenericDisabledDesc>Cet ordre est indisponible.</BedOwnershipTools.Command_GenericDisabledDesc>
+
+  <!-- EN: This building does not have a valid assigned or bound deathrester. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~88 car. (EN: 66) max=88 -->
+  <BedOwnershipTools.Command_GenericDisabledNoOwnerReason>Cette structure n'a pas de dormeur attribué ou lié valide.</BedOwnershipTools.Command_GenericDisabledNoOwnerReason>
+
+  <!-- EN: Colonists following calendar deathrest schedules will always auto-wake. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~95 car. (EN: 71) max=95 -->
+  <BedOwnershipTools.Command_AutoWakeDisabledCalendarReason>Les colons qui suivent un calendrier de repos de la mort se réveillent toujours automatiquement.</BedOwnershipTools.Command_AutoWakeDisabledCalendarReason>
+
+</LanguageData>

@@ -1,0 +1,26 @@
+﻿Mod : Progression: Storytellers [ferny.progressionstorytellers]  — version jeu 1.6
+Entrées defs : 20, Keyed : 30
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Psycasts Expanded, Vanilla Factions Expanded - Pirates, Vanilla Factions Expanded - Settlers, Vanilla Factions Expanded - Empire, Save Our Ship 2, Vanilla Factions Expanded - Deserters, Vanilla Factions Expanded - Tribals, Vanilla Storytellers Expanded - Perry Persistent, Vanilla Factions Expanded - Insectoids 2, Vanilla Factions Expanded - Classical, Vanilla Storytellers Expanded - Winston Waves, Vanilla Christmas Expanded, Yaoma Storytellers - Deathless Daji, Yaoma Storytellers - Jianghu Jin, Vanilla Factions Expanded - Medieval 2, Yaoma Storytellers - Farseer Fan, Erin Eccentric, Vanilla Storytellers Expanded - Oskar Obnoxious (Continued)
+Note : Defs du mod : 0 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 20
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 18 entrées en plus du mod seul
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+    20  StorytellerDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Vehicle Framework/Paratroopers.xml: Vehicles.PatchOperationFeature
+  Vehicle Framework/VehicleTraderStock.xml: Vehicles.PatchOperationFeature
+
+== Types de def introuvables (DLL absente ?) ==
+  VanillaMemesExpanded.SupportedDrinksForPreceptDefs (mod oskarpotocki.vfe.pirates) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementDef (mod oskarpotocki.vfe.insectoid2) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementTabDef (mod oskarpotocki.vfe.insectoid2) : type introuvable, repli sur les champs usuels
+
+== Avertissements ==
+  ParentName introuvable : VWEL_Bullet_LaserGeneric (def ThingDef/VWEP_Bullet_WarcasketSalvagedLaserEradicator)
+  ParentName introuvable : VWEL_Bullet_LaserGeneric (def ThingDef/VWEL_Bullet_LaserRifle)
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_Intro_Wimp.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_PawnLend.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchProjectDef\Patches_ResearchProjects_5_Ship.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ThingDef\Patches_Buildings_Ship.xml

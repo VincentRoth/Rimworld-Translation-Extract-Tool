@@ -1,0 +1,49 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Dominant Genes -->
+  <!-- Contexte: GeneDef : nom de gène (éditeur de gènes, fiche) - court -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <BGI_DominantGenes.label>gènes dominants</BGI_DominantGenes.label>
+
+  <!-- EN: Carriers of this gene will have all their genes passed down to their offspring, ignoring any genes from their partner unless they also possess this gene. -->
+  <!-- Contexte: GeneDef : infobulle du gène -->
+  <BGI_DominantGenes.description>Les porteurs de ce gène transmettent tous leurs gènes à leur descendance, en ignorant ceux de leur partenaire, sauf si celui-ci possède aussi ce gène.</BGI_DominantGenes.description>
+
+  <!-- EN: Recessive Genes -->
+  <!-- Contexte: GeneDef : nom de gène (éditeur de gènes, fiche) - court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <BGI_RecessiveGenes.label>gènes récessifs</BGI_RecessiveGenes.label>
+
+  <!-- EN: Carriers of this gene will have none of their genes passed down to their offspring, taking only genes from their partner unless they also possess this gene. -->
+  <!-- Contexte: GeneDef : infobulle du gène -->
+  <BGI_RecessiveGenes.description>Les porteurs de ce gène ne transmettent aucun de leurs gènes à leur descendance : seuls ceux de leur partenaire sont pris, sauf si celui-ci possède aussi ce gène.</BGI_RecessiveGenes.description>
+
+  <!-- EN: Binary Inheritance -->
+  <!-- Contexte: GeneDef : nom de gène (éditeur de gènes, fiche) - court -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <BGI_BinaryInheritance.label>hérédité binaire</BGI_BinaryInheritance.label>
+
+  <!-- EN: If both the carrier of this gene AND their partner have this gene then a full geneset will be picked from one parent or the other.\n\nThis gene is commonly found among xenotypes with castes or extreme sexual dimorphism.\n\nThis can be combined with dominant/recessive genes, which, if so, will take precedence over this gene. -->
+  <!-- Contexte: GeneDef : infobulle du gène -->
+  <BGI_BinaryInheritance.description>Si le porteur de ce gène ET son partenaire possèdent ce gène, un jeu de gènes complet est choisi chez l'un ou l'autre des parents.\n\nCe gène est courant chez les xénotypes à castes ou à dimorphisme sexuel extrême.\n\nIl peut être combiné aux gènes dominants/récessifs, qui, dans ce cas, auront la priorité sur lui.</BGI_BinaryInheritance.description>
+
+  <!-- EN: Primary Genes -->
+  <!-- Contexte: GeneDef : nom de gène (éditeur de gènes, fiche) - court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <BGI_PrimaryGenes.label>gènes primaires</BGI_PrimaryGenes.label>
+
+  <!-- EN: Carriers of this gene will have their genes be more prevalent in their offspring, especially when mixed with a baseliner.\n\nThis means they will usually pass down all their genes unless they overlap or conflict with those of the other parent. -->
+  <!-- Contexte: GeneDef : infobulle du gène -->
+  <BGI_PrimaryGenes.description>Les gènes des porteurs de ce gène seront plus présents chez leur descendance, surtout lorsqu'ils sont mêlés à ceux d'un humain de base.\n\nIls transmettront donc généralement tous leurs gènes, sauf s'ils chevauchent ou entrent en conflit avec ceux de l'autre parent.</BGI_PrimaryGenes.description>
+
+  <!-- EN: Secondary Genes -->
+  <!-- Contexte: GeneDef : nom de gène (éditeur de gènes, fiche) - court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <BGI_SecondaryGenes.label>gènes secondaires</BGI_SecondaryGenes.label>
+
+  <!-- EN: Carriers of this gene will have their genes be less prevalent in their offspring.\n\nhis means the other parent will usually pass down all their genes unless there is overlap or conflicts. -->
+  <!-- Contexte: GeneDef : infobulle du gène -->
+  <BGI_SecondaryGenes.description>Les gènes des porteurs de ce gène seront moins présents chez leur descendance.\n\nL'autre parent transmettra donc généralement tous ses gènes, sauf en cas de chevauchement ou de conflit.</BGI_SecondaryGenes.description>
+
+</LanguageData>

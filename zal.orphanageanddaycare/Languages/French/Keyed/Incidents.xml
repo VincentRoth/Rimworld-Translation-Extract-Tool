@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Child care request -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <LetterLabelOrphanageChildRequest>Demande de garde d'enfant</LetterLabelOrphanageChildRequest>
+
+  <!-- EN: {REQUESTER_labelShort} from {FACTION_name} contacted us and made a request:\n\n{REQUESTER_labelShort} cannot take care of their child named {CHILD_labelShort} and wants us to take the child in. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {REQUESTER_labelShort} {FACTION_name} {CHILD_labelShort} -->
+  <LetterOrphanageChildRequest>{REQUESTER_labelShort}, de {FACTION_name}, nous a contactés avec une demande :\n\n{REQUESTER_labelShort} ne peut pas s'occuper de son enfant, {CHILD_labelShort}, et veut que nous {CHILD_gender ? le : la} recueillions.</LetterOrphanageChildRequest>
+
+  <!-- EN: Orphan camp -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <OrphanageCampLabel>camp d'orphelins</OrphanageCampLabel>
+
+  <!-- EN: A passing traveler told you that a group of orphans have set up a camp nearby. They have nothing to defend themselves with. They seems to be willing to join anyone that can take care of them. -->
+  <OrphanageCampText>Un voyageur de passage vous a appris qu'un groupe d'orphelins a installé un camp non loin. Ils n'ont rien pour se défendre et semblent prêts à rejoindre quiconque pourra s'occuper d'eux.</OrphanageCampText>
+
+</LanguageData>

@@ -1,0 +1,114 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Logging -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Auto (mémoire de traduction, autre mod : smashphil.vehicleframework) : à relire -->
+  <NCore_Settings_Category_Logging>Journalisation</NCore_Settings_Category_Logging>
+
+  <!-- EN: Logging Enabled -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <NCore_Settings_LoggingEnabled>Journalisation activée</NCore_Settings_LoggingEnabled>
+
+  <!-- EN: No logs have been produced yet. The log category settings populate on their own whenever a log category is logged for the first time. -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <NCore_settings_NoLogCategories>Aucun journal pour le moment. Les réglages d'une catégorie apparaissent d'eux-mêmes à sa première écriture.</NCore_settings_NoLogCategories>
+
+  <!-- EN: Show Messages -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <NCore_Settings_LogCategory_Message>Afficher les messages</NCore_Settings_LogCategory_Message>
+
+  <!-- EN: Show Warnings -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <NCore_Settings_LogCategory_Warning>Afficher les avertissements</NCore_Settings_LogCategory_Warning>
+
+  <!-- EN: Show Errors -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <NCore_Settings_LogCategory_Error>Afficher les erreurs</NCore_Settings_LogCategory_Error>
+
+  <!-- EN: DisplayableItems -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <NCore_Settings_Category_DisplayableItems>Objets exposables</NCore_Settings_Category_DisplayableItems>
+
+  <!-- EN: Allow all items to be displayed -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <NCore_Settings_DisplayableItems_AllowAllItems>Autoriser l'exposition de tous les objets</NCore_Settings_DisplayableItems_AllowAllItems>
+
+  <!-- EN: This is not recommended.\n\nPawns can not access items that are displayed, so do not display items like weapons and armor that you want to keep available for pawns.\n\nOriginally unsupported things will also be likely to have incorrect offsets or scales, requiring you to change these values in each of the display properties -->
+  <!-- Contexte: Infobulle -->
+  <NCore_Settings_DisplayableItems_AllowAllItems_Tip>Non recommandé.\n\nLes colons n'ont pas accès aux objets exposés : n'exposez pas d'armes ni d'armures que vous voulez garder à leur disposition.\n\nLes objets non prévus à l'origine auront sans doute un décalage ou une échelle incorrects, à corriger dans les propriétés de chaque objet exposé</NCore_Settings_DisplayableItems_AllowAllItems_Tip>
+
+  <!-- EN: Confirm setting -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <NCore_Settings_DisplayableItems_WarningAllow_Title>Confirmer le réglage</NCore_Settings_DisplayableItems_WarningAllow_Title>
+
+  <!-- EN: Pawns can not access items that are displayed, so do not display items like weapons and armor that you want to keep available for pawns.\n\nOriginally unsupported things will also be likely to have incorrect positioning and size, requiring you to change these values manually through the gizmo every time you display them. -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <NCore_Settings_DisplayableItems_WarningAllow_Text>Les colons n'ont pas accès aux objets exposés : n'exposez pas d'armes ni d'armures que vous voulez garder à leur disposition.\n\nLes objets non prévus à l'origine auront sans doute une position et une taille incorrectes, à corriger à la main avec le bouton à chaque exposition.</NCore_Settings_DisplayableItems_WarningAllow_Text>
+
+  <!-- EN: Confirm -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <NCore_Settings_DisplayableItems_WarningAllow_Confirm>Confirmer</NCore_Settings_DisplayableItems_WarningAllow_Confirm>
+
+  <!-- EN: Cancel -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <NCore_Settings_DisplayableItems_WarningAllow_Cancel>Annuler</NCore_Settings_DisplayableItems_WarningAllow_Cancel>
+
+  <!-- EN: Disable ALL checks for displayable items -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <NCore_Settings_DisplayableItems_AllowAbsolutelyAllItems>Désactiver TOUTES les vérifications</NCore_Settings_DisplayableItems_AllowAbsolutelyAllItems>
+
+  <!-- EN: This is an ADDITIONAL setting that disables all safeguards against misuse of displayable items. You will functionally be able to display ANY object in the game. Do not display Pawns (that's your living things, like your colonists) or other complex objects. \n\nDO NOT REPORT ISSUES WITH THIS SETTING ON. YOU HAVE BEEN WARNED. -->
+  <!-- Contexte: Infobulle -->
+  <NCore_Settings_DisplayableItems_AllowAbsolutelyAllItems_Tip>Réglage SUPPLÉMENTAIRE qui désactive toutes les protections contre le mauvais usage des objets exposables. Vous pourrez exposer N'IMPORTE QUEL objet du jeu. N'exposez pas d'êtres vivants, comme vos colons, ni d'autres objets complexes.\n\nNE SIGNALEZ PAS DE PROBLÈMES AVEC CE RÉGLAGE ACTIVÉ. VOUS ÊTES PRÉVENU.</NCore_Settings_DisplayableItems_AllowAbsolutelyAllItems_Tip>
+
+  <!-- EN: Editor offset range -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <NCore_Settings_DisplayableItems_OffsetRange>Plage de décalage de l'éditeur</NCore_Settings_DisplayableItems_OffsetRange>
+
+  <!-- EN: The minimum and maximum offset that can be set using the item display editor. Setting extreme values may make fine control difficult. -->
+  <!-- Contexte: Infobulle -->
+  <NCore_Settings_DisplayableItems_OffsetRange_Tip>Le décalage minimal et maximal de l'éditeur d'exposition. Des valeurs extrêmes rendent le réglage fin difficile.</NCore_Settings_DisplayableItems_OffsetRange_Tip>
+
+  <!-- EN: Editor scale range -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <NCore_Settings_DisplayableItems_ScaleRange>Plage d'échelle de l'éditeur</NCore_Settings_DisplayableItems_ScaleRange>
+
+  <!-- EN: The minimum and maximum offset that can be set using the item display editor. Setting extreme values may make fine control difficult. -->
+  <!-- Contexte: Infobulle -->
+  <NCore_Settings_DisplayableItems_ScaleRange_Tip>Le décalage minimal et maximal de l'éditeur d'exposition. Des valeurs extrêmes rendent le réglage fin difficile.</NCore_Settings_DisplayableItems_ScaleRange_Tip>
+
+  <!-- EN: UI Zoom -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <NCore_Settings_DisplayableItems_Zoom>Zoom de l'interface</NCore_Settings_DisplayableItems_Zoom>
+
+  <!-- EN: If you end up with very large items you can change the zoom factor to still see the UI elements of the editor. -->
+  <!-- Contexte: Infobulle -->
+  <NCore_Settings_DisplayableItems_Zoom_Tip>Avec de très gros objets, vous pouvez changer le zoom pour continuer à voir les éléments de l'éditeur.</NCore_Settings_DisplayableItems_Zoom_Tip>
+
+  <!-- EN: General -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <NCore_Settings_Category_General>Général</NCore_Settings_Category_General>
+
+  <!-- EN: Size format -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <NCore_Settings_General_SizeFormat>Format des tailles</NCore_Settings_General_SizeFormat>
+
+  <!-- EN: When size is presented to the user, which format should it use? -->
+  <!-- Contexte: Infobulle -->
+  <NCore_Settings_General_SizeFormat_Tip>Le format dans lequel les tailles sont affichées.</NCore_Settings_General_SizeFormat_Tip>
+
+  <!-- EN: Metric -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <NCore_Settings_General_SizeFormat_Metric>Métrique</NCore_Settings_General_SizeFormat_Metric>
+
+  <!-- EN: Imperial -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <NCore_Settings_General_SizeFormat_Imperial>Impérial</NCore_Settings_General_SizeFormat_Imperial>
+
+  <!-- EN: Use this button to open the settings through NightmareCore -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <NCore_Settings_OpenSmartModWindow>Ouvrez les réglages par NightmareCore avec ce bouton</NCore_Settings_OpenSmartModWindow>
+
+</LanguageData>

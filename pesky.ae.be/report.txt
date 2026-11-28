@@ -1,0 +1,36 @@
+﻿Mod : Pesky's Archotech Exosuit - Balanced Edition [pesky.ae.be]  — version jeu 1.6
+Entrées defs : 38, Keyed : 0
+Note : Defs du mod : 38 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
+Note : Aucun dossier Languages/English/Keyed dans le mod.
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+    32  ThingDef
+     6  HediffDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Exosuit Framework/PatchBackCompat.xml: Exosuit.XmlBackCompat
+
+== Types de def introuvables (DLL absente ?) ==
+  AlienRace.ThingDef_AlienRace (mod aoba.exosuit.framework) : type introuvable, repli sur les champs usuels
+  SaveOurShip2.ArchoGiftDef (mod zal.morearchotechgarbage) : type introuvable, repli sur les champs usuels
+  AdaptiveStorage.GraphicsDef (mod zal.morearchotechgarbage) : type introuvable, repli sur les champs usuels
+
+== Champs texte non marqués ignorés (top 40) ==
+       2  CompProperties_ShieldBubble.shieldTexPath
+
+== Avertissements ==
+  ParentName introuvable : RB_HoneyBase (def ThingDef/MAG_RB_ArchotechHoney)
+  ParentName introuvable : SmallShipChunkBase (def ThingDef/ShipChunk_MAG_large)
+  ParentName introuvable : LargeShipChunkBase (def ThingDef/ShipChunk_MAG_small)
+  ParentName introuvable : AbstractHeronDoorBase (def ThingDef/PH_MAG_DoorDouble)
+  ParentName introuvable : AbstractHeronDoorBase (def ThingDef/PH_MAG_DoorTriple)
+  ParentName introuvable : BasedWaterTower (def ThingDef/MAG_ArchotechWaterThing)
+  ParentName introuvable : LWM_DeepStorage (def ThingDef/MAG_LWM_BoxOne)
+  ParentName introuvable : VCE_CookGourmetMealBase (def RecipeDef/MAG_CookArchotechUncookedSoup)
+  ParentName introuvable : BuildingShipBase (def ThingDef/MAG_Ship_Engine_Small)
+  ParentName introuvable : AdaptiveStorageBase (def ThingDef/MAG_ASF_BoxOne)
+  ParentName introuvable : VBE_DrugToolBase (def ThingDef/MAG_ArchotechSoda)
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_Intro_Wimp.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_PawnLend.xml

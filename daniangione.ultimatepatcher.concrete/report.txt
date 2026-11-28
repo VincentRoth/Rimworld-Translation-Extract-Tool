@@ -1,0 +1,142 @@
+﻿Mod : Ultimate Concrete Patcher [daniangione.ultimatepatcher.concrete]  — version jeu 1.6
+Entrées defs : 284, Keyed : 0
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Furniture Expanded - Architect, ReBuild: Doors and Corners, Dubs Bad Hygiene, LWM's Adaptive Deep Storage, Vanilla Factions Expanded - Classical, Fortification Industrial - Citadel, Industrial concrete - VFE-Factory Patch, Industrial concrete - Extension Patch, Industrial concrete, Fortifications - Industrial, Industrial Hardleather, Concrete and Cheese, ReplaceLib, Vanilla Factions Expanded - Pirates, Vanilla Furniture Expanded, Vanilla Furniture Expanded - Power, Vanilla Furniture Expanded - Security, Vanilla Furniture Expanded - Factory, Vanilla Factions Expanded - Deserters, Vanilla Genetics Expanded, Vanilla Chemfuel Expanded, Vanilla Helixien Gas Expanded, No Factory Floor Requirement
+Note : Defs du mod : 175 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 43
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 190 entrées en plus du mod seul
+Note : Textes pris dans la traduction anglaise du mod (absents du XML des defs) : 66
+Note : Aucun dossier Languages/English/Keyed dans le mod.
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+   153  PipeSystem.ProcessDef
+    69  RecipeDef
+    31  ThingDef
+    25  TerrainDef
+     6  ResearchProjectDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  ReBuild: Doors and Corners/Options_Patches_Doors.xml: ModSettingsFramework.PatchOperationModOption
+  ReBuild: Doors and Corners/Options_Patches_Floor.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/TerrainDef[@Name="RB_TileGrateMetalBase" or defName="RB_SterileGrateTile"]/pathCost
+  ReBuild: Doors and Corners/Options_Patches_General.xml: ModSettingsFramework.PatchOperationModOption
+  ReBuild: Doors and Corners/Options_Patches_Walls.xml: ModSettingsFramework.PatchOperationRadioButtons
+  ReBuild: Doors and Corners/Options_Patches_Walls.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/ThingDef[defName="RB_OverwallArmor"]/statBases/MaxHitPoints
+  ReBuild: Doors and Corners/Options_Patches_Walls.xml: ModSettingsFramework.PatchOperationModOption
+  ReBuild: Doors and Corners/Options_Patches_Walls.xml: ReBuildDoorsAndCorners.ReBuild_DiagonalWallToggles
+  ReBuild: Doors and Corners/Anomaly-Toggleable-Patches.xml: ModSettingsFramework.PatchOperationModOption
+  ReBuild: Doors and Corners/Toggleable-Patches_DubsSkylights.xml: ModSettingsFramework.PatchOperationModOption
+  ReBuild: Doors and Corners/Toggleable-Patches_RaiseTheRoof.xml: ModSettingsFramework.PatchOperationModOption
+  Dubs Bad Hygiene/HygienePatches.xml: DubsBadHygiene.PatchOperationAddDesignator  xpath=*/DesignationCategoryDef[defName = "Temperature"]/specialDesignatorClasses
+  Adaptive Storage Framework/AdjustStoredWeaponRotation.xml: PostInheritanceOperation.Patch
+  Adaptive Storage Framework/EnhanceFixedStorageSettings.xml: PostInheritanceOperation.Patch
+  Fortifications - Industrial/XMLEPatch.xml: XmlExtensions.OptionalPatch
+  Industrial Hardleather, Concrete and Cheese/patches.xml: VEF.PatchOperationToggableSequence
+  Industrial Hardleather, Concrete and Cheese/cheese_processes.xml: XmlExtensions.Conditional  xpath=/Defs/ThingDef[defName="VCE_CheesePress"]
+  Ultimate Concrete Patcher/em_masonry_patch.xml: VEF.PatchOperationToggableSequence
+
+== Types de def introuvables (DLL absente ?) ==
+  PipeSystem.ProcessDef (mod daniangione.ultimatepatcher.concrete) : type introuvable, repli sur les champs usuels
+  CombatExtended.AmmoSetDef (mod aoba.fortress.industrial) : type introuvable, repli sur les champs usuels
+  CombatExtended.AmmoDef (mod aoba.fortress.industrial) : type introuvable, repli sur les champs usuels
+  CombatExtended.AmmoCategoryDef (mod aoba.fortress.industrial) : type introuvable, repli sur les champs usuels
+  VanillaMemesExpanded.SupportedDrinksForPreceptDefs (mod oskarpotocki.vfe.pirates) : type introuvable, repli sur les champs usuels
+  RimBees.BeeCombinationDef (mod vanillaexpanded.vgeneticse) : type introuvable, repli sur les champs usuels
+  RimBees.BeeListDef (mod vanillaexpanded.vgeneticse) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementDef (mod vanillaexpanded.vgeneticse) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementTabDef (mod vanillaexpanded.vgeneticse) : type introuvable, repli sur les champs usuels
+
+== Champs texte non marqués ignorés (top 40) ==
+       7  ReplaceData.replace
+       7  ReplaceData.with
+
+== Avertissements ==
+  ParentName introuvable : BaseExplosiveBullet (def ThingDef/BaseFT105mmHowitzerShell)
+  ParentName introuvable : HeavyAmmoBase (def ThingDef/128x958mmRShellBase)
+  ParentName introuvable : BaseExplosiveBullet (def ThingDef/Base128x958mmRBullet)
+  ParentName introuvable : CannonAmmoRecipeBase (def RecipeDef/MakeAmmo_128x958mmR_AP)
+  ParentName introuvable : CannonAmmoRecipeBase (def RecipeDef/MakeAmmo_128x958mmR_APHE)
+  ParentName introuvable : CannonAmmoRecipeBase (def RecipeDef/MakeAmmo_128x958mmR_HE)
+  ParentName introuvable : CannonAmmoRecipeBase (def RecipeDef/MakeAmmo_128x958mmR_EMP)
+  ParentName introuvable : BaseExplosiveBullet (def ThingDef/BaseFT155mmHowitzerShell)
+  ParentName introuvable : 15cmNebelwerferBase (def ThingDef/Ammo_15cmNebelwerfer_Smoke)
+  ParentName introuvable : 15cmNebelwerferBase (def ThingDef/Ammo_15cmNebelwerfer_EMP)
+  ParentName introuvable : 15cmNebelwerferBase (def ThingDef/Ammo_15cmNebelwerfer_Toxic)
+  ParentName introuvable : Base130mmType63 (def ThingDef/Bullet_FT_15cmNebelwerfer_HE)
+  ParentName introuvable : Base130mmType63 (def ThingDef/Bullet_FT_15cmNebelwerfer_Smoke)
+  ParentName introuvable : Base130mmType63 (def ThingDef/Bullet_FT_15cmNebelwerfer_EMP)
+  ParentName introuvable : Base130mmType63 (def ThingDef/Bullet_FT_15cmNebelwerfer_Toxic)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_15cmNebelwerfer_Smoke)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_15cmNebelwerfer_EMP)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_15cmNebelwerfer_Toxic)
+  ParentName introuvable : Ammo37x223mmRBase (def ThingDef/Ammo_37x223mmR_Canister)
+  ParentName introuvable : Ammo37x223mmRBase (def ThingDef/Ammo_37x223mmR_Shrapnel)
+  ParentName introuvable : Ammo37x223mmRBase (def ThingDef/Ammo_37x223mmR_APDS)
+  ParentName introuvable : Ammo37x223mmRBase (def ThingDef/Ammo_37x223mmR_EMP)
+  ParentName introuvable : Ammo37x223mmRBase (def ThingDef/Ammo_37x223mmR_AP-HE)
+  ParentName introuvable : Ammo37x223mmRBase (def ThingDef/Ammo_37x223mmR_Incendiary)
+  ParentName introuvable : Base37x223mmRBullet (def ThingDef/Bullet_FT_37x223mmR_AP)
+  ParentName introuvable : Base37x223mmRBullet (def ThingDef/Bullet_FT_37x223mmR_HE)
+  ParentName introuvable : Base37x223mmRBullet (def ThingDef/Bullet_FT_37x223mmR_Canister)
+  ParentName introuvable : Base37x223mmRBullet (def ThingDef/Bullet_FT_37x223mmR_Shrapnel)
+  ParentName introuvable : Base37x223mmRBullet (def ThingDef/Bullet_FT_37x223mmR_APDS)
+  ParentName introuvable : Base37x223mmRBullet (def ThingDef/Bullet_FT_37x223mmR_EMP)
+  ParentName introuvable : Base37x223mmRBullet (def ThingDef/Bullet_FT_37x223mmR_AP-HE)
+  ParentName introuvable : Base37x223mmRBullet (def ThingDef/Bullet_FT_37x223mmR_Incendiary)
+  ParentName introuvable : BaseFragment (def ThingDef/Fragment_FT_Spark)
+  ParentName introuvable : BaseFragment (def ThingDef/Fragment_FT_ShrapnelPellet)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_37x223mmR_Canister)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_37x223mmR_Shrapnel)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_37x223mmR_APDS)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_37x223mmR_EMP)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_37x223mmR_AP-HE)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_37x223mmR_Incendiary)
+  ParentName introuvable : Base130mmType63 (def ThingDef/Bullet_FT_132mmM13_HE_arty)
+  ParentName introuvable : BaseFlamethrowerBullet (def ThingDef/Bullet_FT_Flamethrower_Napalm)
+  ParentName introuvable : BaseFlamethrowerBullet (def ThingDef/Bullet_FT_Flamethrower_Prometheum)
+  ParentName introuvable : BaseFlamethrowerBullet (def ThingDef/Bullet_FT_Flamethrower_Bioferrite)
+  ParentName introuvable : VWEL_Bullet_LaserGeneric (def ThingDef/VWEP_Bullet_WarcasketSalvagedLaserEradicator)
+  ParentName introuvable : VWEL_Bullet_LaserGeneric (def ThingDef/VWEL_Bullet_LaserRifle)
+  ParentName introuvable : ROM_RawCHFoodBase (def ThingDef/GR_ROM_RawCHFood_FormlessMeat)
+  ParentName introuvable : RB_ResearchPapersBase (def ThingDef/RB_ResearchPapersBaseGenetic)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_OrganicBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_CattleBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_CluckingBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_ExplodingBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_HornedBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_HoundBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_HybernatingBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_MegaspideryBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_MousyBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_PurringBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_ScalyBeeBase)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Organic_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Cattle_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Clucking_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Exploding_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Horned_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Hound_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Hybernating_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Megaspidery_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Mousy_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Purring_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Scaly_Honeycomb)
+  ParentName introuvable : RB_HoneyBase (def ThingDef/RB_GeneticHoney)
+  ParentName introuvable : RB_BeesWaxBase (def ThingDef/RB_Genewax)
+  ParentName introuvable : MF_SurfaceStonyRoofedFoundation (def TerrainDef/MF_SurfaceStonyRoofedFoundationConcrete)
+  ParentName introuvable : LTS_RuralBase (def TerrainDef/LTS_RuralConcrete)
+  ParentName introuvable : LTS_EvenBase (def TerrainDef/LTS_PatternEvenConcrete)
+  ParentName introuvable : LTS_UnevenBase (def TerrainDef/LTS_PatternUnevenConcrete)
+  ParentName introuvable : LTS_RoughSquareDiagonalBase (def TerrainDef/LTS_RoughSquareDiagonalConcrete)
+  ParentName introuvable : LTS_RoughSquareStraightBase (def TerrainDef/LTS_RoughSquareStraightConcrete)
+  ParentName introuvable : LTS_RoughTileBase_H (def TerrainDef/LTS_RoughTileBaseHConcrete)
+  ParentName introuvable : LTS_RoughTileBase_V (def TerrainDef/LTS_RoughTileBaseVConcrete)
+  ParentName introuvable : BiomesCore_FloatingGarden (def TerrainDef/FloatinggardenConcrete)
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_Intro_Wimp.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_PawnLend.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ThingDef\Patches_FT_Security_AutoTurrets_CE.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ThingDef\Patches_FT_Security_Deployable_CE.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ThingDef\Patches_FT_Security_Heavy_CE.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ThingDef\Patches_FT_Security_Light_CE.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ThingDef\Patches_FT_Security_Medium_CE.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ThingDef\Patches_FTC_Bunker_CE.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ThingDef\Patches_FTC_Gun.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ThingDef\Patches_FTC_Turret_CE.xml

@@ -1,0 +1,382 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Enabled -->
+  <VF_VehicleEnabled>Activé</VF_VehicleEnabled>
+
+  <!-- EN: Disabled -->
+  <VF_VehicleDisabled>Désactivé</VF_VehicleDisabled>
+
+  <!-- EN: Player Only -->
+  <VF_VehiclePlayerOnly>Joueur seulement</VF_VehiclePlayerOnly>
+
+  <!-- EN: NPC Only -->
+  <VF_VehicleRaiderOnly>PNJ seulement</VF_VehicleRaiderOnly>
+
+  <!-- EN: If disabled this vehicle will not be available in-game. Applies to both the player and NPC factions. -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~132 car. (EN: 100) max=132 -->
+  <VF_EnableButtonTooltip>Désactivé, ce véhicule n'est pas disponible en jeu, ni pour le joueur ni pour les factions PNJ.</VF_EnableButtonTooltip>
+
+  <!-- EN: Control Type -->
+  <VF_MovementPermissions>Type de contrôle</VF_MovementPermissions>
+
+  <!-- EN: Navigation -->
+  <VF_NavigationType>Navigation</VF_NavigationType>
+
+  <!-- EN: Navigation category for the World Map. Dictates when the Vehicle may move on the World Map. -->
+  <!-- Contexte: Infobulle -->
+  <VF_NavigationTypeTooltip>Catégorie de navigation sur la carte du monde. Détermine quand le véhicule peut s'y déplacer.</VF_NavigationTypeTooltip>
+
+  <!-- EN: Can Assign Name -->
+  <VF_Nameable>Peut être nommé</VF_Nameable>
+
+  <!-- EN: Allow naming of this vehicle. Name will appear over the vehicle and will replace the displayed label. -->
+  <!-- Contexte: Infobulle -->
+  <VF_NameableTooltip>Permet de nommer ce véhicule. Le nom s'affiche au-dessus du véhicule et remplace son libellé.</VF_NameableTooltip>
+
+  <!-- EN: Combat Power -->
+  <VF_CombatPower>Puissance de combat</VF_CombatPower>
+
+  <!-- EN: Combat points vehicle costs in order to generate in an event. -->
+  <!-- Contexte: Infobulle -->
+  <VF_CombatPowerTooltip>Points de combat que coûte le véhicule pour apparaître dans un événement.</VF_CombatPowerTooltip>
+
+  <!-- EN: Caravan -->
+  <VF_CanCaravan>Caravane</VF_CanCaravan>
+
+  <!-- EN: Vehicle is able to be taken on caravans. -->
+  <!-- Contexte: Infobulle -->
+  <VF_CanCaravanTooltip>Le véhicule peut être emmené en caravane.</VF_CanCaravanTooltip>
+
+  <!-- EN: Disabled. {0} -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <VF_SaveableFieldDisabledConditionTooltip>Désactivé. {0}</VF_SaveableFieldDisabledConditionTooltip>
+
+  <!-- EN: Disabled. Compatible mod not in active mod list: {0} -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <VF_DisabledSingleModDependencyTooltip>Désactivé. Mod compatible absent de la liste des mods actifs : {0}</VF_DisabledSingleModDependencyTooltip>
+
+  <!-- EN: Disabled. Compatible mods not in active mod list: {0} -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <VF_DisabledMultipleModsDependencyTooltip>Désactivé. Mods compatibles absents de la liste des mods actifs : {0}</VF_DisabledMultipleModsDependencyTooltip>
+
+  <!-- EN: Disabled for this Vehicle Type. -->
+  <!-- Contexte: Infobulle -->
+  <VF_SaveableFieldDisabledTooltip>Désactivé pour ce type de véhicule.</VF_SaveableFieldDisabledTooltip>
+
+  <!-- EN: Setting is locked for this Vehicle. -->
+  <!-- Contexte: Infobulle -->
+  <VF_SaveableFieldLockedTooltip>Paramètre verrouillé pour ce véhicule.</VF_SaveableFieldLockedTooltip>
+
+  <!-- EN: Disabled for all Vehicles at this time. -->
+  <!-- Contexte: Infobulle -->
+  <VF_DebugDisabledTooltip>Désactivé pour tous les véhicules pour l'instant.</VF_DebugDisabledTooltip>
+
+  <!-- EN: Disabled in the mod settings. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~40 car. (EN: 29) max=40 -->
+  <VF_GizmoDisabledTooltip>Désactivé dans les paramètres du mod.</VF_GizmoDisabledTooltip>
+
+  <!-- EN: Pawn Damage -->
+  <VF_CollisionMultiplier>Dégâts aux personnages</VF_CollisionMultiplier>
+
+  <!-- EN: Multiplier for damage applied to pawns being run over by vehicles. -->
+  <!-- Contexte: Infobulle -->
+  <VF_CollisionMultiplierTooltip>Multiplicateur des dégâts infligés aux personnages écrasés par les véhicules.</VF_CollisionMultiplierTooltip>
+
+  <!-- EN: Vehicle Damage -->
+  <VF_CollisionVehicleMultiplier>Dégâts au véhicule</VF_CollisionVehicleMultiplier>
+
+  <!-- EN: Multiplier for damage applied to the vehicle when running over a pawn. -->
+  <!-- Contexte: Infobulle -->
+  <VF_CollisionVehicleMultiplierTooltip>Multiplicateur des dégâts subis par le véhicule quand il écrase un personnage.</VF_CollisionVehicleMultiplierTooltip>
+
+  <!-- EN: Manhunter Targets -->
+  <VF_ManhunterTargetsVehicle>Cible des chasseurs d'hommes</VF_ManhunterTargetsVehicle>
+
+  <!-- EN: Manhunter animals will target this vehicle if at least one pawn have boarded it, but not when vehicle is empty. -->
+  <!-- Contexte: Infobulle -->
+  <VF_ManhunterTargetsVehicleTooltip>Les animaux chasseurs d'hommes ciblent ce véhicule si au moins un personnage est à bord, mais pas s'il est vide.</VF_ManhunterTargetsVehicleTooltip>
+
+  <!-- EN: EMP Stuns -->
+  <VF_EMPStuns>Étourdi par l'IEM</VF_EMPStuns>
+
+  <!-- EN: EMP weapons will temporarily disable this vehicle. -->
+  <!-- Contexte: Infobulle -->
+  <VF_EMPStunsTooltip>Les armes IEM neutralisent temporairement ce véhicule.</VF_EMPStunsTooltip>
+
+  <!-- EN: Can Adapt -->
+  <VF_CanAdaptToEMP>Peut s'adapter</VF_CanAdaptToEMP>
+
+  <!-- EN: Can adapt to emp damage and become temporarily immune from stuns. -->
+  <!-- Contexte: Infobulle -->
+  <VF_CanAdaptToEMPTooltip>Peut s'adapter aux dégâts IEM et devenir temporairement insensible aux étourdissements.</VF_CanAdaptToEMPTooltip>
+
+  <!-- EN: Vehicle has no stunnable components. -->
+  <VF_VehicleCannotStun>Le véhicule n'a aucun composant pouvant être étourdi.</VF_VehicleCannotStun>
+
+  <!-- EN: Can Fish -->
+  <VF_FishingEnabled>Peut pêcher</VF_FishingEnabled>
+
+  <!-- EN: Enables fishing when stationary over water. -->
+  <!-- Contexte: Infobulle -->
+  <VF_FishingEnabledTooltip>Permet de pêcher à l'arrêt sur l'eau.</VF_FishingEnabledTooltip>
+
+  <!-- EN: Max Workers -->
+  <VF_MaxWorkers>Ouvriers max.</VF_MaxWorkers>
+
+  <!-- EN: Off Road Multiplier -->
+  <VF_OffRoadMultiplier>Multiplicateur hors route</VF_OffRoadMultiplier>
+
+  <!-- EN: PathCost multiplier for traveling on roads. -->
+  <!-- Contexte: Infobulle -->
+  <VF_OffRoadMultiplierTooltip>Multiplicateur de coût de trajet sur les routes.</VF_OffRoadMultiplierTooltip>
+
+  <!-- EN: Winter Speed Multiplier -->
+  <VF_WinterSpeedMultiplier>Multiplicateur de vitesse en hiver</VF_WinterSpeedMultiplier>
+
+  <!-- EN: PathCost multiplier for traveling during winter. -->
+  <!-- Contexte: Infobulle -->
+  <VF_WinterSpeedMultiplierTooltip>Multiplicateur de coût de trajet en hiver.</VF_WinterSpeedMultiplierTooltip>
+
+  <!-- EN: World Speed Multiplier -->
+  <VF_WorldSpeedMultiplier>Multiplicateur de vitesse sur le monde</VF_WorldSpeedMultiplier>
+
+  <!-- EN: Multiplier to MoveSpeed when on the world map in a caravan. -->
+  <!-- Contexte: Infobulle -->
+  <VF_WorldSpeedMultiplierTooltip>Multiplicateur de la vitesse de déplacement sur la carte du monde, en caravane.</VF_WorldSpeedMultiplierTooltip>
+
+  <!-- EN: Deploy Time -->
+  <VF_DeployTime>Durée de déploiement</VF_DeployTime>
+
+  <!-- EN: Discharge Rate -->
+  <VF_DischargePerTick>Vitesse de décharge</VF_DischargePerTick>
+
+  <!-- EN: Amount per tick in which battery loses its charge. -->
+  <!-- Contexte: Infobulle -->
+  <VF_DischargePerTickTooltip>Charge perdue par la batterie à chaque tick.</VF_DischargePerTickTooltip>
+
+  <!-- EN: Charge Rate -->
+  <VF_TicksPerCharge>Vitesse de charge</VF_TicksPerCharge>
+
+  <!-- EN: Charge amount per tick applied to battery. -->
+  <!-- Contexte: Infobulle -->
+  <VF_TicksPerChargeTooltip>Charge ajoutée à la batterie à chaque tick.</VF_TicksPerChargeTooltip>
+
+  <!-- EN: Not electric powered. -->
+  <VF_NotElectricPowered>Pas alimenté à l'électricité.</VF_NotElectricPowered>
+
+  <!-- EN: / day -->
+  <VF_PerDay>/ jour</VF_PerDay>
+
+  <!-- EN: Fuel -->
+  <VF_Fuel>Carburant</VF_Fuel>
+
+  <!-- EN: Fuel Consumption Rate -->
+  <VF_FuelConsumptionRate>Consommation de carburant</VF_FuelConsumptionRate>
+
+  <!-- EN: Fuel consumed per day.  Idle vehicles consume 50% less fuel. -->
+  <!-- Contexte: Infobulle -->
+  <VF_FuelConsumptionRateTooltip>Carburant consommé par jour. Les véhicules à l'arrêt consomment 50 % de moins.</VF_FuelConsumptionRateTooltip>
+
+  <!-- EN: Fuel Capacity -->
+  <VF_FuelCapacity>Capacité en carburant</VF_FuelCapacity>
+
+  <!-- EN: Amount of fuel that can be stored -->
+  <!-- Contexte: Infobulle -->
+  <VF_FuelCapacityTooltip>Quantité de carburant stockable</VF_FuelCapacityTooltip>
+
+  <!-- EN: Fuel World % -->
+  <VF_FuelConsumptionRateWorldMultiplier>Carburant monde %</VF_FuelConsumptionRateWorldMultiplier>
+
+  <!-- EN: Fuel consumption multiplier on the world map -->
+  <!-- Contexte: Infobulle -->
+  <VF_FuelConsumptionRateWorldMultiplierTooltip>Multiplicateur de consommation de carburant sur la carte du monde</VF_FuelConsumptionRateWorldMultiplierTooltip>
+
+  <!-- EN: Auto Refuel % -->
+  <VF_AutoRefuelPercent>Ravitaillement auto %</VF_AutoRefuelPercent>
+
+  <!-- EN: Colonists will attempt to refuel the vehicle when fuel gets below this percent. -->
+  <!-- Contexte: Infobulle -->
+  <VF_AutoRefuelPercentTooltip>Les colons tentent de ravitailler le véhicule quand le carburant passe sous ce pourcentage.</VF_AutoRefuelPercentTooltip>
+
+  <!-- EN: Fuel Level Configurable -->
+  <VF_TargetFuelConfigurable>Niveau de carburant réglable</VF_TargetFuelConfigurable>
+
+  <!-- EN: Max fuel level can be configured. -->
+  <!-- Contexte: Infobulle -->
+  <VF_TargetFuelConfigurableTooltip>Le niveau maximal de carburant peut être réglé.</VF_TargetFuelConfigurableTooltip>
+
+  <!-- EN: Ambient Heat -->
+  <VF_AmbientHeat>Chaleur ambiante</VF_AmbientHeat>
+
+  <!-- EN: Heat emitted when fuel is being consumed. -->
+  <!-- Contexte: Infobulle -->
+  <VF_AmbientHeatTooltip>Chaleur dégagée pendant la consommation de carburant.</VF_AmbientHeatTooltip>
+
+  <!-- EN: Recon Distance -->
+  <VF_ReconDistance>Distance de reconnaissance</VF_ReconDistance>
+
+  <!-- EN: Distance in tiles the shuttle will be able to perform recon of a site or settlement. -->
+  <!-- Contexte: Infobulle -->
+  <VF_ReconDistanceTooltip>Distance en cases à laquelle la navette peut faire la reconnaissance d'un site ou d'une base.</VF_ReconDistanceTooltip>
+
+  <!-- EN: Fuel Consumption % -->
+  <VF_FuelConsumptionWorld>Consommation de carburant %</VF_FuelConsumptionWorld>
+
+  <!-- EN: Fuel consumption multiplier on the world map. -->
+  <!-- Contexte: Infobulle -->
+  <VF_FuelConsumptionWorldTooltip>Multiplicateur de consommation de carburant sur la carte du monde.</VF_FuelConsumptionWorldTooltip>
+
+  <!-- EN: Fixed Max Distance -->
+  <VF_LaunchFixedMaxDistance>Distance max. fixe</VF_LaunchFixedMaxDistance>
+
+  <!-- EN: Set a fixed max distance this vehicle can fly regardless of fuel level. -->
+  <!-- Contexte: Infobulle -->
+  <VF_LaunchFixedMaxDistanceTooltip>Fixe une distance de vol maximale, quel que soit le niveau de carburant.</VF_LaunchFixedMaxDistanceTooltip>
+
+  <!-- EN: None -->
+  <VF_LaunchFixedMaxDistanceDisabled>Aucune</VF_LaunchFixedMaxDistanceDisabled>
+
+  <!-- EN: Control in Flight -->
+  <VF_ControlInFlight>Contrôle en vol</VF_ControlInFlight>
+
+  <!-- EN: Control the aerial vehicle while it is in flight. Allows for changing of flight paths midflight, choosing your landing after loading a map, and strafing maps that have not yet been loaded. -->
+  <!-- Contexte: Infobulle -->
+  <VF_ControlInFlightTooltip>Contrôler le véhicule aérien pendant le vol. Permet de modifier le plan de vol en cours de route, de choisir l'atterrissage après le chargement d'une carte, et de mitrailler des cartes pas encore chargées.</VF_ControlInFlightTooltip>
+
+  <!-- EN: Can Roof Punch -->
+  <VF_CanRoofPunch>Peut percer les toits</VF_CanRoofPunch>
+
+  <!-- EN: Vehicle can punch through roofs when landing. -->
+  <!-- Contexte: Infobulle -->
+  <VF_CanRoofPunchTooltip>Le véhicule peut percer les toits à l'atterrissage.</VF_CanRoofPunchTooltip>
+
+  <!-- EN: Space Faring -->
+  <VF_SpaceFlight>Voyage spatial</VF_SpaceFlight>
+
+  <!-- EN: Vehicle is capable of launching to and taking off from space objects. -->
+  <!-- Contexte: Infobulle -->
+  <VF_SpaceFlightTooltip>Le véhicule peut décoller vers des objets spatiaux et en repartir.</VF_SpaceFlightTooltip>
+
+  <!-- EN: Signal Jammer -->
+  <VF_SignalJamming>Brouilleur de signal</VF_SignalJamming>
+
+  <!-- EN: Vehicle is capable of jamming signals in order to visit certain orbital platforms. -->
+  <!-- Contexte: Infobulle -->
+  <VF_SignalJammingTooltip>Le véhicule peut brouiller les signaux pour visiter certaines plateformes orbitales.</VF_SignalJammingTooltip>
+
+  <!-- EN: Rate of Climb -->
+  <VF_RateOfClimb>Vitesse de montée</VF_RateOfClimb>
+
+  <!-- EN: Amount the vehicle ascends per tick. -->
+  <!-- Contexte: Infobulle -->
+  <VF_RateOfClimbTooltip>Altitude gagnée par le véhicule à chaque tick.</VF_RateOfClimbTooltip>
+
+  <!-- EN: Max Altitude -->
+  <VF_MaxAltitude>Altitude max.</VF_MaxAltitude>
+
+  <!-- EN: Maximum altitude this vehicle can achieve when in flight. -->
+  <!-- Contexte: Infobulle -->
+  <VF_MaxAltitudeTooltip>Altitude maximale que ce véhicule peut atteindre en vol.</VF_MaxAltitudeTooltip>
+
+  <!-- EN: Max Fall Rate -->
+  <VF_MaxFallRate>Vitesse de chute max.</VF_MaxFallRate>
+
+  <!-- EN: Max amount this vehicle will descend when shot down or out of fuel. -->
+  <!-- Contexte: Infobulle -->
+  <VF_MaxFallRateTooltip>Vitesse maximale à laquelle le véhicule descend quand il est abattu ou à court de carburant.</VF_MaxFallRateTooltip>
+
+  <!-- EN: Instant -->
+  <VF_Instant>Instantané</VF_Instant>
+
+  <!-- EN: Rotatable -->
+  <VF_Rotatable>Orientable</VF_Rotatable>
+
+  <!-- EN: Whether turret can rotate to aim toward its target, or is static and can only shoot in the direction it's facing. -->
+  <!-- Contexte: Infobulle -->
+  <VF_RotatableTooltip>Indique si la tourelle peut pivoter pour viser sa cible, ou si elle est fixe et ne tire que droit devant.</VF_RotatableTooltip>
+
+  <!-- EN: Magazine Capacity -->
+  <VF_MagazineCapacity>Capacité du chargeur</VF_MagazineCapacity>
+
+  <!-- EN: How many shots this turret can shoot before having to reload. -->
+  <!-- Contexte: Infobulle -->
+  <VF_MagazineCapacityTooltip>Nombre de tirs de la tourelle avant de devoir recharger.</VF_MagazineCapacityTooltip>
+
+  <!-- EN: Min Range -->
+  <VF_MinRange>Portée min.</VF_MinRange>
+
+  <!-- EN: The minimum range of this turret. -->
+  <!-- Contexte: Infobulle -->
+  <VF_MinRangeTooltip>Portée minimale de cette tourelle.</VF_MinRangeTooltip>
+
+  <!-- EN: Max Range -->
+  <VF_MaxRange>Portée max.</VF_MaxRange>
+
+  <!-- EN: The maximum range of this turret. -->
+  <!-- Contexte: Infobulle -->
+  <VF_MaxRangeTooltip>Portée maximale de cette tourelle.</VF_MaxRangeTooltip>
+
+  <!-- EN: Warmup Time -->
+  <VF_WarmupTime>Temps de visée</VF_WarmupTime>
+
+  <!-- EN: {0}s -->
+  <!-- Conserver tels quels : {0} -->
+  <VF_WarmupTimeValue>{0} s</VF_WarmupTimeValue>
+
+  <!-- EN: Amount of time it takes for this turret to shoot. -->
+  <!-- Contexte: Infobulle -->
+  <VF_WarmupTimeTooltip>Temps nécessaire à cette tourelle pour tirer.</VF_WarmupTimeTooltip>
+
+  <!-- EN: Reload Time -->
+  <VF_ReloadTime>Temps de rechargement</VF_ReloadTime>
+
+  <!-- EN: {0}s -->
+  <!-- Conserver tels quels : {0} -->
+  <VF_ReloadTimeValue>{0} s</VF_ReloadTimeValue>
+
+  <!-- EN: Amount of time it takes to reload this turret. -->
+  <!-- Contexte: Infobulle -->
+  <VF_ReloadTimeTooltip>Temps nécessaire pour recharger cette tourelle.</VF_ReloadTimeTooltip>
+
+  <!-- EN: Rotation Speed -->
+  <VF_RotationSpeed>Vitesse de rotation</VF_RotationSpeed>
+
+  <!-- EN: {0} deg/s -->
+  <!-- Conserver tels quels : {0} -->
+  <VF_RotationSpeedValue>{0} °/s</VF_RotationSpeedValue>
+
+  <!-- EN: How quickly this turret rotates to face its target. -->
+  <!-- Contexte: Infobulle -->
+  <VF_RotationSpeedTooltip>Vitesse à laquelle cette tourelle pivote vers sa cible.</VF_RotationSpeedTooltip>
+
+  <!-- EN: Firing Modes -->
+  <VF_FireModes>Modes de tir</VF_FireModes>
+
+  <!-- EN: Rates of fire this turret can be set to. -->
+  <!-- Contexte: Infobulle -->
+  <VF_FireModesTooltip>Cadences de tir possibles pour cette tourelle.</VF_FireModesTooltip>
+
+  <!-- EN: Rate of fire -->
+  <VF_RateOfFire>Cadence de tir</VF_RateOfFire>
+
+  <!-- EN: {0} rounds / minute -->
+  <!-- Conserver tels quels : {0} -->
+  <VF_RateOfFireValue>{0} coups / minute</VF_RateOfFireValue>
+
+  <!-- EN: Shots per burst -->
+  <VF_ShotsPerBurst>Tirs par rafale</VF_ShotsPerBurst>
+
+  <!-- EN: Shot Group -->
+  <VF_ShotGroup>Groupement des tirs</VF_ShotGroup>
+
+  <!-- EN: {0} cells -->
+  <!-- Conserver tels quels : {0} -->
+  <VF_ShotGroupValue>{0} cases</VF_ShotGroupValue>
+
+</LanguageData>

@@ -1,0 +1,67 @@
+﻿Mod : Progression: Scenarios [ferny.progressionscenarios]  — version jeu 1.6
+Entrées defs : 201, Keyed : 21
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Factions Expanded - Empire, Vanilla Factions Expanded - Insectoids 2, Vanilla Factions Expanded - Pirates, Vanilla Factions Expanded - Settlers, Vanilla Races Expanded - Android, Vanilla Races Expanded - Insector, Vanilla Factions Expanded - Deserters, Save Our Ship 2, Vanilla Factions Expanded - Tribals, Vanilla Factions Expanded - Classical, Vanilla Factions Expanded - Medieval 2, Vanilla Furniture Expanded - Art, War Crimes Expanded 2 Core (Updated), Vanilla Cooking Expanded, Dark Ages : Crypts and Tombs, Dubs Bad Hygiene, Progression: Warrants, Vanilla Furniture Expanded, Reel's Expanded Storage, Vanilla Furniture Expanded - Farming, Vanilla Weapons Expanded, Vanilla Cooking Expanded - Stews, Alpha Crafts, Vanilla Brewing Expanded - Coffees and Teas, Vanilla Plants Expanded - More Plants, Vanilla Cooking Expanded - Sushi, Vanilla Brewing Expanded, Vanilla Temperature Expanded, Vanilla Apparel Expanded, Roo's Painting Expansion, Vanilla Armour Expanded, Vanilla Weapons Expanded - Makeshift, Vanilla Weapons Expanded - Frontier, Vanilla Furniture Expanded - Power, Vanilla Events Expanded, Vanilla Quests Expanded - Ancients, Vanilla Races Expanded - Saurid, Alpha Genes, Progression: Robotics, Alpha Books, Vanilla Gravship Expanded - Chapter 1, Vanilla Gravship Expanded - Chapter 2, Progression: Agriculture, Progression: Production, Progression: Kitchen
+Note : Defs du mod : 168 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 39
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 159 entrées en plus du mod seul
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+   173  ScenarioDef
+    28  FactionDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Dubs Bad Hygiene/HygienePatches.xml: DubsBadHygiene.PatchOperationAddDesignator  xpath=*/DesignationCategoryDef[defName = "Temperature"]/specialDesignatorClasses
+  Adaptive Storage Framework/AdjustStoredWeaponRotation.xml: PostInheritanceOperation.Patch
+  Adaptive Storage Framework/EnhanceFixedStorageSettings.xml: PostInheritanceOperation.Patch
+
+== Types de def introuvables (DLL absente ?) ==
+  AchievementsExpanded.AchievementDef (mod oskarpotocki.vfe.insectoid2) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementTabDef (mod oskarpotocki.vfe.insectoid2) : type introuvable, repli sur les champs usuels
+  VanillaMemesExpanded.SupportedDrinksForPreceptDefs (mod oskarpotocki.vfe.pirates) : type introuvable, repli sur les champs usuels
+  VSE.Expertise.ExpertiseDef (mod vanillaexpanded.vcooke) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.Reward_EnemyRaid (mod vanillaexpanded.vwe) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.Reward_MapIncident (mod vanillaexpanded.vwe) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.Reward_RandomEvent (mod vanillaexpanded.vwe) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.Reward_RandomQuestItem (mod vanillaexpanded.vwe) : type introuvable, repli sur les champs usuels
+  VanillaCookingExpandedVariety.BlacklistedIngredientDefs (mod sarg.alphacrafts) : type introuvable, repli sur les champs usuels
+  VanillaCookingExpandedVariety.BlacklistedFoodDefs (mod sarg.alphacrafts) : type introuvable, repli sur les champs usuels
+  VCE_Fishing.BiomeTempDef (mod vanillaexpanded.vcef) : type introuvable, repli sur les champs usuels
+  VCE_Fishing.FishableTerrainDef (mod vanillaexpanded.vcef) : type introuvable, repli sur les champs usuels
+  VCE_Fishing.FishDef (mod vanillaexpanded.vcef) : type introuvable, repli sur les champs usuels
+  ProcessorFramework.ProcessDef (mod ferny.progressionkitchen) : type introuvable, repli sur les champs usuels
+
+== Mods manquants ==
+  Progression: Warrants dépend de pb3n.simplewarrants (introuvable)
+
+== Champs ignorés : utilisés comme identifiant par le code (comparés, clé de dictionnaire, clé Keyed...) ==
+   Une traduction casserait la recherche (cas Facial Animation RightEyeLabel). Une traduction déjà saisie passe en OBSOLETE.
+       6  RimWorld.ScenPart_GameStartDialog.textKey  [nom en *Key, valeur d'un mot (clé Keyed)]  ex. scenario.parts.GameStartDialog.textKey = GameStartDialog
+
+== Champs texte non marqués ignorés (top 40) ==
+      52  ScenPart_PlanetLayer.tag
+      26  ScenarioExtension.iconPath
+      18  SymbolDef.thing
+       6  BackstoryCategoryFilter.categories
+       3  ScenPart_ChooseStartingGravship.tag
+       2  StructureLayoutDef.roofGrid
+       2  StructureLayoutDef.terrainGrid
+       2  StructureLayoutDef.modRequirements
+       2  SymbolDef.stuff
+       1  ScenarioExtension.recommendedWithMods
+
+== Avertissements ==
+  ParentName introuvable : VWEL_Bullet_LaserGeneric (def ThingDef/VWEP_Bullet_WarcasketSalvagedLaserEradicator)
+  ParentName introuvable : VWEL_Bullet_LaserGeneric (def ThingDef/VWEL_Bullet_LaserRifle)
+  ParentName introuvable : BaseLaserGun (def ThingDef/VWEFT_Gun_SalvagedLaserRevolver)
+  ParentName introuvable : BaseLaserGun (def ThingDef/VWEFT_Gun_SalvagedLaserRepeater)
+  ParentName introuvable : VWEL_Bullet_LaserGeneric (def ThingDef/VWEFT_Bullet_SalvagedLaserHuntingRifle)
+  ParentName introuvable : BaseLaserGun (def ThingDef/VWEFT_Gun_SalvagedLaserHuntingRifle)
+  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressCheeseProcess_Electric)
+  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressGoatCheeseProcess_Electric)
+  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressSheepCheeseProcess_Electric)
+  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressRoxwoodCheeseProcess_Electric)
+  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressGoldfortCheeseProcess_Electric)
+  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressMufftonCheeseProcess_Electric)
+  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressCapryakCheeseProcess_Electric)
+  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressDuskhornCheeseProcess_Electric)
+  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressAminoxBlueCheeseProcess_Electric)

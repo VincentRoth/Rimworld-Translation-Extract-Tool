@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>InventorNameFirstMale->Names/Inventor_First_Male</li>
+    <li>InventorNameFirstFemale->Names/Inventor_First_Female</li>
+    <li>InventorNameLast->Names/Inventor_Last</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichiers de mots (symbole->chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : les listes traduites vont dans Strings/ au même chemin. À modifier seulement pour découper une liste (féminin, élision, pluriel), comme l'officiel (GlobalUtility : BusinessType_Feminine->Words/Nouns/BusinessTypes_Feminine), en adaptant aussi rulesStrings -->
+  <VQE_InventorNameUtility.rulePack.rulesFiles>
+    <li>InventorNameFirstMale->Names/Inventor_First_Male</li>
+    <li>InventorNameFirstFemale->Names/Inventor_First_Female</li>
+    <li>InventorNameLast->Names/Inventor_Last</li>
+  </VQE_InventorNameUtility.rulePack.rulesFiles>
+
+  <!-- EN: 
+    <li>r_first_name->[InventorNameFirstMale]</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [InventorNameFirstMale] -->
+  <VQE_InventorMaleNames.rulePack.rulesStrings>
+    <li>TODO</li>
+  </VQE_InventorMaleNames.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>r_first_name->[InventorNameFirstFemale]</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [InventorNameFirstFemale] -->
+  <VQE_InventorFemaleNames.rulePack.rulesStrings>
+    <li>TODO</li>
+  </VQE_InventorFemaleNames.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>r_last_name->[InventorNameLast]</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [InventorNameLast] -->
+  <VQE_InventorLastNames.rulePack.rulesStrings>
+    <li>TODO</li>
+  </VQE_InventorLastNames.rulePack.rulesStrings>
+
+</LanguageData>

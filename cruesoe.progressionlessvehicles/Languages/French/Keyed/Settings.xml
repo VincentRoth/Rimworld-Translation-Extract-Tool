@@ -1,0 +1,102 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Main -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Auto (mémoire de traduction, autre mod : smashphil.vehicleframework) : à relire -->
+  <VMF_Settings.Tab.Main>Principal</VMF_Settings.Tab.Main>
+
+  <!-- EN: Draw the world map during caravan. -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <VMF_Settings.DrawPlanet>Afficher la carte du monde pendant le trajet en caravane.</VMF_Settings.DrawPlanet>
+
+  <!-- EN: Weight factor of things on the vehicle map. -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <VMF_Settings.WeightFactor>Facteur de poids des objets sur la carte du véhicule.</VMF_Settings.WeightFactor>
+
+  <!-- EN: Player pawns automatically exit vehicle map. -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <VMF_Settings.AutoGetOffPlayer>Les colons du joueur quittent automatiquement la carte du véhicule.</VMF_Settings.AutoGetOffPlayer>
+
+  <!-- EN: Non-Player pawns automatically exit vehicle map. -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <VMF_Settings.AutoGetOffNonPlayer>Les autres personnages quittent automatiquement la carte du véhicule.</VMF_Settings.AutoGetOffNonPlayer>
+
+  <!-- EN: Protection from jobs not compatible with cross-map. -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <VMF_Settings.CrossMapJobProtect>Protection contre les tâches incompatibles entre cartes.</VMF_Settings.CrossMapJobProtect>
+
+  <!-- EN: Workgivers causing pawn stack issues due to the "10 jobs in one tick" error will be automatically excluded from cross-map job support.\nThis improves gameplay stability, but makes it harder to discover unsupported jobs (Unsupported jobs will be fixed if reported to the author). -->
+  <!-- Contexte: Infobulle -->
+  <VMF_Settings.CrossMapJobProtect.Tooltip>Les WorkGivers qui bloquent les colons à cause de l'erreur « 10 jobs in one tick » sont automatiquement exclus des tâches entre cartes.\nLe jeu est plus stable, mais les tâches non prises en charge sont plus difficiles à repérer (elles seront corrigées si vous les signalez à l'auteur).</VMF_Settings.CrossMapJobProtect.Tooltip>
+
+  <!-- EN: Multi-threading for path cost calculations on large vehicles. -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <VMF_Settings.ThreadingPathCost>Calcul multithread du coût des trajets sur les grands véhicules.</VMF_Settings.ThreadingPathCost>
+
+  <!-- EN: Minimum area of vehicle calculated in multi-threading. -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <VMF_Settings.MinAreaForThreading>Surface minimale de véhicule calculée en multithread.</VMF_Settings.MinAreaForThreading>
+
+  <!-- EN: Multi-threading of calculations to get closest reachable thing. -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <VMF_Settings.AsyncClosestThing>Calcul multithread de l'objet accessible le plus proche.</VMF_Settings.AsyncClosestThing>
+
+  <!-- EN: Minimum search set count calculated in multi-threading. -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <VMF_Settings.MinSearchSetCount>Taille minimale de l'ensemble de recherche calculé en multithread.</VMF_Settings.MinSearchSetCount>
+
+  <!-- EN: PUAH Patch -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <VMF_Settings.Tab.PUAHPatch>Correctif PUAH</VMF_Settings.Tab.PUAHPatch>
+
+  <!-- EN: Dynamic Patches -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <VMF_Settings.Tab.DynamicPatches>Patchs dynamiques</VMF_Settings.Tab.DynamicPatches>
+
+  <!-- EN: Enable dynamic patching. -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <VMF_Settings.EnableDynamicPatches>Activer les patchs dynamiques.</VMF_Settings.EnableDynamicPatches>
+
+  <!-- EN: Apply Harmony patches when map-enabled vehicles are present in the world. -->
+  <!-- Contexte: Infobulle -->
+  <VMF_Settings.EnableDynamicPatches.Tooltip>Applique les patchs Harmony quand des véhicules à carte sont présents dans le monde.</VMF_Settings.EnableDynamicPatches.Tooltip>
+
+  <!-- EN: Enable dynamic unpatching. -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <VMF_Settings.EnableDynamicUnpatches>Activer le retrait dynamique des patchs.</VMF_Settings.EnableDynamicUnpatches>
+
+  <!-- EN: Unapply Harmony patches when map-enabled vehicles are not present in the world. -->
+  <!-- Contexte: Infobulle -->
+  <VMF_Settings.EnableDynamicUnpatches.Tooltip>Retire les patchs Harmony quand aucun véhicule à carte n'est présent dans le monde.</VMF_Settings.EnableDynamicUnpatches.Tooltip>
+
+  <!-- EN: Dynamic patching level -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <VMF_Settings.DynamicPatchLevel>Niveau des patchs dynamiques</VMF_Settings.DynamicPatchLevel>
+
+  <!-- EN: Sensitive -->
+  <VMF_PatchLevel.Sensitive>Sensible</VMF_PatchLevel.Sensitive>
+
+  <!-- EN: Cautious -->
+  <VMF_PatchLevel.Cautious>Prudent</VMF_PatchLevel.Cautious>
+
+  <!-- EN: Safe -->
+  <VMF_PatchLevel.Safe>Coffre blindé</VMF_PatchLevel.Safe>
+
+  <!-- EN: Toggles the application of patches, including Transpilers that perform somewhat complex operations like IL index searching, and are heavy-processing. -->
+  <!-- Contexte: Infobulle -->
+  <VMF_PatchLevel.Sensitive.Tooltip>Active ou désactive les patchs, y compris les transpilers aux opérations assez complexes, comme la recherche d'index IL, et coûteuses en calcul.</VMF_PatchLevel.Sensitive.Tooltip>
+
+  <!-- EN: Toggles the application of patches, including Transpilers that are considered relatively safe, such as simple method replacements. -->
+  <!-- Contexte: Infobulle -->
+  <VMF_PatchLevel.Cautious.Tooltip>Active ou désactive les patchs, y compris les transpilers jugés relativement sûrs, comme le simple remplacement de méthodes.</VMF_PatchLevel.Cautious.Tooltip>
+
+  <!-- EN: Toggles the application of patches that can be performed safely and quickly, such as Prefixes and Postfixes. -->
+  <!-- Contexte: Infobulle -->
+  <VMF_PatchLevel.Safe.Tooltip>Active ou désactive les patchs qui s'appliquent rapidement et sans risque, comme les préfixes et postfixes.</VMF_PatchLevel.Safe.Tooltip>
+
+  <!-- EN: Refer also to roofed on base map for roofed on vehicle map.\n(Impact to performance) -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <VMF_Settings.RoofedPatch>Tenir compte aussi des toits de la carte principale pour la carte du véhicule.\n(Impact sur les performances)</VMF_Settings.RoofedPatch>
+
+</LanguageData>

@@ -1,0 +1,141 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>questName(beggarCount==1)->[beggarSingle] [seekingSingle] [alms]</li>
+    <li>questName(beggarCount>=2)->[beggarPlural] [seekingPlural] [alms]</li>
+    <li>beggarSingle->beggar</li>
+    <li>beggarSingle->vagabond</li>
+    <li>beggarSingle->drifter</li>
+    <li>beggarSingle->traveler</li>
+    <li>beggarPlural->[beggarSingle]s</li>
+    <li>seekingSingle->seeks</li>
+    <li>seekingSingle->requests</li>
+    <li>seekingSingle->wishes for</li>
+    <li>seekingSingle->desires</li>
+    <li>seekingSingle->needs</li>
+    <li>seekingSingle->hopes for</li>
+    <li>seekingPlural->seek</li>
+    <li>seekingPlural->request</li>
+    <li>seekingPlural->wish for</li>
+    <li>seekingPlural->hope for</li>
+    <li>seekingPlural->desire</li>
+    <li>seekingPlural->need</li>
+    <li>alms->alms</li>
+    <li>alms->aid</li>
+    <li>alms->charity</li>
+    <li>alms->resources</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [beggarSingle] [seekingSingle] [alms] [beggarPlural] [seekingPlural] -->
+  <Beggars_WantThing_Drugs.questNameRules.rulesStrings>
+    <li>questName(beggarCount==1)->Un [beggarSingle] [seekingSingle] [alms]</li>
+    <li>questName(beggarCount>=2)->Des [beggarPlural] [seekingPlural] [alms]</li>
+    <li>beggarSingle->mendiant</li>
+    <li>beggarSingle->vagabond</li>
+    <li>beggarSingle->errant</li>
+    <li>beggarSingle->voyageur</li>
+    <li>beggarPlural->[beggarSingle]s</li>
+    <li>seekingSingle->cherche</li>
+    <li>seekingSingle->demande</li>
+    <li>seekingSingle->implore</li>
+    <li>seekingSingle->sollicite</li>
+    <li>seekingSingle->espère</li>
+    <li>seekingSingle->réclame</li>
+    <li>seekingPlural->cherchent</li>
+    <li>seekingPlural->demandent</li>
+    <li>seekingPlural->implorent</li>
+    <li>seekingPlural->espèrent</li>
+    <li>seekingPlural->sollicitent</li>
+    <li>seekingPlural->réclament</li>
+    <li>alms->l'aumône</li>
+    <li>alms->de l'aide</li>
+    <li>alms->la charité</li>
+    <li>alms->des ressources</li>
+  </Beggars_WantThing_Drugs.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>groupLabelPlural->travelers</li>
+    <li>groupLabelSingle->traveler</li>
+    <li>travelerInfo(beggarCount==1)->This [groupLabelSingle] is</li>
+    <li>travelerInfo(beggarCount>=2)->These [groupLabelPlural] are</li>
+    <li>beggingForInfo->for x[requestedThingCount] [requestedThing_label]</li>
+    <li>traverObjective(beggarCount==1)->[beggars0_objective]</li>
+    <li>traverObjective(beggarCount>=2)->them</li>
+    <li>addiction->addiction</li>
+    <li>addiction->craving</li>
+    <li>addiction->need</li>
+    <li>time->time</li>
+    <li>time->short while</li>
+    <li>time->while</li>
+    <li>time->few days</li>
+    <li>questDescription->[approachInfo]. [requestInfo]. [claimInfo].\n\n[interactionInfo].\n\n[moveOnInfo].\n\n[travelerInfo] not part of any faction. If you wish, you can choose to kill, arrest, sell, or harvest [traverObjective], without diplomatic consequences.</li>
+    <li>approachInfo(beggarCount==1)->A poor [groupLabelSingle] named [beggars0_nameDef] is approaching looking for help</li>
+    <li>approachInfo(beggarCount>=2)->A group of poor [groupLabelPlural] are approaching looking for help</li>
+    <li>requestInfo(beggarCount==1)->[beggars0_nameDef] is begging [beggingForInfo]</li>
+    <li>requestInfo(beggarCount>=2)->The [groupLabelPlural] are begging [beggingForInfo]</li>
+    <li>claimInfo(beggarCount==1)->[beggars0_nameDef] wants the drugs to sate their [addiction] for a [time]</li>
+    <li>claimInfo(beggarCount>=2)->They want the drugs so they can sate their [addiction]s for a [time]</li>
+    <li>interactionInfo(beggarCount==1)->You can give items to [beggars0_nameDef] by selecting a colonist and right-clicking on [beggars0_objective]</li>
+    <li>interactionInfo(beggarCount>=2)->You can give items to the [groupLabelPlural] by selecting a colonist and right-clicking on [beggars0_nameDef]</li>
+    <li>moveOnInfo(beggarCount==1)->[beggars0_nameDef] will move on after [visitDurationTicks_duration]</li>
+    <li>moveOnInfo(beggarCount>=2)->The [groupLabelPlural] will move on after [visitDurationTicks_duration]</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [groupLabelSingle] [groupLabelPlural] [requestedThingCount] [requestedThing_label] [beggars0_objective] [approachInfo] [requestInfo] [claimInfo] [interactionInfo] [moveOnInfo] [travelerInfo] [traverObjective] [beggars0_nameDef] [beggingForInfo] [addiction] [time] [visitDurationTicks_duration] -->
+  <Beggars_WantThing_Drugs.questDescriptionRules.rulesStrings>
+    <li>groupLabelPlural->voyageurs</li>
+    <li>groupLabelSingle->voyageur</li>
+    <li>travelerInfo(beggarCount==1)->Ce [groupLabelSingle] n'appartient</li>
+    <li>travelerInfo(beggarCount>=2)->Ces [groupLabelPlural] n'appartiennent</li>
+    <li>beggingForInfo->[requestedThing_label] x[requestedThingCount]</li>
+    <li>traverObjective(beggarCount==1)->[beggars0_nameDef]</li>
+    <li>traverObjective(beggarCount>=2)->ces [groupLabelPlural]</li>
+    <li>addiction->manque</li>
+    <li>addiction->besoin</li>
+    <li>addiction->état de manque</li>
+    <li>time->un moment</li>
+    <li>time->un petit moment</li>
+    <li>time->quelque temps</li>
+    <li>time->quelques jours</li>
+    <li>questDescription->[approachInfo]. [requestInfo]. [claimInfo].\n\n[interactionInfo].\n\n[moveOnInfo].\n\n[travelerInfo] à aucune faction. Si vous le souhaitez, vous pouvez choisir de tuer, d'arrêter, de vendre [traverObjective] ou d'en prélever les organes, sans conséquence diplomatique.</li>
+    <li>approachInfo(beggarCount==1)->Un pauvre [groupLabelSingle] nommé [beggars0_nameDef] approche en quête d'aide</li>
+    <li>approachInfo(beggarCount>=2)->Un groupe de pauvres [groupLabelPlural] approche en quête d'aide</li>
+    <li>requestInfo(beggarCount==1)->[beggars0_nameDef] mendie [beggingForInfo]</li>
+    <li>requestInfo(beggarCount>=2)->Les [groupLabelPlural] mendient [beggingForInfo]</li>
+    <li>claimInfo(beggarCount==1)->[beggars0_nameDef] veut cette drogue pour apaiser son [addiction] pendant [time]</li>
+    <li>claimInfo(beggarCount>=2)->Ils veulent cette drogue pour apaiser leur [addiction] pendant [time]</li>
+    <li>interactionInfo(beggarCount==1)->Vous pouvez donner des objets à [beggars0_nameDef] en sélectionnant un colon, puis en faisant un clic droit sur ce personnage</li>
+    <li>interactionInfo(beggarCount>=2)->Vous pouvez donner des objets aux [groupLabelPlural] en sélectionnant un colon, puis en faisant un clic droit sur [beggars0_nameDef]</li>
+    <li>moveOnInfo(beggarCount==1)->[beggars0_nameDef] reprendra la route dans [visitDurationTicks_duration]</li>
+    <li>moveOnInfo(beggarCount>=2)->Les [groupLabelPlural] reprendront la route dans [visitDurationTicks_duration]</li>
+  </Beggars_WantThing_Drugs.questDescriptionRules.rulesStrings>
+
+  <!-- EN: 
+    <li>letterLabelBeggarsBetrayed->[groupLabelSingleOrPlural] betrayed</li>
+    <li>letterTextBeggarsBetrayed->The [groupLabelSingleOrPlural] who [wasWere] seeking your charity [hasHave] been betrayed. Colonists with charitable beliefs will be unhappy.</li>
+    <li>hasHave(beggarCount==1)->has</li>
+    <li>hasHave(beggarCount>=2)->have</li>
+    <li>wasWere(beggarCount==1)->was</li>
+    <li>wasWere(beggarCount>=2)->were</li>
+    <li>groupLabelSingleOrPlural(beggarCount==1)->traveler</li>
+    <li>groupLabelSingleOrPlural(beggarCount>=2)->travelers</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [groupLabelSingleOrPlural] [wasWere] [hasHave] -->
+  <Beggars_WantThing_Drugs.questContentRules.rulesStrings>
+    <li>letterLabelBeggarsBetrayed->[groupLabelSingleOrPlural] trahi[sPl]</li>
+    <li>letterTextBeggarsBetrayed->[leLes] [groupLabelSingleOrPlural] qui [wasWere] chercher votre charité [hasHave] été trahi[sPl]. Les colons aux croyances charitables seront mécontents.</li>
+    <li>hasHave(beggarCount==1)->a</li>
+    <li>hasHave(beggarCount>=2)->ont</li>
+    <li>wasWere(beggarCount==1)->était venu</li>
+    <li>wasWere(beggarCount>=2)->étaient venus</li>
+    <li>leLes(beggarCount==1)->Le</li>
+    <li>leLes(beggarCount>=2)->Les</li>
+    <li>sPl(beggarCount==1)-></li>
+    <li>sPl(beggarCount>=2)->s</li>
+    <li>groupLabelSingleOrPlural(beggarCount==1)->voyageur</li>
+    <li>groupLabelSingleOrPlural(beggarCount>=2)->voyageurs</li>
+  </Beggars_WantThing_Drugs.questContentRules.rulesStrings>
+
+</LanguageData>

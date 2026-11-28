@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>questName->Beggar delayed reward</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <Beggars_DelayedReward.questNameRules.rulesStrings>
+    <li>questName-&gt;Récompense différée d'un mendiant</li>
+  </Beggars_DelayedReward.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription->a delayed reward for beggar quest</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <Beggars_DelayedReward.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;une récompense différée pour une quête de mendiant</li>
+  </Beggars_DelayedReward.questDescriptionRules.rulesStrings>
+
+  <!-- EN: 
+    <li>rewardLetterLabel->Charity reward</li>
+    <li>rewardLetterText->[rewardGiver_nameDef] has contacted you. [rewardDelayTicks_duration] ago, you helped [rewardGiver_objective] in desperate circumstances.\n\nSince then, [rewardGiver_pronoun] has gotten back on [rewardGiver_possessive] feet, and now [rewardGiver_pronoun] wants to reward you properly for your help. [rewardGiver_pronoun] is sending you the following via drop pod:\n\n[listOfRewards]</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [rewardGiver_nameDef] [rewardDelayTicks_duration] [rewardGiver_objective] [rewardGiver_pronoun] [rewardGiver_possessive] [listOfRewards] -->
+  <Beggars_DelayedReward.questContentRules.rulesStrings>
+    <li>rewardLetterLabel-&gt;Récompense de la charité</li>
+    <li>rewardLetterText-&gt;[rewardGiver_nameDef] vous a contacté. Il y a [rewardDelayTicks_duration], vous lui êtes venu en aide dans une situation désespérée.\n\nDepuis, [rewardGiver_pronoun] a repris pied et souhaite maintenant vous récompenser comme il se doit pour votre aide. [rewardGiver_pronoun] vous envoie ceci par capsule de largage :\n\n[listOfRewards]</li>
+  </Beggars_DelayedReward.questContentRules.rulesStrings>
+
+</LanguageData>

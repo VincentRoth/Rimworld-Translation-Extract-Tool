@@ -1,0 +1,591 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: a shared bed -->
+  <RitualTargetBreeding>un lit partagé</RitualTargetBreeding>
+
+  <!-- EN: Overview -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <BreedingRitual.OverviewHeader>Aperçu</BreedingRitual.OverviewHeader>
+
+  <!-- EN: Any changes made to these Options will take effect immediately. It is NOT necessary to restart the game. -->
+  <BreedingRitual.OverviewPara1>Les changements de ces options prennent effet immédiatement. Il n'est PAS nécessaire de redémarrer le jeu.</BreedingRitual.OverviewPara1>
+
+  <!-- EN: Changes can be made at the main menu or during normal gameplay. It's slightly risky to make changes while a breeding ritual is in-progress, but you're welcome to try. If the ritual seems to get stuck, just Cancel it and try again. -->
+  <BreedingRitual.OverviewPara2>Les changements peuvent se faire depuis le menu principal ou en cours de partie. Il est un peu risqué de les faire pendant un rituel de procréation, mais libre à vous d'essayer. Si le rituel semble bloqué, annulez-le et réessayez.</BreedingRitual.OverviewPara2>
+
+  <!-- EN: To use this mod:\n0. The new ritual must be part of your society's ideoligion. Either start a new game, or scroll to bottom of this page for assistance\n1. Setup a Double Bed (or any equivalent, such as Royal Bed or Double Bedroll)\n2. Assign a male and female pawn to the bed (they don't need to be in a relationship)\n3. Select the bed. You'll notice a new button: "Gather for breeding"\n4. Click this button to open the Ritual planning window.\n5. Click "Begin" -->
+  <BreedingRitual.OverviewPara3>Pour utiliser ce mod :\n0. Le nouveau rituel doit faire partie de l'idéoligion de votre société. Lancez une nouvelle partie, ou faites défiler jusqu'en bas de cette page pour de l'aide\n1. Installez un lit double (ou un équivalent, comme un lit royal ou un sac de couchage double)\n2. Affectez un personnage masculin et un personnage féminin au lit (ils n'ont pas besoin d'être en couple)\n3. Sélectionnez le lit. Un nouveau bouton apparaît : « Se réunir pour la procréation »\n4. Cliquez sur ce bouton pour ouvrir la fenêtre de préparation du rituel.\n5. Cliquez sur « Commencer »</BreedingRitual.OverviewPara3>
+
+  <!-- EN: Length of the breeding ritual -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Limite: ~40 car. (EN: 29) max=40 -->
+  <BreedingRitual.LengthHeader>Durée du rituel de procréation</BreedingRitual.LengthHeader>
+
+  <!-- EN: The default length is 1 in-game hour. The participants will perform Lovin' repeatedly until the allotted time runs out, and then they'll take a nap to recover. Very brief rituals may include only a single round of Lovin', whereas a long ritual provides multiple opportunities for conception. -->
+  <BreedingRitual.LengthPara1>La durée par défaut est d'une heure de jeu. Les participants font l'amour à plusieurs reprises jusqu'à la fin du temps imparti, puis font une sieste pour récupérer. Un rituel très court peut ne comporter qu'une seule séance d'amourettes, alors qu'un long rituel offre plusieurs chances de conception.</BreedingRitual.LengthPara1>
+
+  <!-- EN: If you're powergaming then you should probably choose longer rituals. But if you care about pawns' quality-of-life (and/or realistic storytelling) then you should remember that a long ritual would be very strenous. If you want a compromise approach then you could choose a long duration BUT also ensure that participants consume performance-enhancing drugs before the ritual begins. -->
+  <BreedingRitual.LengthPara2>Si vous optimisez à fond, choisissez des rituels plus longs. Mais si vous vous souciez du bien-être des personnages (ou d'un récit réaliste), n'oubliez pas qu'un long rituel serait très éprouvant. Pour un compromis, choisissez une longue durée MAIS faites prendre aux participants des drogues stimulantes avant le début du rituel.</BreedingRitual.LengthPara2>
+
+  <!-- EN: Duration: {DURATION} hours -->
+  <!-- Conserver tels quels : {DURATION} -->
+  <BreedingRitual.LengthSlider>Durée : {DURATION} heures</BreedingRitual.LengthSlider>
+
+  <!-- EN: Arrival method -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <BreedingRitual.ArrivalHeader>Mode d'arrivée</BreedingRitual.ArrivalHeader>
+
+  <!-- EN: The ritual can't begin until both participants are in bed. The simplest option is for both of them to walk there. Alternatively, the man can bring the woman in a 'bridal carry'. -->
+  <BreedingRitual.ArrivalPara1>Le rituel ne peut pas commencer tant que les deux participants ne sont pas au lit. Le plus simple est qu'ils y aillent tous deux à pied. Sinon, l'homme peut porter la femme dans ses bras.</BreedingRitual.ArrivalPara1>
+
+  <!-- EN: Please note that both people must be CAPABLE of walking. A person is not eligible to participate if they're comatose, paralyzed, downed, etc. Bridal carry doesn't alter the rules; it's just a less-efficient form of locomotion which is included for flavor/roleplay reasons. -->
+  <BreedingRitual.ArrivalPara2>Les deux personnes doivent être CAPABLES de marcher. Une personne dans le coma, paralysée, à terre, etc. ne peut pas participer. Porter dans ses bras ne change pas les règles : c'est juste un moyen de déplacement moins efficace, ajouté pour l'ambiance et le jeu de rôle.</BreedingRitual.ArrivalPara2>
+
+  <!-- EN: How should the chosen couple go to bed? -->
+  <BreedingRitual.ArrivalPara3>Comment le couple choisi doit-il aller au lit ?</BreedingRitual.ArrivalPara3>
+
+  <!-- EN: Both pawns walk -->
+  <!-- Contexte: Option / entrée de menu -->
+  <BreedingRitual.ArrivalOption1>Les deux marchent</BreedingRitual.ArrivalOption1>
+
+  <!-- EN: Both participants walk to bed. -->
+  <!-- Contexte: Infobulle -->
+  <BreedingRitual.ArrivalOption1Tooltip>Les deux participants vont au lit à pied.</BreedingRitual.ArrivalOption1Tooltip>
+
+  <!-- EN: Man carries woman -->
+  <!-- Contexte: Option / entrée de menu -->
+  <BreedingRitual.ArrivalOption2>L'homme porte la femme</BreedingRitual.ArrivalOption2>
+
+  <!-- EN: The man will retrieve the woman and carry her to bed. -->
+  <!-- Contexte: Infobulle -->
+  <BreedingRitual.ArrivalOption2Tooltip>L'homme va chercher la femme et la porte jusqu'au lit.</BreedingRitual.ArrivalOption2Tooltip>
+
+  <!-- EN: Woman carries man -->
+  <!-- Contexte: Option / entrée de menu -->
+  <BreedingRitual.ArrivalOption3>La femme porte l'homme</BreedingRitual.ArrivalOption3>
+
+  <!-- EN: The woman will retrieve the man and carry him to bed. -->
+  <!-- Contexte: Infobulle -->
+  <BreedingRitual.ArrivalOption3Tooltip>La femme va chercher l'homme et le porte jusqu'au lit.</BreedingRitual.ArrivalOption3Tooltip>
+
+  <!-- EN: Prisoners are not officially supported. If you want to experiment then please choose an arrival method which makes sense. A prisoner is able to do Lovin' (if he's assigned to a Double Bed), but he's forbidden from leaving his cell - so he can't Bridal Carry someone unless they're standing nearby. -->
+  <BreedingRitual.ArrivalPostscript>Les prisonniers ne sont pas officiellement pris en charge. Si vous voulez essayer, choisissez un mode d'arrivée qui a du sens. Un prisonnier peut faire l'amour (s'il est affecté à un lit double), mais il n'a pas le droit de quitter sa cellule : il ne peut donc porter quelqu'un dans ses bras que si cette personne se tient à côté.</BreedingRitual.ArrivalPostscript>
+
+  <!-- EN: Spectator Policy -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <BreedingRitual.SpectatorsHeader>Politique envers les spectateurs</BreedingRitual.SpectatorsHeader>
+
+  <!-- EN: Spectators aren't actually needed for breeding rituals. They don't contribute to quality, so you might wish to exclude them completely. Alternatively, you can use an invite-only approach: each ritual plan will start with only two participants, but you can manually add spectators if you wish. -->
+  <BreedingRitual.SpectatorsPara1>Les spectateurs ne sont pas vraiment nécessaires aux rituels de procréation. Ils ne contribuent pas à la qualité : vous voudrez peut-être les exclure complètement. Vous pouvez aussi procéder sur invitation : chaque préparation de rituel commence avec seulement deux participants, et vous pouvez ajouter des spectateurs à la main si vous le souhaitez.</BreedingRitual.SpectatorsPara1>
+
+  <!-- EN: Should spectators be included in ritual planning? -->
+  <BreedingRitual.SpectatorsPara2>Inclure les spectateurs dans la préparation du rituel ?</BreedingRitual.SpectatorsPara2>
+
+  <!-- EN: Everyone is welcome -->
+  <!-- Contexte: Option / entrée de menu -->
+  <BreedingRitual.SpectatorsOption1>Tout le monde est bienvenu</BreedingRitual.SpectatorsOption1>
+
+  <!-- EN: When the Ritual planning window appears, every pawn who is ELIGIBLE to spectate will be automatically assigned as a spectator. The player can selectively remove any unwanted guests. Even under this policy, some pawns are still excluded by RimWorld game rules (such as children, prisoners, downed/berserk people, etc). -->
+  <!-- Contexte: Infobulle -->
+  <BreedingRitual.SpectatorsOption1Tooltip>Quand la fenêtre de préparation du rituel s'ouvre, chaque personnage QUI PEUT assister est automatiquement affecté comme spectateur. Le joueur peut retirer les invités indésirables. Même avec cette politique, certains personnages restent exclus par les règles de RimWorld (enfants, prisonniers, personnes à terre ou enragées, etc.).</BreedingRitual.SpectatorsOption1Tooltip>
+
+  <!-- EN: By invitation only -->
+  <!-- Contexte: Option / entrée de menu -->
+  <BreedingRitual.SpectatorsOption2>Sur invitation seulement</BreedingRitual.SpectatorsOption2>
+
+  <!-- EN: Ritual planning begins with an empty list of spectators. The player can review the list of eligible spectators and selectively add any desired guests. -->
+  <!-- Contexte: Infobulle -->
+  <BreedingRitual.SpectatorsOption2Tooltip>La préparation du rituel commence avec une liste de spectateurs vide. Le joueur peut consulter la liste des spectateurs possibles et ajouter les invités voulus.</BreedingRitual.SpectatorsOption2Tooltip>
+
+  <!-- EN: Breeding is a private affair -->
+  <!-- Contexte: Option / entrée de menu -->
+  <BreedingRitual.SpectatorsOption3>La procréation est une affaire privée</BreedingRitual.SpectatorsOption3>
+
+  <!-- EN: Spectators will NEVER be included. Only the two participants will attend. -->
+  <!-- Contexte: Infobulle -->
+  <BreedingRitual.SpectatorsOption3Tooltip>Les spectateurs ne sont JAMAIS inclus. Seuls les deux participants sont présents.</BreedingRitual.SpectatorsOption3Tooltip>
+
+  <!-- EN: Fertility adjustment -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BreedingRitual.FertilityHeader>Ajustement de la fertilité</BreedingRitual.FertilityHeader>
+
+  <!-- EN: During the breeding ritual, the couple will abide by their usual Pregnancy Approach (such as 'Avoid Pregnancy' or 'Try for Baby'). The player can use this ritual to bring together strangers, rivals, or enemies - the mod will accept any adult pawns assigned to the same bed. If the selected pawns aren't actually a couple, then their Pregnancy Approach will default to 'Normal'. -->
+  <BreedingRitual.FertilityPara1>Pendant le rituel de procréation, le couple suit son approche habituelle de la grossesse (comme « éviter la grossesse » ou « essayer d'avoir un bébé »). Le joueur peut utiliser ce rituel pour réunir des inconnus, des rivaux ou des ennemis : le mod accepte n'importe quels personnages adultes affectés au même lit. Si les personnages choisis ne forment pas vraiment un couple, leur approche de la grossesse est « normale » par défaut.</BreedingRitual.FertilityPara1>
+
+  <!-- EN: I expect that players will usually select an actual couple to participate in the ritual. But the existing couple's approach might have been set to 'Avoid Pregnancy' at some point in the past. -->
+  <BreedingRitual.FertilityPara2>Je pense que les joueurs choisiront en général un vrai couple pour participer au rituel. Mais l'approche de ce couple a pu être réglée sur « éviter la grossesse » à un moment donné.</BreedingRitual.FertilityPara2>
+
+  <!-- EN: The theme of this mod is the enthusiastic celebration of babymaking. It doesn't really fit the tone if participants are hesitant about the possibility of having a child. Therefore we can temporarily force the couple to 'Try for Baby' until the ritual is complete. Alternatively, we can apply a cheat which bypasses fertility calculations and ensures conception (even for sterile pawns). -->
+  <BreedingRitual.FertilityPara3>Ce mod célèbre avec enthousiasme la conception d'enfants. Des participants hésitants à l'idée d'avoir un enfant ne collent pas vraiment au ton. On peut donc forcer temporairement le couple à « essayer d'avoir un bébé » jusqu'à la fin du rituel. On peut aussi appliquer une triche qui contourne les calculs de fertilité et garantit la conception (même pour des personnages stériles).</BreedingRitual.FertilityPara3>
+
+  <!-- EN: Should we influence the chance of conception during a ritual? -->
+  <BreedingRitual.FertilityPara4>Influer sur la chance de conception pendant un rituel ?</BreedingRitual.FertilityPara4>
+
+  <!-- EN: Normal -->
+  <!-- Contexte: Option / entrée de menu -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <BreedingRitual.FertilityOption1>Normal</BreedingRitual.FertilityOption1>
+
+  <!-- EN: The couple will use their usual approach. -->
+  <!-- Contexte: Infobulle -->
+  <BreedingRitual.FertilityOption1Tooltip>Le couple suit son approche habituelle.</BreedingRitual.FertilityOption1Tooltip>
+
+  <!-- EN: Try for Baby -->
+  <!-- Contexte: Option / entrée de menu -->
+  <BreedingRitual.FertilityOption2>Essayer d'avoir un bébé</BreedingRitual.FertilityOption2>
+
+  <!-- EN: A couple will always 'Try for Baby' during a breeding ritual (400% boost) but will revert to their normal approach afterwards. -->
+  <!-- Contexte: Infobulle -->
+  <BreedingRitual.FertilityOption2Tooltip>Pendant un rituel de procréation, le couple choisit toujours « essayer d'avoir un bébé » (bonus de 400 %), puis revient à son approche habituelle.</BreedingRitual.FertilityOption2Tooltip>
+
+  <!-- EN: Conception guaranteed (CHEAT) -->
+  <!-- Contexte: Option / entrée de menu -->
+  <BreedingRitual.FertilityOption3>Conception garantie (TRICHE)</BreedingRitual.FertilityOption3>
+
+  <!-- EN: A couple will always conceive during a breeding ritual, even if both of them are completely sterile. THIS IS A CHEAT! -->
+  <!-- Contexte: Infobulle -->
+  <BreedingRitual.FertilityOption3Tooltip>Un couple conçoit toujours pendant un rituel de procréation, même si les deux sont totalement stériles. C'EST DE LA TRICHE !</BreedingRitual.FertilityOption3Tooltip>
+
+  <!-- EN: Single pregnancy check? -->
+  <BreedingRitual.FertilitySinglePregCheck>Un seul test de grossesse ?</BreedingRitual.FertilitySinglePregCheck>
+
+  <!-- EN: In RimWorld, each pawn performs an independent Lovin' job. This job is usually (but not always) synchronized with their partner's job. When the job finishes, the pawn gains a happy memory and performs an RNG check for pregnancy. Thus, each round of Lovin' generates TWO simultaneous opportunities for conception. That seems like a mistake. The mod can correct it, ensuring that ritual Lovin' yields one RNG roll instead of two (the number of happy memories is unchanged).\n\nPlease keep this option in mind when viewing reports. If the mod reports that a couple performed FOUR rounds of Lovin' during a breeding ceremony, and this option is switched off, then the game probably made EIGHT conception checks. -->
+  <!-- Contexte: Infobulle -->
+  <BreedingRitual.FertilitySinglePregCheckTooltip>Dans RimWorld, chaque personnage accomplit sa propre tâche d'amourettes. Cette tâche est généralement (mais pas toujours) synchronisée avec celle du partenaire. À la fin de la tâche, le personnage gagne un souvenir heureux et fait un tirage aléatoire de grossesse. Chaque séance d'amourettes donne donc DEUX chances simultanées de conception, ce qui semble être une erreur. Le mod peut corriger cela, pour que les amourettes du rituel ne donnent qu'un seul tirage au lieu de deux (le nombre de souvenirs heureux ne change pas).\n\nGardez cette option en tête en lisant les rapports. Si le mod indique qu'un couple a fait QUATRE séances d'amourettes pendant une cérémonie et que cette option est désactivée, le jeu a sans doute fait HUIT tests de conception.</BreedingRitual.FertilitySinglePregCheckTooltip>
+
+  <!-- EN: Stats influence Lovin? -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <BreedingRitual.FertilityStatBasedLovin>Les stats influent sur les amourettes ?</BreedingRitual.FertilityStatBasedLovin>
+
+  <!-- EN: The duration of a Lovin' action is random (anywhere from 250 ticks to 2750). This mod can reduce the randomness, making it much more stats-based. ↑Moving↑ ↑Manipulation↑ ↑Consciousness↑ and ↓Pain↓ are considered, so the player can obtain better outcomes via drugs (or bionics, magic, etc).\n\nThe revised calculation doesn't change fertility, but it allows healthier pawns to complete the task more quickly (alternatively: you might imagine that they're RECOVERING more quickly). Thus a healthy pawn will have more opportunities for conception within the same ritual timeframe.\n\nThis policy is applied ONLY during the breeding ritual. Normal Lovin' is assumed to be casual and spontaneous rather than results-focused. Uncheck this box to use the vanilla (i.e. fully random) duration for Lovin'. -->
+  <!-- Contexte: Infobulle -->
+  <BreedingRitual.FertilityStatBasedLovinTooltip>La durée d'une séance d'amourettes est aléatoire (de 250 à 2750 ticks). Ce mod peut réduire ce hasard et la baser bien plus sur les stats. ↑Mouvement↑ ↑Manipulation↑ ↑Conscience↑ et ↓Douleur↓ sont pris en compte : le joueur peut donc obtenir de meilleurs résultats avec des drogues (ou des bioniques, de la magie, etc.).\n\nCe calcul ne change pas la fertilité, mais permet aux personnages en meilleure santé de terminer plus vite (ou, si vous préférez, de RÉCUPÉRER plus vite). Un personnage en bonne santé aura donc plus de chances de conception dans le même laps de temps.\n\nCette règle s'applique SEULEMENT pendant le rituel de procréation. Les amourettes ordinaires sont censées être spontanées plutôt que centrées sur le résultat. Décochez cette case pour garder la durée du jeu de base (entièrement aléatoire).</BreedingRitual.FertilityStatBasedLovinTooltip>
+
+  <!-- EN: Respect 'Avoid Pregnancy'? -->
+  <BreedingRitual.FertilityAvoidPregnancy>Respecter « éviter la grossesse » ?</BreedingRitual.FertilityAvoidPregnancy>
+
+  <!-- EN: Although this mod focuses on procreation, players might choose to perform rituals of a more 'ceremonial' nature. Perhaps certain dignitaries are obliged to participate in a fertility rite (to ensure a bountiful harvest in the coming year). If those people are currently in poor health (and/or if food is very scarce) then an actual pregnancy might be unwelcome.\n\nWhen this box is checked, the mod will respect a couple's 'Avoid Pregnancy' decision and will not override it. -->
+  <!-- Contexte: Infobulle -->
+  <BreedingRitual.FertilityAvoidPregnancyTooltip>Bien que ce mod soit centré sur la procréation, les joueurs peuvent choisir des rituels plus « cérémoniels ». Certains dignitaires doivent peut-être participer à un rite de fertilité (pour assurer une récolte abondante l'année suivante). Si ces personnes sont en mauvaise santé (ou si la nourriture manque), une vraie grossesse serait malvenue.\n\nSi cette case est cochée, le mod respecte la décision « éviter la grossesse » d'un couple et ne la remplace pas.</BreedingRitual.FertilityAvoidPregnancyTooltip>
+
+  <!-- EN: Please note that only the *participants* in the ritual are impacted. Other pawns can perform Lovin' while the ritual is ongoing, but they won't be influenced by the policy adjustment. -->
+  <BreedingRitual.FertilityPostscript>Seuls les *participants* au rituel sont concernés. D'autres personnages peuvent faire l'amour pendant le rituel, mais l'ajustement ne s'applique pas à eux.</BreedingRitual.FertilityPostscript>
+
+  <!-- EN: Cooldown policy -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <BreedingRitual.CooldownHeader>Politique de temps de recharge</BreedingRitual.CooldownHeader>
+
+  <!-- EN: For balance reasons, I recommend placing a usage restriction on this ritual. It's possible for the ritual to invoke the abilities of your ideoligion Leader, putting them on cooldown. Until the cooldown is completed, you'll be unable to perform the ritual again. You won't be able to perform the ritual AT ALL if your society doesn't yet have a Leader. Effectively, you'll need to 'spend' one usage of [Combat Command] or [Work Drive] in order to start this ritual. -->
+  <!-- Conserver tels quels : [Combat Command] [Work Drive] -->
+  <BreedingRitual.CooldownPara1>Pour l'équilibre, je conseille de limiter l'usage de ce rituel. Le rituel peut faire appel aux pouvoirs du chef de votre idéoligion, ce qui les met en recharge. Tant que la recharge n'est pas terminée, vous ne pourrez pas refaire le rituel. Vous ne pourrez PAS DU TOUT l'accomplir si votre société n'a pas encore de chef. En pratique, il faudra « dépenser » une utilisation de [commandement] ou d'[encouragement au travail] pour lancer ce rituel.</BreedingRitual.CooldownPara1>
+
+  <!-- EN: You can optionally switch this duty so that it impacts the Moral Guide instead. Thus, you'll be sacrificing a [Preach Health] or [Conversion] for each breeding ritual. Neither the Leader nor the Moral Guide needs to actually ATTEND the ritual; they just take a moment to give it their blessing. -->
+  <!-- Conserver tels quels : [Preach Health] [Conversion] -->
+  <BreedingRitual.CooldownPara2>Vous pouvez aussi faire peser cette charge sur le guide spirituel. Vous sacrifierez alors un [prêche de soin] ou une [conversion] pour chaque rituel de procréation. Ni le chef ni le guide spirituel n'ont besoin d'ASSISTER au rituel ; ils prennent juste un moment pour le bénir.</BreedingRitual.CooldownPara2>
+
+  <!-- EN: Why? Well, pawns normally decide when to do Lovin' and they'll do it only with people they love. Therefore RimWorld treats it as a positive experience. The Breeding ritual makes it into a duty that pawns are forced to perform. Players might pair unhappy pawns together, using a few hours of Lovin' to improve their Mood (instead of properly addressing the pawns' needs). In-universe, we could imagine the Moral Guide PERSUADING the chosen couple to participate "for the good of the tribe." The ritual would therefore be analogous to the [Reassure] ability - and it ought to be subject to the same cooldown system. -->
+  <!-- Conserver tels quels : [Reassure] -->
+  <BreedingRitual.CooldownPara3>Pourquoi ? Normalement, les personnages décident eux-mêmes quand faire l'amour, et seulement avec ceux qu'ils aiment. RimWorld le traite donc comme une expérience positive. Le rituel de procréation en fait un devoir imposé. Des joueurs pourraient mettre ensemble des personnages malheureux et se servir de quelques heures d'amourettes pour améliorer leur humeur (au lieu de répondre vraiment à leurs besoins). Dans l'univers du jeu, on peut imaginer le guide spirituel CONVAINCRE le couple choisi de participer « pour le bien de la tribu ». Le rituel serait donc comparable au pouvoir de [réassurance], et devrait être soumis au même système de recharge.</BreedingRitual.CooldownPara3>
+
+  <!-- EN: If this sounds like too much hassle then you're free to ignore it. By default, the ritual can be started at any time - and it can be repeated as often as you wish. -->
+  <BreedingRitual.CooldownPara4>Si cela vous semble trop contraignant, libre à vous de l'ignorer. Par défaut, le rituel peut être lancé à tout moment, aussi souvent que vous le voulez.</BreedingRitual.CooldownPara4>
+
+  <!-- EN: Whose special abilities should be invoked by the breeding ritual? -->
+  <BreedingRitual.CooldownPara5>Les pouvoirs de qui le rituel de procréation doit-il mobiliser ?</BreedingRitual.CooldownPara5>
+
+  <!-- EN: Nobody (unlimited usage) -->
+  <!-- Contexte: Option / entrée de menu -->
+  <BreedingRitual.CooldownOption1>Personne (utilisation illimitée)</BreedingRitual.CooldownOption1>
+
+  <!-- EN: The ritual can be performed whenever the player decides to do so. -->
+  <!-- Contexte: Infobulle -->
+  <BreedingRitual.CooldownOption1Tooltip>Le rituel peut être accompli quand le joueur le décide.</BreedingRitual.CooldownOption1Tooltip>
+
+  <!-- EN: Leader -->
+  <!-- Contexte: Option / entrée de menu -->
+  <!-- Auto (mémoire de traduction, autre mod : andromeda.usefulmarks) : à relire -->
+  <BreedingRitual.CooldownOption2>Chef</BreedingRitual.CooldownOption2>
+
+  <!-- EN: The ritual depends on the Leader's ability cooldown. -->
+  <!-- Contexte: Infobulle -->
+  <BreedingRitual.CooldownOption2Tooltip>Le rituel dépend de la recharge du pouvoir du chef.</BreedingRitual.CooldownOption2Tooltip>
+
+  <!-- EN: Moral Guide -->
+  <!-- Contexte: Option / entrée de menu -->
+  <BreedingRitual.CooldownOption3>Guide spirituel</BreedingRitual.CooldownOption3>
+
+  <!-- EN: The ritual depends on the Moral Guide's ability cooldown. -->
+  <!-- Contexte: Infobulle -->
+  <BreedingRitual.CooldownOption3Tooltip>Le rituel dépend de la recharge du pouvoir du guide spirituel.</BreedingRitual.CooldownOption3Tooltip>
+
+  <!-- EN: Unfortunately, if you saved the game while the ritual was currently on cooldown ... then that cooldown will need to run out naturally. All *subsequent* uses of the ritual will follow your newly-selected policy. -->
+  <BreedingRitual.CooldownPostscript>Malheureusement, si vous avez enregistré la partie pendant la recharge du rituel... cette recharge devra se terminer normalement. Toutes les utilisations *suivantes* du rituel suivront la nouvelle politique choisie.</BreedingRitual.CooldownPostscript>
+
+  <!-- EN: Psybreeding -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <BreedingRitual.PsybreedingHeader>Psychoprocréation</BreedingRitual.PsybreedingHeader>
+
+  <!-- EN: Psybreeding is a variation on the normal breeding ritual. The couple must already be psychically bonded to each other, and one of them must be a psycaster. The ritual will expend all of their psyfocus as the couple attempts to achieve a perfect union of body and mind. If they succeed (i.e. they conceive a child) then the partner's latent psy abilities will be awakened. -->
+  <BreedingRitual.PsybreedingPara1>La psychoprocréation est une variante du rituel de procréation normal. Le couple doit déjà être lié psychiquement, et l'un des deux doit être psycho-sensible. Le rituel consomme toute leur concentration psychique pendant que le couple tente d'atteindre une union parfaite du corps et de l'esprit. S'ils réussissent (c'est-à-dire s'ils conçoivent un enfant), les capacités psychiques latentes du partenaire s'éveillent.</BreedingRitual.PsybreedingPara1>
+
+  <!-- EN: This is meant to be a major ordeal. It will require a lot of time for preparation (i.e. meditating to gather psyfocus), execution (i.e. bedroom activities), and recovery. Unlike a standard breeding (which includes many rounds of Lovin'), the couple will perform only one hours-long Lovin' action. Players should take care that no interruptions occur, lest the entire ritual be wasted. -->
+  <BreedingRitual.PsybreedingPara2>C'est censé être une épreuve majeure. Il faudra beaucoup de temps pour la préparation (méditer pour accumuler de la concentration psychique), l'exécution (les activités de la chambre) et la récupération. Contrairement à une procréation normale (avec de nombreuses séances d'amourettes), le couple ne fait qu'une seule séance de plusieurs heures. Veillez à éviter toute interruption, sinon le rituel entier serait perdu.</BreedingRitual.PsybreedingPara2>
+
+  <!-- EN: If you use the stats-based Lovin' (scroll up to find it) then young and healthy pawns will be more productive breeders - because they can complete several rounds of Lovin' per hour. This advantage doesn't apply during Psybreeding; it's inherently *slow* and it relies on a skilled psycaster (who is presumably older). You can decide which of these rituals fits your playstyle - or include both and choose whichever one best fits your couple. -->
+  <BreedingRitual.PsybreedingPara3>Si vous utilisez les amourettes basées sur les stats (plus haut), les personnages jeunes et en bonne santé procréeront mieux, car ils peuvent faire plusieurs séances par heure. Cet avantage ne s'applique pas à la psychoprocréation : elle est lente par nature et repose sur un psycho-sensible expérimenté (sans doute plus âgé). À vous de voir quel rituel convient à votre façon de jouer, ou d'inclure les deux et de choisir celui qui convient le mieux à chaque couple.</BreedingRitual.PsybreedingPara3>
+
+  <!-- EN: Spectators are allowed to attend a Psybreeding ritual, but they don't really fit the theme. If the normal ritual is a raucous communal celebration of life and hope, then this one is a private affirmation of a couple's connection to each other and the sharing of a gift. If you wish to include spectators while preserving the 'Psy' theme, there's an option for spectators to meditate instead of dancing. -->
+  <BreedingRitual.PsybreedingPara4>Les spectateurs peuvent assister à une psychoprocréation, mais ils ne collent pas vraiment au thème. Si le rituel normal est une célébration collective et bruyante de la vie et de l'espoir, celui-ci est une affirmation intime du lien d'un couple et du partage d'un don. Pour inclure des spectateurs tout en gardant le thème « psychique », une option les fait méditer au lieu de danser.</BreedingRitual.PsybreedingPara4>
+
+  <!-- EN: You can reduce the psyfocus threshold to 0 if you want, but remember that a psycaster is still required. Any psycaster who participates in this ritual will gradually expend ALL of their accumulated psyfocus - the idea is that the couple pours everything into the strengthening of their bond and the spark of a new life. -->
+  <BreedingRitual.PsybreedingPara5>Vous pouvez réduire le seuil de concentration psychique à 0, mais un psycho-sensible reste nécessaire. Tout psycho-sensible qui participe à ce rituel dépense peu à peu TOUTE sa concentration psychique accumulée : l'idée est que le couple consacre tout au renforcement de son lien et à l'étincelle d'une nouvelle vie.</BreedingRitual.PsybreedingPara5>
+
+  <!-- EN: Remember that accumulated psyfocus decays over time. If you set the threshold VERY high then your psycaster could fall below the limit when he stops for a snack enroute to the ritual site. It's okay to set a high threshold for thematic reasons but then reduce it slightly for gameplay reasons. -->
+  <BreedingRitual.PsybreedingPara6>La concentration psychique accumulée diminue avec le temps. Si vous réglez un seuil TRÈS élevé, votre psycho-sensible pourrait passer sous la limite en s'arrêtant grignoter en route vers le lieu du rituel. Un seuil élevé est acceptable pour l'ambiance, mais baissez-le un peu pour le gameplay.</BreedingRitual.PsybreedingPara6>
+
+  <!-- EN: If you feel that this feature is lore-unfriendly and/or overpowered, then you can simply leave it out of your ideoligion. Like the breeding ritual, psybreeding will NEVER be randomly included during Ideoligion generation. If you want to use it but feel it's slightly overpowered, then you can make it riskier by adding Neural Heat. The slider below specifies the TOTAL amount accrued over the ritual - therefore a long ritual will be safer because it allows more time for Heat to dissipate. -->
+  <BreedingRitual.PsybreedingPara7>Si cette fonction vous semble incohérente avec l'univers ou trop puissante, ne l'incluez simplement pas dans votre idéoligion. Comme le rituel de procréation, la psychoprocréation n'est JAMAIS incluse au hasard lors de la génération d'une idéoligion. Si vous voulez l'utiliser mais la trouvez un peu trop puissante, rendez-la plus risquée en ajoutant de l'échauffement neuronal. Le curseur ci-dessous indique la quantité TOTALE accumulée pendant le rituel : un long rituel sera donc plus sûr, car l'échauffement a plus de temps pour se dissiper.</BreedingRitual.PsybreedingPara7>
+
+  <!-- EN: When using neural heat, don't forget the limiter switch! The ritual will automatically be cancelled if a participant reaches their limit with their safety switch ON. Flicking the switch OFF may allow the ritual to finish - but your psycaster could suffer injuries as a result. Any gear, genes, or effects which reduce incoming Neural Heat (such as eltex robes) will make the ritual more manageable. -->
+  <BreedingRitual.PsybreedingPara8>Avec l'échauffement neuronal, n'oubliez pas le limiteur ! Le rituel est automatiquement annulé si un participant atteint sa limite avec le limiteur ACTIVÉ. Le DÉSACTIVER peut permettre de terminer le rituel, mais votre psycho-sensible pourrait en être blessé. Tout équipement, gène ou effet qui réduit l'échauffement neuronal reçu (comme les robes en eltex) rendra le rituel plus gérable.</BreedingRitual.PsybreedingPara8>
+
+  <!-- EN: Require psybond? -->
+  <BreedingRitual.PsybreedingRequirePsybond>Exiger un lien psychique ?</BreedingRitual.PsybreedingRequirePsybond>
+
+  <!-- EN: This ritual is based on the concept of psychic bonding, but that Gene is quite rare in the vanilla game. If you're running mods then it may be more accessible. There's also a debug option (scroll to bottom) which will psybond a couple for testing purposes.\n\nUncheck this box if you want the ritual to be available to any couple regardless of genes or bonds. -->
+  <!-- Contexte: Infobulle -->
+  <BreedingRitual.PsybreedingRequirePsybondTooltip>Ce rituel repose sur l'idée de lien psychique, mais ce gène est assez rare dans le jeu de base. Avec des mods, il peut être plus accessible. Une option de débogage (en bas) lie aussi psychiquement un couple pour les tests.\n\nDécochez cette case pour rendre le rituel accessible à tout couple, quels que soient ses gènes ou ses liens.</BreedingRitual.PsybreedingRequirePsybondTooltip>
+
+  <!-- EN: Psyboosted fertility? -->
+  <BreedingRitual.PsybreedingBoostFertility>Fertilité renforcée psychiquement ?</BreedingRitual.PsybreedingBoostFertility>
+
+  <!-- EN: This ritual calls on the couple to unite their minds, focusing intensively on the goal of conception. To reflect this, the mod applies a fertility boost equal to the sum of their Psychic Sensitivity stats. A couple with normal sensitivity would receive a 200% boost. Note that the Breeding Ritual policy (such as mandatory 'Try for Baby') applies to this ritual as well.\n\nUncheck this box to omit the special psy-boost. -->
+  <!-- Contexte: Infobulle -->
+  <BreedingRitual.PsybreedingBoostFertilityTooltip>Ce rituel demande au couple d'unir ses esprits, en se concentrant intensément sur la conception. Pour le refléter, le mod applique un bonus de fertilité égal à la somme de leurs sensibilités psychiques. Un couple de sensibilité normale recevrait un bonus de 200 %. La politique du rituel de procréation (comme « essayer d'avoir un bébé » imposé) s'applique aussi à ce rituel.\n\nDécochez cette case pour supprimer ce bonus psychique.</BreedingRitual.PsybreedingBoostFertilityTooltip>
+
+  <!-- EN: Spectators meditate? -->
+  <BreedingRitual.PsybreedingSpectatorMeditation>Les spectateurs méditent ?</BreedingRitual.PsybreedingSpectatorMeditation>
+
+  <!-- EN: Spectators can be made to meditate instead of dancing. Please remember to create a few Meditation Spots near the ritual bed (the spots don't need to be assigned; spectators will grab them opportunistically). Spectator meditation does not influence ritual quality; it's intended to be used for aesthetic or thematic purposes. -->
+  <!-- Contexte: Infobulle -->
+  <BreedingRitual.PsybreedingSpectatorMeditationTooltip>Les spectateurs peuvent méditer au lieu de danser. Pensez à créer quelques lieux de méditation près du lit du rituel (ils n'ont pas besoin d'être attribués ; les spectateurs les prennent au passage). La méditation des spectateurs n'influe pas sur la qualité du rituel ; elle sert à l'esthétique ou à l'ambiance.</BreedingRitual.PsybreedingSpectatorMeditationTooltip>
+
+  <!-- EN: Psychic VFX? -->
+  <BreedingRitual.PsybreedingRippleVFX>Effets psychiques ?</BreedingRitual.PsybreedingRippleVFX>
+
+  <!-- EN: The psybreeding ritual can display a visual "Ripple" effect, similar to the Bestowing ceremony. This is purely cosmetic; it has no impact on the participants or spectators. Uncheck this box to omit it. -->
+  <!-- Contexte: Infobulle -->
+  <BreedingRitual.PsybreedingRippleVFXTooltip>Le rituel de psychoprocréation peut afficher un effet visuel d'« onde », semblable à celui de la cérémonie de promotion. C'est purement esthétique : sans effet sur les participants ni sur les spectateurs. Décochez cette case pour le supprimer.</BreedingRitual.PsybreedingRippleVFXTooltip>
+
+  <!-- EN: Psyfocus needed to begin: {QUANTITY} -->
+  <!-- Conserver tels quels : {QUANTITY} -->
+  <BreedingRitual.PsybreedingPsyfocusCost>Concentration psychique nécessaire pour commencer : {QUANTITY}</BreedingRitual.PsybreedingPsyfocusCost>
+
+  <!-- EN: Neural heat: {QUANTITY} -->
+  <!-- Conserver tels quels : {QUANTITY} -->
+  <BreedingRitual.PsybreedingNeuralHeat>Échauffement neuronal : {QUANTITY}</BreedingRitual.PsybreedingNeuralHeat>
+
+  <!-- EN: Anima Breeding -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <BreedingRitual.AnimabreedingHeader>Animaprocréation</BreedingRitual.AnimabreedingHeader>
+
+  <!-- EN: Anima Breeding splices reproduction into the anima linking ritual. You must prepare for the ritual by meditating at the anima tree. The mod has no impact on this preparation. It will require dozens of man-hours, so you're welcome to include the whole tribe. The participants don't actually need to be involved in this preparatory work, although they probably SHOULD (for narrative/flavor reasons). -->
+  <BreedingRitual.AnimabreedingPara1>L'animaprocréation greffe la reproduction sur le rituel de connexion à l'arbre anima. Préparez le rituel en méditant à l'arbre anima. Le mod ne change rien à cette préparation. Elle demandera des dizaines d'heures de travail : n'hésitez pas à y mettre toute la tribu. Les participants n'ont pas besoin de prendre part à ce travail préparatoire, mais ils DEVRAIENT sans doute le faire (pour le récit et l'ambiance).</BreedingRitual.AnimabreedingPara1>
+
+  <!-- EN: You must then setup a bed near the Anima tree. A double sleeping spot is the most thematically-appropriate option, since it can be placed amidst the meadow of anima grass. If you use a constructed bed, then take care not to destroy any anima grass. Assign the bed to the two participants as usual. When the bed is selected, you'll see a button for the Anima breeding ritual alongside the usual Breeding ritual button. Remember that your society must possess the Anima breeding precept (if you don't want to start a new game, use the Debug buttons at the bottom of this page). -->
+  <BreedingRitual.AnimabreedingPara2>Installez ensuite un lit près de l'arbre anima. Un lieu de couchage double est le plus adapté au thème, car il peut être placé au milieu de la prairie d'herbe anima. Si vous utilisez un lit construit, veillez à ne détruire aucune herbe anima. Affectez le lit aux deux participants comme d'habitude. En sélectionnant le lit, vous verrez un bouton pour le rituel d'animaprocréation à côté du bouton habituel du rituel de procréation. Votre société doit posséder le précepte d'animaprocréation (si vous ne voulez pas recommencer une partie, utilisez les boutons de débogage en bas de cette page).</BreedingRitual.AnimabreedingPara2>
+
+  <!-- EN: The ritual is intended to be very expensive (its default cost is equivalent to a Psylink level) so you should probably use it for couples who CANNOT reproduce conventionally. Infertile couples are the obvious example, but gay and lesbian couples can also conceive via anima breeding. The participants are praying to the Anima tree for a miracle; use the options below to decide which kinds of miracles are allowed (post-menopausal pregnancy? parthenogenesis? mpreg?). Please remember that pregnancy will proceed naturally. You can arrange a miraculous conception for a 90-year-old woman, but it's unlikely that she'll survive the stress of childbirth - especially in a low-tech tribal society. -->
+  <BreedingRitual.AnimabreedingPara3>Le rituel est censé être très coûteux (son coût par défaut équivaut à un niveau de lien psychique) : réservez-le plutôt aux couples qui NE PEUVENT PAS se reproduire normalement. Les couples infertiles en sont l'exemple évident, mais les couples gays et lesbiens peuvent aussi concevoir par animaprocréation. Les participants prient l'arbre anima pour obtenir un miracle ; les options ci-dessous décident quels miracles sont permis (grossesse après la ménopause ? parthénogenèse ? grossesse masculine ?). La grossesse suivra ensuite son cours naturel. Vous pouvez arranger une conception miraculeuse pour une femme de 90 ans, mais elle a peu de chances de survivre à l'accouchement, surtout dans une société tribale peu avancée.</BreedingRitual.AnimabreedingPara3>
+
+  <!-- EN: Unlike most breeding rituals, spectators play a significant role here. The ritual reflects the combined hopes of the whole tribe (as embodied in the meadow of anima grass that has grown in response to their prayers). It also uses the "refund" mechanism from the Anima linking ritual - each spectator reduces the cost of the ritual, preserving some anima grass. If your tribe has been praying to the tree then you probably have Meditation Spots setup nearby; these will be used automatically during the ritual. If you're bringing in extra spectators then remember to setup a few more Spots for them. Non-tribal spectators are allowed. -->
+  <BreedingRitual.AnimabreedingPara4>Contrairement à la plupart des rituels de procréation, les spectateurs jouent ici un rôle important. Le rituel reflète les espoirs de toute la tribu (incarnés par la prairie d'herbe anima qui a poussé en réponse à leurs prières). Il reprend aussi le mécanisme de « remboursement » du rituel de connexion à l'arbre anima : chaque spectateur réduit le coût du rituel, ce qui préserve un peu d'herbe anima. Si votre tribu a prié à l'arbre, vous avez sans doute installé des lieux de méditation à proximité ; ils seront utilisés automatiquement pendant le rituel. Si vous faites venir des spectateurs en plus, installez quelques lieux de plus pour eux. Les spectateurs non tribaux sont autorisés.</BreedingRitual.AnimabreedingPara4>
+
+  <!-- EN: Because this is an expensive ritual, it provides an adjustable fertility boost. If you max out the slider then it's treated as Guaranteed Success - like the Cheat option above, it bypasses fertility entirely and forces conception to occur. Homosexual couples are able to conceive during anima breeding even without this cheat; a lesbian couple will have the same chance of conception as a hetero couple. The anima tree magically overcomes biological barriers, allowing the participants to mingle genes. -->
+  <BreedingRitual.AnimabreedingPara5>Ce rituel étant coûteux, il offre un bonus de fertilité réglable. Au maximum, il est traité comme un succès garanti : comme la triche ci-dessus, il contourne entièrement la fertilité et force la conception. Les couples homosexuels peuvent concevoir pendant l'animaprocréation même sans cette triche ; un couple lesbien aura la même chance de conception qu'un couple hétérosexuel. L'arbre anima surmonte par magie les barrières biologiques et permet aux participants de mêler leurs gènes.</BreedingRitual.AnimabreedingPara5>
+
+  <!-- EN: This options may be confusing at first glance, because the ritual is intended to be very flexible. You could use it to create children parthenogenetically (or via mystical sapphic practices) within an all-female tribe. It might help with storytelling for trans or intersex characters. It could fulfill gender equality ethics - by allowing both partners in a heterosexual couple to bear children simultaneously. You could ignore the game-mechanics and use it "narratively" instead - perhaps fiancés in an animist society cannot be married until they've lain together beneath the Anima Tree and received its blessing. Let me know if there are additional gameplay scenarios that the mod should be extended to support. -->
+  <BreedingRitual.AnimabreedingPara6>Ces options peuvent sembler déroutantes au premier abord, car le rituel se veut très souple. Vous pourriez l'utiliser pour créer des enfants par parthénogenèse (ou par des pratiques saphiques mystiques) dans une tribu entièrement féminine. Il peut aider à raconter l'histoire de personnages trans ou intersexes. Il peut répondre à une éthique d'égalité des sexes, en permettant aux deux partenaires d'un couple hétérosexuel de porter un enfant en même temps. Vous pourriez aussi ignorer les mécanismes du jeu et l'utiliser « pour le récit » : dans une société animiste, des fiancés ne pourraient peut-être se marier qu'après s'être unis sous l'arbre anima et avoir reçu sa bénédiction. Dites-moi s'il y a d'autres scénarios de jeu que le mod devrait prendre en charge.</BreedingRitual.AnimabreedingPara6>
+
+  <!-- EN: Unlike a normal Breeding ritual, the planning window for animabreeding allows you to rearrange the participants. This is important! The first assignee ("Lover") will donate genes while the second ("Childbearer") will gestate the resulting embryo. There's also an option to make the affair bi-directional - giving BOTH participants the chance to become pregnant. Please remember that Anima trees dislike artificial structures; you should probably remove your bed after the ritual has concluded (note: sleeping spots are harmless and can be left in-place permanently). -->
+  <BreedingRitual.AnimabreedingPara7>Contrairement à un rituel de procréation normal, la fenêtre de préparation de l'animaprocréation permet de réorganiser les participants. C'est important ! Le premier affecté (« amant ») donne ses gènes, tandis que le second (« porteur ») porte l'embryon. Une option rend aussi l'union réciproque, en donnant aux DEUX participants une chance de tomber enceinte. Les arbres anima n'aiment pas les structures artificielles : retirez plutôt votre lit après le rituel (les lieux de couchage sont inoffensifs et peuvent rester en place définitivement).</BreedingRitual.AnimabreedingPara7>
+
+  <!-- EN: The anima breeding ritual applies a multiplicative boost to fertility calculations. If the boost is maxed out (1000%), then the mod will skip all fertility math and simply provide a guaranteed conception. Assume that the Anima performs some sort of miracle which can ignore/bypass minor inconveniences (such as vasectomy or menopause). If you'd prefer *not* to adjust the odds, you can disable the boost by setting the slider to its minimum (100%). -->
+  <BreedingRitual.AnimabreedingFertilityBoost>Le rituel d'animaprocréation applique un bonus multiplicatif aux calculs de fertilité. Si le bonus est au maximum (1000 %), le mod saute tous les calculs de fertilité et garantit la conception. On suppose que l'arbre anima accomplit une sorte de miracle capable d'ignorer de petits obstacles (comme une vasectomie ou la ménopause). Si vous préférez *ne pas* modifier les chances, désactivez le bonus en réglant le curseur au minimum (100 %).</BreedingRitual.AnimabreedingFertilityBoost>
+
+  <!-- EN: Multiply conception chance by: {QUANTITY} -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {QUANTITY} -->
+  <BreedingRitual.AnimabreedingFertilityBoostTooltip>Multiplier la chance de conception par : {QUANTITY}</BreedingRitual.AnimabreedingFertilityBoostTooltip>
+
+  <!-- EN: By default, the ritual requires 20 anima grass (like an Anima linking ritual). Even if the cost is reduced to 0, the ritual MUST be performed close to an Anima tree (within 6 tiles). -->
+  <BreedingRitual.AnimabreedingGrassCost>Par défaut, le rituel nécessite 20 herbes anima (comme un rituel de connexion à l'arbre anima). Même si le coût est réduit à 0, le rituel DOIT être accompli près d'un arbre anima (à 6 cases au plus).</BreedingRitual.AnimabreedingGrassCost>
+
+  <!-- EN: Anima grass required to begin: {QUANTITY} -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {QUANTITY} -->
+  <BreedingRitual.AnimabreedingGrassCostTooltip>Herbe anima nécessaire pour commencer : {QUANTITY}</BreedingRitual.AnimabreedingGrassCostTooltip>
+
+  <!-- EN: Spectators will pray to the Anima tree during the breeding ritual. Each spectator (up to the number chosen below) will reduce the cost by 1 unit of grass. The full (non-reduced) amount of grass must be present before you can begin the ritual. -->
+  <BreedingRitual.AnimabreedingGrassRefund>Les spectateurs prient l'arbre anima pendant le rituel de procréation. Chaque spectateur (jusqu'au nombre choisi ci-dessous) réduit le coût d'une herbe. La quantité totale (non réduite) d'herbe doit être présente pour pouvoir commencer le rituel.</BreedingRitual.AnimabreedingGrassRefund>
+
+  <!-- EN: Spectators refund up to {QUANTITY} anima grass -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {QUANTITY} -->
+  <BreedingRitual.AnimabreedingGrassRefundTooltip>Les spectateurs remboursent jusqu'à {QUANTITY} herbes anima</BreedingRitual.AnimabreedingGrassRefundTooltip>
+
+  <!-- EN: Allow male pregnancy? -->
+  <BreedingRitual.AnimabreedingMalePregnancy>Autoriser la grossesse masculine ?</BreedingRitual.AnimabreedingMalePregnancy>
+
+  <!-- EN: RimWorld's backend code is quite flexible. It can support pregnancy, childbirth, and lactation for male pawns. It only really discriminates when it's CREATING pregnancies - there are several checks to ensure that male pawns don't accidentally get impregnated. The mod can disable these checks, allowing pregnancy to occur. This will happen ONLY in the context of Anima breeding, because we need miraculous intervention to overcome the obvious biological hurdles.\n\nOnce the pregnancy has begun, it will proceed normally without any further assistance from the Anima tree. Poor health can lead to an early miscarriage; the father will need typical medical care during childbirth. The father will be able to provide milk for his newborn (and he'll be auto-designated as the "Urgent" feeder).\n\nUncheck this box if you want pregnancy to remain exclusively female. -->
+  <!-- Contexte: Infobulle -->
+  <BreedingRitual.AnimabreedingMalePregnancyTooltip>Le code de RimWorld est assez souple. Il peut gérer la grossesse, l'accouchement et l'allaitement pour des personnages masculins. Il n'est vraiment restrictif qu'à la CRÉATION des grossesses : plusieurs vérifications empêchent un personnage masculin d'être fécondé par accident. Le mod peut désactiver ces vérifications et permettre la grossesse. Cela n'arrive QUE dans le cadre de l'animaprocréation, car il faut une intervention miraculeuse pour surmonter les obstacles biologiques évidents.\n\nUne fois la grossesse commencée, elle suit son cours normal sans autre aide de l'arbre anima. Une mauvaise santé peut causer une fausse couche précoce ; le père aura besoin des soins médicaux habituels pendant l'accouchement. Le père pourra allaiter son nouveau-né (et sera automatiquement désigné nourricier « urgent »).\n\nDécochez cette case si vous voulez que la grossesse reste exclusivement féminine.</BreedingRitual.AnimabreedingMalePregnancyTooltip>
+
+  <!-- EN: Allow homosexual breeding? -->
+  <BreedingRitual.AnimabreedingHomosexual>Autoriser la procréation homosexuelle ?</BreedingRitual.AnimabreedingHomosexual>
+
+  <!-- EN: RimWorld allows any couple to engage in Lovin' ... but only heterosexual activities will ever generate children. The mod can override this rule, allowing homosexual couples to mingle their genes during animabreeding. Don't ask about the messy biological details - the tribe prays for a miracle, and the Anima Tree makes it happen. Children born from such unions will consider both participants to be their parents - their Relationships tab will show two mothers or two fathers.\n\nUnfortunately, RimWorld can't properly assess kinship for such children. The way that it performs Parent lookups is hetero-biased, so the daughters of a lesbian couple won't be considered "sisters" (they'll be half-sisters at best, kin at worst). There's an easy fix, but it needs a LOT of testing to guard against accidental side-effects. I'll try to include it in a future version of the mod. -->
+  <!-- Contexte: Infobulle -->
+  <BreedingRitual.AnimabreedingHomosexualTooltip>RimWorld permet à tout couple de faire l'amour... mais seules les relations hétérosexuelles donnent des enfants. Le mod peut changer cette règle et permettre aux couples homosexuels de mêler leurs gènes pendant l'animaprocréation. Ne demandez pas les détails biologiques : la tribu prie pour un miracle, et l'arbre anima le réalise. Les enfants nés de ces unions considèrent les deux participants comme leurs parents : leur onglet Relations affichera deux mères ou deux pères.\n\nMalheureusement, RimWorld ne sait pas bien évaluer la parenté de ces enfants. Sa recherche des parents est orientée hétérosexuelle : les filles d'un couple lesbien ne seront pas considérées comme « sœurs » (au mieux demi-sœurs, au pire simples parentes). Il y a une correction simple, mais elle demande BEAUCOUP de tests pour éviter des effets secondaires. J'essaierai de l'inclure dans une prochaine version du mod.</BreedingRitual.AnimabreedingHomosexualTooltip>
+
+  <!-- EN: Attempt mutual breeding? -->
+  <BreedingRitual.AnimabreedingMutual>Tenter une procréation réciproque ?</BreedingRitual.AnimabreedingMutual>
+
+  <!-- EN: When a Lovin' action is completed, RimWorld performs an RNG calculation based on the couple's fertility. If the check succeeds, the game attempts to create a pregnancy inside the second pawn (i.e. the woman). The mod can override this behavior during Anima breeding - the impregnation attempt becomes bidirectional. Therefore it's possible for either (or both) of the participants to become pregnant. Other options become relevant at this point - if you've disabled male pregnancy then obviously the male partner will never become pregnant.\n\nThis feature is mostly intended to allow concurrent pregnancies for lesbian couples - if you're "spending" a lot of Anima grass for a miracle, you might as well ask for TWO miracle babies instead of one.\n\nIf this box is unchecked, then *only* the second participant (the pawn who occupies the right-hand position on the Ritual planning window) can become pregnant during Anima breeding. -->
+  <!-- Contexte: Infobulle -->
+  <BreedingRitual.AnimabreedingMutualTooltip>À la fin d'une séance d'amourettes, RimWorld fait un tirage aléatoire basé sur la fertilité du couple. S'il réussit, le jeu tente de créer une grossesse chez le second personnage (la femme). Le mod peut changer ce comportement pendant l'animaprocréation : la tentative de fécondation devient réciproque. L'un ou l'autre (ou les deux) participants peuvent donc tomber enceints. D'autres options comptent alors : si vous avez désactivé la grossesse masculine, le partenaire masculin ne tombera évidemment jamais enceint.\n\nCette fonction sert surtout à permettre des grossesses simultanées pour les couples lesbiens : quitte à « dépenser » beaucoup d'herbe anima pour un miracle, autant demander DEUX bébés miracles au lieu d'un.\n\nSi cette case est décochée, *seul* le second participant (le personnage à droite dans la fenêtre de préparation du rituel) peut tomber enceinte pendant l'animaprocréation.</BreedingRitual.AnimabreedingMutualTooltip>
+
+  <!-- EN: Childbearer genes only? -->
+  <BreedingRitual.AnimabreedingChildbearerGenes>Gènes du porteur seulement ?</BreedingRitual.AnimabreedingChildbearerGenes>
+
+  <!-- EN: The Anima ritual is intended to allow non-traditional couples to mingle their genes and create children. But some players might want even MORE freedom. If this box is checked, the mod will perform a modified RNG calculation (based on the fertility of the intended childbearer). If a pregnancy is created, the fetus will possess only one set of genes - they'll effectively be a clone of their parent.\n\nBecause RimWorld pawns can have multiple endogenes within the same category, the child may *not* be a perfect visual copy of the parent (a redhead can pass down their latent Brown Hair gene, potentially creating a dark-haired newbown).\n\nThe ritual still requires a second participant (because it's built atop a 2-person breeding ritual), but their genetics and fertility don't matter. Pretend that the Lover supports and comforts the Childbearer until the clone-ception miracle is complete.\n\nThis feature was designed to support female parthenogenesis, but it can be also be used in conjunction with male pregnancy (if that option is enabled). You could even have BOTH partners in the ritual simultaneously becoming pregnant with a clone of themselves.\n\nNote: RimWorld does not consider 'clones' to be inbred, but cloning does increase the risk of inbreeding in future generations. -->
+  <!-- Contexte: Infobulle -->
+  <BreedingRitual.AnimabreedingChildbearerGenesTooltip>Le rituel anima est censé permettre aux couples non traditionnels de mêler leurs gènes et d'avoir des enfants. Mais certains joueurs voudront encore PLUS de liberté. Si cette case est cochée, le mod fait un tirage modifié (basé sur la fertilité du porteur prévu). Si une grossesse est créée, le fœtus n'aura qu'un seul jeu de gènes : ce sera en fait un clone de son parent.\n\nComme les personnages de RimWorld peuvent avoir plusieurs endogènes de la même catégorie, l'enfant ne sera pas forcément une copie parfaite de son parent (une rousse peut transmettre son gène latent de cheveux bruns et donner un nouveau-né aux cheveux foncés).\n\nLe rituel exige toujours un second participant (car il repose sur un rituel de procréation à 2 personnes), mais sa génétique et sa fertilité ne comptent pas. Imaginez que l'amant soutient et réconforte le porteur jusqu'à ce que le miracle du clonage soit accompli.\n\nCette fonction a été conçue pour la parthénogenèse féminine, mais elle peut aussi servir avec la grossesse masculine (si cette option est activée). Les deux partenaires du rituel pourraient même tomber enceints en même temps, chacun d'un clone de lui-même.\n\nRemarque : RimWorld ne considère pas les « clones » comme consanguins, mais le clonage augmente le risque de consanguinité dans les générations suivantes.</BreedingRitual.AnimabreedingChildbearerGenesTooltip>
+
+  <!-- EN: Override newborn gender? -->
+  <BreedingRitual.AnimabreedingNewbornGender>Imposer le sexe du nouveau-né ?</BreedingRitual.AnimabreedingNewbornGender>
+
+  <!-- EN: A pregnancy in RimWorld is defined by a set of genes. The sex of the child is generated randomly at the moment of birth. Because this mod introduces new forms of parenthood, you might encounter absurd outcomes. For example: lesbian couples can give birth to sons. The mod can override the randomness, forcing the newborn to have a genetically-plausible sex.\n\nIf you enjoy the storytelling possibilities which arise from randomness, then you should leave this box unchecked. -->
+  <!-- Contexte: Infobulle -->
+  <BreedingRitual.AnimabreedingNewbornGenderTooltip>Dans RimWorld, une grossesse est définie par un ensemble de gènes. Le sexe de l'enfant est tiré au hasard à la naissance. Ce mod introduisant de nouvelles formes de parentalité, vous pourriez obtenir des résultats absurdes : par exemple, un couple lesbien peut donner naissance à des fils. Le mod peut supprimer ce hasard et imposer au nouveau-né un sexe génétiquement plausible.\n\nSi vous aimez les histoires que crée le hasard, laissez cette case décochée.</BreedingRitual.AnimabreedingNewbornGenderTooltip>
+
+  <!-- EN: Prevent wasteful rituals? -->
+  <BreedingRitual.AnimabreedingBlockSterile>Empêcher les rituels inutiles ?</BreedingRitual.AnimabreedingBlockSterile>
+
+  <!-- EN: Some players use the standard breeding ritual for entertainment, roleplay, or ceremonial purposes (and that's okay!). Since the anima breeding ritual is very expensive (in terms of anima grass), it's assumed that players will employ it only for procreation. Therefore the mod will prevent players from accidentally invoking it when the assigned couple has 0% chance to conceive.\n\nFor example: if two male pawns are assigned but the mpreg option is disabled, then the mod would block the ritual. Similarly: because RimWorld treats pregnant pawns as temporarily sterile, a pregnant woman would be unable to impregnate her non-pregnant wife during animabreeding (and so the mod would cancel the ritual). Sterile couples CAN do animabreeding (by activating one of the cheat options) - but if cheats are inactive then such couples would be excluded.\n\nUncheck this option if you want the freedom to perform "hopeless" or "wasteful" anima breeding ceremonies. -->
+  <!-- Contexte: Infobulle -->
+  <BreedingRitual.AnimabreedingBlockSterileTooltip>Certains joueurs utilisent le rituel de procréation normal pour se divertir, pour le jeu de rôle ou pour la cérémonie (et c'est très bien !). Le rituel d'animaprocréation étant très coûteux (en herbe anima), on suppose que les joueurs ne l'utilisent que pour procréer. Le mod empêche donc de le lancer par erreur quand le couple affecté a 0 % de chances de concevoir.\n\nPar exemple : si deux personnages masculins sont affectés mais que la grossesse masculine est désactivée, le mod bloque le rituel. De même, RimWorld considérant les personnages enceints comme temporairement stériles, une femme enceinte ne pourrait pas féconder son épouse non enceinte pendant l'animaprocréation (et le mod annulerait donc le rituel). Les couples stériles PEUVENT faire une animaprocréation (en activant l'une des options de triche), mais sans triche, ils seraient exclus.\n\nDécochez cette option si vous voulez être libre d'accomplir des cérémonies d'animaprocréation « sans espoir » ou « inutiles ».</BreedingRitual.AnimabreedingBlockSterileTooltip>
+
+  <!-- EN: Sterile during pregnancy? -->
+  <BreedingRitual.PregnantSterility>Stérile pendant la grossesse ?</BreedingRitual.PregnantSterility>
+
+  <!-- EN: By default, RimWorld inflicts temporary sterility upon any pawn for the full duration of their pregnancy. This was presumably intended to protect the pawn against becoming 'double-pregnant', but the safeguard isn't actually necessary. RimWorld automatically merges Hediffs, so a second pregnancy is harmless (it merely "accelerates" the first pregnancy by 0.1%).\n\nTemporary sterility is unimportant in the base game, but it complicates animabreeding. A pregnant woman OUGHT to be able to impregnate her wife via the magic of the Anima Tree, but RimWorld insists that the woman's fertility is 0% (and so the RNG check will fail).\n\nThe mod can solve this problem by simply *removing* the sterility side-effect of pregnancy. This has an impact on normal gameplay, but it's extremely minor (a pregnant women with a very high libido will gestate ~1% faster than a chaste woman).\n\nNote: in RimWorld, a pawn's fertility is sharply reduced while they're actively lactating. I've left this feature intact because it's an important aspect of family planning. -->
+  <!-- Contexte: Infobulle -->
+  <BreedingRitual.PregnantSterilityTooltip>Par défaut, RimWorld rend tout personnage temporairement stérile pendant toute sa grossesse. C'était sans doute pour éviter une « double grossesse », mais cette protection n'est pas vraiment nécessaire. RimWorld fusionne automatiquement les états de santé : une seconde grossesse est inoffensive (elle « accélère » seulement la première de 0,1 %).\n\nCette stérilité temporaire est sans importance dans le jeu de base, mais elle complique l'animaprocréation. Une femme enceinte DEVRAIT pouvoir féconder son épouse grâce à la magie de l'arbre anima, mais RimWorld impose une fertilité de 0 % à cette femme (le tirage échoue donc).\n\nLe mod peut résoudre ce problème en *supprimant* simplement l'effet stérilisant de la grossesse. Cela a un effet sur le jeu normal, mais très minime (une femme enceinte à la libido très élevée portera son enfant environ 1 % plus vite qu'une femme chaste).\n\nRemarque : dans RimWorld, la fertilité d'un personnage baisse fortement pendant l'allaitement. J'ai gardé cette règle, car c'est un aspect important de la planification familiale.</BreedingRitual.PregnantSterilityTooltip>
+
+  <!-- EN: Psychic VFX? -->
+  <BreedingRitual.AnimabreedingRippleVFX>Effets psychiques ?</BreedingRitual.AnimabreedingRippleVFX>
+
+  <!-- EN: The anima breeding ritual can display a visual "Pulse" effect, similar to the Anima Linking ceremony. This is purely cosmetic - it emphasizes the importance of the moment, and it distracts the player's attention from the abrupt disappearance of anima grass. Uncheck this box to omit it. -->
+  <!-- Contexte: Infobulle -->
+  <BreedingRitual.AnimabreedingRippleVFXTooltip>Le rituel d'animaprocréation peut afficher un effet visuel de « pulsation », semblable à celui de la connexion à l'arbre anima. C'est purement esthétique : il souligne l'importance du moment et détourne l'attention de la disparition brutale de l'herbe anima. Décochez cette case pour le supprimer.</BreedingRitual.AnimabreedingRippleVFXTooltip>
+
+  <!-- EN: Miscellaneous options -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <BreedingRitual.MiscellaneousHeader>Options diverses</BreedingRitual.MiscellaneousHeader>
+
+  <!-- EN: Penalize repetition? -->
+  <BreedingRitual.RepetitionPenalty>Pénaliser la répétition ?</BreedingRitual.RepetitionPenalty>
+
+  <!-- EN: Many rituals in Rimworld impose a severe penalty to quality if they're repeated within 20 days of the previous occurrence. By default the Breeding ritual is immune to this effect, because you're expected to 'pay' with Leader ability charges. Check this box if you want to be penalized for ritual spam. -->
+  <!-- Contexte: Infobulle -->
+  <BreedingRitual.RepetitionPenaltyTooltip>Beaucoup de rituels de RimWorld subissent une forte pénalité de qualité s'ils sont répétés moins de 20 jours après le précédent. Par défaut, le rituel de procréation y échappe, car vous êtes censé « payer » avec des charges de pouvoir du chef. Cochez cette case si vous voulez être pénalisé pour les rituels à répétition.</BreedingRitual.RepetitionPenaltyTooltip>
+
+  <!-- EN: Respect pawn sexuality? -->
+  <BreedingRitual.RespectSexuality>Respecter la sexualité des personnages ?</BreedingRitual.RespectSexuality>
+
+  <!-- EN: Pawns are forced to do Lovin' during a breeding ritual, regardless of their preferences. Checking this box will add a pre-check which cancels the ritual if it would contravene a pawn's sexuality. This means that Gay and Asexual pawns will be excluded from participation (although they're welcome to spectate). -->
+  <!-- Contexte: Infobulle -->
+  <BreedingRitual.RespectSexualityTooltip>Les personnages sont obligés de faire l'amour pendant un rituel de procréation, quelles que soient leurs préférences. Cocher cette case ajoute une vérification préalable qui annule le rituel s'il va à l'encontre de la sexualité d'un personnage. Les personnages gays et asexuels seront donc exclus de la participation (mais ils peuvent y assister).</BreedingRitual.RespectSexualityTooltip>
+
+  <!-- EN: Announce pregnancy chance? -->
+  <BreedingRitual.AnnouncePregChance>Annoncer la chance de grossesse ?</BreedingRitual.AnnouncePregChance>
+
+  <!-- EN: At the start of a ceremony, the mod will send a message to announce the percentage likelihood of conception (per round of Lovin'). Uncheck this box to silence the mod. -->
+  <!-- Contexte: Infobulle -->
+  <BreedingRitual.AnnouncePregChanceTooltip>Au début d'une cérémonie, le mod envoie un message annonçant la probabilité de conception en pourcentage (par séance d'amourettes). Décochez cette case pour faire taire le mod.</BreedingRitual.AnnouncePregChanceTooltip>
+
+  <!-- EN: Detailed fertility report? -->
+  <BreedingRitual.FertilityReport>Rapport de fertilité détaillé ?</BreedingRitual.FertilityReport>
+
+  <!-- EN: As with most rituals in RimWorld, you'll receive a Letter at the end of the ritual describing the various factors which influenced its quality. The mod can extend this letter, providing numerical details about fertility and performance. These numbers might harm your sense of immersion; feel free to uncheck this box if you'd rather preserve a bit of mystery. -->
+  <!-- Contexte: Infobulle -->
+  <BreedingRitual.FertilityReportTooltip>Comme pour la plupart des rituels de RimWorld, vous recevez à la fin une lettre qui décrit les facteurs qui ont influé sur sa qualité. Le mod peut compléter cette lettre avec des chiffres sur la fertilité et la performance. Ces chiffres peuvent nuire à l'immersion : décochez cette case si vous préférez garder un peu de mystère.</BreedingRitual.FertilityReportTooltip>
+
+  <!-- EN: Allow pregnant women? -->
+  <BreedingRitual.AllowPregnantWoman>Autoriser les femmes enceintes ?</BreedingRitual.AllowPregnantWoman>
+
+  <!-- EN: By default, a pregnant woman is ineligible to participate (though she's welcome to spectate). This is intended to protect the player from accidentally wasting resources on a redundant ceremony. However, some mods might allows for 'super pregnancy' - or players might want to do the ritual for storytelling reasons.\n\nCheck this box if you think a pregnant woman should be treated as a normal breeding candidate. -->
+  <!-- Contexte: Infobulle -->
+  <BreedingRitual.AllowPregnantWomanTooltip>Par défaut, une femme enceinte ne peut pas participer (mais elle peut assister). Cela évite au joueur de gaspiller des ressources dans une cérémonie inutile. Cependant, certains mods permettent une « super-grossesse », ou les joueurs peuvent vouloir faire le rituel pour le récit.\n\nCochez cette case si une femme enceinte doit être traitée comme une candidate normale à la procréation.</BreedingRitual.AllowPregnantWomanTooltip>
+
+  <!-- EN: Boss gets memory? -->
+  <BreedingRitual.OrganizerGetsMemory>Souvenir pour le responsable ?</BreedingRitual.OrganizerGetsMemory>
+
+  <!-- EN: Participants and spectators will gain a memory about the ritual, providing a small boost or penalty to Mood. If an Ideoligion specialist (Leader or Moral Guide) 'spent' their special abilities in order to start the ritual, then we can grant them this memory as well. Obviously this is redundant if they participate or spectate; the checkbox option will grant them a memory even if they DO NOT attend the ritual.\n\nUncheck this box if memories should be given ONLY to attendees. -->
+  <!-- Contexte: Infobulle -->
+  <BreedingRitual.OrganizerGetsMemoryTooltip>Les participants et les spectateurs gagnent un souvenir du rituel, qui donne un petit bonus ou malus d'humeur. Si un spécialiste de l'idéoligion (chef ou guide spirituel) a « dépensé » ses pouvoirs pour lancer le rituel, on peut aussi lui donner ce souvenir. C'est évidemment redondant s'il participe ou assiste ; la case lui donne ce souvenir même s'il N'ASSISTE PAS au rituel.\n\nDécochez cette case si les souvenirs ne doivent être donnés QU'aux présents.</BreedingRitual.OrganizerGetsMemoryTooltip>
+
+  <!-- EN: Play instruments? -->
+  <BreedingRitual.PlayInstruments>Jouer des instruments ?</BreedingRitual.PlayInstruments>
+
+  <!-- EN: By default, half of the spectators will attempt to play nearby instruments while the other half will dance. This has no impact on ritual quality; it's just done for thematic reasons. Uncheck this box if you want ALL of the spectators to dance. -->
+  <!-- Contexte: Infobulle -->
+  <BreedingRitual.PlayInstrumentsTooltip>Par défaut, la moitié des spectateurs tente de jouer des instruments à proximité tandis que l'autre moitié danse. Cela n'influe pas sur la qualité du rituel ; c'est juste pour l'ambiance. Décochez cette case si vous voulez que TOUS les spectateurs dansent.</BreedingRitual.PlayInstrumentsTooltip>
+
+  <!-- EN: Play ideoligion music? -->
+  <BreedingRitual.IdeoSFX>Jouer la musique de l'idéoligion ?</BreedingRitual.IdeoSFX>
+
+  <!-- EN: Rituals can generate background music which matches your Ideoligion. This is disabled by default for the breeding ritual, because it's assumed that your pawns will play instruments. Check this box to activate the standard music. -->
+  <!-- Contexte: Infobulle -->
+  <BreedingRitual.IdeoSFXTooltip>Les rituels peuvent générer une musique de fond assortie à votre idéoligion. C'est désactivé par défaut pour le rituel de procréation, car vos personnages sont censés jouer des instruments. Cochez cette case pour activer la musique habituelle.</BreedingRitual.IdeoSFXTooltip>
+
+  <!-- EN: Show ideoligion VFX? -->
+  <BreedingRitual.IdeoVFX>Afficher les effets de l'idéoligion ?</BreedingRitual.IdeoVFX>
+
+  <!-- EN: Rituals usually generate a visual overlay at the ritual site, and a few props are drawn nearby which represent the theme of your ideoligion (such as totem poles). These tend to work well for a grandiose ceremony, but they may appear silly if you're organizing a breeding ritual within a small bedroom. Uncheck this box to disable the visual effects. -->
+  <!-- Contexte: Infobulle -->
+  <BreedingRitual.IdeoVFXTooltip>Les rituels affichent en général un effet visuel sur le lieu du rituel, et quelques accessoires dessinés à proximité représentent le thème de votre idéoligion (comme des totems). Ils vont bien à une grande cérémonie, mais peuvent sembler ridicules pour un rituel de procréation dans une petite chambre. Décochez cette case pour désactiver ces effets visuels.</BreedingRitual.IdeoVFXTooltip>
+
+  <!-- EN: Farewell huddle? -->
+  <BreedingRitual.FarewellHuddle>Réunion d'adieu ?</BreedingRitual.FarewellHuddle>
+
+  <!-- EN: When the participants have finished Lovin', spectators will approach to offer congratulations and prayers. This has no effect on ritual quality; it's just done for thematic reasons. Uncheck this box if you'd prefer to see them to dance and play music until the end of the ritual. -->
+  <!-- Contexte: Infobulle -->
+  <BreedingRitual.FarewellHuddleTooltip>Quand les participants ont fini leurs amourettes, les spectateurs s'approchent pour les féliciter et prier. Cela n'influe pas sur la qualité du rituel ; c'est juste pour l'ambiance. Décochez cette case si vous préférez qu'ils dansent et jouent de la musique jusqu'à la fin du rituel.</BreedingRitual.FarewellHuddleTooltip>
+
+  <!-- EN: Gradual dispersal? -->
+  <BreedingRitual.GradualDispersal>Dispersion progressive ?</BreedingRitual.GradualDispersal>
+
+  <!-- EN: The ritual concludes with spectators approaching to offer their blessings, while the couple cuddles together. This is supposed to be a peaceful conclusion, so it looks bad if everyone sprints away simultaneously. By default, spectators will sneak away individually as the ceremony winds down - leaving the couple alone to nap.\n\nUncheck this box if you want to maintain a strict attendance policy. -->
+  <!-- Contexte: Infobulle -->
+  <BreedingRitual.GradualDispersalTooltip>Le rituel se termine quand les spectateurs viennent donner leur bénédiction pendant que le couple se blottit l'un contre l'autre. C'est censé être une fin paisible : il serait malvenu que tout le monde s'enfuie d'un coup. Par défaut, les spectateurs s'éclipsent un à un à la fin de la cérémonie, laissant le couple faire la sieste seul.\n\nDécochez cette case si vous voulez une présence stricte.</BreedingRitual.GradualDispersalTooltip>
+
+  <!-- EN: Bed usage tolerance? -->
+  <BreedingRitual.BedUsageOverride>Tolérance d'usage des lits ?</BreedingRitual.BedUsageOverride>
+
+  <!-- EN: RimWorld enforces many rules regarding propriety of bed usage. These rules tend to block mingling across social lines (colonists - slaves - guests - prisoners). The mod can override all of these, ensuring that a pawn can always USE the bed to which he's been ASSIGNED.\n\nYou may need to use tricks and mods to assign one of your people to a prisoner's bed, but with this option you'll be able to make the assigned couple perform a Breeding Ritual. Uncheck if you'd rather use standard RimWorld rules.\n\nIf you uncheck this option then trying to force Lovin' across social categories will probably generate errors. -->
+  <!-- Contexte: Infobulle -->
+  <BreedingRitual.BedUsageOverrideTooltip>RimWorld impose beaucoup de règles de bienséance sur l'usage des lits. Elles empêchent souvent les rapprochements entre catégories sociales (colons, esclaves, invités, prisonniers). Le mod peut toutes les contourner, pour qu'un personnage puisse toujours UTILISER le lit auquel il a été AFFECTÉ.\n\nIl vous faudra peut-être des astuces ou des mods pour affecter l'un des vôtres au lit d'un prisonnier, mais avec cette option, vous pourrez faire accomplir un rituel de procréation au couple affecté. Décochez si vous préférez les règles normales de RimWorld.\n\nSi vous décochez cette option, forcer des amourettes entre catégories sociales produira sans doute des erreurs.</BreedingRitual.BedUsageOverrideTooltip>
+
+  <!-- EN: Allow guest breeding? -->
+  <BreedingRitual.AllowGuestBreeding>Autoriser la procréation avec les invités ?</BreedingRitual.AllowGuestBreeding>
+
+  <!-- EN: When a group of Hospitality guests visits your colony, they're treated as 'belonging' to a Lord (an entity which directs the visit). In order for a Guest to participate in Breeding we must emancipate the Guest from their Lord; the mod does this automatically. We return them to their Lord when the breeding ritual is over, but the process isn't perfect. The Guest will wander around idly for a while before resuming normal Guest behavior.\n\nIf their group departed during the breeding, the Guest will leave independently (similar to an injured guest who needed to convalesce in your hospital). If you try to breed the ENTIRE visiting party then the Lord gets culled and the faction will send you an angry letter (their delegation suddenly vanished - and they hold YOU responsible).\n\nUncheck this box to make Guests ineligible for breeding. -->
+  <!-- Contexte: Infobulle -->
+  <BreedingRitual.AllowGuestBreedingTooltip>Quand un groupe d'invités d'Hospitality visite votre colonie, ils « appartiennent » à un Lord (une entité qui dirige la visite). Pour qu'un invité participe à la procréation, il faut l'affranchir de son Lord ; le mod le fait automatiquement. On le rend à son Lord après le rituel, mais le processus n'est pas parfait. L'invité errera un moment avant de reprendre son comportement normal.\n\nSi son groupe est parti pendant la procréation, l'invité partira seul (comme un invité blessé qui a dû se rétablir dans votre hôpital). Si vous tentez de faire procréer TOUT le groupe de visiteurs, le Lord est supprimé et la faction vous enverra une lettre furieuse (sa délégation a soudain disparu, et elle VOUS en tient responsable).\n\nDécochez cette case pour que les invités ne puissent pas participer à la procréation.</BreedingRitual.AllowGuestBreedingTooltip>
+
+  <!-- EN: Bonus outcomes? -->
+  <BreedingRitual.AttachableOutcomes>Effets bonus ?</BreedingRitual.AttachableOutcomes>
+
+  <!-- EN: When you generate an Ideoligion, it's possible to include a bonus effect for many Rituals. High-quality rituals can attract new colonists to join, recharge psyfocus for participants, etc. Some players might feel that breeding is a sufficient reward ... but if you'd like more of an incentive then you should check this box.\n\nNote that previously-generated Rituals will NOT gain any bonus effects; you'll need to generate a new Ideoligion if you want to customize them. You can also use debug tools to add+remove the breeding ritual precept; each one will get a random bonus (and you can re-roll until you're satisfied). -->
+  <!-- Contexte: Infobulle -->
+  <BreedingRitual.AttachableOutcomesTooltip>Quand vous générez une idéoligion, de nombreux rituels peuvent recevoir un effet bonus. Les rituels de haute qualité peuvent attirer de nouveaux colons, recharger la concentration psychique des participants, etc. Certains joueurs trouveront la procréation suffisante comme récompense... mais si vous voulez plus d'intérêt, cochez cette case.\n\nLes rituels déjà générés ne gagneront AUCUN effet bonus ; il faudra générer une nouvelle idéoligion pour les personnaliser. Vous pouvez aussi utiliser les outils de débogage pour ajouter et retirer le précepte du rituel de procréation ; chacun recevra un bonus aléatoire (vous pouvez relancer jusqu'à être satisfait).</BreedingRitual.AttachableOutcomesTooltip>
+
+  <!-- EN: Hide ideoligion errors? -->
+  <BreedingRitual.SuppressIdeoErrors>Masquer les erreurs d'idéoligion ?</BreedingRitual.SuppressIdeoErrors>
+
+  <!-- EN: Ideoligions may have precepts which disallow the casual sharing of beds (because the ideoligion scorns premarital lovin', or because it absolutely forbids physical intimacy). Mods like Breeding Ritual and Manual Lovin' can (optionally) overcome these restrictions, but doing so will often generate an error message (because RimWorld assumes that the bed shenanigans happened due to a bug or mistake).\n\nIf you wish to do a lot of casual breeding (especially with guests or prisoners) then these error messages may become annoying. Check this box to suppress them. -->
+  <!-- Contexte: Infobulle -->
+  <BreedingRitual.SuppressIdeoErrorsTooltip>Certaines idéoligions ont des préceptes qui interdisent de partager un lit à la légère (parce qu'elles méprisent les amourettes hors mariage, ou qu'elles interdisent totalement l'intimité physique). Des mods comme Breeding Ritual et Manual Lovin' peuvent (en option) passer outre, mais cela produit souvent un message d'erreur (car RimWorld suppose que ces manigances de lit sont dues à un bogue ou une erreur).\n\nSi vous faites beaucoup de procréation à la légère (surtout avec des invités ou des prisonniers), ces messages peuvent devenir agaçants. Cochez cette case pour les masquer.</BreedingRitual.SuppressIdeoErrorsTooltip>
+
+  <!-- EN: Breeding is marriage? -->
+  <BreedingRitual.BreedingIsMarriage>La procréation vaut mariage ?</BreedingRitual.BreedingIsMarriage>
+
+  <!-- EN: If the breeding couple is already engaged to be married, then we can optionally treat the breeding ritual as a crude marriage. The participants won't gain the usual happy memories (because they've missed out on the public affirmation and celebration of their love) but you won't need to worry about a wedding randomly occurring at an inconvenient moment. It's an unromantic but practical solution, which might be appropriate for a very poor colony (and/or an ascetic ideoligion). Alternatively, you could treat it as an elopement (with the couple CHOOSING to skip out on the expected festivities).\n\nIf you think fiances should be allowed to engage in pre-marital breeding (and still have normal wedding ceremonies afterwards), then leave this box unchecked.\n\nNote: this feature applies ONLY to fiances; the mod will NOT spontaneously marry people who participate in a "casual" breeding session. -->
+  <!-- Contexte: Infobulle -->
+  <BreedingRitual.BreedingIsMarriageTooltip>Si le couple qui procrée est déjà fiancé, on peut traiter le rituel de procréation comme un mariage sommaire. Les participants ne gagnent pas les souvenirs heureux habituels (puisqu'ils ont manqué l'affirmation et la célébration publiques de leur amour), mais vous n'aurez plus à craindre qu'un mariage survienne à un moment malvenu. C'est une solution peu romantique mais pratique, qui peut convenir à une colonie très pauvre (ou à une idéoligion ascétique). On peut aussi y voir une fugue (le couple CHOISISSANT de se passer des festivités attendues).\n\nSi les fiancés doivent pouvoir procréer avant le mariage (et avoir quand même une cérémonie de mariage normale ensuite), laissez cette case décochée.\n\nRemarque : cette fonction ne concerne QUE les fiancés ; le mod ne mariera jamais spontanément des personnes qui participent à une procréation « ordinaire ».</BreedingRitual.BreedingIsMarriageTooltip>
+
+  <!-- EN: Evaluate outdoor beauty? -->
+  <BreedingRitual.EvaluateBeautyOutdoors>Évaluer la beauté en extérieur ?</BreedingRitual.EvaluateBeautyOutdoors>
+
+  <!-- EN: Room Impressiveness is one of the contributing factors to the quality of a Breeding Ritual. It's included so that players have an incentive to setup pleasant bedrooms.\n\nLow-tech tribal societies might prefer to perform breeding ceremonies outdoors. Anima breeding can only occur outdoors. Therefore the mod can look at the breeding bed and assess the nearby Beauty value. A 10x multiplier is used, so a Beauty rating of 12 would be equivalent to Room Impressiveness of 120 ("extremely impressive"). Tidy up the area, plant a few flowers, and you'll receive a modest boost to the quality of your breeding ceremonies. -->
+  <!-- Contexte: Infobulle -->
+  <BreedingRitual.EvaluateBeautyOutdoorsTooltip>Le prestige de la pièce est l'un des facteurs de qualité d'un rituel de procréation. Il est inclus pour inciter les joueurs à aménager des chambres agréables.\n\nLes sociétés tribales peu avancées préféreront peut-être accomplir leurs cérémonies de procréation en plein air. L'animaprocréation ne peut avoir lieu qu'en plein air. Le mod peut donc évaluer la beauté autour du lit de procréation. Un multiplicateur de 10 est appliqué : une beauté de 12 équivaut à un prestige de pièce de 120 (« extrêmement impressionnant »). Rangez les lieux, plantez quelques fleurs, et la qualité de vos cérémonies de procréation augmentera un peu.</BreedingRitual.EvaluateBeautyOutdoorsTooltip>
+
+  <!-- EN: Evaluate indoor beauty? -->
+  <BreedingRitual.EvaluateBeautyIndoors>Évaluer la beauté en intérieur ?</BreedingRitual.EvaluateBeautyIndoors>
+
+  <!-- EN: Please review the previous entry.\n\nWe can also substitute Beauty for Room Impressiveness when evaluating INDOOR rituals. This is usually disadvantageous for the player, because it's much easier to boost Impressiveness. This feature is included mainly for flexibility and experimentation. Uncheck this box to use the normal Room Impressiveness calculation. -->
+  <!-- Contexte: Infobulle -->
+  <BreedingRitual.EvaluateBeautyIndoorsTooltip>Voir l'entrée précédente.\n\nOn peut aussi remplacer le prestige de la pièce par la beauté pour évaluer les rituels EN INTÉRIEUR. C'est en général désavantageux pour le joueur, car il est bien plus facile d'augmenter le prestige. Cette fonction est surtout là pour la souplesse et les essais. Décochez cette case pour garder le calcul normal du prestige de la pièce.</BreedingRitual.EvaluateBeautyIndoorsTooltip>
+
+  <!-- EN: nearby beauty -->
+  <BreedingRitual.SurroundingBeauty>beauté environnante</BreedingRitual.SurroundingBeauty>
+
+  <!-- EN: room impressiveness -->
+  <BreedingRitual.RoomImpressiveness>prestige de la pièce</BreedingRitual.RoomImpressiveness>
+
+  <!-- EN: Debug tools -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <BreedingRitual.DebugHeader>Outils de débogage</BreedingRitual.DebugHeader>
+
+  <!-- EN: The recommended usage of this mod is:\n1.Start a new game\n2.Create a new ideoligion\n3.Add the breeding ritual to your ideoligion\n4.Playtest for a while (you can try the ritual immediately - just setup a Double Sleeping Spot on the grass)\n5.Decide whether you want to keep the mod or remove it -->
+  <BreedingRitual.DebugPara1>L'utilisation conseillée de ce mod est :\n1. Lancer une nouvelle partie\n2. Créer une nouvelle idéoligion\n3. Ajouter le rituel de procréation à votre idéoligion\n4. Tester un moment (vous pouvez essayer le rituel tout de suite : installez un lieu de couchage double sur l'herbe)\n5. Décider de garder ou de retirer le mod</BreedingRitual.DebugPara1>
+
+  <!-- EN: If you'd like to continue using the mod, but you don't want to start over and lose progress, try the button below. It will attempt to identify your colony's dominant ideoligion, and then inject a breeding ritual into that ideoligion's precepts. Obviously you must load a savegame before doing this. I encourage you to make a backup of your savegame file before clicking the button, just in case something goes wrong. -->
+  <BreedingRitual.DebugPara2>Si vous voulez continuer à utiliser le mod sans recommencer ni perdre votre progression, essayez le bouton ci-dessous. Il tentera de trouver l'idéoligion dominante de votre colonie, puis d'ajouter un rituel de procréation à ses préceptes. Vous devez évidemment charger une partie avant. Je vous conseille de sauvegarder votre fichier de partie avant de cliquer, au cas où.</BreedingRitual.DebugPara2>
+
+  <!-- EN: Note that your ability to USE this ritual depends on the rules of your ideoligion. Total prohibition of physical love means pawns can't share beds, so you'll never be able to start the ritual. In that case, you'd need to generate a new colony. -->
+  <BreedingRitual.DebugPara3>Votre capacité à UTILISER ce rituel dépend des règles de votre idéoligion. Une interdiction totale de l'amour physique empêche les personnages de partager un lit : vous ne pourrez jamais lancer le rituel. Il faudrait alors créer une nouvelle colonie.</BreedingRitual.DebugPara3>
+
+  <!-- EN: There's another button below to remove the ritual. This could be used temporarily for GUI tidiness ("I don't want to see that Breeding gizmo appear whenever I click a bed! I'll re-add the ritual when I'm ready to perform a ceremony!"). But the expected usage is to PERMANENTLY remove the ritual from a savegame prior to uninstalling the mod. Doing so should ensure that you don't receive any red error messages re: missing RitualDefs. -->
+  <BreedingRitual.DebugPara4>Un autre bouton ci-dessous retire le rituel. On peut s'en servir temporairement pour alléger l'interface (« Je ne veux pas voir ce bouton de procréation chaque fois que je clique sur un lit ! Je remettrai le rituel quand je serai prêt pour une cérémonie ! »). Mais il sert surtout à retirer DÉFINITIVEMENT le rituel d'une partie avant de désinstaller le mod. Vous ne devriez alors pas recevoir de messages d'erreur rouges sur des RitualDefs manquants.</BreedingRitual.DebugPara4>
+
+  <!-- EN: Add Breeding Ritual -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <BreedingRitual.DebugButton1>Ajouter le rituel de procréation</BreedingRitual.DebugButton1>
+
+  <!-- EN: Add Psybreeding Ritual -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <BreedingRitual.DebugButton2>Ajouter le rituel de psychoprocréation</BreedingRitual.DebugButton2>
+
+  <!-- EN: Remove Breeding Ritual -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <BreedingRitual.DebugButton3>Retirer le rituel de procréation</BreedingRitual.DebugButton3>
+
+  <!-- EN: Remove Psybreeding Ritual -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <BreedingRitual.DebugButton4>Retirer le rituel de psychoprocréation</BreedingRitual.DebugButton4>
+
+  <!-- EN: Bond this couple -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <BreedingRitual.DebugButton5>Lier ce couple</BreedingRitual.DebugButton5>
+
+  <!-- EN: Add Animabreeding Ritual -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <BreedingRitual.DebugButton6>Ajouter le rituel d'animaprocréation</BreedingRitual.DebugButton6>
+
+  <!-- EN: Remove Animabreeding Ritual -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <BreedingRitual.DebugButton7>Retirer le rituel d'animaprocréation</BreedingRitual.DebugButton7>
+
+</LanguageData>

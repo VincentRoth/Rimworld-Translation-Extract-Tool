@@ -1,0 +1,30 @@
+﻿Mod : Chemfuel Appliances (forked) [jabberwocky887.chemfuelappliances]  — version jeu 1.6
+Entrées defs : 76, Keyed : 0
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Chemfuel Expanded, Vanilla Helixien Gas Expanded, Vanilla Cooking Expanded, Vanilla Furniture Expanded - Production, Vanilla Furniture Expanded - Power, Vanilla Factions Expanded - Empire
+Note : Defs du mod : 76 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 38 entrées en plus du mod seul
+Note : Aucun dossier Languages/English/Keyed dans le mod.
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+    55  ThingDef
+     8  PipeSystem.ProcessDef
+     6  RecipeDef
+     3  WorkGiverDef
+     2  ResearchProjectDef
+     2  ThoughtDef
+
+== Types de def introuvables (DLL absente ?) ==
+  AchievementsExpanded.AchievementTabDef (mod vanillaexpanded.vcooke) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementDef (mod vanillaexpanded.vcooke) : type introuvable, repli sur les champs usuels
+  VSE.Expertise.ExpertiseDef (mod vanillaexpanded.vcooke) : type introuvable, repli sur les champs usuels
+
+== Champs texte non marqués ignorés (top 40) ==
+       4  ProcessDef.noPowerDestroysMessage
+       4  ProcessDef.noPowerDestroysInitialWarning
+       1  ExtractOptions.texPath
+       1  ExtractOptions.labelKey
+       1  ExtractOptions.descKey
+       1  CompProperties_AdvancedResourceProcessor.notWorkingKey
+       1  CompProperties_AdvancedResourceProcessor.inProgressTexture
+       1  CompProperties_AdvancedResourceProcessor.finishedTexture

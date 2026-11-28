@@ -1,0 +1,58 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: mobile chemfuel powered generator -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~45 car. (EN: 33) max=45 soft -->
+  <FT_FuelGenerator.label>groupe électrogène mobile</FT_FuelGenerator.label>
+
+  <!-- EN: Produces power by consuming chemfuel. Must be periodically refueled by hand. This generator can be carried around and reinstalled anywhere. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <FT_FuelGenerator.description>Produit de l'électricité en consommant du chemfuel. Doit être réapprovisionné régulièrement à la main. Ce générateur peut être transporté et réinstallé n'importe où.</FT_FuelGenerator.description>
+
+  <!-- EN: ENIAC -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~9 car. (EN: 5) max=9 soft -->
+  <FT_ENIAC.label>ENIAC</FT_ENIAC.label>
+
+  <!-- EN: Also known as the Electronic Numerical Integrator And Computer, it is a massive early electronic computer used for complex calculations. Consumes enormous amounts of power.\nIncreases research speed when placed near hi-tech research bench and unlocks new research projects from reading the Disk. Each hi-tech research bench can connect up to 4 ENIACs. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <FT_ENIAC.description>Aussi appelé Electronic Numerical Integrator And Computer, c'est un énorme ordinateur électronique des premiers temps, utilisé pour les calculs complexes. Consomme énormément d'électricité.\nAugmente la vitesse de recherche quand il est placé près d'un poste hi-tech de recherche, et débloque de nouveaux projets de recherche par la lecture du disque. Chaque poste hi-tech de recherche peut se connecter à 4 ENIAC au maximum.</FT_ENIAC.description>
+
+  <!-- EN: antenna tower -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <FT_AntennaTower.label>pylône d'antenne</FT_AntennaTower.label>
+
+  <!-- EN: The antenna tower serves as both trade beacon and mechanoid command relay.\n\nThe inner circle responsible for acting as trade beacon while the outer circle is the radius of command range. In addition, it can broadcast signals to attract orbital trader ships toward your colony. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <FT_AntennaTower.description>Le pylône d'antenne sert à la fois de balise commerciale et de relais de commande des mécanoïdes.\n\nLe cercle intérieur correspond à la zone de la balise commerciale, le cercle extérieur à la portée de commande. Il peut aussi émettre des signaux pour attirer les vaisseaux marchands orbitaux vers votre colonie.</FT_AntennaTower.description>
+
+  <!-- EN: radio terminal -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <FT_Radio.label>terminal radio</FT_Radio.label>
+
+  <!-- EN: Allows radio contact with other factions and orbital traders. When placed on unroofed tiles, it can search for minerals like a long-range mineral scanner.\nMust be directly connected to conduits to power it up. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <FT_Radio.description>Permet de contacter par radio les autres factions et les marchands orbitaux. Placé sur des cases sans toit, il peut rechercher des minerais comme un scanner géologique à longue portée.\nDoit être directement relié à des câbles pour être alimenté.</FT_Radio.description>
+
+  <!-- EN: Summon diabolus threat -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <FT_Radio.comps.CompUsable.useLabel>Attirer une menace de diabolus</FT_Radio.comps.CompUsable.useLabel>
+
+  <!-- EN: hydrant -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
+  <FT_FirefoamPopper.label>borne d'incendie</FT_FirefoamPopper.label>
+
+  <!-- EN: When it detects fire, this safety device pops and sprays a fire-retardant foam in a circular field around itself. Can also be triggered manually. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <FT_FirefoamPopper.description>Quand il détecte un incendie, ce dispositif de sécurité se déclenche et projette une mousse ignifuge en cercle autour de lui. Peut aussi être déclenché à la main.</FT_FirefoamPopper.description>
+
+  <!-- EN: Trigger {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <FT_FirefoamPopper.comps.CompFueledUsable.useLabel>Déclencher : {0_label}</FT_FirefoamPopper.comps.CompFueledUsable.useLabel>
+
+</LanguageData>

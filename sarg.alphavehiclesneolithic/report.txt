@@ -1,0 +1,36 @@
+﻿Mod : Alpha Vehicles - Neolithic [sarg.alphavehiclesneolithic]  — version jeu 1.6
+Entrées defs : 136, Keyed : 30
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Alpha Biomes, Vanilla Vehicles Expanded
+Note : Defs du mod : 136 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+   120  ThingDef
+     8  Vehicles.VehicleTurretDef
+     6  HediffDef
+     2  Vehicles.PatternDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Vehicle Framework/Paratroopers.xml: Vehicles.PatchOperationFeature
+  Vehicle Framework/VehicleTraderStock.xml: Vehicles.PatchOperationFeature
+  Alpha Biomes/DesignatorsPatch.xml: AlphaBiomes.PatchOperationModOption
+
+== Types de def introuvables (DLL absente ?) ==
+  FactionColonies.BiomeResourceDef (mod sarg.alphabiomes) : type introuvable, repli sur les champs usuels
+
+== Champs texte non marqués ignorés (top 40) ==
+      52  VehicleComponentProperties.tags
+      38  VehicleRole.key
+      24  StatExtension.statToAdd
+      24  StatExtension.statValues
+      24  StatExtension.statDescriptions
+      14  HediffToRoles.role
+       4  PatternDef.path
+       4  FireMode.texPath
+       4  VehicleRole.turretIds
+       4  VehicleTurret.key
+
+== Avertissements ==
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_Intro_Wimp.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_PawnLend.xml

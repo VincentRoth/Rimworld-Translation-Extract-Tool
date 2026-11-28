@@ -1,0 +1,35 @@
+﻿Mod : Museums [nightmare.museums]  — version jeu 1.6
+Entrées defs : 73, Keyed : 44
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Roo's Painting Expansion, El's Archeology, Hospitality (Continued), Biomes! Fossils, [MUS]捕鱼装饰 FishingDecorative, Vanilla Factions Expanded - Empire, EGI Holograms and Projectors, Vanilla Furniture Expanded - Art, Jewelry, Aquariums!, Pawns on Display, ReBuild: Doors and Corners, [sbz] Neat Storage
+Note : Defs du mod : 66 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 7
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 12 entrées en plus du mod seul
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+    35  ThingDef
+     8  ThoughtDef
+     8  ConceptDef
+     5  GatheringDef
+     4  TaleDef
+     3  WorkGiverDef
+     3  QuestScriptDef
+     2  LearningDesireDef
+     1  DutyDef
+     1  JobDef
+     1  JoyKindDef
+     1  RoomRoleDef
+     1  RulePackDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  ReBuild: Doors and Corners/Options_Patches_Doors.xml: ModSettingsFramework.PatchOperationModOption
+  ReBuild: Doors and Corners/Options_Patches_Floor.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/TerrainDef[@Name="RB_TileGrateMetalBase" or defName="RB_SterileGrateTile"]/pathCost
+  ReBuild: Doors and Corners/Options_Patches_Walls.xml: ModSettingsFramework.PatchOperationRadioButtons
+  ReBuild: Doors and Corners/Options_Patches_Walls.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/ThingDef[defName="RB_OverwallArmor"]/statBases/MaxHitPoints
+  ReBuild: Doors and Corners/Options_Patches_Walls.xml: ReBuildDoorsAndCorners.ReBuild_DiagonalWallToggles
+  ReBuild: Doors and Corners/Anomaly-Toggleable-Patches.xml: ModSettingsFramework.PatchOperationModOption
+  Adaptive Storage Framework/AdjustStoredWeaponRotation.xml: PostInheritanceOperation.Patch
+  Adaptive Storage Framework/EnhanceFixedStorageSettings.xml: PostInheritanceOperation.Patch
+
+== Types de def introuvables (DLL absente ?) ==
+  AchievementsExpanded.AchievementTabDef (mod kikohi.jewelry) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementDef (mod kikohi.jewelry) : type introuvable, repli sur les champs usuels

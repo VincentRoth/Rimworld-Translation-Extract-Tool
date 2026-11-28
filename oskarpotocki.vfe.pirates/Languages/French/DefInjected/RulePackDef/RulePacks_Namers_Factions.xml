@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>Junker_First_Male->Names/Junker_First_Male</li>
+    <li>Junker_First_Female->Names/Junker_First_Female</li>
+    <li>Junker_Last->Names/Junker_Last</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichiers de mots (symbole->chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : les listes traduites vont dans Strings/ au même chemin. À modifier seulement pour découper une liste (féminin, élision, pluriel), comme l'officiel (GlobalUtility : BusinessType_Feminine->Words/Nouns/BusinessTypes_Feminine), en adaptant aussi rulesStrings -->
+  <VFEM_NamerPersonJunkerUtility.rulePack.rulesFiles>
+    <li>Junker_First_Male->Names/Junker_First_Male</li>
+    <li>Junker_First_Female->Names/Junker_First_Female</li>
+    <li>Junker_Last->Names/Junker_Last</li>
+  </VFEM_NamerPersonJunkerUtility.rulePack.rulesFiles>
+
+  <!-- EN: 
+    <li>r_name(p=2)->[Junker_First_Male] The [Junker_Last]</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [Junker_First_Male] [Junker_Last] -->
+  <VFEM_NamerPersonJunker.rulePack.rulesStrings>
+    <li>TODO</li>
+  </VFEM_NamerPersonJunker.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>r_name(p=2)->[Junker_First_Female] The [Junker_Last]</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [Junker_First_Female] [Junker_Last] -->
+  <VFEM_NamerPersonJunkerFemale.rulePack.rulesStrings>
+    <li>TODO</li>
+  </VFEM_NamerPersonJunkerFemale.rulePack.rulesStrings>
+
+</LanguageData>

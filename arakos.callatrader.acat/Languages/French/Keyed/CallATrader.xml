@@ -1,0 +1,143 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Call A Trader -->
+  <acat.modname>Call A Trader</acat.modname>
+
+  <!-- EN: Call the Orbital Traders Hub -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~39 car. (EN: 28) max=39 -->
+  <acat.console.label>Appeler la Plateforme des marchands orbitaux</acat.console.label>
+
+  <!-- EN: Orbital Traders Hub unreachable for {0} -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~53 car. (EN: 39) max=53 -->
+  <acat.console.label.disabled>Plateforme des marchands orbitaux injoignable pendant {0}</acat.console.label.disabled>
+
+  <!-- EN: A trading request was sent to the Orbital Traders Hub. They will not answer any additional requests from you for {0}. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0} -->
+  <acat.job.infomessage.success>Une demande commerciale a été envoyée à la Plateforme des marchands orbitaux. Elle ne répondra plus à vos demandes pendant {0}.</acat.job.infomessage.success>
+
+  <!-- EN: Refusal notice from Orbital Traders Hub -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~53 car. (EN: 39) max=53 -->
+  <acat.incident.refusal.label>Refus de la Plateforme des marchands orbitaux</acat.incident.refusal.label>
+
+  <!-- EN: The Orbital Traders Hub has to decline your trading request. -->
+  <acat.incident.refusal.base>La Plateforme des marchands orbitaux doit refuser votre demande commerciale.</acat.incident.refusal.base>
+
+  <!-- EN: This is because there are too many ({0}) tradeships at your location already. -->
+  <!-- Conserver tels quels : {0} -->
+  <acat.incident.refusal.toomanytraders>En effet, il y a déjà trop de vaisseaux marchands ({0}) près de chez vous.</acat.incident.refusal.toomanytraders>
+
+  <!-- EN: This is because they currently have no traders available near your colony. -->
+  <acat.incident.refusal.noorbitaltradersavailable>En effet, elle n'a actuellement aucun marchand disponible près de votre colonie.</acat.incident.refusal.noorbitaltradersavailable>
+
+  <!-- EN: Offer from Orbital Traders Hub -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~41 car. (EN: 30) max=41 -->
+  <acat.traderletter.label>offre de la Plateforme des marchands orbitaux</acat.traderletter.label>
+
+  <!-- EN: The Orbital Traders Hub offers to send an orbital trader ship to your location in {0}.\n\nThey request an upfront fee of {1} silver to cover their costs for adjusting the ship's route.\n\nThe silver will be teleported to the hub immediately - if you accept. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <acat.traderletter.text>La Plateforme des marchands orbitaux propose d'envoyer un vaisseau marchand orbital chez vous dans {0}.\n\nElle demande une avance de {1} d'argent pour couvrir les frais de déroutement du vaisseau.\n\nL'argent sera téléporté immédiatement vers la plateforme si vous acceptez.</acat.traderletter.text>
+
+  <!-- EN: They give you {0} to decide. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {0} -->
+  <acat.traderletter.timeout>Elle vous laisse {0} pour décider.</acat.traderletter.timeout>
+
+  <!-- EN: Note: For the payment process to work make sure there is enough silver in range of an active orbital trade beacon. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <acat.traderletter.nofunds>Remarque : pour que le paiement fonctionne, assurez-vous d'avoir assez d'argent à portée d'une balise orbitale active.</acat.traderletter.nofunds>
+
+  <!-- EN: Request {0} -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {0} -->
+  <acat.traderletter.accept>Demander {0}</acat.traderletter.accept>
+
+  <!-- EN: Decline the offer -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <acat.traderletter.refuse>Refuser l'offre</acat.traderletter.refuse>
+
+  <!-- EN: {0}/{1} silver -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <acat.traderletter.disabled>{0}/{1} d'argent</acat.traderletter.disabled>
+
+  <!-- EN: Wait there are no traders to select ... -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <acat.traderletter.error.ok>Attendez, il n'y a aucun marchand à choisir...</acat.traderletter.error.ok>
+
+  <!-- EN: The fee of {0} Silver was yeeted to the Orbital Traders Hub -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {0} -->
+  <acat.traderletter.payed>Les {0} d'argent de frais ont été expédiés à la Plateforme des marchands orbitaux</acat.traderletter.payed>
+
+  <!-- EN: Absolute cost-range (Silver) -->
+  <acat.costsrange>Fourchette de coût absolue (argent)</acat.costsrange>
+
+  <!-- EN: Absolute range of silver the Orbital Traders Hub will request from you to send a ship (Costs have NO IMPACT on the ship's stock!) -->
+  <!-- Contexte: Description / infobulle -->
+  <acat.costsrange.description>Fourchette absolue d'argent que la Plateforme des marchands orbitaux vous demandera pour envoyer un vaisseau (le coût n'a AUCUN EFFET sur le stock du vaisseau !)</acat.costsrange.description>
+
+  <!-- EN: Consider Colonys Wealth -->
+  <acat.considercolonywealth>Tenir compte de la richesse de la colonie</acat.considercolonywealth>
+
+  <!-- EN: Whether the Traderships cost will be selected from a static, absolute range or dynamically calculated using the colonywealth -->
+  <!-- Contexte: Description / infobulle -->
+  <acat.considercolonywealth.description>Si le coût des vaisseaux marchands est choisi dans une fourchette fixe et absolue, ou calculé dynamiquement d'après la richesse de la colonie</acat.considercolonywealth.description>
+
+  <!-- EN: Relative cost-range (% Colonywealth) -->
+  <acat.costsrange.relative>Fourchette de coût relative (% de la richesse de la colonie)</acat.costsrange.relative>
+
+  <!-- EN: The Orbital Traders Hub ship-costs will scale with your colony's wealth "Colonywealth * value-in-range in %" (Costs have NO IMPACT on the ship's stock!) -->
+  <!-- Contexte: Description / infobulle -->
+  <acat.costsrange.relative.description>Le coût des vaisseaux de la Plateforme des marchands orbitaux augmente avec la richesse de votre colonie : « richesse de la colonie × valeur de la fourchette en % » (le coût n'a AUCUN EFFET sur le stock du vaisseau !)</acat.costsrange.relative.description>
+
+  <!-- EN: Delay range (days) -->
+  <acat.delayrange>Fourchette de délai (jours)</acat.delayrange>
+
+  <!-- EN: Range of delay a trader ship will have until it finally shows up -->
+  <!-- Contexte: Description / infobulle -->
+  <acat.delayrange.description>Fourchette du délai avant l'arrivée d'un vaisseau marchand</acat.delayrange.description>
+
+  <!-- EN: Cooldown range (days) -->
+  <acat.cooldownrange>Fourchette de temps de recharge (jours)</acat.cooldownrange>
+
+  <!-- EN: Range of cooldown time between the Orbital Traders Hub can be called once again -->
+  <!-- Contexte: Description / infobulle -->
+  <acat.cooldownrange.description>Fourchette du temps d'attente avant de pouvoir rappeler la Plateforme des marchands orbitaux</acat.cooldownrange.description>
+
+  <!-- EN: Freely selectable trader type -->
+  <acat.canselectkind>Type de marchand au choix</acat.canselectkind>
+
+  <!-- EN: Determines if you can choose between all or only one random type of trader to show up -->
+  <!-- Contexte: Description / infobulle -->
+  <acat.canselectkind.description>Indique si vous pouvez choisir parmi tous les types de marchands, ou si un seul type tiré au hasard se présente</acat.canselectkind.description>
+
+  <!-- EN: Enable the radom event -->
+  <acat.randomeventallowed>Activer l'événement aléatoire</acat.randomeventallowed>
+
+  <!-- EN: Enable the 'Offer from Orbital Traders Hub' as a random event that might occur without triggering it via commons console -->
+  <!-- Contexte: Description / infobulle -->
+  <acat.randomeventallowed.description>Activer « Offre de la Plateforme des marchands orbitaux » comme événement aléatoire, qui peut survenir sans être déclenché depuis la console de com</acat.randomeventallowed.description>
+
+  <!-- EN: Timeout range (hours) -->
+  <acat.timeoutrange>Fourchette d'expiration (heures)</acat.timeoutrange>
+
+  <!-- EN: Offers from the Orbital Traders Hub will expire after this range if you don't react to them -->
+  <!-- Contexte: Description / infobulle -->
+  <acat.timeoutrange.description>Les offres de la Plateforme des marchands orbitaux expirent après ce délai si vous n'y répondez pas</acat.timeoutrange.description>
+
+  <!-- EN: Enable offer timeout -->
+  <acat.timeoutactive>Activer l'expiration des offres</acat.timeoutactive>
+
+  <!-- EN: If enabled offers from the Orbital Traders Hub will expire after a given timeout period -->
+  <!-- Contexte: Description / infobulle -->
+  <acat.timeoutactive.description>Si activé, les offres de la Plateforme des marchands orbitaux expirent après un certain délai</acat.timeoutactive.description>
+
+</LanguageData>

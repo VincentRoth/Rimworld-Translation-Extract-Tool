@@ -1,0 +1,433 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <DMS_SniperCannon.tools.stock.label>crosse</DMS_SniperCannon.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <DMS_SniperCannon.tools.barrel.label>canon</DMS_SniperCannon.tools.barrel.label>
+
+  <!-- EN: Bolt Cannon -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <DMS_SniperCannon.label>canon à verrou</DMS_SniperCannon.label>
+
+  <!-- EN: An ultra heavy rifle chambered in autocannon rounds. This rifle has proven the capability to reach out and touch an exostrider at immense distances. It is specifically designed for long-range anti-mech operations.\n\nThis weapon is designed specifically for automatroid use,it's so heavy only specific automatroids can operate it. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMS_SniperCannon.description>Un fusil ultra-lourd chambré en munitions de canon automatique. Ce fusil a démontré sa capacité à atteindre un exostrider à d'immenses distances. Il est spécialement conçu pour les opérations antimécha à longue portée.\n\nCette arme est conçue spécifiquement pour les automatroïdes ; elle est si lourde que seuls certains automatroïdes peuvent la manier.</DMS_SniperCannon.description>
+
+  <!-- EN: Bolt Cannon -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <DMS_SniperCannon.verbs.Verb_Shoot.label>canon à verrou</DMS_SniperCannon.verbs.Verb_Shoot.label>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <DMS_HeavyMachineGun.tools.stock.label>crosse</DMS_HeavyMachineGun.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <DMS_HeavyMachineGun.tools.barrel.label>canon</DMS_HeavyMachineGun.tools.barrel.label>
+
+  <!-- EN: Mech HMG -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <DMS_HeavyMachineGun.label>mitrailleuse lourde de mécha</DMS_HeavyMachineGun.label>
+
+  <!-- EN: A heavy machine gun for mech soldiers or infantry support platforms.\n\nThis weapon is designed specifically for automatroid use,it's so heavy only specific automatroids can operate it unless it's mounted to a support platform. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMS_HeavyMachineGun.description>Une mitrailleuse lourde pour soldats mécha ou plateformes de soutien d'infanterie.\n\nCette arme est conçue spécifiquement pour les automatroïdes ; elle est si lourde que seuls certains automatroïdes peuvent la manier, sauf si elle est montée sur une plateforme de soutien.</DMS_HeavyMachineGun.description>
+
+  <!-- EN: Mech HMG -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <DMS_HeavyMachineGun.verbs.Verb_Shoot.label>mitrailleuse lourde de mécha</DMS_HeavyMachineGun.verbs.Verb_Shoot.label>
+
+  <!-- EN: heavy machine gun bullet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <Bullet_DMS_HeavyMachineGun.label>balle de mitrailleuse lourde</Bullet_DMS_HeavyMachineGun.label>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <DMS_Autocannon.tools.stock.label>crosse</DMS_Autocannon.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <DMS_Autocannon.tools.barrel.label>canon</DMS_Autocannon.tools.barrel.label>
+
+  <!-- EN: Mech Autocannon -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <DMS_Autocannon.label>canon automatique de mécha</DMS_Autocannon.label>
+
+  <!-- EN: An autocannon designed for mech soldier or mounting on to an infantry support platform.\n\nThis weapon is designed specifically for automatroid use,it's so heavy only specific automatroids can operate it unless it's mounted to a support platform. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMS_Autocannon.description>Un canon automatique conçu pour les soldats mécha ou pour être monté sur une plateforme de soutien d'infanterie.\n\nCette arme est conçue spécifiquement pour les automatroïdes ; elle est si lourde que seuls certains automatroïdes peuvent la manier, sauf si elle est montée sur une plateforme de soutien.</DMS_Autocannon.description>
+
+  <!-- EN: Mech Autocannon -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <DMS_Autocannon.verbs.Verb_Shoot.label>canon automatique de mécha</DMS_Autocannon.verbs.Verb_Shoot.label>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <DMS_Gun_Recoilless.tools.stock.label>crosse</DMS_Gun_Recoilless.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <DMS_Gun_Recoilless.tools.barrel.label>canon</DMS_Gun_Recoilless.tools.barrel.label>
+
+  <!-- EN: Recoilless Rifle -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <DMS_Gun_Recoilless.label>canon sans recul</DMS_Gun_Recoilless.label>
+
+  <!-- EN: A recoilless rifle designed to counter heavy-armored targets at range.\n\nThis weapon is designed specifically for automatroid use,it's so heavy only specific automatroids can operate it. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMS_Gun_Recoilless.description>Un canon sans recul conçu pour contrer à distance les cibles lourdement blindées.\n\nCette arme est conçue spécifiquement pour les automatroïdes ; elle est si lourde que seuls certains automatroïdes peuvent la manier.</DMS_Gun_Recoilless.description>
+
+  <!-- EN: Recoilless Rifle -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <DMS_Gun_Recoilless.verbs.Verb_Shoot.label>canon sans recul</DMS_Gun_Recoilless.verbs.Verb_Shoot.label>
+
+  <!-- EN: Shape-charged Grenade -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <DMS_Bullet_RR.label>grenade à charge creuse</DMS_Bullet_RR.label>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <DMS_Gun_MK44_Autocannon.tools.stock.label>crosse</DMS_Gun_MK44_Autocannon.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <DMS_Gun_MK44_Autocannon.tools.barrel.label>canon</DMS_Gun_MK44_Autocannon.tools.barrel.label>
+
+  <!-- EN: MK44 BushMasterII AutoCannon -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <DMS_Gun_MK44_Autocannon.label>canon automatique MK44 BushMaster II</DMS_Gun_MK44_Autocannon.label>
+
+  <!-- EN: The MK44 Bushmaster II autocannon is a low-rate-of-fire (200 RPM), high-power, and high-precision weapon. It can be equipped on medium-sized mechanoids and fires 30×173mm NATO ammunition, effectively filling the role of a precision burst-fire autocannon. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMS_Gun_MK44_Autocannon.description>Le canon automatique MK44 Bushmaster II est une arme à faible cadence (200 coups/min), très puissante et très précise. Il peut équiper des mécanoïdes de taille moyenne et tire des munitions OTAN 30×173 mm, remplissant efficacement le rôle d'un canon automatique de précision à tir en rafales.</DMS_Gun_MK44_Autocannon.description>
+
+  <!-- EN: MK44 BushMasterII AutoCannon -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~39 car. (EN: 28) max=39 -->
+  <DMS_Gun_MK44_Autocannon.verbs.Verb_Shoot.label>canon automatique MK44 BushMaster II</DMS_Gun_MK44_Autocannon.verbs.Verb_Shoot.label>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <DMS_Gun_2A38M.tools.stock.label>crosse</DMS_Gun_2A38M.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <DMS_Gun_2A38M.tools.barrel.label>canon</DMS_Gun_2A38M.tools.barrel.label>
+
+  <!-- EN: 2A38M -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~9 car. (EN: 5) max=9 soft -->
+  <DMS_Gun_2A38M.label>2A38M</DMS_Gun_2A38M.label>
+
+  <!-- EN: A dual-barrel heavy autocannon for infantry suppression and anti air needs.\n\nThis weapon is designed specifically for automatroid use,it's so heavy only specific automatroids can operate it. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMS_Gun_2A38M.description>Un canon automatique lourd à double canon pour la suppression d'infanterie et les besoins antiaériens.\n\nCette arme est conçue spécifiquement pour les automatroïdes ; elle est si lourde que seuls certains automatroïdes peuvent la manier.</DMS_Gun_2A38M.description>
+
+  <!-- EN: 2A38M -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <DMS_Gun_2A38M.verbs.Verb_Shoot.label>2A38M</DMS_Gun_2A38M.verbs.Verb_Shoot.label>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <DMS_Gun_DragoonRifle.tools.stock.label>crosse</DMS_Gun_DragoonRifle.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <DMS_Gun_DragoonRifle.tools.barrel.label>canon</DMS_Gun_DragoonRifle.tools.barrel.label>
+
+  <!-- EN: Mech Anti-Tank Rifle -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <DMS_Gun_DragoonRifle.label>fusil antichar de mécha</DMS_Gun_DragoonRifle.label>
+
+  <!-- EN: A lightweight mass producible anti-tank rifle for heavy mechs and dragoons.\n\nThis weapon is designed specifically for automatroid use,it's so heavy only specific automatroids can operate it. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMS_Gun_DragoonRifle.description>Un fusil antichar léger, produisible en masse, pour méchas lourds et dragoons.\n\nCette arme est conçue spécifiquement pour les automatroïdes ; elle est si lourde que seuls certains automatroïdes peuvent la manier.</DMS_Gun_DragoonRifle.description>
+
+  <!-- EN: Mech Anti-Tank Rifle -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <DMS_Gun_DragoonRifle.verbs.Verb_Shoot.label>fusil antichar de mécha</DMS_Gun_DragoonRifle.verbs.Verb_Shoot.label>
+
+  <!-- EN: Armor Piercing Shell -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <DMS_Bullet_Dragoon_Rifle.label>obus perforant</DMS_Bullet_Dragoon_Rifle.label>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <DMS_Gun_DragoonGrenade.tools.stock.label>crosse</DMS_Gun_DragoonGrenade.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <DMS_Gun_DragoonGrenade.tools.barrel.label>canon</DMS_Gun_DragoonGrenade.tools.barrel.label>
+
+  <!-- EN: Mech Heavy Grenade Launcher -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <DMS_Gun_DragoonGrenade.label>lance-grenades lourd de mécha</DMS_Gun_DragoonGrenade.label>
+
+  <!-- EN: A hand held mortar designed for mech operation built with a six round revolving action to allow for quick successive shots.\n\nThis weapon is designed specifically for automatroid use,it's so heavy only specific automatroids can operate it. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMS_Gun_DragoonGrenade.description>Un mortier portatif conçu pour les méchas, à mécanisme à barillet de six coups permettant des tirs successifs rapides.\n\nCette arme est conçue spécifiquement pour les automatroïdes ; elle est si lourde que seuls certains automatroïdes peuvent la manier.</DMS_Gun_DragoonGrenade.description>
+
+  <!-- EN: Mech Heavy Grenade Launcher -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <DMS_Gun_DragoonGrenade.verbs.Verb_Shoot.label>lance-grenades lourd de mécha</DMS_Gun_DragoonGrenade.verbs.Verb_Shoot.label>
+
+  <!-- EN: heavy grenade round -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <DMS_Bullet_DGL.label>grenade lourde</DMS_Bullet_DGL.label>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <DMS_Gun_DawnbladeM.tools.stock.label>crosse</DMS_Gun_DawnbladeM.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <DMS_Gun_DawnbladeM.tools.barrel.label>canon</DMS_Gun_DawnbladeM.tools.barrel.label>
+
+  <!-- EN: MPQFS-85M "Dawnblade" -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <DMS_Gun_DawnbladeM.label>MPQFS-85M « Dawnblade »</DMS_Gun_DawnbladeM.label>
+
+  <!-- EN: A multirole quick-firing autocannon modified for mech use. The weapon is only capable of being mounted on super-heavy units like the Tarbosaurus. Its terrifying rate of fire and power have proven to be effective at destroying exostriders in past mechanoid wars.\n\nThis weapon is designed exclusively for use on super-heavy units or to be installed as an emplacement. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMS_Gun_DawnbladeM.description>Un canon automatique multirôle à tir rapide modifié pour les méchas. L'arme ne peut être montée que sur des unités super-lourdes comme le Tarbosaure. Sa cadence de tir et sa puissance terrifiantes ont fait leurs preuves pour détruire des exostriders lors des guerres mécanoïdes passées.\n\nCette arme est conçue exclusivement pour les unités super-lourdes ou pour être installée comme emplacement.</DMS_Gun_DawnbladeM.description>
+
+  <!-- EN: MPQFS-85M "Dawnblade" -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <DMS_Gun_DawnbladeM.verbs.Verb_Shoot.label>MPQFS-85M « Dawnblade »</DMS_Gun_DawnbladeM.verbs.Verb_Shoot.label>
+
+  <!-- EN: muzzle -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <DMS_SniperCannon.tools.muzzle-0.label>bouche</DMS_SniperCannon.tools.muzzle-0.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <DMS_SniperCannon.tools.barrel-1.label>canon</DMS_SniperCannon.tools.barrel-1.label>
+
+  <!-- EN: muzzle -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <DMS_SniperCannon.tools.muzzle-1.label>bouche</DMS_SniperCannon.tools.muzzle-1.label>
+
+  <!-- EN: muzzle -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <DMS_HeavyMachineGun.tools.muzzle-0.label>bouche</DMS_HeavyMachineGun.tools.muzzle-0.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <DMS_HeavyMachineGun.tools.barrel-1.label>canon</DMS_HeavyMachineGun.tools.barrel-1.label>
+
+  <!-- EN: muzzle -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <DMS_HeavyMachineGun.tools.muzzle-1.label>bouche</DMS_HeavyMachineGun.tools.muzzle-1.label>
+
+  <!-- EN: muzzle -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <DMS_Autocannon.tools.muzzle-0.label>bouche</DMS_Autocannon.tools.muzzle-0.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <DMS_Autocannon.tools.barrel-1.label>canon</DMS_Autocannon.tools.barrel-1.label>
+
+  <!-- EN: muzzle -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <DMS_Autocannon.tools.muzzle-1.label>bouche</DMS_Autocannon.tools.muzzle-1.label>
+
+  <!-- EN: muzzle -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <DMS_Gun_Recoilless.tools.muzzle-0.label>bouche</DMS_Gun_Recoilless.tools.muzzle-0.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <DMS_Gun_Recoilless.tools.barrel-1.label>canon</DMS_Gun_Recoilless.tools.barrel-1.label>
+
+  <!-- EN: muzzle -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <DMS_Gun_Recoilless.tools.muzzle-1.label>bouche</DMS_Gun_Recoilless.tools.muzzle-1.label>
+
+  <!-- EN: muzzle -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <DMS_Gun_MK44_Autocannon.tools.muzzle-0.label>bouche</DMS_Gun_MK44_Autocannon.tools.muzzle-0.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <DMS_Gun_MK44_Autocannon.tools.barrel-1.label>canon</DMS_Gun_MK44_Autocannon.tools.barrel-1.label>
+
+  <!-- EN: muzzle -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <DMS_Gun_MK44_Autocannon.tools.muzzle-1.label>bouche</DMS_Gun_MK44_Autocannon.tools.muzzle-1.label>
+
+  <!-- EN: muzzle -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <DMS_Gun_2A38M.tools.muzzle-0.label>bouche</DMS_Gun_2A38M.tools.muzzle-0.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <DMS_Gun_2A38M.tools.barrel-1.label>canon</DMS_Gun_2A38M.tools.barrel-1.label>
+
+  <!-- EN: muzzle -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <DMS_Gun_2A38M.tools.muzzle-1.label>bouche</DMS_Gun_2A38M.tools.muzzle-1.label>
+
+  <!-- EN: muzzle -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <DMS_Gun_DragoonRifle.tools.muzzle-0.label>bouche</DMS_Gun_DragoonRifle.tools.muzzle-0.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <DMS_Gun_DragoonRifle.tools.barrel-1.label>canon</DMS_Gun_DragoonRifle.tools.barrel-1.label>
+
+  <!-- EN: muzzle -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <DMS_Gun_DragoonRifle.tools.muzzle-1.label>bouche</DMS_Gun_DragoonRifle.tools.muzzle-1.label>
+
+  <!-- EN: muzzle -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <DMS_Gun_DragoonGrenade.tools.muzzle-0.label>bouche</DMS_Gun_DragoonGrenade.tools.muzzle-0.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <DMS_Gun_DragoonGrenade.tools.barrel-1.label>canon</DMS_Gun_DragoonGrenade.tools.barrel-1.label>
+
+  <!-- EN: muzzle -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <DMS_Gun_DragoonGrenade.tools.muzzle-1.label>bouche</DMS_Gun_DragoonGrenade.tools.muzzle-1.label>
+
+  <!-- EN: muzzle -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <DMS_Gun_DawnbladeM.tools.muzzle-0.label>bouche</DMS_Gun_DawnbladeM.tools.muzzle-0.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <DMS_Gun_DawnbladeM.tools.barrel-1.label>canon</DMS_Gun_DawnbladeM.tools.barrel-1.label>
+
+  <!-- EN: muzzle -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <DMS_Gun_DawnbladeM.tools.muzzle-1.label>bouche</DMS_Gun_DawnbladeM.tools.muzzle-1.label>
+
+  <!-- EN: mech autocannon -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <DMS_Autocannon.verbs.Verb_ShootCE.label>canon automatique mécha</DMS_Autocannon.verbs.Verb_ShootCE.label>
+
+  <!-- EN: 2A38M -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <DMS_Gun_2A38M.verbs.Verb_ShootCE.label>2A38M</DMS_Gun_2A38M.verbs.Verb_ShootCE.label>
+
+  <!-- EN: MPQFS-85M "Dawnblade" -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <DMS_Gun_DawnbladeM.verbs.Verb_ShootCE.label>MPQFS-85M « Dawnblade »</DMS_Gun_DawnbladeM.verbs.Verb_ShootCE.label>
+
+  <!-- EN: mech heavy grenade launcher -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <DMS_Gun_DragoonGrenade.verbs.Verb_ShootCE.label>lance-grenades lourd mécha</DMS_Gun_DragoonGrenade.verbs.Verb_ShootCE.label>
+
+  <!-- EN: mech anti-tank gun -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <DMS_Gun_DragoonRifle.verbs.Verb_ShootCE.label>canon antichar mécha</DMS_Gun_DragoonRifle.verbs.Verb_ShootCE.label>
+
+  <!-- EN: recoilless cannon -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <DMS_Gun_Recoilless.verbs.Verb_ShootCE.label>canon sans recul</DMS_Gun_Recoilless.verbs.Verb_ShootCE.label>
+
+  <!-- EN: mech HMG -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <DMS_HeavyMachineGun.verbs.Verb_ShootCE.label>mitrailleuse lourde mécha</DMS_HeavyMachineGun.verbs.Verb_ShootCE.label>
+
+  <!-- EN: sniper cannon -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <DMS_SniperCannon.verbs.Verb_ShootCE.label>canon de précision</DMS_SniperCannon.verbs.Verb_ShootCE.label>
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <DMS_SniperCannon.tools.barrel-0.label>canon</DMS_SniperCannon.tools.barrel-0.label> EN: barrel -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <DMS_HeavyMachineGun.tools.barrel-0.label>canon</DMS_HeavyMachineGun.tools.barrel-0.label> EN: barrel -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <DMS_Autocannon.tools.barrel-0.label>canon</DMS_Autocannon.tools.barrel-0.label> EN: barrel -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <DMS_Gun_Recoilless.tools.barrel-0.label>canon</DMS_Gun_Recoilless.tools.barrel-0.label> EN: barrel -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <DMS_Gun_MK44_Autocannon.tools.barrel-0.label>canon</DMS_Gun_MK44_Autocannon.tools.barrel-0.label> EN: barrel -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <DMS_Gun_2A38M.tools.barrel-0.label>canon</DMS_Gun_2A38M.tools.barrel-0.label> EN: barrel -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <DMS_Gun_DragoonRifle.tools.barrel-0.label>canon</DMS_Gun_DragoonRifle.tools.barrel-0.label> EN: barrel -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <DMS_Gun_DragoonGrenade.tools.barrel-0.label>canon</DMS_Gun_DragoonGrenade.tools.barrel-0.label> EN: barrel -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <DMS_Gun_DawnbladeM.tools.barrel-0.label>canon</DMS_Gun_DawnbladeM.tools.barrel-0.label> EN: barrel -->
+
+</LanguageData>

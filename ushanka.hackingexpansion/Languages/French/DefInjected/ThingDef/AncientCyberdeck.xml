@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: ancient cyberdeck -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <USH_AncientCyberdeck.label>ancien cyberdeck</USH_AncientCyberdeck.label>
+
+  <!-- EN: An ancient cyberdeck mostly worn out, but with well-preserved inner contents. Hack it to access it's internal neural port. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <USH_AncientCyberdeck.description>Un ancien cyberdeck très usé, mais au contenu interne bien préservé. Piratez-le pour accéder à son port neuronal interne.</USH_AncientCyberdeck.description>
+
+  <!-- EN: Hack to open neural port. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <USH_AncientCyberdeck.comps.CompAncientCyberdeck.notHackedInspectString>Pirater pour ouvrir le port neuronal.</USH_AncientCyberdeck.comps.CompAncientCyberdeck.notHackedInspectString>
+
+  <!-- EN: Ancient cyberdeck -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <USH_AncientCyberdeck.comps.CompProximityLetter.letterLabel>Ancien cyberdeck</USH_AncientCyberdeck.comps.CompProximityLetter.letterLabel>
+
+  <!-- EN: {PAWN_nameDef} has noticed an ancient cyberdeck nearby.\n\nIt appears it was used recently and left in a hurry. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <USH_AncientCyberdeck.comps.CompProximityLetter.letterText>{PAWN_nameDef} a remarqué un ancien cyberdeck à proximité.\n\nIl semble avoir servi récemment et avoir été abandonné à la hâte.</USH_AncientCyberdeck.comps.CompProximityLetter.letterText>
+
+</LanguageData>

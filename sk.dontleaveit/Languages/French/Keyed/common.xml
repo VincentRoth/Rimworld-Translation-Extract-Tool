@@ -1,0 +1,107 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Don't Leave it Behind loading -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~40 car. (EN: 29) max=40 -->
+  <DontLeaveIt.LoadingLabel>Chargement de Don't Leave it Behind</DontLeaveIt.LoadingLabel>
+
+  <!-- EN: Don't Leave it Behind -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <DontLeaveIt.SettingsTitle>Don't Leave it Behind</DontLeaveIt.SettingsTitle>
+
+  <!-- EN: Minimum item value (silver) -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <DontLeaveIt.MinimumItemMarketValueLabel>Valeur minimale des objets (argent)</DontLeaveIt.MinimumItemMarketValueLabel>
+
+  <!-- EN: A remaining item stack must be worth at least this much silver to trigger the leave-behind reminder. Set to 0 to warn about every eligible item stack, regardless of value. -->
+  <!-- Contexte: Infobulle -->
+  <DontLeaveIt.MinimumItemMarketValueTooltip>Une pile d'objets restante doit valoir au moins cette somme en argent pour déclencher le rappel. Réglez sur 0 pour être averti de toutes les piles concernées, quelle que soit leur valeur.</DontLeaveIt.MinimumItemMarketValueTooltip>
+
+  <!-- EN: Warn about uncovered ancient dangers -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~49 car. (EN: 36) max=49 -->
+  <DontLeaveIt.WarnAncientDangersLabel>Avertir des dangers antiques découverts</DontLeaveIt.WarnAncientDangersLabel>
+
+  <!-- EN: Warn when an ancient danger has been discovered but not yet opened, even if its interior is still hidden. The minimum item value does not apply. -->
+  <!-- Contexte: Infobulle -->
+  <DontLeaveIt.WarnAncientDangersTooltip>Avertir quand un danger antique a été découvert mais pas encore ouvert, même si son intérieur est encore caché. La valeur minimale ne s'applique pas.</DontLeaveIt.WarnAncientDangersTooltip>
+
+  <!-- EN: Warn about visible mineable resources -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~51 car. (EN: 37) max=51 -->
+  <DontLeaveIt.WarnMineableResourcesLabel>Avertir des ressources exploitables visibles</DontLeaveIt.WarnMineableResourcesLabel>
+
+  <!-- EN: Warn about unmined resource rock (steel, gold, jade, etc.) in cells you can currently see. The minimum item value does not apply. -->
+  <!-- Contexte: Infobulle -->
+  <DontLeaveIt.WarnMineableResourcesTooltip>Avertir des roches à minerai non extraites (acier, or, jade, etc.) dans les cases visibles. La valeur minimale ne s'applique pas.</DontLeaveIt.WarnMineableResourcesTooltip>
+
+  <!-- EN: Warn about unopened containers -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~41 car. (EN: 30) max=41 -->
+  <DontLeaveIt.WarnUnopenedContainersLabel>Avertir des conteneurs non ouverts</DontLeaveIt.WarnUnopenedContainersLabel>
+
+  <!-- EN: Warn about visible loot crates that still hold contents. Their contents are not revealed or valued, so the minimum item value does not apply. -->
+  <!-- Contexte: Infobulle -->
+  <DontLeaveIt.WarnUnopenedContainersTooltip>Avertir des caisses de butin visibles qui contiennent encore quelque chose. Leur contenu n'est ni révélé ni estimé : la valeur minimale ne s'applique donc pas.</DontLeaveIt.WarnUnopenedContainersTooltip>
+
+  <!-- EN: Don't leave it behind -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <DontLeaveIt.ConfirmationTitle>Ne pas l'oublier</DontLeaveIt.ConfirmationTitle>
+
+  <!-- EN: You are about to depart by {0}, but you would leave the following behind on this map: -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <!-- Conserver tels quels : {0} -->
+  <DontLeaveIt.ConfirmationIntro>Vous allez partir par {0}, mais vous laisseriez ceci sur cette carte :</DontLeaveIt.ConfirmationIntro>
+
+  <!-- EN: Are you sure you want to leave without them? -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <DontLeaveIt.ConfirmationFooter>Voulez-vous vraiment partir sans ?</DontLeaveIt.ConfirmationFooter>
+
+  <!-- EN: ...and {0} more item stack(s) worth {1} silver. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <DontLeaveIt.AndMoreItems>... et {0} autre(s) pile(s) d'une valeur de {1} d'argent.</DontLeaveIt.AndMoreItems>
+
+  <!-- EN: ...and {0} more kind(s), {1} in total. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <DontLeaveIt.AndMoreGroups>... et {0} autre(s) type(s), {1} au total.</DontLeaveIt.AndMoreGroups>
+
+  <!-- EN: Valuable items: -->
+  <DontLeaveIt.Section.Items>Objets de valeur :</DontLeaveIt.Section.Items>
+
+  <!-- EN: Ancient dangers: -->
+  <DontLeaveIt.Section.AncientDangers>Dangers antiques :</DontLeaveIt.Section.AncientDangers>
+
+  <!-- EN: Uncovered, unopened ancient danger x{0} -->
+  <!-- Conserver tels quels : {0} -->
+  <DontLeaveIt.AncientDangerEntry>Danger antique découvert, non ouvert x{0}</DontLeaveIt.AncientDangerEntry>
+
+  <!-- EN: Visible mineable resources ({0} cell(s)): -->
+  <!-- Conserver tels quels : {0} -->
+  <DontLeaveIt.Section.Ore>Ressources exploitables visibles ({0} case(s)) :</DontLeaveIt.Section.Ore>
+
+  <!-- EN: Unopened containers ({0}): -->
+  <!-- Conserver tels quels : {0} -->
+  <DontLeaveIt.Section.Containers>Conteneurs non ouverts ({0}) :</DontLeaveIt.Section.Containers>
+
+  <!-- EN: Leave anyway -->
+  <DontLeaveIt.LeaveAnyway>Partir quand même</DontLeaveIt.LeaveAnyway>
+
+  <!-- EN: silver -->
+  <DontLeaveIt.SilverAbbreviation>argent</DontLeaveIt.SilverAbbreviation>
+
+  <!-- EN: caravan -->
+  <DontLeaveIt.Context.Caravan>caravane</DontLeaveIt.Context.Caravan>
+
+  <!-- EN: shuttle -->
+  <!-- Auto (mémoire de traduction, autre mod : akaired.rimworldcourier) : à relire -->
+  <DontLeaveIt.Context.Shuttle>navette</DontLeaveIt.Context.Shuttle>
+
+  <!-- EN: gravship -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressiongravship) : à relire -->
+  <DontLeaveIt.Context.Gravship>vaisseau gravitationnel</DontLeaveIt.Context.Gravship>
+
+</LanguageData>

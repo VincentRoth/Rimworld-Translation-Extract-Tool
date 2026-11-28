@@ -1,0 +1,93 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Must target {0} to assemble a construct. -->
+  <!-- Conserver tels quels : {0} -->
+  <DMST_ConstructNeedsCost>Vous devez cibler {0} pour assembler une construction.</DMST_ConstructNeedsCost>
+
+  <!-- EN: Requires {0} to be worn. -->
+  <!-- Conserver tels quels : {0} -->
+  <DMST_CamouflageNeedsApparel>Nécessite de porter {0}.</DMST_CamouflageNeedsApparel>
+
+  <!-- EN: Not enough neural heat capacity: this construct would occupy {0}. -->
+  <!-- Conserver tels quels : {0} -->
+  <DMST_ConstructNoCapacity>Capacité d'échauffement neuronal insuffisante : cette construction occuperait {0}.</DMST_ConstructNoCapacity>
+
+  <!-- EN: Break link -->
+  <DMST_BreakLink>Rompre le lien</DMST_BreakLink>
+
+  <!-- EN: Release this construct. {CASTER_labelShort} gets back the neural heat capacity it occupies. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {CASTER_labelShort} -->
+  <DMST_BreakLinkDesc>Libérer cette construction. {CASTER_labelShort} récupère la capacité d'échauffement neuronal qu'elle occupe.</DMST_BreakLinkDesc>
+
+  <!-- EN: Sustained constructs -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <DMST_SustainedConstructsStat>Constructions entretenues</DMST_SustainedConstructsStat>
+
+  <!-- EN: Psychic lift -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <DMST_PsychicLiftStat>Lévitation psychique</DMST_PsychicLiftStat>
+
+  <!-- EN: only a psycaster (a psylink and psychic sensitivity) can wield it -->
+  <DMST_PsychicLiftCannotEquip>seul un psycho-sensible (avec un lien psychique et une sensibilité psychique) peut la manier</DMST_PsychicLiftCannotEquip>
+
+  <!-- EN: {PAWN_labelShort} is not psychically sensitive. -->
+  <!-- Conserver tels quels : {PAWN_labelShort} -->
+  <DMST_TargetPsychicallyDeaf>{PAWN_labelShort} n'est pas sensible aux ondes psychiques.</DMST_TargetPsychicallyDeaf>
+
+  <!-- EN: There is nothing there to repair. -->
+  <DMST_NothingToRepair>Il n'y a rien à réparer ici.</DMST_NothingToRepair>
+
+  <!-- EN: {PAWN_labelShort} has learned {SPELL} from a field manual. -->
+  <!-- Conserver tels quels : {PAWN_labelShort} {SPELL} -->
+  <DMST_ManualLearned>{PAWN_labelShort} a appris {SPELL} dans un manuel de campagne.</DMST_ManualLearned>
+
+  <!-- EN: Teaches {SPELL} (psylink level {LEVEL} needed). About {HOURS} hours of reading. -->
+  <!-- Conserver tels quels : {SPELL} {LEVEL} {HOURS} -->
+  <DMST_ManualTeaches>Enseigne {SPELL} (lien psychique de niveau {LEVEL} requis). Environ {HOURS} heures de lecture.</DMST_ManualTeaches>
+
+  <!-- EN: {PAWN_labelShort}'s magier sigil folded space and carried {PAWN_objective} back to the colony. -->
+  <!-- Conserver tels quels : {PAWN_labelShort} {PAWN_objective} -->
+  <DMST_SigilRecalled>Le sceau de magier de {PAWN_labelShort} a replié l'espace et l'a ramené{PAWN_gender ? : e} à la colonie.</DMST_SigilRecalled>
+
+  <!-- EN: {PAWN_labelShort} vanished: a magier sigil folded space around {PAWN_objective}. -->
+  <!-- Conserver tels quels : {PAWN_labelShort} {PAWN_objective} -->
+  <DMST_SigilEscaped>{PAWN_labelShort} a disparu : un sceau de magier a replié l'espace autour de {PAWN_gender ? lui : elle}.</DMST_SigilEscaped>
+
+  <!-- EN: {PAWN_labelShort}'s magier sigil carried {PAWN_possessive} body back to the colony. -->
+  <!-- Conserver tels quels : {PAWN_labelShort} {PAWN_possessive} -->
+  <DMST_SigilCorpseRecalled>Le sceau de magier de {PAWN_labelShort} a ramené son corps à la colonie.</DMST_SigilCorpseRecalled>
+
+  <!-- EN: Magier revealed -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <DMST_MagierRevealedLabel>Magier révélé</DMST_MagierRevealedLabel>
+
+  <!-- EN: {PAWN_labelShort}, a cloaked enemy magier, has appeared out of thin air! -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {PAWN_labelShort} -->
+  <DMST_MagierRevealedDesc>{PAWN_labelShort}, {PAWN_gender ? un : une} magier {PAWN_gender ? ennemi camouflé : ennemie camouflée}, est apparu{PAWN_gender ? : e} de nulle part !</DMST_MagierRevealedDesc>
+
+  <!-- EN: A cloaked magier has appeared: {PAWN_labelShort}. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {PAWN_labelShort} -->
+  <DMST_MagierRevealedMessage>Un magier camouflé est apparu : {PAWN_labelShort}.</DMST_MagierRevealedMessage>
+
+  <!-- EN: {PAWN_labelShort}'s neural heat is too high to hold the psychic camouflage. It stays down until the heat falls below {1}. -->
+  <!-- Conserver tels quels : {PAWN_labelShort} {1} -->
+  <DMST_CamouflageOverheated>L'échauffement neuronal de {PAWN_labelShort} est trop élevé pour maintenir le camouflage psychique. Il reste désactivé jusqu'à ce qu'il passe sous {1}.</DMST_CamouflageOverheated>
+
+  <!-- EN: Overheated: the camouflage stays down until neural heat falls below {0} of the limit. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <DMST_CamouflageOverheatedDesc>Surchauffe : le camouflage reste désactivé jusqu'à ce que l'échauffement neuronal passe sous {0} de la limite.</DMST_CamouflageOverheatedDesc>
+
+  <!-- EN: Other clothing on the torso makes hiding build up {0} neural heat per second. The camouflage fails at {1} of the limit. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <DMST_CamouflageHeatDesc>D'autres vêtements sur le torse font monter l'échauffement neuronal de {0} par seconde pendant le camouflage. Il échoue à {1} de la limite.</DMST_CamouflageHeatDesc>
+
+</LanguageData>

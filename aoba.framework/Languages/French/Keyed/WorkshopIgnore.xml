@@ -1,0 +1,182 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Workshop upload — excluded content -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~47 car. (EN: 34) max=47 -->
+  <FFF_RimIgnore_Title>Envoi sur le Workshop : contenu exclu</FFF_RimIgnore_Title>
+
+  <!-- EN: {0} — upload filtered by {1} -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- Limite: ~39 car. (EN: 28) max=39 -->
+  <FFF_RimIgnore_Subtitle>{0} : envoi filtré par {1}</FFF_RimIgnore_Subtitle>
+
+  <!-- EN: Will upload: {0} files ({1})\n\nExcluded: {2} entries / {3} files ({4}) -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} {4} -->
+  <FFF_RimIgnore_Summary>Envoi : {0} fichiers ({1})\n\nExclus : {2} entrées / {3} fichiers ({4})</FFF_RimIgnore_Summary>
+
+  <!-- EN: Entry -->
+  <FFF_RimIgnore_ColPath>Récit</FFF_RimIgnore_ColPath>
+
+  <!-- EN: Size -->
+  <FFF_RimIgnore_ColSize>Taille</FFF_RimIgnore_ColSize>
+
+  <!-- EN: Matched rule -->
+  <FFF_RimIgnore_ColRule>Règle appliquée</FFF_RimIgnore_ColRule>
+
+  <!-- EN: {0} files / {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <FFF_RimIgnore_DirSize>{0} fichiers / {1}</FFF_RimIgnore_DirSize>
+
+  <!-- EN: Nothing is excluded. -->
+  <FFF_RimIgnore_NothingExcluded>Rien n'est exclu.</FFF_RimIgnore_NothingExcluded>
+
+  <!-- EN: Open .rimignore -->
+  <FFF_RimIgnore_OpenFile>Ouvrir .rimignore</FFF_RimIgnore_OpenFile>
+
+  <!-- EN: Rescan -->
+  <FFF_RimIgnore_Rescan>Réanalyser</FFF_RimIgnore_Rescan>
+
+  <!-- EN: Upload -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <FFF_RimIgnore_Confirm>Envoyer</FFF_RimIgnore_Confirm>
+
+  <!-- EN: The scan is incomplete, or no file would be uploaded. -->
+  <FFF_RimIgnore_CannotUpload>L'analyse est incomplète, ou aucun fichier ne serait envoyé.</FFF_RimIgnore_CannotUpload>
+
+  <!-- EN: Rescan failed. -->
+  <FFF_RimIgnore_RescanFailed>Échec de la réanalyse.</FFF_RimIgnore_RescanFailed>
+
+  <!-- EN: .rimignore not found. -->
+  <FFF_RimIgnore_FileMissing>.rimignore introuvable.</FFF_RimIgnore_FileMissing>
+
+  <!-- EN: Upload everything anyway -->
+  <FFF_RimIgnore_UploadAnyway>Tout envoyer quand même</FFF_RimIgnore_UploadAnyway>
+
+  <!-- EN: Upload ignore rules failed -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <FFF_RimIgnore_ErrorTitle>Échec des règles d'exclusion</FFF_RimIgnore_ErrorTitle>
+
+  <!-- EN: … ({0} more) -->
+  <!-- Conserver tels quels : {0} -->
+  <FFF_RimIgnore_MoreWarnings>... ({0} de plus)</FFF_RimIgnore_MoreWarnings>
+
+  <!-- EN: [built-in] {0} -->
+  <!-- Conserver tels quels : [built-in] {0} -->
+  <FFF_RimIgnore_RuleImplicit>[intégrée] {0}</FFF_RimIgnore_RuleImplicit>
+
+  <!-- EN: L{0}: {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <FFF_RimIgnore_RuleLine>L{0} : {1}</FFF_RimIgnore_RuleLine>
+
+  <!-- EN: [mod root] -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : [mod root] -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <FFF_RimIgnore_ModRootLabel>[racine du mod]</FFF_RimIgnore_ModRootLabel>
+
+  <!-- EN: Line {0}: no pattern after '!', ignored. -->
+  <!-- Conserver tels quels : {0} -->
+  <FFF_RimIgnore_Warn_NoPatternAfterBang>Ligne {0} : aucun motif après « ! », ignorée.</FFF_RimIgnore_Warn_NoPatternAfterBang>
+
+  <!-- EN: Line {0}: pattern is just '/', ignored. -->
+  <!-- Conserver tels quels : {0} -->
+  <FFF_RimIgnore_Warn_SlashOnly>Ligne {0} : le motif est seulement « / », ignorée.</FFF_RimIgnore_Warn_SlashOnly>
+
+  <!-- EN: Line {0}: empty pattern, ignored. -->
+  <!-- Conserver tels quels : {0} -->
+  <FFF_RimIgnore_Warn_EmptyPattern>Ligne {0} : motif vide, ignorée.</FFF_RimIgnore_Warn_EmptyPattern>
+
+  <!-- EN: Line {0}: could not parse pattern ({1}), ignored. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <FFF_RimIgnore_Warn_ParseFailed>Ligne {0} : motif illisible ({1}), ignorée.</FFF_RimIgnore_Warn_ParseFailed>
+
+  <!-- EN: Line {0}: pattern failed to compile ({1}), ignored. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <FFF_RimIgnore_Warn_CompileFailed>Ligne {0} : échec de compilation du motif ({1}), ignorée.</FFF_RimIgnore_Warn_CompileFailed>
+
+  <!-- EN: {0} exceeds {1} lines; the rest was skipped. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <FFF_RimIgnore_Warn_TooManyLines>{0} dépasse {1} lignes ; le reste est ignoré.</FFF_RimIgnore_Warn_TooManyLines>
+
+  <!-- EN: Directory nesting exceeds {0} levels; stopped descending at: {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <FFF_RimIgnore_Warn_DepthLimit>L'imbrication des dossiers dépasse {0} niveaux ; arrêt à : {1}</FFF_RimIgnore_Warn_DepthLimit>
+
+  <!-- EN: Could not list directory contents ({0}): {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <FFF_RimIgnore_Warn_ListDirFailed>Impossible de lister le contenu du dossier ({0}) : {1}</FFF_RimIgnore_Warn_ListDirFailed>
+
+  <!-- EN: Could not read entry attributes ({0}): {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <FFF_RimIgnore_Warn_AttributeFailed>Impossible de lire les attributs de l'entrée ({0}) : {1}</FFF_RimIgnore_Warn_AttributeFailed>
+
+  <!-- EN: Skipped symlink / junction: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <FFF_RimIgnore_Warn_SkippedSymlink>Lien symbolique / jonction ignoré : {0}</FFF_RimIgnore_Warn_SkippedSymlink>
+
+  <!-- EN: More than {0} entries; the scan was cut short. Check the paths in {1}. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <FFF_RimIgnore_Warn_EntryLimit>Plus de {0} entrées ; l'analyse a été interrompue. Vérifiez les chemins dans {1}.</FFF_RimIgnore_Warn_EntryLimit>
+
+  <!-- EN: Could not read {0}; upload aborted. See the dev console for details. -->
+  <!-- Conserver tels quels : {0} -->
+  <FFF_RimIgnore_Err_LoadFailed>Impossible de lire {0} ; envoi annulé. Détails dans la console de développement.</FFF_RimIgnore_Err_LoadFailed>
+
+  <!-- EN: Could not scan the mod folder; upload aborted. See the dev console for details. -->
+  <FFF_RimIgnore_Err_ScanFailed>Impossible d'analyser le dossier du mod ; envoi annulé. Détails dans la console de développement.</FFF_RimIgnore_Err_ScanFailed>
+
+  <!-- EN: Unexpected error while applying the ignore rules; upload aborted. See the dev console for details. -->
+  <FFF_RimIgnore_Err_Unexpected>Erreur inattendue en appliquant les règles d'exclusion ; envoi annulé. Détails dans la console de développement.</FFF_RimIgnore_Err_Unexpected>
+
+  <!-- EN: Failed to build the staging mirror; upload aborted (your original mod files were not touched).\n\n{0} -->
+  <!-- Conserver tels quels : {0} -->
+  <FFF_RimIgnore_Err_StagingFailed>Impossible de créer la copie de préparation ; envoi annulé (les fichiers d'origine du mod n'ont pas été modifiés).\n\n{0}</FFF_RimIgnore_Err_StagingFailed>
+
+  <!-- EN: The scan is incomplete (safety limit exceeded); mirror creation aborted. -->
+  <FFF_RimIgnore_Err_PlanTruncated>L'analyse est incomplète (limite de sécurité dépassée) ; création de la copie annulée.</FFF_RimIgnore_Err_PlanTruncated>
+
+  <!-- EN: No file would be uploaded after applying {0}; aborted. -->
+  <!-- Conserver tels quels : {0} -->
+  <FFF_RimIgnore_Err_NothingToUpload>Aucun fichier ne serait envoyé après application de {0} ; annulé.</FFF_RimIgnore_Err_NothingToUpload>
+
+  <!-- EN: Mirrored file count mismatch (expected {0}, got {1}). -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <FFF_RimIgnore_Err_MirrorCountMismatch>Nombre de fichiers copiés incohérent ({0} attendus, {1} obtenus).</FFF_RimIgnore_Err_MirrorCountMismatch>
+
+  <!-- EN: Could not clear the existing staging mirror: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <FFF_RimIgnore_Err_StaleStagingLocked>Impossible de vider la copie de préparation existante : {0}</FFF_RimIgnore_Err_StaleStagingLocked>
+
+  <!-- EN: No local mod folder found. -->
+  <FFF_RimIgnore_Dbg_NoLocalMods>Aucun dossier de mod local trouvé.</FFF_RimIgnore_Dbg_NoLocalMods>
+
+  <!-- EN: Every local mod already has a {0}. -->
+  <!-- Conserver tels quels : {0} -->
+  <FFF_RimIgnore_Dbg_AllHaveIgnore>Chaque mod local a déjà un {0}.</FFF_RimIgnore_Dbg_AllHaveIgnore>
+
+  <!-- EN: Could not read {0}. -->
+  <!-- Conserver tels quels : {0} -->
+  <FFF_RimIgnore_Dbg_LoadFailed>Impossible de lire {0}.</FFF_RimIgnore_Dbg_LoadFailed>
+
+  <!-- EN: Could not scan the mod folder. -->
+  <FFF_RimIgnore_Dbg_ScanFailed>Impossible d'analyser le dossier du mod.</FFF_RimIgnore_Dbg_ScanFailed>
+
+  <!-- EN: Created {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <FFF_RimIgnore_Dbg_TemplateCreated>{0} créé</FFF_RimIgnore_Dbg_TemplateCreated>
+
+  <!-- EN: Creation failed. See the dev console for details. -->
+  <FFF_RimIgnore_Dbg_TemplateFailed>Échec de la création. Détails dans la console de développement.</FFF_RimIgnore_Dbg_TemplateFailed>
+
+  <!-- EN: (no {0}) -->
+  <!-- Conserver tels quels : {0} -->
+  <FFF_RimIgnore_Dbg_NoIgnoreSuffix>(pas de {0})</FFF_RimIgnore_Dbg_NoIgnoreSuffix>
+
+  <!-- EN: # .rimignore — files and folders to exclude when uploading to the Steam Workshop\n#\n# The syntax is identical to GitHub's .gitignore:\n#   #        comment (\# for a literal hash)\n#   !xxx     re-include; later rules override earlier ones\n#   /xxx     anchored to the mod root\n#   xxx/     directories only\n#   *        any characters, but never across /\n#   ?        a single character, but never across /\n#   [abc]    character set; [!abc] to negate\n#   **/xxx   at any depth; xxx/** for everything inside that folder\n#\n# Note: as in Git, once a directory is excluded its contents cannot be\n# re-included with !.\n# Always excluded by default: this file, .git/ .gitignore .gitattributes\n#                             .svn/ .hg/ .vs/ .idea/ .vscode/\n#                             Thumbs.db desktop.ini .DS_Store\n# Those built-in rules can be overridden with !, e.g. !.rimignore uploads this file too.\n\n# - - Source code and build output - -\n/_Sources/\n/Source/\n**/obj/\n**/bin/\n*.pdb\n*.csproj.user\n*.sln\n*.suo\n\n# - - Unity project - -\n/UnityProject/\n\n# - - Dev tools and shortcuts - -\n/_Tools/\n*.lnk\n*.bat\n\n# - - Editor and backup noise - -\n*.orig\n*.rej\n*.bak\n*~\n\n# - - Example: exclude a folder's contents but keep one file - -\n# Exclude the *contents* rather than the folder itself, then re-include:\n# /Docs/*\n# !/Docs/Manual.md -->
+  <!-- Conserver tels quels : [abc] [!abc] -->
+  <FFF_RimIgnore_Template>Workshop upload — excluded content</FFF_RimIgnore_Template>
+
+</LanguageData>

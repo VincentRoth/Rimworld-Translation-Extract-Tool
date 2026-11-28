@@ -1,0 +1,176 @@
+﻿Mod : Progression: Arsenal [ferny.progressionarsenal]  — version jeu 1.6
+Entrées defs : 775, Keyed : 0
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Factions Expanded - Classical, Vanilla Factions Expanded - Pirates, Toxin Warcasket, Eventide Warcasket, Shipcracker Warcasket, Overlord Warcasket, Vanilla Furniture Expanded - Security, Reel's Turret Pipeline, Vanilla Factions Expanded - Medieval 2, Vanilla Weapons Expanded, Vanilla Weapons Expanded - Makeshift, Vanilla Weapons Expanded - Frontier, Non-Lethal: Re-Examined, Epochs - Pyrinth, Altered Carbon 2: ReSleeved, Genetics! Mushkin, Vanilla Factions Expanded - Settlers, Vanilla Factions Expanded - Tribals, Alpha Genes, Vanilla Weapons Expanded - Non-Lethal, Arsenal - Orbital Security, Ancient mining industry, Alpha Biomes, Vanilla Weapons Expanded - Heavy Weapons, [TW1.6]幻彩林地 Rainbow forest, Vanilla Factions Expanded - Deserters, VFE-Deserters: Remote Deadlife IED, Vanilla Factions Expanded - Empire, Vanilla Races Expanded - Waster, Vanilla Weapons Expanded - Laser, Laser Weapons: Re-Examined, Vanilla Weapons Expanded - Coilguns, Vanilla Weapons Expanded - Quickdraw, Mechanoid Upgrades, Security: Re-Examined, Progression: Furniture, As above, So below II, Ushankas Glittertech Expansion, Ushankas Biological Warfare, Fireworks, Bionic modularity, Vanilla Weapons Expanded - Tribal, Integrated Implants, Vanilla Weapons Expanded - Bioferrite, Biomes! Fossils, Too Many Mods - Compats and Rebalances
+Note : Defs du mod : 699 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 76
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 678 entrées en plus du mod seul
+Note : Aucun dossier Languages/English/Keyed dans le mod.
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+   765  ResearchProjectDef
+     7  ThingDef
+     3  ResearchTabDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Toxin Warcasket/CombatExtended.xml: ToxinWarcasket.PatchOperationModActive
+  Toxin Warcasket/HazardVacuumResistance.xml: ToxinWarcasket.PatchOperationSetting
+  Toxin Warcasket/SpacerTier.xml: ToxinWarcasket.PatchOperationSetting
+  Toxin Warcasket/ToxinVacuumResistance.xml: ToxinWarcasket.PatchOperationSetting
+  Overlord Warcasket/CerebrexNodeArt.xml: OverlordWarcasket.PatchOperationSetting
+  Altered Carbon 2: ReSleeved/Toggleable-Patches.xml: AlteredCarbon.AlteredCarbonSettingsWorker_General
+  Altered Carbon 2: ReSleeved/Toggleable-Patches.xml: ModSettingsFramework.PatchOperationModOption
+  Altered Carbon 2: ReSleeved/Toggleable-Patches.xml: AlteredCarbon.AlteredCarbonSettingsWorker_SleeveGrowing
+  Altered Carbon 2: ReSleeved/Toggleable-Patches.xml: AlteredCarbon.AlteredCarbonSettingsWorker_EditStack
+  Alpha Biomes/DesignatorsPatch.xml: AlphaBiomes.PatchOperationModOption
+  Ancient mining industry/Buildings_Security.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Mechanoid Upgrades/RangedMechanoid_Turret.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Bionic modularity/Settings_Stuff.xml: BionicModularity.PatchOperation_SettingBool_UnBuyableModules
+  Bionic modularity/Settings_Stuff.xml: BionicModularity.PatchOperation_SettingBool_AltJumpPack
+  Bionic modularity/Settings_Stuff.xml: BionicModularity.PatchOperation_SettingBool_Omnimodularity
+  Too Many Mods - Compats and Rebalances/AA1A_EquipmentRebalance.xml: TooManyMods.PatchOperationIfToggled
+  Too Many Mods - Compats and Rebalances/AA1B_GeneRebalance.xml: TooManyMods.PatchOperationIfToggled
+  Too Many Mods - Compats and Rebalances/AA1C_TraitRebalance.xml: TooManyMods.PatchOperationIfToggled
+  Too Many Mods - Compats and Rebalances/AA1D1_ImplantRebalance.xml: TooManyMods.PatchOperationIfToggled
+  Too Many Mods - Compats and Rebalances/AA1D2_OtherRebalance.xml: TooManyMods.PatchOperationIfToggled
+  Too Many Mods - Compats and Rebalances/AA2A_Biocoding.xml: TooManyMods.PatchOperationIfToggled
+  Too Many Mods - Compats and Rebalances/AA2B_Techprint.xml: TooManyMods.PatchOperationIfToggled
+  Too Many Mods - Compats and Rebalances/AA3A_StrongerEnemies.xml: TooManyMods.PatchOperationIfToggled
+  Too Many Mods - Compats and Rebalances/AA3B_ShamblerXenotype.xml: TooManyMods.PatchOperationIfToggled
+  Too Many Mods - Compats and Rebalances/AA3C_MoodRebalance.xml: TooManyMods.PatchOperationIfToggled
+  Too Many Mods - Compats and Rebalances/AA4C_NameChange.xml: TooManyMods.PatchOperationIfToggled
+  Too Many Mods - Compats and Rebalances/AA5A_Wings.xml: TooManyMods.PatchOperationIfToggled
+  Too Many Mods - Compats and Rebalances/AA5B_Horns.xml: TooManyMods.PatchOperationIfToggled
+  Too Many Mods - Compats and Rebalances/AA5D_Tails.xml: TooManyMods.PatchOperationIfToggled
+  Too Many Mods - Compats and Rebalances/AA6A_FactionPatches.xml: TooManyMods.PatchOperationIfToggled
+  Too Many Mods - Compats and Rebalances/AA6B_ResearchMerging.xml: TooManyMods.PatchOperationIfToggled
+  Too Many Mods - Compats and Rebalances/AA6B_ResearchMerging2.xml: TooManyMods.PatchOperationIfToggled
+  Too Many Mods - Compats and Rebalances/AA6B_ResearchMerging3.xml: TooManyMods.PatchOperationIfToggled
+  Too Many Mods - Compats and Rebalances/AA6B_ResearchMerging4.xml: TooManyMods.PatchOperationIfToggled
+  Too Many Mods - Compats and Rebalances/AA7A_TableMerging.xml: TooManyMods.PatchOperationIfToggled
+  Too Many Mods - Compats and Rebalances/AA8_Storage.xml: TooManyMods.PatchOperationIfToggled
+  Too Many Mods - Compats and Rebalances/AA9_ModularBionics.xml: TooManyMods.PatchOperationIfToggled
+  Too Many Mods - Compats and Rebalances/AlphaGenes.xml: TooManyMods.PatchOperationIfToggled
+  Too Many Mods - Compats and Rebalances/AlphaGenes_BaSRaidCompat.xml: TooManyMods.PatchOperationIfToggled
+  Too Many Mods - Compats and Rebalances/AlphaGenes_NoCustomGenepacks.xml: TooManyMods.PatchOperationIfToggled
+  Too Many Mods - Compats and Rebalances/AlphaImplants.xml: TooManyMods.PatchOperationIfToggled
+  Too Many Mods - Compats and Rebalances/AncientUrbanRuins.xml: TooManyMods.PatchOperationIfToggled
+  Too Many Mods - Compats and Rebalances/BigAndSmall.xml: TooManyMods.PatchOperationIfToggled
+  Too Many Mods - Compats and Rebalances/BigAndSmall_HideBodySizeDescription.xml: TooManyMods.PatchOperationIfToggled
+  Too Many Mods - Compats and Rebalances/ReBuildDoorsAndCorners.xml: TooManyMods.PatchOperationIfToggled
+  Too Many Mods - Compats and Rebalances/ReSpliceCharmweavers.xml: TooManyMods.PatchOperationIfToggled
+  Too Many Mods - Compats and Rebalances/RimsenalFactions.xml: TooManyMods.PatchOperationIfToggled
+  Too Many Mods - Compats and Rebalances/VanillaFactionsExpandedClassical.xml: TooManyMods.PatchOperationIfToggled
+  Too Many Mods - Compats and Rebalances/VanillaFactionsExpandedTribals.xml: TooManyMods.PatchOperationIfToggled
+  Too Many Mods - Compats and Rebalances/VanillaPsycastsExpanded.xml: TooManyMods.PatchOperationIfToggled
+  Too Many Mods - Compats and Rebalances/VanillaQuestExpandedAncients.xml: TooManyMods.PatchOperationIfToggled
+  Too Many Mods - Compats and Rebalances/VanillaRacesExpandedStarjack.xml: TooManyMods.PatchOperationIfToggled
+  Too Many Mods - Compats and Rebalances/VanillaVehiclesExpanded.xml: TooManyMods.PatchOperationIfToggled
+  Too Many Mods - Compats and Rebalances/WVCXenotypesAndGenes_GenepackTweaks.xml: TooManyMods.PatchOperationIfToggled
+  Too Many Mods - Compats and Rebalances/ZZ8_GeneCategory.xml: TooManyMods.PatchOperationIfToggled
+
+== Types de def introuvables (DLL absente ?) ==
+  VanillaMemesExpanded.SupportedDrinksForPreceptDefs (mod oskarpotocki.vfe.pirates) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementDef (mod vanillaexpanded.vwe) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementTabDef (mod vanillaexpanded.vwe) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.Reward_EnemyRaid (mod vanillaexpanded.vwe) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.Reward_MapIncident (mod vanillaexpanded.vwe) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.Reward_RandomEvent (mod vanillaexpanded.vwe) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.Reward_RandomQuestItem (mod vanillaexpanded.vwe) : type introuvable, repli sur les champs usuels
+  VREAndroids.AndroidGeneDef (mod hlx.ultratechalteredcarbon) : type introuvable, repli sur les champs usuels
+  VREAndroids.AndroidConvertableGenesDef (mod sarg.alphagenes) : type introuvable, repli sur les champs usuels
+  VanillaRacesExpandedInsector.GenelineGeneDef (mod sarg.alphagenes) : type introuvable, repli sur les champs usuels
+  CombatExtended.AmmoSetDef (mod xmb.ancientminingindustry.mo) : type introuvable, repli sur les champs usuels
+  CombatExtended.AmmoDef (mod xmb.ancientminingindustry.mo) : type introuvable, repli sur les champs usuels
+  VSEWW.RewardDef (mod gogatio.mechanoidupgrades) : type introuvable, repli sur les champs usuels
+  CherryPicker.DefList (mod wara.toomanymods) : type introuvable, repli sur les champs usuels
+  VAspirE.AspirationDef (mod wara.toomanymods) : type introuvable, repli sur les champs usuels
+  Vehicles.VehicleBuildDef (mod wara.toomanymods) : type introuvable, repli sur les champs usuels
+  Vehicles.VehicleDef (mod wara.toomanymods) : type introuvable, repli sur les champs usuels
+  FactionColonies.BiomeResourceDef (mod sarg.alphabiomes) : type introuvable, repli sur les champs usuels
+  GeneticRim.ExtractableAnimalsList (mod wara.toomanymods) : type introuvable, repli sur les champs usuels
+
+== Champs texte non marqués ignorés (top 40) ==
+       2  ReplaceData.replace
+       2  ReplaceData.with
+
+== Avertissements ==
+  DLL non indexée VAsE_BoT.dll: The assembly 'ClassLibrary1, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null' has already loaded been loaded into this MetadataLoadContext.
+  ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AC_NeuralModule)
+  ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AG_WorkerDroidHead)
+  ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AG_ServantDroidHead)
+  ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AG_KillerDroidHead)
+  ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AG_HalfSyntheticHead)
+  ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AG_RoboticBodyPlastic)
+  ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AG_RoboticBodySkeletal)
+  ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AG_LEDBase)
+  ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AG_MechAntenna)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_MothAntennae)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_InsectoidAntennae)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_BeeAntennae)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_WaspAntennae)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_FormicAntennae)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_LowerAntennae)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_YellowEyes)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_Proboscis)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_PincerMandibles)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_BeetleMandibles)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_BeeMandibles)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_InsectMandibles)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_CompoundEyes)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_MothWings)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_BumbledroneWings)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_WaspWings)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_DrainerWings)
+  ParentName introuvable : Ammo40x311mmRBase (def ThingDef/Ammo_40x311mmR_Canister)
+  ParentName introuvable : Base40x311mmRBullet (def ThingDef/Bullet_40x311mmR_Canister)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_40x311mmR_Canister)
+  ParentName introuvable : Ammo40x311mmRBase (def ThingDef/Ammo_Autocannon_Canister)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_Autocannon_Canister)
+  ParentName introuvable : GrenadeRecipeBase (def RecipeDef/MU_MakeFragGrenade)
+  ParentName introuvable : GrenadeRecipeBase (def RecipeDef/MU_MakeIncendiaryGrenade)
+  ParentName introuvable : GrenadeRecipeBase (def RecipeDef/MU_MakeEMPGrenade)
+  ParentName introuvable : BaseGrenadeEquipment (def ThingDef/MU_Weapon_Grenade_Frag)
+  ParentName introuvable : BaseGrenadeEquipment (def ThingDef/MU_Weapon_Grenade_EMP)
+  ParentName introuvable : BaseGrenadeEquipment (def ThingDef/MU_Weapon_Grenade_Incendiary)
+  ParentName introuvable : VRE_BondHediff_Base (def HediffDef/TMM_PsychicBondRest)
+  ParentName introuvable : VehicleBaseBuildable (def Vehicles.VehicleBuildDef/TMM_VF_PassengerShuttle_Blueprint)
+  ParentName introuvable : BaseVehiclePawn (def Vehicles.VehicleDef/TMM_VF_PassengerShuttle)
+  ParentName introuvable : FineMetalTileBase (def TerrainDef/TMM_VFEArch_FineSkySteelTile)
+  ParentName introuvable : RB_TileGrateMetalBase (def TerrainDef/TMM_RB_SkySteelGrateTile)
+  ParentName introuvable : RB_TileStuddedMetalBase (def TerrainDef/TMM_RB_SkySteelStuddedTile)
+  ParentName introuvable : AM_JewishTileStoneBase (def TerrainDef/TMM_AM_JewishTileAurelianStone)
+  ParentName introuvable : AM_JewishFineStoneTiles (def TerrainDef/TMM_AM_JewishFineTileAurelianStone)
+  ParentName introuvable : AM_KemeticTileStoneBase (def TerrainDef/TMM_AM_KemeticTileAurelianStone)
+  ParentName introuvable : AM_KemeticFineStoneTiles (def TerrainDef/TMM_AM_KemeticFineTileAurelianStone)
+  ParentName introuvable : AM_SteampunkTileStoneBase (def TerrainDef/TMM_AM_SteampunkTileAurelianStone)
+  ParentName introuvable : AM_OcularStone (def TerrainDef/TMM_AM_Tile_OcularAurelianStone)
+  ParentName introuvable : AM_JewishTileStoneBase (def TerrainDef/TMM_AM_JewishTileVacstone)
+  ParentName introuvable : AM_JewishFineStoneTiles (def TerrainDef/TMM_AM_JewishFineTileVacstone)
+  ParentName introuvable : AM_KemeticTileStoneBase (def TerrainDef/TMM_AM_KemeticTileVacstone)
+  ParentName introuvable : AM_KemeticFineStoneTiles (def TerrainDef/TMM_AM_KemeticFineTileVacstone)
+  ParentName introuvable : AM_SteampunkTileStoneBase (def TerrainDef/TMM_AM_SteampunkTileVacstone)
+  ParentName introuvable : AM_OcularStone (def TerrainDef/TMM_AM_Tile_OcularVacstone)
+  ParentName introuvable : BS_ButcherRobotBase (def RecipeDef/TMM_BS_DisassembleRobot)
+  ParentName introuvable : TSF_SamuraiBase (def FactionDef/TSF_SamuraiBase)
+  ParentName introuvable : FineMetalTileBase (def TerrainDef/TMM_VFEArch_FineBronzeTile)
+  ParentName introuvable : RB_TileGrateMetalBase (def TerrainDef/TMM_RB_BronzeGrateTile)
+  ParentName introuvable : RB_TileStuddedMetalBase (def TerrainDef/TMM_RB_BronzeStuddedTile)
+  ParentName introuvable : PolishedStoneFloorBase (def TerrainDef/TMM_VFEArch_PolishedStoneFloorRoseQuartz)
+  ParentName introuvable : CobblestoneBase (def TerrainDef/TMM_VFEArch_CobblestoneFloorRoseQuartz)
+  ParentName introuvable : PolishedStoneFloorBase (def TerrainDef/TMM_VFEArch_PolishedStoneFloorCragstone)
+  ParentName introuvable : CobblestoneBase (def TerrainDef/TMM_VFEArch_CobblestoneFloorCragstone)
+  ParentName introuvable : PolishedStoneFloorBase (def TerrainDef/TMM_VFEArch_PolishedStoneFloorOnyxglass)
+  ParentName introuvable : CobblestoneBase (def TerrainDef/TMM_VFEArch_CobblestoneFloorOnyxglass)
+  ParentName introuvable : PolishedStoneFloorBase (def TerrainDef/TMM_VFEArch_PolishedStoneFloorMudstone)
+  ParentName introuvable : CobblestoneBase (def TerrainDef/TMM_VFEArch_CobblestoneFloorMudstone)
+  ParentName introuvable : PolishedStoneFloorBase (def TerrainDef/TMM_VFEArch_PolishedStoneFloorVacstone)
+  ParentName introuvable : CobblestoneBase (def TerrainDef/TMM_VFEArch_CobblestoneFloorVacstone)
+  ParentName introuvable : PolishedStoneFloorBase (def TerrainDef/TMM_VFEArch_PolishedStoneFloorPristineLimestone)
+  ParentName introuvable : CobblestoneBase (def TerrainDef/TMM_VFEArch_CobblestoneFloorPristineLimestone)
+  ParentName introuvable : VBGE_BaseTribal (def KCSG.SettlementLayoutDef/TMM_OgreFaction)
+  ParentName introuvable : VBGE_BaseOutlander (def KCSG.SettlementLayoutDef/TMM_JapaneseDefence)
+  ParentName introuvable : VBGE_BaseOutlander (def KCSG.SettlementLayoutDef/TMM_BaseCorp)
+  ParentName introuvable : VBGE_BaseOutlander (def KCSG.SettlementLayoutDef/TMM_FederationDefence)
+  ParentName introuvable : VBGE_BaseEmpire (def KCSG.SettlementLayoutDef/TMM_SpacerExpedition)
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_Intro_Wimp.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_PawnLend.xml

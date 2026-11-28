@@ -1,0 +1,165 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>r_name(p=6)->[firstName] [lastName]</li>
+    <li>r_name(p=10)->[chosenName] [lastName]</li>
+    <li>r_name(p=1)->[niceName] [lastName]</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [firstName] [lastName] [chosenName] [niceName] -->
+  <NamerPersonFer_Liebor.rulePack.rulesStrings>
+    <li>r_name(p=6)-&gt;[firstName] [lastName]</li>
+    <li>r_name(p=10)-&gt;[chosenName] [lastName]</li>
+    <li>r_name(p=1)-&gt;[niceName] [lastName]</li>
+  </NamerPersonFer_Liebor.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>firstName->[firstNamePrefix][firstNameSuffix]</li>
+    <li>firstNamePrefix->rot</li>
+    <li>firstNamePrefix->claw</li>
+    <li>firstNamePrefix->dead</li>
+    <li>firstNamePrefix->prowl</li>
+    <li>firstNamePrefix->skin</li>
+    <li>firstNamePrefix->grit</li>
+    <li>firstNamePrefix->ash</li>
+    <li>firstNamePrefix->snap</li>
+    <li>firstNamePrefix->groan</li>
+    <li>firstNamePrefix->sharp</li>
+    <li>firstNamePrefix->growl</li>
+    <li>firstNamePrefix->prick</li>
+    <li>firstNamePrefix->thorn</li>
+    <li>firstNamePrefix->stone</li>
+    <li>firstNamePrefix->torn</li>
+    <li>firstNamePrefix->black</li>
+    <li>firstNamePrefix->corpse</li>
+    <li>firstNamePrefix->carrion</li>
+    <li>firstNamePrefix->wound</li>
+    <li>firstNameSuffix->meat</li>
+    <li>firstNameSuffix->blood</li>
+    <li>firstNameSuffix->hiss</li>
+    <li>firstNameSuffix->crack</li>
+    <li>firstNameSuffix->fur</li>
+    <li>firstNameSuffix->plague</li>
+    <li>firstNameSuffix->mold</li>
+    <li>firstNameSuffix->bite</li>
+    <li>firstNameSuffix->ruin</li>
+    <li>firstNameSuffix->call</li>
+    <li>firstNameSuffix->fester</li>
+    <li>firstNameSuffix->trash</li>
+    <li>firstNameSuffix->tooth</li>
+    <li>firstNameSuffix->flesh</li>
+    <li>firstNameSuffix->beater</li>
+    <li>firstNameSuffix->fang</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [firstNamePrefix] [firstNameSuffix] -->
+  <NamerFirstNamesFer_Liebor.rulePack.rulesStrings>
+    <li>firstName-&gt;[firstNamePrefix][firstNameSuffix]</li>
+    <li>firstNamePrefix-&gt;pourri</li>
+    <li>firstNamePrefix-&gt;griffe</li>
+    <li>firstNamePrefix-&gt;mort</li>
+    <li>firstNamePrefix-&gt;rôde</li>
+    <li>firstNamePrefix-&gt;peau</li>
+    <li>firstNamePrefix-&gt;gravier</li>
+    <li>firstNamePrefix-&gt;cendre</li>
+    <li>firstNamePrefix-&gt;claque</li>
+    <li>firstNamePrefix-&gt;geint</li>
+    <li>firstNamePrefix-&gt;aigu</li>
+    <li>firstNamePrefix-&gt;grogne</li>
+    <li>firstNamePrefix-&gt;pique</li>
+    <li>firstNamePrefix-&gt;épine</li>
+    <li>firstNamePrefix-&gt;pierre</li>
+    <li>firstNamePrefix-&gt;déchire</li>
+    <li>firstNamePrefix-&gt;noir</li>
+    <li>firstNamePrefix-&gt;cadavre</li>
+    <li>firstNamePrefix-&gt;charogne</li>
+    <li>firstNamePrefix-&gt;plaie</li>
+    <li>firstNameSuffix-&gt;viande</li>
+    <li>firstNameSuffix-&gt;sang</li>
+    <li>firstNameSuffix-&gt;siffle</li>
+    <li>firstNameSuffix-&gt;craque</li>
+    <li>firstNameSuffix-&gt;poil</li>
+    <li>firstNameSuffix-&gt;peste</li>
+    <li>firstNameSuffix-&gt;moisi</li>
+    <li>firstNameSuffix-&gt;morsure</li>
+    <li>firstNameSuffix-&gt;ruine</li>
+    <li>firstNameSuffix-&gt;appel</li>
+    <li>firstNameSuffix-&gt;pus</li>
+    <li>firstNameSuffix-&gt;rebut</li>
+    <li>firstNameSuffix-&gt;dent</li>
+    <li>firstNameSuffix-&gt;chair</li>
+    <li>firstNameSuffix-&gt;batteur</li>
+    <li>firstNameSuffix-&gt;croc</li>
+  </NamerFirstNamesFer_Liebor.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>chosenName->Names/FL_chosenNames</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichiers de mots (symbole->chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : les listes traduites vont dans Strings/ au même chemin. À modifier seulement pour découper une liste (féminin, élision, pluriel), comme l'officiel (GlobalUtility : BusinessType_Feminine->Words/Nouns/BusinessTypes_Feminine), en adaptant aussi rulesStrings -->
+  <NamerChosenNamesFer_Liebor.rulePack.rulesFiles>
+    <li>chosenName->Names/FL_chosenNames</li>
+  </NamerChosenNamesFer_Liebor.rulePack.rulesFiles>
+
+  <!-- EN: 
+    <li>niceName->Names/FL_niceNames</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichiers de mots (symbole->chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : les listes traduites vont dans Strings/ au même chemin. À modifier seulement pour découper une liste (féminin, élision, pluriel), comme l'officiel (GlobalUtility : BusinessType_Feminine->Words/Nouns/BusinessTypes_Feminine), en adaptant aussi rulesStrings -->
+  <NamerNiceNamesFer_Liebor.rulePack.rulesFiles>
+    <li>niceName->Names/FL_niceNames</li>
+  </NamerNiceNamesFer_Liebor.rulePack.rulesFiles>
+
+  <!-- EN: 
+    <li>lastName->[lastNamePrefix][lastNameSuffix]</li>
+    <li>lastNamePrefix->slate</li>
+    <li>lastNamePrefix->marble</li>
+    <li>lastNamePrefix->stone</li>
+    <li>lastNamePrefix->basalt</li>
+    <li>lastNamePrefix->obsidian</li>
+    <li>lastNamePrefix->steel</li>
+    <li>lastNamePrefix->iron</li>
+    <li>lastNamePrefix->copper</li>
+    <li>lastNamePrefix->flint</li>
+    <li>lastNamePrefix->salt</li>
+    <li>lastNamePrefix->tin</li>
+    <li>lastNameSuffix->blood</li>
+    <li>lastNameSuffix->flesh</li>
+    <li>lastNameSuffix->liver</li>
+    <li>lastNameSuffix->heart</li>
+    <li>lastNameSuffix->head</li>
+    <li>lastNameSuffix->tail</li>
+    <li>lastNameSuffix->belly</li>
+    <li>lastNameSuffix->lungs</li>
+    <li>lastNameSuffix->kidneys</li>
+    <li>lastNameSuffix->tongue</li>
+    <li>lastNameSuffix->eyes</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [lastNamePrefix] [lastNameSuffix] -->
+  <NamerLastNamesFer_Liebor.rulePack.rulesStrings>
+    <li>lastName-&gt;[lastNamePrefix][lastNameSuffix]</li>
+    <li>lastNamePrefix-&gt;Ardoise</li>
+    <li>lastNamePrefix-&gt;Marbre</li>
+    <li>lastNamePrefix-&gt;Pierre</li>
+    <li>lastNamePrefix-&gt;Basalte</li>
+    <li>lastNamePrefix-&gt;Obsidienne</li>
+    <li>lastNamePrefix-&gt;Acier</li>
+    <li>lastNamePrefix-&gt;Fer</li>
+    <li>lastNamePrefix-&gt;Cuivre</li>
+    <li>lastNamePrefix-&gt;Silex</li>
+    <li>lastNamePrefix-&gt;Sel</li>
+    <li>lastNamePrefix-&gt;Étain</li>
+    <li>lastNameSuffix-&gt;sang</li>
+    <li>lastNameSuffix-&gt;chair</li>
+    <li>lastNameSuffix-&gt;foie</li>
+    <li>lastNameSuffix-&gt;cœur</li>
+    <li>lastNameSuffix-&gt;tête</li>
+    <li>lastNameSuffix-&gt;queue</li>
+    <li>lastNameSuffix-&gt;ventre</li>
+    <li>lastNameSuffix-&gt;poumons</li>
+    <li>lastNameSuffix-&gt;reins</li>
+    <li>lastNameSuffix-&gt;langue</li>
+    <li>lastNameSuffix-&gt;yeux</li>
+  </NamerLastNamesFer_Liebor.rulePack.rulesStrings>
+
+</LanguageData>

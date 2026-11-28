@@ -1,0 +1,88 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>questName->The [ritual] [threat]</li>
+    <li>questName->[ritual] [threat]</li>
+    <li>questName->[asker_nameDef] and the [threat]</li>
+    <li>threat->Ritual</li>
+    <li>threat->Summoning</li>
+    <li>threat->Ceremony</li>
+    <li>threat->Convergence</li>
+    <li>threat->Gathering</li>
+    <li>ritual->Forbidden</li>
+    <li>ritual->Dark</li>
+    <li>ritual->Eldritch</li>
+    <li>ritual->Profane</li>
+    <li>ritual->Horax</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [ritual] [threat] [asker_nameDef] -->
+  <Gha_CultRitual.questNameRules.rulesStrings>
+    <li>questName-&gt;[threat] [ritual]</li>
+    <li>questName-&gt;[asker_nameDef] face au [threat_bare]</li>
+    <li>threat-&gt;Rituel</li>
+    <li>threat-&gt;Invocation</li>
+    <li>threat-&gt;Cérémonie</li>
+    <li>threat-&gt;Convergence</li>
+    <li>threat-&gt;Rassemblement</li>
+    <li>threat_bare-&gt;rituel</li>
+    <li>threat_bare-&gt;rassemblement</li>
+    <li>ritual-&gt;interdit</li>
+    <li>ritual-&gt;occulte</li>
+    <li>ritual-&gt;indicible</li>
+    <li>ritual-&gt;profane</li>
+    <li>ritual-&gt;d'Horax</li>
+  </Gha_CultRitual.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription->Syndicate intelligence has detected a Horax Cult temple near [map_definite]. A massive ritual is underway, and if it is completed, the consequences could be catastrophic. \n\nThe Syndicate wants us to eliminate the cultists before the ritual finishes. The area is heavily guarded, and time is critical, [asker_nameFull] warns</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [map_definite] [asker_nameFull] -->
+  <Gha_CultRitual.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;Les services de renseignement du syndicat ont repéré un temple du culte d'Horax près de [map_definite]. Un rituel de grande ampleur est en cours et, s'il s'achève, les conséquences pourraient être catastrophiques.\n\nLe syndicat veut que nous éliminions les fidèles avant la fin du rituel. La zone est lourdement gardée et le temps presse, prévient [asker_nameFull].</li>
+  </Gha_CultRitual.questDescriptionRules.rulesStrings>
+
+  <!-- EN: Quest expired: [resolvedQuestName] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <Gha_CultRitual.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>Quête expirée : [resolvedQuestName]</Gha_CultRitual.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: The gathering of the gathering of cultists have dissapeared and the ritual was a success. The quest [resolvedQuestName] has expired. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <Gha_CultRitual.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>Le rassemblement de fidèles a disparu et le rituel a réussi. La quête [resolvedQuestName] a expiré.</Gha_CultRitual.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
+
+  <!-- EN: Quest failed: [resolvedQuestName] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancienthydroponicfarmfacilities.mo) : à relire -->
+  <Gha_CultRitual.root.nodes.siteDestroyed.node.nodes.Letter.label.slateRef>Quête échouée : [resolvedQuestName]</Gha_CultRitual.root.nodes.siteDestroyed.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: After being discovered, the gathering of cultists have dissapeared and the ritual was a success. The quest [resolvedQuestName] has ended. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <Gha_CultRitual.root.nodes.siteDestroyed.node.nodes.Letter.text.slateRef>Une fois découvert, le rassemblement de fidèles a disparu et le rituel a réussi. La quête [resolvedQuestName] est terminée.</Gha_CultRitual.root.nodes.siteDestroyed.node.nodes.Letter.text.slateRef>
+
+  <!-- EN: Payment arrived -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancienthydroponicfarmfacilities.mo) : à relire -->
+  <Gha_CultRitual.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.customLetterLabel.slateRef>Paiement arrivé</Gha_CultRitual.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.customLetterLabel.slateRef>
+
+  <!-- EN: You have defeated the cultists!\n\nThe payment from [asker_faction_name] has arrived. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [asker_faction_name] -->
+  <Gha_CultRitual.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.customLetterText.slateRef>Vous avez vaincu les fidèles !\n\nLe paiement de [asker_faction_name] est arrivé.</Gha_CultRitual.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.customLetterText.slateRef>
+
+  <!-- EN: [asker_faction_royalFavorLabel] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [asker_faction_royalFavorLabel] -->
+  <Gha_CultRitual.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.nodeIfChosenPawnSignalUsed.label.slateRef>[asker_faction_royalFavorLabel]</Gha_CultRitual.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.nodeIfChosenPawnSignalUsed.label.slateRef>
+
+  <!-- EN: These colonists participated in the victory for the quest [resolvedQuestName]. [asker_definite] wants to know who should receive the [royalFavorReward_amount] [asker_faction_royalFavorLabel] for this service. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] [asker_definite] [royalFavorReward_amount] [asker_faction_royalFavorLabel] -->
+  <Gha_CultRitual.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.nodeIfChosenPawnSignalUsed.text.slateRef>Ces colons ont participé à la victoire de la quête [resolvedQuestName]. [asker_definite] veut savoir qui doit recevoir les [royalFavorReward_amount] de [asker_faction_royalFavorLabel] pour ce service.</Gha_CultRitual.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.nodeIfChosenPawnSignalUsed.text.slateRef>
+
+</LanguageData>

@@ -1,0 +1,117 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>questName->[weaver2Adjective] [weaver2Noun]</li>
+    <li>weaver2Adjective->seeking</li>
+    <li>weaver2Adjective->finding</li>
+    <li>weaver2Adjective->requesting</li>
+    <li>weaver2Adjective->begging for</li>
+    <li>weaver2Noun->safety</li>
+    <li>weaver2Noun->protection</li>
+    <li>weaver2Noun->shelter</li>
+    <li>weaver2Noun->refuge</li>
+    <li>weaver2Noun->a safe haven</li>
+    <li>weaver2Noun->asylum</li>
+    <li>weaver2Noun->sanctuary</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [weaver2Adjective] [weaver2Noun] -->
+  <RS_SeekingSafety.questNameRules.rulesStrings>
+    <li>questName-&gt;[weaver2Adjective] [weaver2Noun]</li>
+    <li>weaver2Adjective-&gt;En quête de</li>
+    <li>weaver2Adjective-&gt;À la recherche de</li>
+    <li>weaver2Adjective-&gt;Demande de</li>
+    <li>weaver2Adjective-&gt;Supplie pour obtenir</li>
+    <li>weaver2Noun-&gt;sécurité</li>
+    <li>weaver2Noun-&gt;protection</li>
+    <li>weaver2Noun-&gt;abri</li>
+    <li>weaver2Noun-&gt;refuge</li>
+    <li>weaver2Noun-&gt;un havre sûr</li>
+    <li>weaver2Noun-&gt;asile</li>
+    <li>weaver2Noun-&gt;sanctuaire</li>
+  </RS_SeekingSafety.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription->A charmweaver named [joiner_nameDef] is looking for a safe place to lie low and hide from a group of zealots who destroyed [joiner_possessive] coven. If you accept, [joiner_nameDef] will join your colony, but there is a small chance the zealots hunting [joiner_objective] will attack your colony. You may betray the charmweaver and attack [joiner_objective].\n\n[charmweaverInfo]</li>
+    <li>charmweaverInfo->(*Gray)About charmweavers: Charmweavers are ageless superhumans powered by archotech-created archites in the bloodstream. They are inhumanly beautiful and extremely manipulative. They can seduce any pawn they want and turn them into a loyal thrall. Furthermore, they are unaffected by temperature and heal quickly from any wounds. The price is that charmweavers must consume hemogen derived from human blood to survive and can easily get pregnant, as well as carry multiple pregnancies at the same time. They're easily killed in combat by any means.(/Gray)</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [joiner_nameDef] [joiner_possessive] [joiner_objective] [charmweaverInfo] -->
+  <RS_SeekingSafety.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;Une tisseuse de charme nommée [joiner_nameDef] cherche un endroit sûr où se faire oublier et se cacher d'un groupe de zélotes qui ont détruit son cercle. Si vous acceptez, [joiner_nameDef] rejoindra votre colonie, mais il y a une petite chance que les zélotes qui la traquent attaquent votre colonie. Vous pouvez trahir la tisseuse de charme et l'attaquer.\n\n[charmweaverInfo]</li>
+    <li>charmweaverInfo-&gt;(*Gray)À propos des tisseurs de charme : les tisseurs de charme sont des surhumains sans âge, alimentés par des archites créés par l'archotech dans le sang. Ils sont d'une beauté inhumaine et extrêmement manipulateurs. Ils peuvent séduire n'importe quel colon et en faire un asservi loyal. De plus, ils sont insensibles à la température et guérissent vite de toute blessure. Le prix à payer : ils doivent consommer de l'hémogène issu de sang humain pour survivre et peuvent facilement tomber enceintes, et porter plusieurs grossesses en même temps. Ils sont facilement tués au combat par n'importe quel moyen.(/Gray)</li>
+  </RS_SeekingSafety.questDescriptionRules.rulesStrings>
+
+  <!-- EN: {BASELABEL} chasing [../joiner_nameDef] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : {BASELABEL} [../joiner_nameDef] -->
+  <RS_SeekingSafety.root.nodes.Chance.node.nodes.Delay-0.node.parms.5.value.slateRef>{BASELABEL} à la poursuite de [../joiner_nameDef]</RS_SeekingSafety.root.nodes.Chance.node.nodes.Delay-0.node.parms.5.value.slateRef>
+
+  <!-- EN: {BASETEXT}\n              \nThe [enemyFaction_pawnsPlural] have come to get [../joiner_nameDef]. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : {BASETEXT} [enemyFaction_pawnsPlural] [../joiner_nameDef] -->
+  <RS_SeekingSafety.root.nodes.Chance.node.nodes.Delay-0.node.parms.6.value.slateRef>{BASETEXT}\n\nLes [enemyFaction_pawnsPlural] sont venus chercher [../joiner_nameDef].</RS_SeekingSafety.root.nodes.Chance.node.nodes.Delay-0.node.parms.6.value.slateRef>
+
+  <!-- EN: 
+    <li>questName->[weaver2Adjective] [weaver2Noun]</li>
+    <li>weaver2Adjective->seeking</li>
+    <li>weaver2Adjective->finding</li>
+    <li>weaver2Adjective->requesting</li>
+    <li>weaver2Adjective->begging for</li>
+    <li>weaver2Noun->safety</li>
+    <li>weaver2Noun->protection</li>
+    <li>weaver2Noun->shelter</li>
+    <li>weaver2Noun->refuge</li>
+    <li>weaver2Noun->a safe haven</li>
+    <li>weaver2Noun->asylum</li>
+    <li>weaver2Noun->sanctuary</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [weaver2Adjective] [weaver2Noun] -->
+  <RS_SeekingSafety_Intro.questNameRules.rulesStrings>
+    <li>questName-&gt;[weaver2Adjective] [weaver2Noun]</li>
+    <li>weaver2Adjective-&gt;En quête de</li>
+    <li>weaver2Adjective-&gt;À la recherche de</li>
+    <li>weaver2Adjective-&gt;Demande de</li>
+    <li>weaver2Adjective-&gt;Supplie pour obtenir</li>
+    <li>weaver2Noun-&gt;sécurité</li>
+    <li>weaver2Noun-&gt;protection</li>
+    <li>weaver2Noun-&gt;abri</li>
+    <li>weaver2Noun-&gt;refuge</li>
+    <li>weaver2Noun-&gt;un havre sûr</li>
+    <li>weaver2Noun-&gt;asile</li>
+    <li>weaver2Noun-&gt;sanctuaire</li>
+  </RS_SeekingSafety_Intro.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription->A charmweaver named [joiner_nameDef] is looking for a safe place to lie low and hide from a group of zealots who destroyed [joiner_possessive] coven. If you accept, [joiner_nameDef] will join your colony, but there is a small chance the zealots hunting [joiner_objective] will attack your colony. You may betray the charmweaver and attack [joiner_objective].\n\n[charmweaverInfo]</li>
+    <li>charmweaverInfo->(*Gray)About charmweavers: Charmweavers are ageless superhumans powered by archotech-created archites in the bloodstream. They are inhumanly beautiful and extremely manipulative. They can seduce any pawn they want and turn them into a loyal thrall. Furthermore, they are unaffected by temperature and heal quickly from any wounds. The price is that charmweavers must consume hemogen derived from human blood to survive and can easily get pregnant, as well as carry multiple pregnancies at the same time. They're easily killed in combat by any means.(/Gray)</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [joiner_nameDef] [joiner_possessive] [joiner_objective] [charmweaverInfo] -->
+  <RS_SeekingSafety_Intro.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;Une tisseuse de charme nommée [joiner_nameDef] cherche un endroit sûr où se faire oublier et se cacher d'un groupe de zélotes qui ont détruit son cercle. Si vous acceptez, [joiner_nameDef] rejoindra votre colonie, mais il y a une petite chance que les zélotes qui la traquent attaquent votre colonie. Vous pouvez trahir la tisseuse de charme et l'attaquer.\n\n[charmweaverInfo]</li>
+    <li>charmweaverInfo-&gt;(*Gray)À propos des tisseurs de charme : les tisseurs de charme sont des surhumains sans âge, alimentés par des archites créés par l'archotech dans le sang. Ils sont d'une beauté inhumaine et extrêmement manipulateurs. Ils peuvent séduire n'importe quel colon et en faire un asservi loyal. De plus, ils sont insensibles à la température et guérissent vite de toute blessure. Le prix à payer : ils doivent consommer de l'hémogène issu de sang humain pour survivre et peuvent facilement tomber enceintes, et porter plusieurs grossesses en même temps. Ils sont facilement tués au combat par n'importe quel moyen.(/Gray)</li>
+  </RS_SeekingSafety_Intro.questDescriptionRules.rulesStrings>
+
+  <!-- EN: {BASELABEL} chasing [../joiner_nameDef] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : {BASELABEL} [../joiner_nameDef] -->
+  <RS_SeekingSafety_Intro.root.nodes.Chance.node.nodes.Delay-0.node.parms.5.value.slateRef>{BASELABEL} à la poursuite de [../joiner_nameDef]</RS_SeekingSafety_Intro.root.nodes.Chance.node.nodes.Delay-0.node.parms.5.value.slateRef>
+
+  <!-- EN: {BASETEXT}\n              \nThe [enemyFaction_pawnsPlural] have come to get [../joiner_nameDef]. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : {BASETEXT} [enemyFaction_pawnsPlural] [../joiner_nameDef] -->
+  <RS_SeekingSafety_Intro.root.nodes.Chance.node.nodes.Delay-0.node.parms.6.value.slateRef>{BASETEXT}\n\nLes [enemyFaction_pawnsPlural] sont venus chercher [../joiner_nameDef].</RS_SeekingSafety_Intro.root.nodes.Chance.node.nodes.Delay-0.node.parms.6.value.slateRef>
+
+  <!-- EN: 
+    <li>rewardDescription->a [joiner_age]-year-old [joiner_title] named [joiner_nameDef] will arrive and join you. [joiner_relationInfo]</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [joiner_age] [joiner_title] [joiner_nameDef] [joiner_relationInfo] -->
+  <RS_Util_JoinerWalkIn.questDescriptionRules.rulesStrings>
+    <li>rewardDescription-&gt;un [joiner_title] de [joiner_age] ans nommé [joiner_nameDef] arrivera et vous rejoindra. [joiner_relationInfo]</li>
+  </RS_Util_JoinerWalkIn.questDescriptionRules.rulesStrings>
+
+</LanguageData>

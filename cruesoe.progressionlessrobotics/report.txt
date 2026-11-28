@@ -1,0 +1,53 @@
+﻿Mod : ProgressionLESS: Robotics [cruesoe.progressionlessrobotics]  — version jeu 1.6
+Entrées defs : 152, Keyed : 0
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : More Hunter Drones, Extinguisher Drone, Vanilla Quests Expanded - Drone Factory, Alpha Mechs, Simple Additions: Starfire Boss, Mechanoid Waiter, Progression: Scenarios
+Note : Defs du mod : 93 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 34
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 76 entrées en plus du mod seul
+Note : Textes pris dans la traduction anglaise du mod (absents du XML des defs) : 25
+Note : Aucun dossier Languages/English/Keyed dans le mod.
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+    96  ResearchProjectDef
+    28  ThingDef
+    11  PawnKindDef
+    10  RecipeDef
+     7  FactionDef
+
+== Types de def introuvables (DLL absente ?) ==
+  VFEPirates.WarcasketDef (mod sarg.alphamechs) : type introuvable, repli sur les champs usuels
+
+== Champs texte non marqués ignorés (top 40) ==
+       2  BackstoryCategoryFilter.categories
+
+== Avertissements ==
+  ParentName introuvable : VFE_MechanoidWalker (def ThingDef/VFE_Mech_Aura)
+  ParentName introuvable : VFE_MechanoidKind (def PawnKindDef/VFE_Mech_Aura)
+  ParentName introuvable : VFE_MechanoidWalker (def ThingDef/VFE_Mech_Daggersnout)
+  ParentName introuvable : VFE_MechanoidKind (def PawnKindDef/VFE_Mech_Daggersnout)
+  ParentName introuvable : VFE_Mechanoid (def ThingDef/VFE_Mech_Fireworm)
+  ParentName introuvable : VFE_MechanoidKind (def PawnKindDef/VFE_Mech_Fireworm)
+  ParentName introuvable : VFE_Mechanoid (def ThingDef/VFE_Mech_Goliath)
+  ParentName introuvable : VFE_MechanoidKind (def PawnKindDef/VFE_Mech_Goliath)
+  ParentName introuvable : VFE_Mechanoid (def ThingDef/VFE_Mech_Phalanx)
+  ParentName introuvable : VFE_MechanoidKind (def PawnKindDef/VFE_Mech_Phalanx)
+  ParentName introuvable : VFE_Mechanoid (def ThingDef/VFE_Mech_Siegebreaker)
+  ParentName introuvable : VFE_MechanoidKind (def PawnKindDef/VFE_Mech_Siegebreaker)
+  ParentName introuvable : VFE_AdvancedMechanoid (def ThingDef/VFE_Mech_Advanced_Goliath)
+  ParentName introuvable : VFE_AdvancedMechanoidKind (def PawnKindDef/VFE_Mech_Advanced_Goliath)
+  ParentName introuvable : VFE_AdvancedMechanoidWalker (def ThingDef/VFE_Mech_Advanced_Aura)
+  ParentName introuvable : VFE_AdvancedMechanoidKind (def PawnKindDef/VFE_Mech_Advanced_Aura)
+  ParentName introuvable : VFE_AdvancedMechanoidWalker (def ThingDef/VFE_Mech_Advanced_Daggersnout)
+  ParentName introuvable : VFE_AdvancedMechanoidKind (def PawnKindDef/VFE_Mech_Advanced_Daggersnout)
+  ParentName introuvable : VFE_AdvancedMechanoid (def ThingDef/VFE_Mech_Advanced_Phalanx)
+  ParentName introuvable : VFE_AdvancedMechanoidKind (def PawnKindDef/VFE_Mech_Advanced_Phalanx)
+  ParentName introuvable : VFE_AdvancedMechanoid (def ThingDef/VFE_Mech_Advanced_Fireworm)
+  ParentName introuvable : VFE_AdvancedMechanoidKind (def PawnKindDef/VFE_Mech_Advanced_Fireworm)
+  ParentName introuvable : VFE_AdvancedMechanoid (def ThingDef/VFE_Mech_Advanced_Siegebreaker)
+  ParentName introuvable : VFE_AdvancedMechanoidKind (def PawnKindDef/VFE_Mech_Advanced_Siegebreaker)
+  ParentName introuvable : VFEP_WarcasketArmorBase (def VFEPirates.WarcasketDef/VFEP_Warcasket_MechController)
+  ParentName introuvable : VFEP_WarcasketShoulderPadBase (def VFEPirates.WarcasketDef/VFEP_Warcasket_Shoulders_MechController)
+  ParentName introuvable : VFEP_WarcasketHelmetBase (def VFEPirates.WarcasketDef/VFEP_Warcasket_Helmet_MechController)
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_Intro_Wimp.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_PawnLend.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ScenarioDef\Patches_vfe ancients patch.xml

@@ -1,0 +1,141 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: No mounted hunting -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <GU_RR_NoMountedHunting_Title>Pas de chasse montée</GU_RR_NoMountedHunting_Title>
+
+  <!-- EN: Forbid mounted hunting, when using Combat Extended it is recommended to turn this on, as otherwise animals may get harmed while playing the game. -->
+  <!-- Contexte: Description / infobulle -->
+  <GU_RR_NoMountedHunting_Description>Interdit de chasser à dos de monture. Avec Combat Extended, il est conseillé d'activer cette option, sans quoi des animaux pourraient être blessés.</GU_RR_NoMountedHunting_Description>
+
+  <!-- EN: Automount disabled by default -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~40 car. (EN: 29) max=40 -->
+  <GU_RR_AutomountDisabledByDefault_Title>Monte automatique désactivée par défaut</GU_RR_AutomountDisabledByDefault_Title>
+
+  <!-- EN: Newly acquired animals' automount setting will be disabled. -->
+  <!-- Contexte: Description / infobulle -->
+  <GU_RR_AutomountDisabledByDefault_Description>La monte automatique des nouveaux animaux sera désactivée.</GU_RR_AutomountDisabledByDefault_Description>
+
+  <!-- EN: No slave allowance column -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <GU_RR_DisableSlavePawnColumn_Title>Pas de colonne des esclaves</GU_RR_DisableSlavePawnColumn_Title>
+
+  <!-- EN: Disables the column in the animal tab used to control whether or not slaves are allowed to automount. Will apply next game restart. -->
+  <!-- Contexte: Description / infobulle -->
+  <GU_RR_DisableSlavePawnColumn_Description>Retire, dans l'onglet des animaux, la colonne qui permet ou non aux esclaves de monter automatiquement. S'applique au prochain redémarrage du jeu.</GU_RR_DisableSlavePawnColumn_Description>
+
+  <!-- EN: Find a mount if trip is longer than... (Min: {0} Max: {1} Default: {2} Current: {3}) -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} -->
+  <!-- Limite: ~112 car. (EN: 84) max=112 -->
+  <GU_RR_MinAutoMountDistance_Title>Chercher une monture si le trajet dépasse... (min : {0}, max : {1}, défaut : {2}, actuel : {3})</GU_RR_MinAutoMountDistance_Title>
+
+  <!-- EN: A pawn will seek a mount to do their job if the distance exceeds this threshold. The job's distance factors multiple steps, for example picking something up and hauling it to storage. -->
+  <!-- Contexte: Description / infobulle -->
+  <GU_RR_MinAutoMountDistance_Description>Un colon cherchera une monture pour sa tâche si la distance dépasse ce seuil. La distance compte toutes les étapes de la tâche, par exemple prendre un objet puis le porter en réserve.</GU_RR_MinAutoMountDistance_Description>
+
+  <!-- EN: Maximum distance from animal (Min: {0} Max: {1} Default: {2} Current: {3}) -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} -->
+  <!-- Limite: ~99 car. (EN: 74) max=99 -->
+  <GU_RR_MinAutoMountDistanceFromAnimal_Title>Distance maximale de l'animal (min : {0}, max : {1}, défaut : {2}, actuel : {3})</GU_RR_MinAutoMountDistanceFromAnimal_Title>
+
+  <!-- EN: If the distance between a pawn and a mount is less than this threshold, they will consider riding it. -->
+  <!-- Contexte: Description / infobulle -->
+  <GU_RR_MinAutoMountDistanceFromAnimal_Description>Si la distance entre un colon et une monture est inférieure à ce seuil, il envisagera de la monter.</GU_RR_MinAutoMountDistanceFromAnimal_Description>
+
+  <!-- EN: Autohitch threshold (Min: {0} Max: {1} Default: {2} Current: {3}) -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} -->
+  <!-- Limite: ~87 car. (EN: 65) max=87 -->
+  <GU_RR_AutoHitchDistance_Title>Seuil d'attache automatique (min : {0}, max : {1}, défaut : {2}, actuel : {3})</GU_RR_AutoHitchDistance_Title>
+
+  <!-- EN: A pawn will try to drop a mount off at a designated spot first. If the closest one from their destination is farther than this threshold, they will autohitch their mount instead. -->
+  <!-- Contexte: Description / infobulle -->
+  <GU_RR_AutoHitchDistance_Description>Un colon essaie d'abord de laisser sa monture à un endroit désigné. Si le plus proche de sa destination est au-delà de ce seuil, il attache automatiquement sa monture sur place.</GU_RR_AutoHitchDistance_Description>
+
+  <!-- EN: Too injured threshold (Default: {2}% Current: {3}%) -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Conserver tels quels : {2} {3} -->
+  <!-- Limite: ~69 car. (EN: 51) max=69 -->
+  <GU_RR_InjuredThreshold_Title>Seuil de blessure (défaut : {2} %, actuel : {3} %)</GU_RR_InjuredThreshold_Title>
+
+  <!-- EN: An animal cannot mounted when their health falls below this threshold. -->
+  <!-- Contexte: Description / infobulle -->
+  <GU_RR_InjuredThreshold_Description>Un animal ne peut pas être monté si sa santé passe sous ce seuil.</GU_RR_InjuredThreshold_Description>
+
+  <!-- EN: Place mount spot -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <GU_RR_Designator_GU_DropAnimal_Expand_Label>Placer une zone d'attache</GU_RR_Designator_GU_DropAnimal_Expand_Label>
+
+  <!-- EN: Pawns will use mount spots when riding an animal that does not need to be penned. If it does, they will just go to a nearby pen instead. -->
+  <!-- Contexte: Description / infobulle -->
+  <GU_RR_Designator_GU_DropAnimal_Expand_Description>Les colons utilisent les zones d'attache quand ils montent un animal qui n'a pas besoin d'enclos. Sinon, ils vont simplement à un enclos proche.</GU_RR_Designator_GU_DropAnimal_Expand_Description>
+
+  <!-- EN: Clear mount spot -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <GU_RR_Designator_GU_DropAnimal_Clear_Label>Effacer la zone d'attache</GU_RR_Designator_GU_DropAnimal_Clear_Label>
+
+  <!-- EN: Clears mount drop spots. -->
+  <!-- Contexte: Description / infobulle -->
+  <GU_RR_Designator_GU_DropAnimal_Clear_Description>Efface les zones d'attache.</GU_RR_Designator_GU_DropAnimal_Clear_Description>
+
+  <!-- EN: Clear forbid riding area -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <GU_RR_Designator_GU_NoMount_Clear_Label>Effacer l'interdiction de monter</GU_RR_Designator_GU_NoMount_Clear_Label>
+
+  <!-- EN: Clears the forbid riding area. -->
+  <!-- Contexte: Description / infobulle -->
+  <GU_RR_Designator_GU_NoMount_Clear_Description>Efface la zone interdite aux montures.</GU_RR_Designator_GU_NoMount_Clear_Description>
+
+  <!-- EN: Expand forbid riding area -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <GU_RR_Designator_GU_NoMount_Expand_Label>Étendre la zone sans monture</GU_RR_Designator_GU_NoMount_Expand_Label>
+
+  <!-- EN: Pawns will avoid riding their mounts in a forbidden riding area. If their destination lies within one, they will use a nearby mount spot if the animal does not need to be penned. If it does, they will seek a pen instead. -->
+  <!-- Contexte: Description / infobulle -->
+  <GU_RR_Designator_GU_NoMount_Expand_Description>Les colons évitent de circuler à dos de monture dans une zone interdite aux montures. Si leur destination s'y trouve, ils utilisent une zone d'attache proche si l'animal n'a pas besoin d'enclos. Sinon, ils cherchent un enclos.</GU_RR_Designator_GU_NoMount_Expand_Description>
+
+  <!-- EN: No mount spots -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <GU_RR_NoDropAnimal_Label>Pas de zone d'attache</GU_RR_NoDropAnimal_Label>
+
+  <!-- EN: A forbid riding area has been designated but no mount spots exist. -->
+  <!-- Contexte: Description / infobulle -->
+  <GU_RR_NoDropAnimal_Description>Une zone interdite aux montures a été désignée, mais il n'existe aucune zone d'attache.</GU_RR_NoDropAnimal_Description>
+
+  <!-- EN: Colonist could not reach mount spot at {0}. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0} -->
+  <GU_RR_NotReachable_DropAnimal_Message>Un colon n'a pas pu atteindre la zone d'attache : {0}.</GU_RR_NotReachable_DropAnimal_Message>
+
+  <!-- EN: Leave rider -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <GU_RR_Gizmo_LeaveRider_Label>Quitter le cavalier</GU_RR_Gizmo_LeaveRider_Label>
+
+  <!-- EN: Order the animal to stop waiting for the rider. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~64 car. (EN: 47) max=64 -->
+  <GU_RR_Gizmo_LeaveRider_Description>Ordonner à l'animal de ne plus attendre son cavalier.</GU_RR_Gizmo_LeaveRider_Description>
+
+  <!-- EN: Wait for rider timer (Min: {0} Max: {1} Default: {2} Current: {3} hours) -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} -->
+  <!-- Limite: ~96 car. (EN: 72) max=96 -->
+  <GU_RR_WaitForRiderTimer_Title>Attente du cavalier (min : {0}, max : {1}, défaut : {2}, actuel : {3} heures)</GU_RR_WaitForRiderTimer_Title>
+
+  <!-- EN: When a rider dismounts, but may need the mount for the return ride back, this is how long the animal will wait. Note, an animal will prematurely leave for emergencies, such as starving. -->
+  <!-- Contexte: Description / infobulle -->
+  <GU_RR_WaitForRiderTimer_Description>Quand un cavalier descend mais peut avoir besoin de sa monture pour le retour, c'est la durée pendant laquelle l'animal attendra. L'animal part toutefois plus tôt en cas d'urgence, par exemple s'il meurt de faim.</GU_RR_WaitForRiderTimer_Description>
+
+</LanguageData>

@@ -1,0 +1,732 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: RimForge -->
+  <RF.ModName>RimForge</RF.ModName>
+
+  <!-- EN: none -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <RF.None>aucun</RF.None>
+
+  <!-- EN: cancel -->
+  <RF.Cancel>annuler</RF.Cancel>
+
+  <!-- EN: power pole -->
+  <RF.PowerPoleName>poteau électrique</RF.PowerPoleName>
+
+  <!-- EN: wall connector -->
+  <RF.WallConnectorName>raccord mural</RF.WallConnectorName>
+
+  <!-- EN: Invalid state -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <RF.Pylon.InvalidState>État non valide</RF.Pylon.InvalidState>
+
+  <!-- EN: Idle, no channel selected. -->
+  <RF.Pylon.NoChannel>Inactif, aucun canal choisi.</RF.Pylon.NoChannel>
+
+  <!-- EN: Idle, not connected to power grid. -->
+  <RF.Pylon.NoNetwork>Inactif, non relié au réseau électrique.</RF.Pylon.NoNetwork>
+
+  <!-- EN: Idle, switched off. -->
+  <RF.Pylon.NoFlick>Inactif, éteint.</RF.Pylon.NoFlick>
+
+  <!-- EN: Invalid, cannot receive power from '{0}' because there is a sender on the same power grid and channel. -->
+  <!-- Conserver tels quels : {0} -->
+  <RF.Pylon.ForceDisabled>Non valide : impossible de recevoir l'énergie de « {0} », car un émetteur est déjà sur le même réseau et le même canal.</RF.Pylon.ForceDisabled>
+
+  <!-- EN: Receiving {0} from '{1}' -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <RF.Pylon.ReceivingFull>Reçoit {0} de « {1} »</RF.Pylon.ReceivingFull>
+
+  <!-- EN: Receiving {0} from '{1}' -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <RF.Pylon.ReceivingPart>Reçoit {0} de « {1} »</RF.Pylon.ReceivingPart>
+
+  <!-- EN: Receiving {0} from '{1}', not enough power! -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <RF.Pylon.ReceivingNone>Reçoit {0} de « {1} », énergie insuffisante !</RF.Pylon.ReceivingNone>
+
+  <!-- EN: Sending {0} to '{1}' -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <RF.Pylon.SendingFull>Envoie {0} à « {1} »</RF.Pylon.SendingFull>
+
+  <!-- EN: Sending {0} to '{1}', not enough power! -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <RF.Pylon.SendingNone>Envoie {0} à « {1} », énergie insuffisante !</RF.Pylon.SendingNone>
+
+  <!-- EN: Configure {0} -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <RF.Pylon.ConfigureTitle>Configurer : {0}</RF.Pylon.ConfigureTitle>
+
+  <!-- EN: Sending -->
+  <RF.Pylon.Sending>Envoi</RF.Pylon.Sending>
+
+  <!-- EN: Requesting -->
+  <RF.Pylon.Requesting>Demande</RF.Pylon.Requesting>
+
+  <!-- EN: watts on channel -->
+  <RF.Pylon.On>watts sur le canal</RF.Pylon.On>
+
+  <!-- EN: Channel '{0}': -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <RF.Pylon.ChannelInfoHeader>Canal « {0} » :</RF.Pylon.ChannelInfoHeader>
+
+  <!-- EN: {0} active senders, total {1}W input -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <RF.Pylon.ChannelInfoInput>{0} émetteur(s) actif(s), {1} W en entrée au total</RF.Pylon.ChannelInfoInput>
+
+  <!-- EN: {0} active receivers, requesting total {1}W -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <RF.Pylon.ChannelInfoOutput>{0} récepteur(s) actif(s), {1} W demandés au total</RF.Pylon.ChannelInfoOutput>
+
+  <!-- EN: Excess: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <RF.Pylon.ChannelInfoBalance>Excédent : {0}</RF.Pylon.ChannelInfoBalance>
+
+  <!-- EN: Due to insufficuent input, {0} receivers are not getting the power they requested. -->
+  <!-- Conserver tels quels : {0} -->
+  <RF.Pylon.ChannelInfoUnsatisfied>Faute d'énergie suffisante en entrée, {0} récepteur(s) ne reçoivent pas l'énergie demandée.</RF.Pylon.ChannelInfoUnsatisfied>
+
+  <!-- EN: Create new channel... -->
+  <RF.Pylon.CreateNewChannel>Créer un canal...</RF.Pylon.CreateNewChannel>
+
+  <!-- EN: None (disconnect) -->
+  <RF.Pylon.EmptyChannel>Aucun (déconnecter)</RF.Pylon.EmptyChannel>
+
+  <!-- EN: New channel name: -->
+  <RF.Pylon.NewChannelName>Nom du nouveau canal :</RF.Pylon.NewChannelName>
+
+  <!-- EN: Create! -->
+  <RF.Pylon.NewChannelCreate>Créer !</RF.Pylon.NewChannelCreate>
+
+  <!-- EN: Configure {0} -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <RF.Pylon.ConfigureLabel>Configurer : {0}</RF.Pylon.ConfigureLabel>
+
+  <!-- EN: Change this {0}'s settings, such as what channel to connect to and the amount of power sent or received. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <RF.Pylon.ConfigureDesc>Modifier les réglages de cet élément ({0}), comme le canal auquel se connecter et la quantité d'énergie envoyée ou reçue.</RF.Pylon.ConfigureDesc>
+
+  <!-- EN: Cannot configure multiple {0}s at once. Configure one, and then use the copy-paste buttons. -->
+  <!-- Conserver tels quels : {0} -->
+  <RF.Pylon.DisabledMultipleSelected>Impossible de configurer plusieurs éléments ({0}) à la fois. Configurez-en un, puis utilisez les boutons copier-coller.</RF.Pylon.DisabledMultipleSelected>
+
+  <!-- EN: Cannot copy config from multiple {0}s at once. -->
+  <!-- Conserver tels quels : {0} -->
+  <RF.Pylon.DisabledCopyMultipleSelected>Impossible de copier la configuration de plusieurs éléments ({0}) à la fois.</RF.Pylon.DisabledCopyMultipleSelected>
+
+  <!-- EN: Invalid config, cannot copy. -->
+  <RF.Pylon.DisabledCopyInvalid>Configuration non valide, copie impossible.</RF.Pylon.DisabledCopyInvalid>
+
+  <!-- EN: Copy config -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <RF.Pylon.CopyLabel>Copier la configuration</RF.Pylon.CopyLabel>
+
+  <!-- EN: Copy this {0}'s wireless settings. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <RF.Pylon.CopyDesc>Copier les réglages sans fil de cet élément ({0}).</RF.Pylon.CopyDesc>
+
+  <!-- EN: Paste config -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <RF.Pylon.PasteLabel>Coller la configuration</RF.Pylon.PasteLabel>
+
+  <!-- EN: Paste wireless settings. -->
+  <!-- Contexte: Description / infobulle -->
+  <RF.Pylon.PasteDesc>Coller les réglages sans fil.</RF.Pylon.PasteDesc>
+
+  <!-- EN: Applied config to {0} {1}s! -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <RF.Pylon.PasteSuccess>Configuration appliquée à {0} élément(s) ({1}) !</RF.Pylon.PasteSuccess>
+
+  <!-- EN: Applied config to {0} of {1} {2}s, {3} failed... -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} -->
+  <RF.Pylon.PasteError>Configuration appliquée à {0} élément(s) ({2}) sur {1}, {3} échec(s)...</RF.Pylon.PasteError>
+
+  <!-- EN: Cannot paste config, the clipboard is empty! -->
+  <RF.Pylon.PasteDisabled>Impossible de coller : le presse-papiers est vide !</RF.Pylon.PasteDisabled>
+
+  <!-- EN: Copied wireless settings: [{0}] -->
+  <!-- Conserver tels quels : [{0}] -->
+  <RF.Pylon.CopySuccess>Réglages sans fil copiés : [{0}]</RF.Pylon.CopySuccess>
+
+  <!-- EN: Send -->
+  <RF.Pylon.Send>Envoyer</RF.Pylon.Send>
+
+  <!-- EN: Request -->
+  <RF.Pylon.Request>Demander</RF.Pylon.Request>
+
+  <!-- EN: from -->
+  <RF.Pylon.From>de</RF.Pylon.From>
+
+  <!-- EN: to -->
+  <RF.Pylon.To>à</RF.Pylon.To>
+
+  <!-- EN: Ready to fire. -->
+  <RF.Coil.Ready>Prêt à tirer.</RF.Coil.Ready>
+
+  <!-- EN: No power, will not fire! -->
+  <RF.Coil.NoPower>Pas d'énergie, ne tirera pas !</RF.Coil.NoPower>
+
+  <!-- EN: Link blocked by {0}, will not fire! -->
+  <!-- Conserver tels quels : {0} -->
+  <RF.Coil.Blocked>Liaison bloquée par {0}, ne tirera pas !</RF.Coil.Blocked>
+
+  <!-- EN: Not linked, will not fire!\nNote: this coil may be the 'passive' coil. -->
+  <RF.Coil.NotLinked>Non reliée, ne tirera pas !\nRemarque : cette bobine est peut-être la bobine « passive ».</RF.Coil.NotLinked>
+
+  <!-- EN: On cooldown, {0} hours remaining. -->
+  <!-- Conserver tels quels : {0} -->
+  <RF.Coil.OnCooldown>En recharge, encore {0} heure(s).</RF.Coil.OnCooldown>
+
+  <!-- EN: Link to other coil -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <RF.Coil.LinkLabel>Relier à une autre bobine</RF.Coil.LinkLabel>
+
+  <!-- EN: Links this tesla coil to another.\nThis coil becomes the 'active' coil, and the other is 'passive'. Read coil description for more info. -->
+  <!-- Contexte: Description / infobulle -->
+  <RF.Coil.LinkDesc>Relie cette bobine Tesla à une autre.\nCette bobine devient la bobine « active », l'autre la « passive ». Voir la description de la bobine pour plus de détails.</RF.Coil.LinkDesc>
+
+  <!-- EN: Linked successfuly! -->
+  <RF.Coil.LinkSuccess>Liaison réussie !</RF.Coil.LinkSuccess>
+
+  <!-- EN: Unlinked coil. -->
+  <RF.Coil.UnLinkSuccess>Bobine déliée.</RF.Coil.UnLinkSuccess>
+
+  <!-- EN: Unlink this tesla coil. -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <RF.Coil.UnlinkLabel>Délier cette bobine Tesla.</RF.Coil.UnlinkLabel>
+
+  <!-- EN: The target coil is already linked to this one (this one is the 'passive'). -->
+  <RF.Coil.AlreadyLinked>La bobine visée est déjà reliée à celle-ci (celle-ci est la « passive »).</RF.Coil.AlreadyLinked>
+
+  <!-- EN: The target coil is too far away. -->
+  <RF.Coil.TooFar>La bobine visée est trop loin.</RF.Coil.TooFar>
+
+  <!-- EN: The target coil must be . -->
+  <RF.Coil.NotInLine>La bobine visée doit être .</RF.Coil.NotInLine>
+
+  <!-- EN: Made using -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <RF.Stats.MadeUsing>Fabriqué avec</RF.Stats.MadeUsing>
+
+  <!-- EN: This is an alloy that is created at a Forge, using the following materials: -->
+  <!-- Contexte: Description / infobulle -->
+  <RF.Stats.MadeUsingDesc>Cet alliage est créé à la forge avec les matériaux suivants :</RF.Stats.MadeUsingDesc>
+
+  <!-- EN: Melting point -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <RF.Stats.MeltingPoint>Point de fusion</RF.Stats.MeltingPoint>
+
+  <!-- EN: The melting point of this material, relevant when trying to make alloys out of it in a Forge. -->
+  <!-- Contexte: Description / infobulle -->
+  <RF.Stats.MeltingPointDesc>Le point de fusion de ce matériau, utile pour en faire des alliages à la forge.</RF.Stats.MeltingPointDesc>
+
+  <!-- EN: Used to make -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <RF.Stats.UsedToMake>Sert à fabriquer</RF.Stats.UsedToMake>
+
+  <!-- EN: This resource is needed to make the following alloys at a Forge: -->
+  <!-- Contexte: Description / infobulle -->
+  <RF.Stats.UsedToMakeDesc>Cette ressource sert à fabriquer les alliages suivants à la forge :</RF.Stats.UsedToMakeDesc>
+
+  <!-- EN: Equivalent to -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <RF.Stats.EquivalentTo>Équivaut à</RF.Stats.EquivalentTo>
+
+  <!-- EN: {0} items -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <RF.Stats.EquivalentToText>{0} objets</RF.Stats.EquivalentToText>
+
+  <!-- EN: Equivalent materials are interchangable in forge recipes.\nThis is done to allow larger mod compatibility, in the cases where other mods add their own version of resources added by RimForge. -->
+  <!-- Contexte: Description / infobulle -->
+  <RF.Stats.EquivalentToDesc>Les matériaux équivalents sont interchangeables dans les recettes de la forge.\nCela améliore la compatibilité avec les mods qui ajoutent leur propre version des ressources de RimForge.</RF.Stats.EquivalentToDesc>
+
+  <!-- EN: Fire at target... -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <RF.Coilgun.AttackLabel>Tirer sur une cible...</RF.Coilgun.AttackLabel>
+
+  <!-- EN: Choose a target and fire at it.\nWARNING: Firing cannot be cancelled once started! -->
+  <!-- Contexte: Description / infobulle -->
+  <RF.Coilgun.AttackDesc>Choisir une cible et tirer.\nATTENTION : une fois lancé, le tir ne peut pas être annulé !</RF.Coilgun.AttackDesc>
+
+  <!-- EN: Cannot fire: not enough capacitors or not enough energy stored in capacitors. -->
+  <RF.Coilgun.DisabledNoCaps>Tir impossible : pas assez de condensateurs ou d'énergie stockée dans les condensateurs.</RF.Coilgun.DisabledNoCaps>
+
+  <!-- EN: Cannot fire: not powered. -->
+  <RF.Coilgun.DisabledNoPower>Tir impossible : pas d'alimentation.</RF.Coilgun.DisabledNoPower>
+
+  <!-- EN: Cannot fire: shell not loaded. -->
+  <RF.Coilgun.DisabledNoShell>Tir impossible : aucun obus chargé.</RF.Coilgun.DisabledNoShell>
+
+  <!-- EN: Capacitor power: {0}% across {1} capacitors. (req. {2}% to fire) -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <!-- Limite: ~86 car. (EN: 64) max=86 -->
+  <RF.Coilgun.CapState>Énergie des condensateurs : {0} % sur {1} condensateur(s) (il faut {2} % pour tirer).</RF.Coilgun.CapState>
+
+  <!-- EN: Change shell type -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <RF.Coilgun.ChangeShellLabel>Changer le type d'obus</RF.Coilgun.ChangeShellLabel>
+
+  <!-- EN: Change the type of shell that is loaded into this coilgun.\nThis action ejects the current shell onto the ground, and a colonist will have to load a new one. -->
+  <!-- Contexte: Description / infobulle -->
+  <RF.Coilgun.ChangeShellDesc>Changer le type d'obus chargé dans ce canon à bobines.\nL'obus actuel est éjecté au sol, et un colon devra en charger un nouveau.</RF.Coilgun.ChangeShellDesc>
+
+  <!-- EN: The {0} hit {1} objects for a total of {2} damage. -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <RF.Coilgun.DamageReport>L'{0} a touché {1} objet(s) pour {2} dégâts au total.</RF.Coilgun.DamageReport>
+
+  <!-- EN: The {0} hit {1} objects for a total of {2} damage, before disintegrated upon hitting {3}. -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} -->
+  <RF.Coilgun.DamageReportStopped>L'{0} a touché {1} objet(s) pour {2} dégâts au total, avant de se désintégrer en touchant {3}.</RF.Coilgun.DamageReportStopped>
+
+  <!-- EN: Stored power: {0}% -->
+  <!-- Conserver tels quels : {0} -->
+  <RF.Cap.Stored>Énergie stockée : {0} %</RF.Cap.Stored>
+
+  <!-- EN: Lightning rod caught lightning bolt, but is not connected to a power grid! -->
+  <RF.LR.FailNoPowerNet>Le paratonnerre a capté un éclair, mais il n'est relié à aucun réseau électrique !</RF.LR.FailNoPowerNet>
+
+  <!-- EN: Lightning rod caught lightning bolt, but there are no batteries on the power grid! The power was harmlessly passed into the ground. -->
+  <RF.LR.FailNoBatteries>Le paratonnerre a capté un éclair, mais le réseau électrique n'a aucune batterie ! L'énergie s'est dissipée sans danger dans le sol.</RF.LR.FailNoBatteries>
+
+  <!-- EN: Lightning rod caught lightning bolt, charging batteries with {0} Wd of power! -->
+  <!-- Conserver tels quels : {0} -->
+  <RF.LR.Success>Le paratonnerre a capté un éclair et chargé les batteries de {0} Wj !</RF.LR.Success>
+
+  <!-- EN: Show ritual blueprint -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <RF.Ritual.DrawGuideShowLabel>Afficher le plan du rituel</RF.Ritual.DrawGuideShowLabel>
+
+  <!-- EN: Hide ritual blueprint -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <RF.Ritual.DrawGuideHideLabel>Masquer le plan du rituel</RF.Ritual.DrawGuideHideLabel>
+
+  <!-- EN: Enables the ritual structure blueprint guide.\nThis helps you know where to place down the ritual components. -->
+  <!-- Contexte: Description / infobulle -->
+  <RF.Ritual.DrawGuideShowDesc>Affiche le guide de placement de la structure du rituel.\nIl indique où placer les éléments du rituel.</RF.Ritual.DrawGuideShowDesc>
+
+  <!-- EN: Disables the ritual structure blueprint guide. -->
+  <!-- Contexte: Description / infobulle -->
+  <RF.Ritual.DrawGuideHideDesc>Masque le guide de placement de la structure du rituel.</RF.Ritual.DrawGuideHideDesc>
+
+  <!-- EN: Missing {0} x{1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <RF.Ritual.Missing>Manque : {0} x{1}</RF.Ritual.Missing>
+
+  <!-- EN: The ritual cannot be started for another {0} hours. -->
+  <!-- Conserver tels quels : {0} -->
+  <RF.Ritual.CannotStart_OnCooldown>Le rituel ne peut pas commencer avant {0} heure(s).</RF.Ritual.CannotStart_OnCooldown>
+
+  <!-- EN: The ritual must be performed at night, between 9pm and 3am. -->
+  <RF.Ritual.CannotStart_NotNight>Le rituel doit avoir lieu la nuit, entre 21 h et 3 h.</RF.Ritual.CannotStart_NotNight>
+
+  <!-- EN: An eligible colonist must stand adjacent to the ritual core. -->
+  <RF.Ritual.CannotStart_NoColonist>Un colon admissible doit se tenir à côté du noyau rituel.</RF.Ritual.CannotStart_NoColonist>
+
+  <!-- EN: The ritual has already started. -->
+  <RF.Ritual.CannotStart_AlreadyActive>Le rituel a déjà commencé.</RF.Ritual.CannotStart_AlreadyActive>
+
+  <!-- EN: Start ritual -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <RF.Ritual.StartLabel>Commencer le rituel</RF.Ritual.StartLabel>
+
+  <!-- EN: Try to start the Blessing of Zir ritual.\nIf there are unmet conditions, they will be listed. -->
+  <!-- Contexte: Description / infobulle -->
+  <RF.Ritual.StartDesc>Tenter de commencer le rituel de la bénédiction de Zir.\nLes conditions non remplies seront indiquées.</RF.Ritual.StartDesc>
+
+  <!-- EN: The target colonist went missing, the ritual has been cancelled. -->
+  <RF.Ritual.Cancelled_PawnMissing>Le colon visé a disparu, le rituel est annulé.</RF.Ritual.Cancelled_PawnMissing>
+
+  <!-- EN: The sacrifice died early or went missing. The ritual has been cancelled. -->
+  <RF.Ritual.Cancelled_SacrificeMissing>Le sacrifié est mort trop tôt ou a disparu. Le rituel est annulé.</RF.Ritual.Cancelled_SacrificeMissing>
+
+  <!-- EN: The ritual is complete. {0} has been bestowed the Blessing of Zir! -->
+  <!-- Conserver tels quels : {0} -->
+  <RF.Ritual.Success>Le rituel est terminé. {0} a reçu la bénédiction de Zir !</RF.Ritual.Success>
+
+  <!-- EN: Select a prisoner to sacrifice. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <RF.Ritual.StartMessage>Choisissez un prisonnier à sacrifier.</RF.Ritual.StartMessage>
+
+  <!-- EN: Guide:\nDraft up the colonist to receive the blessing and place them next to this ritual core.\nPress the Start ritual button, and select a prisoner to sacrifice.\nIf there are any unmet conditions, they will be listed. Otherwise, the ritual will begin. -->
+  <RF.Ritual.QuickGuide>Guide :\nMobilisez le colon qui doit recevoir la bénédiction et placez-le à côté de ce noyau rituel.\nAppuyez sur le bouton « Commencer le rituel » et choisissez un prisonnier à sacrifier.\nLes conditions non remplies seront indiquées ; sinon, le rituel commencera.</RF.Ritual.QuickGuide>
+
+  <!-- EN: The ritual is in progress. -->
+  <RF.Ritual.InProgress>Le rituel est en cours.</RF.Ritual.InProgress>
+
+  <!-- EN: Build copper column -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <RF.Ritual.BuildColumnLabel>Construire une colonne de cuivre</RF.Ritual.BuildColumnLabel>
+
+  <!-- EN: The ritual requires 8 copper columns to be placed. -->
+  <!-- Contexte: Description / infobulle -->
+  <RF.Ritual.BuildColumnDesc>Le rituel exige de placer 8 colonnes de cuivre.</RF.Ritual.BuildColumnDesc>
+
+  <!-- EN: WARNING:\nThe generosity of the Machine God is not to be taken lightly.\nThe ritual has already been performed {0} before.\nAttempting to perform the ritual again may incur the wrath of Zir.\nThere is a {1}% chance of failure. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <RF.Ritual.FailWarning>ATTENTION :\nLa générosité du dieu machine ne doit pas être prise à la légère.\nLe rituel a déjà été accompli {0}.\nTenter à nouveau le rituel pourrait déclencher la colère de Zir.\nRisque d'échec : {1} %.</RF.Ritual.FailWarning>
+
+  <!-- EN: Proceed with the ritual -->
+  <RF.Ritual.IUnderstand>Poursuivre le rituel</RF.Ritual.IUnderstand>
+
+  <!-- EN: once -->
+  <RF.Ritual.1>une fois</RF.Ritual.1>
+
+  <!-- EN: twice -->
+  <RF.Ritual.2>deux fois</RF.Ritual.2>
+
+  <!-- EN: three times -->
+  <RF.Ritual.3>trois fois</RF.Ritual.3>
+
+  <!-- EN: four times -->
+  <RF.Ritual.4>quatre fois</RF.Ritual.4>
+
+  <!-- EN: five times -->
+  <RF.Ritual.5>cinq fois</RF.Ritual.5>
+
+  <!-- EN: many times -->
+  <RF.Ritual.6>de nombreuses fois</RF.Ritual.6>
+
+  <!-- EN: The ritual has gone wrong! You have incurred the wrath of Zir, and {0} has been crippled as a result! -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0} -->
+  <RF.Ritual.FailureMessageMinor>Le rituel a mal tourné ! Vous vous êtes attiré la colère de Zir, et {0} en reste estropié !</RF.Ritual.FailureMessageMinor>
+
+  <!-- EN: The ritual has gone wrong! You have incurred the wrath of Zir, and {0}'s life has been taken by the Machine God! -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0} -->
+  <RF.Ritual.FailureMessageMajor>Le rituel a mal tourné ! Vous vous êtes attiré la colère de Zir, et le dieu machine a pris la vie de {0} !</RF.Ritual.FailureMessageMajor>
+
+  <!-- EN: Connect to... -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <RF.LDP.LinkLabel>Relier à...</RF.LDP.LinkLabel>
+
+  <!-- EN: Remove connection from... -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <RF.LDP.UnLinkLabel>Retirer la liaison avec...</RF.LDP.UnLinkLabel>
+
+  <!-- EN: Remove all connections -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <RF.LDP.UnLinkAllLabel>Retirer toutes les liaisons</RF.LDP.UnLinkAllLabel>
+
+  <!-- EN: Auto connect -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <RF.LDP.AutoLinkLabel>Liaison automatique</RF.LDP.AutoLinkLabel>
+
+  <!-- EN: Automatically link all selected {0}s.\nNote: this will remove all exsting connections. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <RF.LDP.AutoLinkDesc>Relier automatiquement tous les éléments sélectionnés ({0}).\nRemarque : toutes les liaisons existantes seront supprimées.</RF.LDP.AutoLinkDesc>
+
+  <!-- EN: You need to select multiple {0}s to connect together. -->
+  <!-- Conserver tels quels : {0} -->
+  <RF.LDP.AutoLinkDisabled>Sélectionnez plusieurs éléments ({0}) à relier entre eux.</RF.LDP.AutoLinkDisabled>
+
+  <!-- EN: A roof was built over {0}, so the connection to it has been severed. -->
+  <!-- Conserver tels quels : {0} -->
+  <RF.LDP.RemovedLinkRoofBuilt>Un toit a été construit au-dessus de {0}, la liaison a donc été coupée.</RF.LDP.RemovedLinkRoofBuilt>
+
+  <!-- EN: A roof was built over this {0}, so all connections to it have been severed. -->
+  <!-- Conserver tels quels : {0} -->
+  <RF.LDP.RemovedLinkRoofBuiltSelf>Un toit a été construit au-dessus de cet élément ({0}), toutes ses liaisons ont donc été coupées.</RF.LDP.RemovedLinkRoofBuiltSelf>
+
+  <!-- EN: Forge not capable of temperature ({0}) -->
+  <!-- Conserver tels quels : {0} -->
+  <RF.Forge.BillNotHot>La forge n'atteint pas la température requise ({0})</RF.Forge.BillNotHot>
+
+  <!-- EN: providing up to -->
+  <RF.Forge.Providing>fournit jusqu'à</RF.Forge.Providing>
+
+  <!-- EN: Connected heating elements: -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <RF.Forge.HeatingElementsHeader>Éléments chauffants reliés :</RF.Forge.HeatingElementsHeader>
+
+  <!-- EN: Capable of temperature: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <RF.Forge.Temperature>Température atteignable : {0}</RF.Forge.Temperature>
+
+  <!-- EN: Build at least 1 heating element directly adjacent (left or right) to begin making alloys. -->
+  <RF.Forge.MissingElement>Construisez au moins 1 élément chauffant juste à côté (à gauche ou à droite) pour commencer à produire des alliages.</RF.Forge.MissingElement>
+
+  <!-- EN: Current power level: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <RF.HeatingElement.CurrentPowerLevel>Niveau d'énergie actuel : {0}</RF.HeatingElement.CurrentPowerLevel>
+
+  <!-- EN: Build a {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <RF.HeatingElement.Build>Construire : {0}</RF.HeatingElement.Build>
+
+  <!-- EN: Blessing of Zir: Increased quality to {0} -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0} -->
+  <RF.Blessing.IncreasedMessage>Bénédiction de Zir : qualité portée à {0}</RF.Blessing.IncreasedMessage>
+
+  <!-- EN: There must be an empty space for the cables to connect to. -->
+  <RF.WallConnector.MustPlaceWithFreeSpace>Il faut un espace libre pour raccorder les câbles.</RF.WallConnector.MustPlaceWithFreeSpace>
+
+  <!-- EN: The DJ has arrived. Let's get this party started! -->
+  <RF.Disco.DJArrived>Le DJ est arrivé. Que la fête commence !</RF.Disco.DJArrived>
+
+  <!-- EN: At the disco -->
+  <RF.Disco.AtTheDisco>En boîte de nuit</RF.Disco.AtTheDisco>
+
+  <!-- EN: Carrying blessed weapon: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <RF.Thoughts.CarryingBlessed>Porte une arme bénie : {0}</RF.Thoughts.CarryingBlessed>
+
+  <!-- EN: Carrying cursed weapon: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <RF.Thoughts.CarryingCursed>Porte une arme maudite : {0}</RF.Thoughts.CarryingCursed>
+
+  <!-- EN: Corrupted raiders -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <RF.Raiders.WarningTitle>Pillards corrompus</RF.Raiders.WarningTitle>
+
+  <!-- EN: The members of {0} have heard about your colonists performing Zir's Blessing Ritual, and believe it to be the highest form of heresy.\n{1} of the raiders are so obsessed and enfuriated that they have lost their minds are are hellbent on slaughtering your colonists at any cost!\n\nThese {2} have 'Zir's Corruption', and they move faster, hit harder and carry unique and powerful weapons. Furthermore, upon death they will unleash a wave of pure hatred that will temporarily paralyze all nearby people and will cause a large mood debuff.\nYou should focus on taking out these attackers first, ideally from a distance.\n\nThese Corrupted raiders are:\n{3} -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} -->
+  <RF.Raiders.WarningContent>Les membres de {0} ont appris que vos colons pratiquaient le rituel de la bénédiction de Zir, et y voient la pire des hérésies.\n{1} des pillards sont si obsédés et enragés qu'ils ont perdu la raison et sont prêts à tout pour massacrer vos colons !\n\nCes {2} sont atteints de la corruption de Zir : ils se déplacent plus vite, frappent plus fort et portent des armes uniques et puissantes. En outre, à leur mort, ils libèrent une vague de haine pure qui paralyse un moment tous ceux qui sont proches et provoque un fort malus d'humeur.\nÉliminez ces assaillants en priorité, de préférence à distance.\n\nLes pillards corrompus sont :\n{3}</RF.Raiders.WarningContent>
+
+  <!-- EN: There is no greenhouse room! -->
+  <RF.Greenhouse.RoomMissing>Il n'y a pas de pièce de serre !</RF.Greenhouse.RoomMissing>
+
+  <!-- EN: The greenhouse area is not an enclosed room! -->
+  <RF.Greenhouse.RoomOutdoors>La zone de la serre n'est pas une pièce fermée !</RF.Greenhouse.RoomOutdoors>
+
+  <!-- EN: The greenhouse room does not have a roof. -->
+  <RF.Greenhouse.RoomNotSealed>La pièce de la serre n'a pas de toit.</RF.Greenhouse.RoomNotSealed>
+
+  <!-- EN: The greenhouse room is too large. Max size is {0} cells, current size is {1} cells. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <RF.Greenhouse.RoomTooBig>La pièce de la serre est trop grande. Taille maximale : {0} cases, taille actuelle : {1} cases.</RF.Greenhouse.RoomTooBig>
+
+  <!-- EN: Change gas output side -->
+  <RF.Greenhouse.Rotate>Changer le côté de sortie du gaz</RF.Greenhouse.Rotate>
+
+  <!-- EN: Adjust the side where this controller will input and output gas (the blue circle).\nAllows you to build the controller into a wall and target the correct room. -->
+  <!-- Contexte: Description / infobulle -->
+  <RF.Greenhouse.RotateDesc>Change le côté par lequel ce contrôleur aspire et rejette le gaz (le cercle bleu).\nPermet d'encastrer le contrôleur dans un mur en visant la bonne pièce.</RF.Greenhouse.RotateDesc>
+
+  <!-- EN: Change bomb type -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <RF.DL.ChangeShellLabel>Changer le type de bombe</RF.DL.ChangeShellLabel>
+
+  <!-- EN: Change the type of bombs loaded into the drone. Any mortar shell can be loaded as a bomb (81mm in Combat Extended).\nAny bombs that are already loaded will be safely ejected onto the ground. -->
+  <!-- Contexte: Description / infobulle -->
+  <RF.DL.ChangeShellDesc>Change le type de bombes chargées dans le drone. Tout obus de mortier peut servir de bombe (81 mm avec Combat Extended).\nLes bombes déjà chargées seront éjectées au sol sans danger.</RF.DL.ChangeShellDesc>
+
+  <!-- EN: Launch strike -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <RF.DL.TargetLabel>Lancer la frappe</RF.DL.TargetLabel>
+
+  <!-- EN: Select a position for a drone strike on this map. -->
+  <!-- Contexte: Description / infobulle -->
+  <RF.DL.TargetDesc>Choisissez la position d'une frappe de drone sur cette carte.</RF.DL.TargetDesc>
+
+  <!-- EN: Already targeting. -->
+  <RF.DL.AlreadyTargeting>Ciblage déjà en cours.</RF.DL.AlreadyTargeting>
+
+  <!-- EN: Cannot launch, the done is blocked by {0}! -->
+  <!-- Conserver tels quels : {0} -->
+  <RF.DL.Blocked>Lancement impossible, le drone est bloqué par {0} !</RF.DL.Blocked>
+
+  <!-- EN: Cannot launch, there must be at least 1 shell loaded. -->
+  <RF.DL.NoShells>Lancement impossible, il faut au moins 1 obus chargé.</RF.DL.NoShells>
+
+  <!-- EN: There is not enough distance between the bombing start and end positions!\nClick once to select the start position, then move your mouse and click on the end position.\nThere must be at least {0} cells between these two positions. -->
+  <!-- Conserver tels quels : {0} -->
+  <RF.DL.NotEnoughDistance>Il n'y a pas assez de distance entre le début et la fin du bombardement !\nCliquez une fois pour choisir le point de départ, puis déplacez la souris et cliquez sur le point d'arrivée.\nIl faut au moins {0} cases entre ces deux points.</RF.DL.NotEnoughDistance>
+
+  <!-- EN: RimForge is crunching numbers... -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~44 car. (EN: 32) max=44 -->
+  <RF.LoadLabel>RimForge fait ses calculs...</RF.LoadLabel>
+
+  <!-- EN: Your colonists are already in good standing with Machine God Zir. -->
+  <RF.AC.AlreadyGoodStanding>Vos colons sont déjà en bons termes avec le dieu machine Zir.</RF.AC.AlreadyGoodStanding>
+
+  <!-- EN: Your offering has been accepted by the Machine God. Chance of ritual failure has decreased to {0}. -->
+  <!-- Conserver tels quels : {0} -->
+  <RF.AC.IncreasedStanding>Le dieu machine a accepté votre offrande. Le risque d'échec du rituel passe à {0}.</RF.AC.IncreasedStanding>
+
+  <!-- EN: Deflect projectiles -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <RF.Comps.DeflectLabel>Renvoyer les projectiles</RF.Comps.DeflectLabel>
+
+  <!-- EN: Toggles this weapon's ability to deflect projectiles.\nDeflecting a projectile will slightly slow down the wielder's movement, so consider turning this off if moving faster is more imporant that not catching a bullet.\nThis weapon's bullet deflection rate is {0}%. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <RF.Comps.DeflectDesc>Active ou désactive la capacité de cette arme à renvoyer les projectiles.\nRenvoyer un projectile ralentit un peu son porteur ; désactivez-la si avancer plus vite compte davantage que d'éviter une balle.\nTaux de renvoi des balles de cette arme : {0} %.</RF.Comps.DeflectDesc>
+
+  <!-- EN: Hover over the option to show a description. Right-click on an option to reset it to default. -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Limite: ~123 car. (EN: 93) max=123 -->
+  <RFS.Header>Survolez une option pour voir sa description. Clic droit sur une option pour la remettre par défaut.</RFS.Header>
+
+  <!-- EN: Default: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <RFS.Default>Par défaut : {0}</RFS.Default>
+
+  <!-- EN: Yes -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.worldbuilder) : à relire -->
+  <RFS.Yes>Oui</RFS.Yes>
+
+  <!-- EN: No -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.worldbuilder) : à relire -->
+  <RFS.No>Non</RFS.No>
+
+  <!-- EN: Show advanced settings -->
+  <RFS.ShowAdvanced>Afficher les réglages avancés</RFS.ShowAdvanced>
+
+  <!-- EN: Shows or hides advanced settings. You should only adjust advanced settings if you know what you are doing! -->
+  <!-- Contexte: Description / infobulle -->
+  <RFS.ShowAdvancedDesc>Affiche ou masque les réglages avancés. Ne modifiez les réglages avancés que si vous savez ce que vous faites !</RFS.ShowAdvancedDesc>
+
+  <!-- EN: General -->
+  <!-- Auto (mémoire de traduction, autre mod : resplice.xotr.core) : à relire -->
+  <RFS.CatGeneral>Général</RFS.CatGeneral>
+
+  <!-- EN: Add RimForge tab:Enables or disables the RimForge architect tab. Disable this if you already have loads of architect tabs.\nRequires a game restart to take effect. -->
+  <RFS.UseCustomTab>Onglet RimForge :Active ou désactive l'onglet Architecte de RimForge. Désactivez-le si vous avez déjà beaucoup d'onglets Architecte.\nRedémarrage du jeu nécessaire.</RFS.UseCustomTab>
+
+  <!-- EN: Generate Copper ore:Enables or disables natural copper ore generation. Requires a new map to take effect. -->
+  <RFS.GenerateCopper>Générer du minerai de cuivre :Active ou désactive la génération naturelle de minerai de cuivre. Prend effet sur une nouvelle carte.</RFS.GenerateCopper>
+
+  <!-- EN: Generate Tin ore:Enables or disables natural tin ore generation. Requires a new map to take effect. -->
+  <RFS.GenerateTin>Générer du minerai d'étain :Active ou désactive la génération naturelle de minerai d'étain. Prend effet sur une nouvelle carte.</RFS.GenerateTin>
+
+  <!-- EN: Power Poles -->
+  <RFS.CatCables>Poteaux électriques</RFS.CatCables>
+
+  <!-- EN: Power cable resolution:Changes the resolution of power pole's cables. Increasing means smoother cables, but possibly lower performance. -->
+  <RFS.CableSegmentsPerCell>Résolution des câbles :Change la résolution des câbles des poteaux électriques. Plus elle est élevée, plus les câbles sont lisses, au risque de réduire les performances.</RFS.CableSegmentsPerCell>
+
+  <!-- EN: Power cable range:Changes the maximum distance allowed between power poles. This is personal preference, and does not affect performance. -->
+  <RFS.CableMaxDistance>Portée des câbles :Change la distance maximale entre deux poteaux électriques. Affaire de goût, sans effet sur les performances.</RFS.CableMaxDistance>
+
+  <!-- EN: Power cable thickness:Changes the thickness of power pole's cables. This is personal preference, and does not affect performance. -->
+  <RFS.CableThickness>Épaisseur des câbles :Change l'épaisseur des câbles des poteaux électriques. Affaire de goût, sans effet sur les performances.</RFS.CableThickness>
+
+  <!-- EN: Coilgun -->
+  <RFS.CatCoilgun>Canon à bobines</RFS.CatCoilgun>
+
+  <!-- EN: Base damage multiplier:A multiplier on the base damage of every shell type. -->
+  <RFS.CoilgunBaseDamageMultiplier>Multiplicateur de dégâts de base :Multiplie les dégâts de base de chaque type d'obus.</RFS.CoilgunBaseDamageMultiplier>
+
+  <!-- EN: Extra gore:Toggles the extra gore and blood splatters when pawns are hit by the coilgun. -->
+  <RFS.CoilgunSplatterBlood>Gore supplémentaire :Active ou désactive le gore et les éclaboussures de sang supplémentaires quand un tir de canon à bobines touche quelqu'un.</RFS.CoilgunSplatterBlood>
+
+  <!-- EN: Show damage report:Toggles the message that appears after every coilgun shot, that states hit count and total damage. -->
+  <RFS.CoilgunDisplayDamageReport>Afficher le bilan des dégâts :Active ou désactive le message affiché après chaque tir de canon à bobines, avec le nombre de touches et le total des dégâts.</RFS.CoilgunDisplayDamageReport>
+
+  <!-- EN: Penetration damage multiplier:Changes damage dropoff after shells penetrate solid walls. Lower values mean less damage after penetration. -->
+  <RFS.CoilgunPenDamageMultiplier>Multiplicateur de dégâts après pénétration :Règle la baisse des dégâts après la traversée de murs solides. Plus la valeur est basse, moins l'obus fait de dégâts après pénétration.</RFS.CoilgunPenDamageMultiplier>
+
+  <!-- EN: Building damage multiplier:Multiplier on the amount of damage that is dealt to buildings (including walls). Does not affect HE shells. -->
+  <RFS.CoilgunBuildingDamageMulti>Multiplicateur de dégâts aux bâtiments :Multiplie les dégâts infligés aux bâtiments (murs compris). Sans effet sur les obus HE.</RFS.CoilgunBuildingDamageMulti>
+
+  <!-- EN: Charge per shot multiplier:Multiplier on the amount of capacitor charge required per shot. Lower values mean less capacitors are required. -->
+  <RFS.CoilgunBasePowerReq>Multiplicateur de charge par tir :Multiplie la charge des condensateurs nécessaire à chaque tir. Plus la valeur est basse, moins il faut de condensateurs.</RFS.CoilgunBasePowerReq>
+
+  <!-- EN: Tesla Coils -->
+  <RFS.CatTesla>Bobines Tesla</RFS.CatTesla>
+
+  <!-- EN: Max range:The maximum distance, in cells, that is allowed between Tesla Coils. Higher values can affect performance. -->
+  <RFS.TeslaMaxDistance>Portée maximale :Distance maximale, en cases, entre deux bobines Tesla. Des valeurs élevées peuvent réduire les performances.</RFS.TeslaMaxDistance>
+
+  <!-- EN: Cooldown:The cooldown of Tesla Coils after firing, measured in ticks. There are 60 ticks in a second. -->
+  <RFS.TeslaCooldown>Recharge :Délai de recharge des bobines Tesla après un tir, en ticks. Une seconde compte 60 ticks.</RFS.TeslaCooldown>
+
+  <!-- EN: Stun duration:The duration of the Tesla Coils stun effect, measured in ticks. There are 60 ticks in a second. -->
+  <RFS.TeslaStunDuration>Durée d'étourdissement :Durée de l'étourdissement causé par les bobines Tesla, en ticks. Une seconde compte 60 ticks.</RFS.TeslaStunDuration>
+
+  <!-- EN: Damage:The damage dealt by Tesla Coils. -->
+  <RFS.TeslaDamage>Dégâts :Dégâts infligés par les bobines Tesla.</RFS.TeslaDamage>
+
+  <!-- EN: Tick interval:Changes the Tesla coils to update every X ticks. Higher values INCREASE performance, but may result in fast-moving raiders being able to slip through the coils undetected. -->
+  <RFS.TeslaTickInterval>Intervalle de mise à jour :Les bobines Tesla se mettent à jour tous les X ticks. Des valeurs plus élevées AMÉLIORENT les performances, mais des pillards rapides pourraient passer entre les bobines sans être détectés.</RFS.TeslaTickInterval>
+
+  <!-- EN: Mechanoid damage multiplier:Tesla Coil damage is multiplied by this value when hitting mechanoids. -->
+  <RFS.TeslaMechanoidDamageMulti>Multiplicateur de dégâts aux mécanoïdes :Les dégâts des bobines Tesla sont multipliés par cette valeur contre les mécanoïdes.</RFS.TeslaMechanoidDamageMulti>
+
+  <!-- EN: Blessing Ritual -->
+  <RFS.CatRitual>Rituel de bénédiction</RFS.CatRitual>
+
+  <!-- EN: Fail chance multiplier:Adjusts the likelyhood of a ritual failing. The first ritual is always successful. -->
+  <RFS.RitualFailCoefficient>Multiplicateur du risque d'échec :Règle la probabilité d'échec du rituel. Le premier rituel réussit toujours.</RFS.RitualFailCoefficient>
+
+  <!-- EN: Night-time only:Toggles the requirement of the ritual needing to be performed at night-time. -->
+  <RFS.RitualMustBeAtNight>La nuit seulement :Exige ou non que le rituel ait lieu la nuit.</RFS.RitualMustBeAtNight>
+
+  <!-- EN: Major fail chance:In the event of a ritual failure, this is the chance of the failure killing the colonist, rather than maiming them. -->
+  <RFS.RitualFailMajorChance>Risque d'échec grave :En cas d'échec du rituel, probabilité que le colon soit tué plutôt que mutilé.</RFS.RitualFailMajorChance>
+
+  <!-- EN: Greenhouse -->
+  <RFS.CatGreenhouse>Serre</RFS.CatGreenhouse>
+
+  <!-- EN: Growth acceleration power:Adjusts how powerful the growth acceleration effect is. Higher values are very OP. -->
+  <RFS.GreenhouseGrowthAccelerationFactor>Puissance de l'accélération de croissance :Règle la force de l'accélération de la croissance. Les valeurs élevées sont très déséquilibrées.</RFS.GreenhouseGrowthAccelerationFactor>
+
+  <!-- EN: Max size (in cells):Changes the max size that a greenhouse room can be. Higher values can reduce performance quite significantly. -->
+  <RFS.MaxGreenhouseSize>Taille maximale (en cases) :Change la taille maximale d'une pièce de serre. Des valeurs élevées peuvent réduire nettement les performances.</RFS.MaxGreenhouseSize>
+
+  <!-- EN: Power requirement per cell:The Watts required per cell in the greenhouse. Personal preference, no affect on performance. -->
+  <RFS.GreenWattsPerCell>Énergie requise par case :Watts nécessaires par case de serre. Affaire de goût, sans effet sur les performances.</RFS.GreenWattsPerCell>
+
+  <!-- EN: Raids and Cursed Raiders -->
+  <RFS.CatRaids>Raids et pillards maudits</RFS.CatRaids>
+
+  <!-- EN: Cursed raiders multiplier:A general multiplier on the number of cursed raiders that will appear.\nSet to 0% to disable cursed raiders. -->
+  <RFS.CursedRaidersNumberScale>Multiplicateur de pillards maudits :Multiplicateur général du nombre de pillards maudits.\nRéglez sur 0 % pour désactiver les pillards maudits.</RFS.CursedRaidersNumberScale>
+
+  <!-- EN: Cursed raiders per blessed colonist (min):Relative number of cursed raiders per blessed colonist (min). -->
+  <RFS.CursedRaidersNumberMultiplierMin>Pillards maudits par colon béni (min.) :Nombre relatif de pillards maudits par colon béni (minimum).</RFS.CursedRaidersNumberMultiplierMin>
+
+  <!-- EN: Cursed raiders per blessed colonist (max):Relative number of cursed raiders per blessed colonist (max). -->
+  <RFS.CursedRaidersNumberMultiplierMax>Pillards maudits par colon béni (max.) :Nombre relatif de pillards maudits par colon béni (maximum).</RFS.CursedRaidersNumberMultiplierMax>
+
+  <!-- EN: Send cursed raiders warning letter:Toggles the cursed raider warning letter. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <RFS.SendRaiderLetter>Lettre d'avertissement des pillards maudits :Active ou désactive la lettre d'avertissement des pillards maudits.</RFS.SendRaiderLetter>
+
+  <!-- EN: Wave of Hate radius:Adjusts the radius, in cells, of the Wave of Hate that cursed raiders emmit upon death.\nSet to 0 to disable the Wave of Hate mechanic. -->
+  <RFS.HateWaveRadius>Rayon de la vague de haine :Règle le rayon, en cases, de la vague de haine libérée par les pillards maudits à leur mort.\nRéglez sur 0 pour désactiver la vague de haine.</RFS.HateWaveRadius>
+
+  <!-- EN: Wave of Hate stun duration:Sets the duration of the stun effect of the Wave of Hate, measured in ticks. There are 60 ticks in a second.\nSet to 0 to disable the stun. -->
+  <RFS.HateWaveStunDuration>Étourdissement de la vague de haine :Durée de l'étourdissement causé par la vague de haine, en ticks. Une seconde compte 60 ticks.\nRéglez sur 0 pour désactiver l'étourdissement.</RFS.HateWaveStunDuration>
+
+</LanguageData>

@@ -1,0 +1,119 @@
+﻿Mod : RimThunder - Core [rimthunder.core]  — version jeu 1.6
+Entrées defs : 173, Keyed : 11
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Expanded Framework, Fortifications - Medieval, Fortification Industrial - Citadel, Save Our Ship 2
+Note : Defs du mod : 160 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 59 entrées en plus du mod seul
+Note : Textes pris dans la traduction anglaise du mod (absents du XML des defs) : 13
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+    63  RecipeDef
+    62  ThingDef
+    12  CombatExtended.AmmoDef
+    11  ResearchProjectDef
+     7  ThingCategoryDef
+     7  CombatExtended.AmmoSetDef
+     4  Vehicles.VehicleTurretDef
+     3  JobDef
+     3  WorkGiverDef
+     1  ResearchTabDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Vehicle Framework/Paratroopers.xml: Vehicles.PatchOperationFeature
+  Vehicle Framework/VehicleTraderStock.xml: Vehicles.PatchOperationFeature
+  Fortifications - Industrial/XMLEPatch.xml: XmlExtensions.OptionalPatch
+
+== Types de def introuvables (DLL absente ?) ==
+  CombatExtended.AmmoSetDef (mod aoba.fortress.industrial) : type introuvable, repli sur les champs usuels
+  CombatExtended.AmmoDef (mod aoba.fortress.industrial) : type introuvable, repli sur les champs usuels
+  CombatExtended.AmmoCategoryDef (mod aoba.fortress.industrial) : type introuvable, repli sur les champs usuels
+  XmlExtensions.SettingsMenuDef (mod aoba.fortress.industrial) : type introuvable, repli sur les champs usuels
+
+== Champs texte non marqués ignorés (top 40) ==
+       4  VehicleComponentProperties.tags
+       4  FireMode.texPath
+       2  VehicleRole.key
+       2  VehicleTurretDef.gizmoIconTexPath
+       1  CompProperties_RandomBuildingGraphic.randomGraphics
+       1  CETurretDataDefModExtension.ammoSet
+
+== Avertissements ==
+  ParentName introuvable : BaseExplosiveBullet (def ThingDef/BaseFT105mmHowitzerShell)
+  ParentName introuvable : HeavyAmmoBase (def ThingDef/128x958mmRShellBase)
+  ParentName introuvable : BaseExplosiveBullet (def ThingDef/Base128x958mmRBullet)
+  ParentName introuvable : CannonAmmoRecipeBase (def RecipeDef/MakeAmmo_128x958mmR_AP)
+  ParentName introuvable : CannonAmmoRecipeBase (def RecipeDef/MakeAmmo_128x958mmR_APHE)
+  ParentName introuvable : CannonAmmoRecipeBase (def RecipeDef/MakeAmmo_128x958mmR_HE)
+  ParentName introuvable : CannonAmmoRecipeBase (def RecipeDef/MakeAmmo_128x958mmR_EMP)
+  ParentName introuvable : BaseExplosiveBullet (def ThingDef/BaseFT155mmHowitzerShell)
+  ParentName introuvable : 15cmNebelwerferBase (def ThingDef/Ammo_15cmNebelwerfer_Smoke)
+  ParentName introuvable : 15cmNebelwerferBase (def ThingDef/Ammo_15cmNebelwerfer_EMP)
+  ParentName introuvable : 15cmNebelwerferBase (def ThingDef/Ammo_15cmNebelwerfer_Toxic)
+  ParentName introuvable : Base130mmType63 (def ThingDef/Bullet_FT_15cmNebelwerfer_HE)
+  ParentName introuvable : Base130mmType63 (def ThingDef/Bullet_FT_15cmNebelwerfer_Smoke)
+  ParentName introuvable : Base130mmType63 (def ThingDef/Bullet_FT_15cmNebelwerfer_EMP)
+  ParentName introuvable : Base130mmType63 (def ThingDef/Bullet_FT_15cmNebelwerfer_Toxic)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_15cmNebelwerfer_Smoke)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_15cmNebelwerfer_EMP)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_15cmNebelwerfer_Toxic)
+  ParentName introuvable : Ammo37x223mmRBase (def ThingDef/Ammo_37x223mmR_Canister)
+  ParentName introuvable : Ammo37x223mmRBase (def ThingDef/Ammo_37x223mmR_Shrapnel)
+  ParentName introuvable : Ammo37x223mmRBase (def ThingDef/Ammo_37x223mmR_APDS)
+  ParentName introuvable : Ammo37x223mmRBase (def ThingDef/Ammo_37x223mmR_EMP)
+  ParentName introuvable : Ammo37x223mmRBase (def ThingDef/Ammo_37x223mmR_AP-HE)
+  ParentName introuvable : Ammo37x223mmRBase (def ThingDef/Ammo_37x223mmR_Incendiary)
+  ParentName introuvable : Base37x223mmRBullet (def ThingDef/Bullet_FT_37x223mmR_AP)
+  ParentName introuvable : Base37x223mmRBullet (def ThingDef/Bullet_FT_37x223mmR_HE)
+  ParentName introuvable : Base37x223mmRBullet (def ThingDef/Bullet_FT_37x223mmR_Canister)
+  ParentName introuvable : Base37x223mmRBullet (def ThingDef/Bullet_FT_37x223mmR_Shrapnel)
+  ParentName introuvable : Base37x223mmRBullet (def ThingDef/Bullet_FT_37x223mmR_APDS)
+  ParentName introuvable : Base37x223mmRBullet (def ThingDef/Bullet_FT_37x223mmR_EMP)
+  ParentName introuvable : Base37x223mmRBullet (def ThingDef/Bullet_FT_37x223mmR_AP-HE)
+  ParentName introuvable : Base37x223mmRBullet (def ThingDef/Bullet_FT_37x223mmR_Incendiary)
+  ParentName introuvable : BaseFragment (def ThingDef/Fragment_FT_Spark)
+  ParentName introuvable : BaseFragment (def ThingDef/Fragment_FT_ShrapnelPellet)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_37x223mmR_Canister)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_37x223mmR_Shrapnel)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_37x223mmR_APDS)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_37x223mmR_EMP)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_37x223mmR_AP-HE)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_37x223mmR_Incendiary)
+  ParentName introuvable : Base130mmType63 (def ThingDef/Bullet_FT_132mmM13_HE_arty)
+  ParentName introuvable : BaseFlamethrowerBullet (def ThingDef/Bullet_FT_Flamethrower_Napalm)
+  ParentName introuvable : BaseFlamethrowerBullet (def ThingDef/Bullet_FT_Flamethrower_Prometheum)
+  ParentName introuvable : BaseFlamethrowerBullet (def ThingDef/Bullet_FT_Flamethrower_Bioferrite)
+  ParentName introuvable : MediumAmmoBase (def ThingDef/100mmShell)
+  ParentName introuvable : BaseExplosiveBullet (def ThingDef/Base100mmShell)
+  ParentName introuvable : LauncherAmmoRecipeBase (def RecipeDef/MakeAmmo_100mmShell_HE)
+  ParentName introuvable : HeavyAmmoBase (def ThingDef/120mmTCBase)
+  ParentName introuvable : BaseExplosiveBullet (def ThingDef/Base120mmTC)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_120mmTC_HEAT)
+  ParentName introuvable : HeavyAmmoBase (def ThingDef/125mmTCBase)
+  ParentName introuvable : BaseExplosiveBullet (def ThingDef/Base125mmTC)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_125mmTC_HE)
+  ParentName introuvable : Base40x46mmGrenadeBullet (def ThingDef/BulletCE_RTCSmoke)
+  ParentName introuvable : Base40x46mmGrenadeBullet (def ThingDef/BulletCE_RTCSmokeSub)
+  ParentName introuvable : MediumAmmoBase (def ThingDef/Ammo57x348srBase)
+  ParentName introuvable : BaseBulletCE (def ThingDef/Base57x348srBullet)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_57x348sr_AP)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_57x348sr_HE)
+  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_57x348sr_Sabot)
+  ParentName introuvable : MediumAmmoBase (def ThingDef/9M133MBase)
+  ParentName introuvable : BaseExplosiveBullet (def ThingDef/Base9M133M)
+  ParentName introuvable : LauncherAmmoRecipeBase (def RecipeDef/MakeAmmo_9M133_HEAT)
+  ParentName introuvable : MediumAmmoBase (def ThingDef/BGM71TOWBase)
+  ParentName introuvable : BaseExplosiveBullet (def ThingDef/BaseTOW)
+  ParentName introuvable : LauncherAmmoRecipeBase (def RecipeDef/MakeAmmo_TOW2_HEAT)
+  ParentName introuvable : BiomesCore_FloatingGarden (def TerrainDef/FloatinggardenConcrete)
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ThingDef\Patches_Buildings_Ship.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ThingDef\Patches_FT_Security_AutoTurrets_CE.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ThingDef\Patches_FT_Security_Deployable_CE.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ThingDef\Patches_FT_Security_Heavy_CE.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ThingDef\Patches_FT_Security_Light_CE.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ThingDef\Patches_FT_Security_Medium_CE.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ThingDef\Patches_FTC_Bunker_CE.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ThingDef\Patches_FTC_Gun.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ThingDef\Patches_FTC_Turret_CE.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchProjectDef\Patches_ResearchProjects_5_Ship.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_Intro_Wimp.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_PawnLend.xml

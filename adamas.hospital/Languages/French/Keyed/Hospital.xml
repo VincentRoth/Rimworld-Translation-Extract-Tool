@@ -1,0 +1,236 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Patients -->
+  <PatientsTab>Patients</PatientsTab>
+
+  <!-- EN: Beds in use: {0}/{1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <BedsFilled>Lits occupés : {0}/{1}</BedsFilled>
+
+  <!-- EN: wounds -->
+  <DiagnosisWounds>blessures</DiagnosisWounds>
+
+  <!-- EN: tend to wounds -->
+  <CureWounds>soigner les blessures</CureWounds>
+
+  <!-- EN: apply medicine -->
+  <CureDisease>administrer des médicaments</CureDisease>
+
+  <!-- EN: problem with {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <DiagnosisSurgeryOnPart>problème : {0}</DiagnosisSurgeryOnPart>
+
+  <!-- EN: needs an operation -->
+  <DiagnosisSurgeryNoPart>doit être opéré</DiagnosisSurgeryNoPart>
+
+  <!-- EN: wants a {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <DiagnosisArtificialBodyPart>souhaite : {0}</DiagnosisArtificialBodyPart>
+
+  <!-- EN: Dismiss -->
+  <Dismiss>Renvoyer</Dismiss>
+
+  <!-- EN: Refuse operation -->
+  <Disallow>Refuser l'opération</Disallow>
+
+  <!-- EN: Refused operations: -->
+  <RefusedOperations>Opérations refusées :</RefusedOperations>
+
+  <!-- EN: {0} leaves: +{1}, goodwill change: {2} {3} -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} -->
+  <HospitalPatientLeaves>Départ de {0} : +{1}, relations : {2} {3}</HospitalPatientLeaves>
+
+  <!-- EN: {0} leaves: +{1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <HospitalPatientLeavesNoFaction>Départ de {0} : +{1}</HospitalPatientLeavesNoFaction>
+
+  <!-- EN: {0} died: -{1} {2} -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <HospitalPatientDied>Décès de {0} : -{1} {2}</HospitalPatientDied>
+
+  <!-- EN: {0} failed: -{1} {2} -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <HospitalSurgeryFailed>Échec ({0}) : -{1} {2}</HospitalSurgeryFailed>
+
+  <!-- EN: {0} dismissed. -->
+  <!-- Conserver tels quels : {0} -->
+  <HospitalPatientDismissed>Renvoi : {0}.</HospitalPatientDismissed>
+
+  <!-- EN: {0} blacklisted. -->
+  <!-- Conserver tels quels : {0} -->
+  <HospitalBlacklisted>Sur liste noire : {0}.</HospitalBlacklisted>
+
+  <!-- EN: Blacklists -->
+  <Blacklists>Listes noires</Blacklists>
+
+  <!-- EN: Checked entries are blacklisted and will not appear. -->
+  <BlacklistHint>Les entrées cochées sont sur liste noire et n'apparaîtront pas.</BlacklistHint>
+
+  <!-- EN: Blacklisted surgeries ({0})... -->
+  <!-- Conserver tels quels : {0} -->
+  <BlacklistSurgeries>Opérations sur liste noire ({0})...</BlacklistSurgeries>
+
+  <!-- EN: Blacklisted diseases ({0})... -->
+  <!-- Conserver tels quels : {0} -->
+  <BlacklistDiseases>Maladies sur liste noire ({0})...</BlacklistDiseases>
+
+  <!-- EN: Blacklisted factions ({0})... -->
+  <!-- Conserver tels quels : {0} -->
+  <BlacklistFactions>Factions sur liste noire ({0})...</BlacklistFactions>
+
+  <!-- EN: Blacklisted surgeries -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <BlacklistSurgeriesTitle>Opérations sur liste noire</BlacklistSurgeriesTitle>
+
+  <!-- EN: Blacklisted diseases -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BlacklistDiseasesTitle>Maladies sur liste noire</BlacklistDiseasesTitle>
+
+  <!-- EN: Blacklisted factions -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <BlacklistFactionsTitle>Factions sur liste noire</BlacklistFactionsTitle>
+
+  <!-- EN: Hospital Policies... -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <HospitalMapSettings>Règles de l'hôpital...</HospitalMapSettings>
+
+  <!-- EN: Hospital Policies -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <HospitalSettings>Règles de l'hôpital</HospitalSettings>
+
+  <!-- EN: Accept patients -->
+  <AcceptPatients>Accepter les patients</AcceptPatients>
+
+  <!-- EN: uncheck this if you want to stop patients from visiting -->
+  <!-- Contexte: Infobulle -->
+  <AcceptPatientsTooltip>décochez pour que les patients cessent de venir</AcceptPatientsTooltip>
+
+  <!-- EN: Accept surgery -->
+  <AcceptSurgery>Accepter les opérations</AcceptSurgery>
+
+  <!-- EN: uncheck this if you do not want to get surgery events -->
+  <!-- Contexte: Infobulle -->
+  <AcceptSurgeryTooltip>décochez pour ne plus recevoir de demandes d'opération</AcceptSurgeryTooltip>
+
+  <!-- EN: Allow patients during danger -->
+  <AcceptDanger>Accepter les patients en cas de danger</AcceptDanger>
+
+  <!-- EN: check this if you want to override the check if the map if safe for patients to arrive -->
+  <!-- Contexte: Infobulle -->
+  <AcceptDangerTooltip>Cocher pour laisser venir des patients même si la carte n'est pas sûre.</AcceptDangerTooltip>
+
+  <!-- EN: Silver multiplier -->
+  <SilverMultiplier>Multiplicateur d'argent</SilverMultiplier>
+
+  <!-- EN: Changes the patients bill by this percentage. (recommended: 100%) -->
+  <!-- Contexte: Infobulle -->
+  <SilverMultiplierTooltip>Modifie la facture des patients de ce pourcentage (recommandé : 100 %).</SilverMultiplierTooltip>
+
+  <!-- EN: Difficulty -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <DifficultySettings>Difficulté</DifficultySettings>
+
+  <!-- EN: Goodwill gain multiplier -->
+  <GoodwillGainMultiplier>Multiplicateur de gain de relations</GoodwillGainMultiplier>
+
+  <!-- EN: Scales the goodwill earned from happy patients leaving. (default: 100%) -->
+  <!-- Contexte: Infobulle -->
+  <GoodwillGainMultiplierTooltip>Multiplie le gain de relations quand un patient content repart. (défaut : 100 %)</GoodwillGainMultiplierTooltip>
+
+  <!-- EN: Goodwill loss on patient death -->
+  <DeathGoodwillPenalty>Relations perdues à la mort d'un patient</DeathGoodwillPenalty>
+
+  <!-- EN: Goodwill lost with a faction when one of their patients dies. (default: 10) -->
+  <!-- Contexte: Infobulle -->
+  <DeathGoodwillPenaltyTooltip>Les relations perdues avec une faction quand un de ses patients meurt. (défaut : 10)</DeathGoodwillPenaltyTooltip>
+
+  <!-- EN: Goodwill loss on surgery failure -->
+  <SurgeryFailGoodwillPenalty>Relations perdues à l'échec d'une opération</SurgeryFailGoodwillPenalty>
+
+  <!-- EN: Goodwill lost with a faction when a surgery on their patient fails. (default: 1) -->
+  <!-- Contexte: Infobulle -->
+  <SurgeryFailGoodwillPenaltyTooltip>Les relations perdues avec une faction quand une opération sur un de ses patients échoue. (défaut : 1)</SurgeryFailGoodwillPenaltyTooltip>
+
+  <!-- EN: Disease severity multiplier -->
+  <DiseaseSeverityMultiplier>Multiplicateur de sévérité des maladies</DiseaseSeverityMultiplier>
+
+  <!-- EN: Scales how severe arriving patients' diseases are. Higher is harder. (default: 100%) -->
+  <!-- Contexte: Infobulle -->
+  <DiseaseSeverityMultiplierTooltip>Multiplie la sévérité des maladies des patients qui arrivent. Plus c'est élevé, plus c'est difficile. (défaut : 100 %)</DiseaseSeverityMultiplierTooltip>
+
+  <!-- EN: Wound severity multiplier -->
+  <WoundSeverityMultiplier>Multiplicateur de gravité des blessures</WoundSeverityMultiplier>
+
+  <!-- EN: Scales how badly wounded arriving patients are. Higher is harder. (default: 100%) -->
+  <!-- Contexte: Infobulle -->
+  <WoundSeverityMultiplierTooltip>Multiplie la gravité des blessures des patients qui arrivent. Plus c'est élevé, plus c'est difficile. (défaut : 100 %)</WoundSeverityMultiplierTooltip>
+
+  <!-- EN: Reset to defaults -->
+  <ResetToDefaults>Rétablir les valeurs par défaut</ResetToDefaults>
+
+  <!-- EN: Beds reserved for colonists -->
+  <BedsReserved>Lits réservés aux colons</BedsReserved>
+
+  <!-- EN: To make sure your beds are not all filled up with patients -->
+  <!-- Contexte: Infobulle -->
+  <BedsReservedTooltip>Pour éviter que tous vos lits soient occupés par des patients.</BedsReservedTooltip>
+
+  <!-- EN: Show message instead of letter -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <ShowMessageAtArrival>Message au lieu d'une lettre</ShowMessageAtArrival>
+
+  <!-- EN: Shows as a message instead of a letter when a new patient arrives. -->
+  <!-- Contexte: Infobulle -->
+  <ShowMessageAtArrivalTooltip>Affiche un message plutôt qu'une lettre à l'arrivée d'un nouveau patient.</ShowMessageAtArrivalTooltip>
+
+  <!-- EN: Prevent incapacitated arrivals -->
+  <PreventIncapacitatedArrivals>Pas de patients inconscients à l'arrivée</PreventIncapacitatedArrivals>
+
+  <!-- EN: Patients stop being wounded just before they would collapse, so they arrive hurt but still able to walk. Disable for tougher mass casualty events with downed patients you must rescue. -->
+  <!-- Contexte: Infobulle -->
+  <PreventIncapacitatedArrivalsTooltip>Les blessures des patients s'arrêtent juste avant l'effondrement : ils arrivent blessés, mais capables de marcher. Désactivez pour des afflux de blessés plus rudes, avec des patients à terre à secourir.</PreventIncapacitatedArrivalsTooltip>
+
+  <!-- EN: Enable mass casualty events -->
+  <MassCasualties>Afflux massifs de blessés</MassCasualties>
+
+  <!-- EN: A MCE will sporadically overwhelm your hospital with patients. -->
+  <!-- Contexte: Infobulle -->
+  <MassCasualtiesTooltip>Un afflux massif de blessés submergera de temps en temps votre hôpital de patients.</MassCasualtiesTooltip>
+
+  <!-- EN: Hospital Bed -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <CommandBedSetAsHospitalLabel>Lit d'hôpital</CommandBedSetAsHospitalLabel>
+
+  <!-- EN: Whether this bed is for patients. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~45 car. (EN: 33) max=45 -->
+  <CommandBedSetAsHospitalDesc>Réserve ou non ce lit aux patients.</CommandBedSetAsHospitalDesc>
+
+  <!-- EN: Surgery Bed -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <CommandBedSetAsSurgeryLabel>Lit d'opération</CommandBedSetAsSurgeryLabel>
+
+  <!-- EN: Whether this bed is for surgery patients. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~56 car. (EN: 41) max=56 -->
+  <CommandBedSetAsSurgeryDesc>Réserve ou non ce lit aux patients à opérer.</CommandBedSetAsSurgeryDesc>
+
+  <!-- EN: A pandemic -->
+  <MCE_Pandemic>Une pandémie</MCE_Pandemic>
+
+  <!-- EN: A big raid -->
+  <MCE_Raid>Un raid important</MCE_Raid>
+
+  <!-- EN: A large plane crash -->
+  <MCE_Crash>Un grave accident d'avion</MCE_Crash>
+
+  <!-- EN: A large building fire -->
+  <MCE_Fire>Un grand incendie</MCE_Fire>
+
+</LanguageData>

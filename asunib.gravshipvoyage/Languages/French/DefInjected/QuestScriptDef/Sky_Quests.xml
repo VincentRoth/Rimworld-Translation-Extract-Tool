@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>questName->Wreck of [shipName]</li>
+    <li>questName(skyOrbit==false)->Fall of [shipName]</li>
+    <li>questName(skyOrbit==true)->Drift of [shipName]</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [shipName] -->
+  <AsuNib_Sky_Derelict.questNameRules.rulesStrings>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+  </AsuNib_Sky_Derelict.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription(skyTorn==false)->[skyOpening]\n\nIt was built by [colonyName], a colony from another world.\n\n[skyInstruction]</li>
+    <li>questDescription(skyTorn==true)->[skyOpening]\n\nIt was built by [colonyName], a colony from another world. The rift could not hold all of the ship. Part of the hull came through. The rest is gone.\n\n[skyInstruction]</li>
+    <li>skyOpening(skyOrbit==false)->We have found a gravship that should not exist. [shipName] came through an archotech rift and crashed on the planet. Nothing aboard is answering.</li>
+    <li>skyOpening(skyOrbit==true)->We have found a gravship drifting in orbit. [shipName] came through an archotech rift and has not moved since. Nothing aboard is answering.</li>
+    <li>skyInstruction(skyOrbit==false)->Strip the hull for anything worth taking. Claim the grav engine to take the ship itself.</li>
+    <li>skyInstruction(skyOrbit==true)->Fly to the wreck and strip it. Claim the grav engine to take the ship itself.</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [skyOpening] [colonyName] [skyInstruction] [shipName] -->
+  <AsuNib_Sky_Derelict.questDescriptionRules.rulesStrings>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+  </AsuNib_Sky_Derelict.questDescriptionRules.rulesStrings>
+
+  <!-- EN: Quest expired: [resolvedQuestName] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <AsuNib_Sky_Derelict.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>Quête expirée : [resolvedQuestName]</AsuNib_Sky_Derelict.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: Scavengers have stripped [shipName] bare. The quest [resolvedQuestName] has expired. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [shipName] [resolvedQuestName] -->
+  <AsuNib_Sky_Derelict.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>TODO</AsuNib_Sky_Derelict.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
+
+</LanguageData>

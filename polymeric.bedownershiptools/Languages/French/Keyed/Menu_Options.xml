@@ -1,0 +1,182 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Communal beds -->
+  <BedOwnershipTools.CommunalBedsHeading>Lits communs</BedOwnershipTools.CommunalBedsHeading>
+
+  <!-- EN: Assignment pinning -->
+  <BedOwnershipTools.AssignmentPinningHeading>Épinglage des attributions</BedOwnershipTools.AssignmentPinningHeading>
+
+  <!-- EN: Assignment groups -->
+  <BedOwnershipTools.AssignmentGroupsHeading>Groupes d'attribution</BedOwnershipTools.AssignmentGroupsHeading>
+
+  <!-- EN: Deathrest bindings -->
+  <BedOwnershipTools.DeathrestBindingsHeading>Liens du repos de la mort</BedOwnershipTools.DeathrestBindingsHeading>
+
+  <!-- EN: Automatic deathrest -->
+  <BedOwnershipTools.AutomaticDeathrestHeading>Repos de la mort automatique</BedOwnershipTools.AutomaticDeathrestHeading>
+
+  <!-- EN: UI customizations -->
+  <BedOwnershipTools.UICustomizationsHeading>Personnalisation de l'interface</BedOwnershipTools.UICustomizationsHeading>
+
+  <!-- EN: Mod compatibility -->
+  <BedOwnershipTools.ModCompatibilityHeading>Compatibilité des mods</BedOwnershipTools.ModCompatibilityHeading>
+
+  <!-- EN: Developer settings -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <BedOwnershipTools.DeveloperSettingsHeading>Réglages de développement</BedOwnershipTools.DeveloperSettingsHeading>
+
+  <!-- EN: Reset settings -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <BedOwnershipTools.ResetSettingsButton>Rétablir les réglages</BedOwnershipTools.ResetSettingsButton>
+
+  <!-- EN: [DEV] Reset developer settings -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Conserver tels quels : [DEV] -->
+  <!-- Limite: ~41 car. (EN: 30) max=41 -->
+  <BedOwnershipTools.ResetDeveloperSettingsButton>[DEV] Rétablir les réglages de développement</BedOwnershipTools.ResetDeveloperSettingsButton>
+
+  <!-- EN: Enable communal beds -->
+  <BedOwnershipTools.EnableCommunalBeds>Activer les lits communs</BedOwnershipTools.EnableCommunalBeds>
+
+  <!-- EN: If enabled, beds can be flagged for communal use.\n\nColonists who cannot access an assigned bed will try to sleep in an accessible communal bed with higher priority than the ground. Colonists won't relinquish existing bed assignments when they sleep in a communal bed. -->
+  <!-- Contexte: Infobulle -->
+  <BedOwnershipTools.EnableCommunalBeds_Tooltip>Si activé, les lits peuvent être marqués pour un usage commun.\n\nLes colons qui ne peuvent pas accéder à leur lit attribué essaient de dormir dans un lit commun accessible plutôt que par terre. Ils ne renoncent pas à leur lit attribué quand ils dorment dans un lit commun.</BedOwnershipTools.EnableCommunalBeds_Tooltip>
+
+  <!-- EN: Communal beds support ordered medical sleep -->
+  <BedOwnershipTools.CommunalBedsSupportOrderedMedicalSleep>Lits communs utilisables pour le repos médical ordonné</BedOwnershipTools.CommunalBedsSupportOrderedMedicalSleep>
+
+  <!-- EN: If enabled with the communal bed feature, colonists may be ordered via a right-click action to use a communal bed as a target for medical sleep.\n\n(Note that regardless of this option's setting, communal beds are valid medical sleep locations ranked below medical beds in automatic search priority.) -->
+  <!-- Contexte: Infobulle -->
+  <BedOwnershipTools.CommunalBedsSupportOrderedMedicalSleep_Tooltip>Si activé avec les lits communs, un clic droit peut ordonner aux colons d'utiliser un lit commun pour le repos médical.\n\n(Quel que soit ce réglage, les lits communs sont des lieux valides de repos médical, classés après les lits médicaux dans la recherche automatique.)</BedOwnershipTools.CommunalBedsSupportOrderedMedicalSleep_Tooltip>
+
+  <!-- EN: Communal bed selection considers relationships -->
+  <BedOwnershipTools.CommunalBedsAreRelationshipAware>Choix du lit commun selon les relations</BedOwnershipTools.CommunalBedsAreRelationshipAware>
+
+  <!-- EN: If enabled, colonists will pick between available communal beds based on relationship status. Single colonists will prefer single beds. Colonists with partners will prefer double beds and will want to sleep together.\n\nColonists will gain relevant bedmate-related thoughts (i.e. "Sharing bed" or "Sleeping alone") after using a communal bed. Colonists will only share double beds outside relationships if there aren't enough beds.\n\nIf disabled, colonists will choose the nearest communal bed and will only gain bedmate-related thoughts based on bed assignments. -->
+  <!-- Contexte: Infobulle -->
+  <BedOwnershipTools.CommunalBedsAreRelationshipAware_Tooltip>Si activé, les colons choisissent parmi les lits communs disponibles selon leurs relations. Les célibataires préfèrent les lits simples. Les colons en couple préfèrent les lits doubles et veulent dormir ensemble.\n\nAprès avoir utilisé un lit commun, les colons reçoivent les pensées liées au partage du lit (« partage son lit » ou « dort seul »). Hors couple, ils ne partagent un lit double que s'il n'y a pas assez de lits.\n\nSi désactivé, les colons choisissent le lit commun le plus proche et ne reçoivent les pensées liées au partage du lit que d'après les lits attribués.</BedOwnershipTools.CommunalBedsAreRelationshipAware_Tooltip>
+
+  <!-- EN: Enable bed assignment pinning -->
+  <BedOwnershipTools.EnableBedAssignmentPinning>Activer l'épinglage des lits</BedOwnershipTools.EnableBedAssignmentPinning>
+
+  <!-- EN: If enabled, beds can be flagged as having pinned ownership.\n\nWhen a colonist is assigned to such a bed, they will not sleep in another bed if such an action would result in loss of the pinned assignment. Only player action and major story events (death, separation, abduction, etc.) can cause loss of a pinned bed assignment. -->
+  <!-- Contexte: Infobulle -->
+  <BedOwnershipTools.EnableBedAssignmentPinning_Tooltip>Si activé, les lits peuvent être marqués comme ayant un propriétaire épinglé.\n\nUn colon attribué à un tel lit ne dormira pas dans un autre lit si cela lui faisait perdre l'attribution épinglée. Seuls le joueur et les événements majeurs (mort, séparation, enlèvement, etc.) peuvent retirer une attribution épinglée.</BedOwnershipTools.EnableBedAssignmentPinning_Tooltip>
+
+  <!-- EN: Colonists may self-assign to vacant spots on pinned beds -->
+  <BedOwnershipTools.PawnsMaySelfAssignToUnownedPinnedBeds>Les colons peuvent prendre une place libre dans les lits épinglés</BedOwnershipTools.PawnsMaySelfAssignToUnownedPinnedBeds>
+
+  <!-- EN: If enabled with the pinnable bed assignment feature, colonists may self-assign to unowned or partner-owned beds flagged as having a pinned owner.\n\nThey would become a pinned owner of such a bed once self-assigned. If disabled, only player action can cause a colonist to gain a pinned bed assignment. -->
+  <!-- Contexte: Infobulle -->
+  <BedOwnershipTools.PawnsMaySelfAssignToUnownedPinnedBeds_Tooltip>Si activé avec l'épinglage des lits, les colons peuvent s'attribuer eux-mêmes un lit sans propriétaire ou appartenant à leur partenaire, marqué comme ayant un propriétaire épinglé.\n\nIls en deviennent alors propriétaires épinglés. Si désactivé, seul le joueur peut donner à un colon une attribution de lit épinglée.</BedOwnershipTools.PawnsMaySelfAssignToUnownedPinnedBeds_Tooltip>
+
+  <!-- EN: Enable multiple bed assignment system -->
+  <BedOwnershipTools.EnableBedAssignmentGroups>Activer l'attribution de plusieurs lits</BedOwnershipTools.EnableBedAssignmentGroups>
+
+  <!-- EN: If enabled, allows beds to be categorized by the player into assignment groups.\n\nColonists may own at most one bed in each assignment group. When a colonist is tired, they will try to sleep in the bed of the most prioritized group that they can access. If pinned ownership is enabled, pinning only takes effect only within the beds of a group.\n\nDisabling this toggle will cause inactive bed assignments to be cleared. -->
+  <!-- Contexte: Infobulle -->
+  <BedOwnershipTools.EnableBedAssignmentGroups_Tooltip>Si activé, le joueur peut classer les lits en groupes d'attribution.\n\nUn colon peut posséder au plus un lit par groupe d'attribution. Fatigué, il essaie de dormir dans le lit du groupe le plus prioritaire auquel il peut accéder. Si l'épinglage est activé, il ne s'applique qu'à l'intérieur des lits d'un groupe.\n\nDésactiver cette option efface les attributions de lits inactives.</BedOwnershipTools.EnableBedAssignmentGroups_Tooltip>
+
+  <!-- EN: Enable spare deathrest bindings -->
+  <BedOwnershipTools.EnableSpareDeathrestBindings>Activer les liens de repos de la mort supplémentaires</BedOwnershipTools.EnableSpareDeathrestBindings>
+
+  <!-- EN: If enabled, deathresters can bind to multiple deathrest caskets and more buildings than supported by their deathrest serum capacity.\n\nWith spare bindings, deathresters can switch between deathrest buildings without needing to deconstruct the previously used set. Deathresters will still be limited by serum capacity while deathresting. -->
+  <!-- Contexte: Infobulle -->
+  <BedOwnershipTools.EnableSpareDeathrestBindings_Tooltip>Si activé, les dormeurs peuvent se lier à plusieurs cercueils médicalisés et à plus de structures que ne le permet leur capacité de sérum du repos de la mort.\n\nAvec des liens supplémentaires, les dormeurs peuvent changer de structures de repos de la mort sans déconstruire l'ensemble utilisé avant. Pendant le repos de la mort, ils restent limités par leur capacité de sérum.</BedOwnershipTools.EnableSpareDeathrestBindings_Tooltip>
+
+  <!-- EN: Deathrest bindings are permanent -->
+  <BedOwnershipTools.DeathrestBindingsArePermanent>Liens du repos de la mort permanents</BedOwnershipTools.DeathrestBindingsArePermanent>
+
+  <!-- EN: If enabled with the spare deathrest bindings feature, retains vanilla game behaviour where deathrest buildings are irreversibly bound to the building's first user. If disabled, allows bound buildings to be transferred between deathresters without restriction. -->
+  <!-- Contexte: Infobulle -->
+  <BedOwnershipTools.DeathrestBindingsArePermanent_Tooltip>Si activé avec les liens supplémentaires, garde le comportement vanilla : les structures de repos de la mort sont liées définitivement à leur premier utilisateur. Si désactivé, les structures liées peuvent passer d'un dormeur à l'autre sans restriction.</BedOwnershipTools.DeathrestBindingsArePermanent_Tooltip>
+
+  <!-- EN: Enable automatic deathrest -->
+  <BedOwnershipTools.EnableAutomaticDeathrest>Activer le repos de la mort automatique</BedOwnershipTools.EnableAutomaticDeathrest>
+
+  <!-- EN: If enabled, allows the player to optionally assign automatic deathrest schedules to deathrester colonists.\n\nDeathresters following a schedule will autonomously deathrest on certain calendar dates or at certain exhaustion levels. Deathresters will not automatically deathrest if they do not own a deathrest casket or regular bed. -->
+  <!-- Contexte: Infobulle -->
+  <BedOwnershipTools.EnableAutomaticDeathrest_Tooltip>Si activé, le joueur peut donner un emploi du temps de repos de la mort automatique aux colons concernés.\n\nLes dormeurs qui suivent un emploi du temps prennent d'eux-mêmes leur repos de la mort à certaines dates ou à certains niveaux d'épuisement. Ils ne le font pas s'ils ne possèdent ni cercueil médicalisé ni lit ordinaire.</BedOwnershipTools.EnableAutomaticDeathrest_Tooltip>
+
+  <!-- EN: Ignore beds for automatic deathrest -->
+  <BedOwnershipTools.IgnoreBedsForAutomaticDeathrest>Ignorer les lits pour le repos de la mort automatique</BedOwnershipTools.IgnoreBedsForAutomaticDeathrest>
+
+  <!-- EN: If enabled with the automatic deathrest feature, deathrester colonists will not use regular beds for automatic deathrest. If disabled, deathrester colonists will consider using regular beds for automatic deathrest if they cannot locate a deathrest casket.\n\nDeathresters will always prioritize using deathrest caskets over beds. -->
+  <!-- Contexte: Infobulle -->
+  <BedOwnershipTools.IgnoreBedsForAutomaticDeathrest_Tooltip>Si activé avec le repos de la mort automatique, les dormeurs n'utilisent pas les lits ordinaires pour leur repos automatique. Si désactivé, ils envisagent un lit ordinaire quand ils ne trouvent pas de cercueil médicalisé.\n\nLes dormeurs préfèrent toujours les cercueils médicalisés aux lits.</BedOwnershipTools.IgnoreBedsForAutomaticDeathrest_Tooltip>
+
+  <!-- EN: Show "communal" label instead of blank under bed -->
+  <BedOwnershipTools.ShowCommunalGUIOverlayInsteadOfBlankUnderBed>Afficher « commun » au lieu de rien sous le lit</BedOwnershipTools.ShowCommunalGUIOverlayInsteadOfBlankUnderBed>
+
+  <!-- EN: If enabled with the communal bed feature, vacant communal beds will indicate their owner as "(comm.)" over the bed. If disabled, communal beds will not display anything where "Unowned" would normally be shown.\n\n(Note that regardless of this setting, bed settings can be inspected by clicking on the bed.) -->
+  <!-- Contexte: Infobulle -->
+  <BedOwnershipTools.ShowCommunalGUIOverlayInsteadOfBlankUnderBed_Tooltip>Si activé avec les lits communs, les lits communs libres affichent « (comm.) » comme propriétaire. Si désactivé, ils n'affichent rien là où « – Libre – » apparaîtrait.\n\n(Quel que soit ce réglage, les réglages d'un lit restent visibles en cliquant dessus.)</BedOwnershipTools.ShowCommunalGUIOverlayInsteadOfBlankUnderBed_Tooltip>
+
+  <!-- EN: Hide GUI overlay on animal beds -->
+  <BedOwnershipTools.HideGUIOverlayOnNonHumanlikeBeds>Masquer la surcouche sur les lits pour animaux</BedOwnershipTools.HideGUIOverlayOnNonHumanlikeBeds>
+
+  <!-- EN: If enabled, animal beds will not show labels over the bed indicating communal, pinned, or assignment group information. Enabling this option will hide communal labels, overriding the "Show 'communal' label instead of blank under bed" option.\n\n(Note that regardless of this setting, bed settings can be inspected by clicking on the bed.) -->
+  <!-- Contexte: Infobulle -->
+  <BedOwnershipTools.HideGUIOverlayOnNonHumanlikeBeds_Tooltip>Si activé, les lits pour animaux n'affichent pas les mentions commun, épinglé ou groupe d'attribution. Cette option masque aussi la mention commun, en prenant le pas sur « Afficher « commun » au lieu de rien sous le lit ».\n\n(Quel que soit ce réglage, les réglages d'un lit restent visibles en cliquant dessus.)</BedOwnershipTools.HideGUIOverlayOnNonHumanlikeBeds_Tooltip>
+
+  <!-- EN: Show global colony member list while assigning beds -->
+  <!-- Contexte: Texte de dialogue -->
+  <BedOwnershipTools.ShowColonistsAcrossAllMapsInAssignmentDialog>Liste de tous les membres de la colonie pour attribuer les lits</BedOwnershipTools.ShowColonistsAcrossAllMapsInAssignmentDialog>
+
+  <!-- EN: If enabled, bed assignment dialogs will show eligible pawns across all maps, caravans and transporters. If disabled, reverts to vanilla behaviour where only pawns on the bed's map are shown. -->
+  <!-- Contexte: Infobulle -->
+  <BedOwnershipTools.ShowColonistsAcrossAllMapsInAssignmentDialog_Tooltip>Si activé, les fenêtres d'attribution de lit montrent les personnages éligibles de toutes les cartes, caravanes et transporteurs. Si désactivé, revient au comportement vanilla : seuls les personnages de la carte du lit sont montrés.</BedOwnershipTools.ShowColonistsAcrossAllMapsInAssignmentDialog_Tooltip>
+
+  <!-- EN: Hide deathrest auto-controls on pawn while awake -->
+  <BedOwnershipTools.HideDeathrestAutoControlsOnPawnWhileAwake>Masquer les commandes de repos auto sur le personnage éveillé</BedOwnershipTools.HideDeathrestAutoControlsOnPawnWhileAwake>
+
+  <!-- EN: If enabled, deathrester colonists will only expose deathrest scheduling and auto-wake controls while deathresting. If disabled, always shows deathrest controls when such pawns are selected. -->
+  <!-- Contexte: Infobulle -->
+  <BedOwnershipTools.HideDeathrestAutoControlsOnPawnWhileAwake_Tooltip>Si activé, les colons concernés n'affichent les commandes d'emploi du temps et de réveil automatique que pendant leur repos de la mort. Si désactivé, ces commandes sont toujours affichées quand ils sont sélectionnés.</BedOwnershipTools.HideDeathrestAutoControlsOnPawnWhileAwake_Tooltip>
+
+  <!-- EN: Show deathrest auto-controls on deathrest caskets -->
+  <BedOwnershipTools.ShowDeathrestAutoControlsOnCasket>Commandes de repos auto sur les cercueils médicalisés</BedOwnershipTools.ShowDeathrestAutoControlsOnCasket>
+
+  <!-- EN: If enabled, deathrest caskets will expose deathrest scheduling and auto-wake controls associated with their bound pawn. If disabled, only the pawn will expose such settings. -->
+  <!-- Contexte: Infobulle -->
+  <BedOwnershipTools.ShowDeathrestAutoControlsOnCasket_Tooltip>Si activé, les cercueils médicalisés affichent les commandes d'emploi du temps et de réveil automatique de leur personnage lié. Si désactivé, seul le personnage les affiche.</BedOwnershipTools.ShowDeathrestAutoControlsOnCasket_Tooltip>
+
+  <!-- EN: Enable "{0}" support -->
+  <!-- Conserver tels quels : {0} -->
+  <BedOwnershipTools.EnableModCompatPatches>Activer la prise en charge de « {0} »</BedOwnershipTools.EnableModCompatPatches>
+
+  <!-- EN: Enables patching code within another mod, to improve compatibility with this mod. If enabled, only takes effect if that mod is loaded.\n\nThese patches may break with updates from either mod. This toggle allows opt-out from these code patches, as they may not be required for a playable experience.\n\nRimWorld must be restarted for a toggle to take effect. -->
+  <!-- Contexte: Infobulle -->
+  <BedOwnershipTools.EnableModCompatPatches_Tooltip>Active des patchs du code d'un autre mod pour améliorer la compatibilité avec ce mod. Si activé, ne prend effet que si ce mod est chargé.\n\nCes patchs peuvent casser à la mise à jour de l'un ou l'autre mod. Cette option permet de s'en passer, car ils ne sont pas indispensables pour jouer.\n\nRimWorld doit être redémarré pour que le changement prenne effet.</BedOwnershipTools.EnableModCompatPatches_Tooltip>
+
+  <!-- EN: [DEV] Enable debug inspect string listings -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
+  <!-- Conserver tels quels : [DEV] -->
+  <BedOwnershipTools.DevEnableDebugInspectStringListings>[DEV] Afficher les listes de débogage dans l'inspecteur</BedOwnershipTools.DevEnableDebugInspectStringListings>
+
+  <!-- EN: Enables displaying reference identifiers and ownership lists on Building_Beds and Pawns in-game on the inspector panel, to assist with debugging ownership state. -->
+  <!-- Contexte: Infobulle -->
+  <BedOwnershipTools.DevEnableDebugInspectStringListings_Tooltip>Affiche les identifiants de référence et les listes de propriétaires des lits et des personnages dans le panneau d'inspection, pour déboguer l'état des attributions.</BedOwnershipTools.DevEnableDebugInspectStringListings_Tooltip>
+
+  <!-- EN: [DEV] Enable unaccounted case logging -->
+  <!-- Conserver tels quels : [DEV] -->
+  <BedOwnershipTools.DevEnableUnaccountedCaseLogging>[DEV] Journaliser les cas non pris en compte</BedOwnershipTools.DevEnableUnaccountedCaseLogging>
+
+  <!-- EN: Enables printing warnings when a pawn is asked to unclaim one of its beds by a caller that is not aware of the multiple bed ownership system. In such cases, without special handling, the pawn would unclaim all its beds. -->
+  <!-- Contexte: Infobulle -->
+  <BedOwnershipTools.DevEnableUnaccountedCaseLogging_Tooltip>Affiche un avertissement quand un personnage doit renoncer à l'un de ses lits à la demande d'un appelant qui ignore le système d'attribution de plusieurs lits. Sans traitement spécial, le personnage renoncerait alors à tous ses lits.</BedOwnershipTools.DevEnableUnaccountedCaseLogging_Tooltip>
+
+  <!-- EN: [DEV] Enable extra menus and gizmos -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Conserver tels quels : [DEV] -->
+  <!-- Limite: ~48 car. (EN: 35) max=48 -->
+  <BedOwnershipTools.DevEnableExtraMenusAndGizmos>[DEV] Activer les menus et boutons supplémentaires</BedOwnershipTools.DevEnableExtraMenusAndGizmos>
+
+  <!-- EN: Enables extra developer menus and gizmos in game, to assist with testing the mod. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~108 car. (EN: 81) max=108 -->
+  <BedOwnershipTools.DevEnableExtraMenusAndGizmos_Tooltip>Active des menus et boutons de développement supplémentaires en jeu, pour tester le mod.</BedOwnershipTools.DevEnableExtraMenusAndGizmos_Tooltip>
+
+</LanguageData>

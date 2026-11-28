@@ -1,0 +1,43 @@
+﻿Mod : Mechanitor Encounters [makinglovetomy.warqueenmechwife.allnightlong]  — version jeu 1.6
+Entrées defs : 373, Keyed : 1
+Note : Defs du mod : 370 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 3 entrées en plus du mod seul
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+   174  PawnKindDef
+   145  HediffDef
+    34  ThingDef
+     7  FactionDef
+     6  AbilityDef
+     4  QuestScriptDef
+     2  SitePartDef
+     1  ThingCategoryDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  ReBuild: Doors and Corners/Options_Patches_Doors.xml: ModSettingsFramework.PatchOperationModOption
+  ReBuild: Doors and Corners/Options_Patches_Floor.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/TerrainDef[@Name="RB_TileGrateMetalBase" or defName="RB_SterileGrateTile"]/pathCost
+  ReBuild: Doors and Corners/Options_Patches_Walls.xml: ModSettingsFramework.PatchOperationRadioButtons
+  ReBuild: Doors and Corners/Options_Patches_Walls.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/ThingDef[defName="RB_OverwallArmor"]/statBases/MaxHitPoints
+  ReBuild: Doors and Corners/Options_Patches_Walls.xml: ReBuildDoorsAndCorners.ReBuild_DiagonalWallToggles
+  ReBuild: Doors and Corners/Anomaly-Toggleable-Patches.xml: ModSettingsFramework.PatchOperationModOption
+
+== Champs texte non marqués ignorés (top 40) ==
+      28  SymbolDef.thing
+      22  SymbolDef.pawnKindDef
+      10  StructureLayoutDef.roofGrid
+      10  StructureLayoutDef.terrainGrid
+      10  StructureLayoutDef.tags
+      10  StructureLayoutDef.modRequirements
+       6  BackstoryCategoryFilter.categories
+       4  SymbolDef.stuff
+
+== Avertissements ==
+  ParentName introuvable : Mech_CentipedeBlaster (def PawnKindDef/Mech_CentipedeBlasterYoung)
+  ParentName introuvable : Mech_Militor (def PawnKindDef/Mech_MilitorYoung)
+  ParentName introuvable : Mech_Lancer (def PawnKindDef/Mech_LancerYoung)
+  ParentName introuvable : Mech_Scyther (def PawnKindDef/Mech_ScytherYoung)
+  ParentName introuvable : Mech_Lifter (def PawnKindDef/Mech_LifterYoung)
+  ParentName introuvable : Mech_Legionary (def PawnKindDef/Mech_LegionaryYoung)
+  ParentName introuvable : Mech_Apocriton (def PawnKindDef/Mech_ApocritonYoung)
+  ParentName introuvable : BaseAutoTurretGun (def ThingDef/SEX_MakeshiftHeavyHumanChargedTurret)

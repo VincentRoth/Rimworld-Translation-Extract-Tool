@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>questName->the [adjAny] Phytokin</li>
+    <li>adjAny->hunted</li>
+    <li>adjAny->fleeing</li>
+    <li>adjAny->solitary</li>
+    <li>adjAny->ambushed</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [adjAny] -->
+  <VRE_Intro_Phytokin.questNameRules.rulesStrings>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+  </VRE_Intro_Phytokin.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription->[asker_nameFull], a powerful phytokin, is calling from nearby. She was cast out by [enemyFaction_name] for giving them wrong advice, and is now being hunted by a search party. The search party of [enemyFaction_pawnsPlural] is composed of: \n\n[raid/raidPawnKinds]\n\n[asker_nameFull] wants you to keep her safe at [map_definite]. If you accept, she will arrive immediately, but she will be followed by the search party that you will need to defeat.\n\nPhytokins are plant-based humanoids with an emphasis on symmetry and symbiosis. Their ability to subsist only on sunlight and affinity with any and all plantlife make them especially suited to aiding newly established colonies or underperforming industrial farms.</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [asker_nameFull] [enemyFaction_name] [enemyFaction_pawnsPlural] [raid/raidPawnKinds] [map_definite] -->
+  <VRE_Intro_Phytokin.questDescriptionRules.rulesStrings>
+    <li>TODO</li>
+  </VRE_Intro_Phytokin.questDescriptionRules.rulesStrings>
+
+  <!-- EN: {BASETEXT}\n\nBecause you accepted [asker_nameDef], the band of pirates pursuing her will arrive soon. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : {BASETEXT} [asker_nameDef] -->
+  <VRE_Intro_Phytokin.root.nodes.PawnsArrive.customLetterText.slateRef>TODO</VRE_Intro_Phytokin.root.nodes.PawnsArrive.customLetterText.slateRef>
+
+  <!-- EN: {BASELABEL}: Pursuing pirates -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : {BASELABEL} -->
+  <VRE_Intro_Phytokin.root.nodes.Delay-0.node.parms.5.value.slateRef>TODO</VRE_Intro_Phytokin.root.nodes.Delay-0.node.parms.5.value.slateRef>
+
+  <!-- EN: {BASETEXT}\n\nThese are the pirates that were hunting [../asker_nameFull]. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : {BASETEXT} [../asker_nameFull] -->
+  <VRE_Intro_Phytokin.root.nodes.Delay-0.node.parms.6.value.slateRef>TODO</VRE_Intro_Phytokin.root.nodes.Delay-0.node.parms.6.value.slateRef>
+
+</LanguageData>

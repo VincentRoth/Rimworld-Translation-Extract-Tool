@@ -1,0 +1,68 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>questName->[lump] of [targetMineableThing_label]</li>
+    <li>questName->[targetMineableThing_label] [lump]</li>
+    <li>questName->The [targetMineableThing_label] [lump]</li>
+    <li>questName->[adj] [targetMineableThing_label]</li>
+    <li>questName->[targetMineableThing_label] [discovered]</li>
+    <li>lump->lump</li>
+    <li>lump->pile</li>
+    <li>lump->deposit</li>
+    <li>lump->seam</li>
+    <li>lump->chunk</li>
+    <li>lump->pile</li>
+    <li>adj->distant</li>
+    <li>adj->far</li>
+    <li>adj->unknown</li>
+    <li>adj->scanned</li>
+    <li>discovered->discovered</li>
+    <li>discovered->detected</li>
+    <li>discovered->found</li>
+    <li>discovered->scanned</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [lump] [targetMineableThing_label] [adj] [discovered] -->
+  <LongRangeMineralScannerLumpButSexier.questNameRules.rulesStrings>
+    <li>questName-&gt;[lump] de [targetMineableThing_label]</li>
+    <li>questName-&gt;[lump] de [targetMineableThing_label]</li>
+    <li>questName-&gt;[lump] de [targetMineableThing_label]</li>
+    <li>questName-&gt;[targetMineableThing_label] [adj]</li>
+    <li>questName-&gt;[targetMineableThing_label] [discovered]</li>
+    <li>lump-&gt;amas</li>
+    <li>lump-&gt;tas</li>
+    <li>lump-&gt;gisement</li>
+    <li>lump-&gt;filon</li>
+    <li>lump-&gt;bloc</li>
+    <li>lump-&gt;tas</li>
+    <li>adj-&gt;lointain</li>
+    <li>adj-&gt;éloigné</li>
+    <li>adj-&gt;inconnu</li>
+    <li>adj-&gt;scanné</li>
+    <li>discovered-&gt;découvert</li>
+    <li>discovered-&gt;détecté</li>
+    <li>discovered-&gt;trouvé</li>
+    <li>discovered-&gt;scanné</li>
+  </LongRangeMineralScannerLumpButSexier.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription->A lump of [targetMineable_label] has manifested nearby.\n\nUnfortunately, it won't last - others will mine it first in [timeoutTicks_duration] if we don't.[lumpThreatDescription]</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [targetMineable_label] [timeoutTicks_duration] [lumpThreatDescription] -->
+  <LongRangeMineralScannerLumpButSexier.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;Un amas de [targetMineable_label] s'est manifesté à proximité.\n\nMalheureusement, il ne durera pas : d'autres l'exploiteront avant nous dans [timeoutTicks_duration] si nous ne le faisons pas.[lumpThreatDescription]</li>
+  </LongRangeMineralScannerLumpButSexier.questDescriptionRules.rulesStrings>
+
+  <!-- EN: Quest expired: [resolvedQuestName] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <LongRangeMineralScannerLumpButSexier.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>Quête expirée : [resolvedQuestName]</LongRangeMineralScannerLumpButSexier.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: Others have mined the lump of [targetMineable_label]. The quest [resolvedQuestName] has expired. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [targetMineable_label] [resolvedQuestName] -->
+  <LongRangeMineralScannerLumpButSexier.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>TODO</LongRangeMineralScannerLumpButSexier.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
+
+</LanguageData>

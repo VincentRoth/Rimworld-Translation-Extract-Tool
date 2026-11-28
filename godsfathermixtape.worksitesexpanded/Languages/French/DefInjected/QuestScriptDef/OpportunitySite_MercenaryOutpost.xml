@@ -1,0 +1,221 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>discoveryMethod(pulseDetected==false,traderMentioned==false)->Local scouts shared knowledge regarding</li>
+    <li>discoveryMethod(pulseDetected==false,traderMentioned==false)->Reviewing local maps alerted us to the existence of</li>
+    <li>discoveryMethod(pulseDetected==false,traderMentioned==false)->A wandering traveler mentioned</li>
+    <li>discoveryMethod(pulseDetected==false,traderMentioned==false)->Intercepted communications revealed</li>
+    <li>discoveryMethod(pulseDetected==false,traderMentioned==false)->Displaced refugees reported</li>
+    <li>discoveryMethod(pulseDetected==false,traderMentioned==false)->Roadside toll collectors were spotted at</li>
+    <li>discoveryMethod(pulseDetected==false,traderMentioned==false)->A deserter told us the location of</li>
+    <li>discoveryMethod(pulseDetected==false,traderMentioned==false)->Captured personnel revealed</li>
+    <li>discoveryMethod(pulseDetected==false,traderMentioned==false)->A wounded traveler spoke of</li>
+    <li>discoveryMethod(pulseDetected==false,traderMentioned==false)->Guards openly challenge passersby at</li>
+    <li>discoveryMethod(pulseDetected==false,traderMentioned==false)->A drunken drifter let slip the location of</li>
+    <li>discoveryMethod(pulseDetected==false,traderMentioned==false)->Unusual traffic along the road suggests</li>
+    <li>discoveryMethod(pulseDetected==false,traderMentioned==false)->Workers were seen hauling goods at</li>
+    <li>discoveryMethod(pulseDetected==true)->Our pulse emitter detected</li>
+    <li>discoveryMethod(pulseDetected==true)->The pulse emitter's scan revealed</li>
+    <li>discoveryMethod(pulseDetected==true)->The pulse emitter's output have confirmed</li>
+    <li>discoveryMethod(pulseDetected==true)->The emitter returned the location of</li>
+    <li>discoveryMethod(pulseDetected==true)->The pulse we emitted has located</li>
+    <li>discoveryMethod(traderMentioned==true)->A passing trader mentioned</li>
+    <li>discoveryMethod(traderMentioned==true)->A wandering merchant revealed the location of</li>
+    <li>discoveryMethod(traderMentioned==true)->While trading, a caravan driver told us they recently bought wares at</li>
+    <li>discoveryMethod(traderMentioned==true)->A local trader told us they recently completed a trade at</li>
+    <li>discoveryMethod(traderMentioned==true)->A merchant passing through mentioned</li>
+    <li>questDescription(isFirstQuest==true)->[sender_article] [senderColor][sender_label]</color> has contacted you [contactMethod].\n\n[introText]\n\nYou can raid work sites by locating them on the world map.\n\nIn order to [reason], they are willing to share the location of a [siteType] near [map_definite]. [intelReport][factionDescriptor]\n\n[factionWarning]\n\n[rewardHint]</li>
+    <li>senderColor-><color=#6495ED></li>
+    <li>senderColor-><color=#FFA500></li>
+    <li>senderColor-><color=#FF4444></li>
+    <li>introText->Megacorporations, local warlords, and colonists use mercenaries and salvaged ultratech to secure their holdings, making them dangerous as adversaries and valuable as spare parts.</li>
+    <li>introText->Offworld corporations, criminal syndicates, and local enclaves control resources and trade routes. Their private armies and weaponry make them dangerous as adversaries and valuable as spare parts.</li>
+    <li>introText->Rival corporations, pirates, and settlers are always competing for territory, wealth, and opportunities. Their military hardware and fortresses make them dangerous as adversaries and valuable as spare parts.</li>
+    <li>reason->disrupt a rival faction's operations</li>
+    <li>reason->weaken their competitors and advance their political career</li>
+    <li>reason->climb the corporate ladder by eliminating their rivals</li>
+    <li>reason->simply cause chaos</li>
+    <li>factionWarning(faction_temporary==false,isPirate==true)->[enemyFaction_name] have enslaved the population here.</li>
+    <li>factionWarning(faction_temporary==false,isPirate==false)->This site is a subsidiary of [enemyFaction_name]. Attacking it will have diplomatic consequences with their faction.</li>
+    <li>factionWarning(faction_temporary==false,isPirate==false)->This site is a tributary holding of [enemyFaction_name]. Attacking it will result in diplomatic consequences with their wider domain.</li>
+    <li>factionWarning(faction_temporary==false,isPirate==false)->This site belongs to [enemyFaction_name]. Any attack will be an overtly hostile act.</li>
+    <li>factionWarning(faction_temporary==false,isPirate==false)->[enemyFaction_name] manage this facility. Any hostile action will be considered an act of war against them.</li>
+    <li>factionWarning(faction_temporary==false,isPirate==false)->This operation falls under [enemyFaction_name]'s protection. Raiding it will damage your relationship with them.</li>
+    <li>factionWarning(faction_temporary==false,isPirate==false)->This operation runs under charter from [enemyFaction_name]. Raiding it will violate their claims and result in diplomatic consequences.</li>
+    <li>factionWarning(faction_temporary==true)->Since this is just a small, independent group, you can attack them without any broader diplomatic consequences.</li>
+    <li>factionWarning(faction_temporary==true)->Since it is an independent operation with no ties to any major factions, attacking them will not affect your other relationships.</li>
+    <li>factionWarning(faction_temporary==true)->Intelligence suggests this group operates independently. You can engage them without risking broader diplomatic consequences.</li>
+    <li>factionWarning(faction_temporary==true)->The target is an unaffiliated organisation with no powerful allies. Attacking them carries no wider diplomatic risk.</li>
+    <li>factionWarning(faction_temporary==true)->The opposing force is unaffiliated with any larger organization. Any conflict will be treated as a private dispute.</li>
+    <li>factionWarning(faction_temporary==true)->The local garrison appears to be operating off the books. Any conflict can be dismissed as an internal loss.</li>
+    <li>factionWarning(faction_temporary==true)->This site is run by a disposable shell organization without any apparent parent organisation. Attacking them should not escalate beyond the site itself.</li>
+    <li>factionWarning(faction_temporary==true)->No major faction has declared interest in this facility. If anyone is involved, they will deny it.</li>
+    <li>factionWarning(faction_temporary==true)->The workers here belong to an emerging organization with limited resources. The destruction of this site will wipe them out entirely.</li>
+    <li>factionWarning(faction_temporary==true)->This group has no more holdings. Destroying this site will also destroy their entire faction.</li>
+    <li>factionWarning(faction_temporary==true)->This group has no other presence on this world. Destroying this site will wipe them out entirely.</li>
+    <li>factionWarning(faction_temporary==true)->This is a fragile and final foothold. If it falls, the entire faction will disappear with it.</li>
+    <li>questDescription(isFirstQuest==false)->[discoveryMethod] a [siteType] near [map_definite]. [intelReport]\n\n[factionWarning]\n\n[rewardHint]</li>
+    <li>siteType->mercenary camp</li>
+    <li>siteType->military outpost</li>
+    <li>siteType->security base</li>
+    <li>siteType->armed encampment</li>
+    <li>siteType->war camp</li>
+    <li>intelReport->The camp is operated by [enemyFaction_name] and houses armed personnel and military supplies.</li>
+    <li>intelReport->[enemyFaction_name] has established this as a forward operating base. Armaments are stockpiled here.</li>
+    <li>intelReport->Intelligence suggests [enemyFaction_name] uses this site to stage military operations. Expect heavy resistance.</li>
+    <li>intelReport->The outpost belongs to [enemyFaction_name]. Patrols and defensive positions suggest professional soldiers are living here.</li>
+    <li>intelReport->Surveillance indicate that [enemyFaction_name] have trained fighters stationed here with high quality equipment.</li>
+    <li>rewardHint->Defeating them would yield weapons, armor, and military supplies.</li>
+    <li>rewardHint->A successful assault could provide high-quality combat gear and ammunition.</li>
+    <li>rewardHint->Their warehouses likely contains weapons and armor.</li>
+    <li>rewardHint->Eliminating the mercenaries would let you claim their military hardware.</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [sender_article] [senderColor] [sender_label] </color> [contactMethod] [introText] [reason] [siteType] [map_definite] [intelReport] [factionDescriptor] [factionWarning] [rewardHint] <color=#6495ED> <color=#FFA500> <color=#FF4444> [enemyFaction_name] [discoveryMethod] -->
+  <OpportunitySite_MercenaryOutpost.questDescriptionRules.rulesStrings>
+    <li>discoveryMethod(pulseDetected==false,traderMentioned==false)-&gt;Des éclaireurs locaux nous ont renseignés sur</li>
+    <li>discoveryMethod(pulseDetected==false,traderMentioned==false)-&gt;L'examen des cartes locales nous a révélé qu'il existe</li>
+    <li>discoveryMethod(pulseDetected==false,traderMentioned==false)-&gt;Un voyageur de passage a mentionné</li>
+    <li>discoveryMethod(pulseDetected==false,traderMentioned==false)-&gt;Des communications interceptées ont révélé</li>
+    <li>discoveryMethod(pulseDetected==false,traderMentioned==false)-&gt;Des réfugiés déplacés ont signalé</li>
+    <li>discoveryMethod(pulseDetected==false,traderMentioned==false)-&gt;Des péagers de bord de route ont été repérés devant</li>
+    <li>discoveryMethod(pulseDetected==false,traderMentioned==false)-&gt;Un déserteur nous a indiqué où se trouve</li>
+    <li>discoveryMethod(pulseDetected==false,traderMentioned==false)-&gt;Du personnel capturé a révélé</li>
+    <li>discoveryMethod(pulseDetected==false,traderMentioned==false)-&gt;Un voyageur blessé nous a signalé</li>
+    <li>discoveryMethod(pulseDetected==false,traderMentioned==false)-&gt;Des gardes interpellent ouvertement les passants devant</li>
+    <li>discoveryMethod(pulseDetected==false,traderMentioned==false)-&gt;Un vagabond ivre a laissé échapper où se trouve</li>
+    <li>discoveryMethod(pulseDetected==false,traderMentioned==false)-&gt;Un trafic inhabituel sur la route laisse penser qu'il existe</li>
+    <li>discoveryMethod(pulseDetected==false,traderMentioned==false)-&gt;Des ouvriers ont été vus transportant des marchandises vers</li>
+    <li>discoveryMethod(pulseDetected==true)-&gt;Notre émetteur d'impulsions a détecté</li>
+    <li>discoveryMethod(pulseDetected==true)-&gt;Le balayage de l'émetteur d'impulsions a révélé</li>
+    <li>discoveryMethod(pulseDetected==true)-&gt;Les relevés de l'émetteur d'impulsions ont confirmé</li>
+    <li>discoveryMethod(pulseDetected==true)-&gt;L'émetteur nous a indiqué où se trouve</li>
+    <li>discoveryMethod(pulseDetected==true)-&gt;L'impulsion que nous avons émise a localisé</li>
+    <li>discoveryMethod(traderMentioned==true)-&gt;Un marchand de passage a mentionné</li>
+    <li>discoveryMethod(traderMentioned==true)-&gt;Un marchand itinérant a révélé où se trouve</li>
+    <li>discoveryMethod(traderMentioned==true)-&gt;Lors d'un échange, un caravanier nous a dit avoir récemment acheté des marchandises dans</li>
+    <li>discoveryMethod(traderMentioned==true)-&gt;Un marchand local nous a dit avoir récemment conclu une transaction dans</li>
+    <li>discoveryMethod(traderMentioned==true)-&gt;Un marchand de passage a mentionné</li>
+    <li>questDescription(isFirstQuest==true)-&gt;[sender_article] [senderColor][sender_label]&lt;/color&gt; vous a contacté [contactMethod].\n\n[introText]\n\nVous pouvez attaquer des sites de travail en les localisant sur la carte du monde.\n\nAfin de [reason], ils sont prêts à vous indiquer où se trouve [siteType] près de [map_definite]. [intelReport][factionDescriptor]\n\n[factionWarning]\n\n[rewardHint]</li>
+    <li>senderColor-&gt;&lt;color=#6495ED&gt;</li>
+    <li>senderColor-&gt;&lt;color=#FFA500&gt;</li>
+    <li>senderColor-&gt;&lt;color=#FF4444&gt;</li>
+    <li>introText-&gt;Les mégacorporations, les seigneurs de guerre locaux et les colons recourent à des mercenaires et à de l'ultratech récupéré pour protéger leurs possessions : ils sont dangereux comme adversaires et précieux comme sources de pièces détachées.</li>
+    <li>introText-&gt;Des corporations extraplanétaires, des syndicats criminels et des enclaves locales contrôlent les ressources et les routes commerciales. Leurs armées privées et leur armement en font des adversaires dangereux et des sources précieuses de pièces détachées.</li>
+    <li>introText-&gt;Corporations rivales, pirates et colons se disputent sans cesse territoires, richesses et opportunités. Leur matériel militaire et leurs forteresses en font des adversaires dangereux et des sources précieuses de pièces détachées.</li>
+    <li>reason-&gt;perturber les opérations d'une faction rivale</li>
+    <li>reason-&gt;affaiblir leurs concurrents et faire avancer leur carrière politique</li>
+    <li>reason-&gt;gravir les échelons de la corporation en éliminant leurs rivaux</li>
+    <li>reason-&gt;simplement semer le chaos</li>
+    <li>factionWarning(faction_temporary==false,isPirate==true)-&gt;[enemyFaction_name] a asservi la population locale.</li>
+    <li>factionWarning(faction_temporary==false,isPirate==false)-&gt;Ce site est une filiale de [enemyFaction_name]. L'attaquer aura des conséquences diplomatiques avec cette faction.</li>
+    <li>factionWarning(faction_temporary==false,isPirate==false)-&gt;Ce site est une possession tributaire de [enemyFaction_name]. L'attaquer entraînera des conséquences diplomatiques avec l'ensemble de leur domaine.</li>
+    <li>factionWarning(faction_temporary==false,isPirate==false)-&gt;Ce site appartient à [enemyFaction_name]. Toute attaque sera un acte ouvertement hostile.</li>
+    <li>factionWarning(faction_temporary==false,isPirate==false)-&gt;[enemyFaction_name] gère cette installation. Toute action hostile sera considérée comme un acte de guerre contre cette faction.</li>
+    <li>factionWarning(faction_temporary==false,isPirate==false)-&gt;Cette exploitation est placée sous la protection de [enemyFaction_name]. L'attaquer nuira à vos relations avec cette faction.</li>
+    <li>factionWarning(faction_temporary==false,isPirate==false)-&gt;Cette exploitation fonctionne sous charte de [enemyFaction_name]. L'attaquer violera leurs revendications et entraînera des conséquences diplomatiques.</li>
+    <li>factionWarning(faction_temporary==true)-&gt;Comme il ne s'agit que d'un petit groupe indépendant, vous pouvez l'attaquer sans conséquences diplomatiques plus larges.</li>
+    <li>factionWarning(faction_temporary==true)-&gt;Comme il s'agit d'une opération indépendante sans lien avec une grande faction, l'attaquer n'affectera pas vos autres relations.</li>
+    <li>factionWarning(faction_temporary==true)-&gt;Les renseignements indiquent que ce groupe agit de façon indépendante. Vous pouvez l'affronter sans risquer de conséquences diplomatiques plus larges.</li>
+    <li>factionWarning(faction_temporary==true)-&gt;La cible est une organisation non affiliée, sans alliés puissants. L'attaquer ne comporte aucun risque diplomatique plus large.</li>
+    <li>factionWarning(faction_temporary==true)-&gt;La force adverse n'est affiliée à aucune organisation plus vaste. Tout conflit sera traité comme un différend privé.</li>
+    <li>factionWarning(faction_temporary==true)-&gt;La garnison locale semble opérer en marge des registres. Tout conflit pourra être présenté comme une perte interne.</li>
+    <li>factionWarning(faction_temporary==true)-&gt;Ce site est géré par une société écran jetable sans organisation mère apparente. L'attaquer ne devrait pas dépasser le cadre du site lui-même.</li>
+    <li>factionWarning(faction_temporary==true)-&gt;Aucune grande faction ne s'est déclarée intéressée par cette installation. Si quelqu'un est impliqué, il le niera.</li>
+    <li>factionWarning(faction_temporary==true)-&gt;Les ouvriers d'ici appartiennent à une organisation émergente aux ressources limitées. La destruction de ce site l'anéantira complètement.</li>
+    <li>factionWarning(faction_temporary==true)-&gt;Ce groupe ne possède plus d'autres avoirs. Détruire ce site détruira aussi toute sa faction.</li>
+    <li>factionWarning(faction_temporary==true)-&gt;Ce groupe n'a aucune autre présence dans ce monde. Détruire ce site l'anéantira complètement.</li>
+    <li>factionWarning(faction_temporary==true)-&gt;C'est un dernier point d'appui fragile. S'il tombe, toute la faction disparaîtra avec lui.</li>
+    <li>questDescription(isFirstQuest==false)-&gt;[discoveryMethod] [siteType] près de [map_definite]. [intelReport]\n\n[factionWarning]\n\n[rewardHint]</li>
+    <li>siteType-&gt;un camp de mercenaires</li>
+    <li>siteType-&gt;un avant-poste militaire</li>
+    <li>siteType-&gt;une base de sécurité</li>
+    <li>siteType-&gt;un campement armé</li>
+    <li>siteType-&gt;un camp de guerre</li>
+    <li>intelReport-&gt;Le camp est tenu par [enemyFaction_name] et abrite du personnel armé et des fournitures militaires.</li>
+    <li>intelReport-&gt;[enemyFaction_name] en a fait une base d'opérations avancée. De l'armement y est entreposé.</li>
+    <li>intelReport-&gt;Les renseignements indiquent que [enemyFaction_name] utilise ce site pour préparer des opérations militaires. Attendez-vous à une forte résistance.</li>
+    <li>intelReport-&gt;L'avant-poste appartient à [enemyFaction_name]. Des patrouilles et des positions défensives laissent penser que des soldats de métier y vivent.</li>
+    <li>intelReport-&gt;La surveillance indique que [enemyFaction_name] a posté ici des combattants entraînés, dotés d'un équipement de grande qualité.</li>
+    <li>rewardHint-&gt;Les vaincre rapporterait des armes, des armures et des fournitures militaires.</li>
+    <li>rewardHint-&gt;Un assaut réussi pourrait fournir de l'équipement de combat de qualité et des munitions.</li>
+    <li>rewardHint-&gt;Leurs entrepôts contiennent probablement des armes et des armures.</li>
+    <li>rewardHint-&gt;Éliminer les mercenaires vous permettrait de vous emparer de leur matériel militaire.</li>
+  </OpportunitySite_MercenaryOutpost.questDescriptionRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questName(isFirstQuest==false)->The [adjective] [mercType]</li>
+    <li>questName(isFirstQuest==false)->[adjective] [mercType]</li>
+    <li>questName(isFirstQuest==false)->[mercType] [detected]</li>
+    <li>questName(isFirstQuest==false)->[enemyFaction_name]'s [mercType]</li>
+    <li>questName(isFirstQuest==false)->[adjective] War Camp</li>
+    <li>adjective->Fortified</li>
+    <li>adjective->Hostile</li>
+    <li>adjective->Defended</li>
+    <li>adjective->Armed</li>
+    <li>adjective->Battle-Ready</li>
+    <li>adjective->Entrenched</li>
+    <li>adjective->Militant</li>
+    <li>mercType->Mercenary Camp</li>
+    <li>mercType->War Camp</li>
+    <li>mercType->Military Outpost</li>
+    <li>mercType->Security Base</li>
+    <li>mercType->Guard Post</li>
+    <li>mercType->Barracks</li>
+    <li>detected->detected</li>
+    <li>detected->discovered</li>
+    <li>detected->spotted</li>
+    <li>detected->located</li>
+    <li>detected->identified</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [adjective] [mercType] [detected] [enemyFaction_name] -->
+  <OpportunitySite_MercenaryOutpost.questNameRules.rulesStrings>
+    <li>questName(isFirstQuest==false)-&gt;[mercType] [adjective]</li>
+    <li>questName(isFirstQuest==false)-&gt;[mercType] [adjective]</li>
+    <li>questName(isFirstQuest==false)-&gt;[detected] : [mercType]</li>
+    <li>questName(isFirstQuest==false)-&gt;[mercType] de [enemyFaction_name]</li>
+    <li>questName(isFirstQuest==false)-&gt;Camp de guerre [adjective]</li>
+    <li>adjective-&gt;imprenable</li>
+    <li>adjective-&gt;hostile</li>
+    <li>adjective-&gt;sous bonne garde</li>
+    <li>adjective-&gt;en armes</li>
+    <li>adjective-&gt;sur le pied de guerre</li>
+    <li>adjective-&gt;sur la défensive</li>
+    <li>adjective-&gt;de combat</li>
+    <li>mercType-&gt;Camp de mercenaires</li>
+    <li>mercType-&gt;Camp de guerre</li>
+    <li>mercType-&gt;Avant-poste militaire</li>
+    <li>mercType-&gt;Base de sécurité</li>
+    <li>mercType-&gt;Poste de garde</li>
+    <li>mercType-&gt;Casernes</li>
+    <li>detected-&gt;Détection</li>
+    <li>detected-&gt;Découverte</li>
+    <li>detected-&gt;Repérage</li>
+    <li>detected-&gt;Localisation</li>
+    <li>detected-&gt;Identification</li>
+  </OpportunitySite_MercenaryOutpost.questNameRules.rulesStrings>
+
+  <!-- EN: Quest expired: [resolvedQuestName] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <OpportunitySite_MercenaryOutpost.root.nodes.WorkSiteTimeout.node.nodes.Letter.label.slateRef>Quête expirée : [resolvedQuestName]</OpportunitySite_MercenaryOutpost.root.nodes.WorkSiteTimeout.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: The mercenary camp operated by [enemyFaction_name] has moved to a new location. The quest [resolvedQuestName] has expired. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [enemyFaction_name] [resolvedQuestName] -->
+  <OpportunitySite_MercenaryOutpost.root.nodes.WorkSiteTimeout.node.nodes.Letter.text.slateRef>Le camp de mercenaires tenu par [enemyFaction_name] s'est déplacé ailleurs. La quête [resolvedQuestName] a expiré.</OpportunitySite_MercenaryOutpost.root.nodes.WorkSiteTimeout.node.nodes.Letter.text.slateRef>
+
+  <!-- EN: Quest failed: [resolvedQuestName] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancienthydroponicfarmfacilities.mo) : à relire -->
+  <OpportunitySite_MercenaryOutpost.root.nodes.siteDestroyed.node.nodes.Letter.label.slateRef>Quête échouée : [resolvedQuestName]</OpportunitySite_MercenaryOutpost.root.nodes.siteDestroyed.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: The mercenaries from [enemyFaction_name] have been reinforced. Re-entering would mean almost certain death. The quest [resolvedQuestName] has ended. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [enemyFaction_name] [resolvedQuestName] -->
+  <OpportunitySite_MercenaryOutpost.root.nodes.siteDestroyed.node.nodes.Letter.text.slateRef>Les mercenaires de [enemyFaction_name] ont reçu des renforts. Y retourner serait une mort presque certaine. La quête [resolvedQuestName] est terminée.</OpportunitySite_MercenaryOutpost.root.nodes.siteDestroyed.node.nodes.Letter.text.slateRef>
+
+</LanguageData>

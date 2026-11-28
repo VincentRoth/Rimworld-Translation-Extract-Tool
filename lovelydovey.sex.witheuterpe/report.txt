@@ -1,0 +1,36 @@
+﻿Mod : Intimacy - Friends n' Lovers [lovelydovey.sex.witheuterpe]  — version jeu 1.6
+Entrées defs : 74, Keyed : 81
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Way Better Romance, Vanilla Ideology Expanded - Memes and Structures, ReSplice: Charmweavers, Vanilla Social Interactions Expanded, Vanilla Races Expanded - Highmate, Alpha Skills, [NL] Facial Animation - WIP, Big and Small - Framework, Vanilla Factions Expanded - Medieval 2, Vanilla Factions Expanded - Empire, Vanilla Factions Expanded - Pirates, Altered Carbon 2: ReSleeved, Vanilla Gravship Expanded - Chapter 1, Vanilla Races Expanded - Android, Progression: Education, Vanilla Expanded Framework, Vanilla Traits Expanded
+Note : Defs du mod : 65 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 9
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 4 entrées en plus du mod seul
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+    19  GeneDef
+    12  ThoughtDef
+    11  PreceptDef
+     6  TraitDef
+     4  HediffDef
+     4  InteractionDef
+     4  JobDef
+     4  PawnRelationDef
+     4  StatDef
+     2  NeedDef
+     2  RulePackDef
+     2  ThingDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Intimacy - Friends n' Lovers/Contraceptives.xml: LoveyDoveySexWithEuterpe.PatchOperationContraceptives
+  Intimacy - Friends n' Lovers/Genes.xml: LoveyDoveySexWithEuterpe.PatchOperationIntimacyNeed
+  Intimacy - Friends n' Lovers/Jobs.xml: LoveyDoveySexWithEuterpe.PatchOperationAggressiveNonInterrupt
+  Altered Carbon 2: ReSleeved/Toggleable-Patches.xml: AlteredCarbon.AlteredCarbonSettingsWorker_General
+  Altered Carbon 2: ReSleeved/Toggleable-Patches.xml: AlteredCarbon.AlteredCarbonSettingsWorker_SleeveGrowing
+  Altered Carbon 2: ReSleeved/Toggleable-Patches.xml: AlteredCarbon.AlteredCarbonSettingsWorker_EditStack
+  Intimacy - Friends n' Lovers/VRE_Androids.xml: LoveyDoveySexWithEuterpe.PatchOperationIntimacyNeed
+
+== Champs texte non marqués ignorés (top 40) ==
+       6  GeneDef.exclusionTags
+
+== Avertissements ==
+  ParentName introuvable : VWEL_Bullet_LaserGeneric (def ThingDef/VWEP_Bullet_WarcasketSalvagedLaserEradicator)
+  ParentName introuvable : VWEL_Bullet_LaserGeneric (def ThingDef/VWEL_Bullet_LaserRifle)

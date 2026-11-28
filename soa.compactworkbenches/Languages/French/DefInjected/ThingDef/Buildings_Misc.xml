@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: heavy dropship -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <SOA_HeavyDropship.label>TODO</SOA_HeavyDropship.label>
+
+  <!-- EN: An astrofuel-powered shuttle designed for long-distance travel with heavy cargo loads. With a full fuel tank, it is capable of flying to its maximum range and returning. Any further distance will necessitate refueling. It is adviced to carry extra fuel with you, as refined astrofuel is much harder to come across than normal chemfuel. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SOA_HeavyDropship.description>TODO</SOA_HeavyDropship.description>
+
+  <!-- EN: {0} is ready to launch again. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <SOA_HeavyDropship.comps.CompLaunchable.cooldownEndedMessage>{0} peut de nouveau décoller.</SOA_HeavyDropship.comps.CompLaunchable.cooldownEndedMessage>
+
+  <!-- EN: Astrofuel -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <SOA_HeavyDropship.comps.CompRefuelable.fuelLabel>astrocarburant</SOA_HeavyDropship.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Astrofuel -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <SOA_HeavyDropship.comps.CompRefuelable.fuelGizmoLabel>astrocarburant</SOA_HeavyDropship.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: heavy dropship (incoming) -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <SOA_HeavyDropshipIncoming.label>TODO</SOA_HeavyDropshipIncoming.label>
+
+  <!-- EN: heavy dropship (leaving) -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <SOA_HeavyDropshipLeaving.label>TODO</SOA_HeavyDropshipLeaving.label>
+
+</LanguageData>

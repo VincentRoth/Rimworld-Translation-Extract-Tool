@@ -1,0 +1,71 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: programmable shaped charge -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <USAC_Bullet_GrenadeRound.label>charge creuse programmable</USAC_Bullet_GrenadeRound.label>
+
+  <!-- EN: advanced battle rifle -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <USAC_Gun_BattleRifle.label>fusil de combat avancé</USAC_Gun_BattleRifle.label>
+
+  <!-- EN: The M29 "SABR", an infantry weapon platform combining an automatic rifle with a grenade launcher, capable of direct suppression and indirect support alike. It is heavy, but remarkably accurate - an ideal weapon for a small unit's designated gunner. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <USAC_Gun_BattleRifle.description>Le M29 « SABR », une plateforme d'arme d'infanterie qui combine fusil automatique et lance-grenades, capable de suppression directe comme d'appui indirect. Lourd mais remarquablement précis, c'est l'arme idéale du tireur désigné d'une petite unité.</USAC_Gun_BattleRifle.description>
+
+  <!-- EN: advanced battle rifle -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <USAC_Gun_BattleRifle.verbs.Verb_Shoot.label>fusil de combat avancé</USAC_Gun_BattleRifle.verbs.Verb_Shoot.label>
+
+  <!-- EN: objective sniper weapon -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <USAC_Gun_OSW.label>arme de précision objective</USAC_Gun_OSW.label>
+
+  <!-- EN: The Project OSW M109 "Payload", a sniper grenade launcher carried by exoskeleton infantry. Its shaped-charge grenades are placed precisely enough to strip a target's surface armor and external sensors. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <USAC_Gun_OSW.description>Le M109 « Payload » du projet OSW, un lance-grenades de précision porté par l'infanterie en exosquelette. Ses grenades à charge creuse sont assez précises pour arracher le blindage de surface et les capteurs externes d'une cible.</USAC_Gun_OSW.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <USAC_Gun_OSW.tools.stock.label>crosse</USAC_Gun_OSW.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <USAC_Gun_OSW.tools.barrel.label>canon</USAC_Gun_OSW.tools.barrel.label>
+
+  <!-- EN: objective sniper weapon -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <USAC_Gun_OSW.verbs.Verb_Shoot.label>arme de précision objective</USAC_Gun_OSW.verbs.Verb_Shoot.label>
+
+  <!-- EN: advanced support weapon -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <USAC_Gun_ACSW.label>arme d'appui avancée</USAC_Gun_ACSW.label>
+
+  <!-- EN: The Project ACSW M307 "Terminator", a lightweight automatic grenade launcher that walks fragmentation grenades across infantry formations. An exoskeleton is required to carry both the weapon and its ammunition. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <USAC_Gun_ACSW.description>Le M307 « Terminator » du projet ACSW, un lance-grenades automatique léger qui balaie les formations d'infanterie de grenades à fragmentation. Un exosquelette est nécessaire pour porter l'arme et ses munitions.</USAC_Gun_ACSW.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <USAC_Gun_ACSW.tools.stock.label>crosse</USAC_Gun_ACSW.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <USAC_Gun_ACSW.tools.barrel.label>canon</USAC_Gun_ACSW.tools.barrel.label>
+
+  <!-- EN: advanced support weapon -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <USAC_Gun_ACSW.verbs.Verb_Shoot.label>arme d'appui avancée</USAC_Gun_ACSW.verbs.Verb_Shoot.label>
+
+</LanguageData>

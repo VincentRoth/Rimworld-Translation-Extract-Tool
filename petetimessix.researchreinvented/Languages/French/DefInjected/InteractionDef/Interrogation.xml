@@ -1,0 +1,249 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: extract knowledge -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <RR_ScienceInterrogation_Demand.label>extraire des connaissances</RR_ScienceInterrogation_Demand.label>
+
+  <!-- EN: 
+    <li>r_logentry->[INITIATOR_nameDef] spoke to [RECIPIENT_nameDef] about [subject].</li>
+    <li>r_logentry->[INITIATOR_nameDef] described [subject] to [RECIPIENT_nameDef].</li>
+    <li>r_logentry->[INITIATOR_nameDef] [encouraged] [RECIPIENT_nameDef] to [talkabout] [knowledge_requested].</li>
+    <li>encouraged->encouraged</li>
+    <li>encouraged->offered a chance for</li>
+    <li>encouraged->demanded</li>
+    <li>encouraged->suggested</li>
+    <li>talkabout->talk about</li>
+    <li>talkabout->discuss</li>
+    <li>talkabout->have a discussion about</li>
+    <li>talkabout->think about</li>
+    <li>subject->science</li>
+    <li>subject->previous experiments</li>
+    <li>subject->the scientific method</li>
+    <li>knowledge_requested->scientific data</li>
+    <li>knowledge_requested->experimentation</li>
+    <li>knowledge_requested->data points</li>
+    <li>knowledge_requested->[RECIPIENT_possessive] experience</li>
+    <li>knowledge_requested->[RECIPIENT_possessive] knowledge</li>
+   -->
+  <!-- Conserver tels quels : [INITIATOR_nameDef] [RECIPIENT_nameDef] [subject] [encouraged] [talkabout] [knowledge_requested] [RECIPIENT_possessive] -->
+  <RR_ScienceInterrogation_Demand.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] a parlé à [RECIPIENT_nameDef] de [subject].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] a décrit [subject] à [RECIPIENT_nameDef].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] a [encouraged] [RECIPIENT_nameDef] à [talkabout] [knowledge_requested].</li>
+    <li>encouraged-&gt;encouragé</li>
+    <li>encouraged-&gt;invité</li>
+    <li>encouraged-&gt;sommé</li>
+    <li>encouraged-&gt;incité</li>
+    <li>talkabout-&gt;parler de</li>
+    <li>talkabout-&gt;discuter de</li>
+    <li>talkabout-&gt;échanger sur</li>
+    <li>talkabout-&gt;réfléchir à</li>
+    <li>subject-&gt;la science</li>
+    <li>subject-&gt;d'anciennes expériences</li>
+    <li>subject-&gt;la méthode scientifique</li>
+    <li>knowledge_requested-&gt;ses données scientifiques</li>
+    <li>knowledge_requested-&gt;ses expérimentations</li>
+    <li>knowledge_requested-&gt;ses mesures</li>
+    <li>knowledge_requested-&gt;son expérience</li>
+    <li>knowledge_requested-&gt;ses connaissances</li>
+  </RR_ScienceInterrogation_Demand.logRulesInitiator.rulesStrings>
+
+  <!-- EN: share knowledge -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <RR_ScienceInterrogation_Reply_Cooperative.label>partager ses connaissances</RR_ScienceInterrogation_Reply_Cooperative.label>
+
+  <!-- EN: 
+    <li>r_logentry->[RECIPIENT_nameDef] [willingly] [revealed] [knowledge] to [INITIATOR_nameDef].</li>
+    <li>willingly->willingly</li>
+    <li>willingly->voluntarily</li>
+    <li>willingly->readily</li>
+    <li>willingly->freely</li>
+    <li>revealed->revealed</li>
+    <li>revealed->surrendered</li>
+    <li>revealed->gave up</li>
+    <li>revealed->conceded</li>
+    <li>knowledge->[RECIPIENT_possessive] knowledge</li>
+    <li>knowledge->[RECIPIENT_possessive] experience</li>
+    <li>knowledge->information</li>
+    <li>knowledge->scientific data</li>
+    <li>knowledge->data points</li>
+   -->
+  <!-- Conserver tels quels : [RECIPIENT_nameDef] [willingly] [revealed] [knowledge] [INITIATOR_nameDef] [RECIPIENT_possessive] -->
+  <RR_ScienceInterrogation_Reply_Cooperative.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[RECIPIENT_nameDef] a [willingly] [revealed] [knowledge] à [INITIATOR_nameDef].</li>
+    <li>willingly-&gt;volontiers</li>
+    <li>willingly-&gt;de son plein gré</li>
+    <li>willingly-&gt;sans se faire prier</li>
+    <li>willingly-&gt;librement</li>
+    <li>revealed-&gt;révélé</li>
+    <li>revealed-&gt;livré</li>
+    <li>revealed-&gt;cédé</li>
+    <li>revealed-&gt;concédé</li>
+    <li>knowledge-&gt;ses connaissances</li>
+    <li>knowledge-&gt;son expérience</li>
+    <li>knowledge-&gt;des informations</li>
+    <li>knowledge-&gt;des données scientifiques</li>
+    <li>knowledge-&gt;des mesures</li>
+  </RR_ScienceInterrogation_Reply_Cooperative.logRulesInitiator.rulesStrings>
+
+  <!-- EN: share knowledge -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <RR_ScienceInterrogation_Reply_Reluctant.label>partager ses connaissances</RR_ScienceInterrogation_Reply_Reluctant.label>
+
+  <!-- EN: 
+    <li>r_logentry->[RECIPIENT_nameDef] [reluctantly] [revealed] [knowledge] to [INITIATOR_nameDef].</li>
+    <li>reluctantly->reluctantly</li>
+    <li>reluctantly->unwillingly</li>
+    <li>revealed->revealed</li>
+    <li>revealed->surrendered</li>
+    <li>revealed->gave up</li>
+    <li>revealed->conceded</li>
+    <li>knowledge->[RECIPIENT_possessive] knowledge</li>
+    <li>knowledge->[RECIPIENT_possessive] experience</li>
+    <li>knowledge->information</li>
+    <li>knowledge->scientific data</li>
+    <li>knowledge->data points</li>
+   -->
+  <!-- Conserver tels quels : [RECIPIENT_nameDef] [reluctantly] [revealed] [knowledge] [INITIATOR_nameDef] [RECIPIENT_possessive] -->
+  <RR_ScienceInterrogation_Reply_Reluctant.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[RECIPIENT_nameDef] a [reluctantly] [revealed] [knowledge] à [INITIATOR_nameDef].</li>
+    <li>reluctantly-&gt;à contrecœur</li>
+    <li>reluctantly-&gt;de mauvaise grâce</li>
+    <li>revealed-&gt;révélé</li>
+    <li>revealed-&gt;livré</li>
+    <li>revealed-&gt;cédé</li>
+    <li>revealed-&gt;concédé</li>
+    <li>knowledge-&gt;ses connaissances</li>
+    <li>knowledge-&gt;son expérience</li>
+    <li>knowledge-&gt;des informations</li>
+    <li>knowledge-&gt;des données scientifiques</li>
+    <li>knowledge-&gt;des mesures</li>
+  </RR_ScienceInterrogation_Reply_Reluctant.logRulesInitiator.rulesStrings>
+
+  <!-- EN: share knowledge -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <RR_ScienceInterrogation_Reply_Resistant.label>partager ses connaissances</RR_ScienceInterrogation_Reply_Resistant.label>
+
+  <!-- EN: 
+    <li>r_logentry->[RECIPIENT_nameDef] refused to [reveal] [anything] to [INITIATOR_nameDef].</li>
+    <li>r_logentry->[RECIPIENT_nameDef] [revealed] [false_pair] [knowledge] to [INITIATOR_nameDef].</li>
+    <li>reveal->surrender</li>
+    <li>reveal->give up</li>
+    <li>reveal->concede</li>
+    <li>reveal->reveal</li>
+    <li>revealed->revealed</li>
+    <li>revealed->surrendered</li>
+    <li>revealed->gave up</li>
+    <li>revealed->conceded</li>
+    <li>anything->[RECIPIENT_possessive] knowledge</li>
+    <li>anything->anything</li>
+    <li>anything->any information</li>
+    <li>false_pair->[false]</li>
+    <li>false_pair->[false_adjective] [false]</li>
+    <li>false_adjective->blatantly</li>
+    <li>false_adjective->clearly</li>
+    <li>false_adjective->completely</li>
+    <li>false->false</li>
+    <li>false->incorrect</li>
+    <li>false->false</li>
+    <li>false->unreliable</li>
+    <li>false->unverifiable</li>
+    <li>false->unactionable</li>
+    <li>knowledge->information</li>
+    <li>knowledge->scientific data</li>
+    <li>knowledge->data points</li>
+   -->
+  <!-- Conserver tels quels : [RECIPIENT_nameDef] [reveal] [anything] [INITIATOR_nameDef] [revealed] [false_pair] [knowledge] [RECIPIENT_possessive] [false] [false_adjective] -->
+  <RR_ScienceInterrogation_Reply_Resistant.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[RECIPIENT_nameDef] a refusé de [reveal] [anything] à [INITIATOR_nameDef].</li>
+    <li>r_logentry-&gt;[RECIPIENT_nameDef] a [revealed] [knowledge] [false_pair] à [INITIATOR_nameDef].</li>
+    <li>reveal-&gt;livrer</li>
+    <li>reveal-&gt;céder</li>
+    <li>reveal-&gt;concéder</li>
+    <li>reveal-&gt;révéler</li>
+    <li>revealed-&gt;révélé</li>
+    <li>revealed-&gt;livré</li>
+    <li>revealed-&gt;cédé</li>
+    <li>revealed-&gt;concédé</li>
+    <li>anything-&gt;ses connaissances</li>
+    <li>anything-&gt;quoi que ce soit</li>
+    <li>anything-&gt;la moindre information</li>
+    <li>false_pair-&gt;[false]</li>
+    <li>false_pair-&gt;[false_adjective] [false]</li>
+    <li>false_adjective-&gt;manifestement</li>
+    <li>false_adjective-&gt;clairement</li>
+    <li>false_adjective-&gt;totalement</li>
+    <li>false-&gt;fausses</li>
+    <li>false-&gt;erronées</li>
+    <li>false-&gt;fausses</li>
+    <li>false-&gt;peu fiables</li>
+    <li>false-&gt;invérifiables</li>
+    <li>false-&gt;inexploitables</li>
+    <li>knowledge-&gt;des informations</li>
+    <li>knowledge-&gt;des données scientifiques</li>
+    <li>knowledge-&gt;des mesures</li>
+  </RR_ScienceInterrogation_Reply_Resistant.logRulesInitiator.rulesStrings>
+
+  <!-- EN: note knowledge -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <RR_ScienceInterrogationFinalize.label>noter les connaissances</RR_ScienceInterrogationFinalize.label>
+
+  <!-- EN: 
+    <li>r_logentry->[INITIATOR_nameDef] [noted] [knowledge] [given] by [RECIPIENT_nameDef] [about] [subject].</li>
+    <li>noted->noted down</li>
+    <li>noted->wrote down</li>
+    <li>noted->logged</li>
+    <li>noted->memorized</li>
+    <li>noted->gained</li>
+    <li>given->given</li>
+    <li>given->shared</li>
+    <li>given->provided</li>
+    <li>given->doled out</li>
+    <li>given->handed over</li>
+    <li>given->dispensed</li>
+    <li>about->about</li>
+    <li>about->regarding</li>
+    <li>about->on the subject of</li>
+    <li>subject->science</li>
+    <li>subject->previous experiments</li>
+    <li>subject->prototypes</li>
+    <li>subject->research</li>
+    <li>knowledge->knowledge</li>
+    <li>knowledge->information</li>
+    <li>knowledge->scientific data</li>
+    <li>knowledge->data points</li>
+   -->
+  <!-- Conserver tels quels : [INITIATOR_nameDef] [noted] [knowledge] [given] [RECIPIENT_nameDef] [about] [subject] -->
+  <RR_ScienceInterrogationFinalize.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] a [noted] [knowledge] [given] par [RECIPIENT_nameDef] [about] [subject].</li>
+    <li>noted-&gt;noté</li>
+    <li>noted-&gt;consigné</li>
+    <li>noted-&gt;enregistré</li>
+    <li>noted-&gt;mémorisé</li>
+    <li>noted-&gt;recueilli</li>
+    <li>given-&gt;transmises</li>
+    <li>given-&gt;partagées</li>
+    <li>given-&gt;fournies</li>
+    <li>given-&gt;distillées</li>
+    <li>given-&gt;livrées</li>
+    <li>given-&gt;communiquées</li>
+    <li>about-&gt;sur</li>
+    <li>about-&gt;concernant</li>
+    <li>about-&gt;au sujet de</li>
+    <li>subject-&gt;la science</li>
+    <li>subject-&gt;d'anciennes expériences</li>
+    <li>subject-&gt;des prototypes</li>
+    <li>subject-&gt;la recherche</li>
+    <li>knowledge-&gt;les connaissances</li>
+    <li>knowledge-&gt;les informations</li>
+    <li>knowledge-&gt;les données scientifiques</li>
+    <li>knowledge-&gt;les mesures</li>
+  </RR_ScienceInterrogationFinalize.logRulesInitiator.rulesStrings>
+
+</LanguageData>

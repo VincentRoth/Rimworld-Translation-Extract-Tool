@@ -1,0 +1,34 @@
+﻿Mod : Vanilla Vehicles Expanded - Upgrades [oskarpotocki.vanillavehiclesexpandedupgrades]  — version jeu 1.6
+Entrées defs : 206, Keyed : 0
+Note : Defs du mod : 206 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
+Note : Aucun dossier Languages/English/Keyed dans le mod.
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+   173  Vehicles.UpgradeTreeDef
+    31  Vehicles.VehicleTurretDef
+     2  ThingDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Vehicle Framework/Paratroopers.xml: Vehicles.PatchOperationFeature
+  Vehicle Framework/VehicleTraderStock.xml: Vehicles.PatchOperationFeature
+
+== Champs texte non marqués ignorés (top 40) ==
+     160  UpgradeNode.key
+     160  UpgradeNode.icon
+      36  HealthUpgrade.key
+      20  FireMode.texPath
+      14  VehicleTurret.key
+      12  TurretUpgrade.removeTurrets
+       8  ArmorUpgrade.key
+       8  RoleUpgrade.key
+       8  UpgradeNode.disableIfUpgradeNodeEnabled
+       6  UpgradeNode.disableIfUpgradeNodesEnabled
+       4  ExpandableGraphicData.texPath
+       4  ExpandableGraphicData.texPathFadeOut
+       4  RoleUpgrade.editKey
+       2  VerbProperties.commandIcon
+       2  UpgradeState.key
+       2  UpgradeSetting_Turret.turretKey
+       2  RoleUpgrade.turretIds

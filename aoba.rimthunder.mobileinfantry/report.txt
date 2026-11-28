@@ -1,0 +1,40 @@
+﻿Mod : RimThunder - Mobile Infantry [aoba.rimthunder.mobileinfantry]  — version jeu 1.6
+Entrées defs : 43, Keyed : 0
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Weapons Expanded - Heavy Weapons, Vanilla Factions Expanded - Pirates
+Note : Defs du mod : 43 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 14 entrées en plus du mod seul
+Note : Aucun dossier Languages/English/Keyed dans le mod.
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+    34  ThingDef
+     3  RecipeDef
+     2  MVCF.ModDef
+     2  CombatExtended.AmmoDef
+     1  ThingCategoryDef
+     1  CombatExtended.AmmoSetDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  RimThunder - Mobile Infantry/RT_Weapon_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+
+== Types de def introuvables (DLL absente ?) ==
+  VanillaMemesExpanded.SupportedDrinksForPreceptDefs (mod oskarpotocki.vfe.pirates) : type introuvable, repli sur les champs usuels
+  CombatExtended.AmmoSetDef (mod aoba.rimthunder.mobileinfantry) : type introuvable, repli sur les champs usuels
+  CombatExtended.AmmoDef (mod aoba.rimthunder.mobileinfantry) : type introuvable, repli sur les champs usuels
+
+== Champs texte non marqués ignorés (top 40) ==
+       4  HeavyWeapon.supportedArmors
+       4  HeavyWeapon.supportedTraits
+       4  HeavyWeapon.disableOptionLabelKey
+       2  ModDef.ActivateFeatures
+       2  VerbProperties.commandIcon
+
+== Avertissements ==
+  ParentName introuvable : VWEL_Bullet_LaserGeneric (def ThingDef/VWEP_Bullet_WarcasketSalvagedLaserEradicator)
+  ParentName introuvable : VWEL_Bullet_LaserGeneric (def ThingDef/VWEL_Bullet_LaserRifle)
+  ParentName introuvable : HeavyAmmoBase (def ThingDef/9M133Base)
+  ParentName introuvable : BaseRPG7Grenade (def ThingDef/Bullet_9M133_HEAT)
+  ParentName introuvable : LauncherAmmoRecipeBase (def RecipeDef/MakeAmmo_9M133_HEAT)
+  ParentName introuvable : BaseBulletCE (def ThingDef/Kornet_Ammo)
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_Intro_Wimp.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_PawnLend.xml

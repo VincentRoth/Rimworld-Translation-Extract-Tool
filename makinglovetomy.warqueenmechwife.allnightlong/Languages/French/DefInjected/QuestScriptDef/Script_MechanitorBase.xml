@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>questName(priority=1)->[mechanitor] [mechanitorbase] [found]</li>
+    <li>mechanitor->mechanitor</li>
+    <li>mechanitor->mech overlord</li>
+    <li>mechanitor->mech lord</li>
+    <li>mechanitor->mech controller</li>
+    <li>mechanitorbase->excavation</li>
+    <li>mechanitorbase->dig site</li>
+    <li>mechanitorbase->fortress</li>
+    <li>mechanitorbase->outpost</li>
+    <li>found->discovered</li>
+    <li>found->found</li>
+    <li>found->located</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [mechanitor] [mechanitorbase] [found] -->
+  <SEX_OpportunitySite_MechanitorBase.questNameRules.rulesStrings>
+    <li>questName(priority=1)-&gt;[found] : [mechanitorbase] [mechanitor]</li>
+    <li>mechanitor-&gt;de mechanitor</li>
+    <li>mechanitor-&gt;de seigneur mécanoïde</li>
+    <li>mechanitor-&gt;de maître des mécanoïdes</li>
+    <li>mechanitor-&gt;de contrôleur de mécanoïdes</li>
+    <li>mechanitorbase-&gt;fouilles</li>
+    <li>mechanitorbase-&gt;chantier de fouilles</li>
+    <li>mechanitorbase-&gt;forteresse</li>
+    <li>mechanitorbase-&gt;avant-poste</li>
+    <li>found-&gt;Découverte</li>
+    <li>found-&gt;Repérage</li>
+    <li>found-&gt;Localisation</li>
+  </SEX_OpportunitySite_MechanitorBase.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription(askerIsNull==true)->A mechanitor from your colony has picked up a distant, faint signal. The contents are encrypted, but what your colonists can decipher seem to indicate that a mechanitor has set up camp at an ancient mechanitor complex not far from [map_definite]. The message mentions the discovery of some ancient, exotic artifact that this mechanitor has managed to excavate. You can't quite decipher the specifics and you get the feeling that the mechanitor is going to protect their prize at all costs.\n\nMechanitors are experts of controlling and tinkering with mechanoids. They seldom leave their bases and tend to keep to themselves. Mechanitors have no qualms about attacking uninvited visitors and tend to use their mechanoid thralls to defend themselves.</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [map_definite] -->
+  <SEX_OpportunitySite_MechanitorBase.questDescriptionRules.rulesStrings>
+    <li>questDescription(askerIsNull==true)-&gt;Un mechanitor de votre colonie a capté un signal lointain et faible. Le contenu est chiffré, mais ce que vos colons parviennent à déchiffrer semble indiquer qu'un mechanitor s'est installé dans un ancien complexe de mechanitors non loin de [map_definite]. Le message mentionne la découverte d'un ancien artefact exotique que ce mechanitor a réussi à exhumer. Vous ne parvenez pas à en déchiffrer les détails, et vous avez le sentiment que le mechanitor protégera son trésor à tout prix.\n\nLes mechanitors sont experts dans le contrôle et le bricolage des mécanoïdes. Ils quittent rarement leurs bases et vivent souvent à l'écart. Les mechanitors n'hésitent pas à attaquer les visiteurs importuns et se défendent volontiers avec leurs mécanoïdes asservis.</li>
+  </SEX_OpportunitySite_MechanitorBase.questDescriptionRules.rulesStrings>
+
+  <!-- EN: Quest expired: [resolvedQuestName] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <SEX_OpportunitySite_MechanitorBase.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>Quête expirée : [resolvedQuestName]</SEX_OpportunitySite_MechanitorBase.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: The distant, faint signal fizzles out. Whatever it was, it's gone now. The quest [resolvedQuestName] has expired. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <SEX_OpportunitySite_MechanitorBase.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>Le signal lointain et faible s'éteint. Quoi que ce fût, c'est fini. La quête [resolvedQuestName] a expiré.</SEX_OpportunitySite_MechanitorBase.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
+
+</LanguageData>

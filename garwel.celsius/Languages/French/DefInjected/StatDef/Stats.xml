@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: heat capacity -->
+  <!-- Contexte: StatDef : nom de statistique affiché à gauche de la valeur (fiche d'objet, panneaux de stats, onglets du châssis/équipement) - la valeur est sur la même ligne : rester COURT -->
+  <!-- Limite: ~22 car. (EN: 13) max=22 -->
+  <Celsius_HeatCapacity.label>capacité thermique</Celsius_HeatCapacity.label>
+
+  <!-- EN: How slowly the object changes its temperature. -->
+  <!-- Contexte: StatDef : infobulle de la statistique (survol), longueur libre -->
+  <Celsius_HeatCapacity.description>Lenteur avec laquelle l'objet change de température.</Celsius_HeatCapacity.description>
+
+  <!-- EN: {0} -->
+  <!-- Contexte: StatDef : format d'affichage de la valeur (garder {0} et l'unité courte) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~6 car. (EN: 3) max=6 -->
+  <Celsius_HeatCapacity.formatString>{0}</Celsius_HeatCapacity.formatString>
+
+  <!-- EN: insulation -->
+  <!-- Contexte: StatDef : nom de statistique affiché à gauche de la valeur (fiche d'objet, panneaux de stats, onglets du châssis/équipement) - la valeur est sur la même ligne : rester COURT -->
+  <!-- Limite: ~22 car. (EN: 10) max=22 -->
+  <Celsius_Insulation.label>isolation</Celsius_Insulation.label>
+
+  <!-- EN: The higher insulation, the slower heat (and cold) travels through this medium. -->
+  <!-- Contexte: StatDef : infobulle de la statistique (survol), longueur libre -->
+  <Celsius_Insulation.description>Plus l'isolation est élevée, plus la chaleur (et le froid) traverse lentement ce milieu.</Celsius_Insulation.description>
+
+  <!-- EN: {0} -->
+  <!-- Contexte: StatDef : format d'affichage de la valeur (garder {0} et l'unité courte) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~6 car. (EN: 3) max=6 -->
+  <Celsius_Insulation.formatString>{0}</Celsius_Insulation.formatString>
+
+  <!-- EN: autoignition temperature -->
+  <!-- Contexte: StatDef : nom de statistique affiché à gauche de la valeur (fiche d'objet, panneaux de stats, onglets du châssis/équipement) - la valeur est sur la même ligne : rester COURT -->
+  <!-- Limite: ~22 car. (EN: 24) max=22 -->
+  <Celsius_IgnitionTemperature.label>seuil d'inflammation</Celsius_IgnitionTemperature.label>
+
+  <!-- EN: Minimum temperature when this thing ignites. -->
+  <!-- Contexte: StatDef : infobulle de la statistique (survol), longueur libre -->
+  <Celsius_IgnitionTemperature.description>Température minimale à laquelle cet objet s'enflamme.</Celsius_IgnitionTemperature.description>
+
+</LanguageData>

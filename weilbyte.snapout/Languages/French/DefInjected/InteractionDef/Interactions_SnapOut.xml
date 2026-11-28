@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: calm down -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <SnapOut_CalmDownInteraction.label>calmer</SnapOut_CalmDownInteraction.label>
+
+  <!-- EN: 
+    <li>r_logentry->Tried to calm [RECIPIENT_nameDef] down.</li>
+   -->
+  <!-- Conserver tels quels : [RECIPIENT_nameDef] -->
+  <SnapOut_CalmDownInteraction.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;A tenté de calmer [RECIPIENT_nameDef].</li>
+  </SnapOut_CalmDownInteraction.logRulesInitiator.rulesStrings>
+
+  <!-- EN: 
+    <li>r_logentry->[INITIATOR_nameDef] tried to calm me down.</li>
+   -->
+  <!-- Conserver tels quels : [INITIATOR_nameDef] -->
+  <SnapOut_CalmDownInteraction.logRulesRecipient.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] a tenté de me calmer.</li>
+  </SnapOut_CalmDownInteraction.logRulesRecipient.rulesStrings>
+
+</LanguageData>

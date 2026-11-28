@@ -1,0 +1,149 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Enable mod -->
+  <PA_EnableMod>Activer le mod</PA_EnableMod>
+
+  <!-- EN: When off, the ammunition system is switched off: weapons fire without using ammo, the ammo gizmo and Assign tab column are hidden, NPCs stop spawning with refills, traders stop stocking them, and the recharger buildings and refill recipes disappear. Existing refill items and built rechargers are left in place. -->
+  <!-- Contexte: Description / infobulle -->
+  <PA_EnableModDesc>Si désactivé, le système de munitions est coupé : les armes tirent sans consommer de munitions, le bouton de munitions et la colonne de l'onglet Affecter sont masqués, les PNJ n'apparaissent plus avec des recharges, les marchands n'en vendent plus, et les bâtiments de recharge et les recettes de recharge disparaissent. Les recharges existantes et les bâtiments déjà construits restent en place.</PA_EnableModDesc>
+
+  <!-- EN: Only colonists use ammo -->
+  <PA_OnlyColonistsUseAmmo>Seuls les colons utilisent des munitions</PA_OnlyColonistsUseAmmo>
+
+  <!-- EN: If enabled, non-colonists will not need ammunition to shoot. -->
+  <!-- Contexte: Description / infobulle -->
+  <PA_OnlyColonistsUseAmmoDesc>Si activé, les non-colons n'ont pas besoin de munitions pour tirer.</PA_OnlyColonistsUseAmmoDesc>
+
+  <!-- EN: Show ammunition gizmo only while drafted -->
+  <PA_ShowOnlyDrafted>Afficher le bouton de munitions seulement si mobilisé</PA_ShowOnlyDrafted>
+
+  <!-- EN: Refill buildings have infinite refills -->
+  <PA_RefillBuildingsAreInfinite>Bâtiments de recharge infinis</PA_RefillBuildingsAreInfinite>
+
+  <!-- EN: If disabled, refill buildings have limited amount of refills, and need to be restocked using craftable refill packs of the corresponding ammo type. -->
+  <!-- Contexte: Description / infobulle -->
+  <PA_RefillBuildingsAreInfiniteDesc>Si désactivé, les bâtiments de recharge ont un stock limité et doivent être réapprovisionnés avec des packs de recharge du type de munition correspondant.</PA_RefillBuildingsAreInfiniteDesc>
+
+  <!-- EN: Automatically use refill packs -->
+  <PA_AutoRefillWithConsumable>Utiliser automatiquement les packs de recharge</PA_AutoRefillWithConsumable>
+
+  <!-- EN: Automatically add refill buildings to scenarios -->
+  <PA_AddRefillBuildingsToScenarios>Ajouter les bâtiments de recharge aux scénarios</PA_AddRefillBuildingsToScenarios>
+
+  <!-- EN: Scenarios that start you with ranged weapons also give you one uninstalled refill building for each ammo type those weapons use. -->
+  <!-- Contexte: Description / infobulle -->
+  <PA_AddRefillBuildingsToScenariosDesc>Les scénarios qui vous donnent des armes à distance fournissent aussi un bâtiment de recharge non installé par type de munition utilisé.</PA_AddRefillBuildingsToScenariosDesc>
+
+  <!-- EN: Baseline maximum ammunition carry: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <PA_BaselineMaxAmmo>Munitions maximum de base : {0}</PA_BaselineMaxAmmo>
+
+  <!-- EN: Automatically scale ammo maximum by burstShotCount -->
+  <PA_ScaleMaxAmmoByBurstShotCount>Adapter le maximum de munitions à la longueur des rafales</PA_ScaleMaxAmmoByBurstShotCount>
+
+  <!-- EN: Weapons that fire bursts get extra maximum ammo: one extra baseline amount per shot beyond the first, counting up to 10 shots. Weapons with a set maxAmmo are not affected. -->
+  <!-- Contexte: Description / infobulle -->
+  <PA_ScaleMaxAmmoByBurstShotCountDesc>Les armes à rafales ont plus de munitions maximum : une quantité de base de plus par tir au-delà du premier, jusqu'à 10 tirs. Les armes avec un maximum fixé ne sont pas concernées.</PA_ScaleMaxAmmoByBurstShotCountDesc>
+
+  <!-- EN: Ammo: {0} / {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <PA_AmmoRemaining>Munitions : {0} / {1}</PA_AmmoRemaining>
+
+  <!-- EN: {0} / {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <PA_AmmoFraction>{0} / {1}</PA_AmmoFraction>
+
+  <!-- EN: Ammo: {0} / {1}\nAuto reload threshold: {2}% -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <!-- Limite: ~60 car. (EN: 44) max=60 -->
+  <PA_AmmoGizmoTooltip>Munitions : {0} / {1}\nSeuil de recharge auto : {2} %</PA_AmmoGizmoTooltip>
+
+  <!-- EN: Order colonist to reload ammunition at the nearest recharger building. -->
+  <!-- Contexte: Description / infobulle -->
+  <PA_ForceReloadDesc>Ordonner au colon de recharger ses munitions au bâtiment de recharge le plus proche.</PA_ForceReloadDesc>
+
+  <!-- EN: Refill ammo -->
+  <PA_RefillWithConsumable>Recharger</PA_RefillWithConsumable>
+
+  <!-- EN: Consume 1 {0} to instantly refill ammunition to maximum. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <PA_RefillWithConsumableDesc>Consommer 1 {0} pour recharger instantanément les munitions au maximum.</PA_RefillWithConsumableDesc>
+
+  <!-- EN: Cannot refill: ammunition is already full. -->
+  <PA_AmmoAlreadyFull>Impossible de recharger : munitions déjà pleines.</PA_AmmoAlreadyFull>
+
+  <!-- EN: Cannot refill: refill building is out of refills. -->
+  <PA_AmmoBoxOutOfAmmo>Impossible de recharger : le bâtiment de recharge est vide.</PA_AmmoBoxOutOfAmmo>
+
+  <!-- EN: Cannot refill: incompatible weapon type. -->
+  <PA_IncompatibleWeapon>Impossible de recharger : type d'arme incompatible.</PA_IncompatibleWeapon>
+
+  <!-- EN: Cannot refill: recharger is not powered. -->
+  <PA_RechargerUnpowered>Impossible de recharger : le rechargeur n'est pas alimenté.</PA_RechargerUnpowered>
+
+  <!-- EN: Cannot refill: refill building is already in use. -->
+  <PA_RechargerInUse>Impossible de recharger : le bâtiment de recharge est déjà utilisé.</PA_RechargerInUse>
+
+  <!-- EN: Refill {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <PA_ReloadWeaponAtBuilding>Recharger : {0}</PA_ReloadWeaponAtBuilding>
+
+  <!-- EN: Cannot refill: no unreserved {0} refill building found. -->
+  <!-- Conserver tels quels : {0} -->
+  <PA_NoRechargerAvailable>Impossible de recharger : aucun bâtiment de recharge libre ({0}).</PA_NoRechargerAvailable>
+
+  <!-- EN: refilling at {0}. -->
+  <!-- Conserver tels quels : {0} -->
+  <PA_ReportReloadingAtBuilding>se recharge à {0}.</PA_ReportReloadingAtBuilding>
+
+  <!-- EN: arrow -->
+  <PA_AmmoType_Arrow>flèche</PA_AmmoType_Arrow>
+
+  <!-- EN: ammo -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.fortress.medieval) : à relire -->
+  <PA_AmmoType_Ammo>obus</PA_AmmoType_Ammo>
+
+  <!-- EN: charge -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.spiralbornxenotype) : à relire -->
+  <PA_AmmoType_Charge>charge</PA_AmmoType_Charge>
+
+  <!-- EN: out of ammo -->
+  <PA_MoteOutOfAmmo>plus de munitions</PA_MoteOutOfAmmo>
+
+  <!-- EN: Refills carried by spawned non-player pawns -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Limite: ~58 car. (EN: 43) max=58 -->
+  <PA_SpawnRefillHeader>Recharges portées par les individus non joueurs</PA_SpawnRefillHeader>
+
+  <!-- EN: Chance for animal NPCs to spawn with an arrow refill: {0}% -->
+  <!-- Conserver tels quels : {0} -->
+  <PA_AnimalRefillChance>Chance qu'un PNJ animal apparaisse avec une recharge de flèches : {0} %</PA_AnimalRefillChance>
+
+  <!-- EN: Chance for neolithic faction NPCs to spawn with an arrow refill: {0}% -->
+  <!-- Conserver tels quels : {0} -->
+  <PA_NeolithicRefillChance>Chance qu'un PNJ néolithique apparaisse avec une recharge de flèches : {0} %</PA_NeolithicRefillChance>
+
+  <!-- EN: Chance for medieval faction NPCs to spawn with an arrow refill: {0}% -->
+  <!-- Conserver tels quels : {0} -->
+  <PA_MedievalRefillChance>Chance qu'un PNJ médiéval apparaisse avec une recharge de flèches : {0} %</PA_MedievalRefillChance>
+
+  <!-- EN: Chance for industrial faction NPCs to spawn with an ammo refill: {0}% -->
+  <!-- Conserver tels quels : {0} -->
+  <PA_IndustrialRefillChance>Chance qu'un PNJ industriel apparaisse avec une recharge de munitions : {0} %</PA_IndustrialRefillChance>
+
+  <!-- EN: Chance for spacer faction NPCs to spawn with a charge refill: {0}% -->
+  <!-- Conserver tels quels : {0} -->
+  <PA_SpacerRefillChance>Chance qu'un PNJ spatial apparaisse avec une recharge d'énergie : {0} %</PA_SpacerRefillChance>
+
+  <!-- EN: Chance for ultra faction NPCs to spawn with a charge refill: {0}% -->
+  <!-- Conserver tels quels : {0} -->
+  <PA_UltraRefillChance>Chance qu'un PNJ ultra apparaisse avec une recharge d'énergie : {0} %</PA_UltraRefillChance>
+
+  <!-- EN: Chance for archotech faction NPCs to spawn with a charge refill: {0}% -->
+  <!-- Conserver tels quels : {0} -->
+  <PA_ArchotechRefillChance>Chance qu'un PNJ archotech apparaisse avec une recharge d'énergie : {0} %</PA_ArchotechRefillChance>
+
+</LanguageData>

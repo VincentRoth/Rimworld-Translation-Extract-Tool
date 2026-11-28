@@ -1,0 +1,64 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: CYJ-22 sniper rifle bullet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <Bullet_CYJ22sniperRifle_cy.label>balle de fusil de précision CYJ-22</Bullet_CYJ22sniperRifle_cy.label>
+
+  <!-- EN: invisible smoke -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <CYJ22sniperRifle_cy.comps.CompEquippableAbilityReloadable.chargeNoun>fumée invisible</CYJ22sniperRifle_cy.comps.CompEquippableAbilityReloadable.chargeNoun>
+
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <CYJ22sniperRifle_cy.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</CYJ22sniperRifle_cy.comps.CompEquippableAbilityReloadable.cooldownGerund>
+
+  <!-- EN: <color=#FFB300><b>CYJ-22 Anti-materiel sniper rifle</b></color> -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Conserver tels quels : <color=#FFB300> <b> </b> </color> -->
+  <!-- Limite souple (nom d'objet, indicative) : ~84 car. (EN: 63) max=84 soft -->
+  <CYJ22sniperRifle_cy.label>&lt;color=#FFB300&gt;&lt;b&gt;fusil de précision antimatériel CYJ-22&lt;/b&gt;&lt;/color&gt;</CYJ22sniperRifle_cy.label>
+
+  <!-- EN: A new-concept anti-materiel rifle introduced by the Sunset Group. It uses high-propellant 22mm super-heavy armor-piercing rounds, capable of dealing significant damage to armored targets at range. The specialized SCM warhead inevitably produces smoke and an electromagnetic pulse upon impact.\nThe rounds are equipped with an infrared seeker, greatly increasing hit probability against mechanoid reactors.\n\nThe CYJ-22 is equipped with a smoke launcher, allowing the shooter to deploy a smokescreen for concealment. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <CYJ22sniperRifle_cy.description>Un fusil antimatériel de nouvelle génération lancé par le groupe Sunset. Il utilise des munitions perforantes super-lourdes de 22 mm à forte charge propulsive, capables d'infliger de lourds dégâts aux cibles blindées à distance. L'ogive SCM spécialisée produit inévitablement de la fumée et une impulsion électromagnétique à l'impact.\nLes munitions sont équipées d'un autodirecteur infrarouge qui augmente fortement les chances de toucher les réacteurs des mécanoïdes.\n\nLe CYJ-22 est équipé d'un lance-fumigène qui permet au tireur de se dissimuler derrière un écran de fumée.</CYJ22sniperRifle_cy.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <CYJ22sniperRifle_cy.tools.stock.label>crosse</CYJ22sniperRifle_cy.tools.stock.label>
+
+  <!-- EN: <color=#FFB300><b>CYJ-22 Anti-materiel sniper rifle</b></color> -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Conserver tels quels : <color=#FFB300> <b> </b> </color> -->
+  <!-- Limite: ~84 car. (EN: 63) max=84 -->
+  <CYJ22sniperRifle_cy.verbs.Verb_ShootFixStat_cy.label>&lt;color=#FFB300&gt;&lt;b&gt;fusil de précision antimatériel CYJ-22&lt;/b&gt;&lt;/color&gt;</CYJ22sniperRifle_cy.verbs.Verb_ShootFixStat_cy.label>
+
+  <!-- EN: CYCG-23 bullet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <Bullet_CYCG23RailCrossbow_cy.label>carreau CYCG-23</Bullet_CYCG23RailCrossbow_cy.label>
+
+  <!-- EN: <color=#FFB300><b>CYCG-23 rail crossbow</b></color> -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Conserver tels quels : <color=#FFB300> <b> </b> </color> -->
+  <!-- Limite souple (nom d'objet, indicative) : ~69 car. (EN: 51) max=69 soft -->
+  <CYCG23RailCrossbow_cy.label>&lt;color=#FFB300&gt;&lt;b&gt;arbalète électrique CYCG-23&lt;/b&gt;&lt;/color&gt;</CYCG23RailCrossbow_cy.label>
+
+  <!-- EN: Following the conclusion of the "LOXA" weapons program, Group scientists utilized the relevant technology to design and produce the CYCG-23 rail crossbow. Imperial electromagnetic launch rails and the Group's self-developed high-performance fin-stabilized tungsten flechettes grant it incredible accuracy and armor-piercing performance.\nDue to the extreme projectile velocity, the tungsten flechettes can penetrate multiple targets in their path. Additionally, the flechettes are coated with an SCM incendiary layer, causing a small-scale explosion and EMP upon impact. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <CYCG23RailCrossbow_cy.description>À la fin du programme d'armes « LOXA », les scientifiques du groupe ont utilisé ces technologies pour concevoir et produire l'arbalète électrique CYCG-23. Des rails de lancement électromagnétiques impériaux et les fléchettes en tungstène stabilisées par ailettes, haute performance, mises au point par le groupe lui donnent une précision et un pouvoir perforant incroyables.\nGrâce à leur vitesse extrême, les fléchettes en tungstène peuvent traverser plusieurs cibles sur leur trajectoire. Elles sont aussi enduites d'une couche incendiaire SCM qui provoque une petite explosion et une IEM à l'impact.</CYCG23RailCrossbow_cy.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <CYCG23RailCrossbow_cy.tools.stock.label>crosse</CYCG23RailCrossbow_cy.tools.stock.label>
+
+  <!-- EN: <color=#FFB300><b>CYCG-23 rail crossbow</b></color> -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Conserver tels quels : <color=#FFB300> <b> </b> </color> -->
+  <!-- Limite: ~69 car. (EN: 51) max=69 -->
+  <CYCG23RailCrossbow_cy.verbs.Verb_ShootFixStat_cy.label>&lt;color=#FFB300&gt;&lt;b&gt;arbalète électrique CYCG-23&lt;/b&gt;&lt;/color&gt;</CYCG23RailCrossbow_cy.verbs.Verb_ShootFixStat_cy.label>
+
+</LanguageData>

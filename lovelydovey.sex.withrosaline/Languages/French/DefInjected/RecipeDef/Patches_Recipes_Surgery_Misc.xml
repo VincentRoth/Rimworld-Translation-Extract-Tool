@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Implant a small metal device in this person's reproductives to prevent pregnancies. It can later be removed, but there is a small chance of leaving the patient permanently sterile. This operation will also terminate pregnancies in the first trimester. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <!-- FR du jeu de base : Implanter un petit dispositif métallique dans l'utérus pour prévenir les grossesses. Cela peut ensuite être retiré, mais il y a une petite chance de laisser la patiente définitivement stérile. Cette chirurgie met fin aux grossesses au cours du premier trimestre. -->
+  <ImplantIUD.description>Implanter un petit dispositif métallique dans les organes reproducteurs de cette personne pour empêcher les grossesses. Il peut être retiré plus tard, mais il y a un faible risque de rendre le patient définitivement stérile. Cette opération met aussi fin aux grossesses du premier trimestre.</ImplantIUD.description>
+
+  <!-- EN: implant UFD -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <!-- FR du jeu de base : implanter un stérilet -->
+  <ImplantIUD.label>implanter un DIU</ImplantIUD.label>
+
+  <!-- EN: implanting a UFD in TargetA. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- FR du jeu de base : Implante un stérilet dans TargetA. -->
+  <ImplantIUD.jobString>implante un DIU à TargetA.</ImplantIUD.jobString>
+
+  <!-- EN: {0} has successfully implanted an UFD in {1}. -->
+  <!-- Contexte: Message affiché à l'écran après l'opération -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- FR du jeu de base : {0} a implanté avec succès un stérilet dans {1}. -->
+  <ImplantIUD.successfullyRemovedHediffMessage>{0} a implanté un DIU à {1}.</ImplantIUD.successfullyRemovedHediffMessage>
+
+  <!-- EN: remove UFD -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <!-- FR du jeu de base : retirer un stérilet -->
+  <RemoveIUD.label>retirer le DIU</RemoveIUD.label>
+
+  <!-- EN: Remove an implanted UFD to restore the patient's regular fertility. If the surgery goes wrong, the patient will be rendered permanently sterile. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <!-- FR du jeu de base : Retirer un dispositif intra-utérin implanté pour permettre une grossesse normale. Si la chirurgie tourne mal, la patiente sera rendu définitivement stérile. -->
+  <RemoveIUD.description>Retirer un DIU implanté pour rétablir la fertilité normale du patient. Si l'opération échoue, le patient devient définitivement stérile.</RemoveIUD.description>
+
+  <!-- EN: removing UFD from TargetA. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- FR du jeu de base : Retire le stérilet de TargetA. -->
+  <RemoveIUD.jobString>retire le DIU de TargetA.</RemoveIUD.jobString>
+
+  <!-- EN: {0} has successfully removed {1}'s UFD. -->
+  <!-- Contexte: Message affiché à l'écran après l'opération -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- FR du jeu de base : {0} a réussi à retirer le stérilet de {1}. -->
+  <RemoveIUD.successfullyRemovedHediffMessage>{0} a retiré le DIU de {1}.</RemoveIUD.successfullyRemovedHediffMessage>
+
+</LanguageData>

@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: resurrection womb -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <AME_MechWomb.label>utérus de résurrection</AME_MechWomb.label>
+
+  <!-- EN: A collapsed mechanite sac with its own power cell. When pushed into a dead mechanoid, it inflates into a sealed pod and resurrects the mechanoid where it lies. It can only be used on colony mechanoids.\n\nA mechanitor carrying one can use it by hand. Resurrection wombs are also used to reload a womb belt. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <AME_MechWomb.description>Un sac de mécanites dégonflé, doté de sa propre cellule d'énergie. Enfoncé dans un mécanoïde mort, il se gonfle en une capsule étanche et ressuscite le mécanoïde sur place. Utilisable uniquement sur les mécanoïdes de la colonie.\n\nUn mechanitor qui en porte un peut l'utiliser à la main. Les utérus de résurrection servent aussi à recharger une ceinture à utérus.</AME_MechWomb.description>
+
+  <!-- EN: womb -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <AME_WombHarness.comps.CompApparelReloadable.chargeNoun>utérus</AME_WombHarness.comps.CompApparelReloadable.chargeNoun>
+
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.mechanitorexosuit) : à relire -->
+  <AME_WombHarness.comps.CompApparelReloadable.cooldownGerund>en recharge</AME_WombHarness.comps.CompApparelReloadable.cooldownGerund>
+
+  <!-- EN: womb belt -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <AME_WombHarness.label>ceinture à utérus</AME_WombHarness.label>
+
+  <!-- EN: A utility belt made for mechanitors, with four sleeves for resurrection wombs. The wearer can walk to a dead colony mechanoid anywhere on the map and push a womb into it.\n\nOnce empty, it must be reloaded with resurrection wombs. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <AME_WombHarness.description>Une ceinture utilitaire conçue pour les mechanitors, avec quatre étuis pour utérus de résurrection. Le porteur peut rejoindre un mécanoïde mort de la colonie n'importe où sur la carte et y enfoncer un utérus.\n\nUne fois vide, elle doit être rechargée avec des utérus de résurrection.</AME_WombHarness.description>
+
+  <!-- EN: sealed womb -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <AME_MechWombPod.label>utérus scellé</AME_MechWombPod.label>
+
+  <!-- EN: An inflated mechanite sac with a dead mechanoid inside. It resurrects the mechanoid using its own power and opens when it is done. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <AME_MechWombPod.description>Un sac de mécanites gonflé, contenant un mécanoïde mort. Il ressuscite le mécanoïde grâce à sa propre énergie et s'ouvre une fois terminé.</AME_MechWombPod.description>
+
+</LanguageData>

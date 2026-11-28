@@ -1,0 +1,59 @@
+﻿Mod : Some more jobs [yoann.somemorejobs]  — version jeu 1.6
+Entrées defs : 60, Keyed : 229
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : XML Extensions, Categorized Cleaning - Combo, Mark For Destruction
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
+Note : Defs du mod : 1110 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 2
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 1056 entrées en plus du mod seul
+Note : Aucun dossier Languages/English/Keyed dans le mod.
+Note : ATTENTION traduction déjà fournie par le mod. Le mod embarque déjà une traduction (French) : 58 clés defs + 0 Keyed. Couverture des textes extraits : 49/1115 (4 %) ; défs probablement couvertes par d'anciennes clés indexées : 0 ; manquantes : 1066.
+Note : defName contenant un point, texte impossible à traduire par DefInjected, non extrait : 68 XmlExtensions.SettingsMenuDef (ex. Yoann.SomeMoreJobs.settings.1.leftCol.0.actions.88.value)
+Note : Menus XML Extensions au defName à point : 987 textes en 229 clés Keyed (DFP_XmlExtensionsMenu.xml) et 279 opérations de patch (Patches\DFP_XmlExtensionsMenu_tKeys.xml)
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+    60  WorkTypeDef
+
+== Traduction déjà fournie par le mod ==
+  Le mod embarque déjà une traduction (French) : 58 clés defs + 0 Keyed. Couverture des textes extraits : 49/1115 (4 %) ; défs probablement couvertes par d'anciennes clés indexées : 0 ; manquantes : 1066.
+  Anciennes clés indexées dans la traduction du mod : 0 (le jeu les accepte, mais elles ne suivent pas les noms de handle actuels).
+  Clés du mod ne correspondant à aucune entrée extraite (obsolètes ou noms différents) : 9
+    ~ SMJ_ClearSnow.label
+    ~ SMJ_Cremating.label
+    ~ SMJ_Merge.label
+    ~ SMJ_Nurse.label
+    ~ SMJ_ProduceDrugs.label
+    ~ SMJ_Recruiting.label
+    ~ SMJ_Refueling.label
+    ~ SMJ_Surgeon.label
+    ~ SMJ_Tame.label
+  Entrées extraites sans traduction dans le mod : 1066 defs, 0 Keyed
+     1055  XmlExtensions.SettingsMenuDef  ex: Yoann.SomeMoreJobs.label
+       11  WorkTypeDef  ex: SMJ_Pruning.labelShort
+
+== Champs texte non marqués ignorés (top 40) ==
+    1208  SettingContainer.key
+    1178  RadioButton.value
+    1058  KeyedSettingContainer.defaultValue
+     666  SettingContainer.label
+     238  SetSetting.key
+     236  SetSetting.value
+     114  Text.text
+       2  SettingsMenuDef.modId
+
+== Avertissements ==
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\WorkTypeDef\Patched_11_Construction.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\WorkTypeDef\Patched_12_Growing.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\WorkTypeDef\Patched_13_Mining.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\WorkTypeDef\Patched_14_PlantCutting.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\WorkTypeDef\Patched_15_Smithing.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\WorkTypeDef\Patched_17_Art.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\WorkTypeDef\Patched_18_Crafting.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\WorkTypeDef\Patched_19_Hauling.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\WorkTypeDef\Patched_20_Cleaning.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\WorkTypeDef\Patched_21_Research.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\WorkTypeDef\Patched_3_Doctor.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\WorkTypeDef\Patched_5_Childcare.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\WorkTypeDef\Patched_7_Warden.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\WorkTypeDef\Patched_8_Handling.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\WorkTypeDef\Patched_9_Cooking.xml
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\XmlExtensions.SettingsMenuDef\Settings.xml

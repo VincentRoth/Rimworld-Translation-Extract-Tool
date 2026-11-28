@@ -1,0 +1,29 @@
+﻿Mod : Vanilla Experimentals for Facial Animation [sd.fa.movingvanillaeyes]  — version jeu 1.6
+Entrées defs : 0, Keyed : 27
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Character Editor, Reel's Facial Animation Textures, Vanilla Textures Expanded - [NL] Facial Animation, EyeGenes3
+Note : Defs du mod : 0 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Vanilla Experimentals for Facial Animation/PatchAdd_EmotiveMouths.xml: MovingVanillaEyes.PatchOperationIfSettingTrue
+  Vanilla Experimentals for Facial Animation/PatchAdd_VTEDefs.xml: MovingVanillaEyes.PatchOperationIfSettingTrue
+  Vanilla Experimentals for Facial Animation/PatchEnable_MovingEyes.xml: MovingVanillaEyes.PatchOperationIfSettingTrue
+  Vanilla Experimentals for Facial Animation/PatchRemove_DisabledFeatures.xml: MovingVanillaEyes.PatchOperationIfSettingTrue
+  Vanilla Experimentals for Facial Animation/PatchRemove_DisabledFeatures.xml: MovingVanillaEyes.PatchOperationIfSettingFalse
+  Vanilla Experimentals for Facial Animation/PatchAdd_ReelDefs.xml: MovingVanillaEyes.PatchOperationIfSettingTrue
+
+== Types de def introuvables (DLL absente ?) ==
+  Avatar.AvatarEyesDef (mod lucius.eyegenes3) : type introuvable, repli sur les champs usuels
+
+== Champs texte non marqués ignorés (top 40) ==
+       2  FaceTypeDef.texPath
+       2  FaceTypeDef.shader
+       2  FaceAnimationDef.targetJobs
+       1  FaceAnimationDef.targetThoughtDefs
+
+== Avertissements ==
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_Intro_Wimp.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_PawnLend.xml

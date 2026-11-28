@@ -1,0 +1,322 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: The clipboard contains a {0} and you are going to paste it into a {1}.\n\nAre you sure you want to do that? -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <Kopp_CYM_PasteConfirmation>Le presse-papiers contient « {0} » et vous allez le coller dans « {1} ».\n\nVoulez-vous vraiment le faire ?</Kopp_CYM_PasteConfirmation>
+
+  <!-- EN: Stage -->
+  <Kopp_CYM_Stage>Stade</Kopp_CYM_Stage>
+
+  <!-- EN: Row -->
+  <!-- Auto (mémoire de traduction, autre mod : jaxe.rimhud) : à relire -->
+  <Kopp_CYM_Row>Ligne</Kopp_CYM_Row>
+
+  <!-- EN: Column -->
+  <Kopp_CYM_Column>Colonne</Kopp_CYM_Column>
+
+  <!-- EN: Page -->
+  <Kopp_CYM_Page>Page</Kopp_CYM_Page>
+
+  <!-- EN: Only this page -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <Kopp_CYM_DefaultSettingsOneTab>Cette page seulement</Kopp_CYM_DefaultSettingsOneTab>
+
+  <!-- EN: All pages -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <Kopp_CYM_DefaultSettingsAllTabs>Toutes les pages</Kopp_CYM_DefaultSettingsAllTabs>
+
+  <!-- EN: All pages and operations -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <Kopp_CYM_DefaultSettingsAllTabsAndOperations>Toutes les pages et les opérations</Kopp_CYM_DefaultSettingsAllTabsAndOperations>
+
+  <!-- EN: Are you sure you want to set the settings of this page back to default? -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <Kopp_CYM_ConfirmationOneTab>Voulez-vous vraiment rétablir les réglages par défaut de cette page ?</Kopp_CYM_ConfirmationOneTab>
+
+  <!-- EN: Are you sure you want to set the settings of all pages back to default? -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <Kopp_CYM_ConfirmationAllTabs>Voulez-vous vraiment rétablir les réglages par défaut de toutes les pages ?</Kopp_CYM_ConfirmationAllTabs>
+
+  <!-- EN: Are you sure you want to set the settings of all pages back to default?\nThis includes the settings for operations as well.\nIf new hediffs are found, they will be added, old ones will be removed. -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <Kopp_CYM_ConfirmationAllTabsAndOperations>Voulez-vous vraiment rétablir les réglages par défaut de toutes les pages ?\nCela comprend aussi les réglages des opérations.\nLes nouveaux états de santé trouvés seront ajoutés, les anciens retirés.</Kopp_CYM_ConfirmationAllTabsAndOperations>
+
+  <!-- EN: Not urgent -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <Kopp_CYM_RowEasyLabel>Non urgent</Kopp_CYM_RowEasyLabel>
+
+  <!-- EN: Severity and Immunity:\nIf the immunity is ahead of the severity level by at least the value you specify, this type of medicine is chosen.\n\nSeverity and NOT Immunity:\nIf severity is below the set value, this type of medicine is chosen.\n\nNOT Severity and Immunity:\nIf immunity is ahead of the set value, this type of medicine is chosen.\n\nThis is the third condition to be checked. -->
+  <!-- Contexte: Infobulle -->
+  <Kopp_CYM_RowEasyTooltip>Sévérité et immunité :\nsi l'immunité dépasse la sévérité d'au moins la valeur indiquée, ce type de médicament est choisi.\n\nSévérité SANS immunité :\nsi la sévérité est inférieure à la valeur indiquée, ce type de médicament est choisi.\n\nImmunité SANS sévérité :\nsi l'immunité dépasse la valeur indiquée, ce type de médicament est choisi.\n\nC'est la troisième condition vérifiée.</Kopp_CYM_RowEasyTooltip>
+
+  <!-- EN: Default -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <Kopp_CYM_RowStandardLabel>Par défaut</Kopp_CYM_RowStandardLabel>
+
+  <!-- EN: If none of the previous statements apply, this type of medicine is chosen. -->
+  <!-- Contexte: Infobulle -->
+  <Kopp_CYM_RowStandardTooltip>Si aucune des conditions précédentes ne s'applique, ce type de médicament est choisi.</Kopp_CYM_RowStandardTooltip>
+
+  <!-- EN: Acute -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <Kopp_CYM_RowProblematicLabel>Aigu</Kopp_CYM_RowProblematicLabel>
+
+  <!-- EN: Severity and Immunity:\nIf immunity is ahead of severity by the amount you specify or less, this type of medicine is chosen.\n\nSeverity and NOT Immunity:\nIf severity is greater than the set value, this type of medicine is chosen.\n\nNOT Severity and Immunity:\nIf immunity is below the set value, this type of medicine is chosen.\n\nThis is the second condition to be checked. -->
+  <!-- Contexte: Infobulle -->
+  <Kopp_CYM_RowProblematicTooltip>Sévérité et immunité :\nsi l'immunité dépasse la sévérité de la valeur indiquée ou moins, ce type de médicament est choisi.\n\nSévérité SANS immunité :\nsi la sévérité est supérieure à la valeur indiquée, ce type de médicament est choisi.\n\nImmunité SANS sévérité :\nsi l'immunité est inférieure à la valeur indiquée, ce type de médicament est choisi.\n\nC'est la deuxième condition vérifiée.</Kopp_CYM_RowProblematicTooltip>
+
+  <!-- EN: Immunity lower -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <Kopp_CYM_RowImmunityLabel>Immunité inférieure</Kopp_CYM_RowImmunityLabel>
+
+  <!-- EN: If the immunity is lower than the set value, this type of medicine is chosen. Without this option every new hediff of this group gets probably tended with the medicine for 'acute'.\n\nThis is the first condition to be checked. -->
+  <!-- Contexte: Infobulle -->
+  <Kopp_CYM_RowImmunityTooltip>Si l'immunité est inférieure à la valeur indiquée, ce type de médicament est choisi. Sans cette option, tout nouvel état de santé de ce groupe est sans doute soigné avec le médicament « aigu ».\n\nC'est la première condition vérifiée.</Kopp_CYM_RowImmunityTooltip>
+
+  <!-- EN: Severity lower -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <Kopp_CYM_RowSeverityLowerLabel>Sévérité inférieure</Kopp_CYM_RowSeverityLowerLabel>
+
+  <!-- EN: Severity and NOT Immunity:\nIf the severity is lower than the set value, this type of medicine is chosen. Without this option every new hediff of this group gets probably tended with the medicine for 'acute'.\nThis is the first condition to be checked.\n\nTotal Tend Quality:\nOnly applies to hediffs that have total tend quality and severity:\nIf the severity is below the set value, this type of medicine is chosen.\nThis is the third condition to be checked. -->
+  <!-- Contexte: Infobulle -->
+  <Kopp_CYM_RowSeverityLowerTooltip>Sévérité SANS immunité :\nsi la sévérité est inférieure à la valeur indiquée, ce type de médicament est choisi. Sans cette option, tout nouvel état de santé de ce groupe est sans doute soigné avec le médicament « aigu ».\nC'est la première condition vérifiée.\n\nQualité totale du traitement :\nconcerne seulement les états de santé ayant une qualité totale du traitement et une sévérité.\nSi la sévérité est inférieure à la valeur indiquée, ce type de médicament est choisi.\nC'est la troisième condition vérifiée.</Kopp_CYM_RowSeverityLowerTooltip>
+
+  <!-- EN: Severity greater -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <Kopp_CYM_RowSeverityGreaterLabel>Sévérité supérieure</Kopp_CYM_RowSeverityGreaterLabel>
+
+  <!-- EN: Only applies to hediffs that have total tend quality and severity:\nIf the severity is greater than the set value, this type of medicine is chosen.\n\nThis is the second condition to be checked. -->
+  <!-- Contexte: Infobulle -->
+  <Kopp_CYM_RowSeverityGreaterTooltip>Concerne seulement les états de santé ayant une qualité totale du traitement et une sévérité :\nsi la sévérité est supérieure à la valeur indiquée, ce type de médicament est choisi.\n\nC'est la deuxième condition vérifiée.</Kopp_CYM_RowSeverityGreaterTooltip>
+
+  <!-- EN: Total Tend Quality -->
+  <Kopp_CYM_TotalTendQuality>Qualité totale du traitement</Kopp_CYM_TotalTendQuality>
+
+  <!-- EN: Total Tend Quality lower -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <Kopp_CYM_RowTotalTendLowerLabel>Qualité totale inférieure</Kopp_CYM_RowTotalTendLowerLabel>
+
+  <!-- EN: If the total tend quality is lower than the set value, this type of medicine is chosen. Without this option every new hediff of this group gets probably tended with the medicine for 'standard'.\n\nThis is the first condition to be checked. -->
+  <!-- Contexte: Infobulle -->
+  <Kopp_CYM_RowTotalTendLowerTooltip>Si la qualité totale du traitement est inférieure à la valeur indiquée, ce type de médicament est choisi. Sans cette option, tout nouvel état de santé de ce groupe est sans doute soigné avec le médicament « standard ».\n\nC'est la première condition vérifiée.</Kopp_CYM_RowTotalTendLowerTooltip>
+
+  <!-- EN: Bodypart damaged greater -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <Kopp_CYM_RowBodyPartDamagedGreaterLabel>Partie du corps plus abîmée</Kopp_CYM_RowBodyPartDamagedGreaterLabel>
+
+  <!-- EN: If the bodypart the hediff is applied to is more damaged than the set value, this type of medicine is chosen.\n\nThis is the first condition to be checked. -->
+  <!-- Contexte: Infobulle -->
+  <Kopp_CYM_RowBodyPartDamagedGreaterTooltip>Si la partie du corps concernée est plus abîmée que la valeur indiquée, ce type de médicament est choisi.\n\nC'est la première condition vérifiée.</Kopp_CYM_RowBodyPartDamagedGreaterTooltip>
+
+  <!-- EN: Bodypart damaged lower -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <Kopp_CYM_RowBodyPartDamagedLowerLabel>Partie du corps moins abîmée</Kopp_CYM_RowBodyPartDamagedLowerLabel>
+
+  <!-- EN: If the bodypart the hediff is applied to is less damaged than the set value, this type of medicine is chosen.\nFor most hediffs in this category, except bleeding ones, you probably will set "no medicine" or even 'no care'.\n\nThis is the third condition to be checked. -->
+  <!-- Contexte: Infobulle -->
+  <Kopp_CYM_RowBodyPartDamagedLowerTooltip>Si la partie du corps concernée est moins abîmée que la valeur indiquée, ce type de médicament est choisi.\nPour la plupart des états de santé de cette catégorie, sauf les saignements, vous choisirez sans doute « pas de médicament », voire « pas de soins ».\n\nC'est la troisième condition vérifiée.</Kopp_CYM_RowBodyPartDamagedLowerTooltip>
+
+  <!-- EN: Body damaged greater -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <Kopp_CYM_RowBodyDamagedGreaterLabel>Corps plus abîmé</Kopp_CYM_RowBodyDamagedGreaterLabel>
+
+  <!-- EN: If the whole body is more damaged than the set value, this type of medicine is chosen.\n\nThis is the second condition to be checked. -->
+  <!-- Contexte: Infobulle -->
+  <Kopp_CYM_RowBodyDamagedGreaterTooltip>Si le corps entier est plus abîmé que la valeur indiquée, ce type de médicament est choisi.\n\nC'est la deuxième condition vérifiée.</Kopp_CYM_RowBodyDamagedGreaterTooltip>
+
+  <!-- EN: Severity -->
+  <Kopp_CYM_Severity>Sévérité</Kopp_CYM_Severity>
+
+  <!-- EN: Immunity -->
+  <Kopp_CYM_Immunity>Immunité</Kopp_CYM_Immunity>
+
+  <!-- EN: & -->
+  <Kopp_CYM_AndSymbol>&amp;</Kopp_CYM_AndSymbol>
+
+  <!-- EN: Hediffs are grouped by whether they use immunity/severity/total tend quality.\n\n\nA few notes about healing/tending:\n\nThe type of a medicine is not a factor in the calculation how long a doctor needs to tend a hediff. That means better medicines does not make tending take less time.\n\nBatch tending happens with every medicine type.\n\nIn vanilla the healing of wounds/bodyparts works as following: Every X ticks a certain amount of damage gets restored. The amount depends on a few factors, e.g. wound tended, patient in bed, tend quality and so on. But no matter if a patient has 10 hediffs each causing 1 damage or one hediff causing 10 damage, the time needed to be fully healed is the same (as long as the circumstances are the same). -->
+  <!-- Contexte: Infobulle -->
+  <Kopp_CYM_GroupsTooltip>Les états de santé sont groupés selon qu'ils utilisent l'immunité, la sévérité ou la qualité totale du traitement.\n\n\nQuelques remarques sur la guérison et les soins :\n\nLe type de médicament n'entre pas dans le calcul de la durée des soins. Un meilleur médicament ne rend donc pas les soins plus rapides.\n\nLes soins groupés ont lieu avec tous les types de médicaments.\n\nDans le jeu de base, la guérison des blessures et des parties du corps marche ainsi : tous les X ticks, une certaine quantité de dégâts est réparée. Cette quantité dépend de quelques facteurs : blessure soignée, patient alité, qualité du traitement, etc. Mais que le patient ait 10 états de santé causant chacun 1 dégât ou un seul en causant 10, le temps de guérison complète est le même (dans les mêmes conditions).</Kopp_CYM_GroupsTooltip>
+
+  <!-- EN: Copy -->
+  <Kopp_CYM_Copy>Copier</Kopp_CYM_Copy>
+
+  <!-- EN: Paste -->
+  <Kopp_CYM_Paste>Coller</Kopp_CYM_Paste>
+
+  <!-- EN: C -->
+  <Kopp_CYM_CopyAcronym>C</Kopp_CYM_CopyAcronym>
+
+  <!-- EN: P -->
+  <Kopp_CYM_PasteAcroynm>P</Kopp_CYM_PasteAcroynm>
+
+  <!-- EN: Copy whole page -->
+  <Kopp_CYM_CopyWholePage>Copier toute la page</Kopp_CYM_CopyWholePage>
+
+  <!-- EN: Paste into this page -->
+  <Kopp_CYM_PasteIntoThisPage>Coller dans cette page</Kopp_CYM_PasteIntoThisPage>
+
+  <!-- EN: Default settings -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <Kopp_CYM_DefaultSettings>Réglages par défaut</Kopp_CYM_DefaultSettings>
+
+  <!-- EN: Update hediff list -->
+  <Kopp_CYM_UpdateList>Actualiser la liste des états de santé</Kopp_CYM_UpdateList>
+
+  <!-- EN: Removed {0} hediffs. Added {1} hediffs. See debug log for details. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <Kopp_CYM_UpdateListFeedback>{0} états de santé retirés, {1} ajoutés. Voir le journal de débogage pour les détails.</Kopp_CYM_UpdateListFeedback>
+
+  <!-- EN: Colonists -->
+  <Kopp_CYM_ListNameColonist>Colons</Kopp_CYM_ListNameColonist>
+
+  <!-- EN: Prisoners -->
+  <Kopp_CYM_ListNameImprisonedColonist>Prisonniers</Kopp_CYM_ListNameImprisonedColonist>
+
+  <!-- EN: Slaves -->
+  <Kopp_CYM_ListNameEnslavedColonist>Esclaves</Kopp_CYM_ListNameEnslavedColonist>
+
+  <!-- EN: Tamed animals -->
+  <Kopp_CYM_ListNameColonyAnimal>Animaux apprivoisés</Kopp_CYM_ListNameColonyAnimal>
+
+  <!-- EN: Wildlife -->
+  <Kopp_CYM_ListNameNeutralAnimal>Faune sauvage</Kopp_CYM_ListNameNeutralAnimal>
+
+  <!-- EN: Neutral factions -->
+  <Kopp_CYM_ListNameNeutralFaction>Factions neutres</Kopp_CYM_ListNameNeutralFaction>
+
+  <!-- EN: Hostile factions -->
+  <Kopp_CYM_ListNameHostileFaction>Factions hostiles</Kopp_CYM_ListNameHostileFaction>
+
+  <!-- EN: Ghouls -->
+  <Kopp_CYM_ListNameGhouls>Goules</Kopp_CYM_ListNameGhouls>
+
+  <!-- EN: Friendly factions -->
+  <Kopp_CYM_ListNameFriendlyFaction>Factions amicales</Kopp_CYM_ListNameFriendlyFaction>
+
+  <!-- EN: Other humans -->
+  <Kopp_CYM_ListNameOtherHumans>Autres humains</Kopp_CYM_ListNameOtherHumans>
+
+  <!-- EN: Entities -->
+  <Kopp_CYM_ListNameEntities>Entités</Kopp_CYM_ListNameEntities>
+
+  <!-- EN: Detailed settings:\n\nDisabled:\nSet a medical care category for a stage.\nThe healer will try to use that medicine, if it is not available, a worse one and so on (like vanilla).\nIt is also possible to set 'no medical care'.\n\nActive:\nSet a list of medicines for a stage.\nUse drag dropping to change the order of the medicines. Use right click to remove a medicine.\nThe Healer will try to use the first listed medicine, if not available, the second one and so on.\nIf none of the medicines in the list is available, the doctor will tend without medicine.\nIt is not possible to add 'no medical care' to the list. -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <Kopp_CYM_DetailedSettings>Réglages détaillés :\n\nDésactivé :\nchoisissez un niveau de soins pour un stade.\nLe soignant tente d'utiliser ce médicament ; s'il n'est pas disponible, un moins bon, et ainsi de suite (comme dans le jeu de base).\nIl est aussi possible de choisir « aucun soin ».\n\nActivé :\nchoisissez une liste de médicaments pour un stade.\nGlissez-déposez pour changer l'ordre des médicaments. Clic droit pour en retirer un.\nLe soignant tente d'utiliser le premier médicament de la liste ; s'il n'est pas disponible, le deuxième, et ainsi de suite.\nSi aucun n'est disponible, le médecin soigne sans médicament.\nIl n'est pas possible d'ajouter « aucun soin » à la liste.</Kopp_CYM_DetailedSettings>
+
+  <!-- EN: Hide/Unveil -->
+  <Kopp_CYM_ShowHidden>Masquer/Afficher</Kopp_CYM_ShowHidden>
+
+  <!-- EN: Hide -->
+  <Kopp_CYM_Hide>Masquer</Kopp_CYM_Hide>
+
+  <!-- EN: Unveil -->
+  <Kopp_CYM_Unveil>Afficher</Kopp_CYM_Unveil>
+
+  <!-- EN: Operations -->
+  <!-- Auto (mémoire de traduction, autre mod : mehni.numbers) : à relire -->
+  <Kopp_CYM_Operations>Opérations</Kopp_CYM_Operations>
+
+  <!-- EN: Mod options -->
+  <!-- Contexte: Option / entrée de menu -->
+  <Kopp_CYM_ModOptions>Options du mod</Kopp_CYM_ModOptions>
+
+  <!-- EN: One tending -->
+  <Kopp_CYM_TendOneTime>Un seul soin</Kopp_CYM_TendOneTime>
+
+  <!-- EN: Until hediff is gone -->
+  <Kopp_CYM_TendUntilHediffGone>Jusqu'à la disparition</Kopp_CYM_TendUntilHediffGone>
+
+  <!-- EN: Clear -->
+  <Kopp_CYM_Clear>Effacer</Kopp_CYM_Clear>
+
+  <!-- EN: Settings for operations -->
+  <Kopp_CYM_OperationsHeadline>Réglages des opérations</Kopp_CYM_OperationsHeadline>
+
+  <!-- EN: The maximum medical care for operations: -->
+  <Kopp_CYM_OperationsMaxCare>Niveau de soins maximal pour les opérations :</Kopp_CYM_OperationsMaxCare>
+
+  <!-- EN: Note that the maximum medical care category set in a pawns player settings is respected. -->
+  <!-- Contexte: Infobulle -->
+  <Kopp_CYM_OperationsMaxCareTooltip>Le niveau de soins maximal fixé pour chaque personnage est respecté.</Kopp_CYM_OperationsMaxCareTooltip>
+
+  <!-- EN: Try to take the worst medicine, which promises maximum success. -->
+  <Kopp_CYM_OperationsWorseMed>Tenter de prendre le moins bon médicament qui promet une réussite maximale.</Kopp_CYM_OperationsWorseMed>
+
+  <!-- EN: The surgery success chance depends on a few factors and is limited to 98%. This option ensures that the best allowed medicine is taken only if it is necessary, otherwise weaker if the 98% can be reached with it. -->
+  <!-- Contexte: Infobulle -->
+  <Kopp_CYM_OperationsWorseMedTooltip>La chance de réussite d'une opération dépend de quelques facteurs et est plafonnée à 98 %. Avec cette option, le meilleur médicament autorisé n'est pris que si nécessaire ; un moins bon est pris si les 98 % sont possibles avec lui.</Kopp_CYM_OperationsWorseMedTooltip>
+
+  <!-- EN: Operate only when maximum success is expected. -->
+  <Kopp_CYM_OperationsOnlyWhenBestSuccess>N'opérer que si la réussite attendue est maximale.</Kopp_CYM_OperationsOnlyWhenBestSuccess>
+
+  <!-- EN: This option causes surgeries to only be started if the expected surgery success chance reaches the upper limit of 98%. -->
+  <!-- Contexte: Infobulle -->
+  <Kopp_CYM_OperationsOnlyWhenBestSuccessTooltip>Avec cette option, les opérations ne commencent que si la chance de réussite attendue atteint le plafond de 98 %.</Kopp_CYM_OperationsOnlyWhenBestSuccessTooltip>
+
+  <!-- EN: Take the best available medicine if the surgery may cause a hediff, whose duration may then be affected by the used medicine. -->
+  <Kopp_CYM_OperationsUseBest>Prendre le meilleur médicament disponible si l'opération peut causer un état de santé dont la durée dépend du médicament utilisé.</Kopp_CYM_OperationsUseBest>
+
+  <!-- EN: In vanilla there is only one operation type which falls in this category: 'Implant xenogerm'.\nThe medicine used is a factor in the duration of the 'Xenogermination coma'. -->
+  <!-- Contexte: Infobulle -->
+  <Kopp_CYM_OperationsUseBestTooltip>Dans le jeu de base, une seule opération entre dans cette catégorie : l'implantation d'un xénogerme.\nLe médicament utilisé influe sur la durée du coma de xénogermination.</Kopp_CYM_OperationsUseBestTooltip>
+
+  <!-- EN: Mods main button should be shown at the bottom bar -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~67 car. (EN: 50) max=67 -->
+  <Kopp_CYM_ShowMainButton>Afficher le bouton du mod dans la barre du bas</Kopp_CYM_ShowMainButton>
+
+  <!-- EN: If you do not want the mods main button to appear at the bottom bar you can disable it.\n\nThe gui can be opened from the mod settings as well. -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~188 car. (EN: 143) max=188 -->
+  <Kopp_CYM_ShowMainButtonTooltip>Désactivez cette option si vous ne voulez pas du bouton principal du mod dans la barre du bas.\n\nL'interface peut aussi s'ouvrir depuis les options du mod.</Kopp_CYM_ShowMainButtonTooltip>
+
+  <!-- EN: Open the mods main tab gui -->
+  <Kopp_CYM_OpenModsGui>Ouvrir l'interface du mod</Kopp_CYM_OpenModsGui>
+
+  <!-- EN: Count of medicine a colonist can carry: -->
+  <Kopp_CYM_AmountMedicineCarry>Nombre de médicaments qu'un colon peut porter :</Kopp_CYM_AmountMedicineCarry>
+
+  <!-- EN: In vanilla a colonist is allowed to carry 3 medicines of a certain type.\nUse this setting to adjust the amount to your likings.\n\nNOTE: I only did a quick test if it is working without issues for extreme numbers. -->
+  <!-- Contexte: Infobulle -->
+  <Kopp_CYM_AmountMedicineCarryTooltip>Dans le jeu de base, un colon peut porter 3 médicaments d'un type.\nCe réglage permet de changer ce nombre.\n\nREMARQUE : je n'ai testé que rapidement les valeurs extrêmes.</Kopp_CYM_AmountMedicineCarryTooltip>
+
+  <!-- EN: Search range for medicine when tending: -->
+  <Kopp_CYM_TendingsSearchRange>Distance de recherche des médicaments pour les soins :</Kopp_CYM_TendingsSearchRange>
+
+  <!-- EN: Set the range a doctor will look for medicines when tending a patient.\n\nThe starting point is the position of the patient.\n\nSet to '-1' to search the whole map (vanilla). -->
+  <!-- Contexte: Infobulle -->
+  <Kopp_CYM_TendingsSearchRangeTooltip>La distance à laquelle un médecin cherche des médicaments pour soigner un patient.\n\nLe point de départ est la position du patient.\n\nRéglez sur « -1 » pour chercher sur toute la carte (jeu de base).</Kopp_CYM_TendingsSearchRangeTooltip>
+
+  <!-- EN: Always open a new window when clicking the medicine row of a hediff stage in the detailed view in the mods main gui: -->
+  <Kopp_CYM_AlwaysOpenNewWindowForDetailedMeds>Toujours ouvrir une nouvelle fenêtre au clic sur la ligne de médicaments d'un stade, dans la vue détaillée :</Kopp_CYM_AlwaysOpenNewWindowForDetailedMeds>
+
+  <!-- EN: If set to false, the new window only opens if necessary - if there is too many medicine types which makes drag dropping difficult. -->
+  <!-- Contexte: Infobulle -->
+  <Kopp_CYM_AlwaysOpenNewWindowForDetailedMedsTooltip>Si désactivé, la fenêtre ne s'ouvre qu'au besoin, quand il y a trop de types de médicaments pour les glisser-déposer facilement.</Kopp_CYM_AlwaysOpenNewWindowForDetailedMedsTooltip>
+
+  <!-- EN: Always show the copy/paste buttons for each stage of a hediff: -->
+  <Kopp_CYM_AlwaysShowCopyPasteForEachHediffStage>Toujours afficher les boutons copier/coller de chaque stade :</Kopp_CYM_AlwaysShowCopyPasteForEachHediffStage>
+
+  <!-- EN: If set to false, the buttons are only shown for a single hediff stage while the mouse is close to it. -->
+  <!-- Contexte: Infobulle -->
+  <Kopp_CYM_AlwaysShowCopyPasteForEachHediffStageTooltip>Si désactivé, les boutons ne s'affichent que pour le stade proche de la souris.</Kopp_CYM_AlwaysShowCopyPasteForEachHediffStageTooltip>
+
+  <!-- EN: Set the scale of the window and icons when clicking on the row of medicines in the detailed view opens a new window: -->
+  <Kopp_CYM_DetailedViewSizeOfNewWindow>Échelle de la fenêtre et des icônes ouvertes au clic sur la ligne de médicaments dans la vue détaillée :</Kopp_CYM_DetailedViewSizeOfNewWindow>
+
+  <!-- EN: Choose Your Medicine -->
+  <Kopp_CYM_ChooseYourMedicine>Choose Your Medicine</Kopp_CYM_ChooseYourMedicine>
+
+</LanguageData>

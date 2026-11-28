@@ -1,0 +1,86 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>questName(p=3)->[ancientPlatAdj] [mechAdj] [platform]</li>
+    <li>questName->[mechAdj] [platform] [greekLetter]</li>
+    <li>questName->[mechAdj] [platform] [RomanNumeral]</li>
+    <li>mechAdj -> hussar</li>
+    <li>ancientPlatAdj->abandoned</li>
+    <li>ancientPlatAdj->deserted</li>
+    <li>platform(p=2)->station</li>
+    <li>platform->platform</li>
+    <li>platform->orbital platform</li>
+    <li>platform->orbital hub</li>
+    <li>platform(p=0.5)->skygate</li>
+    <li>platform(p=0.5)->spacedock</li>
+    <li>platform(p=0.5)->gateway</li>
+    <li>greekLetter->alpha</li>
+    <li>greekLetter->beta</li>
+    <li>greekLetter->theta</li>
+    <li>greekLetter->delta</li>
+    <li>greekLetter->zeta</li>
+    <li>greekLetter->sigma</li>
+    <li>greekLetter->omega</li>
+    <li>PlaceOutlander(p=3)->[SylE][place_end]</li>
+    <li>PlaceOutlander->[SylE][SylE][place_end]</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [ancientPlatAdj] [mechAdj] [platform] [greekLetter] [RomanNumeral] [SylE] [place_end] -->
+  <OpportunitySite_AbandonedHussarPlatform.questNameRules.rulesStrings>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+  </OpportunitySite_AbandonedHussarPlatform.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>place_end->WordParts/PlaceEndings</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) | fichiers de mots (symbole->chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : les listes traduites vont dans Strings/ au même chemin. À modifier seulement pour découper une liste (féminin, élision, pluriel), comme l'officiel (GlobalUtility : BusinessType_Feminine->Words/Nouns/BusinessTypes_Feminine), en adaptant aussi rulesStrings -->
+  <OpportunitySite_AbandonedHussarPlatform.questNameRules.rulesFiles>
+    <li>place_end->WordParts/PlaceEndings</li>
+  </OpportunitySite_AbandonedHussarPlatform.questNameRules.rulesFiles>
+
+  <!-- EN: 
+    <li>questDescription->[discoveryMethod] the location of an abandoned orbital hussar platform. You hear faint giggling trying to communicate with the platform. In addition to this electronic signals are detected.\n\nYou can break in to obtain the gene loot inside, but the platform likely has defense systems. Do not come unprepared the hussars will not let it go without a fight.\n\nYou can travel to orbital locations using gravships, shuttles, or transport pods.</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [discoveryMethod] -->
+  <OpportunitySite_AbandonedHussarPlatform.questDescriptionRules.rulesStrings>
+    <li>TODO</li>
+  </OpportunitySite_AbandonedHussarPlatform.questDescriptionRules.rulesStrings>
+
+  <!-- EN: You have discovered -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <OpportunitySite_AbandonedHussarPlatform.root.nodes.IsSet.elseNode.nodes.Set.value.slateRef>TODO</OpportunitySite_AbandonedHussarPlatform.root.nodes.IsSet.elseNode.nodes.Set.value.slateRef>
+
+  <!-- EN: Quest expired: [resolvedQuestName] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <OpportunitySite_AbandonedHussarPlatform.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>Quête expirée : [resolvedQuestName]</OpportunitySite_AbandonedHussarPlatform.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: Intercepted communications indicate the platform has been claimed by others. The quest [resolvedQuestName] has expired. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <OpportunitySite_AbandonedHussarPlatform.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>TODO</OpportunitySite_AbandonedHussarPlatform.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
+
+</LanguageData>

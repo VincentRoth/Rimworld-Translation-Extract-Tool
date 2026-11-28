@@ -1,0 +1,27 @@
+﻿Mod : Stats [azzkiy.stats]  — version jeu 1.6
+Entrées defs : 75, Keyed : 0
+Note : Defs du mod : 75 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
+Note : Aucun dossier Languages/English/Keyed dans le mod.
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+    55  Stats.ColumnDef
+    18  Stats.TableDef
+     2  MainButtonDef
+
+== Champs ignorés : utilisés comme identifiant par le code (comparés, clé de dictionnaire, clé Keyed...) ==
+   Une traduction casserait la recherche (cas Facial Animation RightEyeLabel). Une traduction déjà saisie passe en OBSOLETE.
+      56  Stats.ColumnDef.labelKey  [nom en *Key, valeur d'un mot (clé Keyed)]  ex. labelKey = PackAnimal
+      24  Stats.ColumnDef.descriptionKey  [nom en *Key, valeur d'un mot (clé Keyed)]  ex. descriptionKey = PackAnimalExplanation
+
+== Champs texte non marqués ignorés (top 40) ==
+     127  IconDef.path
+      58  ColumnDef.descriptionKey
+      36  TableDef.iconPath
+      30  ColumnDef.labelKey
+       8  BinaryStatColumnDef.statValueSeparator
+
+== Avertissements ==
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\Stats.ColumnDef\Columns_Weapon.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\Stats.ColumnDef\Columns_Mech_Biotech.xml

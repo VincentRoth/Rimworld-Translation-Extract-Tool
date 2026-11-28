@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: guild shuttle -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <BTG_GuildShuttle.label>navette de la guilde</BTG_GuildShuttle.label>
+
+  <!-- EN: A chemfuel-powered shuttle designed for long-distance travel, built to the pattern the Traders Guild uses across its stations. Its magnetic clamps have been overridden, and it is capable of reaching orbital locations. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <BTG_GuildShuttle.description>Une navette au chemfuel conçue pour les longs trajets, construite sur le modèle qu'utilise la guilde des commerçants dans toutes ses stations. Ses pinces magnétiques ont été forcées, et elle peut atteindre les sites orbitaux.</BTG_GuildShuttle.description>
+
+  <!-- EN: {0} is ready to launch again. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0} -->
+  <BTG_GuildShuttle.comps.CompLaunchable.cooldownEndedMessage>{0} peut de nouveau décoller.</BTG_GuildShuttle.comps.CompLaunchable.cooldownEndedMessage>
+
+  <!-- EN: Chemfuel -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <BTG_GuildShuttle.comps.CompRefuelable.fuelLabel>Carburant</BTG_GuildShuttle.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Chemfuel -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <BTG_GuildShuttle.comps.CompRefuelable.fuelGizmoLabel>Carburant</BTG_GuildShuttle.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: guild shuttle (incoming) -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <BTG_GuildShuttleIncoming.label>navette de la guilde (en approche)</BTG_GuildShuttleIncoming.label>
+
+  <!-- EN: guild shuttle (leaving) -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <BTG_GuildShuttleLeaving.label>navette de la guilde (au départ)</BTG_GuildShuttleLeaving.label>
+
+</LanguageData>

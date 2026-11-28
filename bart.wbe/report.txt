@@ -1,0 +1,20 @@
+﻿Mod : Aquatic Repopulation [bart.wbe]  — version jeu 1.6
+Entrées defs : 4, Keyed : 19
+Note : Defs du mod : 4 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+     4  ThingDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Aquatic Repopulation/ModSettings.xml: WaterBodyModifier.PatchOperationIntRange  xpath=Defs/ThingDef[defName="AquafaunaRegulator"]/comps/li[@Class="WaterBodyModifier.CompProperties_WaterBodyModifier"]/populationRefillPercentage
+  Aquatic Repopulation/ModSettings.xml: WaterBodyModifier.PatchOperationIntRange  xpath=Defs/ThingDef[defName="AquafaunaRegulator"]/comps/li[@Class="WaterBodyModifier.CompProperties_WaterBodyModifier"]/interval
+  Aquatic Repopulation/ModSettings.xml: WaterBodyModifier.PatchOperationIntRange  xpath=Defs/ThingDef[defName="AquafaunaRegulator"]/comps/li[@Class="CompProperties_Power"]/basePowerConsumption
+  Aquatic Repopulation/ModSettings.xml: WaterBodyModifier.PatchOperationIntRange  xpath=Defs/ThingDef[defName="FishBay"]/comps/li[@Class="WaterBodyModifier.CompProperties_WaterBodyModifierExtra"]/populationRefillPercentage
+  Aquatic Repopulation/ModSettings.xml: WaterBodyModifier.PatchOperationIntRange  xpath=Defs/ThingDef[defName="FishBay"]/comps/li[@Class="WaterBodyModifier.CompProperties_WaterBodyModifierExtra"]/interval
+  Aquatic Repopulation/ModSettings.xml: WaterBodyModifier.PatchOperationIntRange  xpath=Defs/ThingDef[defName="FishBay"]/comps/li[@Class="WaterBodyModifier.CompProperties_RefuelableRare"]/fuelConsumptionRate
+
+== Avertissements ==
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_Intro_Wimp.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_PawnLend.xml

@@ -1,0 +1,32 @@
+﻿Mod : Decor into Styles [ferny.decorintostyles]  — version jeu 1.6
+Entrées defs : 13, Keyed : 0
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Dark Ages : Crypts and Tombs, Erin's Cottage Collection, Erin's Japanese Furniture, Polyamory Beds (Vanilla Edition), [MUS]哥特式吸血鬼家具 Gothicstyle Vampire Furniture, [MUS]捕鱼装饰 FishingDecorative, [MUS]太空基地家具Space Base Furniture, Dubs Bad Hygiene, Ponpeco Furnitures : Sci-Fi, Ponpeco Furnitures : Kids' Room, Vanilla Furniture Expanded, Museums, Vanilla Furniture Expanded - Art, Adaptive Storage Framework
+Note : Defs du mod : 13 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 13 entrées en plus du mod seul
+Note : Aucun dossier Languages/English/Keyed dans le mod.
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+    13  StyleCategoryDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Dubs Bad Hygiene/HygienePatches.xml: DubsBadHygiene.PatchOperationAddDesignator  xpath=*/DesignationCategoryDef[defName = "Temperature"]/specialDesignatorClasses
+  Adaptive Storage Framework/AdjustStoredWeaponRotation.xml: PostInheritanceOperation.Patch
+  Adaptive Storage Framework/EnhanceFixedStorageSettings.xml: PostInheritanceOperation.Patch
+
+== Types de def introuvables (DLL absente ?) ==
+  VEF.Buildings.HiddenDesignatorsDef (mod ferny.decorintostyles) : type introuvable, repli sur les champs usuels
+
+== Avertissements ==
+  ParentName introuvable : BeddingBase (def ThingDef/TripleBedding)
+  ParentName introuvable : BeddingBase (def ThingDef/QuadBedding)
+  ParentName introuvable : BeddingBase (def ThingDef/PentaBedding)
+  ParentName introuvable : BlanketBase (def ThingDef/TripleBlanket)
+  ParentName introuvable : BlanketBase (def ThingDef/QuadBlanket)
+  ParentName introuvable : BlanketBase (def ThingDef/TripleRoyalBlanket)
+  ParentName introuvable : BlanketBase (def ThingDef/QuadRoyalBlanket)
+  ParentName introuvable : BlanketBase (def ThingDef/PentaRoyalBlanket)
+  ParentName introuvable : LWM_DeepStorage (def ThingDef/PFK_DeepShelfSmall)
+  ParentName introuvable : LWM_DeepStorage (def ThingDef/PFK_DeepClothingRack)
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_Intro_Wimp.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_PawnLend.xml

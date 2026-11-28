@@ -1,0 +1,292 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: camouflage -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <FFF_Info_Camouflage.label>camouflage</FFF_Info_Camouflage.label>
+
+  <!-- EN: Can toggle a camouflage mode that renders it invisible to enemies. Enemies that get close enough, or firing while camouflaged, each carry a chance of revealing it; once detected the camouflage drops and needs time to reset before it can be used again. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <FFF_Info_Camouflage.description>Peut activer un mode camouflage qui le rend invisible aux ennemis. Un ennemi assez proche, ou un tir pendant le camouflage, peut le révéler ; une fois détecté, le camouflage tombe et doit se réinitialiser avant de resservir.</FFF_Info_Camouflage.description>
+
+  <!-- EN: perimeter scanner -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <FFF_Info_PerimeterScanner.label>scanner de périmètre</FFF_Info_PerimeterScanner.label>
+
+  <!-- EN: Watches the area around it for invisible or camouflaged creatures and raises a warning when one is detected. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <FFF_Info_PerimeterScanner.description>Surveille les alentours à la recherche de créatures invisibles ou camouflées et donne l'alerte quand il en détecte une.</FFF_Info_PerimeterScanner.description>
+
+  <!-- EN: shielding device -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <FFF_Info_ShieldingDevice.label>dispositif de protection</FFF_Info_ShieldingDevice.label>
+
+  <!-- EN: While powered, this device intercepts certain events — such as raids — before they reach the colony. Its power draw grows with the number of colonists on the map. Each interception puts the device into a long cooldown during which it offers no protection, though it still needs power to cool down. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <FFF_Info_ShieldingDevice.description>Alimenté, ce dispositif intercepte certains événements, comme les raids, avant qu'ils n'atteignent la colonie. Sa consommation augmente avec le nombre de colons sur la carte. Chaque interception le met en longue recharge, pendant laquelle il ne protège plus mais doit rester alimenté.</FFF_Info_ShieldingDevice.description>
+
+  <!-- EN: signal broadcast -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <FFF_Info_SignalTower.label>émission de signal</FFF_Info_SignalTower.label>
+
+  <!-- EN: While powered, this device can call a trade ship to visit through its command button. It needs to cool down between uses. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <FFF_Info_SignalTower.description>Alimenté, ce dispositif peut appeler un vaisseau marchand grâce à son bouton de commande. Il doit se recharger entre deux utilisations.</FFF_Info_SignalTower.description>
+
+  <!-- EN: scanning alarm -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <FFF_Info_AlertScanner.label>alarme de détection</FFF_Info_AlertScanner.label>
+
+  <!-- EN: Raises an alarm when a hostile target is within its field of view, causing other devices listening for that signal to react. Each detection raises the map's security alert level; disable or destroy the scanner to avoid triggering it. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <FFF_Info_AlertScanner.description>Donne l'alarme quand une cible hostile entre dans son champ de vision, ce qui fait réagir les dispositifs à l'écoute de ce signal. Chaque détection augmente le niveau d'alerte de la carte ; désactivez ou détruisez le scanner pour éviter de le déclencher.</FFF_Info_AlertScanner.description>
+
+  <!-- EN: alarm response -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <FFF_Info_AlertEffector.label>réponse à l'alarme</FFF_Info_AlertEffector.label>
+
+  <!-- EN: Reacts when an alarm on the map is triggered — including, but not limited to, releasing defenders, activating devices or otherwise responding to intruders. Some responses fire only once. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <FFF_Info_AlertEffector.description>Réagit quand une alarme se déclenche sur la carte, notamment en libérant des défenseurs, en activant des dispositifs ou en répondant autrement aux intrus. Certaines réponses ne se déclenchent qu'une fois.</FFF_Info_AlertEffector.description>
+
+  <!-- EN: trigger alarm -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <FFF_Info_SignalAreaTrigger.label>alarme à déclencheur</FFF_Info_SignalAreaTrigger.label>
+
+  <!-- EN: Sends a signal when its condition is met, causing other devices listening for that signal to react. Each detection raises the map's security alert level. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <FFF_Info_SignalAreaTrigger.description>Envoie un signal quand sa condition est remplie, ce qui fait réagir les dispositifs à l'écoute. Chaque détection augmente le niveau d'alerte de la carte.</FFF_Info_SignalAreaTrigger.description>
+
+  <!-- EN: remote console -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <FFF_Info_SignalRemote.label>console à distance</FFF_Info_SignalRemote.label>
+
+  <!-- EN: Carries one or more buttons, each able to broadcast a signal that linked devices respond to. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <FFF_Info_SignalRemote.description>Porte un ou plusieurs boutons, chacun pouvant émettre un signal auquel réagissent les dispositifs reliés.</FFF_Info_SignalRemote.description>
+
+  <!-- EN: access key lock -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <FFF_Info_AccessKeyActivatable.label>serrure à clé d'accès</FFF_Info_AccessKeyActivatable.label>
+
+  <!-- EN: Sealed until a colonist uses the required access key on it. Activating it may unlock the matching security doors or release the contents stored inside. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <FFF_Info_AccessKeyActivatable.description>Scellé jusqu'à ce qu'un colon y utilise la clé d'accès requise. L'activer peut déverrouiller les portes de sécurité correspondantes ou libérer le contenu stocké.</FFF_Info_AccessKeyActivatable.description>
+
+  <!-- EN: security door -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <FFF_Info_AccessKeyDoor.label>porte de sécurité</FFF_Info_AccessKeyDoor.label>
+
+  <!-- EN: This door stays locked while linked to an access key lock. Once the lock is activated the door opens and becomes usable by the colonist who unlocked it and their faction. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <FFF_Info_AccessKeyDoor.description>Cette porte reste verrouillée tant qu'elle est reliée à une serrure à clé d'accès. Une fois la serrure activée, la porte s'ouvre et devient utilisable par le colon qui l'a déverrouillée et sa faction.</FFF_Info_AccessKeyDoor.description>
+
+  <!-- EN: mobile structure -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <FFF_Info_BuildingMover.label>structure mobile</FFF_Info_BuildingMover.label>
+
+  <!-- EN: This structure can move along its facing axis, rotate in place, or shuttle back and forth on a track, triggered by command, signal or proximity. Depending on its build it may crush obstacles in its path and mine through ore. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <FFF_Info_BuildingMover.description>Cette structure peut avancer dans l'axe de son orientation, pivoter sur place ou faire des allers-retours sur un rail, déclenchée par commande, signal ou proximité. Selon sa conception, elle peut écraser les obstacles et creuser le minerai sur son passage.</FFF_Info_BuildingMover.description>
+
+  <!-- EN: single-use thermite cutter -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <FFF_Info_ContinuousDamager.label>découpeuse thermite jetable</FFF_Info_ContinuousDamager.label>
+
+  <!-- EN: Once activated, this device deals continuous heat damage to whatever is in front of it for a set duration. Effective for cutting through walls and fortifications. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <FFF_Info_ContinuousDamager.description>Une fois activé, ce dispositif inflige pendant un temps donné des dégâts de chaleur continus à ce qui se trouve devant lui. Efficace pour percer murs et fortifications.</FFF_Info_ContinuousDamager.description>
+
+  <!-- EN: self-destruct sequence -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <FFF_Info_SelfDestruct.label>autodestruction</FFF_Info_SelfDestruct.label>
+
+  <!-- EN: On receiving its trigger signal this object detonates in a large explosion after a short delay. Keep clear once the sequence starts. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <FFF_Info_SelfDestruct.description>À la réception de son signal de déclenchement, cet objet explose violemment après un court délai. Éloignez-vous dès le début de la séquence.</FFF_Info_SelfDestruct.description>
+
+  <!-- EN: power hub -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <FFF_Info_Substation.label>nœud électrique</FFF_Info_Substation.label>
+
+  <!-- EN: Supplies power to the local grid and can be shut down by hacking. A hub held by a hostile faction disconnects automatically once the units on this map are defeated. Pawns without enough intellectual skill risk an electric shock when operating it. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <FFF_Info_Substation.description>Alimente le réseau local et peut être coupé par piratage. Un nœud tenu par une faction hostile se déconnecte automatiquement une fois ses unités vaincues sur cette carte. Les personnages sans assez de compétence intellectuelle risquent une décharge électrique en l'utilisant.</FFF_Info_Substation.description>
+
+  <!-- EN: crewed emplacement -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <FFF_Info_TurretCapacity.label>emplacement à équipage</FFF_Info_TurretCapacity.label>
+
+  <!-- EN: A fortified turret that a pawn climbs into. The occupant operates the weapon from inside and is protected by the structure; the turret does nothing without a crew. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <FFF_Info_TurretCapacity.description>Une tourelle fortifiée dans laquelle un personnage prend place. L'occupant manie l'arme de l'intérieur, protégé par la structure ; sans équipage, la tourelle ne fait rien.</FFF_Info_TurretCapacity.description>
+
+  <!-- EN: automated workbench -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <FFF_Info_AutoWorkTable.label>établi automatisé</FFF_Info_AutoWorkTable.label>
+
+  <!-- EN: A production machine that runs its work process semi-automatically. A colonist with the required skills only needs to perform one action at each stage; the bench then works through it unattended while consuming power. Some benches eject the finished product automatically, others need a colonist to collect it. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <FFF_Info_AutoWorkTable.description>Une machine de production semi-automatique. Un colon compétent n'a qu'une action à faire à chaque étape ; l'établi poursuit ensuite seul en consommant de l'énergie. Certains établis éjectent le produit fini, d'autres doivent être vidés par un colon.</FFF_Info_AutoWorkTable.description>
+
+  <!-- EN: quality optimization -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <FFF_Info_QualityChance.label>optimisation de qualité</FFF_Info_QualityChance.label>
+
+  <!-- EN: Automated workbenches linked to this building have a fixed chance of producing higher-quality products, regardless of the worker's skill. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <FFF_Info_QualityChance.description>Les établis automatisés reliés à ce bâtiment ont une chance fixe de produire des objets de meilleure qualité, quelle que soit la compétence du travailleur.</FFF_Info_QualityChance.description>
+
+  <!-- EN: environmental exemption -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <FFF_Info_EnvironmentExemption.label>dérogation environnementale</FFF_Info_EnvironmentExemption.label>
+
+  <!-- EN: When linked to a workbench, this facility waives or relaxes the environmental requirements of that bench's recipes — cleanliness, light, temperature, pressure or gravity. The slack from several linked facilities adds up. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <FFF_Info_EnvironmentExemption.description>Reliée à un établi, cette installation lève ou assouplit les exigences environnementales de ses recettes : propreté, lumière, température, pression ou gravité. Les tolérances de plusieurs installations reliées se cumulent.</FFF_Info_EnvironmentExemption.description>
+
+  <!-- EN: fueled production -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <FFF_Info_FueledSpawner.label>production à combustible</FFF_Info_FueledSpawner.label>
+
+  <!-- EN: Consumes fuel to produce items periodically. Production stops when the fuel runs out or when too many products pile up nearby. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <FFF_Info_FueledSpawner.description>Consomme du combustible pour produire des objets à intervalles réguliers. La production s'arrête quand le combustible est épuisé ou que trop de produits s'accumulent autour.</FFF_Info_FueledSpawner.description>
+
+  <!-- EN: logistics terminal -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <FFF_Info_LogisticTerminal.label>terminal logistique</FFF_Info_LogisticTerminal.label>
+
+  <!-- EN: Interact with the terminal to request a delivery. After a delay a cargo cart arrives carrying a portion of the terminal's stock; the stock is limited and the terminal shuts down once it is exhausted. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <FFF_Info_LogisticTerminal.description>Interagissez avec le terminal pour demander une livraison. Après un délai, un chariot arrive avec une partie du stock du terminal ; le stock est limité et le terminal s'arrête une fois épuisé.</FFF_Info_LogisticTerminal.description>
+
+  <!-- EN: stocked container -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <FFF_Info_ListedContainer.label>conteneur approvisionné</FFF_Info_ListedContainer.label>
+
+  <!-- EN: A container holding supplies. Inspect it to see the contents, then interact with it to unload them. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <FFF_Info_ListedContainer.description>Un conteneur rempli de fournitures. Inspectez-le pour voir son contenu, puis interagissez avec lui pour le décharger.</FFF_Info_ListedContainer.description>
+
+  <!-- EN: sealed cache -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <FFF_Info_Lootbox.label>cache scellée</FFF_Info_Lootbox.label>
+
+  <!-- EN: A sealed container. Opening it yields a random selection of goods — or occasionally nothing at all. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <FFF_Info_Lootbox.description>Un conteneur scellé. L'ouvrir donne une sélection aléatoire de marchandises, ou parfois rien du tout.</FFF_Info_Lootbox.description>
+
+  <!-- EN: trampling -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <FFF_Info_TrampleBuildings.label>piétinement</FFF_Info_TrampleBuildings.label>
+
+  <!-- EN: This unit is heavy enough to crush structures in its way. Buildings within its footprint that do not belong to its faction take damage as it moves through them. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <FFF_Info_TrampleBuildings.description>Cette unité est assez lourde pour écraser les structures sur son passage. Les bâtiments qui ne sont pas à sa faction subissent des dégâts quand elle les traverse.</FFF_Info_TrampleBuildings.description>
+
+  <!-- EN: sweeping strike -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <FFF_Info_MeleeSweep.label>frappe circulaire</FFF_Info_MeleeSweep.label>
+
+  <!-- EN: Melee attacks hit everything in a cone in front of the attacker rather than a single target. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <FFF_Info_MeleeSweep.description>Les attaques au corps à corps touchent tout ce qui se trouve dans un cône devant l'attaquant, et non une seule cible.</FFF_Info_MeleeSweep.description>
+
+  <!-- EN: armor plates -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <FFF_Info_BulletproofPlate.label>plaques d'armure</FFF_Info_BulletproofPlate.label>
+
+  <!-- EN: Fitted with replaceable armor plates that add protection to the body parts they cover. Plates lose durability when hit and stop protecting once worn out; replenish them with the matching plate material. Higher quality apparel gets more out of its plates. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <FFF_Info_BulletproofPlate.description>Muni de plaques d'armure remplaçables qui protègent les parties du corps couvertes. Les plaques s'usent sous les coups et ne protègent plus une fois usées ; réapprovisionnez-les avec le matériau correspondant. Plus le vêtement est de qualité, plus ses plaques sont efficaces.</FFF_Info_BulletproofPlate.description>
+
+  <!-- EN: active protection -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <FFF_Info_ActiveProtectionSystem.label>protection active</FFF_Info_ActiveProtectionSystem.label>
+
+  <!-- EN: Deploys an interception field around the user for a limited time. Incoming projectiles that enter the field have a chance to be shot down before they land; only a few can be intercepted at once. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <FFF_Info_ActiveProtectionSystem.description>Déploie un champ d'interception autour de l'utilisateur pour un temps limité. Les projectiles qui y entrent peuvent être abattus avant d'atteindre leur cible ; seuls quelques-uns peuvent être interceptés à la fois.</FFF_Info_ActiveProtectionSystem.description>
+
+  <!-- EN: obscurant smoke -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <FFF_Info_AntiBlasterSmoke.label>fumée occultante</FFF_Info_AntiBlasterSmoke.label>
+
+  <!-- EN: Fills its area with smoke that has a chance to stop certain projectiles passing through it for as long as it lasts. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <FFF_Info_AntiBlasterSmoke.description>Remplit la zone d'une fumée qui peut arrêter certains projectiles qui la traversent, tant qu'elle dure.</FFF_Info_AntiBlasterSmoke.description>
+
+  <!-- EN: intimidating presence -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <FFF_Info_CausePanic.label>présence intimidante</FFF_Info_CausePanic.label>
+
+  <!-- EN: Its presence unsettles nearby pawns. Every so often, those within range may break into a mental state — smaller pawns and pawns already close to breaking are the most vulnerable. The effect lapses while it is stunned. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <FFF_Info_CausePanic.description>Sa présence trouble les personnages proches. De temps en temps, ceux à portée peuvent sombrer dans un état mental ; les plus petits et ceux déjà au bord de l'effondrement sont les plus vulnérables. L'effet cesse quand il est étourdi.</FFF_Info_CausePanic.description>
+
+  <!-- EN: hovering -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <FFF_Info_Floating.label>lévitation</FFF_Info_Floating.label>
+
+  <!-- EN: This unit hovers above the ground. It ignores terrain that would slow a walker and can cross deep water. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <FFF_Info_Floating.description>Cette unité flotte au-dessus du sol. Elle ignore les terrains qui ralentissent les marcheurs et peut traverser l'eau profonde.</FFF_Info_Floating.description>
+
+  <!-- EN: air support -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <FFF_Info_AirSupportSummoner.label>soutien aérien</FFF_Info_AirSupportSummoner.label>
+
+  <!-- EN: Calls in an air strike or fly-over from an allied base. Pick a target on the map and the support arrives after a short delay; the exact effect depends on the support type this item is tuned to. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <FFF_Info_AirSupportSummoner.description>Appelle une frappe aérienne ou un survol depuis une base alliée. Choisissez une cible sur la carte : le soutien arrive après un court délai ; l'effet exact dépend du type de soutien réglé sur cet objet.</FFF_Info_AirSupportSummoner.description>
+
+  <!-- EN: reloadable weapon -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <FFF_Info_WeaponReloadable.label>arme rechargeable</FFF_Info_WeaponReloadable.label>
+
+  <!-- EN: This weapon carries a limited number of charges and must be reloaded with the matching ammunition item once they are spent. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <FFF_Info_WeaponReloadable.description>Cette arme a un nombre limité de charges et doit être rechargée avec les munitions correspondantes une fois vide.</FFF_Info_WeaponReloadable.description>
+
+  <!-- EN: paintable -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <FFF_Info_Paintable.label>peignable</FFF_Info_Paintable.label>
+
+  <!-- EN: Can be repainted. Choose a color or camouflage pattern from the paint command; some models default to their faction's colors. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <FFF_Info_Paintable.description>Peut être repeint. Choisissez une couleur ou un motif de camouflage avec la commande de peinture ; certains modèles prennent par défaut les couleurs de leur faction.</FFF_Info_Paintable.description>
+
+</LanguageData>

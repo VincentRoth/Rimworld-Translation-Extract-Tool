@@ -1,0 +1,113 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: worship -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <RS_WorshipInteraction.label>adoration</RS_WorshipInteraction.label>
+
+  <!-- EN: 
+    <li>r_logentry->[INITIATOR_nameDef] [worship] [RECIPIENT_nameDef] by [worshiptactic].</li>
+    <li>worship->tried to compliment</li>
+    <li>worship->complimented</li>
+    <li>worship(p=0.5)->declared [INITIATOR_possessive] loyalty to</li>
+    <li>worship->charmed</li>
+    <li>worship->talked to</li>
+    <li>worshiptactic(p=4)->[complimenting] [RECIPIENT_possessive] [PersonalCharacteristic]</li>
+    <li>worshiptactic->telling a story about [TalkTopicAny]</li>
+    <li>worshiptactic->telling a tale about [TalkTopicAny]</li>
+    <li>worshiptactic->joking about [TalkTopicAny]</li>
+    <li>worshiptactic->making an observation about [TalkTopicAny]</li>
+    <li>worshiptactic->comparing [RECIPIENT_objective] to a [romantic_adj] [romantic_noun]</li>
+    <li>worshiptactic->describing [RECIPIENT_objective] as a [romantic_adj] [romantic_noun]</li>
+    <li>complimenting(p=3)->complimenting</li>
+    <li>complimenting->subtly complimenting</li>
+    <li>complimenting->lauding</li>
+    <li>complimenting->commending</li>
+    <li>complimenting->saying good things about</li>
+    <li>complimenting(p=2)->playfully making fun of</li>
+    <li>complimenting->jokingly poking at</li>
+    <li>complimenting->jokingly half-complimenting</li>
+    <li>complimenting->impishly questioning</li>
+    <li>complimenting->cheerfully making fun of</li>
+    <li>romantic_adj->beautiful</li>
+    <li>romantic_adj->shining</li>
+    <li>romantic_adj->glimmering</li>
+    <li>romantic_adj->heavenly</li>
+    <li>romantic_adj->golden</li>
+    <li>romantic_adj->bright</li>
+    <li>romantic_adj->breathtaking</li>
+    <li>romantic_adj->charming</li>
+    <li>romantic_adj->dazzling</li>
+    <li>romantic_adj->delicate</li>
+    <li>romantic_adj->fine</li>
+    <li>romantic_adj->magnificent</li>
+    <li>romantic_adj->lovely</li>
+    <li>romantic_adj->wonderful</li>
+    <li>romantic_adj(p=3)->[AdjectiveBadass]</li>
+    <li>romantic_noun->flower</li>
+    <li>romantic_noun->spring</li>
+    <li>romantic_noun->river</li>
+    <li>romantic_noun->star</li>
+    <li>romantic_noun->moon</li>
+    <li>romantic_noun->sun</li>
+    <li>romantic_noun->house</li>
+    <li>romantic_noun->aurora</li>
+    <li>romantic_noun->[TreeType] tree</li>
+    <li>romantic_noun(p=2)->[TerrainFeature]</li>
+    <li>romantic_noun(p=2)->[NaturalObject]</li>
+   -->
+  <!-- Conserver tels quels : [INITIATOR_nameDef] [worship] [RECIPIENT_nameDef] [worshiptactic] [INITIATOR_possessive] [complimenting] [RECIPIENT_possessive] [PersonalCharacteristic] [TalkTopicAny] [RECIPIENT_objective] [romantic_adj] [romantic_noun] [AdjectiveBadass] [TreeType] [TerrainFeature] [NaturalObject] -->
+  <RS_WorshipInteraction.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] [worship] [RECIPIENT_nameDef] en [worshiptactic].</li>
+    <li>worship-&gt;a essayé de complimenter</li>
+    <li>worship-&gt;a complimenté</li>
+    <li>worship(p=0.5)-&gt;a déclaré sa loyauté à</li>
+    <li>worship-&gt;a charmé</li>
+    <li>worship-&gt;a parlé à</li>
+    <li>worshiptactic(p=4)-&gt;[complimenting] [PersonalCharacteristic]</li>
+    <li>worshiptactic-&gt;racontant une histoire sur [TalkTopicAny]</li>
+    <li>worshiptactic-&gt;narrant un conte sur [TalkTopicAny]</li>
+    <li>worshiptactic-&gt;plaisantant sur [TalkTopicAny]</li>
+    <li>worshiptactic-&gt;faisant une remarque sur [TalkTopicAny]</li>
+    <li>worshiptactic-&gt;{RECIPIENT_gender ? le : la} comparant à [romantic_noun] [romantic_adj]</li>
+    <li>worshiptactic-&gt;{RECIPIENT_gender ? le : la} décrivant comme [romantic_noun] [romantic_adj]</li>
+    <li>complimenting(p=3)-&gt;en complimentant</li>
+    <li>complimenting-&gt;en complimentant subtilement</li>
+    <li>complimenting-&gt;en louant</li>
+    <li>complimenting-&gt;en vantant</li>
+    <li>complimenting-&gt;en disant du bien de</li>
+    <li>complimenting(p=2)-&gt;en se moquant gentiment de</li>
+    <li>complimenting-&gt;en taquinant</li>
+    <li>complimenting-&gt;en complimentant à demi pour rire</li>
+    <li>complimenting-&gt;en interrogeant malicieusement sur</li>
+    <li>complimenting-&gt;en se moquant joyeusement de</li>
+    <li>romantic_adj-&gt;splendide</li>
+    <li>romantic_adj-&gt;admirable</li>
+    <li>romantic_adj-&gt;féerique</li>
+    <li>romantic_adj-&gt;céleste</li>
+    <li>romantic_adj-&gt;sublime</li>
+    <li>romantic_adj-&gt;formidable</li>
+    <li>romantic_adj-&gt;incroyable</li>
+    <li>romantic_adj-&gt;adorable</li>
+    <li>romantic_adj-&gt;irrésistible</li>
+    <li>romantic_adj-&gt;gracile</li>
+    <li>romantic_adj-&gt;aimable</li>
+    <li>romantic_adj-&gt;magnifique</li>
+    <li>romantic_adj-&gt;agréable</li>
+    <li>romantic_adj-&gt;fantastique</li>
+    <li>romantic_adj(p=3)-&gt;[AdjectiveBadass]</li>
+    <li>romantic_noun-&gt;une fleur</li>
+    <li>romantic_noun-&gt;un printemps</li>
+    <li>romantic_noun-&gt;une rivière</li>
+    <li>romantic_noun-&gt;une étoile</li>
+    <li>romantic_noun-&gt;la lune</li>
+    <li>romantic_noun-&gt;le soleil</li>
+    <li>romantic_noun-&gt;une maison</li>
+    <li>romantic_noun-&gt;une aurore</li>
+    <li>romantic_noun-&gt;un arbre [TreeType]</li>
+    <li>romantic_noun(p=2)-&gt;[TerrainFeature]</li>
+    <li>romantic_noun(p=2)-&gt;[NaturalObject]</li>
+  </RS_WorshipInteraction.logRulesInitiator.rulesStrings>
+
+</LanguageData>

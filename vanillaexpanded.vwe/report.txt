@@ -1,0 +1,39 @@
+﻿Mod : Vanilla Weapons Expanded [vanillaexpanded.vwe]  — version jeu 1.6
+Entrées defs : 884, Keyed : 3
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Achievements Expanded, Vanilla Factions Expanded - Deserters, Vanilla Anomaly Expanded - Insanity, Vanilla Factions Expanded - Empire, Vanilla Factions Expanded - Medieval 2, Vanilla Weapons Expanded - Frontier, Vanilla Weapons Expanded - Makeshift, Vanilla Quests Expanded - Deadlife, Vanilla Quests Expanded - Cryptoforge, Alpha Armoury
+Note : Defs du mod : 884 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 103 entrées en plus du mod seul
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+   466  ThingDef
+   347  WeaponTraitDef
+    24  HediffDef
+    10  AchievementsExpanded.AchievementDef
+     9  ResearchProjectDef
+     6  DamageDef
+     4  AbilityDef
+     4  ThoughtDef
+     4  AchievementsExpanded.Reward_MapIncident
+     3  RecipeDef
+     2  VEF.OptionalFeatures.ModDef
+     1  ResearchTabDef
+     1  AchievementsExpanded.AchievementTabDef
+     1  AchievementsExpanded.Reward_RandomEvent
+     1  AchievementsExpanded.Reward_RandomQuestItem
+     1  HistoryEventDef
+
+== Champs texte non marqués ignorés (top 40) ==
+      57  WeaponTraitDef.exclusionTags
+       5  AchievementDef.texPath
+       2  SubSoundDef.name
+       2  ExpandableGraphicData.texPath
+       2  ExpandableGraphicData.texPathFadeOut
+       2  ModDef.Activate
+       1  Reward_RandomQuestItem.thingSetMakerTags
+
+== Avertissements ==
+  ParentName introuvable : BaseLaserGun (def ThingDef/VWEFT_Gun_SalvagedLaserRevolver)
+  ParentName introuvable : BaseLaserGun (def ThingDef/VWEFT_Gun_SalvagedLaserRepeater)
+  ParentName introuvable : VWEL_Bullet_LaserGeneric (def ThingDef/VWEFT_Bullet_SalvagedLaserHuntingRifle)
+  ParentName introuvable : BaseLaserGun (def ThingDef/VWEFT_Gun_SalvagedLaserHuntingRifle)

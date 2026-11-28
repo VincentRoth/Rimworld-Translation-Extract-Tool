@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: instant convert -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <ConvertAuto.label>conversion instantanée</ConvertAuto.label>
+
+  <!-- EN: Automatically and instantly convert someone to the speaker's ideoligion. This ability will disappear upon use or upon the inspiration expiring. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <ConvertAuto.description>Convertir automatiquement et instantanément quelqu'un à l'idéoligion de l'orateur. Ce pouvoir disparaît une fois utilisé ou à la fin de l'inspiration.</ConvertAuto.description>
+
+  <!-- EN: {INITIATOR_labelShort} has converted {RECIPIENT_labelShort} to {IDEO}. -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) -->
+  <!-- Conserver tels quels : {INITIATOR_labelShort} {RECIPIENT_labelShort} {IDEO} -->
+  <!-- Auto (officiel) : à relire -->
+  <ConvertAuto.comps.CompAbilityEffect_Convert.successMessage>{INITIATOR_labelShort} a converti {RECIPIENT_labelShort} en {IDEO}</ConvertAuto.comps.CompAbilityEffect_Convert.successMessage>
+
+  <!-- EN: {INITIATOR_labelShort} failed to convert {RECIPIENT_labelShort}. {RECIPIENT_labelShort} was upset by the attempt, but {RECIPIENT_possessive} certainty fell from {CERTAINTYBEFORE} to {CERTAINTYAFTER}. -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) -->
+  <!-- Conserver tels quels : {INITIATOR_labelShort} {RECIPIENT_labelShort} {RECIPIENT_possessive} {CERTAINTYBEFORE} {CERTAINTYAFTER} -->
+  <ConvertAuto.comps.CompAbilityEffect_Convert.failMessage>{INITIATOR_labelShort} n'a pas réussi à convertir {RECIPIENT_labelShort}. {RECIPIENT_labelShort} a été contrarié{RECIPIENT_gender ? : e} par la tentative, mais sa certitude est passée de {CERTAINTYBEFORE} à {CERTAINTYAFTER}.</ConvertAuto.comps.CompAbilityEffect_Convert.failMessage>
+
+</LanguageData>

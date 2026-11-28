@@ -1,0 +1,50 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Wall Minigun Turret -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <WallMinigunTurret.label>tourelle murale minigun</WallMinigunTurret.label>
+
+  <!-- EN: Dual mini turrets put together and adapted to fire a long barrage of bullets over a large area. Primarily used to suppress and attack large groups of attackers. The turret is built onto the side of a wall and requires large amount of power. Its barrel needs replacing after extended use. The gun itself is best suited for open indoor areas. Its dumb AI brain can't be directly controlled, so beware of friendly fire. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <WallMinigunTurret.description>Deux mini-tourelles assemblées et adaptées pour tirer un long barrage de balles sur une grande zone. Surtout utilisée pour réprimer et attaquer les grands groupes d'assaillants. La tourelle est fixée au flanc d'un mur et consomme beaucoup d'électricité. Son canon doit être remplacé après un usage prolongé. L'arme convient surtout aux grands espaces intérieurs. Son IA rudimentaire ne peut pas être contrôlée directement : attention aux tirs amis.</WallMinigunTurret.description>
+
+  <!-- EN: Shots until barrel change -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <WallMinigunTurret.comps.CompRefuelable.fuelLabel>Tirs avant changement de canon</WallMinigunTurret.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Barrel durability -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <WallMinigunTurret.comps.CompRefuelable.fuelGizmoLabel>Durabilité du canon</WallMinigunTurret.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Needs new barrel -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <WallMinigunTurret.comps.CompRefuelable.outOfFuelMessage>Nécessite un nouveau canon</WallMinigunTurret.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: Wall Minigun Turret Bullet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <Bullet_WallMinigunTurret.label>balle de tourelle murale minigun</Bullet_WallMinigunTurret.label>
+
+  <!-- EN: Wall Mini Turret Gun -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <Wall_Minigun_Turret_Gun.label>arme de mini-tourelle murale</Wall_Minigun_Turret_Gun.label>
+
+  <!-- EN: A simple automatic gun made to be mounted on a turret. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <Wall_Minigun_Turret_Gun.description>Une arme automatique simple conçue pour être montée sur une tourelle.</Wall_Minigun_Turret_Gun.description>
+
+  <!-- EN: Wall Mini Turret Gun -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <Wall_Minigun_Turret_Gun.verbs.Verb_Shoot.label>arme de mini-tourelle murale</Wall_Minigun_Turret_Gun.verbs.Verb_Shoot.label>
+
+</LanguageData>

@@ -1,0 +1,223 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Shuttle destroyed -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- FR du jeu de base : Navette détruite -->
+  <Util_ArriveByDropPodsOrShuttle.LetterLabelShuttleDestroyed.slateRef>Navette détruite</Util_ArriveByDropPodsOrShuttle.LetterLabelShuttleDestroyed.slateRef>
+
+  <!-- EN: The shuttle sent to drop off [pawnsLabelDef] has been destroyed. You have failed the quest '[resolvedQuestName]'.\n\nYour relations with [asker_faction_name] have changed by [goodwillChangeOnShuttleDestroyed]. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [pawnsLabelDef] [resolvedQuestName] [asker_faction_name] [goodwillChangeOnShuttleDestroyed] -->
+  <!-- FR du jeu de base : La navette envoyée pour débarquer [pawnsLabelDef] a été détruite. Vous avez raté la quête '[resolvedQuestName]'.\n\nVos relations avec la faction [asker_factionName] ont changé de [goodwillChangeOnShuttleDestroyed]. -->
+  <Util_ArriveByDropPodsOrShuttle.LetterTextShuttleDestroyed.slateRef>La navette envoyée pour déposer [pawnsLabelDef] a été détruite. Vous avez échoué à la quête « [resolvedQuestName] ».\n\nVos relations avec [asker_faction_name] ont changé de [goodwillChangeOnShuttleDestroyed].</Util_ArriveByDropPodsOrShuttle.LetterTextShuttleDestroyed.slateRef>
+
+  <!-- EN: [lodgersLabelSingOrPlural] arrived -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [lodgersLabelSingOrPlural] -->
+  <!-- FR du jeu de base : [lodgersLabelSingOrPlural] [lodgersArrived] -->
+  <Hospitality_Util_Worker.LetterLabelLodgersArrived.value.slateRef>Arrivée : [lodgersLabelSingOrPlural]</Hospitality_Util_Worker.LetterLabelLodgersArrived.value.slateRef>
+
+  <!-- EN: [lodgersLabelSingOrPluralDef] [lodgersHasHave] arrived. Protect [lodgersObjective] until the shuttle arrives in [shuttleDelayTicks_duration].[helpersArrivalLetterEnd] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [lodgersLabelSingOrPluralDef] [lodgersHasHave] [lodgersObjective] [shuttleDelayTicks_duration] [helpersArrivalLetterEnd] -->
+  <!-- FR du jeu de base : [lodgersLabelSingOrPluralDef] [lodgersIsAre] [lodgersArrived]. Protégez-[lodgersAccusative] jusqu'à ce que la navette arrive dans [shuttleDelayTicks_duration]. [helpersArrivalLetterEnd] -->
+  <Hospitality_Util_Worker.LetterTextLodgersArrived.value.slateRef>Arrivée : [lodgersLabelSingOrPluralDef]. Protégez vos hôtes jusqu'à l'arrivée de la navette, dans [shuttleDelayTicks_duration].[helpersArrivalLetterEnd]</Hospitality_Util_Worker.LetterTextLodgersArrived.value.slateRef>
+
+  <!-- EN: [lodgersLabelSingOrPluralDef] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [lodgersLabelSingOrPluralDef] -->
+  <Hospitality_Util_Worker.ArrivingPawnsDefiniteLabel.value.slateRef>[lodgersLabelSingOrPluralDef]</Hospitality_Util_Worker.ArrivingPawnsDefiniteLabel.value.slateRef>
+
+  <!-- EN: Should depart on shuttle -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- FR du jeu de base : Devrait partir en navette -->
+  <Hospitality_Util_Worker.InspectStringDepartShuttle.slateRef>Doit partir en navette</Hospitality_Util_Worker.InspectStringDepartShuttle.slateRef>
+
+  <!-- EN: Shuttle arrived -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- FR du jeu de base : La navette est arrivée -->
+  <Hospitality_Util_Worker.LetterLabelShuttleArrived.slateRef>Arrivée de la navette</Hospitality_Util_Worker.LetterLabelShuttleArrived.slateRef>
+
+  <!-- EN: The shuttle has arrived to collect [lodgersLabelSingOrPluralDef]. Be sure to have these people on the shuttle before it leaves in [shuttleLeaveDelayTicks_duration]:\n\n[lodgers] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [lodgersLabelSingOrPluralDef] [shuttleLeaveDelayTicks_duration] [lodgers] -->
+  <!-- FR du jeu de base : La navette est arrivée pour récupérer [lodgersLabelSingOrPluralDef]. Assurez-vous d'avoir ces personnes dans la navette avant son départ dans [shuttleLeaveDelayTicks_duration] :\n\n[lodgers] -->
+  <Hospitality_Util_Worker.LetterTextShuttleArrived.slateRef>La navette est arrivée pour chercher [lodgersLabelSingOrPluralDef]. Veillez à faire monter ces personnes à bord avant son départ, dans [shuttleLeaveDelayTicks_duration] :\n\n[lodgers]</Hospitality_Util_Worker.LetterTextShuttleArrived.slateRef>
+
+  <!-- EN: Guest died: {SUBJECT_definite} -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : {SUBJECT_definite} -->
+  <!-- FR du jeu de base : L'invité est décédé : {SUBJECT_definite} -->
+  <Hospitality_Util_Worker.LetterLabelGuestDied.slateRef>Mort d'un invité : {SUBJECT_definite}</Hospitality_Util_Worker.LetterLabelGuestDied.slateRef>
+
+  <!-- EN: [letterSubject], who you were charged to protect, has died. [remainingWillNowLeave][failLetterEndingCommon] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [letterSubject] [remainingWillNowLeave] [failLetterEndingCommon] -->
+  <!-- FR du jeu de base : [letterSubject], que vous étiez chargé de protéger, est décédé. [remainingWillNowLeave][failLetterEndingCommon] -->
+  <Hospitality_Util_Worker.LetterTextGuestDied.slateRef>[letterSubject], que vous deviez protéger, est mort. [remainingWillNowLeave][failLetterEndingCommon]</Hospitality_Util_Worker.LetterTextGuestDied.slateRef>
+
+  <!-- EN: Guest captured: {SUBJECT_definite} -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : {SUBJECT_definite} -->
+  <!-- FR du jeu de base : Invité capturé : {SUBJECT_definite} -->
+  <!-- Auto (officiel) : à relire -->
+  <Hospitality_Util_Worker.LetterLabelGuestCapture.slateRef>Invité capturé : {SUBJECT_definite}</Hospitality_Util_Worker.LetterLabelGuestCapture.slateRef>
+
+  <!-- EN: [letterSubject], who you were charged to protect, has been arrested. [remainingWillNowLeave][failLetterEndingQuest] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [letterSubject] [remainingWillNowLeave] [failLetterEndingQuest] -->
+  <!-- FR du jeu de base : [letterSubject], que vous étiez chargé de protéger, a été arrêté. [remainingWillNowLeave][failLetterEndingQuest] -->
+  <Hospitality_Util_Worker.LetterTextGuestCapture.slateRef>[letterSubject], que vous deviez protéger, a été arrêté. [remainingWillNowLeave][failLetterEndingQuest]</Hospitality_Util_Worker.LetterTextGuestCapture.slateRef>
+
+  <!-- EN: Prisoner recruited: {SUBJECT_definite} -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : {SUBJECT_definite} -->
+  <!-- FR du jeu de base : Prisonnier recruté : {SUBJECT_definite} -->
+  <!-- Auto (officiel) : à relire -->
+  <Hospitality_Util_Worker.LabelLabelPrisonerRecruited.slateRef>Prisonnier recruté : {SUBJECT_definite}</Hospitality_Util_Worker.LabelLabelPrisonerRecruited.slateRef>
+
+  <!-- EN: You have recruited {SUBJECT_definite}, who you were charged to guard. [remainingWillNowLeave][failLetterEndingCommon] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : {SUBJECT_definite} [remainingWillNowLeave] [failLetterEndingCommon] -->
+  <!-- FR du jeu de base : Vous avez recruté {SUBJECT_definite}, que vous avez été chargé de protéger. [remainingWillNowLeave][failLetterEndingCommon] -->
+  <Hospitality_Util_Worker.LabelTextPrisonerRecruited.slateRef>Vous avez recruté {SUBJECT_definite}, que vous deviez garder. [remainingWillNowLeave][failLetterEndingCommon]</Hospitality_Util_Worker.LabelTextPrisonerRecruited.slateRef>
+
+  <!-- EN: Prisoner enslaved: {SUBJECT_definite} -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : {SUBJECT_definite} -->
+  <!-- FR du jeu de base : Prisonnier réduit en esclavage: {SUBJECT_definite} -->
+  <!-- Auto (officiel) : à relire -->
+  <Hospitality_Util_Worker.LabelLabelPrisonerEnslaved.slateRef>Prisonnier réduit en esclavage : {SUBJECT_definite}</Hospitality_Util_Worker.LabelLabelPrisonerEnslaved.slateRef>
+
+  <!-- EN: You have enslaved {SUBJECT_definite}, who you were charged to guard. [remainingWillNowLeave][failLetterEndingCommon] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : {SUBJECT_definite} [remainingWillNowLeave] [failLetterEndingCommon] -->
+  <!-- FR du jeu de base : Vous avez réduit en esclavage {SUBJECT_definite}, que vous avez été chargé de protéger. [remainingWillNowLeave][failLetterEndingCommon] -->
+  <Hospitality_Util_Worker.LabelTextPrisonerEnslaved.slateRef>Vous avez réduit en esclavage {SUBJECT_definite}, que vous deviez garder. [remainingWillNowLeave][failLetterEndingCommon]</Hospitality_Util_Worker.LabelTextPrisonerEnslaved.slateRef>
+
+  <!-- EN: Unauthorized surgery: {SUBJECT_definite} -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : {SUBJECT_definite} -->
+  <!-- FR du jeu de base : Chirurgie non autorisée : {SUBJECT_definite} -->
+  <!-- Auto (officiel) : à relire -->
+  <Hospitality_Util_Worker.LetterLabelUnauthorizedSurgery.slateRef>Chirurgie non autorisée : {SUBJECT_definite}</Hospitality_Util_Worker.LetterLabelUnauthorizedSurgery.slateRef>
+
+  <!-- EN: Unauthorized, violating surgery has been performed on [letterSubject]. [remainingWillNowLeave][failLetterEndingCommon] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [letterSubject] [remainingWillNowLeave] [failLetterEndingCommon] -->
+  <!-- FR du jeu de base : Une intervention chirurgicale non autorisée et non voulue a été effectuée sur [letterSubject]. [remainingWillNowLeave][failLetterEndingCommon] -->
+  <Hospitality_Util_Worker.LetterTextUnauthorizedSurgery.slateRef>Une opération non autorisée et abusive a été pratiquée sur [letterSubject]. [remainingWillNowLeave][failLetterEndingCommon]</Hospitality_Util_Worker.LetterTextUnauthorizedSurgery.slateRef>
+
+  <!-- EN: Xenogerm absorbed: {SUBJECT_definite} -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : {SUBJECT_definite} -->
+  <!-- FR du jeu de base : Xénogerme absorbé : {SUBJECT_definite} -->
+  <!-- Auto (officiel) : à relire -->
+  <Hospitality_Util_Worker.root.nodes.lodgersXenogermAbsorbed.node.nodes.Letter.label.slateRef>Xénogerme absorbé : {SUBJECT_definite}</Hospitality_Util_Worker.root.nodes.lodgersXenogermAbsorbed.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: {SUBJECT_definite}, who you were charged to protect, has had {SUBJECT_possessive} xenogerm forcibly absorbed. [remainingWillNowLeave][failLetterEndingCommon] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : {SUBJECT_definite} {SUBJECT_possessive} [remainingWillNowLeave] [failLetterEndingCommon] -->
+  <!-- FR du jeu de base : {SUBJECT_definite}, que vous étiez chargé de protéger, s'est fait absorber de force son xénogerme. [remainingWillNowLeave][failLetterEndingCommon] -->
+  <Hospitality_Util_Worker.root.nodes.lodgersXenogermAbsorbed.node.nodes.Letter.text.slateRef>{SUBJECT_definite}, que vous deviez protéger, s'est vu absorber de force son xénogerme. [remainingWillNowLeave][failLetterEndingCommon]</Hospitality_Util_Worker.root.nodes.lodgersXenogermAbsorbed.node.nodes.Letter.text.slateRef>
+
+  <!-- EN: Guest lost: {SUBJECT_definite} -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : {SUBJECT_definite} -->
+  <!-- FR du jeu de base : Invité perdu : {SUBJECT_definite} -->
+  <!-- Auto (officiel) : à relire -->
+  <Hospitality_Util_Worker.LetterLabelGuestLost.slateRef>Invité perdu : {SUBJECT_definite}</Hospitality_Util_Worker.LetterLabelGuestLost.slateRef>
+
+  <!-- EN: [letterSubject], who you were charged to protect, is gone. [remainingWillNowLeave][failLetterEndingCommon] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [letterSubject] [remainingWillNowLeave] [failLetterEndingCommon] -->
+  <!-- FR du jeu de base : {letterSubject}, que vous étiez chargé de protéger, est retourn{PAWN_gender ? é : ée } à l'état sauvage. [remainingWillNowLeave][failLetterEndingCommon] -->
+  <Hospitality_Util_Worker.LetterTextGuestLost.slateRef>[letterSubject], que vous deviez protéger, a disparu. [remainingWillNowLeave][failLetterEndingCommon]</Hospitality_Util_Worker.LetterTextGuestLost.slateRef>
+
+  <!-- EN: Guest lost: {SUBJECT_definite} -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : {SUBJECT_definite} -->
+  <!-- FR du jeu de base : Invité perdu : {SUBJECT_definite} -->
+  <!-- Auto (officiel) : à relire -->
+  <Hospitality_Util_Worker.LetterLabelLodgerRanWild.slateRef>Invité perdu : {SUBJECT_definite}</Hospitality_Util_Worker.LetterLabelLodgerRanWild.slateRef>
+
+  <!-- EN: [letterSubject], who you were charged to protect, has run wild. [remainingWillNowLeave][failLetterEndingCommon] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [letterSubject] [remainingWillNowLeave] [failLetterEndingCommon] -->
+  <!-- FR du jeu de base : [letterSubject], que vous étiez chargé de protéger, est retourné à la vie sauvage. [remainingWillNowLeave][failLetterEndingCommon] -->
+  <Hospitality_Util_Worker.LetterTextLodgerRanWild.slateRef>[letterSubject], que vous deviez protéger, est retourné à l'état sauvage. [remainingWillNowLeave][failLetterEndingCommon]</Hospitality_Util_Worker.LetterTextLodgerRanWild.slateRef>
+
+  <!-- EN: Guest lost: {SUBJECT_definite} -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : {SUBJECT_definite} -->
+  <!-- FR du jeu de base : Invité perdu : {SUBJECT_definite} -->
+  <!-- Auto (officiel) : à relire -->
+  <Hospitality_Util_Worker.LetterLabelGuestJoinedOtherFaction.slateRef>Invité perdu : {SUBJECT_definite}</Hospitality_Util_Worker.LetterLabelGuestJoinedOtherFaction.slateRef>
+
+  <!-- EN: [letterSubject], who you were charged to protect, has joined another faction. [remainingWillNowLeave][failLetterEndingCommon] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [letterSubject] [remainingWillNowLeave] [failLetterEndingCommon] -->
+  <!-- FR du jeu de base : [letterSubject], que vous avez été chargé de protéger, a rejoint une autre faction. [remainingWillNowLeave][failLetterEndingCommon] -->
+  <Hospitality_Util_Worker.LetterTextGuestJoinedOtherFaction.slateRef>[letterSubject], que vous deviez protéger, a rejoint une autre faction. [remainingWillNowLeave][failLetterEndingCommon]</Hospitality_Util_Worker.LetterTextGuestJoinedOtherFaction.slateRef>
+
+  <!-- EN: Quest failed: [resolvedQuestName] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <!-- FR du jeu de base : Échec de la quête : [resolvedQuestName] -->
+  <!-- Auto (officiel) : à relire -->
+  <Hospitality_Util_Worker.LetterLabelAskerFactionHostile.slateRef>Échec de la quête : [resolvedQuestName]</Hospitality_Util_Worker.LetterLabelAskerFactionHostile.slateRef>
+
+  <!-- EN: [asker_faction_name] are now hostile towards you. [failLetterEndingQuest] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [asker_faction_name] [failLetterEndingQuest] -->
+  <!-- FR du jeu de base : [asker_faction_name] sont maintenant hostiles envers vous. [failLetterEndingQuest] -->
+  <!-- Auto (officiel) : à relire -->
+  <Hospitality_Util_Worker.LetterTextAskerFactionHostile.slateRef>[asker_faction_name] sont maintenant hostiles envers vous. [failLetterEndingQuest]</Hospitality_Util_Worker.LetterTextAskerFactionHostile.slateRef>
+
+  <!-- EN: Shuttle destroyed -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- FR du jeu de base : Navette détruite -->
+  <Hospitality_Util_Worker.LetterLabelShuttleDestroyed.slateRef>Navette détruite</Hospitality_Util_Worker.LetterLabelShuttleDestroyed.slateRef>
+
+  <!-- EN: The shuttle sent to collect [lodgersLabelSingOrPluralDef] has been destroyed. [lodgersLabelSingOrPluralDef] will now leave on foot. [failLetterEndingCommon] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [lodgersLabelSingOrPluralDef] [failLetterEndingCommon] -->
+  <!-- FR du jeu de base : La navette envoyée pour récupérer [lodgersLabelSingOrPluralDef] a été détruite. [lodgersLabelSingOrPluralDef] partira maintenant à pied. [failLetterEndingCommon] -->
+  <Hospitality_Util_Worker.LetterTextShuttleDestroyed.slateRef>La navette envoyée chercher [lodgersLabelSingOrPluralDef] a été détruite. [lodgersLabelSingOrPluralDef] vont maintenant partir à pied. [failLetterEndingCommon]</Hospitality_Util_Worker.LetterTextShuttleDestroyed.slateRef>
+
+  <!-- EN: Quest completed -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- FR du jeu de base : Quête terminée -->
+  <Hospitality_Util_Worker.LetterLabelGoodwillSuccessQuestCompleted.slateRef>Quête accomplie</Hospitality_Util_Worker.LetterLabelGoodwillSuccessQuestCompleted.slateRef>
+
+  <!-- EN: You have successfully completed the quest '[resolvedQuestName]'!\n\n[lodgersLabelSingOrPluralDef] said [lodgersPronoun] [lodgersWasWere] willing to reward quality accommodation. The average mood of [lodgersLabelSingOrPluralDef] was {AVERAGEMOOD} during [theirHisHer] stay, so your goodwill with [asker_faction_name] has increased by {GOODWILL} -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] [lodgersLabelSingOrPluralDef] [lodgersPronoun] [lodgersWasWere] {AVERAGEMOOD} [theirHisHer] [asker_faction_name] {GOODWILL} -->
+  <!-- FR du jeu de base : Vous avez terminé avec succès la quête "[resolvedQuestName]" !\n\n[lodgersLabelSingOrPluralDef] [lodgersHasHave] déclaré qu'[lodgersPronoun] [lodgersWasWere] [lodgersWillingTo] à récompenser un hébergement de qualité. L'humeur moyenne de [lodgersLabelSingOrPluralDef] était de {AVERAGEMOOD} pendant [theirHisHer] séjour, par conséquent votre bonne entente avec [asker_faction_name] a augmenté de {GOODWILL} -->
+  <Hospitality_Util_Worker.LetterTextGoodwillSuccessQuestCompleted.slateRef>Vous avez accompli la quête « [resolvedQuestName] » !\n\nVos hôtes avaient promis de récompenser un logement de qualité. Leur humeur moyenne a été de {AVERAGEMOOD} pendant le séjour : vos relations avec [asker_faction_name] augmentent donc de {GOODWILL}.</Hospitality_Util_Worker.LetterTextGoodwillSuccessQuestCompleted.slateRef>
+
+  <!-- EN: Quest completed -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- FR du jeu de base : Quête terminée -->
+  <Hospitality_Util_Worker.LetterLabelGoodwillFailedQuestCompleted.slateRef>Quête accomplie</Hospitality_Util_Worker.LetterLabelGoodwillFailedQuestCompleted.slateRef>
+
+  <!-- EN: You have successfully completed the quest '[resolvedQuestName]'!\n\nWhile [lodgersLabelSingOrPluralDef] [lodgersWasWere] willing to reward quality accommodation, [theirHisHer] average mood was only {AVERAGEMOOD} during [theirHisHer] stay. You will receive no faction goodwill reward. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] [lodgersLabelSingOrPluralDef] [lodgersWasWere] [theirHisHer] {AVERAGEMOOD} -->
+  <!-- FR du jeu de base : Vous avez terminé avec succès la quête "[resolvedQuestName]" !\n\nBien que [lodgersLabelSingOrPluralDef] [lodgersWasWere] [lodgersWillingTo] à récompenser un hébergement de qualité, [theirHisHer] humeur moyenne n'était que de {AVERAGEMOOD} pendant [theirHisHer] séjour. Vous ne recevrez donc aucune récompense de cette faction. -->
+  <Hospitality_Util_Worker.LetterTextGoodwillFailedQuestCompleted.slateRef>Vous avez accompli la quête « [resolvedQuestName] » !\n\nVos hôtes étaient prêts à récompenser un logement de qualité, mais leur humeur moyenne n'a été que de {AVERAGEMOOD} pendant le séjour. Vous ne recevrez aucun gain de relations avec la faction.</Hospitality_Util_Worker.LetterTextGoodwillFailedQuestCompleted.slateRef>
+
+  <!-- EN: Quest failed: [resolvedQuestName] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <!-- FR du jeu de base : Échec de la quête : [resolvedQuestName] -->
+  <Hospitality_Util_Worker.LetterLabelQuestFailed.slateRef>Quête échouée : [resolvedQuestName]</Hospitality_Util_Worker.LetterLabelQuestFailed.slateRef>
+
+  <!-- EN: The shuttle sent to collect [lodgersLabelSingOrPluralDef] has departed. [lodgersLabelSingOrPluralDef] will now leave on foot. [failLetterEndingCommon] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [lodgersLabelSingOrPluralDef] [failLetterEndingCommon] -->
+  <!-- FR du jeu de base : La navette envoyée pour récupérer [lodgersLabelSingOrPluralDef] est partie. [lodgersLabelSingOrPluralDef] partira maintenant à pied. [failLetterEndingCommon] -->
+  <Hospitality_Util_Worker.LetterTextQuestFailed.slateRef>La navette envoyée chercher [lodgersLabelSingOrPluralDef] est repartie. [lodgersLabelSingOrPluralDef] vont maintenant partir à pied. [failLetterEndingCommon]</Hospitality_Util_Worker.LetterTextQuestFailed.slateRef>
+
+</LanguageData>

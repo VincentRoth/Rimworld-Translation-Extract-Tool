@@ -1,0 +1,139 @@
+﻿Mod : ProgressionLESS: Bionics [cruesoe.progressionlessbionics]  — version jeu 1.6
+Entrées defs : 253, Keyed : 0
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Integrated Implants, Vanilla Expanded Framework, EBSG Framework, Bionic modularity, Pyrinth Bionics, Chimera Creation (Continued), EPOE-Forked: Royalty DLC expansion, Expanded Prosthetics and Organ Engineering - Forked, Vanilla Races Expanded - Android, Vanilla Genetics Expanded - More Lab Stuff, Vanilla Genetics Expanded, Ushankas Hacking Expansion, Ushankas Glittertech Expansion, Ushankas Biological Warfare, Royalty eye bionic, Alpha Implants, Big and Small - Framework, Bionic modularity - animals, War Crimes Expanded 2 Core (Updated), Vanilla Factions Expanded - Pirates, Vanilla Weapons Expanded - Laser, Vanilla Weapons Expanded - Coilguns, Vanilla Factions Expanded - Empire, Vanilla Weapons Expanded - Non-Lethal, Vanilla Quests Expanded - Cryptoforge, Vanilla Gravship Expanded - Chapter 1, Faction - Orbiters, Altered Carbon 2: ReSleeved, Dubs Bad Hygiene, Epochs - Pyrinth, Alpha Mechs
+Note : Defs du mod : 119 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 134
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 187 entrées en plus du mod seul
+Note : Aucun dossier Languages/English/Keyed dans le mod.
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+   250  ResearchProjectDef
+     3  ResearchTabDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  EBSG Framework/EBSG_BiotechPatch.xml: EBSGFramework.PatchOperationSetting
+  Bionic modularity/Settings_Stuff.xml: BionicModularity.PatchOperation_SettingBool_UnBuyableModules
+  Bionic modularity/Settings_Stuff.xml: BionicModularity.PatchOperation_SettingBool_AltJumpPack
+  Bionic modularity/Settings_Stuff.xml: BionicModularity.PatchOperation_SettingBool_Omnimodularity
+  Dubs Bad Hygiene/HygienePatches.xml: DubsBadHygiene.PatchOperationAddDesignator  xpath=*/DesignationCategoryDef[defName = "Temperature"]/specialDesignatorClasses
+  Chimera Creation (Continued)/AddNamesForInheritance.xml: AnomalyAllies.Misc.PatchOperationAddNameOrReplaceAllUses  xpath=Defs/ThingDef[defName="Chimera"]
+  Chimera Creation (Continued)/AddNamesForInheritance.xml: AnomalyAllies.Misc.PatchOperationAddNameOrReplaceAllUses  xpath=Defs/PawnKindDef[defName="Chimera"]
+  Chimera Creation (Continued)/AddNamesForInheritance.xml: AnomalyAllies.Misc.PatchOperationAddNameOrReplaceAllUses  xpath=Defs/ThinkTreeDef[defName="Animal"]
+  Chimera Creation (Continued)/AddNamesForInheritance.xml: AnomalyAllies.Misc.PatchOperationAddNameOrReplaceAllUses  xpath=Defs/ThinkTreeDef[defName="AnimalConstant"][1]
+  Chimera Creation (Continued)/AddNamesForInheritance.xml: AnomalyAllies.Misc.PatchOperationAddNameOrReplaceAllUses  xpath=Defs/HediffDef[defName="MeatHunger"]
+  Expanded Prosthetics and Organ Engineering - Forked/ComponentCrafting.xml: XmlExtensions.OptionalPatch
+  Expanded Prosthetics and Organ Engineering - Forked/CraftingMethod.xml: XmlExtensions.UseSetting
+  Expanded Prosthetics and Organ Engineering - Forked/EMP_Toggle.xml: XmlExtensions.OptionalPatch
+  Expanded Prosthetics and Organ Engineering - Forked/ForcedLimbRemovalWarCrime.xml: XmlExtensions.OptionalPatch
+  Expanded Prosthetics and Organ Engineering - Forked/Items_MovedCraftingRecipe.xml: XmlExtensions.OptionalPatch
+  Expanded Prosthetics and Organ Engineering - Forked/Item_Textures.xml: XmlExtensions.OptionalPatch
+  Expanded Prosthetics and Organ Engineering - Forked/Legacy.xml: XmlExtensions.OptionalPatch
+  Expanded Prosthetics and Organ Engineering - Forked/Optimizers_Thought.xml: XmlExtensions.OptionalPatch
+  Expanded Prosthetics and Organ Engineering - Forked/OrgansCanRotOption.xml: XmlExtensions.OptionalPatch
+  Expanded Prosthetics and Organ Engineering - Forked/OriginalEPOE.xml: XmlExtensions.OptionalPatch
+  Expanded Prosthetics and Organ Engineering - Forked/DE_Surgery.xml: XmlExtensions.OptionalPatch
+  Expanded Prosthetics and Organ Engineering - Forked/RemoveTongueBeautyTag.xml: XmlExtensions.OptionalPatch
+  Expanded Prosthetics and Organ Engineering - Forked/VanillaBionicEyesFace.xml: XmlExtensions.OptionalPatch
+  EPOE-Forked: Royalty DLC expansion/Legacy.xml: XmlExtensions.OptionalPatch
+  Big and Small - Framework/AndroidFuelDefs.xml: BigAndSmall.PatchOp_RobotsEnabled
+  Big and Small - Framework/AndroidFuelPatches.xml: BigAndSmall.PatchOp_RobotsEnabled
+  Big and Small - Framework/AndroidRecharger.xml: BigAndSmall.PatchOp_RobotsEnabled
+  Big and Small - Framework/Bionics_Legs.xml: BigAndSmall.PatchOp_AddBionics
+  Big and Small - Framework/Bionics_Spines.xml: BigAndSmall.PatchOp_AddBionics
+  Big and Small - Framework/FantasyRenamed.xml: BigAndSmall.PatchOp_SciFiEnabled
+  Big and Small - Framework/FantasyRenamed.xml: BigAndSmall.PatchOp_FantasyEnabled
+  Altered Carbon 2: ReSleeved/Toggleable-Patches.xml: AlteredCarbon.AlteredCarbonSettingsWorker_General
+  Altered Carbon 2: ReSleeved/Toggleable-Patches.xml: ModSettingsFramework.PatchOperationModOption
+  Altered Carbon 2: ReSleeved/Toggleable-Patches.xml: AlteredCarbon.AlteredCarbonSettingsWorker_SleeveGrowing
+  Altered Carbon 2: ReSleeved/Toggleable-Patches.xml: AlteredCarbon.AlteredCarbonSettingsWorker_EditStack
+
+== Types de def introuvables (DLL absente ?) ==
+  XmlExtensions.SettingsMenuDef (mod vat.epoeforked) : type introuvable, repli sur les champs usuels
+  RimBees.BeeCombinationDef (mod vanillaexpanded.vgeneticse) : type introuvable, repli sur les champs usuels
+  RimBees.BeeListDef (mod vanillaexpanded.vgeneticse) : type introuvable, repli sur les champs usuels
+  FacialAnimation.SkinTypeDef (mod redmattis.betterprerequisites) : type introuvable, repli sur les champs usuels
+  FacialAnimation.EyeballTypeDef (mod redmattis.betterprerequisites) : type introuvable, repli sur les champs usuels
+  FacialAnimation.HeadTypeDef (mod redmattis.betterprerequisites) : type introuvable, repli sur les champs usuels
+  FacialAnimation.MouthTypeDef (mod redmattis.betterprerequisites) : type introuvable, repli sur les champs usuels
+  FacialAnimation.LidTypeDef (mod redmattis.betterprerequisites) : type introuvable, repli sur les champs usuels
+  FacialAnimation.BrowTypeDef (mod redmattis.betterprerequisites) : type introuvable, repli sur les champs usuels
+  VanillaMemesExpanded.SupportedDrinksForPreceptDefs (mod oskarpotocki.vfe.pirates) : type introuvable, repli sur les champs usuels
+  VSE.Expertise.ExpertiseDef (mod vanillaexpanded.gravship) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementDef (mod vanillaexpanded.vgeneticse) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementTabDef (mod vanillaexpanded.vgeneticse) : type introuvable, repli sur les champs usuels
+
+== Champs texte non marqués ignorés (top 40) ==
+       7  ReplaceData.replace
+       7  ReplaceData.with
+
+== Avertissements ==
+  ParentName introuvable : MeatHunger_Original (def HediffDef/AnAl_MeatHungerChimera)
+  ParentName introuvable : ChimeraThing (def ThingDef/AnAl_ChimeraTame)
+  ParentName introuvable : ChimeraKind (def PawnKindDef/AnAl_ChimeraTame)
+  ParentName introuvable : AnimalThinkTree (def ThinkTreeDef/AnAl_ChimeraTame)
+  ParentName introuvable : AnimalConstantThinkTree (def ThinkTreeDef/AnAl_ChimeraTameConstant)
+  ParentName introuvable : ROM_RawCHFoodBase (def ThingDef/GR_ROM_RawCHFood_FormlessMeat)
+  ParentName introuvable : RB_ResearchPapersBase (def ThingDef/RB_ResearchPapersBaseGenetic)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_OrganicBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_CattleBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_CluckingBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_ExplodingBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_HornedBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_HoundBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_HybernatingBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_MegaspideryBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_MousyBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_PurringBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_ScalyBeeBase)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Organic_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Cattle_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Clucking_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Exploding_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Horned_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Hound_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Hybernating_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Megaspidery_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Mousy_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Purring_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Scaly_Honeycomb)
+  ParentName introuvable : RB_HoneyBase (def ThingDef/RB_GeneticHoney)
+  ParentName introuvable : RB_BeesWaxBase (def ThingDef/RB_Genewax)
+  ParentName introuvable : VFE_MechanoidWalker (def ThingDef/VFE_Mech_Aura)
+  ParentName introuvable : VFE_MechanoidKind (def PawnKindDef/VFE_Mech_Aura)
+  ParentName introuvable : VFE_MechanoidWalker (def ThingDef/VFE_Mech_Daggersnout)
+  ParentName introuvable : VFE_MechanoidKind (def PawnKindDef/VFE_Mech_Daggersnout)
+  ParentName introuvable : VFE_Mechanoid (def ThingDef/VFE_Mech_Fireworm)
+  ParentName introuvable : VFE_MechanoidKind (def PawnKindDef/VFE_Mech_Fireworm)
+  ParentName introuvable : VFE_Mechanoid (def ThingDef/VFE_Mech_Goliath)
+  ParentName introuvable : VFE_MechanoidKind (def PawnKindDef/VFE_Mech_Goliath)
+  ParentName introuvable : VFE_Mechanoid (def ThingDef/VFE_Mech_Phalanx)
+  ParentName introuvable : VFE_MechanoidKind (def PawnKindDef/VFE_Mech_Phalanx)
+  ParentName introuvable : VFE_Mechanoid (def ThingDef/VFE_Mech_Siegebreaker)
+  ParentName introuvable : VFE_MechanoidKind (def PawnKindDef/VFE_Mech_Siegebreaker)
+  ParentName introuvable : VFE_AdvancedMechanoid (def ThingDef/VFE_Mech_Advanced_Goliath)
+  ParentName introuvable : VFE_AdvancedMechanoidKind (def PawnKindDef/VFE_Mech_Advanced_Goliath)
+  ParentName introuvable : VFE_AdvancedMechanoidWalker (def ThingDef/VFE_Mech_Advanced_Aura)
+  ParentName introuvable : VFE_AdvancedMechanoidKind (def PawnKindDef/VFE_Mech_Advanced_Aura)
+  ParentName introuvable : VFE_AdvancedMechanoidWalker (def ThingDef/VFE_Mech_Advanced_Daggersnout)
+  ParentName introuvable : VFE_AdvancedMechanoidKind (def PawnKindDef/VFE_Mech_Advanced_Daggersnout)
+  ParentName introuvable : VFE_AdvancedMechanoid (def ThingDef/VFE_Mech_Advanced_Phalanx)
+  ParentName introuvable : VFE_AdvancedMechanoidKind (def PawnKindDef/VFE_Mech_Advanced_Phalanx)
+  ParentName introuvable : VFE_AdvancedMechanoid (def ThingDef/VFE_Mech_Advanced_Fireworm)
+  ParentName introuvable : VFE_AdvancedMechanoidKind (def PawnKindDef/VFE_Mech_Advanced_Fireworm)
+  ParentName introuvable : VFE_AdvancedMechanoid (def ThingDef/VFE_Mech_Advanced_Siegebreaker)
+  ParentName introuvable : VFE_AdvancedMechanoidKind (def PawnKindDef/VFE_Mech_Advanced_Siegebreaker)
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_Intro_Wimp.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_PawnLend.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\HediffDef\Patches_Hediffs_BodyParts_Bionic.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\HediffDef\Patches_Hediffs_BodyParts_Prosthetic.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\HediffDef\Patches_HediffDefs_AdvancedBionics.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\HediffDef\Patches_HediffDefs_RoyaltyAffected.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\HediffDef\Patches_HediffDefs_SimpleProsthetics.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\HediffDef\Patches_HediffDefs_Surrogates.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\HediffDef\Patches_HediffDefs_Synthetics.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ThingDef\Patches_Hediffs_BodyParts_Bionic.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ThingDef\Patches_Hediffs_BodyParts_Prosthetic.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\RecipeDef\Patches_Hediffs_BodyParts_Bionic.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\RecipeDef\Patches_Hediffs_BodyParts_Prosthetic.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\RecipeDef\Patches_Royalty_Modules_Spacer_Melee_ArmsLegs.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\TipSetDef\Patches_Tips.xml

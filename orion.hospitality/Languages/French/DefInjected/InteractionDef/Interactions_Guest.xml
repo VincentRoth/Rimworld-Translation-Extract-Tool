@@ -1,0 +1,101 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: improve relationship -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <GuestDiplomacy.label>améliorer les relations</GuestDiplomacy.label>
+
+  <!-- EN: 
+    <li>r_logentry->[INITIATOR_nameDef] made diplomatic conversation with [RECIPIENT_nameDef] about [TalkTopicLight].</li>
+    <li>r_logentry->[INITIATOR_nameDef] discussed the political relevance of [subject] with [RECIPIENT_nameDef].</li>
+    <li>r_logentry->[INITIATOR_nameDef] [complimented] [RECIPIENT_nameDef]'s [PersonalCharacteristic].</li>
+    <li>r_logentry->[INITIATOR_nameDef] [complimented] [RECIPIENT_nameDef]'s faction.</li>
+    <li>r_logentry->[INITIATOR_nameDef] [complimented] the relationship with [RECIPIENT_factionName].</li>
+    <li>r_logentry->[INITIATOR_nameDef] gave regards to [RECIPIENT_nameDef]'s [PersonFamily].</li>
+    <li>r_logentry->[INITIATOR_nameDef] tried to bond with [RECIPIENT_nameDef] about their shared [opinion].</li>
+    <li>opinion->support of [ConceptPositive]</li>
+    <li>opinion->disgust for [ConceptNegative]</li>
+    <li>opinion->fear of [ConceptNegative]</li>
+    <li>opinion->opinion about [ConceptAny]</li>
+    <li>opinion->longing for [ConceptPositive]</li>
+    <li>complimented->praised</li>
+    <li>complimented->commended</li>
+    <li>complimented->lauded</li>
+    <li>complimented->applauded</li>
+    <li>complimented->celebrated</li>
+   -->
+  <!-- Conserver tels quels : [INITIATOR_nameDef] [RECIPIENT_nameDef] [TalkTopicLight] [subject] [complimented] [PersonalCharacteristic] [RECIPIENT_factionName] [PersonFamily] [opinion] [ConceptPositive] [ConceptNegative] [ConceptAny] -->
+  <GuestDiplomacy.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] a eu une conversation diplomatique avec [RECIPIENT_nameDef] sur ce sujet : [TalkTopicLight].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] a discuté avec [RECIPIENT_nameDef] de l'intérêt politique d'un sujet : [subject].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] [complimented] un trait de [RECIPIENT_nameDef] : [PersonalCharacteristic].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] [complimented] la faction de [RECIPIENT_nameDef].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] [complimented] les relations avec [RECIPIENT_factionName].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] a transmis ses amitiés à la famille de [RECIPIENT_nameDef] ([PersonFamily]).</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] a tenté de se rapprocher de [RECIPIENT_nameDef] grâce à un point commun : [opinion].</li>
+    <li>opinion-&gt;leur soutien (concept : [ConceptPositive])</li>
+    <li>opinion-&gt;leur dégoût (concept : [ConceptNegative])</li>
+    <li>opinion-&gt;leur peur (concept : [ConceptNegative])</li>
+    <li>opinion-&gt;leur opinion (concept : [ConceptAny])</li>
+    <li>opinion-&gt;leur aspiration (concept : [ConceptPositive])</li>
+    <li>complimented-&gt;a loué</li>
+    <li>complimented-&gt;a vanté</li>
+    <li>complimented-&gt;a encensé</li>
+    <li>complimented-&gt;a applaudi</li>
+    <li>complimented-&gt;a célébré</li>
+  </GuestDiplomacy.logRulesInitiator.rulesStrings>
+
+  <!-- EN: charm attempt -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <CharmGuestAttempt.label>tentative de charme</CharmGuestAttempt.label>
+
+  <!-- EN: 
+    <li>r_logentry->[INITIATOR_nameDef] [saidwords] [RECIPIENT_nameDef].</li>
+    <li>r_logentry->[INITIATOR_nameDef] told [RECIPIENT_nameDef] about all the [ConceptPositive] at [INITIATOR_factionName].</li>
+    <li>r_logentry->[INITIATOR_nameDef] told [RECIPIENT_nameDef] [adjwords] things about another colonists.</li>
+    <li>r_logentry->[INITIATOR_nameDef] introduced [RECIPIENT_nameDef] to another colonist.</li>
+    <li>saidwords->said [adjwords] words to</li>
+    <li>saidwords->expressed [ConceptPositive] towards</li>
+    <li>saidwords->made [adjwords] gestures towards</li>
+    <li>adjwords->intriguing</li>
+    <li>adjwords->kind</li>
+    <li>adjwords->inviting</li>
+    <li>adjwords->friendly</li>
+    <li>adjwords->charming</li>
+   -->
+  <!-- Conserver tels quels : [INITIATOR_nameDef] [saidwords] [RECIPIENT_nameDef] [ConceptPositive] [INITIATOR_factionName] [adjwords] -->
+  <CharmGuestAttempt.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] [saidwords] [RECIPIENT_nameDef].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] a vanté à [RECIPIENT_nameDef] les atouts de [INITIATOR_factionName] : [ConceptPositive].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] a raconté à [RECIPIENT_nameDef] des choses [adjwords] sur un autre colon.</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] a présenté [RECIPIENT_nameDef] à un autre colon.</li>
+    <li>saidwords-&gt;a dit des choses [adjwords] à</li>
+    <li>saidwords-&gt;a évoqué ses valeurs ([ConceptPositive]) devant</li>
+    <li>saidwords-&gt;a eu des attentions [adjwords] envers</li>
+    <li>adjwords-&gt;intrigantes</li>
+    <li>adjwords-&gt;gentilles</li>
+    <li>adjwords-&gt;engageantes</li>
+    <li>adjwords-&gt;amicales</li>
+    <li>adjwords-&gt;charmantes</li>
+  </CharmGuestAttempt.logRulesInitiator.rulesStrings>
+
+  <!-- EN: scrounge food -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <ScroungeFoodAttempt.label>mendier de la nourriture</ScroungeFoodAttempt.label>
+
+  <!-- EN: 
+    <li>r_logentry->[INITIATOR_nameDef] begged [RECIPIENT_nameDef] for some food.</li>
+    <li>r_logentry->[INITIATOR_nameDef] asked [RECIPIENT_nameDef] for something to eat.</li>
+    <li>r_logentry->[INITIATOR_nameDef] stared at [RECIPIENT_nameDef]'s food longingly.</li>
+   -->
+  <!-- Conserver tels quels : [INITIATOR_nameDef] [RECIPIENT_nameDef] -->
+  <ScroungeFoodAttempt.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] a mendié de la nourriture à [RECIPIENT_nameDef].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] a demandé à [RECIPIENT_nameDef] quelque chose à manger.</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] a regardé avec envie la nourriture de [RECIPIENT_nameDef].</li>
+  </ScroungeFoodAttempt.logRulesInitiator.rulesStrings>
+
+</LanguageData>

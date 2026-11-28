@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: encrypted crate -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <USH_EncryptedCrate.label>caisse chiffrée</USH_EncryptedCrate.label>
+
+  <!-- EN: An old container encrypted by a skilled hacker to protect its precious contents. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <USH_EncryptedCrate.description>Un vieux conteneur chiffré par un pirate expérimenté pour protéger son précieux contenu.</USH_EncryptedCrate.description>
+
+  <!-- EN: Hack to open. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
+  <USH_EncryptedCrate.comps.CompHackable.notHackedInspectString>Pirater pour ouvrir.</USH_EncryptedCrate.comps.CompHackable.notHackedInspectString>
+
+  <!-- EN: {HACKER_labelShort} has finished hacking {SUBJECT_labelNoParenthesisDef}. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {HACKER_labelShort} {SUBJECT_labelNoParenthesisDef} -->
+  <!-- Auto (officiel) : à relire -->
+  <USH_EncryptedCrate.comps.CompHackable.hackedMessage>{HACKER_labelShort} a terminé de pirater {SUBJECT_labelNoParenthesisDef}.</USH_EncryptedCrate.comps.CompHackable.hackedMessage>
+
+</LanguageData>

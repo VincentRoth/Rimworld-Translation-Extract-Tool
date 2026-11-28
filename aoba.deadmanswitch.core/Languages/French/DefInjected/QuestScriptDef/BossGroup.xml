@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>questName->bossgroup</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <DMS_Boss.questNameRules.rulesStrings>
+    <li>questName-&gt;bossgroup</li>
+  </DMS_Boss.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription->bossgroup</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <DMS_Boss.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;bossgroup</li>
+  </DMS_Boss.questDescriptionRules.rulesStrings>
+
+  <!-- EN: 
+    <li>bossDefeatedLetterLabel->[escortees0_label] defeated</li>
+    <li>bossDefeatedStudyChipLetterText->[defeated][study][manufacture]</li>
+    <li>bossDefeatedLetterText->[defeated][manufacture]</li>
+    <li>defeated->The wandering [escortees0_label] has been defeated and has dropped a [reward_label]!</li>
+    <li>manufacture->\n\nIf it wasn't get destroyed during the neutralization process, you should be able to find that [reward_label] among the wreckage.</li>
+    <li>study->\n\nYou can unlock subsequent technologies by studying [reward_label].</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [escortees0_label] [defeated] [study] [manufacture] [reward_label] -->
+  <DMS_Boss.questContentRules.rulesStrings>
+    <li>bossDefeatedLetterLabel-&gt;[escortees0_label] vaincu</li>
+    <li>bossDefeatedStudyChipLetterText-&gt;[defeated][study][manufacture]</li>
+    <li>bossDefeatedLetterText-&gt;[defeated][manufacture]</li>
+    <li>defeated-&gt;Le [escortees0_label] errant a été vaincu et a laissé tomber un [reward_label] !</li>
+    <li>manufacture-&gt;\n\nS'il n'a pas été détruit durant la neutralisation, vous devriez retrouver ce [reward_label] parmi les débris.</li>
+    <li>study-&gt;\n\nVous pouvez débloquer les technologies suivantes en étudiant le [reward_label].</li>
+  </DMS_Boss.questContentRules.rulesStrings>
+
+  <!-- EN: The wandering remnants has been attracted -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <DMS_Boss.root.LetterLabelBossgroupSummoned>Les vestiges errants ont été attirés</DMS_Boss.root.LetterLabelBossgroupSummoned>
+
+  <!-- EN: Your signal has been sent out, and the attracted Automatroids will arriving in no time. Prepare to engage. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <DMS_Boss.root.LetterBossgroupSummoned>Votre signal a été émis, et les automatroïdes attirés arriveront sous peu. Préparez-vous au combat.</DMS_Boss.root.LetterBossgroupSummoned>
+
+  <!-- EN: Wandering remnants -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <DMS_Boss.root.LetterLabelBossgroupArrived>Vestiges errants</DMS_Boss.root.LetterLabelBossgroupArrived>
+
+  <!-- EN: wandering remnants have arrived！ -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <DMS_Boss.root.LetterBossgroupArrived>Les vestiges errants sont arrivés !</DMS_Boss.root.LetterBossgroupArrived>
+
+  <!-- EN: Wandering remnants approaching. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <DMS_Boss.root.AlertBossgroupIncoming>Vestiges errants en approche.</DMS_Boss.root.AlertBossgroupIncoming>
+
+  <!-- EN: unmanned units of automatroid remnants are still following their protocols, attracted by the signal you sent and approaching. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <DMS_Boss.root.AlertBossgroupIncomingDesc>Des unités automatroïdes sans pilote, vestiges qui suivent encore leurs protocoles, ont été attirées par votre signal et approchent.</DMS_Boss.root.AlertBossgroupIncomingDesc>
+
+</LanguageData>

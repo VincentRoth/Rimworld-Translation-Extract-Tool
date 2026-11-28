@@ -1,0 +1,164 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Mechanoid shutdown zone -->
+  <WVC_MechanoidShutdownZone>Zone de mise en veille des mécanoïdes</WVC_MechanoidShutdownZone>
+
+  <!-- EN: Mechanoids will return here before shutting down. -->
+  <!-- Contexte: Description / infobulle -->
+  <WVC_MechanoidShutdownZoneDesc>Les mécanoïdes reviennent ici avant de se mettre en veille.</WVC_MechanoidShutdownZoneDesc>
+
+  <!-- EN: Work type -->
+  <WVC_ShutdownZone_AllowWorkers>Type travail</WVC_ShutdownZone_AllowWorkers>
+
+  <!-- EN: Safe type -->
+  <WVC_ShutdownZone_AllowSafe>Type sécurité</WVC_ShutdownZone_AllowSafe>
+
+  <!-- EN: Combat type -->
+  <WVC_ShutdownZone_AllowCombatants>Type combat</WVC_ShutdownZone_AllowCombatants>
+
+  <!-- EN: Ambush type -->
+  <WVC_ShutdownZone_AllowAmbush>Type embuscade</WVC_ShutdownZone_AllowAmbush>
+
+  <!-- EN: All groups allowed -->
+  <WVC_WorkModes_allowAllGroups>Tous les groupes autorisés</WVC_WorkModes_allowAllGroups>
+
+  <!-- EN: Responsible for whether mechanoids with this type of work will be able to shutdown here. -->
+  <!-- Contexte: Description / infobulle -->
+  <WVC_ShutdownZone_BasicDesc>Détermine si les mécanoïdes de ce type de travail peuvent se mettre en veille ici.</WVC_ShutdownZone_BasicDesc>
+
+  <!-- EN: Responsible for whether all mechanoids, regardless of the group, can use this zone. -->
+  <!-- Contexte: Description / infobulle -->
+  <WVC_WorkModes_allowAllGroupsDesc>Détermine si tous les mécanoïdes, quel que soit leur groupe, peuvent utiliser cette zone.</WVC_WorkModes_allowAllGroupsDesc>
+
+  <!-- EN: On -->
+  <WVC_WorkModes_On>Activé</WVC_WorkModes_On>
+
+  <!-- EN: Off -->
+  <WVC_WorkModes_Off>Désactivé</WVC_WorkModes_Off>
+
+  <!-- EN: Mechanoid scavenge zone -->
+  <WVC_MechanoidScavengeZone>Zone de récupération des mécanoïdes</WVC_MechanoidScavengeZone>
+
+  <!-- EN: In the "Scavenging" work mode, mechanoids will look for useful resources in this zone. -->
+  <!-- Contexte: Description / infobulle -->
+  <WVC_MechanoidScavengeZoneDesc>En mode « Récupérer », les mécanoïdes cherchent des ressources utiles dans cette zone.</WVC_MechanoidScavengeZoneDesc>
+
+  <!-- EN: Cells: {0} | Minimum allowed: {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <WVC_MechanoidScavengeZone_CellsCount>Cases : {0} | Minimum autorisé : {1}</WVC_MechanoidScavengeZone_CellsCount>
+
+  <!-- EN: Assign to escort -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <WVC_WorkModes_AssignToPawnEscortLabel>Affecter à une escorte</WVC_WorkModes_AssignToPawnEscortLabel>
+
+  <!-- EN: Reset escorted pawn -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <WVC_WorkModes_AssignToPawnEscortLabelReset>Annuler l'escorte</WVC_WorkModes_AssignToPawnEscortLabelReset>
+
+  <!-- EN: {0} assigned escort {1}\n\nAllows you to specify to the mechanoid what colonist it will escort.\n\n{0} cannot follow anyone other than an overseer in a caravan or on non-home maps. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <WVC_WorkModes_AssignToPawnEscortDesc>{0} escorte : {1}\n\nPermet d'indiquer au mécanoïde quel colon il escortera.\n\n{0} ne peut suivre personne d'autre qu'un superviseur dans une caravane ou hors de la carte de la colonie.</WVC_WorkModes_AssignToPawnEscortDesc>
+
+  <!-- EN: {0} assigned to escort {1}. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <WVC_WorkModes_AssignToPawnEscortAssigned>{0} est affecté à l'escorte de {1}.</WVC_WorkModes_AssignToPawnEscortAssigned>
+
+  <!-- EN: {0} no longer escort {1}. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <WVC_WorkModes_AssignToPawnEscortNoLongerEscort>{0} n'escorte plus {1}.</WVC_WorkModes_AssignToPawnEscortNoLongerEscort>
+
+  <!-- EN: Assigned to escorts {0} -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <WVC_WorkModes_EscortsAssignTargetLabel>Escorte de {0}</WVC_WorkModes_EscortsAssignTargetLabel>
+
+  <!-- EN: {0} is not researched. Mode changed to {1}. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <WVC_WorkModes_ChangeModDefaultMessage>{0} n'est pas recherché. Mode remplacé par {1}.</WVC_WorkModes_ChangeModDefaultMessage>
+
+  <!-- EN: Required technologies: -->
+  <WVC_WorkModes_ModeTechnologyRequirement>Technologies requises :</WVC_WorkModes_ModeTechnologyRequirement>
+
+  <!-- EN: Allows use new modes: -->
+  <WVC_WorkModes_TechnologyAllowsModes>Permet d'utiliser de nouveaux modes :</WVC_WorkModes_TechnologyAllowsModes>
+
+  <!-- EN: - <color=#00cccc>{0}</color>: {1} -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : <color=#00cccc> {0} </color> {1} -->
+  <WVC_WorkModes_TechnologyAllowsModes_Desc>- &lt;color=#00cccc&gt;{0}&lt;/color&gt; : {1}</WVC_WorkModes_TechnologyAllowsModes_Desc>
+
+  <!-- EN: Current group -->
+  <WVC_WorkModes_CurrentZoneGroup>Groupe actuel</WVC_WorkModes_CurrentZoneGroup>
+
+  <!-- EN: Current owner -->
+  <WVC_WorkModes_CurrentZoneOwner>Propriétaire actuel</WVC_WorkModes_CurrentZoneOwner>
+
+  <!-- EN: Assign group -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <WVC_WorkModes_ChosenGroupLabel>Affecter un groupe</WVC_WorkModes_ChosenGroupLabel>
+
+  <!-- EN: Allows you to designate a group of mechanoids that will return to this zone. -->
+  <!-- Contexte: Description / infobulle -->
+  <WVC_WorkModes_ChosenGroupDesc>Permet de désigner un groupe de mécanoïdes qui reviendra dans cette zone.</WVC_WorkModes_ChosenGroupDesc>
+
+  <!-- EN: Group {0} assigned to {1}. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <WVC_WorkModes_GroupIsChosen>Groupe {0} affecté à {1}.</WVC_WorkModes_GroupIsChosen>
+
+  <!-- EN: Assign mechanitor -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <WVC_WorkModes_ChosenMechanitorLabel>Affecter un mechanitor</WVC_WorkModes_ChosenMechanitorLabel>
+
+  <!-- EN: Allows you to assign a zone owner. -->
+  <!-- Contexte: Description / infobulle -->
+  <WVC_WorkModes_ChosenMechanitorDesc>Permet de désigner le propriétaire de la zone.</WVC_WorkModes_ChosenMechanitorDesc>
+
+  <!-- EN: {0} assigned as owner of {1}. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <WVC_WorkModes_MechanitorIsChosen>{0} est désormais propriétaire de {1}.</WVC_WorkModes_MechanitorIsChosen>
+
+  <!-- EN: Reset owner -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <WVC_WorkModes_ResetOwnerLabel>Sans propriétaire</WVC_WorkModes_ResetOwnerLabel>
+
+  <!-- EN: Allows you to reset a zone owner. -->
+  <!-- Contexte: Description / infobulle -->
+  <WVC_WorkModes_ResetOwnerDesc>Permet de retirer le propriétaire de la zone.</WVC_WorkModes_ResetOwnerDesc>
+
+  <!-- EN: {0} settings are reset to default. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0} -->
+  <WVC_WorkModes_ResetOwnerMessage>Paramètres de {0} remis par défaut.</WVC_WorkModes_ResetOwnerMessage>
+
+  <!-- EN: Use only group zones -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <WVC_WorkModes_RestrictZoneByGroupLabel>Zones du groupe seulement</WVC_WorkModes_RestrictZoneByGroupLabel>
+
+  <!-- EN: Allows you to limit the mechanoid's choice of zones to those specifically assigned to its group. -->
+  <!-- Contexte: Description / infobulle -->
+  <WVC_WorkModes_RestrictZoneByGroupDesc>Limite le choix des zones du mécanoïde à celles affectées à son groupe.</WVC_WorkModes_RestrictZoneByGroupDesc>
+
+  <!-- EN: Uses only zones of its group -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
+  <WVC_WorkModes_RestrictZoneByGroupInspect>N'utilise que les zones de son groupe</WVC_WorkModes_RestrictZoneByGroupInspect>
+
+  <!-- EN: In shutdown mode x{0}% -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <WVC_WorkModes_DormantModeStatPart>En veille x{0} %</WVC_WorkModes_DormantModeStatPart>
+
+  <!-- EN: shutdown -->
+  <WVC_WM_ShutdownGroup>arrêt</WVC_WM_ShutdownGroup>
+
+</LanguageData>

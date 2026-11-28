@@ -1,0 +1,96 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Rock box -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <FT_Turret_RockBox.label>boîte à rochers</FT_Turret_RockBox.label>
+
+  <!-- EN: A metal box filled with rocks. If necessary, a large amount of rocks can be dumped at once, causing damage to enemies within range. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <FT_Turret_RockBox.description>Une boîte métallique remplie de rochers. En cas de besoin, une grande quantité de rochers peut être déversée d'un coup, blessant les ennemis à portée.</FT_Turret_RockBox.description>
+
+  <!-- EN: rocks -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <FT_Turret_RockBox.comps.CompRefuelable.fuelLabel>rochers</FT_Turret_RockBox.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: rocks -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <FT_Turret_RockBox.comps.CompRefuelable.fuelGizmoLabel>rochers</FT_Turret_RockBox.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Missing rocks -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <FT_Turret_RockBox.comps.CompRefuelable.outOfFuelMessage>Rochers manquants</FT_Turret_RockBox.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: activate -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <FT_Turret_RockBox.comps.CompInteractableRocketswarmLauncher.jobString>activer</FT_Turret_RockBox.comps.CompInteractableRocketswarmLauncher.jobString>
+
+  <!-- EN: cooling off -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <FT_Turret_RockBox.comps.CompInteractableRocketswarmLauncher.onCooldownString>refroidissement</FT_Turret_RockBox.comps.CompInteractableRocketswarmLauncher.onCooldownString>
+
+  <!-- EN: rock -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~8 car. (EN: 4) max=8 soft -->
+  <FT_Proj_Rock.label>rocher</FT_Proj_Rock.label>
+
+  <!-- EN: rock box -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <FT_Gun_RockBox.label>boîte à rochers</FT_Gun_RockBox.label>
+
+  <!-- EN: A box that contain rocks,its a trigger-active defense that can give enemy in close range a suprise. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <FT_Gun_RockBox.description>Une boîte remplie de rochers, une défense à déclenchement qui peut surprendre les ennemis à courte portée.</FT_Gun_RockBox.description>
+
+  <!-- EN: rock box -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <FT_Gun_RockBox.verbs.Verb_Shoot.label>lance-rochers</FT_Gun_RockBox.verbs.Verb_Shoot.label>
+
+  <!-- EN: swivel gun -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <FT_Turret_SwivelGun.label>canon pivotant</FT_Turret_SwivelGun.label>
+
+  <!-- EN: A small breech-loading cannon that can reload and shot shells in rapid rate of fire, its shell will burst out a huge explosion sound and can stunning enemies in range. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <FT_Turret_SwivelGun.description>Un petit canon à chargement par la culasse qui recharge et tire des obus à cadence rapide ; ses obus produisent une énorme détonation et peuvent étourdir les ennemis à portée.</FT_Turret_SwivelGun.description>
+
+  <!-- EN: ammo -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <FT_Turret_SwivelGun.comps.CompRefuelable.fuelLabel>obus</FT_Turret_SwivelGun.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: ammos -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <FT_Turret_SwivelGun.comps.CompRefuelable.fuelGizmoLabel>obus</FT_Turret_SwivelGun.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Missing ammos -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <FT_Turret_SwivelGun.comps.CompRefuelable.outOfFuelMessage>Obus manquants</FT_Turret_SwivelGun.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: solid canister -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <FT_Proj_Cannon.label>mitraille</FT_Proj_Cannon.label>
+
+  <!-- EN: swivel gun -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <FT_Gun_SwivelGun.label>canon pivotant</FT_Gun_SwivelGun.label>
+
+  <!-- EN: a small cannon that have a rapid-fire capability by it's breech-loading design. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <FT_Gun_SwivelGun.description>Un petit canon à tir rapide grâce à son chargement par la culasse.</FT_Gun_SwivelGun.description>
+
+  <!-- EN: swivel gun -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <FT_Gun_SwivelGun.verbs.Verb_Shoot.label>canon pivotant</FT_Gun_SwivelGun.verbs.Verb_Shoot.label>
+
+</LanguageData>

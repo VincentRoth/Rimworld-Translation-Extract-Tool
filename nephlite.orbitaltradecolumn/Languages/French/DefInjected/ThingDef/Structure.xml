@@ -1,0 +1,338 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: light column -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <LightColumnMod.label>colonne lumineuse</LightColumnMod.label>
+
+  <!-- EN: A simple mobile column, just lights the area. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <LightColumnMod.description>Une simple colonne mobile qui éclaire les environs.</LightColumnMod.description>
+
+  <!-- EN: crystal column -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <DarkColumnMod.label>colonne de cristal</DarkColumnMod.label>
+
+  <!-- EN: A simple mobile column, more beautiful and luxurious than light column. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DarkColumnMod.description>Une simple colonne mobile, plus belle et plus luxueuse que la colonne lumineuse.</DarkColumnMod.description>
+
+  <!-- EN: orbital trade column -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <OrbitalTradeColumnMod.label>colonne de commerce orbital</OrbitalTradeColumnMod.label>
+
+  <!-- EN: A utility column, acts like an orbital trade beacon, and lights the area, perfect for warehouses. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <OrbitalTradeColumnMod.description>Une colonne utilitaire qui fait office de balise orbitale et éclaire les environs, idéale pour les entrepôts.</OrbitalTradeColumnMod.description>
+
+  <!-- EN: orbital trade pad -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <Wall_TradeDevice.label>panneau de commerce orbital</Wall_TradeDevice.label>
+
+  <!-- EN: A utility wall pad, acts like an small orbital trade beacon, and lights the area, perfect for small warehouses. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Wall_TradeDevice.description>Un panneau mural utilitaire qui fait office de petite balise orbitale et éclaire les environs, idéal pour les petits entrepôts.</Wall_TradeDevice.description>
+
+  <!-- EN: firefoam pad -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <Wall_FirefoamPopper.label>panneau extincteur</Wall_FirefoamPopper.label>
+
+  <!-- EN: A utility wall pad, acts like an small firefoam popper, When it detects fire, this safety device pops and sprays a fire-retardant foam in a circular field around itself. Can also be triggered manually. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Wall_FirefoamPopper.description>Un panneau mural utilitaire qui fait office de petit extincteur à mousse. Lorsqu'il détecte un incendie, ce dispositif de sécurité éclate et projette une mousse ignifuge tout autour de lui. Il peut aussi être déclenché à la main.</Wall_FirefoamPopper.description>
+
+  <!-- EN: Trigger {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <Wall_FirefoamPopper.comps.CompUsable.useLabel>Déclencher : {0_label}</Wall_FirefoamPopper.comps.CompUsable.useLabel>
+
+  <!-- EN: sun column -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <SunColumnMod.label>colonne horticole</SunColumnMod.label>
+
+  <!-- EN: A utility column, acts like a big sun lamp and keeps the room temperatue, perfect for greenhouses. Automatically turns itself off at night. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SunColumnMod.description>Une colonne utilitaire qui fait office de grande lampe horticole et maintient la température de la pièce, idéale pour les serres. S'éteint automatiquement la nuit.</SunColumnMod.description>
+
+  <!-- EN: Off for plant resting period -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <SunColumnMod.comps.CompSchedule.offMessage>Éteinte pendant le repos des plantes</SunColumnMod.comps.CompSchedule.offMessage>
+
+  <!-- EN: sun pad -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
+  <Wall_SunDevice.label>panneau horticole</Wall_SunDevice.label>
+
+  <!-- EN: A utility wall pad, acts like a small sun lamp and keeps the room temperatue, perfect for greenhouses. Automatically turns itself off at night. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Wall_SunDevice.description>Un panneau mural utilitaire qui fait office de petite lampe horticole et maintient la température de la pièce, idéal pour les serres. S'éteint automatiquement la nuit.</Wall_SunDevice.description>
+
+  <!-- EN: Off for plant resting period -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <Wall_SunDevice.comps.CompSchedule.offMessage>Éteint pendant le repos des plantes</Wall_SunDevice.comps.CompSchedule.offMessage>
+
+  <!-- EN: heat pad -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <Wall_HeatDevice.label>panneau chauffant</Wall_HeatDevice.label>
+
+  <!-- EN: A utility wall pad, acts like a heater, keeps the small room temperature. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Wall_HeatDevice.description>Un panneau mural utilitaire qui fait office de radiateur et maintient la température d'une petite pièce.</Wall_HeatDevice.description>
+
+  <!-- EN: frozen column -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <IceColumnMod.label>colonne réfrigérante</IceColumnMod.label>
+
+  <!-- EN: A utility column, acts like a big cooler, keeps the room temperature, perfect for fridges. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <IceColumnMod.description>Une colonne utilitaire qui fait office de grand climatiseur et maintient la température de la pièce, idéale pour les chambres froides.</IceColumnMod.description>
+
+  <!-- EN: frozen pad -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <Wall_CoolDevice.label>panneau réfrigérant</Wall_CoolDevice.label>
+
+  <!-- EN: A utility wall pad, acts like a cooler, keeps the small room temperature, perfect for fridges. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Wall_CoolDevice.description>Un panneau mural utilitaire qui fait office de climatiseur et maintient la température d'une petite pièce, idéal pour les chambres froides.</Wall_CoolDevice.description>
+
+  <!-- EN: cluster column -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <DetColumnMod.label>colonne à fragmentation</DetColumnMod.label>
+
+  <!-- EN: A column for base defense. Upon detecting an enemy in any direction, it will detonate a highly explosive cluster charge into the same direction. Can be reloaded. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DetColumnMod.description>Une colonne de défense. Dès qu'elle détecte un ennemi, quelle que soit sa direction, elle fait exploser une charge à fragmentation très puissante dans cette direction. Elle peut être rechargée.</DetColumnMod.description>
+
+  <!-- EN: cluster fragments -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <DetColumnMod.comps.CompRefuelable.fuelLabel>fragments explosifs</DetColumnMod.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: cluster fragments -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <DetColumnMod.comps.CompRefuelable.fuelGizmoLabel>fragments explosifs</DetColumnMod.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Cannot detonate: Needs ammo -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <DetColumnMod.comps.CompRefuelable.outOfFuelMessage>Détonation impossible : munitions nécessaires</DetColumnMod.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: cluster fragments -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <Bullet_DetColumn.label>fragments explosifs</Bullet_DetColumn.label>
+
+  <!-- EN: cluster fragments -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <Gun_DetColumn.label>fragments explosifs</Gun_DetColumn.label>
+
+  <!-- EN: A simple automatic detonator. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Gun_DetColumn.description>Un simple détonateur automatique.</Gun_DetColumn.description>
+
+  <!-- EN: cluster fragments -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <Gun_DetColumn.verbs.Verb_Shoot.label>fragments explosifs</Gun_DetColumn.verbs.Verb_Shoot.label>
+
+  <!-- EN: flame column -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <FlameColumnMod.label>colonne incendiaire</FlameColumnMod.label>
+
+  <!-- EN: A column for base defense. Upon detecting an enemy in any direction, it will detonate an incendiary bomb charge into the same direction. Can be reloaded. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <FlameColumnMod.description>Une colonne de défense. Dès qu'elle détecte un ennemi, quelle que soit sa direction, elle fait exploser une bombe incendiaire dans cette direction. Elle peut être rechargée.</FlameColumnMod.description>
+
+  <!-- EN: incendiary fuel -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <FlameColumnMod.comps.CompRefuelable.fuelLabel>carburant incendiaire</FlameColumnMod.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: incendiary fuel -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <FlameColumnMod.comps.CompRefuelable.fuelGizmoLabel>carburant incendiaire</FlameColumnMod.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Cannot detonate: Needs ammo -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <FlameColumnMod.comps.CompRefuelable.outOfFuelMessage>Détonation impossible : munitions nécessaires</FlameColumnMod.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: flame cluster fragments -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <Bullet_FlameColumn.label>fragments incendiaires</Bullet_FlameColumn.label>
+
+  <!-- EN: flame cluster fragments -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <Gun_FlameColumn.label>fragments incendiaires</Gun_FlameColumn.label>
+
+  <!-- EN: A simple automatic detonator. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Gun_FlameColumn.description>Un simple détonateur automatique.</Gun_FlameColumn.description>
+
+  <!-- EN: flame cluster fragments -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <Gun_FlameColumn.verbs.Verb_Shoot.label>fragments incendiaires</Gun_FlameColumn.verbs.Verb_Shoot.label>
+
+  <!-- EN: stun pulse column -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <EMPColumnMod.label>colonne d'étourdissement</EMPColumnMod.label>
+
+  <!-- EN: An advanced column for base defense. Upon detecting an enemy in any direction, it will emits a strong stun pulse into the same direction. Enemies within range are stunned for 15 seconds. Can be reloaded. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <EMPColumnMod.description>Une colonne de défense avancée. Dès qu'elle détecte un ennemi, quelle que soit sa direction, elle émet une puissante impulsion étourdissante dans cette direction. Les ennemis à portée sont étourdis pendant 15 secondes. Elle peut être rechargée.</EMPColumnMod.description>
+
+  <!-- EN: fuse -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <EMPColumnMod.comps.CompRefuelable.fuelLabel>fusible</EMPColumnMod.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: fuse -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <EMPColumnMod.comps.CompRefuelable.fuelGizmoLabel>fusible</EMPColumnMod.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Cannot detonate: Needs fuse component -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <EMPColumnMod.comps.CompRefuelable.outOfFuelMessage>Détonation impossible : composant de fusible nécessaire</EMPColumnMod.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: stun pulse -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <Bullet_EMPColumn.label>onde de choc</Bullet_EMPColumn.label>
+
+  <!-- EN: stun pulse -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <Gun_EMPColumn.label>onde de choc</Gun_EMPColumn.label>
+
+  <!-- EN: A simple automatic detonator. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Gun_EMPColumn.description>Un simple détonateur automatique.</Gun_EMPColumn.description>
+
+  <!-- EN: stun pulse -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <Gun_EMPColumn.verbs.Verb_Shoot.label>onde de choc</Gun_EMPColumn.verbs.Verb_Shoot.label>
+
+  <!-- EN: Deadlife column -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <DeadColumnMod.label>colonne de résurrection</DeadColumnMod.label>
+
+  <!-- EN: An advanced column for base defense. Upon detecting an enemy in any direction, it will raise nearby human and animal corpses as shamblers. The shamblers will only attack your enemies. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DeadColumnMod.description>Une colonne de défense avancée. Dès qu'elle détecte un ennemi, quelle que soit sa direction, elle relève les cadavres humains et animaux proches en zombies. Ces zombies n'attaquent que vos ennemis.</DeadColumnMod.description>
+
+  <!-- EN: deadlife dust -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <!-- Auto (mémoire de traduction, autre mod : resplice.xotr.core) : à relire -->
+  <DeadColumnMod.comps.CompRefuelable.fuelLabel>poussière de résurrection</DeadColumnMod.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: deadlife dust -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <!-- Auto (mémoire de traduction, autre mod : resplice.xotr.core) : à relire -->
+  <DeadColumnMod.comps.CompRefuelable.fuelGizmoLabel>poussière de résurrection</DeadColumnMod.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Cannot detonate: Needs Bioferrite -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <DeadColumnMod.comps.CompRefuelable.outOfFuelMessage>Détonation impossible : bioferrite nécessaire</DeadColumnMod.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: deadlife capsule -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <Bullet_DeadColumn.label>capsule de résurrection</Bullet_DeadColumn.label>
+
+  <!-- EN: deadlife capsule -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <Column_Deadlife_Releasing.label>capsule de résurrection</Column_Deadlife_Releasing.label>
+
+  <!-- EN: deadlife capsule -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <Gun_DeadColumn.label>capsule de résurrection</Gun_DeadColumn.label>
+
+  <!-- EN: A simple automatic detonator. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Gun_DeadColumn.description>Un simple détonateur automatique.</Gun_DeadColumn.description>
+
+  <!-- EN: deadlife capsule -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <Gun_DeadColumn.verbs.Verb_Shoot.label>capsule de résurrection</Gun_DeadColumn.verbs.Verb_Shoot.label>
+
+  <!-- EN: sacred column -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <GraveColumnMod.label>colonne sacrée</GraveColumnMod.label>
+
+  <!-- EN: An ornamented burial column for the honored dead. Designed to keep a dead person for many years.\n\nAltman be praised. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <GraveColumnMod.description>Une colonne funéraire ornementée pour les morts honorés, conçue pour conserver un défunt pendant de nombreuses années.\n\nLoué soit Altman.</GraveColumnMod.description>
+
+  <!-- EN: Archo Column -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <ArchotechDroneColumn.label>colonne archo</ArchotechDroneColumn.label>
+
+  <!-- EN: An ancient archotech cube platform, repurposed as a column. Consumes plasteel to restores all equipable items in nearby stockpile area. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ArchotechDroneColumn.description>Une ancienne plateforme de cube archotech, reconvertie en colonne. Elle consomme du plastacier pour restaurer tous les objets équipables de la zone de stockage voisine.</ArchotechDroneColumn.description>
+
+  <!-- EN: restoration capacity -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <ArchotechDroneColumn.comps.CompRefuelable.fuelLabel>capacité de restauration</ArchotechDroneColumn.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: restoration capacity -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <ArchotechDroneColumn.comps.CompRefuelable.fuelGizmoLabel>capacité de restauration</ArchotechDroneColumn.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Cannot restoration: Needs plasteel -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <ArchotechDroneColumn.comps.CompRefuelable.outOfFuelMessage>Restauration impossible : plastacier nécessaire</ArchotechDroneColumn.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: archo cube -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <Grenade_ArchoDrone.label>cube archo</Grenade_ArchoDrone.label>
+
+  <!-- EN: charge -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.spiralbornxenotype) : à relire -->
+  <ComponentArchoDrone.comps.CompApparelVerbOwner_Charged.chargeNoun>charge</ComponentArchoDrone.comps.CompApparelVerbOwner_Charged.chargeNoun>
+
+  <!-- EN: archo cube -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <ComponentArchoDrone.label>cube archo</ComponentArchoDrone.label>
+
+  <!-- EN: A archotech cube. Installed in a proper support structure, it can become a mind of special power. Pick up and throw it wherever you want. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ComponentArchoDrone.description>Un cube archotech. Installé dans une structure adaptée, il peut devenir un esprit au pouvoir particulier. Ramassez-le et lancez-le où vous voulez.</ComponentArchoDrone.description>
+
+  <!-- EN: deploy archo column -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <ComponentArchoDrone.verbs.deploy_archo_column.label>déployer la colonne archo</ComponentArchoDrone.verbs.deploy_archo_column.label>
+
+</LanguageData>

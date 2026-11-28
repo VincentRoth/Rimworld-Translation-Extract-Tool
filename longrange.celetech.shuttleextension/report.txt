@@ -1,0 +1,196 @@
+﻿Mod : CeleTech Arsenal - Shuttle Extension [longrange.celetech.shuttleextension]  — version jeu 1.6
+Entrées defs : 514, Keyed : 3526
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Dubs Bad Hygiene, CeleTech Arsenal MKIII
+Note : Defs du mod : 322 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 1
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 14 entrées en plus du mod seul
+Note : Textes pris dans la traduction anglaise du mod (absents du XML des defs) : 184
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+    53  ShuttleModuleBaseDef
+    38  ResearchProjectDef
+    28  ThingDef
+    27  JobDef
+    20  CeleTech.ShuttleExtension.ModularShuttle.Defs.ShuttleHabitatModuleDef
+    20  CeleTech.ShuttleExtension.ModularShuttle.Defs.ShuttleCargoCategoryUIDef
+    20  ShuttleHabitatModuleDef
+    16  ThoughtDef
+    12  JoyKindDef
+    12  WorkGiverDef
+    12  CeleTech.ShuttleExtension.ModularShuttle.Defs.ShuttleShieldModuleDef
+    10  CeleTech.ShuttleExtension.ModularShuttle.Defs.ShuttleControlPageDef
+    10  CeleTech.ShuttleExtension.ModularShuttle.Defs.ShuttleCrewActivityDef
+    10  ShuttleSurfaceShieldModuleDef
+     9  ShuttleControlPageDef
+     8  CeleTech.ShuttleExtension.ModularShuttle.Defs.ShuttleMechChargerModuleDef
+     8  CeleTech.ShuttleExtension.ModularShuttle.Defs.ShuttleMedicalBayModuleDef
+     8  CeleTech.ShuttleExtension.ModularShuttle.Defs.ShuttleCrewKindDef
+     8  ShuttleMechChargerModuleDef
+     8  ShuttleMedicalBayModuleDef
+     7  CeleTech.ShuttleExtension.ModularShuttle.Defs.ShuttleMedicalSeverityDef
+     6  CeleTech.ShuttleExtension.ModularShuttle.Defs.ShuttleWeaponModuleDef
+     6  CeleTech.ShuttleExtension.ModularShuttle.Defs.ShuttleBatteryModuleDef
+     6  CeleTech.ShuttleExtension.ModularShuttle.Defs.ShuttleReactorModuleDef
+     6  ShuttleBatteryModuleDef
+     6  ShuttleReactorModuleDef
+     6  ShuttleSegmentBaseDef
+     6  ShuttleWeaponModuleDef
+     4  CeleTech.ShuttleExtension.ModularShuttle.Defs.ShuttleSupportSegmentDef
+     4  CeleTech.ShuttleExtension.ModularShuttle.Defs.ShuttleSupportModuleDef
+     4  CeleTech.ShuttleExtension.ModularShuttle.Defs.ShuttleAutoWorkTableModuleDef
+     4  CeleTech.ShuttleExtension.ModularShuttle.Defs.ShuttleNavigationComputerModuleDef
+     4  CeleTech.ShuttleExtension.ModularShuttle.Defs.ShuttleWeaponAmmoDef
+     4  RecipeDef
+     4  WorldObjectDef
+     4  CombatExtended.AmmoDef
+     4  ShuttleAutoWorkTableModuleDef
+     4  ShuttleNavigationComputerModuleDef
+     4  ShuttleSupportModuleDef
+     4  ShuttleSupportSegmentDef
+     4  ShuttleWeaponAmmoDef
+     3  ResearchTabDef
+     2  CeleTech.ShuttleExtension.ModularShuttle.Defs.ShuttleLivingSegmentDef
+     2  CeleTech.ShuttleExtension.ModularShuttle.Defs.ShuttleCockpitSegmentDef
+     2  CeleTech.ShuttleExtension.ModularShuttle.Defs.ShuttlePowerSegmentDef
+     2  CeleTech.ShuttleExtension.ModularShuttle.Defs.ShuttleCargoSegmentDef
+     2  CeleTech.ShuttleExtension.ModularShuttle.Defs.ShuttleStarterPresetDef
+     2  CeleTech.ShuttleExtension.ModularShuttle.Defs.ShuttleFireControlRadarModuleDef
+     2  CeleTech.ShuttleExtension.ModularShuttle.Defs.ShuttleHullPlatingModuleDef
+     2  CeleTech.ShuttleExtension.ModularShuttle.Defs.ShuttlePowerRegulatorModuleDef
+     2  CeleTech.ShuttleExtension.ModularShuttle.Defs.ShuttlePrisonCellModuleDef
+     2  CeleTech.ShuttleExtension.ModularShuttle.Defs.ShuttleRefrigeratedCargoModuleDef
+     2  CeleTech.ShuttleExtension.ModularShuttle.Defs.ShuttleCockpitModuleDef
+     2  CeleTech.ShuttleExtension.ModularShuttle.Defs.ShuttleDriveControlModuleDef
+     2  CeleTech.ShuttleExtension.ModularShuttle.Defs.ShuttleLandingStabilizerModuleDef
+     2  CeleTech.ShuttleExtension.ModularShuttle.Defs.ShuttleCargoModuleDef
+     2  CeleTech.ShuttleExtension.ModularShuttle.Defs.ShuttleCargoLogisticsModuleDef
+     2  CeleTech.ShuttleExtension.ModularShuttle.Defs.ShuttleScannerModuleDef
+     2  CeleTech.ShuttleExtension.ModularShuttle.Defs.ShuttleWeaponAmmoSetDef
+     2  CombatExtended.AmmoSetDef
+     2  ShuttleCargoLogisticsModuleDef
+     2  ShuttleCargoModuleDef
+     2  ShuttleCargoSegmentDef
+     2  ShuttleCockpitModuleDef
+     2  ShuttleCockpitSegmentDef
+     2  ShuttleDriveControlModuleDef
+     2  ShuttleFireControlRadarModuleDef
+     2  ShuttleLandingStabilizerModuleDef
+     2  ShuttleLivingSegmentDef
+     2  ShuttlePowerRegulatorModuleDef
+     2  ShuttlePowerSegmentDef
+     2  ShuttlePrisonCellModuleDef
+     2  ShuttleRefrigeratedCargoModuleDef
+     2  ShuttleScannerModuleDef
+     2  ShuttleVanillaInterceptorShieldModuleDef
+     1  CeleTech.ShuttleExtension.ModularShuttle.Defs.ShuttleProfileTuningDef
+     1  CeleTech.ShuttleExtension.ModularShuttle.Defs.ShuttleAssemblyLayoutDef
+     1  ThingCategoryDef
+     1  TransportShipDef
+     1  ThinkTreeDef
+     1  ShuttleAssemblyLayoutDef
+     1  ShuttleProfileTuningDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Dubs Bad Hygiene/HygienePatches.xml: DubsBadHygiene.PatchOperationAddDesignator  xpath=*/DesignationCategoryDef[defName = "Temperature"]/specialDesignatorClasses
+  CeleTech Arsenal MKIII/CE_Turret.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  CeleTech Arsenal MKIII/CE_Weapon_Ranged.xml: CombatExtended.PatchOperationMakeGunCECompatible
+
+== Types de def introuvables (DLL absente ?) ==
+  CombatExtended.AmmoSetDef (mod tot.celetech.mkiii) : type introuvable, repli sur les champs usuels
+  CombatExtended.AmmoDef (mod tot.celetech.mkiii) : type introuvable, repli sur les champs usuels
+  CombatExtended.AmmoCategoryDef (mod tot.celetech.mkiii) : type introuvable, repli sur les champs usuels
+  MuzzleFlash.MuzzleFlashDef (mod tot.celetech.mkiii) : type introuvable, repli sur les champs usuels
+
+== Champs texte non marqués ignorés (top 40) ==
+     382  ShuttleControlIconDef.texPath
+     100  ShuttleModuleBaseDef.moduleTypeID
+      99  ShuttleModuleBaseDef.installableSegmentTypes
+      99  ShuttleModuleBaseDef.installableModuleSlotTypes
+      56  ShuttleModuleSlotDef.slotTypeID
+      20  ShuttleModuleSlotDef.labelKey
+      20  ShuttleModuleSlotDef.shortLabelKey
+      20  ShuttleControlPageDef.iconKey
+      20  ShuttleCrewActivityDef.iconKey
+      20  ShuttleCargoCategoryUIDef.iconKey
+      16  ShuttleCrewKindDef.iconKey
+      14  ShuttleMedicalSeverityDef.iconKey
+      12  ShuttleSegmentBaseDef.segmentTypeID
+      12  ShuttleSegmentBaseDef.installableSegmentSlotTypes
+      12  ShuttleSegmentBaseDef.installableModuleTypes
+      12  ShuttleSegmentSlotDef.slotTypeID
+      12  ShuttleSegmentSlotDef.defaultSegmentDefName
+      12  ShuttleSegmentSlotDef.labelKey
+      12  ShuttleSegmentSlotDef.shortLabelKey
+      12  ShuttleStarterPresetStepDef.stepID
+      12  ShuttleStarterPresetStepDef.segmentSlotTypeID
+      12  ShuttleStarterPresetStepDef.targetDefName
+      10  ShuttleSurfaceShieldModuleDef.surfaceShaderBundlePath
+      10  ShuttleSurfaceShieldModuleDef.surfaceMaterialAssetName
+      10  ShuttleSurfaceShieldModuleDef.surfaceMaskTexturePath
+       6  ShuttleStarterPresetStepDef.moduleSlotTypeID
+       4  ShuttleWeaponAmmoDef.ammoCategory
+       4  ShuttleWeaponAmmoDef.projectileDefName
+       4  SkyfallerProperties.shadow
+       2  CompProperties_ModularShuttleCore.defaultAssemblyLayoutDefName
+       2  CompProperties_ModularShuttleLandingGearVisual.texturePath
+       2  CompProperties_ModularShuttleWeaponTurretVisual.turretTexturePath
+       2  CT_Shuttle_BHLiteIntegrationDef.packageIds
+       2  CT_Shuttle_BHLiteIntegrationDef.fullDbhPackageIds
+       2  CT_Shuttle_BHLiteIntegrationDef.runtimeSystemKey
+       2  CT_Shuttle_BHLiteIntegrationDef.panelSystemKey
+       2  CT_Shuttle_BHLiteIntegrationDef.runtimeLabelKey
+       2  CT_Shuttle_BHLiteIntegrationDef.runtimeDescriptionKey
+       2  CT_Shuttle_BHLiteIntegrationDef.hygieneNeedDefName
+       2  CT_Shuttle_BHLiteIntegrationDef.bladderNeedDefName
+
+== Avertissements ==
+  ParentName introuvable : MYDE_AerocraftFramework_XmlParent (def ThingDef/MYDE_CMC_J50X)
+  ParentName introuvable : MYDE_AerocraftFramework_WeaponBase_XmlParent (def ThingDef/CMC_J50_particleLance)
+  ParentName introuvable : MYDE_AerocraftFramework_WeaponBase_XmlParent (def ThingDef/CMC_J50_AAM)
+  ParentName introuvable : MYDE_AerocraftFramework_WeaponBase_XmlParent (def ThingDef/CMC_J50_AAM_EMP)
+  ParentName introuvable : MYDE_AerocraftFramework_XmlParent (def ThingDef/MYDE_AF_CMC_AeroFighter_WeaponGroup_missileVLS)
+  ParentName introuvable : MYDE_AerocraftFramework_XmlParent (def ThingDef/MYDE_AF_CMC_AeroFighter_WeaponGroup_missileVLS_EMP)
+  ParentName introuvable : SpacerMediumAmmoBase (def ThingDef/Ammo_CMC_12x80mmSmart_Base)
+  ParentName introuvable : BaseBulletCE (def ThingDef/Bullet_CMC_12x80mmSmart_Base)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_CMC_12x80mmSmart_Regular)
+  ParentName introuvable : SpacerMediumAmmoBase (def ThingDef/Ammo_CMC_20x220mmSmart_Base)
+  ParentName introuvable : BaseBulletCE (def ThingDef/Bullet_CMC_20x220mmSmart_Base)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_CMC_20x220mmSmart_Regular)
+  ParentName introuvable : SpacerMediumAmmoBase (def ThingDef/Ammo_CMC_30x390mm_Base)
+  ParentName introuvable : BaseBulletCE (def ThingDef/Bullet_CMC_30x390mm_Base)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_CMC_30x390mm_APDS)
+  ParentName introuvable : SpacerAmmoBase (def ThingDef/Ammo_Ammo_45x50mmMTPG_Base)
+  ParentName introuvable : BaseBulletCE (def ThingDef/Bullet_Ammo_45x50mmMTPG_Base)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_Ammo_45x50mmMTPG_HE)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_Ammo_45x50mmMTPG_S)
+  ParentName introuvable : HeavyAmmoBase (def ThingDef/Ammo_CMC_Ammo_45x630mm_Base)
+  ParentName introuvable : BaseBulletCE (def ThingDef/Bullet_CMC_Ammo_45x630mm_Base)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_CMC_Ammo_45x630mm_APHE)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_CMC_Ammo_45x630mm_APDS-EMP)
+  ParentName introuvable : MediumAmmoBase (def ThingDef/Ammo_CMC_4x20mmAmmo_Base)
+  ParentName introuvable : BaseBulletCE (def ThingDef/Bullet_CMC_4x20mmAmmo_Base)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_CMC_4x20mmAmmo_Regular)
+  ParentName introuvable : SmallAmmoBase (def ThingDef/Ammo_CMC_4x20mmsmartAmmo_Base)
+  ParentName introuvable : BaseBulletCE (def ThingDef/Bullet_CMC_4x20mmsmartAmmo_Base)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_CMC_4x20mmsmartAmmo_Regular)
+  ParentName introuvable : SpacerSmallAmmoBase (def ThingDef/6x36mmElectromagneticBase)
+  ParentName introuvable : BaseBulletCE (def ThingDef/Base6x36mmElectromagneticBullet)
+  ParentName introuvable : ChargeAmmoRecipeBase (def RecipeDef/MakeAmmo_6x36mmElectromagnetic_AP)
+  ParentName introuvable : ChargeAmmoRecipeBase (def RecipeDef/MakeAmmo_6x36mmElectromagnetic_Ion)
+  ParentName introuvable : SpacerSmallAmmoBase (def ThingDef/6x36mmElectromagneticSmartBase)
+  ParentName introuvable : BaseBulletCE (def ThingDef/Base6x36mmElectromagneticSmartBullet)
+  ParentName introuvable : ChargeAmmoRecipeBase (def RecipeDef/MakeAmmo_6x36mmElectromagneticS_AP)
+  ParentName introuvable : ChargeAmmoRecipeBase (def RecipeDef/MakeAmmo_6x36mmElectromagneticS_Ion)
+  ParentName introuvable : SpacerAmmoBase (def ThingDef/8x50mmElectromagneticBase)
+  ParentName introuvable : BaseBulletCE (def ThingDef/Base8x50mmElectromagneticBullet)
+  ParentName introuvable : ChargeAmmoRecipeBase (def RecipeDef/MakeAmmo_8x50mmElectromagnetic_AP)
+  ParentName introuvable : ChargeAmmoRecipeBase (def RecipeDef/MakeAmmo_8x50mmElectromagnetic_Ion)
+  ParentName introuvable : SpacerMediumAmmoBase (def ThingDef/Ammo_8x50mmMTSmart_Base)
+  ParentName introuvable : BaseBulletCE (def ThingDef/Bullet_8x50mmMTSmart_Base)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_8x50mmMTSmart_Regular)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_8x50mmMTSmart_HE)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_8x50mmMTSmart_ATB)
+  ParentName introuvable : SpacerSmallAmmoBase (def ThingDef/CT_ShuttleAmmo_6mmAP)
+  ParentName introuvable : SpacerMediumAmmoBase (def ThingDef/CT_ShuttleAmmo_40mmAPHE)
+  ParentName introuvable : BaseBulletCE (def ThingDef/CT_Shuttle_CE_Projectile_6mmAP)
+  ParentName introuvable : BaseBulletCE (def ThingDef/CT_Shuttle_CE_Projectile_40mmAPHE)

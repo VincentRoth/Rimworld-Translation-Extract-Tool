@@ -1,0 +1,50 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Fusion reactor -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <DMSE_FusionCore.label>réacteur à fusion</DMSE_FusionCore.label>
+
+  <!-- EN: A highly mature compact tokamak fusion reactor, commonly found in colonial fleets and ships used in the Enlightened World, has a built-in supercritical carbon dioxide turbine to provide power for its own cycle and ship equipment. However, its most crucial function is to preheat the ship's nuclear thermal propulsion system so that it can reach its maximum design power to move small-mass celestial bodies. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMSE_FusionCore.description>Un réacteur à fusion tokamak compact très abouti, couramment utilisé dans les flottes coloniales et les vaisseaux du monde éclairé, doté d'une turbine à dioxyde de carbone supercritique intégrée pour alimenter son propre cycle et l'équipement du vaisseau. Mais sa fonction la plus cruciale est de préchauffer le système de propulsion nucléothermique du vaisseau afin qu'il atteigne sa puissance maximale de conception pour déplacer des corps célestes de petite masse.</DMSE_FusionCore.description>
+
+  <!-- EN: Chemfuel -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <DMSE_FuelSiloTank.comps.CompRefuelable.fuelLabel>Chemfuel</DMSE_FuelSiloTank.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Chemfuel -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <DMSE_FuelSiloTank.comps.CompRefuelable.fuelGizmoLabel>Chemfuel</DMSE_FuelSiloTank.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: chemfuel silo -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <DMSE_FuelSiloTank.label>silo de chemfuel</DMSE_FuelSiloTank.label>
+
+  <!-- EN: A large storage tank for storing liquid fuels uses multiple layers of metal plates and special alloys to store pressurized liquefied fuel within the tank. It provides robust protection while also holding a large amount of fuel. supplie for thrusters on a gravship. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMSE_FuelSiloTank.description>Un grand réservoir de stockage de carburants liquides, employant plusieurs couches de plaques métalliques et d'alliages spéciaux pour stocker du carburant liquéfié sous pression. Il offre une protection robuste tout en contenant une grande quantité de carburant, et alimente les propulseurs d'un vaisseau gravitationnel.</DMSE_FuelSiloTank.description>
+
+  <!-- EN: rocket booster -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <DMSE_SolidRocketThruster.label>propulseur à poudre</DMSE_SolidRocketThruster.label>
+
+  <!-- EN: A simple and reliable disposable thruster. It provides thrust by premixing fuel and oxidizer into a solid propellant grain, which burns upon ignition to generate high-temperature gas. It has a rapid start-up capability. It is commonly used as a rocket booster or initial propulsion for strategic missiles on many pre-spacer planets, and is also frequently used as a temporary range extension for small and medium-sized ships during suborbital flight. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMSE_SolidRocketThruster.description>Un propulseur jetable simple et fiable. Il fournit de la poussée en prémélangeant carburant et comburant en un bloc de propergol solide, qui brûle à l'allumage pour produire un gaz à haute température. Il démarre très rapidement. On l'utilise couramment comme propulseur d'appoint ou propulsion initiale de missiles stratégiques sur de nombreuses planètes pré-spatiales, et aussi souvent comme extension temporaire de portée pour les vaisseaux petits et moyens en vol suborbital.</DMSE_SolidRocketThruster.description>
+
+  <!-- EN: Nuclear thermal thruster -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <DMSE_NuclearThruster.label>propulseur nucléothermique</DMSE_NuclearThruster.label>
+
+  <!-- EN: A heavy nuclear-thermal rocket thruster that generates thrust by heating liquid hydrogen through nuclear Fusion. Its specific impulse is more than twice that of conventional chemical rockets. These high-thrust engines are commonly used on interstellar tugs to perform major orbital transfers for massive platforms. Because launch operation produces substantial radioactive contamination, this engine is designed for non-atmospheric use only.\n\nBefore the Tanaka-Johnson drive was introduced, humanity used this class of thruster to accelerate the first sublight ship to the Alpha Centauri system to 20% of light speed, and received the first selfie from outside the Solar System ten years later. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMSE_NuclearThruster.description>Un lourd propulseur-fusée nucléothermique qui génère de la poussée en chauffant de l'hydrogène liquide par fusion nucléaire. Son impulsion spécifique est plus de deux fois celle des fusées chimiques conventionnelles. Ces moteurs à forte poussée sont couramment utilisés sur les remorqueurs interstellaires pour effectuer d'importants transferts orbitaux de plateformes massives. Comme son lancement produit une contamination radioactive importante, ce moteur est conçu pour un usage hors atmosphère uniquement.\n\nAvant l'introduction du propulseur Tanaka-Johnson, l'humanité employait cette classe de propulseurs pour accélérer à 20 % de la vitesse de la lumière le premier vaisseau sous-luminique vers le système Alpha du Centaure, et reçut dix ans plus tard le premier selfie pris hors du système solaire.</DMSE_NuclearThruster.description>
+
+</LanguageData>

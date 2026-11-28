@@ -1,0 +1,50 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Wall Charge Minigun Turret -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <WallChargeMinigunTurret.label>tourelle murale minigun à impulsion</WallChargeMinigunTurret.label>
+
+  <!-- EN: An upgraded minigun using plasteel and materials commonly found on glitterworlds. The principle of its mechanics is built upon the mechanoid blasters used on centipedes, built to kill opponents through volume of fire, as such, accuracy is a luxury. Consumes a lot of power.\n	\nIts barrel needs replacing after extreme use, but the gun itself is reinforced so it will not explode. It is best in open areas where enemies can't hide behind solid cover like walls. Its dumb AI brain can't be directly controlled, so take extra care of friendly fire. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <WallChargeMinigunTurret.description>Une minigun améliorée avec du plastacier et des matériaux courants dans les mondes avancés. Son mécanisme s'inspire des centipèdes blasters, conçus pour tuer par le volume de feu : la précision y est un luxe. Consomme beaucoup d'électricité.\n\nSon canon doit être remplacé après un usage intensif, mais l'arme est renforcée et n'explose pas. Elle convient surtout aux zones dégagées où les ennemis ne peuvent pas se cacher derrière un couvert solide comme un mur. Son IA rudimentaire ne peut pas être contrôlée directement : attention aux tirs amis.</WallChargeMinigunTurret.description>
+
+  <!-- EN: Shots until barrel change -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <WallChargeMinigunTurret.comps.CompRefuelable.fuelLabel>Tirs avant changement de canon</WallChargeMinigunTurret.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Barrel durability -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <WallChargeMinigunTurret.comps.CompRefuelable.fuelGizmoLabel>Durabilité du canon</WallChargeMinigunTurret.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Needs new barrel -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <WallChargeMinigunTurret.comps.CompRefuelable.outOfFuelMessage>Nécessite un nouveau canon</WallChargeMinigunTurret.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: Wall Charge Minigun Turret Bullet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~45 car. (EN: 33) max=45 soft -->
+  <Bullet_WallChargeMinigunTurret.label>balle de tourelle murale minigun à impulsion</Bullet_WallChargeMinigunTurret.label>
+
+  <!-- EN: Wall Charge Minigun Turret Gun -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
+  <Wall_ChargeMinigun_Turret_Gun.label>arme de tourelle murale minigun à impulsion</Wall_ChargeMinigun_Turret_Gun.label>
+
+  <!-- EN: A simple automatic gun made to be mounted on a turret. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <Wall_ChargeMinigun_Turret_Gun.description>Une arme automatique simple conçue pour être montée sur une tourelle.</Wall_ChargeMinigun_Turret_Gun.description>
+
+  <!-- EN: Wall Charge Minigun Turret Gun -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~41 car. (EN: 30) max=41 -->
+  <Wall_ChargeMinigun_Turret_Gun.verbs.Verb_Shoot.label>arme de tourelle murale minigun à impulsion</Wall_ChargeMinigun_Turret_Gun.verbs.Verb_Shoot.label>
+
+</LanguageData>

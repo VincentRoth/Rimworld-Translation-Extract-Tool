@@ -1,0 +1,20 @@
+﻿Mod : 1trickPwnyta's Biotech Patch [biotechpatch.1trickpwnyta]  — version jeu 1.6
+Entrées defs : 0, Keyed : 45
+Note : Defs du mod : 0 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  1trickPwnyta's Biotech Patch/Patch_Precepts_ChildLabor.xml: BiotechPatch.PatchOperationReplaceIf  xpath=/Defs/PreceptDef[defName="ChildLabor_Encouraged"]/comps/li[thought="ChildLabor_Encouraged_ChildAssignedRecreation"]/description
+  1trickPwnyta's Biotech Patch/Patch_Precepts_ChildLabor.xml: BiotechPatch.PatchOperationReplaceIf  xpath=/Defs/ThoughtDef[defName="ChildLabor_Encouraged_ChildAssignedRecreation"]/workerClass
+  1trickPwnyta's Biotech Patch/Patch_Precepts_ChildLabor.xml: BiotechPatch.PatchOperationReplaceIf  xpath=/Defs/ThoughtDef[defName="ChildLabor_Encouraged_ChildAssignedRecreation"]/stages/li[label="children assigned recreation"]/label
+  1trickPwnyta's Biotech Patch/Patch_Thoughts_Memory_Misc.xml: BiotechPatch.PatchOperationAddIf  xpath=/Defs/ThoughtDef[defName="SoakingWet"]
+  1trickPwnyta's Biotech Patch/Patch_Thoughts_Memory_Misc.xml: BiotechPatch.PatchOperationAddIf  xpath=/Defs/ThoughtDef[defName="SoakingWet"]/nullifyingGenes
+  1trickPwnyta's Biotech Patch/Patch_WorkGivers.xml: BiotechPatch.PatchOperationReplaceIf  xpath=/Defs/WorkGiverDef[defName="CarryToGrowthVat"]/verb
+  1trickPwnyta's Biotech Patch/Patch_WorkGivers.xml: BiotechPatch.PatchOperationReplaceIf  xpath=/Defs/WorkGiverDef[defName="CarryToGrowthVat"]/gerund
+
+== Avertissements ==
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_Intro_Wimp.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_PawnLend.xml

@@ -1,0 +1,211 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: base cost from tech level -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <UWU_BaseCostFromTechLevel.label>TODO</UWU_BaseCostFromTechLevel.label>
+
+  <!-- EN: Provides a fallback base cost derived from the weapon's tech level. Ensures all weapons have a customization cost even if they lack a craftable recipe. Neolithic uses wood, medieval uses steel, industrial uses steel and components, and spacer and above use plasteel and advanced components -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <UWU_BaseCostFromTechLevel.description>TODO</UWU_BaseCostFromTechLevel.description>
+
+  <!-- EN: base cost from recipe -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <UWU_BaseCostFromRecipe.label>TODO</UWU_BaseCostFromRecipe.label>
+
+  <!-- EN: Replaces the tech-level fallback with the weapon's actual crafting recipe costs, including both fixed ingredients and stuff costs. Only acts when the weapon has a craftable base definition. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <UWU_BaseCostFromRecipe.description>TODO</UWU_BaseCostFromRecipe.description>
+
+  <!-- EN: quality multiplier -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <UWU_QualityMultiplier.label>TODO</UWU_QualityMultiplier.label>
+
+  <!-- EN: Scales costs based on weapon quality. Higher-quality weapons cost more to customize. Includes the base 50% cost fraction so each trait costs half the weapon's full recipe value before quality scaling. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <UWU_QualityMultiplier.description>TODO</UWU_QualityMultiplier.description>
+
+  <!-- EN: rarity multiplier -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <UWU_RarityMultiplier.label>TODO</UWU_RarityMultiplier.label>
+
+  <!-- EN: Scales costs by how rare the trait is. A trait that appears half as often as a common one costs twice as much to fit, and the increase is capped there. Negative traits are not scaled. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <UWU_RarityMultiplier.description>TODO</UWU_RarityMultiplier.description>
+
+  <!-- EN: negative trait material downgrade -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~45 car. (EN: 33) max=45 -->
+  <UWU_NegativeDowngrade.label>TODO</UWU_NegativeDowngrade.label>
+
+  <!-- EN: Downgrades cost materials by one technology level for negative traits. Spacer components become industrial, plasteel becomes steel, steel becomes wood. Reflects that negative modifications use cruder, cheaper techniques. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <UWU_NegativeDowngrade.description>TODO</UWU_NegativeDowngrade.description>
+
+  <!-- EN: toxic component swap -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <UWU_ToxSwap.label>TODO</UWU_ToxSwap.label>
+
+  <!-- EN: Replaces components with herbal medicine (3x the component count), reflecting the organic toxins needed. Weapons whose costs carry no components instead add herbal medicine scaled to the weapon's crafting complexity. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <UWU_ToxSwap.description>TODO</UWU_ToxSwap.description>
+
+  <!-- EN: incendiary component swap -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <UWU_IncendiarySwap.label>TODO</UWU_IncendiarySwap.label>
+
+  <!-- EN: Replaces components with chemfuel (10x the component count), reflecting the volatile fuel needed. Advanced components count as components here. Weapons whose costs carry no components instead add chemfuel scaled to the weapon's crafting complexity. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <UWU_IncendiarySwap.description>TODO</UWU_IncendiarySwap.description>
+
+  <!-- EN: EMP value split -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <UWU_EmpSplit.label>TODO</UWU_EmpSplit.label>
+
+  <!-- EN: Removes spacer components, then converts 70% of base material costs into industrial components by market value, representing the electronic parts needed for EMP modifications. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <UWU_EmpSplit.description>TODO</UWU_EmpSplit.description>
+
+  <!-- EN: lightweight swap -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <UWU_Lightweight.label>TODO</UWU_Lightweight.label>
+
+  <!-- EN: Replaces 40% of wood costs with birdskin, representing the featherwork used to lighten wooden weapons. Weapons with no wood in their costs are unaffected. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <UWU_Lightweight.description>TODO</UWU_Lightweight.description>
+
+  <!-- EN: flarestriker value split -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <UWU_Flarestriker.label>TODO</UWU_Flarestriker.label>
+
+  <!-- EN: Converts 70% of base material costs into bioferrite by market value, reflecting the exotic fuel source needed for flare launchers. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <UWU_Flarestriker.description>TODO</UWU_Flarestriker.description>
+
+  <!-- EN: heavy scrap flat cost -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <UWU_HeavyScrap.label>TODO</UWU_HeavyScrap.label>
+
+  <!-- EN: Replaces all costs with a single steel slag chunk. Scrap modifications are crude and cheap — just bolt on some junk. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <UWU_HeavyScrap.description>TODO</UWU_HeavyScrap.description>
+
+  <!-- EN: charge weapons (category-gated) -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~43 car. (EN: 31) max=43 -->
+  <UWU_ChargeCategoryGated.label>TODO</UWU_ChargeCategoryGated.label>
+
+  <!-- EN: Converts all costs into advanced components by market value for charge-type weapon traits, representing the spacer technology required for pulse and beam modifications. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <UWU_ChargeCategoryGated.description>TODO</UWU_ChargeCategoryGated.description>
+
+  <!-- EN: charge weapons (unconditional) -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~41 car. (EN: 30) max=41 -->
+  <UWU_ChargeUnconditional.label>TODO</UWU_ChargeUnconditional.label>
+
+  <!-- EN: Converts all costs into advanced components by market value for traits involving advanced spacer technology, regardless of weapon category. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <UWU_ChargeUnconditional.description>TODO</UWU_ChargeUnconditional.description>
+
+  <!-- EN: akimbo cost multiplier -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <UWU_Akimbo.label>TODO</UWU_Akimbo.label>
+
+  <!-- EN: Doubles all costs to reflect that akimbo adds a second rendered weapon and doubles the fire rate. This counteracts the base 50% cost fraction to bring the total to full recipe cost. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <UWU_Akimbo.description>TODO</UWU_Akimbo.description>
+
+  <!-- EN: oversized cost multiplier -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <UWU_Oversized.label>TODO</UWU_Oversized.label>
+
+  <!-- EN: Increases all costs by half. An oversized weapon is simply more weapon, and modifying it takes more material. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <UWU_Oversized.description>TODO</UWU_Oversized.description>
+
+  <!-- EN: grip component removal -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <UWU_Grip.label>TODO</UWU_Grip.label>
+
+  <!-- EN: Removes industrial and spacer components from the cost. Grip modifications are simple mechanical adjustments that don't require complex parts. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <UWU_Grip.description>TODO</UWU_Grip.description>
+
+  <!-- EN: comfort material conversion -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <UWU_Comfort.label>TODO</UWU_Comfort.label>
+
+  <!-- EN: Converts half of all cost materials to thrumbofur by count, reflecting the luxurious padding and wrapping used for comfort modifications. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <UWU_Comfort.description>TODO</UWU_Comfort.description>
+
+  <!-- EN: ornamental conversion -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <UWU_Ornamental.label>TODO</UWU_Ornamental.label>
+
+  <!-- EN: Removes components, then converts half of remaining costs to silver by count. Ornamental work is decorative craftsmanship, not technical engineering. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <UWU_Ornamental.description>TODO</UWU_Ornamental.description>
+
+  <!-- EN: metal fittings swap -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <UWU_MetalFittings.label>TODO</UWU_MetalFittings.label>
+
+  <!-- EN: Swaps 40% of the weapon's material for the metal its fittings are made of: steel for weapons of industrial tech level and below, plasteel for spacer and above. Serrations, spikes, studs and weights are metal parts fixed onto the base weapon. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <UWU_MetalFittings.description>TODO</UWU_MetalFittings.description>
+
+  <!-- EN: blood hemogen surcharge -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <UWU_Blood.label>TODO</UWU_Blood.label>
+
+  <!-- EN: Adds 10 hemogen packs on top of the computed cost for blood-themed traits. The hemogen is consumed for good: removing the trait refunds none of it. Without Biotech this rule does nothing. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <UWU_Blood.description>TODO</UWU_Blood.description>
+
+  <!-- EN: inlay component removal -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <UWU_Inlay.label>TODO</UWU_Inlay.label>
+
+  <!-- EN: Removes industrial and spacer components from the cost. Inlays are purely cosmetic modifications that require only raw materials, not complex parts. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <UWU_Inlay.description>TODO</UWU_Inlay.description>
+
+  <!-- EN: material override fallback -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <UWU_MaterialOverride.label>TODO</UWU_MaterialOverride.label>
+
+  <!-- EN: Detects material names in the trait label (e.g. "gold" in "Gold Inlay") and replaces raw resource costs with an equal market value of that material. Acts as a catch-all for traits without a specific thematic rule. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <UWU_MaterialOverride.description>TODO</UWU_MaterialOverride.description>
+
+  <!-- EN: cost material pruning -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <UWU_CostPrune.label>TODO</UWU_CostPrune.label>
+
+  <!-- EN: Limits the cost to at most 3 material types to prevent UI overflow. When there are more than 3, the cheapest materials by unit price are trimmed first. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <UWU_CostPrune.description>TODO</UWU_CostPrune.description>
+
+</LanguageData>

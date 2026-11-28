@@ -1,0 +1,123 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>questName->[lodgerIndef] desires a Museum Exhibit</li>
+    <li>lodgerIndef->a royal</li>
+    <li>lodgerIndef->a noble</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [lodgerIndef] -->
+  <VFEE_ArtExhibit.questNameRules.rulesStrings>
+    <li>questName-&gt;[lodgerIndef] réclame une exposition</li>
+    <li>lodgerIndef-&gt;la royauté</li>
+    <li>lodgerIndef-&gt;la noblesse</li>
+  </VFEE_ArtExhibit.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>lodgersLabel->noble</li>
+    <li>lodgersLabelPlural->nobles</li>
+    <li>lodgersDef(nobleCount==1)->[lodgers0_nameDef]</li>
+    <li>lodgersDef(nobleCount>=2)->the [lodgersLabelPlural]</li>
+    <li>joinerEnding->You'll be able to direct [lodgersDef] the same way you direct your own colonists.[specialNeedsExplanation]</li>
+    <li>theirHisHer(nobleCount==1)->[lodgers0_possessive]</li>
+    <li>theirHisHer(nobleCount>=2)->their</li>
+    <li>lodgersPronoun(nobleCount==1)->[lodgers0_pronoun]</li>
+    <li>lodgersPronoun(nobleCount>=2)->they</li>
+    <li>lodgersWasWere(nobleCount==1)->was</li>
+    <li>lodgersWasWere(nobleCount>=2)->were</li>
+    <li>appreciateAppreciates(nobleCount==1)->appreciates</li>
+    <li>appreciateAppreciates(nobleCount>=2)->appreciate</li>
+    <li>questDescription->[asker_nameFull], a [asker_royalTitleInCurrentFaction] of the [asker_faction_name] would like to come over with a few other noble people and gaze upon the exhibits in your museum. [asker_pronoun] requests [colonyHost_nameFull] hosts the occasion. This is a great opportunity for noble gossip and to build relations with other members of the imperial nobility.\nYou are required to have a gallery present in your colony. If at any point the gallery is destroyed, the museum exhibition will be called off.\n[asker_nameFull] has forwarded you a list of nobility that was invited to the exhibit and will arrive in the shuttle:\n[noblesDetailList]\n\nYou will need to make sure the guests are safe and comfortable during the exhibition. If anything happens to any of the guests, the museum exhibition will be cancelled.\nDeserters might use this opportunity to launch an assassination attempt.</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [lodgers0_nameDef] [lodgersLabelPlural] [lodgersDef] [specialNeedsExplanation] [lodgers0_possessive] [lodgers0_pronoun] [asker_nameFull] [asker_royalTitleInCurrentFaction] [asker_faction_name] [asker_pronoun] [colonyHost_nameFull] [noblesDetailList] -->
+  <VFEE_ArtExhibit.questDescriptionAndNameRules.rulesStrings>
+    <li>lodgersLabel-&gt;noble</li>
+    <li>lodgersLabelPlural-&gt;nobles</li>
+    <li>lodgersDef(nobleCount==1)-&gt;[lodgers0_nameDef]</li>
+    <li>lodgersDef(nobleCount&gt;=2)-&gt;les [lodgersLabelPlural]</li>
+    <li>joinerEnding-&gt;Vous pourrez contrôler [lodgersDef] de la même façon que vos propres colons.[specialNeedsExplanation]</li>
+    <li>theirHisHer(nobleCount==1)-&gt;son</li>
+    <li>theirHisHer(nobleCount&gt;=2)-&gt;leur</li>
+    <li>lodgersPronoun(nobleCount==1)-&gt;[lodgers0_pronoun]</li>
+    <li>lodgersPronoun(nobleCount&gt;=2)-&gt;ils</li>
+    <li>lodgersWasWere(nobleCount==1)-&gt;était</li>
+    <li>lodgersWasWere(nobleCount&gt;=2)-&gt;étaient</li>
+    <li>appreciateAppreciates(nobleCount==1)-&gt;apprécie</li>
+    <li>appreciateAppreciates(nobleCount&gt;=2)-&gt;apprécient</li>
+    <li>questDescription-&gt;[asker_nameFull], [asker_royalTitleInCurrentFaction] de la faction [asker_faction_name], aimerait venir avec d'autres nobles pour admirer les expositions de votre musée. [asker_pronoun] demande que [colonyHost_nameFull] organise l'événement. C'est une excellente occasion d'échanger des ragots entre nobles et de nouer des relations avec d'autres membres de la noblesse impériale.\nVotre colonie doit posséder une galerie. Si la galerie est détruite à un moment quelconque, l'exposition sera annulée.\n[asker_nameFull] vous a transmis la liste des nobles invités à l'exposition, qui arriveront en navette :\n[noblesDetailList]\n\nVous devrez veiller à la sécurité et au confort des invités pendant l'exposition. S'il arrive quoi que ce soit à l'un d'eux, l'exposition sera annulée.\nDes déserteurs pourraient profiter de l'occasion pour lancer une tentative d'assassinat.</li>
+  </VFEE_ArtExhibit.questDescriptionAndNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>decidedToLeave->Your guests are leaving immediately, and will not remember this event fondly!</li>
+    <li>oneOfThe->one of the nobles you invited to the museum exhibit exhibit</li>
+    <li>questOver->The quest '[resolvedQuestName]' is over.</li>
+    <li>CeremonyFailedLetterLabel->Museum Exhibit failed</li>
+    <li>CeremonyFailedLetterText->[asker_nameFull] is disappointed by your failure to make for an enjoyable exhibit. [asker_pronoun] is leaving with [asker_possessive] guests.</li>
+    <li>CeremonyTimeoutLetterLabel->Museum Exhibit failed</li>
+    <li>CeremonyTimeoutLetterText->[asker_nameFull] has grown tired of waiting for you to start the exhibit. [asker_pronoun] is leaving with [asker_possessive] guests.</li>
+    <li>letterIntroArrested->You arrested {SUBJECT_definite}, [oneOfThe].</li>
+    <li>lodgerArrestedLeaveMapLetterLabel->[lodgersLabel] arrested: Departure</li>
+    <li>lodgerArrestedLeaveMapLetterText->[letterIntroArrested]\n\n[decidedToLeave]</li>
+    <li>letterIntroDeath->{SUBJECT_definite}, [oneOfThe], has died.</li>
+    <li>lodgerDiedLeaveMapLetterLabel->[lodgersLabel] died: Departure</li>
+    <li>lodgerDiedLeaveMapLetterText->[letterIntroDeath]\n\n[decidedToLeave]</li>
+    <li>letterIntroViolated->{SUBJECT_definite}, [oneOfThe], was violated by surgery.</li>
+    <li>lodgerSurgeryVioLeaveMapLetterLabel->[lodgersLabel] violated: Departure</li>
+    <li>lodgerSurgeryVioLeaveMapLetterText->[letterIntroViolated]\n\n[decidedToLeave]</li>
+    <li>letterIntroKidnapped->{SUBJECT_definite}, [oneOfThe], was kidnapped.</li>
+    <li>lodgerKidnappedLeaveMapLetterLabel->[lodgersLabel] kidnapped: Departure</li>
+    <li>lodgerKidnappedLeaveMapLetterText->[letterIntroKidnapped]\n\n[decidedToLeave]</li>
+    <li>letterIntroBanished->{SUBJECT_definite}, [oneOfThe], was banished.</li>
+    <li>lodgerBanishedLeaveMapLetterLabel->[lodgersLabel] banished: Departure</li>
+    <li>lodgerBanishedLeaveMapLetterText->[letterIntroBanished]\n\n[decidedToLeave]</li>
+    <li>letterIntroPsychicRitualTarget->{SUBJECT_definite}, [oneOfThe], was the target of a psychic ritual.</li>
+    <li>lodgerPsychicRitualTargetLabel->[lodgersLabel] violated: Departure</li>
+    <li>lodgerPsychicRitualTargetText->[letterIntroPsychicRitualTarget]\n\n[decidedToLeave]</li>
+    <li>ShuttleDestroyedIntro->The shuttle has been destroyed.</li>
+    <li>ShuttleDestroyedLabel->Shuttle destroyed: Museum Exhibt Cancelled</li>
+    <li>ShuttleDestroyedText->[ShuttleDestroyedIntro]\n\n[decidedToLeave]</li>
+    <li>raidArrivedLetterLabel->Deserter assassination attempt</li>
+    <li>raidArrivedLetterText->A group of deserters have arrived to attempt to disrupt the art exhibit and assassinate the royals.\n\n[asker_nameFull] does not care for the threat and demands the exhibit continues! [asker_pronoun] wants you to keep them safe and deal with the "peasants".</li>
+    <li>ArtExhibitSuccessLetterLabel->Exhibit success</li>
+    <li>ArtExhibitSuccessLetterText->The shuttle has departed with [asker_nameFull] and [asker_possessive] guests. Overall the event was a success and everyone made it back safe.</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] [asker_nameFull] [asker_pronoun] [asker_possessive] {SUBJECT_definite} [oneOfThe] [lodgersLabel] [letterIntroArrested] [decidedToLeave] [letterIntroDeath] [letterIntroViolated] [letterIntroKidnapped] [letterIntroBanished] [letterIntroPsychicRitualTarget] [ShuttleDestroyedIntro] -->
+  <VFEE_ArtExhibit.questContentRules.rulesStrings>
+    <li>decidedToLeave-&gt;Vos invités partent immédiatement et garderont un mauvais souvenir de cet événement !</li>
+    <li>oneOfThe-&gt;faisant partie des nobles invités à l'exposition</li>
+    <li>questOver-&gt;La quête « [resolvedQuestName] » est terminée.</li>
+    <li>CeremonyFailedLetterLabel-&gt;Échec de l'exposition</li>
+    <li>CeremonyFailedLetterText-&gt;Vous n'avez pas su offrir une exposition agréable à [asker_nameFull], qui ne cache pas sa déception. [asker_pronoun] s'en va avec ses invités.</li>
+    <li>CeremonyTimeoutLetterLabel-&gt;Échec de l'exposition</li>
+    <li>CeremonyTimeoutLetterText-&gt;[asker_nameFull] en a assez d'attendre que vous commenciez l'exposition. [asker_pronoun] s'en va avec ses invités.</li>
+    <li>letterIntroArrested-&gt;Vous avez arrêté {SUBJECT_definite}, [oneOfThe].</li>
+    <li>lodgerArrestedLeaveMapLetterLabel-&gt;Arrestation ([lodgersLabel]) : départ</li>
+    <li>lodgerArrestedLeaveMapLetterText-&gt;[letterIntroArrested]\n\n[decidedToLeave]</li>
+    <li>letterIntroDeath-&gt;{SUBJECT_definite}, [oneOfThe], a trouvé la mort.</li>
+    <li>lodgerDiedLeaveMapLetterLabel-&gt;Décès ([lodgersLabel]) : départ</li>
+    <li>lodgerDiedLeaveMapLetterText-&gt;[letterIntroDeath]\n\n[decidedToLeave]</li>
+    <li>letterIntroViolated-&gt;{SUBJECT_definite}, [oneOfThe], a subi une opération sans son accord.</li>
+    <li>lodgerSurgeryVioLeaveMapLetterLabel-&gt;Atteinte à un invité ([lodgersLabel]) : départ</li>
+    <li>lodgerSurgeryVioLeaveMapLetterText-&gt;[letterIntroViolated]\n\n[decidedToLeave]</li>
+    <li>letterIntroKidnapped-&gt;{SUBJECT_definite}, [oneOfThe], a été victime d'un enlèvement.</li>
+    <li>lodgerKidnappedLeaveMapLetterLabel-&gt;Enlèvement ([lodgersLabel]) : départ</li>
+    <li>lodgerKidnappedLeaveMapLetterText-&gt;[letterIntroKidnapped]\n\n[decidedToLeave]</li>
+    <li>letterIntroBanished-&gt;Vous avez banni {SUBJECT_definite}, [oneOfThe].</li>
+    <li>lodgerBanishedLeaveMapLetterLabel-&gt;Bannissement ([lodgersLabel]) : départ</li>
+    <li>lodgerBanishedLeaveMapLetterText-&gt;[letterIntroBanished]\n\n[decidedToLeave]</li>
+    <li>letterIntroPsychicRitualTarget-&gt;{SUBJECT_definite}, [oneOfThe], a été la cible d'un rituel psychique.</li>
+    <li>lodgerPsychicRitualTargetLabel-&gt;Atteinte à un invité ([lodgersLabel]) : départ</li>
+    <li>lodgerPsychicRitualTargetText-&gt;[letterIntroPsychicRitualTarget]\n\n[decidedToLeave]</li>
+    <li>ShuttleDestroyedIntro-&gt;La navette a été détruite.</li>
+    <li>ShuttleDestroyedLabel-&gt;Navette détruite : exposition annulée</li>
+    <li>ShuttleDestroyedText-&gt;[ShuttleDestroyedIntro]\n\n[decidedToLeave]</li>
+    <li>raidArrivedLetterLabel-&gt;Tentative d'assassinat des déserteurs</li>
+    <li>raidArrivedLetterText-&gt;Un groupe de déserteurs est arrivé pour perturber l'exposition et assassiner les nobles.\n\n[asker_nameFull] se moque de la menace et exige que l'exposition continue ! [asker_pronoun] veut que vous assuriez la sécurité de ses invités et que vous vous occupiez des « manants ».</li>
+    <li>ArtExhibitSuccessLetterLabel-&gt;Exposition réussie</li>
+    <li>ArtExhibitSuccessLetterText-&gt;La navette est repartie avec [asker_nameFull] et ses invités. Dans l'ensemble, l'événement a été un succès et tout le monde est rentré sain et sauf.</li>
+  </VFEE_ArtExhibit.questContentRules.rulesStrings>
+
+</LanguageData>

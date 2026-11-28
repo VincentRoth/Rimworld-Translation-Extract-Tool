@@ -1,0 +1,26 @@
+﻿Mod : Generally More Research [ferny.generallymoreresearch]  — version jeu 1.6
+Entrées defs : 140, Keyed : 0
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Milk Pipe Network, Dubs Skylights, [sbz] Cryogenic Tank, White Noise, Shuttle Dock, Dryads & Gauranlen Trees Reworked, Bioform Matrix, Vanilla Chemfuel Expanded, Vanilla Brewing Expanded, Vanilla Recycling Expanded, Vanilla Trading Expanded, Vanilla Furniture Expanded, Vanilla Furniture Expanded - Spacer Module, Vanilla Factions Expanded - Medieval 2, T's Conversion Staff, RimJoust, Dynamic Effects Forge, Uranium Buffer Pipe Network (Formerly: VQE Generator - Pipe Network Compat), Dark Psychic Rituals: The Following, Vanilla Factions Expanded - Tribals, Epochs - Pyrinth, Vanilla Vehicles Expanded
+Note : Defs du mod : 134 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 6
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 128 entrées en plus du mod seul
+Note : Aucun dossier Languages/English/Keyed dans le mod.
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+   140  ResearchProjectDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Giddy-Up 2 - Continued/BiotechOffsets.xml: GiddyUp.PatchOperationDrawingOffset
+  Giddy-Up 2 - Continued/CoreOffsets.xml: GiddyUp.PatchOperationDrawingOffset
+  Giddy-Up 2 - Continued/IdeologyOffsets.xml: GiddyUp.PatchOperationDrawingOffset
+  Giddy-Up 2 - Continued/OdysseyOffsets.xml: GiddyUp.PatchOperationDrawingOffset
+  Vehicle Framework/Paratroopers.xml: Vehicles.PatchOperationFeature
+  Vehicle Framework/VehicleTraderStock.xml: Vehicles.PatchOperationFeature
+
+== Types de def introuvables (DLL absente ?) ==
+  AchievementsExpanded.AchievementTabDef (mod vanillaexpanded.vbrewe) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementDef (mod vanillaexpanded.vbrewe) : type introuvable, repli sur les champs usuels
+
+== Avertissements ==
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_Intro_Wimp.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_PawnLend.xml

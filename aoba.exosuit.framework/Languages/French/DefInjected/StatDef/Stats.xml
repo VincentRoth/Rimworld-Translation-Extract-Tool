@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: module slot -->
+  <!-- Contexte: StatDef : nom de statistique affiché à gauche de la valeur (fiche d'objet, panneaux de stats, onglets du châssis/équipement) - la valeur est sur la même ligne : rester COURT -->
+  <!-- Limite: ~22 car. (EN: 11) max=22 -->
+  <MF_Stat_Module.label>emplacement de module</MF_Stat_Module.label>
+
+  <!-- EN: the taken slot of this module, a module might take multiple slots. -->
+  <!-- Contexte: StatDef : infobulle de la statistique (survol), longueur libre -->
+  <MF_Stat_Module.description>l'emplacement occupé par ce module ; un module peut occuper plusieurs emplacements.</MF_Stat_Module.description>
+
+  <!-- EN: slot user -->
+  <!-- Contexte: StatDef : nom de statistique affiché à gauche de la valeur (fiche d'objet, panneaux de stats, onglets du châssis/équipement) - la valeur est sur la même ligne : rester COURT -->
+  <!-- Limite: ~22 car. (EN: 9) max=22 -->
+  <MF_Stat_Slot.label>modules présents</MF_Stat_Slot.label>
+
+  <!-- EN: the modules using this slot, will include module that taken multiple slots. -->
+  <!-- Contexte: StatDef : infobulle de la statistique (survol), longueur libre -->
+  <MF_Stat_Slot.description>les modules utilisant cet emplacement, y compris les modules qui occupent plusieurs emplacements.</MF_Stat_Slot.description>
+
+  <!-- EN: Flight range -->
+  <!-- Contexte: StatDef : nom de statistique affiché à gauche de la valeur (fiche d'objet, panneaux de stats, onglets du châssis/équipement) - la valeur est sur la même ligne : rester COURT -->
+  <!-- Limite: ~22 car. (EN: 12) max=22 -->
+  <MF_FlightRange.label>portée de vol</MF_FlightRange.label>
+
+  <!-- EN: The maximum flight distance. -->
+  <!-- Contexte: StatDef : infobulle de la statistique (survol), longueur libre -->
+  <MF_FlightRange.description>La distance de vol maximale.</MF_FlightRange.description>
+
+  <!-- EN: {0} -->
+  <!-- Contexte: StatDef : format d'affichage de la valeur (garder {0} et l'unité courte) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~6 car. (EN: 3) max=6 -->
+  <MF_FlightRange.formatString>{0}</MF_FlightRange.formatString>
+
+  <!-- EN: Exosuit move speed -->
+  <!-- Contexte: StatDef : nom de statistique affiché à gauche de la valeur (fiche d'objet, panneaux de stats, onglets du châssis/équipement) - la valeur est sur la même ligne : rester COURT -->
+  <!-- Limite: ~22 car. (EN: 18) max=22 -->
+  <ExosuitMoveSpeed.label>vitesse d'exosuit</ExosuitMoveSpeed.label>
+
+  <!-- EN: Movement speed provided by exosuit modules. -->
+  <!-- Contexte: StatDef : infobulle de la statistique (survol), longueur libre -->
+  <ExosuitMoveSpeed.description>Vitesse de déplacement fournie par les modules d'exosuit.</ExosuitMoveSpeed.description>
+
+  <!-- EN: {0} c/s -->
+  <!-- Contexte: StatDef : format d'affichage de la valeur (garder {0} et l'unité courte) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <ExosuitMoveSpeed.formatString>{0} c/s</ExosuitMoveSpeed.formatString>
+
+</LanguageData>

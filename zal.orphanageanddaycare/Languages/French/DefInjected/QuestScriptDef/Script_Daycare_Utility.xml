@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Guest unhappy: {SUBJECT_definite} -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : {SUBJECT_definite} -->
+  <!-- FR du jeu de base : Invité mécontent : {SUBJECT_definite} -->
+  <!-- Auto (officiel) : à relire -->
+  <Util_ApplyMoodThreshold.LetterLabelGuestUnhappy.slateRef>Invité mécontent : {SUBJECT_definite}</Util_ApplyMoodThreshold.LetterLabelGuestUnhappy.slateRef>
+
+  <!-- EN: {SUBJECT_definite}, who you were charged to protect and keep happy, has been below the minimum mood of [moodThreshold] too long.\n\n[remainingWillNowLeave] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : {SUBJECT_definite} [moodThreshold] [remainingWillNowLeave] -->
+  <!-- FR du jeu de base : {SUBJECT_definite}, que vous aviez la charge de protéger et de maintenir de bonne humeur, est rest{SUBJECT_gender ? é : ée : é(e)} trop longtemps en dessous du niveau minimum d'humeur [moodThreshold].\n\n[remainingWillNowLeave] -->
+  <Util_ApplyMoodThreshold.LetterTextGuestUnhappy.slateRef>{SUBJECT_definite}, que vous deviez protéger et rendre heureu{SUBJECT_gender ? x : se}, est resté{SUBJECT_gender ? : e} trop longtemps sous l'humeur minimale de [moodThreshold].\n\n[remainingWillNowLeave]</Util_ApplyMoodThreshold.LetterTextGuestUnhappy.slateRef>
+
+</LanguageData>

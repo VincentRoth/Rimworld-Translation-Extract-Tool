@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>ExperimentNameFirstMale->Names/Experiment_First_Male</li>
+    <li>ExperimentNameFirstFemale->Names/Experiment_First_Female</li>
+    <li>ExperimentNameLast->Names/Experiment_Last</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichiers de mots (symbole->chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : les listes traduites vont dans Strings/ au même chemin. À modifier seulement pour découper une liste (féminin, élision, pluriel), comme l'officiel (GlobalUtility : BusinessType_Feminine->Words/Nouns/BusinessTypes_Feminine), en adaptant aussi rulesStrings -->
+  <VQE_ExperimentNameUtility.rulePack.rulesFiles>
+    <li>ExperimentNameFirstMale->Names/Experiment_First_Male</li>
+    <li>ExperimentNameFirstFemale->Names/Experiment_First_Female</li>
+    <li>ExperimentNameLast->Names/Experiment_Last</li>
+  </VQE_ExperimentNameUtility.rulePack.rulesFiles>
+
+  <!-- EN: 
+    <li>r_first_name->[ExperimentNameFirstMale]</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [ExperimentNameFirstMale] -->
+  <VQE_ExperimentMaleNames.rulePack.rulesStrings>
+    <li>TODO</li>
+  </VQE_ExperimentMaleNames.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>r_first_name->[ExperimentNameFirstFemale]</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [ExperimentNameFirstFemale] -->
+  <VQE_ExperimentFemaleNames.rulePack.rulesStrings>
+    <li>TODO</li>
+  </VQE_ExperimentFemaleNames.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>r_last_name->[ExperimentNameLast]</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [ExperimentNameLast] -->
+  <VQE_ExperimentLastNames.rulePack.rulesStrings>
+    <li>TODO</li>
+  </VQE_ExperimentLastNames.rulePack.rulesStrings>
+
+</LanguageData>

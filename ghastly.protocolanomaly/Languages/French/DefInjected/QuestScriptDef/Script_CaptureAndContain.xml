@@ -1,0 +1,93 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>questName->The [anomaly] [containment]</li>
+    <li>questName->[anomaly] [containment]</li>
+    <li>questName->[asker_nameDef]'s [containment]</li>
+    <li>containment->Containment</li>
+    <li>containment->Capture</li>
+    <li>containment->Seizure</li>
+    <li>anomaly->Dark Entity</li>
+    <li>anomaly->Voidborn</li>
+    <li>anomaly->Aberration</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [anomaly] [containment] [asker_nameDef] -->
+  <Gha_CaptureAnomaly.questNameRules.rulesStrings>
+    <li>questName-&gt;[containment] : [anomaly]</li>
+    <li>questName-&gt;[containment] de [asker_nameDef]</li>
+    <li>containment-&gt;Confinement</li>
+    <li>containment-&gt;Capture</li>
+    <li>containment-&gt;Saisie</li>
+    <li>anomaly-&gt;entité occulte</li>
+    <li>anomaly-&gt;engeance du néant</li>
+    <li>anomaly-&gt;aberration</li>
+  </Gha_CaptureAnomaly.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription->[asker_nameFull], a [asker_royalTitleInCurrentFaction] of [asker_faction_name], has sent us a message. An entity has been tagged for capture by the [asker_faction_name], however they need time prepare the entity's platform.\n\n[asker_label] is requesting that we capture the entity and hold onto it until they are ready to contain the anomaly. [asker_label] advises that specialized equipment may be necessary to capture.</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [asker_nameFull] [asker_royalTitleInCurrentFaction] [asker_faction_name] [asker_label] -->
+  <Gha_CaptureAnomaly.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;[asker_nameFull], [asker_royalTitleInCurrentFaction] de [asker_faction_name], nous a envoyé un message. Une entité a été désignée pour être capturée par [asker_faction_name], mais il faut du temps pour préparer sa plateforme.\n\n[asker_label] nous demande de capturer l'entité et de la garder jusqu'à ce que son camp soit prêt à confiner l'anomalie. [asker_label] précise qu'un équipement spécialisé pourrait être nécessaire pour la capture.</li>
+  </Gha_CaptureAnomaly.questDescriptionRules.rulesStrings>
+
+  <!-- EN: Should depart on shuttle -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Auto (mémoire de traduction, autre mod : zal.orphanageanddaycare) : à relire -->
+  <Gha_CaptureAnomaly.root.nodes.ShuttleDelay.node.nodes.InspectString.inspectString.slateRef>Doit partir en navette</Gha_CaptureAnomaly.root.nodes.ShuttleDelay.node.nodes.InspectString.inspectString.slateRef>
+
+  <!-- EN: Shuttle arrived -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.usac.core) : à relire -->
+  <Gha_CaptureAnomaly.root.nodes.ShuttleDelay.node.nodes.Letter.label.slateRef>Navette arrivée</Gha_CaptureAnomaly.root.nodes.ShuttleDelay.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: The shuttle has arrived to collect the entity. Be sure to have it on the shuttle before it leaves in [shuttleLeaveDelayTicks_duration] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [shuttleLeaveDelayTicks_duration] -->
+  <Gha_CaptureAnomaly.root.nodes.ShuttleDelay.node.nodes.Letter.text.slateRef>La navette est arrivée pour récupérer l'entité. Veillez à la mettre à bord avant le départ de la navette dans [shuttleLeaveDelayTicks_duration].</Gha_CaptureAnomaly.root.nodes.ShuttleDelay.node.nodes.Letter.text.slateRef>
+
+  <!-- EN: Entity killed: {SUBJECT_definite} -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : {SUBJECT_definite} -->
+  <Gha_CaptureAnomaly.root.nodes.anomalyDestroyed.node.nodes.Letter.label.slateRef>Entité tuée : {SUBJECT_definite}</Gha_CaptureAnomaly.root.nodes.anomalyDestroyed.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: Entity that you were charged to capture, has died. [failLetterEndingCommon] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [failLetterEndingCommon] -->
+  <Gha_CaptureAnomaly.root.nodes.anomalyDestroyed.node.nodes.Letter.text.slateRef>L'entité que vous deviez capturer est morte. [failLetterEndingCommon]</Gha_CaptureAnomaly.root.nodes.anomalyDestroyed.node.nodes.Letter.text.slateRef>
+
+  <!-- EN: Entity lost: {SUBJECT_definite} -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : {SUBJECT_definite} -->
+  <Gha_CaptureAnomaly.root.nodes.anomalyLeftMap.node.nodes.Letter.label.slateRef>Entité perdue : {SUBJECT_definite}</Gha_CaptureAnomaly.root.nodes.anomalyLeftMap.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: Entity that you were charged to capture, is gone. [failLetterEndingCommon] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [failLetterEndingCommon] -->
+  <Gha_CaptureAnomaly.root.nodes.anomalyLeftMap.node.nodes.Letter.text.slateRef>L'entité que vous deviez capturer a disparu. [failLetterEndingCommon]</Gha_CaptureAnomaly.root.nodes.anomalyLeftMap.node.nodes.Letter.text.slateRef>
+
+  <!-- EN: Shuttle destroyed -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.usac.core) : à relire -->
+  <Gha_CaptureAnomaly.root.nodes.pickupShipThingDestroyed.node.nodes.Letter.label.slateRef>Navette détruite</Gha_CaptureAnomaly.root.nodes.pickupShipThingDestroyed.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: The shuttle sent to collect the entity has been destroyed. [failLetterEndingCommon] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [failLetterEndingCommon] -->
+  <Gha_CaptureAnomaly.root.nodes.pickupShipThingDestroyed.node.nodes.Letter.text.slateRef>La navette envoyée pour récupérer l'entité a été détruite. [failLetterEndingCommon]</Gha_CaptureAnomaly.root.nodes.pickupShipThingDestroyed.node.nodes.Letter.text.slateRef>
+
+  <!-- EN: Quest failed: [resolvedQuestName] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancienthydroponicfarmfacilities.mo) : à relire -->
+  <Gha_CaptureAnomaly.root.nodes.pickupShipThingSentUnsatisfied.node.nodes.Letter.label.slateRef>Quête échouée : [resolvedQuestName]</Gha_CaptureAnomaly.root.nodes.pickupShipThingSentUnsatisfied.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: The shuttle sent to collect the entity has departed. [failLetterEndingCommon] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [failLetterEndingCommon] -->
+  <Gha_CaptureAnomaly.root.nodes.pickupShipThingSentUnsatisfied.node.nodes.Letter.text.slateRef>La navette envoyée pour récupérer l'entité est partie. [failLetterEndingCommon]</Gha_CaptureAnomaly.root.nodes.pickupShipThingSentUnsatisfied.node.nodes.Letter.text.slateRef>
+
+</LanguageData>

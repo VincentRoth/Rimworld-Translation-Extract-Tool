@@ -1,0 +1,479 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Rimworld Courier -->
+  <RC_ModName>Rimworld Courier</RC_ModName>
+
+  <!-- EN: Courier board -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <RC_CommandBoard>Tableau des coursiers</RC_CommandBoard>
+
+  <!-- EN: See which delivery jobs {0} is offering to couriers. Jobs are picked to fit this caravan's capacity, speed and means of transport. New jobs are posted between visits. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~218 car. (EN: 166) max=218 -->
+  <RC_CommandBoardDesc>Consultez les livraisons que {0} propose aux coursiers. Les missions sont choisies selon la capacité, la vitesse et le moyen de transport de cette caravane. De nouvelles missions sont publiées entre les visites.</RC_CommandBoardDesc>
+
+  <!-- EN: Courier board - {0} -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <RC_BoardTitle>Tableau des coursiers - {0}</RC_BoardTitle>
+
+  <!-- EN: {0} | Transport: {1} | Free capacity: {2} -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <!-- Limite: ~56 car. (EN: 41) max=56 -->
+  <RC_BoardSubtitle>{0} | Transport : {1} | Capacité libre : {2}</RC_BoardSubtitle>
+
+  <!-- EN: Imperial contracts: +{0} pay, sometimes honor -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_BoardImperial>Contrats impériaux : +{0} de paie, parfois de l'honneur</RC_BoardImperial>
+
+  <!-- EN: on foot -->
+  <RC_Transport_OnFoot>à pied</RC_Transport_OnFoot>
+
+  <!-- EN: shuttle -->
+  <RC_Transport_Shuttle>navette</RC_Transport_Shuttle>
+
+  <!-- EN: vehicles -->
+  <RC_Transport_GroundVehicles>véhicules</RC_Transport_GroundVehicles>
+
+  <!-- EN: aircraft -->
+  <RC_Transport_Aircraft>aéronefs</RC_Transport_Aircraft>
+
+  <!-- EN: This caravan has no room left for cargo. -->
+  <RC_Board_NoCapacity>Cette caravane n'a plus de place pour du fret.</RC_Board_NoCapacity>
+
+  <!-- EN: No friendly or neutral settlement is within reach of this caravan. -->
+  <RC_Board_NoDestinations>Aucune colonie amicale ou neutre n'est à portée de cette caravane.</RC_Board_NoDestinations>
+
+  <!-- EN: This settlement has nothing to ship right now. -->
+  <RC_Board_NoCargo>Cette colonie n'a rien à expédier pour le moment.</RC_Board_NoCargo>
+
+  <!-- EN: No delivery job this caravan could complete in time. -->
+  <RC_Board_NoFeasible>Aucune livraison que cette caravane pourrait mener à bien à temps.</RC_Board_NoFeasible>
+
+  <!-- EN: No more jobs for now. New jobs are posted between visits: leave and come back later. -->
+  <RC_Board_ComeBackLater>Plus de missions pour le moment. De nouvelles missions sont publiées entre les visites : partez et revenez plus tard.</RC_Board_ComeBackLater>
+
+  <!-- EN: The Empire only hires couriers of standing: this caravan needs a colonist with the title of {0} or higher in {1}. -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- Limite: ~149 car. (EN: 113) max=149 -->
+  <RC_EmpireRequiresTitle>L'Empire n'engage que des coursiers de rang : cette caravane doit compter un colon portant le titre de {0} ou supérieur dans {1}.</RC_EmpireRequiresTitle>
+
+  <!-- EN: {0}, worth {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <RC_OfferCargoDetails>{0}, d'une valeur de {1}</RC_OfferCargoDetails>
+
+  <!-- EN: To: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_OfferTo>À : {0}</RC_OfferTo>
+
+  <!-- EN: Travel ~{0}, deadline {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <RC_OfferTiming>Trajet ~{0}, échéance {1}</RC_OfferTiming>
+
+  <!-- EN: Not enough food for the trip -->
+  <RC_OfferFoodWarning>Pas assez de nourriture pour le trajet</RC_OfferFoodWarning>
+
+  <!-- EN: Accept -->
+  <RC_Accept>Accepter</RC_Accept>
+
+  <!-- EN: The caravan is no longer at this settlement. -->
+  <RC_Accept_NotHere>La caravane n'est plus dans cette colonie.</RC_Accept_NotHere>
+
+  <!-- EN: Someone has already taken this job. -->
+  <RC_Accept_Taken>Quelqu'un a déjà pris cette mission.</RC_Accept_Taken>
+
+  <!-- EN: The destination is no longer valid. -->
+  <RC_Accept_DestinationInvalid>La destination n'est plus valide.</RC_Accept_DestinationInvalid>
+
+  <!-- EN: Too heavy: the cargo weighs {0} but the caravan can only take {1} more. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <RC_Accept_TooHeavy>Trop lourd : la cargaison pèse {0} mais la caravane ne peut en prendre que {1} de plus.</RC_Accept_TooHeavy>
+
+  <!-- EN: {0} silver -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_RewardSilver>{0} d'argent</RC_RewardSilver>
+
+  <!-- EN: {0} chemfuel -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_RewardChemfuel>{0} de chemfuel</RC_RewardChemfuel>
+
+  <!-- EN: {0} goodwill with {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <RC_RewardGoodwill>{0} de relations avec {1}</RC_RewardGoodwill>
+
+  <!-- EN: {0} honor -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_RewardHonor>{0} d'honneur</RC_RewardHonor>
+
+  <!-- EN: {0} honor for {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <RC_RewardHonorFor>{0} d'honneur pour {1}</RC_RewardHonorFor>
+
+  <!-- EN: Payment on delivery: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_TipReward>Paiement à la livraison : {0}</RC_TipReward>
+
+  <!-- EN: Distance: {0} tiles -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_TipDistance>Distance : {0} cases</RC_TipDistance>
+
+  <!-- EN: Estimated travel time: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_TipTravel>Durée estimée du trajet : {0}</RC_TipTravel>
+
+  <!-- EN: Deadline: {0} from acceptance -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_TipDeadline>Échéance : {0} après acceptation</RC_TipDeadline>
+
+  <!-- EN: The goods travel in a sealed, refrigerated crate: they cannot be eaten, burned as fuel or sold by accident, and they do not spoil. -->
+  <RC_TipSealed>Les marchandises voyagent dans une caisse scellée et réfrigérée : elles ne peuvent être mangées, brûlées comme combustible ou vendues par accident, et elles ne se détériorent pas.</RC_TipSealed>
+
+  <!-- EN: Failure costs goodwill with the sender: {0} if you break the seal or miss the deadline, {1} if the cargo is destroyed. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <RC_TipFailure>L'échec dégrade vos relations avec l'expéditeur : {0} si vous brisez le sceau ou ratez l'échéance, {1} si la cargaison est détruite.</RC_TipFailure>
+
+  <!-- EN: courier crate ({0}) -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <RC_CrateLabel>caisse de coursier ({0})</RC_CrateLabel>
+
+  <!-- EN: empty -->
+  <RC_CrateEmpty>vide</RC_CrateEmpty>
+
+  <!-- EN: Contents -->
+  <RC_CrateContents>Contenu</RC_CrateContents>
+
+  <!-- EN: Destination -->
+  <RC_CrateDestination>Destination</RC_CrateDestination>
+
+  <!-- EN: Sealed contents -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <RC_StatContentsMass>Contenu scellé</RC_StatContentsMass>
+
+  <!-- EN: Deliver to {0} ({1}) within {2} -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <!-- Limite: ~43 car. (EN: 31) max=43 -->
+  <RC_StatusActive>Livrer à {0} ({1}) sous {2}</RC_StatusActive>
+
+  <!-- EN: Return to any settlement of {0} within {1} -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- Limite: ~57 car. (EN: 42) max=57 -->
+  <RC_StatusReturning>Retourner dans une colonie de {0} sous {1}</RC_StatusReturning>
+
+  <!-- EN: Delivered -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <RC_StatusCompleted>Livré</RC_StatusCompleted>
+
+  <!-- EN: Returned to the sender -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <RC_StatusReturned>Rendu à l'expéditeur</RC_StatusReturned>
+
+  <!-- EN: Contract failed -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <RC_StatusFailed>Contrat échoué</RC_StatusFailed>
+
+  <!-- EN: Contract void -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <RC_StatusVoided>Contrat nul</RC_StatusVoided>
+
+  <!-- EN: Deliver {0} -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <RC_CommandDeliver>Livrer {0}</RC_CommandDeliver>
+
+  <!-- EN: Hand the sealed crate over to {0} and collect the payment: {1}. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- Limite: ~84 car. (EN: 63) max=84 -->
+  <RC_CommandDeliverDesc>Remettez la caisse scellée à {0} et touchez le paiement : {1}.</RC_CommandDeliverDesc>
+
+  <!-- EN: Return {0} -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <RC_CommandReturn>Rendre {0}</RC_CommandReturn>
+
+  <!-- EN: The delivery could not be completed. Hand the sealed crate back to {0}: no payment, no penalty. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~126 car. (EN: 95) max=126 -->
+  <RC_CommandReturnDesc>La livraison n'a pas pu être menée à bien. Rendez la caisse scellée à {0} : ni paiement, ni pénalité.</RC_CommandReturnDesc>
+
+  <!-- EN: Break seal -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <RC_CommandBreakSeal>Briser le sceau</RC_CommandBreakSeal>
+
+  <!-- EN: Break seal: {0} -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <RC_CommandBreakSealOf>Briser le sceau : {0}</RC_CommandBreakSealOf>
+
+  <!-- EN: Emergency use of the cargo. The goods become yours to use, but the delivery contract fails immediately. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~136 car. (EN: 103) max=136 -->
+  <RC_CommandBreakSealDesc>Utilisation d'urgence de la cargaison. Les marchandises deviennent vôtres, mais le contrat de livraison échoue immédiatement.</RC_CommandBreakSealDesc>
+
+  <!-- EN: Break the seal on {0}?\n\nThe contract with {1} fails immediately and you lose {2} goodwill with them. This cannot be undone. -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <RC_ConfirmBreakSeal>Briser le sceau de {0} ?\n\nLe contrat avec {1} échoue immédiatement et vous perdez {2} de relations avec eux. Cette action est irréversible.</RC_ConfirmBreakSeal>
+
+  <!-- EN: Open this crate of {0}? It is no longer bound to a delivery contract. -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_ConfirmBreakSealNoContract>Ouvrir cette caisse de {0} ? Elle n'est plus liée à un contrat de livraison.</RC_ConfirmBreakSealNoContract>
+
+  <!-- EN: Courier: {0} to {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <RC_QuestName>Coursier : {0} vers {1}</RC_QuestName>
+
+  <!-- EN: {1}\n\n{0} has hired you as their courier.\n\nCargo: {2} ({3}, worth {4}), sealed in a refrigerated courier crate.\nDestination: {5} ({6}).\nPayment on delivery: {7}.\n\nTake the crate to {5} and use the "Deliver" command there. If the seal is broken or the deadline passes, the contract fails and {0} will be displeased (up to -{8} goodwill). -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {1} {0} {2} {3} {4} {5} {6} {7} {8} -->
+  <RC_QuestDescription>{1}\n\n{0} vous a engagé comme coursier.\n\nCargaison : {2} ({3}, d'une valeur de {4}), scellée dans une caisse de coursier réfrigérée.\nDestination : {5} ({6}).\nPaiement à la livraison : {7}.\n\nApportez la caisse à {5} et utilisez-y la commande « Livrer ». Si le sceau est brisé ou si l'échéance est dépassée, le contrat échoue et {0} sera mécontent (jusqu'à -{8} de relations).</RC_QuestDescription>
+
+  <!-- EN: Update: the delivery can no longer be completed. Return the sealed crate to any settlement of {0} to close the contract without a penalty. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_QuestDescriptionReturning>Mise à jour : la livraison ne peut plus être menée à bien. Rendez la caisse scellée à n'importe quelle colonie de {0} pour clore le contrat sans pénalité.</RC_QuestDescriptionReturning>
+
+  <!-- EN: {0} is sending {1} to {2}, a settlement of {3}, {4}. -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} {4} -->
+  <RC_Story_OtherFaction>{0} envoie {1} à {2}, une colonie de {3}, {4}.</RC_Story_OtherFaction>
+
+  <!-- EN: {0} is sending {1} to {2}, one of their own settlements, {4}. -->
+  <!-- Conserver tels quels : {0} {1} {2} {4} -->
+  <RC_Story_SameFaction>{0} envoie {1} à {2}, l'une de ses propres colonies, {4}.</RC_Story_SameFaction>
+
+  <!-- EN: as part of a regular shipment -->
+  <RC_Story_DefaultClause>dans le cadre d'un envoi régulier</RC_Story_DefaultClause>
+
+  <!-- EN: Deliver within {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_QuestExpiryDeliver>Livrer sous {0}</RC_QuestExpiryDeliver>
+
+  <!-- EN: Return within {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_QuestExpiryReturn>Rendre sous {0}</RC_QuestExpiryReturn>
+
+  <!-- EN: Deadline: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_QuestDeadlineOn>Échéance : {0}</RC_QuestDeadlineOn>
+
+  <!-- EN: Courier deadline: {0} -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <RC_AlertDeadlineLabel>Échéance coursier : {0}</RC_AlertDeadlineLabel>
+
+  <!-- EN: {0}\n\n{1} -->
+  <!-- Contexte: Alerte (à gauche, sous l'écran) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <RC_AlertDeadlineText>{0}\n\n{1}</RC_AlertDeadlineText>
+
+  <!-- EN: Courier job accepted -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <RC_LetterAcceptedLabel>Mission de coursier acceptée</RC_LetterAcceptedLabel>
+
+  <!-- EN: {1}\n\n{0} took the job.\n\nCargo: {2} ({3}), in a sealed crate.\nDeliver to: {4} ({5}).\nDeadline: {6} (estimated travel time: {7}).\nPayment on delivery: {8}.\n\nThe destination is marked in the Quests tab. Break the seal only in an emergency: the contract would fail. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {1} {0} {2} {3} {4} {5} {6} {7} {8} -->
+  <RC_LetterAcceptedText>{1}\n\n{0} a pris la mission.\n\nCargaison : {2} ({3}), dans une caisse scellée.\nÀ livrer à : {4} ({5}).\nÉchéance : {6} (durée estimée du trajet : {7}).\nPaiement à la livraison : {8}.\n\nLa destination est indiquée dans l'onglet Quêtes. Ne brisez le sceau qu'en cas d'urgence : le contrat échouerait.</RC_LetterAcceptedText>
+
+  <!-- EN: Courier job completed -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <RC_LetterCompletedLabel>Mission de coursier terminée</RC_LetterCompletedLabel>
+
+  <!-- EN: {0} delivered {1} to {2}.\n\nPayment received: {3}. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} -->
+  <RC_LetterCompletedText>{0} a livré {1} à {2}.\n\nPaiement reçu : {3}.</RC_LetterCompletedText>
+
+  <!-- EN: Courier cargo returned -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <RC_LetterReturnedLabel>Cargaison de coursier rendue</RC_LetterReturnedLabel>
+
+  <!-- EN: {0} was returned to {1}. The contract is closed with no penalty. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <RC_LetterReturnedText>{0} a été rendu à {1}. Le contrat est clos sans pénalité.</RC_LetterReturnedText>
+
+  <!-- EN: Courier contract void -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <RC_LetterVoidedLabel>Contrat de coursier nul</RC_LetterVoidedLabel>
+
+  <!-- EN: The courier contract for {0} is void: {1} no longer exists, so there is nobody left to deliver for. The crate is yours to keep or open. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <RC_LetterVoidedText>Le contrat de coursier pour {0} est nul : {1} n'existe plus, il ne reste donc personne pour qui livrer. La caisse est à vous, à garder ou à ouvrir.</RC_LetterVoidedText>
+
+  <!-- EN: Courier client hostile -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <RC_LetterClientHostileLabel>Client coursier hostile</RC_LetterClientHostileLabel>
+
+  <!-- EN: {0} is now hostile to you, but the courier contract for {1} still stands.\n\nYou can still deliver the crate to {2} ({3}) within {5} and collect the payment. If the seal is broken or the deadline passes, the contract fails and relations with {0} get worse (-{4} goodwill). -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} {5} {4} -->
+  <RC_LetterClientHostileDeliver>{0} vous est désormais hostile, mais le contrat de coursier pour {1} tient toujours.\n\nVous pouvez encore livrer la caisse à {2} ({3}) sous {5} et toucher le paiement. Si le sceau est brisé ou si l'échéance est dépassée, le contrat échoue et les relations avec {0} se dégradent (-{4} de relations).</RC_LetterClientHostileDeliver>
+
+  <!-- EN: {0} is now hostile to you, but the courier contract for {1} still stands.\n\n{2} belongs to {0} too: you can only deliver the crate if relations improve within {5}. If the seal is broken or the deadline passes, the contract fails and relations with {0} get worse (-{4} goodwill). -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {0} {1} {2} {5} {4} -->
+  <RC_LetterClientHostileWait>{0} vous est désormais hostile, mais le contrat de coursier pour {1} tient toujours.\n\n{2} appartient aussi à {0} : vous ne pourrez livrer la caisse que si les relations s'améliorent sous {5}. Si le sceau est brisé ou si l'échéance est dépassée, le contrat échoue et les relations avec {0} se dégradent (-{4} de relations).</RC_LetterClientHostileWait>
+
+  <!-- EN: {0} is now hostile to you, but they still expect their cargo back ({1}).\n\nYou can only return the crate to one of their settlements if relations improve within {5}. If the seal is broken or the deadline passes, the contract fails and relations with {0} get worse (-{4} goodwill). -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {0} {1} {5} {4} -->
+  <RC_LetterClientHostileReturn>{0} vous est désormais hostile, mais attend toujours qu'on lui rende sa cargaison ({1}).\n\nVous ne pourrez rendre la caisse à l'une de ses colonies que si les relations s'améliorent sous {5}. Si le sceau est brisé ou si l'échéance est dépassée, le contrat échoue et les relations avec {0} se dégradent (-{4} de relations).</RC_LetterClientHostileReturn>
+
+  <!-- EN: Courier contract failed -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <RC_LetterFailedLabel>Contrat de coursier échoué</RC_LetterFailedLabel>
+
+  <!-- EN: The delivery of {0} for {1} has failed: {2}\n\nGoodwill with {1}: -{3}. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} -->
+  <RC_LetterFailedText>La livraison de {0} pour {1} a échoué : {2}\n\nRelations avec {1} : -{3}.</RC_LetterFailedText>
+
+  <!-- EN: the deadline passed before the cargo was delivered. -->
+  <RC_FailReason_Expired>l'échéance est passée avant que la cargaison ne soit livrée.</RC_FailReason_Expired>
+
+  <!-- EN: the seal on the crate was broken. -->
+  <RC_FailReason_SealBroken>le sceau de la caisse a été brisé.</RC_FailReason_SealBroken>
+
+  <!-- EN: the crate was lost or destroyed. -->
+  <RC_FailReason_CargoLost>la caisse a été perdue ou détruite.</RC_FailReason_CargoLost>
+
+  <!-- EN: the cargo was not returned in time. -->
+  <RC_FailReason_NotReturned>la cargaison n'a pas été rendue à temps.</RC_FailReason_NotReturned>
+
+  <!-- EN: Courier delivery impossible -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <RC_LetterReturnLabel>Livraison de coursier impossible</RC_LetterReturnLabel>
+
+  <!-- EN: The delivery of {0} to {1} cannot be completed: {2}\n\nReturn the sealed crate to any settlement of {3} within {4} to close the contract without a penalty. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} {4} -->
+  <RC_LetterReturnText>La livraison de {0} à {1} ne peut pas être menée à bien : {2}\n\nRendez la caisse scellée à n'importe quelle colonie de {3} sous {4} pour clore le contrat sans pénalité.</RC_LetterReturnText>
+
+  <!-- EN: The delivery of {0} to {1} cannot be completed: {2}\n\nThe cargo must go back to {3}, but they are hostile to you: you can only return it to one of their settlements if relations improve within {4}. If the seal is broken or the deadline passes, the contract fails and relations with {3} get worse (-{5} goodwill). -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} {4} {5} -->
+  <RC_LetterReturnHostileText>La livraison de {0} à {1} ne peut pas être menée à bien : {2}\n\nLa cargaison doit retourner chez {3}, mais ils vous sont hostiles : vous ne pourrez la rendre à l'une de leurs colonies que si les relations s'améliorent sous {4}. Si le sceau est brisé ou si l'échéance est dépassée, le contrat échoue et les relations avec {3} se dégradent (-{5} de relations).</RC_LetterReturnHostileText>
+
+  <!-- EN: the recipient no longer exists. -->
+  <RC_ReturnWhy_Gone>le destinataire n'existe plus.</RC_ReturnWhy_Gone>
+
+  <!-- EN: {0} is now hostile to you. -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_ReturnWhy_HostileToYou>{0} vous est désormais hostile.</RC_ReturnWhy_HostileToYou>
+
+  <!-- EN: {0} is now hostile to {1}. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <RC_ReturnWhy_HostileToIssuer>{0} est désormais hostile à {1}.</RC_ReturnWhy_HostileToIssuer>
+
+  <!-- EN: Courier board -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <RC_Settings_Board>Tableau des coursiers</RC_Settings_Board>
+
+  <!-- EN: Minimum jobs per board: {0} -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_Settings_MinJobs>Missions minimum par tableau : {0}</RC_Settings_MinJobs>
+
+  <!-- EN: Maximum jobs per board: {0} -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_Settings_MaxJobs>Missions maximum par tableau : {0}</RC_Settings_MaxJobs>
+
+  <!-- EN: Whole board renewed (on the next visit) every: {0} days -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_Settings_RefreshDays>Tableau entier renouvelé (à la visite suivante) tous les : {0} jours</RC_Settings_RefreshDays>
+
+  <!-- EN: Accepted jobs are replaced on a later visit, after at least: {0} hours -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_Settings_RestockHours>Les missions acceptées sont remplacées lors d'une visite ultérieure, après au moins : {0} heures</RC_Settings_RestockHours>
+
+  <!-- EN: Feasibility -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <RC_Settings_Feasibility>Faisabilité</RC_Settings_Feasibility>
+
+  <!-- EN: Largest cargo, as a share of free capacity: {0} -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_Settings_CargoFraction>Plus grosse cargaison, en part de la capacité libre : {0}</RC_Settings_CargoFraction>
+
+  <!-- EN: Deadline = travel time x {0} -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_Settings_DeadlineSlack>Échéance = durée du trajet × {0}</RC_Settings_DeadlineSlack>
+
+  <!-- EN: Longest trip offered: {0} days -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_Settings_MaxTravelDays>Trajet le plus long proposé : {0} jours</RC_Settings_MaxTravelDays>
+
+  <!-- EN: Economy -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <RC_Settings_Economy>Économie</RC_Settings_Economy>
+
+  <!-- EN: Pay multiplier: {0} -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_Settings_PayMultiplier>Multiplicateur de paie : {0}</RC_Settings_PayMultiplier>
+
+  <!-- EN: Highest cargo value: {0} silver -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_Settings_MaxCargoValue>Valeur de cargaison maximale : {0} d'argent</RC_Settings_MaxCargoValue>
+
+  <!-- EN: Failure -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <RC_Settings_Failure>Échec</RC_Settings_Failure>
+
+  <!-- EN: Base goodwill penalty: {0} -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_Settings_FailureBase>Pénalité de base sur les relations : {0}</RC_Settings_FailureBase>
+
+  <!-- EN: Extra -1 goodwill per {0} silver of cargo value -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_Settings_FailurePerSilver>-1 de relations supplémentaire par tranche de {0} d'argent de valeur de cargaison</RC_Settings_FailurePerSilver>
+
+  <!-- EN: Time to return undeliverable cargo: {0} days -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_Settings_ReturnGrace>Délai pour rendre une cargaison non livrable : {0} jours</RC_Settings_ReturnGrace>
+
+  <!-- EN: Reset to defaults -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <RC_Settings_Reset>Rétablir les valeurs par défaut</RC_Settings_Reset>
+
+</LanguageData>

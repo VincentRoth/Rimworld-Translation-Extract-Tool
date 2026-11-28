@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Concrete mix with plasteel mesh reinforcements that can be quickly poured to construct walls. Concrete takes time to dry and cure and will be very weak until it does so. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <PC_ConcreteAdvanced.description>Du mélange à béton armé d'un treillis de plastacier, qui se coule rapidement pour construire des murs. Le béton met du temps à sécher et à durcir, et reste très fragile en attendant.</PC_ConcreteAdvanced.description>
+
+  <!-- EN: wet plascrete -->
+  <!-- Contexte: Adjectif de matériau placé devant le nom (ex. « en bois ») - très court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <PC_ConcreteAdvanced.stuffProps.stuffAdjective>plastabéton frais</PC_ConcreteAdvanced.stuffProps.stuffAdjective>
+
+  <!-- EN: plascrete mix -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <PC_ConcreteAdvanced.label>mélange à plastabéton</PC_ConcreteAdvanced.label>
+
+  <!-- EN: dry -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <PC_ConcreteAdvanced.modExtensions.0.verb>sécher</PC_ConcreteAdvanced.modExtensions.0.verb>
+
+  <!-- EN: Plascrete that has been dried. It is stronger than when it was first poured, but must still cure over time to reach full strength. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <PC_ConcreteAdvancedDried.description>Du plastabéton qui a séché. Il est plus solide qu'à sa coulée, mais doit encore durcir avec le temps pour atteindre sa pleine résistance.</PC_ConcreteAdvancedDried.description>
+
+  <!-- EN: dried plascrete -->
+  <!-- Contexte: Adjectif de matériau placé devant le nom (ex. « en bois ») - très court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <PC_ConcreteAdvancedDried.stuffProps.stuffAdjective>plastabéton sec</PC_ConcreteAdvancedDried.stuffProps.stuffAdjective>
+
+  <!-- EN: dried plascrete -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <PC_ConcreteAdvancedDried.label>plastabéton sec</PC_ConcreteAdvancedDried.label>
+
+  <!-- EN: cure -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <PC_ConcreteAdvancedDried.modExtensions.0.verb>durcir</PC_ConcreteAdvancedDried.modExtensions.0.verb>
+
+  <!-- EN: Plascrete that has been dried and cured. It is stronger than any natural stone. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <PC_ConcreteAdvancedCured.description>Du plastabéton qui a séché et durci. Il est plus solide que n'importe quelle pierre naturelle.</PC_ConcreteAdvancedCured.description>
+
+  <!-- EN: cured plascrete -->
+  <!-- Contexte: Adjectif de matériau placé devant le nom (ex. « en bois ») - très court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <PC_ConcreteAdvancedCured.stuffProps.stuffAdjective>plastabéton durci</PC_ConcreteAdvancedCured.stuffProps.stuffAdjective>
+
+  <!-- EN: cured plascrete -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <PC_ConcreteAdvancedCured.label>plastabéton durci</PC_ConcreteAdvancedCured.label>
+
+</LanguageData>

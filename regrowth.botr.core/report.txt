@@ -1,0 +1,69 @@
+﻿Mod : ReGrowth 2 [regrowth.botr.core]  — version jeu 1.6
+Entrées defs : 703, Keyed : 136
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Races Expanded - Android, Vanilla Fishing Expanded, Vanilla Expanded Framework, Vanilla Landmarks Expanded, Vanilla Factions Expanded - Tribals, Vanilla Chemfuel Expanded, Vanilla Helixien Gas Expanded, Alpha Biomes, Biomes! Prehistoric, Vanilla Factions Expanded - Settlers, Vanilla Factions Expanded - Pirates, Outland - Toxic Forest, Vanilla Psycasts Expanded, ReGrowth 2: Aspen, Vanilla Plants Expanded - Mushrooms, Vanilla Ideology Expanded - Anima Theme, Vanilla Animals Expanded
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
+Note : Defs du mod : 672 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 31
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+   318  PawnKindDef
+   272  ThingDef
+    53  BodyDef
+    18  ThoughtDef
+     8  ModSettingsFramework.ModOptionCategoryDef
+     8  WeatherDef
+     6  ResearchProjectDef
+     3  BodyPartDef
+     3  HediffDef
+     3  IncidentDef
+     2  BiomeDef
+     2  BodyPartGroupDef
+     2  TerrainDef
+     1  JobDef
+     1  TerrainAffordanceDef
+     1  ResearchTabDef
+     1  RulePackDef
+     1  EntityCodexEntryDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  ReGrowth 2/General-Patches.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/JoyGiverDef[defName="RG_BatheJoyGiver"]/baseChance
+  ReGrowth 2/General-Patches.xml: ModSettingsFramework.PatchOperationModOption
+  ReGrowth 2/Special-Patches.xml: ReGrowthCore.ReGrowthCore_SmartFarming
+  ReGrowth 2/Special-Patches.xml: ReGrowthCore.ReGrowthCore_PerspectiveOres
+  ReGrowth 2/Special-Patches.xml: ReGrowthCore.ReGrowthCore_MakeCamp
+  ReGrowth 2/Special-Patches.xml: ReGrowthCore.ReGrowthCore_WeatherStates
+  ReGrowth 2/VisualEffects-Patches.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/ThingDef[@Name="RG_BaseFilthLeaves"]/statBases/Beauty
+  ReGrowth 2/VisualEffects-Patches.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/ThingDef[@Name="RG_BaseFilthLeaves"]/statBases/BeautyOutdoors
+  ReGrowth 2/VisualEffects-Patches.xml: ReGrowthCore.ReGrowthCore_SnowOnWalls
+  ReGrowth 2/VisualEffects-Patches.xml: ReGrowthCore.ReGrowthCore_Puddles
+
+== Types de def introuvables (DLL absente ?) ==
+  VCE_Fishing.BiomeTempDef (mod vanillaexpanded.vcef) : type introuvable, repli sur les champs usuels
+  VCE_Fishing.FishableTerrainDef (mod vanillaexpanded.vcef) : type introuvable, repli sur les champs usuels
+  VCE_Fishing.FishDef (mod vanillaexpanded.vcef) : type introuvable, repli sur les champs usuels
+  VanillaPlantsExpandedMorePlants.AquaticGrowZoneTerrainsDef (mod biomesteam.biomescore) : type introuvable, repli sur les champs usuels
+  VBE.BackgroundImageDef (mod biomesteam.biomesprehistoric) : type introuvable, repli sur les champs usuels
+  VanillaMemesExpanded.SupportedDrinksForPreceptDefs (mod oskarpotocki.vfe.pirates) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementTabDef (mod vanillaexpanded.vcef) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementDef (mod vanillaexpanded.vcef) : type introuvable, repli sur les champs usuels
+  VSE.Expertise.ExpertiseDef (mod vanillaexpanded.vcef) : type introuvable, repli sur les champs usuels
+  FactionColonies.BiomeResourceDef (mod sarg.alphabiomes) : type introuvable, repli sur les champs usuels
+
+== Champs texte non marqués ignorés (top 40) ==
+      24  ModOptionCategoryDef.modSettingsName
+      24  ModOptionCategoryDef.modPackageSettingsID
+       6  WeatherOverlayExtension.overlayPath
+       6  WeatherOverlayExtension.copyPropertiesFrom
+       3  SoundParamSource_External.inParamName
+       2  CompProperties_StateAfterHealthLoss.mentalState
+       2  GenericToggleableAnimalDef.toggleablePawns
+
+== Avertissements ==
+  ParentName introuvable : VWEL_Bullet_LaserGeneric (def ThingDef/VWEP_Bullet_WarcasketSalvagedLaserEradicator)
+  ParentName introuvable : VWEL_Bullet_LaserGeneric (def ThingDef/VWEL_Bullet_LaserRifle)
+  ParentName introuvable : OutlandHatMakeableBase (def ThingDef/Outland_NausicHood)
+  ParentName introuvable : OutlandHatMakeableBase (def ThingDef/Outland_NausicToxmask)
+  ParentName introuvable : OutlandApparelMakeableBase (def ThingDef/Outland_NausicTunic)
+  ParentName introuvable : OutlandBaseMakeableGun (def ThingDef/Outland_NausicRifle)
+  ParentName introuvable : OutlandBaseBullet (def ThingDef/Outland_NausicRifleBullet)

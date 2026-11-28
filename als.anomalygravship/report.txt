@@ -1,0 +1,39 @@
+﻿Mod : Anomaly for Gravship [als.anomalygravship]  — version jeu 1.6
+Entrées defs : 18, Keyed : 0
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : GravTech, Vanilla Gravship Expanded - Chapter 1
+Note : Defs du mod : 18 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
+Note : Aucun dossier Languages/English/Keyed dans le mod.
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+    13  ThingDef
+     3  HediffDef
+     2  ResearchProjectDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  GravTech/CE_Patch_GravTech.xml: CombatExtended.PatchOperationMakeGunCECompatible
+
+== Types de def introuvables (DLL absente ?) ==
+  VSE.Expertise.ExpertiseDef (mod vanillaexpanded.gravship) : type introuvable, repli sur les champs usuels
+  CombatExtended.AmmoSetDef (mod als.gravtech) : type introuvable, repli sur les champs usuels
+  CombatExtended.AmmoDef (mod als.gravtech) : type introuvable, repli sur les champs usuels
+
+== Champs texte non marqués ignorés (top 40) ==
+       2  ThingDef.replaceTags
+
+== Avertissements ==
+  ParentName introuvable : SpacerAmmoBase (def ThingDef/GravBlasterSpares)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/GravBlasterSparesRec)
+  ParentName introuvable : SpacerAmmoBase (def ThingDef/Ammo_GravRifle_AP)
+  ParentName introuvable : BaseBulletCE (def ThingDef/Bullet_GravRifle_AP)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/GravRifle_AP_Rec)
+  ParentName introuvable : SpacerAmmoBase (def ThingDef/Ammo_GravRifle_HP)
+  ParentName introuvable : BaseBulletCE (def ThingDef/Bullet_GravRifle_HP)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/GravRifle_HP_Rec)
+  ParentName introuvable : SpacerAmmoBase (def ThingDef/Ammo_GravRifle_HE)
+  ParentName introuvable : BaseBulletCE (def ThingDef/Bullet_GravRifle_HE)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/GravRifle_HE_Rec)
+  ParentName introuvable : BaseBulletCE (def ThingDef/Bullet_GravRifleDistant_CE)
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_Intro_Wimp.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_PawnLend.xml

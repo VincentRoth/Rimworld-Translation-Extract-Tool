@@ -1,0 +1,76 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: ammo switching -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <FFF_Info_AmmoSwitch.label>changement de munitions</FFF_Info_AmmoSwitch.label>
+
+  <!-- EN: This weapon can switch between multiple ammunition presets. Use the gizmo to queue a switch; the wielder walks over to change ammo and a short cooldown applies afterwards. Each preset may alter the projectile, range and accuracy. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <FFF_Info_AmmoSwitch.description>Cette arme peut alterner entre plusieurs préréglages de munitions. Utilisez le bouton pour programmer un changement : le porteur va changer de munitions, puis un court temps de recharge s'applique. Chaque préréglage peut modifier le projectile, la portée et la précision.</FFF_Info_AmmoSwitch.description>
+
+  <!-- EN: threshold protection -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <FFF_Info_DamageBlocker.label>protection à seuil</FFF_Info_DamageBlocker.label>
+
+  <!-- EN: Incoming hits are compared against a damage threshold. Depending on configuration, hits above or below the threshold can be fully blocked, clamped, or let through, and each block may consume a protection charge. Charges can be replenished with materials or recharge over time. See the "Threshold protection" category for the exact numbers. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <FFF_Info_DamageBlocker.description>Les coups reçus sont comparés à un seuil de dégâts. Selon la configuration, les coups au-dessus ou en dessous du seuil peuvent être entièrement bloqués, plafonnés ou laissés passer, et chaque blocage peut consommer une charge de protection. Les charges se réapprovisionnent avec des matériaux ou se rechargent avec le temps. Les valeurs exactes figurent dans la catégorie « Protection à seuil ».</FFF_Info_DamageBlocker.description>
+
+  <!-- EN: environmental requirement -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <FFF_Info_EnvironmentalBill.label>exigence environnementale</FFF_Info_EnvironmentalBill.label>
+
+  <!-- EN: This recipe can only be worked when the workbench's room meets specific environmental conditions such as cleanliness, light level, temperature, pressure or gravity. Bills are suspended while the conditions are not met. Some linked facilities may waive these requirements. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <FFF_Info_EnvironmentalBill.description>Cette recette ne peut être réalisée que si la pièce de l'établi remplit certaines conditions : propreté, luminosité, température, pression ou gravité. Les ordres sont suspendus tant que les conditions ne sont pas remplies. Certaines installations reliées peuvent lever ces exigences.</FFF_Info_EnvironmentalBill.description>
+
+  <!-- EN: heavy equipment -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <FFF_Info_HeavyEquippable.label>équipement lourd</FFF_Info_HeavyEquippable.label>
+
+  <!-- EN: Only pawns that meet a body size requirement, or belong to the listed races, wear the listed apparel, or carry the listed implants or genes can equip this. Others cannot pick it up as a weapon. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <FFF_Info_HeavyEquippable.description>Seuls les personnages d'une taille corporelle suffisante, ou qui appartiennent aux races listées, portent les vêtements listés ou ont les implants ou gènes listés, peuvent l'équiper. Les autres ne peuvent pas le prendre comme arme.</FFF_Info_HeavyEquippable.description>
+
+  <!-- EN: multiple turrets -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <FFF_Info_MultiTurret.label>tourelles multiples</FFF_Info_MultiTurret.label>
+
+  <!-- EN: This unit mounts one or more sub-turrets that acquire and fire at targets independently of its main weapon. Each turret can be given a forced target, toggled between automatic and manual fire, and may accept its own weapon or ammunition. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <FFF_Info_MultiTurret.description>Cette unité porte une ou plusieurs tourelles secondaires qui acquièrent et visent leurs cibles indépendamment de son arme principale. Chaque tourelle peut recevoir une cible imposée, passer du tir automatique au tir manuel et accepter sa propre arme ou ses propres munitions.</FFF_Info_MultiTurret.description>
+
+  <!-- EN: internal battery -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <FFF_Info_InternalBattery.label>batterie interne</FFF_Info_InternalBattery.label>
+
+  <!-- EN: This building carries its own battery. While connected to a powered grid it charges the battery; if the grid loses power it keeps running on the battery until it is drained. Switching the building off puts it in standby, where it stops working but charges faster. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <FFF_Info_InternalBattery.description>Ce bâtiment a sa propre batterie. Relié à un réseau alimenté, il la recharge ; si le réseau est coupé, il continue de fonctionner sur batterie jusqu'à épuisement. L'éteindre le met en veille : il cesse de fonctionner mais se recharge plus vite.</FFF_Info_InternalBattery.description>
+
+  <!-- EN: deployable -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <FFF_Info_Deployable.label>déployable</FFF_Info_Deployable.label>
+
+  <!-- EN: This item can be carried by a pawn and deployed in the field as a building. A drafted pawn carrying it can place it directly on an open spot; deploying takes time and the area must be clear. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <FFF_Info_Deployable.description>Cet objet peut être transporté et déployé sur le terrain comme bâtiment. Un personnage mobilisé qui le porte peut le poser directement sur un emplacement libre ; le déploiement prend du temps et la zone doit être dégagée.</FFF_Info_Deployable.description>
+
+  <!-- EN: biochemical protection -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <FFF_Info_BiochemicalProtection.label>protection biochimique</FFF_Info_BiochemicalProtection.label>
+
+  <!-- EN: While worn, this apparel prevents the wearer from contracting diseases and infections from the environment or from wounds. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <FFF_Info_BiochemicalProtection.description>Ce vêtement empêche son porteur de contracter des maladies et des infections dues à l'environnement ou aux blessures.</FFF_Info_BiochemicalProtection.description>
+
+</LanguageData>

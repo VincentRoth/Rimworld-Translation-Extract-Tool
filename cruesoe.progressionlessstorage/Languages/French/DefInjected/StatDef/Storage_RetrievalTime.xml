@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: retrieval time -->
+  <!-- Contexte: StatDef : nom de statistique affiché à gauche de la valeur (fiche d'objet, panneaux de stats, onglets du châssis/équipement) - la valeur est sur la même ligne : rester COURT -->
+  <!-- Limite: ~22 car. (EN: 14) max=22 -->
+  <Ferny_RetrievalTime.label>temps de récupération</Ferny_RetrievalTime.label>
+
+  <!-- EN: How long it takes a colonist to retrieve an item from this storage when every slot holds a different kind of item. Storage with less variety is quicker, in proportion to how many different kinds of item it holds. If zero, items are retrieved instantly. -->
+  <!-- Contexte: StatDef : infobulle de la statistique (survol), longueur libre -->
+  <Ferny_RetrievalTime.description>Temps nécessaire à un colon pour récupérer un objet dans ce rangement lorsque chaque emplacement contient un type d'objet différent. Un rangement moins varié est plus rapide, en proportion du nombre de types d'objets qu'il contient. À zéro, les objets sont récupérés instantanément.</Ferny_RetrievalTime.description>
+
+  <!-- EN: {0}s -->
+  <!-- Contexte: StatDef : format d'affichage de la valeur (garder {0} et l'unité courte) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <Ferny_RetrievalTime.formatString>{0} s</Ferny_RetrievalTime.formatString>
+
+</LanguageData>

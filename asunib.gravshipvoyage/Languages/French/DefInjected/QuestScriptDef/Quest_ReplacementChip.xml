@@ -1,0 +1,56 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>questName->[persona] [gone]</li>
+    <li>persona->Persona</li>
+    <li>persona->Shard</li>
+    <li>persona->Intelligence</li>
+    <li>persona->Mind</li>
+    <li>persona->Ghost</li>
+    <li>gone->Marooned</li>
+    <li>gone->Lost</li>
+    <li>gone->Forsaken</li>
+    <li>gone->Abandoned</li>
+    <li>gone->Adrift</li>
+    <li>gone->Stranded</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [persona] [gone] -->
+  <AsuNib_Voyage_ReplacementChip.questNameRules.rulesStrings>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+  </AsuNib_Voyage_ReplacementChip.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription(askerIsNull==true)->We have intercepted messages about a persona chip held not far from [map_definite]. Whoever is holding it does not appear to know what it is.\n\nIt seems that [allSitePartsDescriptionsExceptFirst]</li>
+    <li>questDescription(asker_factionLeader==True)->[asker_nameDef], [asker_faction_leaderTitle] of [asker_faction_name], has passed on word of a persona chip held not far from us. Whoever is holding it does not appear to know what it is.\n\n[asker_label] says that [allSitePartsDescriptionsExceptFirst]</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [map_definite] [allSitePartsDescriptionsExceptFirst] [asker_nameDef] [asker_faction_leaderTitle] [asker_faction_name] [asker_label] -->
+  <AsuNib_Voyage_ReplacementChip.questDescriptionRules.rulesStrings>
+    <li>TODO</li>
+    <li>TODO</li>
+  </AsuNib_Voyage_ReplacementChip.questDescriptionRules.rulesStrings>
+
+  <!-- EN: Quest expired: [resolvedQuestName] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <AsuNib_Voyage_ReplacementChip.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>Quête expirée : [resolvedQuestName]</AsuNib_Voyage_ReplacementChip.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: The chip has been moved on and the trail is cold. The quest [resolvedQuestName] has expired. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <AsuNib_Voyage_ReplacementChip.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>TODO</AsuNib_Voyage_ReplacementChip.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
+
+</LanguageData>

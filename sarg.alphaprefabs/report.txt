@@ -1,0 +1,77 @@
+﻿Mod : Alpha Prefabs [sarg.alphaprefabs]  — version jeu 1.6
+Entrées defs : 1744, Keyed : 52
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Ideology Expanded - Memes and Structures, Alpha Memes, Vanilla Factions Expanded - Insectoids 2, Alpha Crafts, Dubs Bad Hygiene, Vanilla Cooking Expanded - Bakery, Vanilla Brewing Expanded, Vanilla Genetics Expanded, Vanilla Helixien Gas Expanded, Vanilla Recycling Expanded, Vanilla Vehicles Expanded, Vanilla Furniture Expanded, Vanilla Factions Expanded - Deserters, Vanilla Factions Expanded - Empire, Vanilla Furniture Expanded - Factory, Vanilla Furniture Expanded - Farming, Vanilla Factions Expanded - Pirates, Vanilla Furniture Expanded - Power, Vanilla Furniture Expanded - Production, Vanilla Furniture Expanded - Security, Vanilla Races Expanded - Android
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 2
+Note : Defs du mod : 1742 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 255 entrées en plus du mod seul
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+  1290  AlphaPrefabs.PrefabDef
+   390  ThingDef
+    32  AlphaPrefabs.PrefabCategoryDef
+    22  DesignatorDropdownGroupDef
+     6  TerrainDef
+     2  DesignationCategoryDef
+     1  JobDef
+     1  ThingCategoryDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Dubs Bad Hygiene/HygienePatches.xml: DubsBadHygiene.PatchOperationAddDesignator  xpath=*/DesignationCategoryDef[defName = "Temperature"]/specialDesignatorClasses
+
+== Types de def introuvables (DLL absente ?) ==
+  AchievementsExpanded.AchievementTabDef (mod vanillaexpanded.vcooke) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementDef (mod vanillaexpanded.vcooke) : type introuvable, repli sur les champs usuels
+  VSE.Expertise.ExpertiseDef (mod vanillaexpanded.vcooke) : type introuvable, repli sur les champs usuels
+  VanillaCookingExpandedVariety.BlacklistedIngredientDefs (mod sarg.alphacrafts) : type introuvable, repli sur les champs usuels
+  VanillaCookingExpandedVariety.BlacklistedFoodDefs (mod sarg.alphacrafts) : type introuvable, repli sur les champs usuels
+  RimBees.BeeCombinationDef (mod vanillaexpanded.vgeneticse) : type introuvable, repli sur les champs usuels
+  RimBees.BeeListDef (mod vanillaexpanded.vgeneticse) : type introuvable, repli sur les champs usuels
+
+== Champs texte non marqués ignorés (top 40) ==
+    2712  SymbolDef.thing
+    1554  SymbolDef.stuff
+    1300  StructureLayoutDef.terrainGrid
+    1063  StructureLayoutDef.modRequirements
+     853  PrefabDef.detailedImage
+     844  StructureLayoutDef.roofGrid
+     712  PrefabDef.author
+     684  SymbolDef.color
+     519  PrefabDef.modPrerequisites
+     177  SymbolDef.styleCategory
+      75  StructureLayoutDef.terrainColorGrid
+      60  LayoutVariationsWithName.modPrerequisites
+      47  PrefabCategoryDef.icon
+      15  PrefabDef.suggestedMods
+      12  LayoutVariationsWithName.name
+       6  PrefabCategoryDef.modPrerequisites
+
+== Avertissements ==
+  ParentName introuvable : ROM_RawCHFoodBase (def ThingDef/GR_ROM_RawCHFood_FormlessMeat)
+  ParentName introuvable : RB_ResearchPapersBase (def ThingDef/RB_ResearchPapersBaseGenetic)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_OrganicBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_CattleBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_CluckingBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_ExplodingBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_HornedBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_HoundBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_HybernatingBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_MegaspideryBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_MousyBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_PurringBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_ScalyBeeBase)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Organic_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Cattle_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Clucking_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Exploding_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Horned_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Hound_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Hybernating_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Megaspidery_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Mousy_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Purring_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Scaly_Honeycomb)
+  ParentName introuvable : RB_HoneyBase (def ThingDef/RB_GeneticHoney)
+  ParentName introuvable : RB_BeesWaxBase (def ThingDef/RB_Genewax)
+  ParentName introuvable : VWEL_Bullet_LaserGeneric (def ThingDef/VWEP_Bullet_WarcasketSalvagedLaserEradicator)
+  ParentName introuvable : VWEL_Bullet_LaserGeneric (def ThingDef/VWEL_Bullet_LaserRifle)

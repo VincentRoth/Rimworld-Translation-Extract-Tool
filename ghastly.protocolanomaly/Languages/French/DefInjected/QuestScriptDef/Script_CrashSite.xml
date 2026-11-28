@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>questName->The [crash] [site]</li>
+    <li>questName->[crash] [site]</li>
+    <li>site->Site</li>
+    <li>site->Ruins</li>
+    <li>site->Wreck</li>
+    <li>site->Debris Field</li>
+    <li>crash->Crash</li>
+    <li>crash->Wreckage</li>
+    <li>crash->Derelict</li>
+    <li>crash->Remains</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [crash] [site] -->
+  <Gha_CrashSite.questNameRules.rulesStrings>
+    <li>questName->[site] [crash]</li>
+    <li>site->Site</li>
+    <li>site->Ruines</li>
+    <li>site->Épave</li>
+    <li>site->Champ de débris</li>
+    <li>crash->du crash</li>
+    <li>crash->de l'épave</li>
+    <li>crash->du vaisseau abandonné</li>
+    <li>crash->des débris</li>
+  </Gha_CrashSite.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription->We've deciphered the signal from a corrupted beacon, leading us to an ancient crash site near [map_definite]. The area is filled with massive structures and ancient mech soldiers. \n\nInside the wreckage, there may be valuable technology and relics.</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [map_definite] -->
+  <Gha_CrashSite.questDescriptionRules.rulesStrings>
+    <li>questDescription->Nous avons déchiffré le signal d'une balise corrompue, qui nous mène au site d'un crash ancien près de [map_definite]. La zone est remplie d'immenses structures et d'anciens soldats mécanoïdes.\n\nL'épave pourrait abriter une technologie et des reliques précieuses.</li>
+  </Gha_CrashSite.questDescriptionRules.rulesStrings>
+
+</LanguageData>

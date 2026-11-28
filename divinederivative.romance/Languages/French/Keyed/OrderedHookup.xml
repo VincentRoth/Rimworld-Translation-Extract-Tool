@@ -1,0 +1,225 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Hook Up -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <WBR.TryHookupButtonLabel>Aventure</WBR.TryHookupButtonLabel>
+
+  <!-- EN: Nobody for {0_labelShort} to hook up with. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0_labelShort} -->
+  <WBR.TryHookupNoOptsMessage>Personne avec qui {0_labelShort} peut avoir une aventure.</WBR.TryHookupNoOptsMessage>
+
+  <!-- EN: {0_labelShort} was unable to hook up with {1_labelShort} -->
+  <!-- Conserver tels quels : {0_labelShort} {1_labelShort} -->
+  <WBR.HookupFailedUnexpected>{0_labelShort} n'a pas pu avoir d'aventure avec {1_labelShort}</WBR.HookupFailedUnexpected>
+
+  <!-- EN: {0_labelShort} cannot try to romance because {0_pronoun} is aromantic. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0_labelShort} {0_pronoun} -->
+  <WBR.CantRomanceInitiateMessageAromantic>{0_labelShort} ne peut pas tenter de séduction, car {0_pronoun} est aromantique.</WBR.CantRomanceInitiateMessageAromantic>
+
+  <!-- EN: dead -->
+  <!-- Auto (mémoire de traduction, autre mod : resplice.xotr.core) : à relire -->
+  <WBR.CantHookupReasonDead>mort</WBR.CantHookupReasonDead>
+
+  <!-- EN: in danger -->
+  <WBR.CantHookupReasonDanger>en danger</WBR.CantHookupReasonDanger>
+
+  <!-- EN: basic need -->
+  <WBR.CantHookupReasonNeed>besoin vital</WBR.CantHookupReasonNeed>
+
+  <!-- EN: incapacitated -->
+  <WBR.CantHookupReasonDowned>hors d'état</WBR.CantHookupReasonDowned>
+
+  <!-- EN: mental break -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <WBR.CantHookupReasonMentalState>effondrement mental</WBR.CantHookupReasonMentalState>
+
+  <!-- EN: drafted -->
+  <WBR.CantHookupReasonDrafted>mobilisé</WBR.CantHookupReasonDrafted>
+
+  <!-- EN: in labor -->
+  <WBR.CantHookupReasonInLabor>en travail</WBR.CantHookupReasonInLabor>
+
+  <!-- EN: busy -->
+  <WBR.CantHookupReasonBusy>occupé</WBR.CantHookupReasonBusy>
+
+  <!-- EN: slave -->
+  <!-- Auto (mémoire de traduction, autre mod : godsfathermixtape.worksitesexpanded) : à relire -->
+  <WBR.CantHookupTargetSlave>esclave</WBR.CantHookupTargetSlave>
+
+  <!-- EN: asexual -->
+  <WBR.CantHookupTargetAsexual>asexuel</WBR.CantHookupTargetAsexual>
+
+  <!-- EN: incompatible gender -->
+  <WBR.CantHookupTargetGender>sexe incompatible</WBR.CantHookupTargetGender>
+
+  <!-- EN: infertile -->
+  <WBR.CantHookupTargetInfertile>infertile</WBR.CantHookupTargetInfertile>
+
+  <!-- EN: pregnancy not possible -->
+  <WBR.CantHookupTargetPregnancy>grossesse impossible</WBR.CantHookupTargetPregnancy>
+
+  <!-- EN: missing trait -->
+  <WBR.CantHookupTargetTrait>trait manquant</WBR.CantHookupTargetTrait>
+
+  <!-- EN: {0_name} -->
+  <!-- Conserver tels quels : {0_name} -->
+  <WBR.CantHookupTargetIdeo>{0_name}</WBR.CantHookupTargetIdeo>
+
+  <!-- EN: unreachable -->
+  <WBR.CantHookupTargetUnreachable>inaccessible</WBR.CantHookupTargetUnreachable>
+
+  <!-- EN: incestuous -->
+  <WBR.CantHookupTargetIncest>incestueux</WBR.CantHookupTargetIncest>
+
+  <!-- EN: low opinion -->
+  <WBR.CantHookupTargetOpinion>mauvaise opinion</WBR.CantHookupTargetOpinion>
+
+  <!-- EN: prisoner -->
+  <WBR.CantHookupTargetPrisoner>prisonnier</WBR.CantHookupTargetPrisoner>
+
+  <!-- EN: too young -->
+  <WBR.CantHookupTargetYoung>trop jeune</WBR.CantHookupTargetYoung>
+
+  <!-- EN: zero chance -->
+  <WBR.CantHookupTargetZeroChance>aucune chance</WBR.CantHookupTargetZeroChance>
+
+  <!-- EN: {0_labelShort} is unable to hook up: -->
+  <!-- Conserver tels quels : {0_labelShort} -->
+  <WBR.CantHookupInitiateBusy>{0_labelShort} ne peut pas avoir d'aventure :</WBR.CantHookupInitiateBusy>
+
+  <!-- EN: {0_labelShort} cannot be ordered to hook up because {0_pronoun} is a prisoner. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0_labelShort} {0_pronoun} -->
+  <WBR.CantHookupInitiateMessagePrisoner>On ne peut pas ordonner à {0_labelShort} d'avoir une aventure : {0_pronoun} est prisonni{0_gender ? er : ère}.</WBR.CantHookupInitiateMessagePrisoner>
+
+  <!-- EN: {0_labelShort} cannot be ordered to hook up because {0_pronoun} is asexual. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0_labelShort} {0_pronoun} -->
+  <WBR.CantHookupInitiateMessageAsexual>On ne peut pas ordonner à {0_labelShort} d'avoir une aventure : {0_pronoun} est asexuel{0_gender ? : le}.</WBR.CantHookupInitiateMessageAsexual>
+
+  <!-- EN: {0_labelShort}'s ideoligion does not allow hooking up. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0_labelShort} -->
+  <WBR.CantHookupInitiateMessageIdeo>L'idéoligion de {0_labelShort} n'autorise pas les aventures.</WBR.CantHookupInitiateMessageIdeo>
+
+  <!-- EN: {0_labelShort} cannot be ordered to hook up because {0_pronoun} is infertile. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0_labelShort} {0_pronoun} -->
+  <WBR.CantHookupInitiateMessageFertility>On ne peut pas ordonner à {0_labelShort} d'avoir une aventure : {0_pronoun} est infertile.</WBR.CantHookupInitiateMessageFertility>
+
+  <!-- EN: {0_labelShort} cannot be ordered to hook up because {0_pronoun} does not have the {1} trait. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0_labelShort} {0_pronoun} {1} -->
+  <WBR.CantHookupInitiateMessageTrait>On ne peut pas ordonner à {0_labelShort} d'avoir une aventure : {0_pronoun} n'a pas le trait {1}.</WBR.CantHookupInitiateMessageTrait>
+
+  <!-- EN: Having {INITIATOR_nameDef} hook up with {TARGET_nameDef} could sow resentment among existing partners, lead to breakups, and cause altercations. -->
+  <!-- Conserver tels quels : {INITIATOR_nameDef} {TARGET_nameDef} -->
+  <WBR.HookupExistingRelationshipWarning>Une aventure entre {INITIATOR_nameDef} et {TARGET_nameDef} pourrait susciter du ressentiment chez leurs partenaires actuels, provoquer des ruptures et des disputes.</WBR.HookupExistingRelationshipWarning>
+
+  <!-- EN: {0_nameDef} is already in a relationship. -->
+  <!-- Conserver tels quels : {0_nameDef} -->
+  <WBR.HookupWarningMonogamous>{0_nameDef} est déjà en couple.</WBR.HookupWarningMonogamous>
+
+  <!-- EN: {0_nameDef} already has {1} partners. -->
+  <!-- Conserver tels quels : {0_nameDef} {1} -->
+  <WBR.HookupWarningPolygamous>{0_nameDef} a déjà {1} partenaires.</WBR.HookupWarningPolygamous>
+
+  <!-- EN: No suitable bed found for {0_labelShort} and {1_labelShort} to hook up in. -->
+  <!-- Conserver tels quels : {0_labelShort} {1_labelShort} -->
+  <WBR.NoHookupBedFound>Aucun lit convenable pour une aventure entre {0_labelShort} et {1_labelShort}.</WBR.NoHookupBedFound>
+
+  <!-- EN: {1_labelShort} rejected {0_labelShort}'s advance. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {1_labelShort} {0_labelShort} -->
+  <WBR.TryHookupRejectedMessage>{1_labelShort} a repoussé les avances de {0_labelShort}.</WBR.TryHookupRejectedMessage>
+
+  <!-- EN: {1_labelShort} agreed to hook up with {0_labelShort}. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {1_labelShort} {0_labelShort} -->
+  <WBR.TryHookupSuccessMessage>{1_labelShort} a accepté une aventure avec {0_labelShort}.</WBR.TryHookupSuccessMessage>
+
+  <!-- EN: {0_labelShort} tried hooking up recently and must wait {1} until trying again. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0_labelShort} {1} -->
+  <WBR.CantHookupInitiateMessageCooldown>{0_labelShort} a tenté une aventure récemment et doit attendre {1} avant de réessayer.</WBR.CantHookupInitiateMessageCooldown>
+
+  <!-- EN: Target not free: -->
+  <WBR.HookupTargetNotFreeReason>Cible indisponible :</WBR.HookupTargetNotFreeReason>
+
+  <!-- EN: Target not free but reason wasn't given. -->
+  <WBR.HookupTargetNotFree>Cible indisponible, sans raison donnée.</WBR.HookupTargetNotFree>
+
+  <!-- EN: Cannot hook up with {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <WBR.CannotHookup>Impossible d'avoir une aventure avec {0}</WBR.CannotHookup>
+
+  <!-- EN: Hook up with {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <WBR.CanHookup>Proposer une aventure à {0}</WBR.CanHookup>
+
+  <!-- EN: Hookup chance -->
+  <WBR.HookupChance>Chance d'aventure</WBR.HookupChance>
+
+  <!-- EN: Cannot order hook up with -->
+  <WBR.HookupChanceCant>Impossible d'ordonner une aventure avec</WBR.HookupChanceCant>
+
+  <!-- EN: No relationship -->
+  <WBR.HookupChanceNotPartner>Aucune relation</WBR.HookupChanceNotPartner>
+
+  <!-- EN: Orientation factor -->
+  <WBR.HookupChanceSexuality>Facteur d'orientation</WBR.HookupChanceSexuality>
+
+  <!-- EN: Relative age -->
+  <WBR.HookupChanceAgeFactor>Âge relatif</WBR.HookupChanceAgeFactor>
+
+  <!-- EN: Beauty -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <WBR.HookupChanceBeautyFactor>Beauté</WBR.HookupChanceBeautyFactor>
+
+  <!-- EN: Opinion -->
+  <WBR.HookupChanceOpinionFactor>Opinion</WBR.HookupChanceOpinionFactor>
+
+  <!-- EN: Opinion of partner -->
+  <WBR.HookupChancePartnerFactor>Opinion du partenaire</WBR.HookupChancePartnerFactor>
+
+  <!-- EN: Chance of cheating -->
+  <WBR.HookupChanceCheatingChance>Chance de tromper</WBR.HookupChanceCheatingChance>
+
+  <!-- EN: {PAWN1_nameDef} and {PAWN2_nameDef} are the same gender. -->
+  <!-- Conserver tels quels : {PAWN1_nameDef} {PAWN2_nameDef} -->
+  <WBR.PawnsHaveSameGender>{PAWN1_nameDef} et {PAWN2_nameDef} sont du même sexe.</WBR.PawnsHaveSameGender>
+
+  <!-- EN: {PAWN1_nameDef} and {PAWN2_nameDef} are sterile. -->
+  <!-- Conserver tels quels : {PAWN1_nameDef} {PAWN2_nameDef} -->
+  <WBR.PawnsAreSterile>{PAWN1_nameDef} et {PAWN2_nameDef} sont stériles.</WBR.PawnsAreSterile>
+
+  <!-- EN: {PAWN_nameDef} is sterile. -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <WBR.PawnIsSterile>{PAWN_nameDef} est stérile.</WBR.PawnIsSterile>
+
+  <!-- EN: {PAWN1_nameDef} and {PAWN2_nameDef} are infertile. -->
+  <!-- Conserver tels quels : {PAWN1_nameDef} {PAWN2_nameDef} -->
+  <WBR.PawnsAreInfertile>{PAWN1_nameDef} et {PAWN2_nameDef} sont infertiles.</WBR.PawnsAreInfertile>
+
+  <!-- EN: {PAWN_nameDef} is infertile. -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <WBR.PawnIsInfertile>{PAWN_nameDef} est infertile.</WBR.PawnIsInfertile>
+
+  <!-- EN: {PAWN1_nameDef} and {PAWN2_nameDef} are too young to have children. -->
+  <!-- Conserver tels quels : {PAWN1_nameDef} {PAWN2_nameDef} -->
+  <WBR.PawnsAreTooYoung>{PAWN1_nameDef} et {PAWN2_nameDef} sont trop jeunes pour avoir des enfants.</WBR.PawnsAreTooYoung>
+
+  <!-- EN: {PAWN_nameDef} is too young to have children. -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <WBR.PawnIsTooYoung>{PAWN_nameDef} est trop jeune pour avoir des enfants.</WBR.PawnIsTooYoung>
+
+  <!-- EN: {PAWN_nameDef} is dead. -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <WBR.PawnIsDead>{PAWN_nameDef} est mort{PAWN_gender ? : e}.</WBR.PawnIsDead>
+
+</LanguageData>

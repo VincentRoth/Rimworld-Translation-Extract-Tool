@@ -1,0 +1,172 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: targeting terminal -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <VGE_TargetingTerminal.label>TODO</VGE_TargetingTerminal.label>
+
+  <!-- EN: A control station dedicated to operating a single gravship artillery piece. Requires a crew member to manually aim and fire the weapon. It draws power directly from the grav engine. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VGE_TargetingTerminal.description>TODO</VGE_TargetingTerminal.description>
+
+  <!-- EN: point defense turret -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <VGE_PointDefenseTurret.label>TODO</VGE_PointDefenseTurret.label>
+
+  <!-- EN: A specialized defensive turret built exclusively for gravships. It intercepts explosive projectiles and incoming drop pods within its protective radius, but cannot engage ground targets. Interception chance scales with the target’s velocity. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VGE_PointDefenseTurret.description>TODO</VGE_PointDefenseTurret.description>
+
+  <!-- EN: Ammunition -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.fortress.industrial.citadel) : à relire -->
+  <VGE_PointDefenseTurret.comps.CompRefuelable.fuelLabel>Munitions</VGE_PointDefenseTurret.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Ammunition -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.fortress.industrial.citadel) : à relire -->
+  <VGE_PointDefenseTurret.comps.CompRefuelable.fuelGizmoLabel>Munitions</VGE_PointDefenseTurret.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: point defense gun -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <VGE_Gun_PointDefense.label>TODO</VGE_Gun_PointDefense.label>
+
+  <!-- EN: A rapid-fire gun for point-defense applications. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VGE_Gun_PointDefense.description>TODO</VGE_Gun_PointDefense.description>
+
+  <!-- EN: point defense gun -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <VGE_Gun_PointDefense.verbs.Verb_Shoot.label>TODO</VGE_Gun_PointDefense.verbs.Verb_Shoot.label>
+
+  <!-- EN: gauss shell ammo box -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <VGE_AmmoBox_GaussShell.label>TODO</VGE_AmmoBox_GaussShell.label>
+
+  <!-- EN: A small-sized box containing large uranium shells. Used by different gauss artillery turrets to reload. A box is fed directly into an adjacent gravship artillery when it needs to be reloaded. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VGE_AmmoBox_GaussShell.description>TODO</VGE_AmmoBox_GaussShell.description>
+
+  <!-- EN: Uranium slugs -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <VGE_GaussGun.comps.CompRefuelable.fuelLabel>Balles d'uranium</VGE_GaussGun.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Uranium slugs -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <VGE_GaussGun.comps.CompRefuelable.fuelGizmoLabel>Balles d'uranium</VGE_GaussGun.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: gauss gun -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <VGE_GaussGun.label>TODO</VGE_GaussGun.label>
+
+  <!-- EN: A small, single-barrel electromagnetic cannon that launches dense uranium slugs at extreme velocities. Designed for both local bombardments and medium-range engagements, it can also target other gravships in orbit. Requires a linked targeting terminal with an operator to function. It draws power directly from the grav engine. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VGE_GaussGun.description>TODO</VGE_GaussGun.description>
+
+  <!-- EN: gauss gun -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <VGE_Gun_GaussGun.label>TODO</VGE_Gun_GaussGun.label>
+
+  <!-- EN: A small, single-barrel electromagnetic cannon. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VGE_Gun_GaussGun.description>TODO</VGE_Gun_GaussGun.description>
+
+  <!-- EN: gauss gun -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <VGE_Gun_GaussGun.verbs.Verb_ShootWithSmoke.label>TODO</VGE_Gun_GaussGun.verbs.Verb_ShootWithSmoke.label>
+
+  <!-- EN: Gauss gun shot -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <VGE_Bullet_GaussGun.label>TODO</VGE_Bullet_GaussGun.label>
+
+  <!-- EN: Astrofuel -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <VGE_JavelinPod.comps.CompRefuelable.fuelLabel>astrocarburant</VGE_JavelinPod.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Astrofuel -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <VGE_JavelinPod.comps.CompRefuelable.fuelGizmoLabel>astrocarburant</VGE_JavelinPod.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Missing rockets -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <VGE_JavelinPod.comps.CompRefuelable.outOfFuelMessage>Roquettes manquantes</VGE_JavelinPod.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: javelin pod -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <VGE_JavelinPod.label>TODO</VGE_JavelinPod.label>
+
+  <!-- EN: A compact multi-tube missile platform that launches a volley of six guided astrofuel javelins. Meant for fast, hard-hitting strikes against exposed gravships and unarmored surface forces. Requires a linked targeting terminal with an operator to function. It draws power directly from the grav engine. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VGE_JavelinPod.description>TODO</VGE_JavelinPod.description>
+
+  <!-- EN: javelin pod -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <VGE_Gun_JavelinPod.label>TODO</VGE_Gun_JavelinPod.label>
+
+  <!-- EN: A compact multi-tube missile platform. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VGE_Gun_JavelinPod.description>TODO</VGE_Gun_JavelinPod.description>
+
+  <!-- EN: javelin pod -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <VGE_Gun_JavelinPod.verbs.Verb_ShootWithWorldTargeting.label>TODO</VGE_Gun_JavelinPod.verbs.Verb_ShootWithWorldTargeting.label>
+
+  <!-- EN: Javelin rocket -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <VGE_Rocket_JavelinRocket.label>TODO</VGE_Rocket_JavelinRocket.label>
+
+  <!-- EN: anticraft caster -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <VGE_AnticraftCaster.label>TODO</VGE_AnticraftCaster.label>
+
+  <!-- EN: A medium gravship-mounted energy weapon that fires short, razor-sharp bursts of cutting beam with surgical precision. Built to punch holes through critical systems, the caster trades sustained suppression for rapid, accurate strikes. Requires a linked targeting terminal with an operator to function. Uses a lot of power to fire. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VGE_AnticraftCaster.description>TODO</VGE_AnticraftCaster.description>
+
+  <!-- EN: anticraft caster -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <VGE_Gun_AnticraftCaster.label>TODO</VGE_Gun_AnticraftCaster.label>
+
+  <!-- EN: A medium gravship-mounted energy weapon. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VGE_Gun_AnticraftCaster.description>TODO</VGE_Gun_AnticraftCaster.description>
+
+  <!-- EN: anticraft caster -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <VGE_Gun_AnticraftCaster.verbs.Verb_ShootWithWorldTargeting.label>TODO</VGE_Gun_AnticraftCaster.verbs.Verb_ShootWithWorldTargeting.label>
+
+  <!-- EN: anticraft caster beam -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <VGE_Bullet_AnticraftCaster.label>TODO</VGE_Bullet_AnticraftCaster.label>
+
+  <!-- EN: Mote -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~8 car. (EN: 4) max=8 soft -->
+  <VGE_Mote_BeamRepeaterLaser.label>Particule</VGE_Mote_BeamRepeaterLaser.label>
+
+</LanguageData>

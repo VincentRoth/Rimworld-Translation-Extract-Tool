@@ -1,0 +1,101 @@
+﻿Mod : The Dead Man's Switch - Motorized [aoba.deadmanswitch.motorized]  — version jeu 1.6
+Entrées defs : 190, Keyed : 0
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Engine Industries, RimThunder - Core, The Dead Man's Switch - AncientCorps
+Note : Defs du mod : 184 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 12 entrées en plus du mod seul
+Note : Aucun dossier Languages/English/Keyed dans le mod.
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+   104  ThingDef
+    45  Vehicles.VehicleTurretDef
+    29  Vehicles.UpgradeTreeDef
+    12  RecipeDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Vehicle Framework/Paratroopers.xml: Vehicles.PatchOperationFeature
+  Vehicle Framework/VehicleTraderStock.xml: Vehicles.PatchOperationFeature
+  The Dead Man's Switch/Security_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  The Dead Man's Switch/CiviGuns_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  The Dead Man's Switch/MiliGunsGatling_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  The Dead Man's Switch/MiliGunsHeavy_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  The Dead Man's Switch/MiliGunsLight_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  The Dead Man's Switch/MiliGunsMounted_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  The Dead Man's Switch/MiliGuns_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  The Dead Man's Switch - AncientCorps/Guns_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+
+== Types de def introuvables (DLL absente ?) ==
+  VEF.Planet.HireableFactionDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
+  CombatExtended.AmmoSetDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
+  CombatExtended.AmmoDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
+  VREAndroids.AndroidGeneDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
+  FactionLanguages.DialectDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
+
+== Champs texte non marqués ignorés (top 40) ==
+      40  VehicleComponentProperties.tags
+      40  FireMode.texPath
+      38  VehicleTurret.key
+      20  VehicleTurretDef.gizmoIconTexPath
+      16  UpgradeNode.key
+      16  UpgradeNode.icon
+      14  VehicleTurret.parentKey
+      10  VehicleRole.key
+      10  TurretUpgrade.removeTurrets
+      10  CETurretDataDefModExtension.ammoSet
+       8  UpgradeNode.disableIfUpgradeNodesEnabled
+       6  RoleUpgrade.key
+       4  UpgradeNode.label
+       4  UpgradeNode.disableIfUpgradeNodeEnabled
+       2  VehicleRole.turretIds
+
+== Avertissements ==
+  ParentName introuvable : BaseExplosiveBullet (def ThingDef/Base60mmMortarShell_DF)
+  ParentName introuvable : HeavyAmmoBase (def ThingDef/9M311Base)
+  ParentName introuvable : BaseBulletCE (def ThingDef/Bullet_9M311_SAM)
+  ParentName introuvable : LauncherAmmoRecipeBase (def RecipeDef/MakeAmmo_9M311_SAM)
+  ParentName introuvable : BaseFlamethrowerBullet (def ThingDef/Bullet_DMS_Flamethrower_Napalm)
+  ParentName introuvable : BaseFlamethrowerBullet (def ThingDef/Bullet_DMS_Flamethrower_Prometheum)
+  ParentName introuvable : BaseFlamethrowerBullet (def ThingDef/Bullet_DMS_Flamethrower_Bioferrite)
+  ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_Gecko_FlameTurret)
+  ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_Iguana_SubMachineGun)
+  ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_SubTurret_127Gatling)
+  ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_Tarbosaurus_SubMachineGun)
+  ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_Tarbosaurus_ShotgunGun)
+  ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_Dozer_KordMG)
+  ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/DMS_SyntheticSkin)
+  ParentName introuvable : MediumAmmoBase (def ThingDef/100mmShell)
+  ParentName introuvable : BaseExplosiveBullet (def ThingDef/Base100mmShell)
+  ParentName introuvable : LauncherAmmoRecipeBase (def RecipeDef/MakeAmmo_100mmShell_HE)
+  ParentName introuvable : HeavyAmmoBase (def ThingDef/120mmTCBase)
+  ParentName introuvable : BaseExplosiveBullet (def ThingDef/Base120mmTC)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_120mmTC_HEAT)
+  ParentName introuvable : HeavyAmmoBase (def ThingDef/125mmTCBase)
+  ParentName introuvable : BaseExplosiveBullet (def ThingDef/Base125mmTC)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_125mmTC_HE)
+  ParentName introuvable : Base40x46mmGrenadeBullet (def ThingDef/BulletCE_RTCSmoke)
+  ParentName introuvable : Base40x46mmGrenadeBullet (def ThingDef/BulletCE_RTCSmokeSub)
+  ParentName introuvable : MediumAmmoBase (def ThingDef/Ammo57x348srBase)
+  ParentName introuvable : BaseBulletCE (def ThingDef/Base57x348srBullet)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_57x348sr_AP)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_57x348sr_HE)
+  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_57x348sr_Sabot)
+  ParentName introuvable : MediumAmmoBase (def ThingDef/9M133MBase)
+  ParentName introuvable : BaseExplosiveBullet (def ThingDef/Base9M133M)
+  ParentName introuvable : LauncherAmmoRecipeBase (def RecipeDef/MakeAmmo_9M133_HEAT)
+  ParentName introuvable : MediumAmmoBase (def ThingDef/BGM71TOWBase)
+  ParentName introuvable : BaseExplosiveBullet (def ThingDef/BaseTOW)
+  ParentName introuvable : LauncherAmmoRecipeBase (def RecipeDef/MakeAmmo_TOW2_HEAT)
+  ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_Krepost_KordMG)
+  ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_Krepost_ECMSystem)
+  ParentName introuvable : BaseFragment (def ThingDef/Fragment_APFSDS)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_Ru125mmTC_HEAT)
+  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_Ru125mmTC_Sabot)
+  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_Ru125mmTCADV_Sabot)
+  ParentName introuvable : BaseExplosiveBullet (def ThingDef/DMSAC_Bullet_StugnaATGM)
+  ParentName introuvable : BaseExplosiveBullet (def ThingDef/DMSAC_Bullet_80mmS8DF_Thermobaric)
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ThingDef\Patches_Manufactured.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\RecipeDef\Patches_Recipe.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\RecipeDef\Patches_125mmBase.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchTabDef\Patches_ResearchProject.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_Intro_Wimp.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_PawnLend.xml

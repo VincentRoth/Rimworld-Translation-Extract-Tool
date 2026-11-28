@@ -1,0 +1,324 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: You've learned more about the obelisk. It is an archotech machine that transforms flesh creatures into different forms. The device is damaged, so the new forms would be chaotic and unstable - a person or animal so transformed would become something totally unrecognizable.\n\nThe obelisk's energy level rises unless suppressed. If it fully activates, it could transform an endless number of creatures, creating a nightmarish horde of flesh mutants.\n\n{PAWN_nameDef} thinks that it may be possible to safely shut down the obelisk but this will need significantly more study.\n\nComplete the investigation and research Obelisk Control to stabilize this obelisk and deliberately activate it. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <!-- FR du jeu de base : Vous en savez plus sur l'obélisque : il s'agit d'une machine archotechnologique qui transforme les abominations de chair. L'appareil étant endommagé, les métamorphoses seraient tellement chaotiques et instables que tout être humain ou animal transformé deviendrait totalement méconnaissable.\n\nÀ moins d'être détruit, le niveau d'énergie de l'obélisque ne cessera d'augmenter. Si jamais il devait s'activer, le risque serait qu'il transforme un nombre incalculable de créatures et crée ainsi une horde de mutants cauchemardesques.\n\nSelon {PAWN_nameDef}, il est possible de désactiver l'obélisque, mais pour ce faire, il faut continuer à l'étudier en profondeur.\n\nVous pouvez désormais provoquer intentionnellement une réponse de l'obélisque difforme. -->
+  <WarpedObelisk_Mutator.comps.CompStudyUnlocks.studyNotes.1.text>Vous en savez plus sur l'obélisque. Il s'agit d'une machine archotech qui transforme les créatures de chair. L'appareil est endommagé : les nouvelles formes seraient donc chaotiques et instables, et une personne ou un animal ainsi transformé deviendrait totalement méconnaissable.\n\nLe niveau d'énergie de l'obélisque augmente s'il n'est pas réprimé. S'il s'active complètement, il pourrait transformer un nombre infini de créatures et créer une horde cauchemardesque de mutants de chair.\n\nSelon {PAWN_nameDef}, il serait possible d'arrêter l'obélisque sans danger, mais il faudra l'étudier bien davantage.\n\nTerminez l'étude et recherchez le contrôle des obélisques pour stabiliser cet obélisque et l'activer volontairement.</WarpedObelisk_Mutator.comps.CompStudyUnlocks.studyNotes.1.text>
+
+  <!-- EN: {PAWN_nameDef} has completed the investigation of the obelisk. Two shards can safely destroy it. After researching Obelisk Control, two shards can instead stabilize it. A stabilized obelisk can be safely activated without suppression.\n\nResearch unlocked: View Obelisk Control -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <!-- FR du jeu de base : {PAWN_nameDef} a terminé d'examiner l'obélisque difforme et a découvert une méthode permettant de le désactiver en toute sécurité à l'aide de fragments d'archotechnologie.\n\nUne fois l'obélisque désactivé, vous ne pourrez plus l'étudier. -->
+  <WarpedObelisk_Mutator.comps.CompStudyUnlocks.studyNotes.2.text>{PAWN_nameDef} a terminé l'étude de l'obélisque. Deux fragments permettent de le détruire sans danger. Après la recherche du contrôle des obélisques, deux fragments permettront plutôt de le stabiliser. Un obélisque stabilisé peut être activé sans danger, sans avoir à le réprimer.\n\nRecherche débloquée : voir Contrôle des obélisques</WarpedObelisk_Mutator.comps.CompStudyUnlocks.studyNotes.2.text>
+
+  <!-- EN: Mutation cooldown -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
+  <WarpedObelisk_Mutator.comps.CompControlledTrigger.onCooldownString>Mutation en cours de recharge</WarpedObelisk_Mutator.comps.CompControlledTrigger.onCooldownString>
+
+  <!-- EN: Mutate... -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
+  <WarpedObelisk_Mutator.comps.CompControlledTrigger.activateLabelString>Déclencher la mutation...</WarpedObelisk_Mutator.comps.CompControlledTrigger.activateLabelString>
+
+  <!-- EN: Induce rapid cellular growth in a person causing them to grow a tentacle or fleshmass organ. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <WarpedObelisk_Mutator.comps.CompControlledTrigger.activateDescString>Provoquer une croissance cellulaire rapide chez une personne pour lui faire pousser un tentacule ou un organe de masse de chair.</WarpedObelisk_Mutator.comps.CompControlledTrigger.activateDescString>
+
+  <!-- EN: Choose who should do this -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <WarpedObelisk_Mutator.comps.CompControlledTrigger.guiLabelString>Choisir qui doit le faire</WarpedObelisk_Mutator.comps.CompControlledTrigger.guiLabelString>
+
+  <!-- EN: Trigger mutation -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
+  <WarpedObelisk_Mutator.comps.CompControlledTrigger.jobString>Déclencher la mutation</WarpedObelisk_Mutator.comps.CompControlledTrigger.jobString>
+
+  <!-- EN: triggering obelisk mutation -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
+  <WarpedObelisk_Mutator.comps.CompControlledTrigger.activatingStringPending>déclenchement de la mutation</WarpedObelisk_Mutator.comps.CompControlledTrigger.activatingStringPending>
+
+  <!-- EN: triggering obelisk mutation: {1}s -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {1} -->
+  <!-- Auto (officiel) : à relire -->
+  <WarpedObelisk_Mutator.comps.CompControlledTrigger.activatingString>déclenchement de la mutation : {1} s</WarpedObelisk_Mutator.comps.CompControlledTrigger.activatingString>
+
+  <!-- EN: {PAWN_nameDef} has successfully triggered obelisk mutation. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <!-- Auto (officiel) : à relire -->
+  <WarpedObelisk_Mutator.comps.CompControlledTrigger.messageCompletedString>{PAWN_nameDef} a déclenché la mutation de l'obélisque.</WarpedObelisk_Mutator.comps.CompControlledTrigger.messageCompletedString>
+
+  <!-- EN: The twisted obelisk is ready to use again. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
+  <WarpedObelisk_Mutator.comps.CompControlledTrigger.messageCooldownEnded>L'obélisque difforme peut à nouveau être utilisé.</WarpedObelisk_Mutator.comps.CompControlledTrigger.messageCooldownEnded>
+
+  <!-- EN: Destroy... -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <WarpedObelisk_Mutator.comps.CompObeliskAction-0.activateLabelString>Détruire...</WarpedObelisk_Mutator.comps.CompObeliskAction-0.activateLabelString>
+
+  <!-- EN: Safely destroy the obelisk using 2 shards. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <WarpedObelisk_Mutator.comps.CompObeliskAction-0.activateDescString>Détruire l'obélisque sans danger à l'aide de 2 fragments.</WarpedObelisk_Mutator.comps.CompObeliskAction-0.activateDescString>
+
+  <!-- EN: Choose who should do this -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <WarpedObelisk_Mutator.comps.CompObeliskAction-0.guiLabelString>Choisir qui doit le faire</WarpedObelisk_Mutator.comps.CompObeliskAction-0.guiLabelString>
+
+  <!-- EN: Destroy obelisk -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <WarpedObelisk_Mutator.comps.CompObeliskAction-0.jobString>Détruire l'obélisque</WarpedObelisk_Mutator.comps.CompObeliskAction-0.jobString>
+
+  <!-- EN: destroying obelisk -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <WarpedObelisk_Mutator.comps.CompObeliskAction-0.activatingStringPending>destruction de l'obélisque</WarpedObelisk_Mutator.comps.CompObeliskAction-0.activatingStringPending>
+
+  <!-- EN: destroying obelisk: {1}s -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {1} -->
+  <WarpedObelisk_Mutator.comps.CompObeliskAction-0.activatingString>destruction de l'obélisque : {1} s</WarpedObelisk_Mutator.comps.CompObeliskAction-0.activatingString>
+
+  <!-- EN: Stabilize... -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <WarpedObelisk_Mutator.comps.CompObeliskAction-1.activateLabelString>Stabiliser...</WarpedObelisk_Mutator.comps.CompObeliskAction-1.activateLabelString>
+
+  <!-- EN: Stabilize the obelisk using 2 shards. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <WarpedObelisk_Mutator.comps.CompObeliskAction-1.activateDescString>Stabiliser l'obélisque à l'aide de 2 fragments.</WarpedObelisk_Mutator.comps.CompObeliskAction-1.activateDescString>
+
+  <!-- EN: Choose who should do this -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <WarpedObelisk_Mutator.comps.CompObeliskAction-1.guiLabelString>Choisir qui doit le faire</WarpedObelisk_Mutator.comps.CompObeliskAction-1.guiLabelString>
+
+  <!-- EN: Stabilize obelisk -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <WarpedObelisk_Mutator.comps.CompObeliskAction-1.jobString>Stabiliser l'obélisque</WarpedObelisk_Mutator.comps.CompObeliskAction-1.jobString>
+
+  <!-- EN: stabilizing obelisk -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <WarpedObelisk_Mutator.comps.CompObeliskAction-1.activatingStringPending>stabilisation de l'obélisque</WarpedObelisk_Mutator.comps.CompObeliskAction-1.activatingStringPending>
+
+  <!-- EN: stabilizing obelisk: {1}s -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {1} -->
+  <WarpedObelisk_Mutator.comps.CompObeliskAction-1.activatingString>stabilisation de l'obélisque : {1} s</WarpedObelisk_Mutator.comps.CompObeliskAction-1.activatingString>
+
+  <!-- EN: You've learned more about the obelisk. The device has the power to duplicate intelligent creatures. In theory, it can produce duplicates without limit.\n\nThe obelisk appears damaged and unstable, so its energy level rises unless suppressed. If it were to fully activate, it would go into a duplication loop, chaotically pumping out a large number of flawed human duplicates.\n\n{PAWN_nameDef} thinks that it may be possible to safely shut down the obelisk but this will need significantly more study.\n\nComplete the investigation and research Obelisk Control to stabilize this obelisk and deliberately activate it. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <!-- FR du jeu de base : Vous en savez davantage sur l'obélisque : l'appareil a le pouvoir de dupliquer des créatures intelligentes. En théorie, il peut produire une quantité infinie de clones.\n\nL'obélisque est endommagé et instable ; à moins d'être détruit, son niveau d'énergie ne cessera d'augmenter. S'il devait s'activer, il se pourrait qu'il produise à la chaîne des clones humains imparfaits.\n\nSelon {PAWN_nameDef}, il est possible de désactiver l'obélisque, mais pour ce faire, il faut continuer à l'étudier en profondeur.\n\nVous pouvez désormais provoquer intentionnellement une réponse de l'obélisque corrompu. -->
+  <WarpedObelisk_Duplicator.comps.CompStudyUnlocks.studyNotes.1.text>Vous en savez plus sur l'obélisque. L'appareil a le pouvoir de dupliquer les créatures intelligentes. En théorie, il peut produire des clones sans limite.\n\nL'obélisque semble endommagé et instable : son niveau d'énergie augmente s'il n'est pas réprimé. S'il s'activait complètement, il entrerait dans une boucle de duplication et produirait de façon chaotique un grand nombre de clones humains défectueux.\n\nSelon {PAWN_nameDef}, il serait possible d'arrêter l'obélisque sans danger, mais il faudra l'étudier bien davantage.\n\nTerminez l'étude et recherchez le contrôle des obélisques pour stabiliser cet obélisque et l'activer volontairement.</WarpedObelisk_Duplicator.comps.CompStudyUnlocks.studyNotes.1.text>
+
+  <!-- EN: {PAWN_nameDef} has completed the investigation of the obelisk. Two shards can safely destroy it. After researching Obelisk Control, two shards can instead stabilize it. A stabilized obelisk can be safely activated without suppression.\n\nResearch unlocked: View Obelisk Control -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <!-- FR du jeu de base : {PAWN_nameDef} a terminé d'examiner l'obélisque corrompu et a découvert une méthode permettant de le désactiver en toute sécurité à l'aide de fragments d'archotechnologie.\n\nUne fois l'obélisque désactivé, vous ne pourrez plus l'étudier. -->
+  <WarpedObelisk_Duplicator.comps.CompStudyUnlocks.studyNotes.2.text>{PAWN_nameDef} a terminé l'étude de l'obélisque. Deux fragments permettent de le détruire sans danger. Après la recherche du contrôle des obélisques, deux fragments permettront plutôt de le stabiliser. Un obélisque stabilisé peut être activé sans danger, sans avoir à le réprimer.\n\nRecherche débloquée : voir Contrôle des obélisques</WarpedObelisk_Duplicator.comps.CompStudyUnlocks.studyNotes.2.text>
+
+  <!-- EN: Duplication cooldown -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
+  <WarpedObelisk_Duplicator.comps.CompControlledTrigger.onCooldownString>Clonage en cours de recharge</WarpedObelisk_Duplicator.comps.CompControlledTrigger.onCooldownString>
+
+  <!-- EN: Duplicate... -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
+  <WarpedObelisk_Duplicator.comps.CompControlledTrigger.activateLabelString>Cloner...</WarpedObelisk_Duplicator.comps.CompControlledTrigger.activateLabelString>
+
+  <!-- EN: Provoke the obelisk into duplicating a willing person. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
+  <WarpedObelisk_Duplicator.comps.CompControlledTrigger.activateDescString>Poussez l'obélisque à cloner un ou une volontaire.</WarpedObelisk_Duplicator.comps.CompControlledTrigger.activateDescString>
+
+  <!-- EN: Choose who should do this -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <WarpedObelisk_Duplicator.comps.CompControlledTrigger.guiLabelString>Choisir qui doit le faire</WarpedObelisk_Duplicator.comps.CompControlledTrigger.guiLabelString>
+
+  <!-- EN: Trigger duplication -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
+  <WarpedObelisk_Duplicator.comps.CompControlledTrigger.jobString>Déclencher le clonage</WarpedObelisk_Duplicator.comps.CompControlledTrigger.jobString>
+
+  <!-- EN: triggering obelisk duplication -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
+  <WarpedObelisk_Duplicator.comps.CompControlledTrigger.activatingStringPending>déclenchement du clonage</WarpedObelisk_Duplicator.comps.CompControlledTrigger.activatingStringPending>
+
+  <!-- EN: triggering obelisk duplication: {1}s -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {1} -->
+  <!-- Auto (officiel) : à relire -->
+  <WarpedObelisk_Duplicator.comps.CompControlledTrigger.activatingString>déclenchement du clonage : {1} s</WarpedObelisk_Duplicator.comps.CompControlledTrigger.activatingString>
+
+  <!-- EN: The corrupted obelisk is ready to use again. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
+  <WarpedObelisk_Duplicator.comps.CompControlledTrigger.messageCooldownEnded>L'obélisque corrompu peut à nouveau être utilisé.</WarpedObelisk_Duplicator.comps.CompControlledTrigger.messageCooldownEnded>
+
+  <!-- EN: Destroy... -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <WarpedObelisk_Duplicator.comps.CompObeliskAction-0.activateLabelString>Détruire...</WarpedObelisk_Duplicator.comps.CompObeliskAction-0.activateLabelString>
+
+  <!-- EN: Safely destroy the obelisk using 2 shards. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <WarpedObelisk_Duplicator.comps.CompObeliskAction-0.activateDescString>Détruire l'obélisque sans danger à l'aide de 2 fragments.</WarpedObelisk_Duplicator.comps.CompObeliskAction-0.activateDescString>
+
+  <!-- EN: Choose who should do this -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <WarpedObelisk_Duplicator.comps.CompObeliskAction-0.guiLabelString>Choisir qui doit le faire</WarpedObelisk_Duplicator.comps.CompObeliskAction-0.guiLabelString>
+
+  <!-- EN: Destroy obelisk -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <WarpedObelisk_Duplicator.comps.CompObeliskAction-0.jobString>Détruire l'obélisque</WarpedObelisk_Duplicator.comps.CompObeliskAction-0.jobString>
+
+  <!-- EN: destroying obelisk -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <WarpedObelisk_Duplicator.comps.CompObeliskAction-0.activatingStringPending>destruction de l'obélisque</WarpedObelisk_Duplicator.comps.CompObeliskAction-0.activatingStringPending>
+
+  <!-- EN: destroying obelisk: {1}s -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {1} -->
+  <WarpedObelisk_Duplicator.comps.CompObeliskAction-0.activatingString>destruction de l'obélisque : {1} s</WarpedObelisk_Duplicator.comps.CompObeliskAction-0.activatingString>
+
+  <!-- EN: Stabilize... -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <WarpedObelisk_Duplicator.comps.CompObeliskAction-1.activateLabelString>Stabiliser...</WarpedObelisk_Duplicator.comps.CompObeliskAction-1.activateLabelString>
+
+  <!-- EN: Stabilize the obelisk using 2 shards. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <WarpedObelisk_Duplicator.comps.CompObeliskAction-1.activateDescString>Stabiliser l'obélisque à l'aide de 2 fragments.</WarpedObelisk_Duplicator.comps.CompObeliskAction-1.activateDescString>
+
+  <!-- EN: Choose who should do this -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <WarpedObelisk_Duplicator.comps.CompObeliskAction-1.guiLabelString>Choisir qui doit le faire</WarpedObelisk_Duplicator.comps.CompObeliskAction-1.guiLabelString>
+
+  <!-- EN: Stabilize obelisk -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <WarpedObelisk_Duplicator.comps.CompObeliskAction-1.jobString>Stabiliser l'obélisque</WarpedObelisk_Duplicator.comps.CompObeliskAction-1.jobString>
+
+  <!-- EN: stabilizing obelisk -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <WarpedObelisk_Duplicator.comps.CompObeliskAction-1.activatingStringPending>stabilisation de l'obélisque</WarpedObelisk_Duplicator.comps.CompObeliskAction-1.activatingStringPending>
+
+  <!-- EN: stabilizing obelisk: {1}s -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {1} -->
+  <WarpedObelisk_Duplicator.comps.CompObeliskAction-1.activatingString>stabilisation de l'obélisque : {1} s</WarpedObelisk_Duplicator.comps.CompObeliskAction-1.activatingString>
+
+  <!-- EN: {PAWN_nameDef} has completed the investigation of the warped obelisk. The device creates a passage to a vast gray labyrinth separate from our spacetime. You can now use the teleport button to choose a colonist to send to the labyrinth.\n\nFind the obelisk at the other end of the labyrinth or another means of escape.\n\nResearch unlocked: View Obelisk Control -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <!-- FR du jeu de base : Vous avez terminé d'étudier l'obélisque. Il crée un pont vers un point du néant spatio-temporel séparé du nôtre par des dimensions spatiales habituellement inaccessibles.\n\nLe néant est majoritairement constitué d'une gigantesque structure labyrinthique grise. Quiconque se retrouve pris au piège peut néanmoins rentrer chez lui s'il parvient à trouver la version miroir de l'obélisque.\n\nLes structures grises semblent avoir été créées par une super-intelligence archotechnologique, mais il n'y a aucun moyen de connaître leur but, leur âge ou leurs limites spatiales.\n\nL'obélisque est endommagé et instable ; à moins d'être détruit, son niveau d'énergie ne cessera d'augmenter. S'il devait s'activer, le risque serait qu'il commence à enlever des individus au hasard.\n\nVous pouvez désormais provoquer intentionnellement une réponse de l'obélisque dénaturé. -->
+  <WarpedObelisk_Abductor.comps.CompStudyUnlocks.studyNotes.1.text>{PAWN_nameDef} a terminé l'étude de l'obélisque dénaturé. L'appareil ouvre un passage vers un vaste labyrinthe gris, séparé de notre espace-temps. Vous pouvez désormais utiliser le bouton de téléportation pour choisir un colon à envoyer dans le labyrinthe.\n\nTrouvez l'obélisque à l'autre bout du labyrinthe ou un autre moyen de vous échapper.\n\nRecherche débloquée : voir Contrôle des obélisques</WarpedObelisk_Abductor.comps.CompStudyUnlocks.studyNotes.1.text>
+
+  <!-- EN: Teleportation cooldown -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : nalzurin.betterdistresscall) : à relire -->
+  <WarpedObelisk_Abductor.comps.CompControlledTrigger.onCooldownString>Délai de recharge de la téléportation</WarpedObelisk_Abductor.comps.CompControlledTrigger.onCooldownString>
+
+  <!-- EN: Teleport... -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : nalzurin.betterdistresscall) : à relire -->
+  <WarpedObelisk_Abductor.comps.CompControlledTrigger.activateLabelString>Téléporter...</WarpedObelisk_Abductor.comps.CompControlledTrigger.activateLabelString>
+
+  <!-- EN: Transport a willing person to a distant spatial dimension. It may be difficult for them to return. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : nalzurin.betterdistresscall) : à relire -->
+  <WarpedObelisk_Abductor.comps.CompControlledTrigger.activateDescString>Transporter une personne consentante vers une dimension spatiale lointaine. Son retour pourrait être difficile.</WarpedObelisk_Abductor.comps.CompControlledTrigger.activateDescString>
+
+  <!-- EN: Choose who should do this -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <WarpedObelisk_Abductor.comps.CompControlledTrigger.guiLabelString>Choisir qui doit le faire</WarpedObelisk_Abductor.comps.CompControlledTrigger.guiLabelString>
+
+  <!-- EN: Trigger teleportation -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : nalzurin.betterdistresscall) : à relire -->
+  <WarpedObelisk_Abductor.comps.CompControlledTrigger.jobString>Déclencher la téléportation</WarpedObelisk_Abductor.comps.CompControlledTrigger.jobString>
+
+  <!-- EN: triggering obelisk teleportation -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : nalzurin.betterdistresscall) : à relire -->
+  <WarpedObelisk_Abductor.comps.CompControlledTrigger.activatingStringPending>déclenche la téléportation de l'obélisque</WarpedObelisk_Abductor.comps.CompControlledTrigger.activatingStringPending>
+
+  <!-- EN: triggering obelisk teleportation: {1}s -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {1} -->
+  <!-- Auto (mémoire de traduction, autre mod : nalzurin.betterdistresscall) : à relire -->
+  <WarpedObelisk_Abductor.comps.CompControlledTrigger.activatingString>déclenche la téléportation de l'obélisque : {1} s</WarpedObelisk_Abductor.comps.CompControlledTrigger.activatingString>
+
+  <!-- EN: {PAWN_nameDef} has successfully triggered obelisk teleportation. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <!-- Auto (mémoire de traduction, autre mod : nalzurin.betterdistresscall) : à relire -->
+  <WarpedObelisk_Abductor.comps.CompControlledTrigger.messageCompletedString>{PAWN_nameDef} a déclenché avec succès la téléportation de l'obélisque.</WarpedObelisk_Abductor.comps.CompControlledTrigger.messageCompletedString>
+
+  <!-- EN: The warped obelisk is ready to use again. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : nalzurin.betterdistresscall) : à relire -->
+  <WarpedObelisk_Abductor.comps.CompControlledTrigger.messageCooldownEnded>L'obélisque dénaturé est de nouveau prêt à l'emploi.</WarpedObelisk_Abductor.comps.CompControlledTrigger.messageCooldownEnded>
+
+  <!-- EN: Destroy... -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <WarpedObelisk_Abductor.comps.CompObeliskAction-0.activateLabelString>Détruire...</WarpedObelisk_Abductor.comps.CompObeliskAction-0.activateLabelString>
+
+  <!-- EN: Safely destroy the obelisk using 2 shards. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <WarpedObelisk_Abductor.comps.CompObeliskAction-0.activateDescString>Détruire l'obélisque sans danger à l'aide de 2 fragments.</WarpedObelisk_Abductor.comps.CompObeliskAction-0.activateDescString>
+
+  <!-- EN: Choose who should do this -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <WarpedObelisk_Abductor.comps.CompObeliskAction-0.guiLabelString>Choisir qui doit le faire</WarpedObelisk_Abductor.comps.CompObeliskAction-0.guiLabelString>
+
+  <!-- EN: Destroy obelisk -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <WarpedObelisk_Abductor.comps.CompObeliskAction-0.jobString>Détruire l'obélisque</WarpedObelisk_Abductor.comps.CompObeliskAction-0.jobString>
+
+  <!-- EN: destroying obelisk -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <WarpedObelisk_Abductor.comps.CompObeliskAction-0.activatingStringPending>destruction de l'obélisque</WarpedObelisk_Abductor.comps.CompObeliskAction-0.activatingStringPending>
+
+  <!-- EN: destroying obelisk: {1}s -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {1} -->
+  <WarpedObelisk_Abductor.comps.CompObeliskAction-0.activatingString>destruction de l'obélisque : {1} s</WarpedObelisk_Abductor.comps.CompObeliskAction-0.activatingString>
+
+  <!-- EN: Stabilize... -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <WarpedObelisk_Abductor.comps.CompObeliskAction-1.activateLabelString>Stabiliser...</WarpedObelisk_Abductor.comps.CompObeliskAction-1.activateLabelString>
+
+  <!-- EN: Stabilize the obelisk using 2 shards. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <WarpedObelisk_Abductor.comps.CompObeliskAction-1.activateDescString>Stabiliser l'obélisque à l'aide de 2 fragments.</WarpedObelisk_Abductor.comps.CompObeliskAction-1.activateDescString>
+
+  <!-- EN: Choose who should do this -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <WarpedObelisk_Abductor.comps.CompObeliskAction-1.guiLabelString>Choisir qui doit le faire</WarpedObelisk_Abductor.comps.CompObeliskAction-1.guiLabelString>
+
+  <!-- EN: Stabilize obelisk -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <WarpedObelisk_Abductor.comps.CompObeliskAction-1.jobString>Stabiliser l'obélisque</WarpedObelisk_Abductor.comps.CompObeliskAction-1.jobString>
+
+  <!-- EN: stabilizing obelisk -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <WarpedObelisk_Abductor.comps.CompObeliskAction-1.activatingStringPending>stabilisation de l'obélisque</WarpedObelisk_Abductor.comps.CompObeliskAction-1.activatingStringPending>
+
+  <!-- EN: stabilizing obelisk: {1}s -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {1} -->
+  <WarpedObelisk_Abductor.comps.CompObeliskAction-1.activatingString>stabilisation de l'obélisque : {1} s</WarpedObelisk_Abductor.comps.CompObeliskAction-1.activatingString>
+
+</LanguageData>

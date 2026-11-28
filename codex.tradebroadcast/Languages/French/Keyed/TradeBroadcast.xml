@@ -1,0 +1,163 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Trade broadcast -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <TradeBroadcast_CommandLabel>Diffusion commerciale</TradeBroadcast_CommandLabel>
+
+  <!-- EN: Broadcast that this colony is open to traders. While active, the comms console draws extra power and attracts more trade caravans, with a smaller chance of drawing raids or transmitter breakdowns. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~257 car. (EN: 196) max=257 -->
+  <TradeBroadcast_CommandDesc>Annoncer que cette colonie est ouverte aux marchands. Tant qu'elle est active, la console de com consomme plus d'énergie et attire davantage de caravanes marchandes, avec un risque moindre d'attirer des raids ou de faire tomber l'émetteur en panne.</TradeBroadcast_CommandDesc>
+
+  <!-- EN: Closed to trade -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <TradeBroadcast_ClosedCommandLabel>Fermé au commerce</TradeBroadcast_ClosedCommandLabel>
+
+  <!-- EN: Broadcast that this colony is not open to trade. While active, the comms console draws power and traders using comms will be turned away. Low-tech factions may still arrive by word of mouth. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~249 car. (EN: 190) max=249 -->
+  <TradeBroadcast_ClosedCommandDesc>Annoncer que cette colonie n'est pas ouverte au commerce. Tant que l'annonce est active, la console de com consomme de l'énergie et les marchands qui passent par elle sont éconduits. Les factions peu avancées peuvent quand même venir, par le bouche-à-oreille.</TradeBroadcast_ClosedCommandDesc>
+
+  <!-- EN: Test malfunction -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <TradeBroadcast_TestMalfunctionLabel>Tester la panne</TradeBroadcast_TestMalfunctionLabel>
+
+  <!-- EN: Immediately break down the trade broadcast transmitter for testing. -->
+  <!-- Contexte: Description / infobulle -->
+  <TradeBroadcast_TestMalfunctionDesc>Faire immédiatement tomber en panne l'émetteur de diffusion commerciale, pour tester.</TradeBroadcast_TestMalfunctionDesc>
+
+  <!-- EN: Requires an active powered trade broadcast and a working comms console. -->
+  <TradeBroadcast_TestMalfunctionDisabled>Nécessite une diffusion commerciale active et alimentée, et une console de com en état de marche.</TradeBroadcast_TestMalfunctionDisabled>
+
+  <!-- EN: Test spoof -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <TradeBroadcast_TestSignalSpoofLabel>Tester le leurre</TradeBroadcast_TestSignalSpoofLabel>
+
+  <!-- EN: Queue a fake trade response that turns into a small raid shortly after. -->
+  <!-- Contexte: Description / infobulle -->
+  <TradeBroadcast_TestSignalSpoofDesc>Mettre en file une fausse réponse commerciale qui se transforme peu après en petit raid.</TradeBroadcast_TestSignalSpoofDesc>
+
+  <!-- EN: Test specialist -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <TradeBroadcast_TestSpecialistTraderLabel>Tester le spécialiste</TradeBroadcast_TestSpecialistTraderLabel>
+
+  <!-- EN: Immediately try to call a specialist trade caravan responding to the broadcast. -->
+  <!-- Contexte: Description / infobulle -->
+  <TradeBroadcast_TestSpecialistTraderDesc>Tenter immédiatement d'appeler une caravane marchande spécialisée qui répond à la diffusion.</TradeBroadcast_TestSpecialistTraderDesc>
+
+  <!-- EN: Test orbital -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <TradeBroadcast_TestOrbitalContactLabel>Tester l'orbital</TradeBroadcast_TestOrbitalContactLabel>
+
+  <!-- EN: Immediately try to call a special orbital trader contact responding to the broadcast. -->
+  <!-- Contexte: Description / infobulle -->
+  <TradeBroadcast_TestOrbitalContactDesc>Tenter immédiatement d'appeler un contact marchand orbital spécial qui répond à la diffusion.</TradeBroadcast_TestOrbitalContactDesc>
+
+  <!-- EN: Requires an active powered trade broadcast and a working comms console. -->
+  <TradeBroadcast_TestEventDisabled>Nécessite une diffusion commerciale active et alimentée, et une console de com en état de marche.</TradeBroadcast_TestEventDisabled>
+
+  <!-- EN: Needs power to broadcast. -->
+  <TradeBroadcast_PowerOff>Nécessite de l'énergie pour diffuser.</TradeBroadcast_PowerOff>
+
+  <!-- EN: Trade broadcast: active -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
+  <TradeBroadcast_InspectActive>Diffusion commerciale : active</TradeBroadcast_InspectActive>
+
+  <!-- EN: Trade broadcast: enabled, no power -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
+  <TradeBroadcast_InspectNoPower>Diffusion commerciale : activée, sans énergie</TradeBroadcast_InspectNoPower>
+
+  <!-- EN: Trade broadcast: closed to trade -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
+  <TradeBroadcast_InspectClosedActive>Diffusion commerciale : fermé au commerce</TradeBroadcast_InspectClosedActive>
+
+  <!-- EN: Closed-to-trade broadcast: enabled, no power -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
+  <TradeBroadcast_InspectClosedNoPower>Diffusion « fermé au commerce » : activée, sans énergie</TradeBroadcast_InspectClosedNoPower>
+
+  <!-- EN: Trade broadcast: disabled until the comms console is repaired -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
+  <TradeBroadcast_InspectBrokenDown>Diffusion commerciale : désactivée jusqu'à la réparation de la console de com</TradeBroadcast_InspectBrokenDown>
+
+  <!-- EN: They were attracted by your trade broadcast signal on the comms console. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <TradeBroadcast_TraderLetterSuffix>Ils ont été attirés par le signal de diffusion commerciale de votre console de com.</TradeBroadcast_TraderLetterSuffix>
+
+  <!-- EN: They intercepted your trade broadcast signal and targeted your colony, expecting valuable trade goods. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <TradeBroadcast_RaidLetterSuffix>Ils ont intercepté le signal de diffusion commerciale et ont pris votre colonie pour cible, en espérant y trouver de précieuses marchandises.</TradeBroadcast_RaidLetterSuffix>
+
+  <!-- EN: Trade broadcast malfunction -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <TradeBroadcast_MalfunctionLetterLabel>Panne de la diffusion commerciale</TradeBroadcast_MalfunctionLetterLabel>
+
+  <!-- EN: {0}'s trade broadcast transmitter has burned out under continuous use. The comms console has broken down and cannot be used until repaired. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {0} -->
+  <TradeBroadcast_MalfunctionLetterText>L'émetteur de diffusion commerciale de {0} a grillé à force d'être utilisé en continu. La console de com est en panne et inutilisable jusqu'à sa réparation.</TradeBroadcast_MalfunctionLetterText>
+
+  <!-- EN: Suspicious trade response -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <TradeBroadcast_SignalSpoofInitialLetterLabel>Réponse commerciale suspecte</TradeBroadcast_SignalSpoofInitialLetterLabel>
+
+  <!-- EN: {0}'s trade broadcast has received a distorted response claiming to be a nearby trade convoy. The handshake is inconsistent, but the signal is moving toward your colony. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {0} -->
+  <TradeBroadcast_SignalSpoofInitialLetterText>La diffusion commerciale de {0} a reçu une réponse déformée, qui prétend venir d'un convoi marchand des environs. La poignée de main est incohérente, mais le signal se dirige vers votre colonie.</TradeBroadcast_SignalSpoofInitialLetterText>
+
+  <!-- EN: Signal spoof revealed -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <TradeBroadcast_SignalSpoofRaidLetterLabel>Leurre de signal découvert</TradeBroadcast_SignalSpoofRaidLetterLabel>
+
+  <!-- EN: The supposed trade response to {0}'s broadcast was a spoof. Raiders used the false handshake to follow your signal back to the colony. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {0} -->
+  <TradeBroadcast_SignalSpoofRaidLetterText>La prétendue réponse commerciale à la diffusion de {0} était un leurre. Des pillards ont suivi la fausse poignée de main pour remonter votre signal jusqu'à la colonie.</TradeBroadcast_SignalSpoofRaidLetterText>
+
+  <!-- EN: Their approach began as a distorted trade signal responding to your broadcast. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <TradeBroadcast_SignalSpoofRaidLetterSuffix>Leur approche a commencé par un signal commercial déformé, en réponse à votre diffusion.</TradeBroadcast_SignalSpoofRaidLetterSuffix>
+
+  <!-- EN: Specialist trader responding -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~39 car. (EN: 28) max=39 -->
+  <TradeBroadcast_SpecialistTraderLetterLabel>Réponse d'un marchand spécialisé</TradeBroadcast_SpecialistTraderLetterLabel>
+
+  <!-- EN: A specialist {1} from {0} picked up your trade broadcast and is sending a caravan directly to your colony. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {1} {0} -->
+  <TradeBroadcast_SpecialistTraderLetterText>Un {1} spécialisé de {0} a capté votre diffusion commerciale et envoie une caravane directement à votre colonie.</TradeBroadcast_SpecialistTraderLetterText>
+
+  <!-- EN: This specialist caravan was pulled in by your continuous trade broadcast. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <TradeBroadcast_SpecialistTraderLetterSuffix>Cette caravane spécialisée a été attirée par votre diffusion commerciale continue.</TradeBroadcast_SpecialistTraderLetterSuffix>
+
+  <!-- EN: Special orbital contact -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <TradeBroadcast_OrbitalContactLetterLabel>Contact orbital spécial</TradeBroadcast_OrbitalContactLetterLabel>
+
+  <!-- EN: A {0} has locked onto your trade broadcast and opened a short-range orbital trade window. Use a powered comms console to contact them before they move out of range. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {0} -->
+  <TradeBroadcast_OrbitalContactLetterText>Un {0} s'est verrouillé sur votre diffusion commerciale et a ouvert une fenêtre de commerce orbital à courte portée. Utilisez une console de com alimentée pour le contacter avant qu'il ne soit hors de portée.</TradeBroadcast_OrbitalContactLetterText>
+
+  <!-- EN: This ship noticed the colony through your continuous trade broadcast and adjusted course for a brief contact window. Click this letter to jump to a comms console. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <TradeBroadcast_OrbitalContactLetterSuffix>Ce vaisseau a remarqué la colonie grâce à votre diffusion commerciale continue et a modifié sa trajectoire pour une brève fenêtre de contact. Cliquez sur cette lettre pour aller à une console de com.</TradeBroadcast_OrbitalContactLetterSuffix>
+
+  <!-- EN: This ship noticed the colony through your continuous trade broadcast and adjusted course for a brief contact window. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <TradeBroadcast_OrbitalContactLetterSuffixNoJump>Ce vaisseau a remarqué la colonie grâce à votre diffusion commerciale continue et a modifié sa trajectoire pour une brève fenêtre de contact.</TradeBroadcast_OrbitalContactLetterSuffixNoJump>
+
+</LanguageData>

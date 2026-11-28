@@ -1,0 +1,96 @@
+﻿Mod : Vanilla Gravship Expanded - Chapter 1 [vanillaexpanded.gravship]  — version jeu 1.6
+Entrées defs : 758, Keyed : 190
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Skills Expanded, Vanilla Gravship Expanded - Chapter 2, Vanilla Nutrient Paste Expanded, Vanilla Factions Expanded - Empire, Vanilla Armour Expanded, Vanilla Factions Expanded - Pirates, Vanilla Psycasts Expanded
+Note : Defs du mod : 722 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 36
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 6 entrées en plus du mod seul
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+   308  ThingDef
+    54  PawnKindDef
+    41  RitualOutcomeEffectDef
+    39  WorkGiverDef
+    32  GameConditionDef
+    25  WorldObjectDef
+    24  VanillaGravshipExpanded.LaunchBoonDef
+    19  ResearchProjectDef
+    19  IncidentDef
+    18  StatDef
+    16  LandingOutcomeDef
+    14  VanillaGravshipExpanded.StartingGravshipDef
+    12  MapGeneratorDef
+    12  RecipeDef
+    12  RitualBehaviorDef
+    11  RulePackDef
+    11  TerrainDef
+    10  PreceptDef
+     9  DesignationCategoryDef
+     8  DamageDef
+     8  JobDef
+     6  BodyDef
+     6  ThoughtDef
+     6  AbilityDef
+     6  HediffDef
+     6  VSE.Expertise.ExpertiseDef
+     5  QuestScriptDef
+     5  ScenarioDef
+     4  WeatherDef
+     3  GravshipComponentTypeDef
+     3  ResearchTabDef
+     2  RitualPatternDef
+     2  ScenPartDef
+     1  BodyPartDef
+     1  RoofDef
+
+== Types de def introuvables (DLL absente ?) ==
+  VanillaRacesExpandedInsector.GenelineGeneDef (mod vanillaexpanded.gravship2) : type introuvable, repli sur les champs usuels
+  VFEInsectoids.InsectWaveDef (mod vanillaexpanded.gravship2) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementDef (mod vanillaexpanded.varme) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementTabDef (mod vanillaexpanded.varme) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.Reward_EnemyRaid (mod vanillaexpanded.varme) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.Reward_MapIncident (mod vanillaexpanded.varme) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.Reward_RandomEvent (mod vanillaexpanded.varme) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.Reward_RandomQuestItem (mod vanillaexpanded.varme) : type introuvable, repli sur les champs usuels
+  VanillaMemesExpanded.SupportedDrinksForPreceptDefs (mod oskarpotocki.vfe.pirates) : type introuvable, repli sur les champs usuels
+
+== Champs texte non marqués ignorés (top 40) ==
+      56  SymbolDef.thing
+      14  StartingGravshipDef.imagePreview
+      14  StartingGravshipDef.gravshipTags
+      14  ThingDef.replaceTags
+      10  StructureLayoutDef.terrainGrid
+      10  StructureLayoutDef.modRequirements
+      10  PreceptDef.iconPath
+       8  NestedCategoryExtension.iconTexPath
+       6  ExtractOptions.texPath
+       6  ExtractOptions.labelKey
+       6  ExtractOptions.descKey
+       6  ExtractOptions.disabledReasonKey
+       6  CompProperties_ScannerCluster_ModuleBase.clusterModuleKey
+       6  PreceptDef.roleTags
+       4  StructureLayoutDef.roofGrid
+       4  Resource.name
+       4  Resource.unit
+       4  Resource.offTexPath
+       4  DeconstructOption.deconstructIconPath
+       4  StageEndTrigger_RoleTagSet.roleIds
+       2  CustomRoofGraphic.customRoofGraphicPath
+       2  CompProperties_PointDefence.blacklistedProjectileDefs
+       2  SkyfallerProperties.shadow
+       2  BuildingProperties.storageGroupTag
+       2  CompProperties_ScannerCluster.defaultModuleKey
+       2  CompProperties_ScannerCluster.defaultPassiveModuleKey
+       2  CompProperties_ScannerCluster_DeepScannerModule.randomResourceGizmoIconPath
+
+== Avertissements ==
+  ParentName introuvable : VRE_EvolutionGene (def VanillaRacesExpandedInsector.GenelineGeneDef/VGE_Gene_SealedExoskeleton)
+  ParentName introuvable : VRE_EvolutionGene (def VanillaRacesExpandedInsector.GenelineGeneDef/VGE_Gene_MicrogravityAdapted)
+  ParentName introuvable : VRE_MutationGene (def VanillaRacesExpandedInsector.GenelineGeneDef/VGE_Gene_AstrofuelSacks)
+  ParentName introuvable : VRE_MutationGene (def VanillaRacesExpandedInsector.GenelineGeneDef/VGE_Gene_FloatingOrgans)
+  ParentName introuvable : VFEI2_BuildingInsectoidBase (def ThingDef/VFEI2_VGE_ArtificialExoHive)
+  ParentName introuvable : VFEI2_BuildingInsectoidBase (def ThingDef/VFEI2_VGE_Subcreeper)
+  ParentName introuvable : VFEI2_TurretBase (def ThingDef/VFEI2_Siegeworm)
+  ParentName introuvable : VFEI2_ThumperBase (def ThingDef/VFEI2_Thumper_Nullipede)
+  ParentName introuvable : VFEI2_PherocoreBase (def ThingDef/VFEI2_PherocoreExo)
+  ParentName introuvable : VWEL_Bullet_LaserGeneric (def ThingDef/VWEP_Bullet_WarcasketSalvagedLaserEradicator)
+  ParentName introuvable : VWEL_Bullet_LaserGeneric (def ThingDef/VWEL_Bullet_LaserRifle)

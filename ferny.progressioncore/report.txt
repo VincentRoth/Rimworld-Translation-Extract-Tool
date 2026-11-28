@@ -1,0 +1,81 @@
+﻿Mod : Progression: Core [ferny.progressioncore]  — version jeu 1.6
+Entrées defs : 51, Keyed : 12
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Dragons Descent, Dryads & Gauranlen Trees Reworked, Vanilla Factions Expanded - Classical, Vanilla Furniture Expanded - Architect, ReBuild: Doors and Corners, Vanilla Factions Expanded - Medieval 2, Vanilla Furniture Expanded, Adaptive Primitive Storage, Alpha Biomes, Alpha Vehicles - Neolithic, Ancient mining industry, Vanilla Factions Expanded - Tribals, More animal beds, Biomes! Caverns, Biomes! Core, Biomes! Islands, Camping Tent, Dark Ages : Crypts and Tombs, Dark Ages : Medieval Tools, Dubs Bad Hygiene, Epochs - Incense, Erin's Cottage Collection, Erin's Japanese Furniture, Flooring Floors, Fortifications - Neolithic, Generally More Research, Igloo, Ivory and Jade Carving (Continued), Yaoma Storytellers - Jianghu Jin, Progression: Agriculture, Progression: Warrants, Epochs - Pyrinth, River's Tribal Shoes, River's Tribal Mittens, Stuffed Floors, Tribal Crib, Vanilla Furniture Expanded - Art, Progression: Furniture, Vanilla Furniture Expanded - Farming, Vanilla Factions Expanded - Insectoids 2, War Crimes Expanded 2 Core (Updated), Vanilla Weapons Expanded - Tribal
+Note : Defs du mod : 0 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 51
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 36 entrées en plus du mod seul
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+    36  ResearchProjectDef
+     5  VFETribals.EraAdvancementDef
+     5  RitualPatternDef
+     5  RitualOutcomeEffectDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  ReBuild: Doors and Corners/Options_Patches_Doors.xml: ModSettingsFramework.PatchOperationModOption
+  ReBuild: Doors and Corners/Options_Patches_Floor.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/TerrainDef[@Name="RB_TileGrateMetalBase" or defName="RB_SterileGrateTile"]/pathCost
+  ReBuild: Doors and Corners/Options_Patches_General.xml: ModSettingsFramework.PatchOperationModOption
+  ReBuild: Doors and Corners/Options_Patches_Walls.xml: ModSettingsFramework.PatchOperationRadioButtons
+  ReBuild: Doors and Corners/Options_Patches_Walls.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/ThingDef[defName="RB_OverwallArmor"]/statBases/MaxHitPoints
+  ReBuild: Doors and Corners/Options_Patches_Walls.xml: ModSettingsFramework.PatchOperationModOption
+  ReBuild: Doors and Corners/Options_Patches_Walls.xml: ReBuildDoorsAndCorners.ReBuild_DiagonalWallToggles
+  ReBuild: Doors and Corners/Anomaly-Toggleable-Patches.xml: ModSettingsFramework.PatchOperationModOption
+  ReBuild: Doors and Corners/Toggleable-Patches_DubsSkylights.xml: ModSettingsFramework.PatchOperationModOption
+  ReBuild: Doors and Corners/Toggleable-Patches_RaiseTheRoof.xml: ModSettingsFramework.PatchOperationModOption
+  Adaptive Storage Framework/AdjustStoredWeaponRotation.xml: PostInheritanceOperation.Patch
+  Adaptive Storage Framework/EnhanceFixedStorageSettings.xml: PostInheritanceOperation.Patch
+  Alpha Biomes/DesignatorsPatch.xml: AlphaBiomes.PatchOperationModOption
+  Vehicle Framework/Paratroopers.xml: Vehicles.PatchOperationFeature
+  Vehicle Framework/VehicleTraderStock.xml: Vehicles.PatchOperationFeature
+  Ancient mining industry/Buildings_Security.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Biomes! Caverns/MOPatchesForCompat.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Dubs Bad Hygiene/HygienePatches.xml: DubsBadHygiene.PatchOperationAddDesignator  xpath=*/DesignationCategoryDef[defName = "Temperature"]/specialDesignatorClasses
+  Flooring Floors/Groups.xml: XmlExtensions.OptionalPatch
+
+== Types de def introuvables (DLL absente ?) ==
+  VanillaPlantsExpandedMorePlants.AquaticGrowZoneTerrainsDef (mod biomesteam.biomescore) : type introuvable, repli sur les champs usuels
+  BiomeVariantDef (mod biomesteam.biomesislands) : type introuvable, repli sur les champs usuels
+  CombatExtended.AmmoSetDef (mod xmb.ancientminingindustry.mo) : type introuvable, repli sur les champs usuels
+  CombatExtended.AmmoDef (mod xmb.ancientminingindustry.mo) : type introuvable, repli sur les champs usuels
+  VBE.BackgroundImageDef (mod biomesteam.biomescaverns) : type introuvable, repli sur les champs usuels
+  ItemProcessor.CombinationDef (mod biomesteam.biomescaverns) : type introuvable, repli sur les champs usuels
+  XmlExtensions.SettingsMenuDef (mod ks.flooringfloors) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementDef (mod oskarpotocki.vfe.insectoid2) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementTabDef (mod oskarpotocki.vfe.insectoid2) : type introuvable, repli sur les champs usuels
+  FactionColonies.BiomeResourceDef (mod sarg.alphabiomes) : type introuvable, repli sur les champs usuels
+  MusicExpanded.ThemeDef (mod biomesteam.biomescaverns) : type introuvable, repli sur les champs usuels
+  MusicExpanded.TrackDef (mod biomesteam.biomescaverns) : type introuvable, repli sur les champs usuels
+  SeedsPlease.SeedDef (mod biomesteam.biomescaverns) : type introuvable, repli sur les champs usuels
+
+== Mods manquants ==
+  Biomes! Islands dépend de pathfinding.framework (introuvable)
+  Progression: Warrants dépend de pb3n.simplewarrants (introuvable)
+
+== Avertissements ==
+  ParentName introuvable : Ammo40x311mmRBase (def ThingDef/Ammo_40x311mmR_Canister)
+  ParentName introuvable : Base40x311mmRBullet (def ThingDef/Bullet_40x311mmR_Canister)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_40x311mmR_Canister)
+  ParentName introuvable : Ammo40x311mmRBase (def ThingDef/Ammo_Autocannon_Canister)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_Autocannon_Canister)
+  ParentName introuvable : DankPyon_MakeTimberBase (def RecipeDef/BMT_MushroomLog_Make_Planks)
+  ParentName introuvable : DankPyon_MakeTimberBase (def RecipeDef/BMT_MushroomLog_Make_PlanksBulk)
+  ParentName introuvable : DankPyon_MakeTimberBase (def RecipeDef/BMT_MushroomLog_Make_PlanksBulkExtra)
+  ParentName introuvable : DankPyon_MineShaftBase (def RecipeDef/BiomesIslands_MakeStoneChunks_Coral)
+  ParentName introuvable : SeedBase (def SeedsPlease.SeedDef/BMT_BrightbellsSeed)
+  ParentName introuvable : SeedBase (def SeedsPlease.SeedDef/BMT_GleamcapSeed)
+  ParentName introuvable : ExtractSeed (def RecipeDef/BMT_ExtractSeed_Gleamcap)
+  ParentName introuvable : SeedBase (def SeedsPlease.SeedDef/BMT_ShimmershroomSeed)
+  ParentName introuvable : ExtractSeed (def RecipeDef/BMT_ExtractSeed_Shimmershroom)
+  ParentName introuvable : SeedBase (def SeedsPlease.SeedDef/BMT_GlowbulbSeed)
+  ParentName introuvable : ExtractSeed (def RecipeDef/BMT_ExtractSeed_Glowbulb)
+  ParentName introuvable : SeedBase (def SeedsPlease.SeedDef/BMT_GreyfieldsSeed)
+  ParentName introuvable : ExtractSeed (def RecipeDef/BMT_ExtractSeed_Greyfields)
+  ParentName introuvable : SeedBase (def SeedsPlease.SeedDef/BMT_RoyalBracketSeed)
+  ParentName introuvable : ExtractSeed (def RecipeDef/BMT_ExtractSeed_RoyalBracket)
+  ParentName introuvable : VBE_MixJuiceBase (def RecipeDef/BMT_BlendShimmersmoothie)
+  ParentName introuvable : SweetSodaBase (def RecipeDef/BMT_BlendShimmersmoothie)
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_Intro_Wimp.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_PawnLend.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\TipSetDef\Patches_Tips.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\TerrainDef\Patches_Terrain_Floors_Patches-ExpandedWoodworking(Continued).xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\TerrainDef\Patches_Terrain_Floors_Patches-Odyssey.xml

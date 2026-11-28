@@ -1,0 +1,29 @@
+﻿Mod : Anima Reproductives [nikolaijakobslock.animagenitals]  — version jeu 1.6
+Entrées defs : 33, Keyed : 0
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Psycasts Expanded
+Note : Defs du mod : 33 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
+Note : Aucun dossier Languages/English/Keyed dans le mod.
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+    18  RecipeDef
+     9  HediffDef
+     6  ThingDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Anima Bionics - Forked/Hediffs_Brain_Dryad.xml: XmlExtensions.UseSetting
+  Intimacy - Friends n' Lovers/Contraceptives.xml: LoveyDoveySexWithEuterpe.PatchOperationContraceptives
+  Intimacy - Friends n' Lovers/Genes.xml: LoveyDoveySexWithEuterpe.PatchOperationIntimacyNeed
+  Intimacy - Friends n' Lovers/Jobs.xml: LoveyDoveySexWithEuterpe.PatchOperationAggressiveNonInterrupt
+  Intimacy - Gender Works/Gender_works_gene_integrations.xml: LoveyDoveySexWithRosaline.PatchOperationGenderWorksGenes
+  EBSG Framework/EBSG_BiotechPatch.xml: EBSGFramework.PatchOperationSetting
+  Anima Bionics - Forked/VisibleCybernetics_AnimaBionics.xml: XmlExtensions.OptionalPatch
+  Intimacy - Friends n' Lovers/VRE_Androids.xml: LoveyDoveySexWithEuterpe.PatchOperationIntimacyNeed
+
+== Champs texte non marqués ignorés (top 40) ==
+       6  HediffDef.tags
+
+== Avertissements ==
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_Intro_Wimp.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_PawnLend.xml

@@ -1,0 +1,81 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: salvageable drone wreck -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <VQE_SalvageableDroneWreck.label>TODO</VQE_SalvageableDroneWreck.label>
+
+  <!-- EN: A massive, battered section of a military drone with extreme combat damage. Though exposed wiring is visible, the valuable drone core remains sealed inside, likely intact and salvageable. If you could extract the drone core, you could decrypt it to unlock a new drone schematic. The drone's incendiary ammunition stash is intact but unstable, and will likely detonate after you do some damage. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VQE_SalvageableDroneWreck.description>TODO</VQE_SalvageableDroneWreck.description>
+
+  <!-- EN: drone storage terminal -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <VQE_DroneStorageTerminal.label>TODO</VQE_DroneStorageTerminal.label>
+
+  <!-- EN: A drone storage computer terminal. It can be hacked to disable nearby dormant drones permanently. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VQE_DroneStorageTerminal.description>TODO</VQE_DroneStorageTerminal.description>
+
+  <!-- EN: Hack to disable nearby dormant drones permanently. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <VQE_DroneStorageTerminal.comps.CompHackable.notHackedInspectString>TODO</VQE_DroneStorageTerminal.comps.CompHackable.notHackedInspectString>
+
+  <!-- EN: long range drone transmitter -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <VQE_LongRangeDroneTransmitter.label>TODO</VQE_LongRangeDroneTransmitter.label>
+
+  <!-- EN: A bulky, multi-band antenna array designed to broadcast a drone control signal over an exceptional range. The unit is currently operating, providing operational bandwidth to all nearby drones. It can be temporarily hacked to overload its internal safeguards, rendering it inert and allowing access to its valuable core. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VQE_LongRangeDroneTransmitter.description>TODO</VQE_LongRangeDroneTransmitter.description>
+
+  <!-- EN: Hack to disable the drone transmitter. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <VQE_LongRangeDroneTransmitter.comps.CompHackable.notHackedInspectString>TODO</VQE_LongRangeDroneTransmitter.comps.CompHackable.notHackedInspectString>
+
+  <!-- EN: Disabled -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
+  <VQE_LongRangeDroneTransmitter.comps.CompHackable.hackedInspectString>Désactivé</VQE_LongRangeDroneTransmitter.comps.CompHackable.hackedInspectString>
+
+  <!-- EN: {HACKER_labelShort} has finished hacking the long range drone transmitter. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {HACKER_labelShort} -->
+  <VQE_LongRangeDroneTransmitter.comps.CompHackable.hackedMessage>TODO</VQE_LongRangeDroneTransmitter.comps.CompHackable.hackedMessage>
+
+  <!-- EN: automated drone assembler -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessfactories) : à relire -->
+  <VQE_AutomatedDroneAssembler.label>assembleur de drones auto</VQE_AutomatedDroneAssembler.label>
+
+  <!-- EN: A massive, heavily armored production line dedicated to the relentless, automated assembly of drones. Complex mechanical arms work in a continuous cycle, feeding components, welding seams, and running diagnostic checks. It will continue to churn out hostile drone units until destroyed. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VQE_AutomatedDroneAssembler.description>TODO</VQE_AutomatedDroneAssembler.description>
+
+  <!-- EN: tinkerer holding platform -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <VQE_TinkererHoldingPlatform.label>TODO</VQE_TinkererHoldingPlatform.label>
+
+  <!-- EN: A specialized docking and recharge platform used for high-value, non-combat drone like the Tinkerer. Its durable construction is designed to secure and protect the drone. The platform can be destroyed to recover its resources, or it can be hacked to override its security protocols and release the Tinkerer, which will be reprogrammed to immediately join your colony. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VQE_TinkererHoldingPlatform.description>TODO</VQE_TinkererHoldingPlatform.description>
+
+  <!-- EN: Hack to release the tinkerer. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <VQE_TinkererHoldingPlatform.comps.CompHackable.notHackedInspectString>TODO</VQE_TinkererHoldingPlatform.comps.CompHackable.notHackedInspectString>
+
+  <!-- EN: Released -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <VQE_TinkererHoldingPlatform.comps.CompHackable.hackedInspectString>TODO</VQE_TinkererHoldingPlatform.comps.CompHackable.hackedInspectString>
+
+  <!-- EN: {HACKER_labelShort} has finished hacking and released the tinkerer. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {HACKER_labelShort} -->
+  <VQE_TinkererHoldingPlatform.comps.CompHackable.hackedMessage>TODO</VQE_TinkererHoldingPlatform.comps.CompHackable.hackedMessage>
+
+</LanguageData>

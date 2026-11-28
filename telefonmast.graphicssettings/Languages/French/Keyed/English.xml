@@ -1,0 +1,479 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Graphics Settings -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <GS_MenuTitle>Réglages graphiques</GS_MenuTitle>
+
+  <!-- EN: Presets -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : mehni.numbers) : à relire -->
+  <GS_PresetsTitle>Préréglages</GS_PresetsTitle>
+
+  <!-- EN: Recommended sharpens textures and improves detail on angled surfaces. Default restores the game's settings. -->
+  <GS_PresetsHelp>« Recommandé » rend les textures plus nettes et améliore les détails des surfaces inclinées. « Défaut » rétablit les réglages du jeu.</GS_PresetsHelp>
+
+  <!-- EN: Default -->
+  <GS_DefaultPreset>Par défaut</GS_DefaultPreset>
+
+  <!-- EN: Recommended -->
+  <GS_RecommendedPreset>Recommandé</GS_RecommendedPreset>
+
+  <!-- EN: Settings -->
+  <GS_AdvancedTab>Réglages</GS_AdvancedTab>
+
+  <!-- EN: Memory profiler -->
+  <GS_MemoryTab>Analyse de la mémoire</GS_MemoryTab>
+
+  <!-- EN: General Settings -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GS_GeneralSettings>Réglages généraux</GS_GeneralSettings>
+
+  <!-- EN: (Recommended) Activate Mip-Mapping -->
+  <GS_MipMapping>(Recommandé) Activer le mip-mapping</GS_MipMapping>
+
+  <!-- EN: MipMap Bias -->
+  <GS_MipMapBias>Biais de mip-mapping</GS_MipMapBias>
+
+  <!-- EN: Sharpest -->
+  <GS_MipMapSharp>Le plus net</GS_MipMapSharp>
+
+  <!-- EN: Blurriest -->
+  <GS_MipMapBlurry>Le plus flou</GS_MipMapBlurry>
+
+  <!-- EN: Anisotropic Filter Level -->
+  <GS_AnisoLevel>Niveau de filtrage anisotrope</GS_AnisoLevel>
+
+  <!-- EN: Texture Filtering -->
+  <GS_TextureFiltering>Filtrage des textures</GS_TextureFiltering>
+
+  <!-- EN: Bilinear -->
+  <GS_FilterModeBilinear>Bilinéaire</GS_FilterModeBilinear>
+
+  <!-- EN: Trilinear -->
+  <GS_FilterModeTrilinear>Trilinéaire</GS_FilterModeTrilinear>
+
+  <!-- EN: Reset -->
+  <GS_Reset>Réinitialiser</GS_Reset>
+
+  <!-- EN: You will have to restart the game to apply changes! -->
+  <GS_RestartRequired>Vous devrez redémarrer le jeu pour appliquer les changements !</GS_RestartRequired>
+
+  <!-- EN: Restart Game -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <GS_RestartGameButton>Redémarrer</GS_RestartGameButton>
+
+  <!-- EN: This value changes how blurry textures can get depending on zoom, it is recommended to be equal or below 0. -->
+  <!-- Contexte: Infobulle -->
+  <GS_MipMapToolTip>Cette valeur règle le flou des textures selon le zoom ; il est conseillé de la laisser à 0 ou moins.</GS_MipMapToolTip>
+
+  <!-- EN: Set the level of anisotropic filtering, higher levels may reduce performance on older graphics cards. -->
+  <!-- Contexte: Infobulle -->
+  <GS_AnisoLevelToolTip>Règle le niveau de filtrage anisotrope. Un niveau élevé peut réduire les performances sur les anciennes cartes graphiques.</GS_AnisoLevelToolTip>
+
+  <!-- EN: {0} mods have loaded textures. Run an analysis to see results. -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~83 car. (EN: 62) max=83 -->
+  <GS_ModsToProcessLabel>{0} mods ont chargé des textures. Lancez une analyse pour voir les résultats.</GS_ModsToProcessLabel>
+
+  <!-- EN: No mod textures are loaded. -->
+  <GS_NoModsToProcess>Aucune texture de mod n'est chargée.</GS_NoModsToProcess>
+
+  <!-- EN: Analyze textures -->
+  <GS_CacheRecalc>Analyser les textures</GS_CacheRecalc>
+
+  <!-- EN: Stop -->
+  <!-- Auto (mémoire de traduction, autre mod : smashphil.vehicleframework) : à relire -->
+  <GS_CacheStop>Arrêter</GS_CacheStop>
+
+  <!-- EN: Continue -->
+  <GS_CacheContinue>Continuer</GS_CacheContinue>
+
+  <!-- EN: Not Enough VRAM -->
+  <GS_CacheWarnRAM>VRAM insuffisante</GS_CacheWarnRAM>
+
+  <!-- EN: Calculating... Please wait. -->
+  <GS_RecalcProcess>Calcul en cours... Veuillez patienter.</GS_RecalcProcess>
+
+  <!-- EN: Warning:\n{0} -->
+  <!-- Conserver tels quels : {0} -->
+  <GS_CacheWarning>Attention :\n{0}</GS_CacheWarning>
+
+  <!-- EN: Your system cannot support these settings." -->
+  <GS_CacheWarnOverflow>Votre système ne peut pas supporter ces réglages.</GS_CacheWarnOverflow>
+
+  <!-- EN: Your system may struggle with these settings. -->
+  <GS_CacheWarnStruggle>Votre système risque de peiner avec ces réglages.</GS_CacheWarnStruggle>
+
+  <!-- EN: Graphics Settings -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GS_OpenSettings>Réglages graphiques</GS_OpenSettings>
+
+  <!-- EN: Texture filtering -->
+  <GS_TextureSampling>Filtrage des textures</GS_TextureSampling>
+
+  <!-- EN: Change texture filtering -->
+  <GS_OverrideFilterMode>Changer le filtrage des textures</GS_OverrideFilterMode>
+
+  <!-- EN: Point keeps pixels sharp. Bilinear softens edges. Trilinear also smooths changes between texture detail levels. -->
+  <GS_FilterModeHelp>« Point » garde les pixels nets. « Bilinéaire » adoucit les bords. « Trilinéaire » adoucit aussi les transitions entre niveaux de détail des textures.</GS_FilterModeHelp>
+
+  <!-- EN: Point -->
+  <GS_FilterModePoint>Point</GS_FilterModePoint>
+
+  <!-- EN: Filtering: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <GS_FilterModeValue>Filtrage : {0}</GS_FilterModeValue>
+
+  <!-- EN: Improve detail on angled surfaces -->
+  <GS_OverrideAnisotropicLevel>Améliorer les détails des surfaces inclinées</GS_OverrideAnisotropicLevel>
+
+  <!-- EN: Keeps surfaces like floors clearer when viewed at an angle. Higher levels may affect performance. -->
+  <GS_AnisotropicLevelHelp>Garde plus nettes les surfaces vues de biais, comme les sols. Un niveau élevé peut affecter les performances.</GS_AnisotropicLevelHelp>
+
+  <!-- EN: Detail level: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <GS_AnisotropicLevelValue>Niveau de détail : {0}</GS_AnisotropicLevelValue>
+
+  <!-- EN: Overall texture resolution -->
+  <GS_GlobalMipmapLimit>Résolution générale des textures</GS_GlobalMipmapLimit>
+
+  <!-- EN: Affects vanilla and mod textures. -->
+  <!-- Contexte: Description / infobulle -->
+  <GS_GlobalMipmapLimitDescription>Concerne les textures du jeu de base et des mods.</GS_GlobalMipmapLimitDescription>
+
+  <!-- EN: Lower resolutions reduce detail and can reduce memory use. -->
+  <GS_GlobalMipmapLimitHelp>Une résolution plus basse réduit les détails et peut réduire l'utilisation de la mémoire.</GS_GlobalMipmapLimitHelp>
+
+  <!-- EN: Adjust texture resolution -->
+  <GS_OverrideGlobalMipmapLimit>Régler la résolution des textures</GS_OverrideGlobalMipmapLimit>
+
+  <!-- EN: Texture resolution: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <GS_GlobalMipmapLimitValue>Résolution des textures : {0}</GS_GlobalMipmapLimitValue>
+
+  <!-- EN: Full resolution -->
+  <GS_FullResolution>Résolution complète</GS_FullResolution>
+
+  <!-- EN: 1/2 resolution -->
+  <GS_HalfResolution>Résolution 1/2</GS_HalfResolution>
+
+  <!-- EN: 1/4 resolution -->
+  <GS_QuarterResolution>Résolution 1/4</GS_QuarterResolution>
+
+  <!-- EN: 1/8 resolution -->
+  <GS_EighthResolution>Résolution 1/8</GS_EighthResolution>
+
+  <!-- EN: Interface -->
+  <GS_InterfaceGroup>Interface</GS_InterfaceGroup>
+
+  <!-- EN: Estimated mod texture data: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <GS_EstimatedTextureData>Estimation des textures de mods : {0}</GS_EstimatedTextureData>
+
+  <!-- EN: Run an analysis to see the estimate. -->
+  <GS_EstimateNotReady>Lancez une analyse pour voir l'estimation.</GS_EstimateNotReady>
+
+  <!-- EN: {0} textures not included in the estimate -->
+  <!-- Conserver tels quels : {0} -->
+  <GS_UnestimatedTextureCount>{0} textures absentes de l'estimation</GS_UnestimatedTextureCount>
+
+  <!-- EN: Show Graphics Settings on the main menu -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~53 car. (EN: 39) max=53 -->
+  <GS_MainMenuButton>Afficher les réglages graphiques au menu principal</GS_MainMenuButton>
+
+  <!-- EN: Show or hide this shortcut on the main menu. -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~60 car. (EN: 44) max=60 -->
+  <GS_MainMenuButtonHelp>Affiche ou masque ce raccourci dans le menu principal.</GS_MainMenuButtonHelp>
+
+  <!-- EN: Texture sharpness -->
+  <GS_MipMapBiasSection>Netteté des textures</GS_MipMapBiasSection>
+
+  <!-- EN: Adjust texture sharpness -->
+  <GS_OverrideMipMapBias>Régler la netteté des textures</GS_OverrideMipMapBias>
+
+  <!-- EN: Move right for sharper textures. Very sharp settings can make fine details shimmer. -->
+  <GS_MipMapBiasHelp>Vers la droite, les textures sont plus nettes. Une netteté très élevée peut faire scintiller les petits détails.</GS_MipMapBiasHelp>
+
+  <!-- EN: Adjust texture sharpness as you zoom in and out. -->
+  <!-- Contexte: Description / infobulle -->
+  <GS_MipMapBiasDescription>Règle la netteté des textures selon le zoom.</GS_MipMapBiasDescription>
+
+  <!-- EN: Sharpness: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <GS_MipMapBiasValue>Netteté : {0}</GS_MipMapBiasValue>
+
+  <!-- EN: Performance -->
+  <!-- Auto (mémoire de traduction, autre mod : smashphil.vehicleframework) : à relire -->
+  <GS_MipMapPerformanceMode>Performances</GS_MipMapPerformanceMode>
+
+  <!-- EN: Balanced performance -->
+  <GS_MipMapBalancedPerformance>Équilibre, côté performances</GS_MipMapBalancedPerformance>
+
+  <!-- EN: Balanced (default) -->
+  <GS_MipMapBalancedDefault>Équilibre (défaut)</GS_MipMapBalancedDefault>
+
+  <!-- EN: Balanced quality -->
+  <GS_MipMapBalancedQuality>Équilibre, côté qualité</GS_MipMapBalancedQuality>
+
+  <!-- EN: Quality -->
+  <GS_MipMapQualityMode>Qualité</GS_MipMapQualityMode>
+
+  <!-- EN: Reset to defaults -->
+  <GS_ResetToDefaults>Rétablir les valeurs par défaut</GS_ResetToDefaults>
+
+  <!-- EN: Apply -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <GS_ApplySettings>Appliquer</GS_ApplySettings>
+
+  <!-- EN: Preview -->
+  <!-- Auto (mémoire de traduction, autre mod : smashphil.vehicleframework) : à relire -->
+  <GS_Preview>Aperçu</GS_Preview>
+
+  <!-- EN: Default -->
+  <GS_PreviewDefault>Par défaut</GS_PreviewDefault>
+
+  <!-- EN: Current settings -->
+  <GS_PreviewCurrent>Réglages actuels</GS_PreviewCurrent>
+
+  <!-- EN: Show split test colors -->
+  <GS_PreviewSplitTestColors>Afficher les couleurs de test</GS_PreviewSplitTestColors>
+
+  <!-- EN: This is a sample image, not a game scene. Results may look different in game. -->
+  <GS_PreviewHint>Ceci est une image d'exemple, pas une scène du jeu. Le résultat en jeu peut être différent.</GS_PreviewHint>
+
+  <!-- EN: Preview image is unavailable. -->
+  <GS_PreviewUnavailable>L'image d'aperçu n'est pas disponible.</GS_PreviewUnavailable>
+
+  <!-- EN: {0} / {1} mods analyzed -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <GS_ModsShown>{0} / {1} mods analysés</GS_ModsShown>
+
+  <!-- EN: Search mods -->
+  <GS_SearchMods>Rechercher des mods</GS_SearchMods>
+
+  <!-- EN: Filter by mod name or package ID. -->
+  <!-- Contexte: Infobulle -->
+  <GS_SearchModsTip>Filtrer par nom de mod ou identifiant (packageId).</GS_SearchModsTip>
+
+  <!-- EN: Clear -->
+  <GS_ClearSearch>Effacer</GS_ClearSearch>
+
+  <!-- EN: No mods match this search. -->
+  <GS_NoMatchingMods>Aucun mod ne correspond à cette recherche.</GS_NoMatchingMods>
+
+  <!-- EN: Estimated texture data: {0}. This is {1} of the total estimate. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <GS_ModEstimatedPayloadTooltip>Estimation des textures : {0}, soit {1} de l'estimation totale.</GS_ModEstimatedPayloadTooltip>
+
+  <!-- EN: {0}: {1}, {3} textures ({2}) -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {0} {1} {3} {2} -->
+  <!-- Limite: ~39 car. (EN: 28) max=39 -->
+  <GS_ModMemoryRowLabel>{0} : {1}, {3} textures ({2})</GS_ModMemoryRowLabel>
+
+  <!-- EN: {0}: no estimate, {1} textures -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- Limite: ~41 car. (EN: 30) max=41 -->
+  <GS_ModMemoryRowNoEstimateLabel>{0} : pas d'estimation, {1} textures</GS_ModMemoryRowNoEstimateLabel>
+
+  <!-- EN: No size estimate available -->
+  <GS_ModNoTextureEstimate>Aucune estimation de taille disponible</GS_ModNoTextureEstimate>
+
+  <!-- EN: This mod's texture sizes could not be estimated. -->
+  <!-- Contexte: Infobulle -->
+  <GS_ModNoTextureEstimateTooltip>La taille des textures de ce mod n'a pas pu être estimée.</GS_ModNoTextureEstimateTooltip>
+
+  <!-- EN: Checking textures: {2} / {3} assets ({0} / {1} mods) -->
+  <!-- Conserver tels quels : {2} {3} {0} {1} -->
+  <GS_ReadTextureMetadataProgress>Vérification des textures : {2} / {3} fichiers ({0} / {1} mods)</GS_ReadTextureMetadataProgress>
+
+  <!-- EN: Estimating sizes: {0} / {1} mods -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <GS_EstimateProgress>Estimation des tailles : {0} / {1} mods</GS_EstimateProgress>
+
+  <!-- EN: Analysis stopped before it finished. Try again. -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~64 car. (EN: 47) max=64 -->
+  <GS_AnalysisFailedStatus>L'analyse s'est arrêtée avant la fin. Réessayez.</GS_AnalysisFailedStatus>
+
+  <!-- EN: Pause -->
+  <GS_CachePause>Pause</GS_CachePause>
+
+  <!-- EN: Resume -->
+  <GS_CacheResume>Reprendre</GS_CacheResume>
+
+  <!-- EN: Analyzing… -->
+  <GS_CacheWorking>Analyse en cours...</GS_CacheWorking>
+
+  <!-- EN: Memory overview -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <GS_MemorySummaryTitle>Bilan mémoire</GS_MemorySummaryTitle>
+
+  <!-- EN: Mod texture estimate -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <GS_SummaryEstimateLabel>Estimation des textures</GS_SummaryEstimateLabel>
+
+  <!-- EN: {0} mods, {1} textures -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <GS_SummaryCounts>{0} mods, {1} textures</GS_SummaryCounts>
+
+  <!-- EN: Approximate texture data for loaded mods -->
+  <GS_SummaryEstimateScenario>Estimation des textures des mods chargés</GS_SummaryEstimateScenario>
+
+  <!-- EN: {0} textures could not be estimated -->
+  <!-- Conserver tels quels : {0} -->
+  <GS_SummaryUnestimatedTextures>{0} textures n'ont pas pu être estimées</GS_SummaryUnestimatedTextures>
+
+  <!-- EN: Estimated texture data by mod -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~40 car. (EN: 29) max=40 -->
+  <GS_SummaryModsTitle>Estimation des textures par mod</GS_SummaryModsTitle>
+
+  <!-- EN: Show details about these readings. -->
+  <GS_ShowMemoryInfo>Afficher les détails de ces mesures.</GS_ShowMemoryInfo>
+
+  <!-- EN: Hide reading details. -->
+  <GS_HideMemoryInfo>Masquer les détails des mesures.</GS_HideMemoryInfo>
+
+  <!-- EN: About these readings -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <GS_MemoryInfoTitle>À propos de ces mesures</GS_MemoryInfoTitle>
+
+  <!-- EN: VRAM -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <GS_MemoryInfoVramTitle>VRAM</GS_MemoryInfoVramTitle>
+
+  <!-- EN: Shows current graphics memory reported by the game. Driver readings can include all graphics resources used by the game. If unavailable, this shows allocations tracked by the game. -->
+  <GS_MemoryInfoVramText>Affiche la mémoire graphique actuelle indiquée par le jeu. Les mesures du pilote peuvent comprendre toutes les ressources graphiques utilisées par le jeu. Si elles ne sont pas disponibles, ce sont les allocations suivies par le jeu qui s'affichent.</GS_MemoryInfoVramText>
+
+  <!-- EN: Minimum and peak -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <GS_MemoryInfoRangeTitle>Minimum et maximum</GS_MemoryInfoRangeTitle>
+
+  <!-- EN: Shows the lowest and highest readings recorded while this window is open. Readings update every two seconds. -->
+  <GS_MemoryInfoRangeText>Affiche la mesure la plus basse et la plus haute relevées depuis l'ouverture de cette fenêtre. Les mesures s'actualisent toutes les deux secondes.</GS_MemoryInfoRangeText>
+
+  <!-- EN: RAM -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~6 car. (EN: 3) max=6 -->
+  <GS_MemoryInfoRamTitle>RAM</GS_MemoryInfoRamTitle>
+
+  <!-- EN: Shows memory used by the whole game, including non-graphics data. -->
+  <GS_MemoryInfoRamText>Affiche la mémoire utilisée par l'ensemble du jeu, y compris les données non graphiques.</GS_MemoryInfoRamText>
+
+  <!-- EN: Mod texture estimate -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <GS_MemoryInfoEstimateTitle>Estimation des textures</GS_MemoryInfoEstimateTitle>
+
+  <!-- EN: Estimates texture data for loaded mods. This is not a measured VRAM total. -->
+  <GS_MemoryInfoEstimateText>Estime les textures des mods chargés. Ce n'est pas un total mesuré de VRAM.</GS_MemoryInfoEstimateText>
+
+  <!-- EN: Run an analysis to see the estimate. -->
+  <GS_SummaryWaiting>Lancez une analyse pour voir l'estimation.</GS_SummaryWaiting>
+
+  <!-- EN: RAM -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~6 car. (EN: 3) max=6 -->
+  <GS_RuntimeRamLabel>RAM</GS_RuntimeRamLabel>
+
+  <!-- EN: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <GS_RuntimeRamValue>{0}</GS_RuntimeRamValue>
+
+  <!-- EN: VRAM -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <GS_RuntimeVramLabel>VRAM</GS_RuntimeVramLabel>
+
+  <!-- EN: {0} reported of {1} budget -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <GS_VramDriverBudgetValue>{0} mesurés sur un budget de {1}</GS_VramDriverBudgetValue>
+
+  <!-- EN: {0} reported of {1} GPU memory -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <GS_VramDriverTotalValue>{0} mesurés sur {1} de mémoire graphique</GS_VramDriverTotalValue>
+
+  <!-- EN: {0} reported by the driver -->
+  <!-- Conserver tels quels : {0} -->
+  <GS_VramDriverOnlyValue>{0} indiqués par le pilote</GS_VramDriverOnlyValue>
+
+  <!-- EN: {0} tracked by the game of {1} GPU memory -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <GS_VramTrackedTotalValue>{0} suivis par le jeu sur {1} de mémoire graphique</GS_VramTrackedTotalValue>
+
+  <!-- EN: {0} tracked by the game -->
+  <!-- Conserver tels quels : {0} -->
+  <GS_VramTrackedOnlyValue>{0} suivis par le jeu</GS_VramTrackedOnlyValue>
+
+  <!-- EN: Not available -->
+  <GS_RuntimeUnavailable>Non disponible</GS_RuntimeUnavailable>
+
+  <!-- EN: Min: {0}, Peak: {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <GS_VramObservedRange>Min : {0}, max : {1}</GS_VramObservedRange>
+
+  <!-- EN: Min: {0} -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <GS_VramMinLabel>Min : {0}</GS_VramMinLabel>
+
+  <!-- EN: Peak: {0} -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GS_VramPeakLabel>Max : {0}</GS_VramPeakLabel>
+
+  <!-- EN: Collecting readings -->
+  <GS_VramRangeWaiting>Mesures en cours</GS_VramRangeWaiting>
+
+  <!-- EN: No readings available -->
+  <GS_VramRangeUnavailable>Aucune mesure disponible</GS_VramRangeUnavailable>
+
+  <!-- EN: Current reading: {0} -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <GS_VramCurrentTooltip>Mesure actuelle : {0}</GS_VramCurrentTooltip>
+
+  <!-- EN: Minimum VRAM usage recorded while this window is open -->
+  <!-- Contexte: Infobulle -->
+  <GS_VramLowTooltip>Utilisation minimale de VRAM relevée depuis l'ouverture de cette fenêtre</GS_VramLowTooltip>
+
+  <!-- EN: Maximum VRAM usage recorded while this window is open -->
+  <!-- Contexte: Infobulle -->
+  <GS_VramPeakTooltip>Utilisation maximale de VRAM relevée depuis l'ouverture de cette fenêtre</GS_VramPeakTooltip>
+
+  <!-- EN: Reported GPU memory budget: {0} -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <GS_VramBudgetTooltip>Budget de mémoire graphique indiqué : {0}</GS_VramBudgetTooltip>
+
+  <!-- EN: GPU memory limit used for the bar scale: {0} -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <GS_VramDeviceLimitTooltip>Limite de mémoire graphique utilisée pour l'échelle de la barre : {0}</GS_VramDeviceLimitTooltip>
+
+  <!-- EN: Reading reported by the graphics driver. It includes GPU resources beyond mod textures. -->
+  <!-- Contexte: Infobulle -->
+  <GS_VramDriverTooltip>Mesure indiquée par le pilote graphique. Elle comprend d'autres ressources que les textures de mods.</GS_VramDriverTooltip>
+
+  <!-- EN: Fallback reading of GPU allocations tracked by the game. It may miss allocations managed elsewhere. -->
+  <!-- Contexte: Infobulle -->
+  <GS_VramTrackedTooltip>Mesure de secours : allocations graphiques suivies par le jeu. Elle peut ignorer des allocations gérées ailleurs.</GS_VramTrackedTooltip>
+
+</LanguageData>

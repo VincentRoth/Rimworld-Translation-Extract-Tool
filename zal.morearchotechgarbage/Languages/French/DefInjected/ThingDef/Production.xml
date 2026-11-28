@@ -1,0 +1,107 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Resource Assembler -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <SexyResourceDispenser.label>assembleur de ressources</SexyResourceDispenser.label>
+
+  <!-- EN: Produces medium amounts of each basic resource, the amount varies for each one. It requires no power or fuel, it seems laws of physics are merely a gentle suggestion now. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SexyResourceDispenser.description>Produit des quantités moyennes de chaque ressource de base, la quantité variant pour chacune. Il ne demande ni énergie ni carburant : les lois de la physique ne semblent plus être qu'une douce suggestion.</SexyResourceDispenser.description>
+
+  <!-- EN: archotech limb assembler -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <ArchoPartAssembler.label>assembleur de membres archotech</ArchoPartAssembler.label>
+
+  <!-- EN: Produces one of each archotech body parts every 10 days. It requires no power of fuel to function. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ArchoPartAssembler.description>Produit une pièce de chaque partie du corps archotech tous les 10 jours. Il ne demande ni énergie ni carburant pour fonctionner.</ArchoPartAssembler.description>
+
+  <!-- EN: archotech workbench -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <ArchBench.label>établi archotech</ArchBench.label>
+
+  <!-- EN: A workbench equipped with the tools necessary for work on archotech devices. The bench seems to have a mind of its own, any person using it seems to enter a trance-like state for the duration of the task and is only able to recall a fraction of the experience. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ArchBench.description>Un établi équipé des outils nécessaires au travail sur les dispositifs archotech. L'établi semble avoir une volonté propre : quiconque l'utilise entre dans un état de transe pendant la tâche et ne se souvient que d'une fraction de l'expérience.</ArchBench.description>
+
+  <!-- EN: Pod summoner -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <ArchoPodGenerator.label>invocateur de capsules</ArchoPodGenerator.label>
+
+  <!-- EN: This strange archotech device periodically summons a drop pod that may contain either items or in some cases, people. Nobody knows where the pods appear from, none of the people recovered from them seem to ever remember getting inside. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ArchoPodGenerator.description>Cet étrange dispositif archotech invoque périodiquement une capsule de largage pouvant contenir des objets ou, dans certains cas, des gens. Personne ne sait d'où viennent les capsules ; aucune des personnes qu'on en a sorties ne se souvient d'y être entrée.</ArchoPodGenerator.description>
+
+  <!-- EN: Archotech Research Assistant -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <ArchoDecipherAI.label>assistant de recherche archotech</ArchoDecipherAI.label>
+
+  <!-- EN: A device designed to make it easier for an AI to help you uncover the secrets of the archotechs (or at least some of them). It will generate research points to a random project every day, but due to the fact archotechs don't like sharing knowledge without being asked first, the effects may vary, on rare occasions it might also move progress backwards (but keep in mind that it's impossible for it to "unresearch" a project). Deconstruction or destruction will cause it to activate a strong psychic droner. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ArchoDecipherAI.description>Un dispositif conçu pour aider une IA à percer les secrets des archotechs (du moins certains). Il génère chaque jour des points de recherche pour un projet au hasard ; mais comme les archotechs n'aiment pas partager leur savoir sans qu'on le leur demande d'abord, les effets peuvent varier, et il peut parfois aussi faire reculer la progression (sans toutefois pouvoir « dé-rechercher » un projet). Le démonter ou le détruire déclenchera une puissante onde psychique.</ArchoDecipherAI.description>
+
+  <!-- EN: You shouldn't have done that -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <ArchoDecipherAI.comps.CompGiveThoughtToAllMapPawnsOnDestroy.message>Vous n'auriez pas dû faire ça</ArchoDecipherAI.comps.CompGiveThoughtToAllMapPawnsOnDestroy.message>
+
+  <!-- EN: Miniature Archotech Replicator -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
+  <MAG_ArchoReproductorMini.label>réplicateur archotech miniature</MAG_ArchoReproductorMini.label>
+
+  <!-- EN: An archotech device capable of periodically creating archotech fragments and archotech mass. Possibly a piece of a self-building device, but with no instructions to follow it leaves the produced materials on the ground.\n\nCan be placed on tables. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MAG_ArchoReproductorMini.description>Un dispositif archotech capable de créer périodiquement des fragments d'archotech et de la masse d'archotech. Peut-être un élément d'un dispositif auto-constructeur, mais faute d'instructions à suivre, il laisse les matériaux produits au sol.\n\nPeut être posé sur des tables.</MAG_ArchoReproductorMini.description>
+
+  <!-- EN: Small Archotech Replicator -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <ArchoReproductor.label>petit réplicateur archotech</ArchoReproductor.label>
+
+  <!-- EN: An archotech device capable of periodically creating archotech fragments and archotech mass. Possibly a piece of a self-building device, but with no instructions to follow it leaves the produced materials on the ground. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ArchoReproductor.description>Un dispositif archotech capable de créer périodiquement des fragments d'archotech et de la masse d'archotech. Peut-être un élément d'un dispositif auto-constructeur, mais faute d'instructions à suivre, il laisse les matériaux produits au sol.</ArchoReproductor.description>
+
+  <!-- EN: Medium Archotech Replicator -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <MAG_ArchoReproductorMedium.label>réplicateur archotech moyen</MAG_ArchoReproductorMedium.label>
+
+  <!-- EN: An archotech device capable of periodically creating archotech fragments and archotech mass. Possibly a piece of a self-building device, but with no instructions to follow it leaves the produced materials on the ground. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MAG_ArchoReproductorMedium.description>Un dispositif archotech capable de créer périodiquement des fragments d'archotech et de la masse d'archotech. Peut-être un élément d'un dispositif auto-constructeur, mais faute d'instructions à suivre, il laisse les matériaux produits au sol.</MAG_ArchoReproductorMedium.description>
+
+  <!-- EN: Large Archotech Replicator -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <MAG_ArchoReproductorLarge.label>grand réplicateur archotech</MAG_ArchoReproductorLarge.label>
+
+  <!-- EN: An archotech device capable of periodically creating archotech fragments and archotech mass. Possibly a piece of a self-building device, but with no instructions to follow it leaves the produced materials on the ground. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MAG_ArchoReproductorLarge.description>Un dispositif archotech capable de créer périodiquement des fragments d'archotech et de la masse d'archotech. Peut-être un élément d'un dispositif auto-constructeur, mais faute d'instructions à suivre, il laisse les matériaux produits au sol.</MAG_ArchoReproductorLarge.description>
+
+  <!-- EN: Archotech nourisher -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <ArchoCookingAssistant.label>nourrisseur archotech</ArchoCookingAssistant.label>
+
+  <!-- EN: An archotech device that seems to assist in cooking. It also generates strange, yet tasty and nutritious "food" on regular intervals. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ArchoCookingAssistant.description>Un dispositif archotech qui semble aider à la cuisine. Il génère aussi à intervalles réguliers une « nourriture » étrange mais savoureuse et nutritive.</ArchoCookingAssistant.description>
+
+  <!-- EN: Auto researcher -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <MAG_AutoResearcher.label>chercheur automatique</MAG_AutoResearcher.label>
+
+  <!-- EN: A strange archotech device that adds roughly 100 points to a random research project every 24 hours. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MAG_AutoResearcher.description>Un étrange dispositif archotech qui ajoute environ 100 points à un projet de recherche au hasard toutes les 24 heures.</MAG_AutoResearcher.description>
+
+</LanguageData>

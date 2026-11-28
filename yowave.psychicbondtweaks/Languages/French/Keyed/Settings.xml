@@ -1,0 +1,395 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Debug Mode -->
+  <PBTweaks.debug_mode>Mode débogage</PBTweaks.debug_mode>
+
+  <!-- EN: Print debug information to log file/console. -->
+  <!-- Contexte: Description / infobulle -->
+  <PBTweaks.debug_mode_desc>Écrit les informations de débogage dans le journal / la console.</PBTweaks.debug_mode_desc>
+
+  <!-- EN: Keeping Debug Mode on can affect performance, disable it when not needed. -->
+  <!-- Contexte: Description / infobulle -->
+  <PBTweaks.debug_mode_desc_0>Laisser le mode débogage activé peut nuire aux performances ; désactivez-le quand il n'est pas utile.</PBTweaks.debug_mode_desc_0>
+
+  <!-- EN: Add Bonding Control gizmo to Highmates -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~52 car. (EN: 38) max=52 -->
+  <PBTweaks.add_bonding_toggle_gizmo>Ajouter le bouton de contrôle des liens aux psycharmeurs</PBTweaks.add_bonding_toggle_gizmo>
+
+  <!-- EN: The gizmo will appear when selecting the Highmate. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~67 car. (EN: 50) max=67 -->
+  <PBTweaks.add_bonding_toggle_gizmo_desc>Le bouton apparaît quand le psycharmeur est sélectionné.</PBTweaks.add_bonding_toggle_gizmo_desc>
+
+  <!-- EN: With this gizmo you can decide which Highmate is allowed to initiate automatic Bonding. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~116 car. (EN: 87) max=116 -->
+  <PBTweaks.add_bonding_toggle_gizmo_desc_0>Ce bouton permet de choisir quels psycharmeurs peuvent créer des liens automatiquement.</PBTweaks.add_bonding_toggle_gizmo_desc_0>
+
+  <!-- EN: When the gizmo is toggled ON the Highmate is free to Bond with whomever -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~95 car. (EN: 71) max=95 -->
+  <PBTweaks.add_bonding_toggle_gizmo_desc_1>Bouton activé : le psycharmeur est libre de se lier avec qui il veut</PBTweaks.add_bonding_toggle_gizmo_desc_1>
+
+  <!-- EN: When the gizmo is toggled OFF the Highmate cannot Bond freely, you can choose who they Bond to by choosing the Highmate and right-clicking on another pawn, and selecting the 'Romance' option. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~251 car. (EN: 191) max=251 -->
+  <PBTweaks.add_bonding_toggle_gizmo_desc_2>Bouton désactivé : le psycharmeur ne peut pas se lier librement ; choisissez avec qui il se lie en le sélectionnant, puis en faisant un clic droit sur un autre colon et en choisissant l'option « Romance ».</PBTweaks.add_bonding_toggle_gizmo_desc_2>
+
+  <!-- EN: Damage Sharing (Soul Link) -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <PBTweaks.soul_link_title>Partage des dégâts (lien d'âme)</PBTweaks.soul_link_title>
+
+  <!-- EN: The Soul Link connects the souls of the Highmates and their Bonded Pawn. -->
+  <!-- Contexte: Description / infobulle -->
+  <PBTweaks.soul_link_title_desc>Le lien d'âme relie les âmes des psycharmeurs et de leur colon lié.</PBTweaks.soul_link_title_desc>
+
+  <!-- EN: 1. Highmates are immune to physical damage; they transfer it to the Bonded Pawn. -->
+  <!-- Contexte: Description / infobulle -->
+  <PBTweaks.soul_link_title_desc_0>1. Les psycharmeurs sont immunisés contre les dégâts physiques ; ils les transfèrent au colon lié.</PBTweaks.soul_link_title_desc_0>
+
+  <!-- EN: 2. The Bonded Pawn takes a minimum percentage of the damage before sharing the rest. -->
+  <!-- Contexte: Description / infobulle -->
+  <PBTweaks.soul_link_title_desc_1>2. Le colon lié subit un pourcentage minimum des dégâts avant de partager le reste.</PBTweaks.soul_link_title_desc_1>
+
+  <!-- EN: 3. The remaining damage is split equally among all bonded Highmates as non-lethal Psychic Feedback. -->
+  <!-- Contexte: Description / infobulle -->
+  <PBTweaks.soul_link_title_desc_2>3. Les dégâts restants sont répartis équitablement entre tous les psycharmeurs liés, sous forme de rétroaction psychique non létale.</PBTweaks.soul_link_title_desc_2>
+
+  <!-- EN: Enable Damage Sharing -->
+  <PBTweaks.enable_soul_link>Activer le partage des dégâts</PBTweaks.enable_soul_link>
+
+  <!-- EN: Enable or disable this entire mechanic. -->
+  <!-- Contexte: Description / infobulle -->
+  <PBTweaks.enable_soul_link_desc>Active ou désactive tout ce mécanisme.</PBTweaks.enable_soul_link_desc>
+
+  <!-- EN: Bonded Pawn minimum damage share [%] -->
+  <!-- Conserver tels quels : [%] -->
+  <PBTweaks.bond_target_min_share_pct>Part minimum des dégâts du colon lié [%]</PBTweaks.bond_target_min_share_pct>
+
+  <!-- EN: The minimum percentage of damage the Bonded Pawn takes. -->
+  <!-- Contexte: Description / infobulle -->
+  <PBTweaks.bond_target_min_share_pct_desc>Pourcentage minimum des dégâts subis par le colon lié.</PBTweaks.bond_target_min_share_pct_desc>
+
+  <!-- EN: Example: 20% means the Bonded Pawn takes 20% of the damage, and the remaining 80% is split among the group. -->
+  <!-- Contexte: Description / infobulle -->
+  <PBTweaks.bond_target_min_share_pct_desc_0>Exemple : 20 % signifie que le colon lié subit 20 % des dégâts, et que les 80 % restants sont répartis dans le groupe.</PBTweaks.bond_target_min_share_pct_desc_0>
+
+  <!-- EN: Psychic Polyamory / Bond Harmony -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~44 car. (EN: 32) max=44 -->
+  <PBTweaks.psychic_polyamory_title>Polyamour psychique / harmonie des liens</PBTweaks.psychic_polyamory_title>
+
+  <!-- EN: Controls the harem harmony perks for bond-kin. -->
+  <!-- Contexte: Description / infobulle -->
+  <PBTweaks.psychic_polyamory_title_desc>Règle les avantages d'harmonie du harem pour les colons partageant un lien.</PBTweaks.psychic_polyamory_title_desc>
+
+  <!-- EN: Enable Psychic Polyamory -->
+  <PBTweaks.enable_psychic_polyamory>Activer le polyamour psychique</PBTweaks.enable_psychic_polyamory>
+
+  <!-- EN: When enabled, bond-kin avoid jealousy, share bedrooms without penalties, and suppress sleeping-alone/shared-bed debuffs. -->
+  <!-- Contexte: Description / infobulle -->
+  <PBTweaks.enable_psychic_polyamory_desc>Activé, les colons partageant un lien ne sont pas jaloux, partagent leur chambre sans pénalité et n'ont plus les malus « dort seul » et « lit partagé ».</PBTweaks.enable_psychic_polyamory_desc>
+
+  <!-- EN: Psychic Preservation (Ageless Bond) -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~48 car. (EN: 35) max=48 -->
+  <PBTweaks.psychic_preservation_title>Préservation psychique (lien sans âge)</PBTweaks.psychic_preservation_title>
+
+  <!-- EN: Controls biological aging suppression for bonded pawns. -->
+  <!-- Contexte: Description / infobulle -->
+  <PBTweaks.psychic_preservation_title_desc>Règle l'arrêt du vieillissement biologique des colons liés.</PBTweaks.psychic_preservation_title_desc>
+
+  <!-- EN: Bonded pawns keep aging normally until 20, then stop biologically while time still passes. -->
+  <!-- Contexte: Description / infobulle -->
+  <PBTweaks.psychic_preservation_title_desc_0>Les colons liés vieillissent normalement jusqu'à 20 ans, puis leur âge biologique s'arrête alors que le temps continue de passer.</PBTweaks.psychic_preservation_title_desc_0>
+
+  <!-- EN: Enable Psychic Preservation -->
+  <PBTweaks.enable_psychic_preservation>Activer la préservation psychique</PBTweaks.enable_psychic_preservation>
+
+  <!-- EN: When enabled, pawns with a Psychic Bond freeze biological aging at 20 while chronological age increases. -->
+  <!-- Contexte: Description / infobulle -->
+  <PBTweaks.enable_psychic_preservation_desc>Activé, les colons ayant un lien psychique cessent de vieillir biologiquement à 20 ans, tandis que leur âge chronologique augmente.</PBTweaks.enable_psychic_preservation_desc>
+
+  <!-- EN: Psychic Bandwidth Expansion -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <PBTweaks.psychic_bandwidth_title>Extension psychique de la bande passante</PBTweaks.psychic_bandwidth_title>
+
+  <!-- EN: Lets bonded pawns channel mech bandwidth through their hive bond. -->
+  <!-- Contexte: Description / infobulle -->
+  <PBTweaks.psychic_bandwidth_title_desc>Permet aux colons liés de canaliser la bande passante des mechs par leur lien collectif.</PBTweaks.psychic_bandwidth_title_desc>
+
+  <!-- EN: Each active Psychic Bond adds to Mech Bandwidth on the bonded pawn. -->
+  <!-- Contexte: Description / infobulle -->
+  <PBTweaks.psychic_bandwidth_title_desc_0>Chaque lien psychique actif augmente la bande passante du colon lié.</PBTweaks.psychic_bandwidth_title_desc_0>
+
+  <!-- EN: Bandwidth per bond -->
+  <PBTweaks.psychic_bandwidth_per_bond>Bande passante par lien</PBTweaks.psychic_bandwidth_per_bond>
+
+  <!-- EN: Extra Mech Bandwidth granted to a pawn per active Psychic Bond. -->
+  <!-- Contexte: Description / infobulle -->
+  <PBTweaks.psychic_bandwidth_per_bond_desc>Bande passante supplémentaire accordée à un colon par lien psychique actif.</PBTweaks.psychic_bandwidth_per_bond_desc>
+
+  <!-- EN: Set between 0 and 5; default 2. -->
+  <!-- Contexte: Description / infobulle -->
+  <PBTweaks.psychic_bandwidth_per_bond_desc_0>Entre 0 et 5 ; par défaut 2.</PBTweaks.psychic_bandwidth_per_bond_desc_0>
+
+  <!-- EN: Strangers' Bonding Control -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <PBTweaks.strangers_bonds_title>Contrôle des liens avec les étrangers</PBTweaks.strangers_bonds_title>
+
+  <!-- EN: Thwart those creeps. -->
+  <!-- Contexte: Description / infobulle -->
+  <PBTweaks.strangers_bonds_title_desc>Repoussez ces dragueurs.</PBTweaks.strangers_bonds_title_desc>
+
+  <!-- EN: Prevent colonists from Bonding with strangers -->
+  <PBTweaks.prevent_colonist_bonding_with_strangers>Empêcher les colons de se lier avec des étrangers</PBTweaks.prevent_colonist_bonding_with_strangers>
+
+  <!-- EN: No more frolicking with strangers, which leads to unintended Bondings. -->
+  <!-- Contexte: Description / infobulle -->
+  <PBTweaks.prevent_colonist_bonding_with_strangers_desc>Fini les galipettes avec des étrangers, qui créent des liens non voulus.</PBTweaks.prevent_colonist_bonding_with_strangers_desc>
+
+  <!-- EN: Prevent strangers from Bonding with each other -->
+  <PBTweaks.prevent_strangers_bonding_with_strangers>Empêcher les étrangers de se lier entre eux</PBTweaks.prevent_strangers_bonding_with_strangers>
+
+  <!-- EN: Strangers will not frolick with each other. -->
+  <!-- Contexte: Description / infobulle -->
+  <PBTweaks.prevent_strangers_bonding_with_strangers_desc>Les étrangers ne batifoleront plus entre eux.</PBTweaks.prevent_strangers_bonding_with_strangers_desc>
+
+  <!-- EN: Psychic Bond far distance options -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~45 car. (EN: 33) max=45 -->
+  <PBTweaks.psychic_bond_far_title>Lien psychique : options à grande distance</PBTweaks.psychic_bond_far_title>
+
+  <!-- EN: This section controls various Psychic Bond distance checks, buffs, and debuffs. -->
+  <!-- Contexte: Description / infobulle -->
+  <PBTweaks.psychic_bond_far_title_desc>Cette section règle les vérifications de distance du lien psychique, ses bonus et ses malus.</PBTweaks.psychic_bond_far_title_desc>
+
+  <!-- EN: Far distance checks happen when the bonded pawns are on different maps. -->
+  <!-- Contexte: Description / infobulle -->
+  <PBTweaks.psychic_bond_far_title_desc_0>La vérification à grande distance a lieu quand les colons liés sont sur des cartes différentes.</PBTweaks.psychic_bond_far_title_desc_0>
+
+  <!-- EN: Remove Psychic Bond distance checks -->
+  <PBTweaks.remove_psychic_distance>Supprimer les vérifications de distance du lien psychique</PBTweaks.remove_psychic_distance>
+
+  <!-- EN: If selected, bonded pawns no longer suffer any debuffs due to being on different maps. -->
+  <!-- Contexte: Description / infobulle -->
+  <PBTweaks.remove_psychic_distance_desc>Coché, les colons liés ne subissent plus aucun malus lorsqu'ils sont sur des cartes différentes.</PBTweaks.remove_psychic_distance_desc>
+
+  <!-- EN: Psychic Bond distance consciousness [:param_buff_debuff] -->
+  <!-- Conserver tels quels : [:param_buff_debuff] -->
+  <PBTweaks.distance_consciousness_bonus>Conscience à distance du lien psychique [:param_buff_debuff]</PBTweaks.distance_consciousness_bonus>
+
+  <!-- EN: When bonded pawns are on different maps they suffer a debuff to their consciousness. -->
+  <!-- Contexte: Description / infobulle -->
+  <PBTweaks.distance_consciousness_bonus_desc>Quand les colons liés sont sur des cartes différentes, leur conscience subit un malus.</PBTweaks.distance_consciousness_bonus_desc>
+
+  <!-- EN: Can be set between -100% and 100%. -->
+  <!-- Contexte: Description / infobulle -->
+  <PBTweaks.distance_consciousness_bonus_desc_0>Entre -100 % et 100 %.</PBTweaks.distance_consciousness_bonus_desc_0>
+
+  <!-- EN: Positive numbers will buff consciousness. -->
+  <!-- Contexte: Description / infobulle -->
+  <PBTweaks.distance_consciousness_bonus_desc_1>Une valeur positive augmente la conscience.</PBTweaks.distance_consciousness_bonus_desc_1>
+
+  <!-- EN: Negative numbers will debuff consciousness. -->
+  <!-- Contexte: Description / infobulle -->
+  <PBTweaks.distance_consciousness_bonus_desc_2>Une valeur négative diminue la conscience.</PBTweaks.distance_consciousness_bonus_desc_2>
+
+  <!-- EN: Default -25% [Debuff]. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : [Debuff] -->
+  <PBTweaks.distance_consciousness_bonus_desc_3>Par défaut -25 % [Malus].</PBTweaks.distance_consciousness_bonus_desc_3>
+
+  <!-- EN: Psychic Bond distance mood [:param_buff_debuff] -->
+  <!-- Conserver tels quels : [:param_buff_debuff] -->
+  <PBTweaks.distance_mood_bonus>Humeur à distance du lien psychique [:param_buff_debuff]</PBTweaks.distance_mood_bonus>
+
+  <!-- EN: When bonded pawns are on different maps they suffer a debuff to their mood. -->
+  <!-- Contexte: Description / infobulle -->
+  <PBTweaks.distance_mood_bonus_desc>Quand les colons liés sont sur des cartes différentes, leur humeur subit un malus.</PBTweaks.distance_mood_bonus_desc>
+
+  <!-- EN: Can be set between -100 and 100. -->
+  <!-- Contexte: Description / infobulle -->
+  <PBTweaks.distance_mood_bonus_desc_0>Entre -100 et 100.</PBTweaks.distance_mood_bonus_desc_0>
+
+  <!-- EN: Positive numbers will buff mood. -->
+  <!-- Contexte: Description / infobulle -->
+  <PBTweaks.distance_mood_bonus_desc_1>Une valeur positive augmente l'humeur.</PBTweaks.distance_mood_bonus_desc_1>
+
+  <!-- EN: Negative numbers will debuff mood. -->
+  <!-- Contexte: Description / infobulle -->
+  <PBTweaks.distance_mood_bonus_desc_2>Une valeur négative diminue l'humeur.</PBTweaks.distance_mood_bonus_desc_2>
+
+  <!-- EN: Default -10 [Debuff]. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : [Debuff] -->
+  <PBTweaks.distance_mood_bonus_desc_3>Par défaut -10 [Malus].</PBTweaks.distance_mood_bonus_desc_3>
+
+  <!-- EN: Psychic Bond close distance options -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~48 car. (EN: 35) max=48 -->
+  <PBTweaks.psychic_bond_near_title>Lien psychique : options à courte distance</PBTweaks.psychic_bond_near_title>
+
+  <!-- EN: This section controls various Psychic Bond close distance checks and buffs. -->
+  <!-- Contexte: Description / infobulle -->
+  <PBTweaks.psychic_bond_near_title_desc>Cette section règle les vérifications à courte distance du lien psychique et ses bonus.</PBTweaks.psychic_bond_near_title_desc>
+
+  <!-- EN: Close distance checks happen when bonded pawns are on the same map. -->
+  <!-- Contexte: Description / infobulle -->
+  <PBTweaks.psychic_bond_near_title_desc_0>La vérification à courte distance a lieu quand les colons liés sont sur la même carte.</PBTweaks.psychic_bond_near_title_desc_0>
+
+  <!-- EN: Psychic Bond consciousness [Buff] -->
+  <!-- Conserver tels quels : [Buff] -->
+  <PBTweaks.consciousness_bonus>Conscience du lien psychique [Bonus]</PBTweaks.consciousness_bonus>
+
+  <!-- EN: When bonded pawns are on the same map their consciousness gets buffed. -->
+  <!-- Contexte: Description / infobulle -->
+  <PBTweaks.consciousness_bonus_desc>Quand les colons liés sont sur la même carte, leur conscience augmente.</PBTweaks.consciousness_bonus_desc>
+
+  <!-- EN: Can be set between 0 and 100. -->
+  <!-- Contexte: Description / infobulle -->
+  <PBTweaks.consciousness_bonus_desc_0>Entre 0 et 100.</PBTweaks.consciousness_bonus_desc_0>
+
+  <!-- EN: Default 15% [Buff]. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : [Buff] -->
+  <PBTweaks.consciousness_bonus_desc_1>Par défaut 15 % [Bonus].</PBTweaks.consciousness_bonus_desc_1>
+
+  <!-- EN: Psychic Bond mood [Buff] -->
+  <!-- Conserver tels quels : [Buff] -->
+  <PBTweaks.mood_bonus>Humeur du lien psychique [Bonus]</PBTweaks.mood_bonus>
+
+  <!-- EN: When bonded pawns are on the same map their mood gets buffed. -->
+  <!-- Contexte: Description / infobulle -->
+  <PBTweaks.mood_bonus_desc>Quand les colons liés sont sur la même carte, leur humeur augmente.</PBTweaks.mood_bonus_desc>
+
+  <!-- EN: Can be set between 0 and 100. -->
+  <!-- Contexte: Description / infobulle -->
+  <PBTweaks.mood_bonus_desc_0>Entre 0 et 100.</PBTweaks.mood_bonus_desc_0>
+
+  <!-- EN: Default 12 [Buff]. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : [Buff] -->
+  <PBTweaks.mood_bonus_desc_1>Par défaut 12 [Bonus].</PBTweaks.mood_bonus_desc_1>
+
+  <!-- EN: Psychic Bond Torn options -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <PBTweaks.psychic_bond_torn_title>Options du lien psychique rompu</PBTweaks.psychic_bond_torn_title>
+
+  <!-- EN: This section controls various Psychic Bond Torn options. -->
+  <!-- Contexte: Description / infobulle -->
+  <PBTweaks.psychic_bond_torn_title_desc>Cette section règle les options du lien psychique rompu.</PBTweaks.psychic_bond_torn_title_desc>
+
+  <!-- EN: The Bond Torn effects apply when the bonded pawns lose their connection (i.e. when death occurs). -->
+  <!-- Contexte: Description / infobulle -->
+  <PBTweaks.psychic_bond_torn_title_desc_0>Les effets du lien rompu s'appliquent quand les colons liés perdent leur connexion (par exemple à la mort de l'un d'eux).</PBTweaks.psychic_bond_torn_title_desc_0>
+
+  <!-- EN: Bond Torn mood [:param_buff_debuff] -->
+  <!-- Conserver tels quels : [:param_buff_debuff] -->
+  <PBTweaks.bond_torn_mood_effect>Humeur du lien rompu [:param_buff_debuff]</PBTweaks.bond_torn_mood_effect>
+
+  <!-- EN: When the Bond is Torn the pawn will suffer decreased mood for 30 days. -->
+  <!-- Contexte: Description / infobulle -->
+  <PBTweaks.bond_torn_mood_effect_desc>Quand le lien est rompu, le colon subit une baisse d'humeur pendant 30 jours.</PBTweaks.bond_torn_mood_effect_desc>
+
+  <!-- EN: Can be set between -100 and 100. -->
+  <!-- Contexte: Description / infobulle -->
+  <PBTweaks.bond_torn_mood_effect_desc_0>Entre -100 et 100.</PBTweaks.bond_torn_mood_effect_desc_0>
+
+  <!-- EN: Positive numbers will buff mood. -->
+  <!-- Contexte: Description / infobulle -->
+  <PBTweaks.bond_torn_mood_effect_desc_1>Une valeur positive augmente l'humeur.</PBTweaks.bond_torn_mood_effect_desc_1>
+
+  <!-- EN: Negative numbers will debuff mood. -->
+  <!-- Contexte: Description / infobulle -->
+  <PBTweaks.bond_torn_mood_effect_desc_2>Une valeur négative diminue l'humeur.</PBTweaks.bond_torn_mood_effect_desc_2>
+
+  <!-- EN: Default -25 [Debuff]. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : [Debuff] -->
+  <PBTweaks.bond_torn_mood_effect_desc_3>Par défaut -25 [Malus].</PBTweaks.bond_torn_mood_effect_desc_3>
+
+  <!-- EN: [Tear Bond!] options -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Conserver tels quels : [Tear Bond!] -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <PBTweaks.tear_bond_title>Options de [Rompre le lien !]</PBTweaks.tear_bond_title>
+
+  <!-- EN: Yes, now you can officially Tear those Bonds! -->
+  <!-- Contexte: Description / infobulle -->
+  <PBTweaks.tear_bond_title_desc>Oui, vous pouvez maintenant rompre officiellement ces liens !</PBTweaks.tear_bond_title_desc>
+
+  <!-- EN: Tearing the Bond will cause the bonded pawn to forget their romantic relationship with the Highmate. -->
+  <!-- Contexte: Description / infobulle -->
+  <PBTweaks.tear_bond_title_desc_0>Rompre le lien fera oublier au colon lié sa relation amoureuse avec le psycharmeur.</PBTweaks.tear_bond_title_desc_0>
+
+  <!-- EN: Add [Tear Bond!] Gizmo to bonded Highmates -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Conserver tels quels : [Tear Bond!] -->
+  <!-- Limite: ~57 car. (EN: 42) max=57 -->
+  <PBTweaks.add_tear_bond_gizmo>Ajouter le bouton [Rompre le lien !] aux psycharmeurs liés</PBTweaks.add_tear_bond_gizmo>
+
+  <!-- EN: The gizmo will appear when selecting the Highmate. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~67 car. (EN: 50) max=67 -->
+  <PBTweaks.add_tear_bond_gizmo_desc>Le bouton apparaît quand le psycharmeur est sélectionné.</PBTweaks.add_tear_bond_gizmo_desc>
+
+  <!-- EN: Add [Tear Bond!] to context menu options -->
+  <!-- Contexte: Entrée de menu contextuel -->
+  <!-- Conserver tels quels : [Tear Bond!] -->
+  <PBTweaks.add_tear_bond_context_menu>Ajouter [Rompre le lien !] au menu contextuel</PBTweaks.add_tear_bond_context_menu>
+
+  <!-- EN: The option will appear when selecting the Highmate and right-clicking on them. -->
+  <!-- Contexte: Description / infobulle -->
+  <PBTweaks.add_tear_bond_context_menu_desc>L'option apparaît en sélectionnant le psycharmeur puis en faisant un clic droit dessus.</PBTweaks.add_tear_bond_context_menu_desc>
+
+  <!-- EN: Disable [Tear Bond!] consequences -->
+  <!-- Conserver tels quels : [Tear Bond!] -->
+  <PBTweaks.disable_tear_bond_consequences>Désactiver les conséquences de [Rompre le lien !]</PBTweaks.disable_tear_bond_consequences>
+
+  <!-- EN: By enabling this option, there will be no consequences for manually tearing the Bond. -->
+  <!-- Contexte: Description / infobulle -->
+  <PBTweaks.disable_tear_bond_consequences_desc>Activée, cette option supprime les conséquences d'une rupture manuelle du lien.</PBTweaks.disable_tear_bond_consequences_desc>
+
+  <!-- EN: Minimum Mental Break chance -->
+  <PBTweaks.tear_bond_consequences_minimum_mental_break_chance>Risque minimum de crise mentale</PBTweaks.tear_bond_consequences_minimum_mental_break_chance>
+
+  <!-- EN: While tearing the Bond manually, there is a chance that the Highmate will enter into a Mental Break state. -->
+  <!-- Contexte: Description / infobulle -->
+  <PBTweaks.tear_bond_consequences_minimum_mental_break_chance_desc>Lors d'une rupture manuelle du lien, le psycharmeur risque de faire une crise mentale.</PBTweaks.tear_bond_consequences_minimum_mental_break_chance_desc>
+
+  <!-- EN: Default 33%. -->
+  <!-- Contexte: Description / infobulle -->
+  <PBTweaks.tear_bond_consequences_minimum_mental_break_chance_desc_0>Par défaut 33 %.</PBTweaks.tear_bond_consequences_minimum_mental_break_chance_desc_0>
+
+  <!-- EN: Days Bonded duration consequences -->
+  <PBTweaks.tear_bond_days_for_consequences>Conséquences selon la durée du lien</PBTweaks.tear_bond_days_for_consequences>
+
+  <!-- EN: Based on the duration of the Bond, the Highmate will suffer varying degrees of consequences and debuffs. -->
+  <!-- Contexte: Description / infobulle -->
+  <PBTweaks.tear_bond_days_for_consequences_desc>Selon la durée du lien, le psycharmeur subira des conséquences et des malus plus ou moins lourds.</PBTweaks.tear_bond_days_for_consequences_desc>
+
+  <!-- EN: :param_tear_consequences_example -->
+  <!-- Contexte: Description / infobulle -->
+  <PBTweaks.tear_bond_days_for_consequences_desc_0>:param_tear_consequences_example</PBTweaks.tear_bond_days_for_consequences_desc_0>
+
+  <!-- EN:  -->
+  <PBTweaks.tear_bond_days_for_consequences_example></PBTweaks.tear_bond_days_for_consequences_example>
+
+  <!-- EN: Consequences for tearing the Bond after [:param_days_duration] :param_bond_day_days and [:params_bond_hours_duration] :param_bond_hour_hours: -->
+  <!-- Conserver tels quels : [:param_days_duration] [:params_bond_hours_duration] -->
+  <PBTweaks.tear_bond_days_for_consequences_example_0>Conséquences d'une rupture du lien après [:param_days_duration] :param_bond_day_days et [:params_bond_hours_duration] :param_bond_hour_hours :</PBTweaks.tear_bond_days_for_consequences_example_0>
+
+  <!-- EN: Mental Break chance: :param_mental_break_chance -->
+  <PBTweaks.tear_bond_days_for_consequences_example_1>Risque de crise mentale : :param_mental_break_chance</PBTweaks.tear_bond_days_for_consequences_example_1>
+
+  <!-- EN: Mood offset: :param_mood_offset for :param_mood_offset_duration :param_mood_day_days -->
+  <PBTweaks.tear_bond_days_for_consequences_example_2>Humeur : :param_mood_offset pendant :param_mood_offset_duration :param_mood_day_days</PBTweaks.tear_bond_days_for_consequences_example_2>
+
+</LanguageData>

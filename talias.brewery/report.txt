@@ -1,0 +1,72 @@
+﻿Mod : Talias Brewery [talias.brewery]  — version jeu 1.6
+Entrées defs : 25, Keyed : 0
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Brewing Expanded, Vanilla Factions Expanded - Medieval 2, Vanilla Factions Expanded - Settlers, Vanilla Factions Expanded - Pirates, Vanilla Cooking Expanded, Toxicity Evolved
+Note : Defs du mod : 24 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 1
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 19 entrées en plus du mod seul
+Note : Aucun dossier Languages/English/Keyed dans le mod.
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+    17  ThingDef
+     8  PipeSystem.ProcessDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Toxicity Evolved/TE_CE_Defenses.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Toxicity Evolved/TE_CE_Explosives.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Toxicity Evolved/TE_CE_Grenade.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Toxicity Evolved/TE_CE_Ranged.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Toxicity Evolved/TE_GonDragonTechTree.xml: TTPF.PatchOperationEditResearch  xpath=Defs/ResearchProjectDef[defName="ToxiholBrewing"]
+  Toxicity Evolved/TE_GonDragonTechTree.xml: TTPF.PatchOperationEditResearch  xpath=Defs/ResearchProjectDef[defName="TE_ToxicDistilling"]
+  Toxicity Evolved/TE_GonDragonTechTree.xml: TTPF.PatchOperationEditResearch  xpath=Defs/ResearchProjectDef[defName="Antitox"]
+  Toxicity Evolved/TE_GonDragonTechTree.xml: TTPF.PatchOperationEditResearch  xpath=Defs/ResearchProjectDef[defName="AntitoxWarfare"]
+  Toxicity Evolved/TE_GonDragonTechTree.xml: TTPF.PatchOperationEditResearch  xpath=Defs/ResearchProjectDef[defName="TE_HazmatGear"]
+  Toxicity Evolved/TE_GonDragonTechTree.xml: TTPF.PatchOperationEditResearch  xpath=Defs/ResearchProjectDef[defName="TE_ResinArmor"]
+  Toxicity Evolved/TE_GonDragonTechTree.xml: TTPF.PatchOperationEditResearch  xpath=Defs/ResearchProjectDef[defName="Toxic_Weapons_Advanced"]
+  Toxicity Evolved/TE_GonDragonTechTree.xml: TTPF.PatchOperationEditResearch  xpath=Defs/ResearchProjectDef[defName="TE_ToxicTurrets"]
+  Toxicity Evolved/TE_GonDragonTechTree.xml: TTPF.PatchOperationEditResearch  xpath=Defs/ResearchProjectDef[defName="TE_AntitoxShells"]
+  Toxicity Evolved/TE_GonDragonTechTree.xml: TTPF.PatchOperationEditResearch  xpath=Defs/ResearchProjectDef[defName="Toxifuel"]
+  Toxicity Evolved/TE_GonDragonTechTree.xml: TTPF.PatchOperationEditResearch  xpath=Defs/ResearchProjectDef[defName="ToxifuelGenerator"]
+  Toxicity Evolved/TE_GonDragonTechTree.xml: TTPF.PatchOperationEditResearch  xpath=Defs/ResearchProjectDef[defName="ToxifuelRefining"]
+  Toxicity Evolved/TE_GonDragonTechTree.xml: TTPF.PatchOperationEditResearch  xpath=Defs/ResearchProjectDef[defName="TE_ToxifuelIncendiaries"]
+  Toxicity Evolved/TE_GonDragonTechTree.xml: TTPF.PatchOperationEditResearch  xpath=Defs/ResearchProjectDef[defName="Toxic_Crafting"]
+  Toxicity Evolved/TE_GonDragonTechTree.xml: TTPF.PatchOperationEditResearch  xpath=Defs/ResearchProjectDef[defName="TE_ToxifuelFlamer"]
+  Toxicity Evolved/TE_GonDragonTechTree.xml: TTPF.PatchOperationEditResearch  xpath=Defs/ResearchProjectDef[defName="TE_ToxicTraps"]
+
+== Types de def introuvables (DLL absente ?) ==
+  AchievementsExpanded.AchievementTabDef (mod vanillaexpanded.vbrewe) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementDef (mod vanillaexpanded.vbrewe) : type introuvable, repli sur les champs usuels
+  VanillaMemesExpanded.SupportedDrinksForPreceptDefs (mod oskarpotocki.vfe.pirates) : type introuvable, repli sur les champs usuels
+  VSE.Expertise.ExpertiseDef (mod vanillaexpanded.vcooke) : type introuvable, repli sur les champs usuels
+  CombatExtended.AmmoDef (mod basilthebatlord.toxicityevolved) : type introuvable, repli sur les champs usuels
+  CombatExtended.AmmoSetDef (mod basilthebatlord.toxicityevolved) : type introuvable, repli sur les champs usuels
+  CombatExtended.AmmoCategoryDef (mod basilthebatlord.toxicityevolved) : type introuvable, repli sur les champs usuels
+
+== Champs texte non marqués ignorés (top 40) ==
+       2  CompProperties_AdvancedResourceProcessor.notWorkingKey
+       2  CompProperties_RandomBuildingGraphic.randomGraphics
+
+== Avertissements ==
+  ParentName introuvable : VWEL_Bullet_LaserGeneric (def ThingDef/VWEP_Bullet_WarcasketSalvagedLaserEradicator)
+  ParentName introuvable : VWEL_Bullet_LaserGeneric (def ThingDef/VWEL_Bullet_LaserRifle)
+  ParentName introuvable : 81mmMortarShellBaseCraftableBase (def ThingDef/TE_Shell_Antitox)
+  ParentName introuvable : 81mmMortarShellBaseCraftableBase (def ThingDef/TE_Shell_Toxifuel)
+  ParentName introuvable : BaseBulletCE (def ThingDef/BaseTE_Toxic762Bullet)
+  ParentName introuvable : SmallAmmoBase (def ThingDef/Ammo_TE_ToxicDart)
+  ParentName introuvable : BaseBulletCE (def ThingDef/Bullet_TE_ToxicDart_CE)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_TE_ToxicDart)
+  ParentName introuvable : FlamethrowerBase (def ThingDef/TE_Ammo_Flamethrower_Toxifuel)
+  ParentName introuvable : BaseFlamethrowerBullet (def ThingDef/TE_Bullet_Flamethrower_Toxifuel)
+  ParentName introuvable : FlamethrowerAmmoRecipeBase (def RecipeDef/MakeTE_Ammo_Flamethrower_Toxifuel)
+  ParentName introuvable : GrenadeRecipeBase (def RecipeDef/TE_MakeToxifuelCocktail)
+  ParentName introuvable : 40x46mmGrenadeBase (def ThingDef/TE_Ammo_40x46mmGrenade_Toxifuel)
+  ParentName introuvable : 40x46mmGrenadeBase (def ThingDef/TE_Ammo_40x46mmGrenade_Antitox)
+  ParentName introuvable : Base40x46mmGrenadeBullet (def ThingDef/TE_Bullet_40x46mmGrenade_Toxifuel)
+  ParentName introuvable : Base40x46mmGrenadeBullet (def ThingDef/TE_Bullet_40x46mmGrenade_Antitox)
+  ParentName introuvable : LauncherAmmoRecipeBase (def RecipeDef/MakeTE_Ammo_40x46mmGrenade_Toxifuel)
+  ParentName introuvable : LauncherAmmoRecipeBase (def RecipeDef/MakeTE_Ammo_40x46mmGrenade_Antitox)
+  ParentName introuvable : Base81mmMortarShell (def ThingDef/TE_Bullet_81mmMortarShell_Antitox)
+  ParentName introuvable : ArtilleryAmmoRecipeBase (def RecipeDef/MakeTE_Shell_Antitox)
+  ParentName introuvable : GrenadeRecipeBase (def RecipeDef/TE_MakeAntitoxGrenade)
+  ParentName introuvable : Base81mmMortarShell (def ThingDef/TE_Bullet_81mmMortarShell_Toxifuel)
+  ParentName introuvable : ArtilleryAmmoRecipeBase (def RecipeDef/MakeTE_Shell_Toxifuel)
+  ParentName introuvable : ShieldBase (def ThingDef/TE_CE_Apparel_ResinRiotShield)

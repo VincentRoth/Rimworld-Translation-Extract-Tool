@@ -1,0 +1,80 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>questName->The [cult] [threat]</li>
+    <li>questName->[cult] [threat]</li>
+    <li>questName->[asker_nameDef] and the [threat]</li>
+    <li>threat->Threat</li>
+    <li>threat->Incursion</li>
+    <li>cult->Horax Cult</li>
+    <li>cult->Cultists</li>
+    <li>cult->Fanatics</li>
+    <li>cult->Sect</li>
+    <li>cult->Zealots</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [cult] [threat] [asker_nameDef] -->
+  <Gha_ExterminateCult.questNameRules.rulesStrings>
+    <li>questName-&gt;[threat] : [cult]</li>
+    <li>questName-&gt;[asker_nameDef] face à [cult]</li>
+    <li>threat-&gt;Menace</li>
+    <li>threat-&gt;Incursion</li>
+    <li>cult-&gt;le culte d'Horax</li>
+    <li>cult-&gt;les fidèles</li>
+    <li>cult-&gt;les fanatiques</li>
+    <li>cult-&gt;la secte</li>
+    <li>cult-&gt;les zélotes</li>
+  </Gha_ExterminateCult.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription->[asker_nameFull], [asker_faction_leaderTitle] of [asker_faction_name], has sent us a message. A newly formed Horax Cult has been detected in a nearby location, and their activities pose a severe threat to the area. \n\n[asker_label] is requesting that we eliminate the cultists and dismantle their operations before they can spread further.</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [asker_nameFull] [asker_faction_leaderTitle] [asker_faction_name] [asker_label] -->
+  <Gha_ExterminateCult.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;[asker_nameFull], [asker_faction_leaderTitle] de [asker_faction_name], nous a envoyé un message. Un culte d'Horax nouvellement formé a été repéré non loin, et ses activités menacent gravement la région.\n\n[asker_label] nous demande d'éliminer les fidèles et de démanteler leurs activités avant qu'ils ne s'étendent davantage.</li>
+  </Gha_ExterminateCult.questDescriptionRules.rulesStrings>
+
+  <!-- EN: Quest expired: [resolvedQuestName] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <Gha_ExterminateCult.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>Quête expirée : [resolvedQuestName]</Gha_ExterminateCult.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: the gathering of cultists have dissapeared. The quest [resolvedQuestName] has expired. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <Gha_ExterminateCult.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>Le rassemblement de fidèles a disparu. La quête [resolvedQuestName] a expiré.</Gha_ExterminateCult.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
+
+  <!-- EN: Quest failed: [resolvedQuestName] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancienthydroponicfarmfacilities.mo) : à relire -->
+  <Gha_ExterminateCult.root.nodes.siteDestroyed.node.nodes.Letter.label.slateRef>Quête échouée : [resolvedQuestName]</Gha_ExterminateCult.root.nodes.siteDestroyed.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: After being discovered, the the gathering of cultists have dissapeared. The quest [resolvedQuestName] has ended. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <Gha_ExterminateCult.root.nodes.siteDestroyed.node.nodes.Letter.text.slateRef>Une fois découvert, le rassemblement de fidèles a disparu. La quête [resolvedQuestName] est terminée.</Gha_ExterminateCult.root.nodes.siteDestroyed.node.nodes.Letter.text.slateRef>
+
+  <!-- EN: Payment arrived -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancienthydroponicfarmfacilities.mo) : à relire -->
+  <Gha_ExterminateCult.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.customLetterLabel.slateRef>Paiement arrivé</Gha_ExterminateCult.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.customLetterLabel.slateRef>
+
+  <!-- EN: You have defeated the entities!\n\nThe payment from [asker_faction_name] has arrived. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [asker_faction_name] -->
+  <Gha_ExterminateCult.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.customLetterText.slateRef>Vous avez vaincu les entités !\n\nLe paiement de [asker_faction_name] est arrivé.</Gha_ExterminateCult.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.customLetterText.slateRef>
+
+  <!-- EN: [asker_faction_royalFavorLabel] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [asker_faction_royalFavorLabel] -->
+  <Gha_ExterminateCult.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.nodeIfChosenPawnSignalUsed.label.slateRef>[asker_faction_royalFavorLabel]</Gha_ExterminateCult.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.nodeIfChosenPawnSignalUsed.label.slateRef>
+
+  <!-- EN: These colonists participated in the victory for the quest [resolvedQuestName]. [asker_definite] wants to know who should receive the [royalFavorReward_amount] [asker_faction_royalFavorLabel] for this service. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] [asker_definite] [royalFavorReward_amount] [asker_faction_royalFavorLabel] -->
+  <Gha_ExterminateCult.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.nodeIfChosenPawnSignalUsed.text.slateRef>Ces colons ont participé à la victoire de la quête [resolvedQuestName]. [asker_definite] veut savoir qui doit recevoir les [royalFavorReward_amount] de [asker_faction_royalFavorLabel] pour ce service.</Gha_ExterminateCult.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.nodeIfChosenPawnSignalUsed.text.slateRef>
+
+</LanguageData>

@@ -1,0 +1,51 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>questName->Mechanoid cluster</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <DiscoverReward_MechCluster.questNameRules.rulesStrings>
+    <li>questName-&gt;Groupe de mécanoïdes</li>
+  </DiscoverReward_MechCluster.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription->A mechanoid cluster has landed not far from [map_definite]. [allSitePartsDescriptions]\n\nThe mechanoid cluster will remain until you send a team there to attack and destroy it.</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [map_definite] [allSitePartsDescriptions] -->
+  <DiscoverReward_MechCluster.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;Un groupe de mécanoïdes s'est posé non loin de [map_definite]. [allSitePartsDescriptions]\n\nLe groupe de mécanoïdes restera là jusqu'à ce que vous envoyiez une équipe l'attaquer et le détruire.</li>
+  </DiscoverReward_MechCluster.questDescriptionRules.rulesStrings>
+
+  <!-- EN: Quest expired: [resolvedQuestName] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <DiscoverReward_MechCluster.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>Quête expirée : [resolvedQuestName]</DiscoverReward_MechCluster.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: The mechanoid cluster has moved on. The quest [resolvedQuestName] has expired. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <DiscoverReward_MechCluster.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>Le groupe de mécanoïdes est reparti. La quête [resolvedQuestName] a expiré.</DiscoverReward_MechCluster.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
+
+  <!-- EN: Quest failed: [resolvedQuestName] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancienthydroponicfarmfacilities.mo) : à relire -->
+  <DiscoverReward_MechCluster.root.nodes.siteDestroyed.node.nodes.Letter.label.slateRef>Quête échouée : [resolvedQuestName]</DiscoverReward_MechCluster.root.nodes.siteDestroyed.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: The mechanoid cluster site has been destroyed. The quest [resolvedQuestName] has ended. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <DiscoverReward_MechCluster.root.nodes.siteDestroyed.node.nodes.Letter.text.slateRef>Le site du groupe de mécanoïdes a été détruit. La quête [resolvedQuestName] est terminée.</DiscoverReward_MechCluster.root.nodes.siteDestroyed.node.nodes.Letter.text.slateRef>
+
+  <!-- EN: Mechanoid cluster destroyed -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <DiscoverReward_MechCluster.root.nodes.conditionCauserDestroyed.node.nodes.Letter.label.slateRef>Groupe de mécanoïdes détruit</DiscoverReward_MechCluster.root.nodes.conditionCauserDestroyed.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: You have destroyed the mechanoid cluster that was threatening [map_definite]! -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [map_definite] -->
+  <DiscoverReward_MechCluster.root.nodes.conditionCauserDestroyed.node.nodes.Letter.text.slateRef>Vous avez détruit le groupe de mécanoïdes qui menaçait [map_definite] !</DiscoverReward_MechCluster.root.nodes.conditionCauserDestroyed.node.nodes.Letter.text.slateRef>
+
+</LanguageData>

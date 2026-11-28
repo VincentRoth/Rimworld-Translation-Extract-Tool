@@ -1,0 +1,112 @@
+﻿Mod : Tweaks Galore [neronix17.tweaksgalore]  — version jeu 1.6
+Entrées defs : 594, Keyed : 69
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Tabula Rasa, Vanilla Factions Expanded - Insectoids 2, ReGrowth 2, Vanilla Psycasts Expanded
+Note : Defs du mod : 594 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 63 entrées en plus du mod seul
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+   541  TweaksGalore.TweakBaseDef
+    50  TabulaRasa.UpdateDef
+     2  TerrainDef
+     1  JobDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Tweaks Galore/Tweak_AncientDeconstructionCore.xml: TweaksGalore.PatchOperation_TweakBool
+  Tweaks Galore/Tweak_BoomalopesBleedChemfuel.xml: TweaksGalore.PatchOperation_TweakBool
+  Tweaks Galore/Tweak_BuildablePackedDirt.xml: TweaksGalore.PatchOperation_TweakBool
+  Tweaks Galore/Tweak_ChattyComms.xml: TweaksGalore.PatchOperation_TweakBool
+  Tweaks Galore/Tweak_CheaperHiddenConduits.xml: TweaksGalore.PatchOperation_TweakBool
+  Tweaks Galore/Tweak_DarklightGlowPods.xml: TweaksGalore.PatchOperation_TweakBool
+  Tweaks Galore/Tweak_DestroyAnything.xml: TweaksGalore.PatchOperation_TweakBool
+  Tweaks Galore/Tweak_DisableNarrowHeads.xml: TweaksGalore.PatchOperation_TweakBool
+  Tweaks Galore/Tweak_DontPackFood.xml: TweaksGalore.PatchOperation_TweakBool
+  Tweaks Galore/Tweak_FasterSmoothing.xml: TweaksGalore.PatchOperation_TweakBool
+  Tweaks Galore/Tweak_GlowingAmbrosia.xml: TweaksGalore.PatchOperation_TweakBool
+  Tweaks Galore/Tweak_GlowingHealroot.xml: TweaksGalore.PatchOperation_TweakBool
+  Tweaks Galore/Tweak_GrowableAmbrosia.xml: TweaksGalore.PatchOperation_TweakBool
+  Tweaks Galore/Tweak_GrowableGrass.xml: TweaksGalore.PatchOperation_TweakBool
+  Tweaks Galore/Tweak_GrowableMushrooms.xml: TweaksGalore.PatchOperation_TweakBool
+  Tweaks Galore/Tweak_HayDoesntNeedCooling.xml: TweaksGalore.PatchOperation_TweakBool
+  Tweaks Galore/Tweak_ImpassableDeepWater.xml: TweaksGalore.PatchOperation_TweakBool
+  Tweaks Galore/Tweak_IncidentPawnStats.xml: TweaksGalore.PatchOperation_TweakBool
+  Tweaks Galore/Tweak_InsultingSpreeNerf.xml: TweaksGalore.PatchOperation_TweakBool
+  Tweaks Galore/Tweak_LowerShellLayering.xml: TweaksGalore.PatchOperation_TweakBool
+  Tweaks Galore/Tweak_MetalDoesntBurn.xml: TweaksGalore.PatchOperation_TweakBool
+  Tweaks Galore/Tweak_MinifiableCryptosleep.xml: TweaksGalore.PatchOperation_TweakBool
+  Tweaks Galore/Tweak_NoCowardlyRaiders.xml: TweaksGalore.PatchOperation_TweakBool
+  Tweaks Galore/Tweak_NoMineableComponents.xml: TweaksGalore.PatchOperation_TweakBool
+  Tweaks Galore/Tweak_NoMineablePlasteel.xml: TweaksGalore.PatchOperation_TweakBool
+  Tweaks Galore/Tweak_NoMoreBreachRaids.xml: TweaksGalore.PatchOperation_TweakBool
+  Tweaks Galore/Tweak_NoMoreDropPodRaids.xml: TweaksGalore.PatchOperation_TweakBool
+  Tweaks Galore/Tweak_NoMoreSapperRaids.xml: TweaksGalore.PatchOperation_TweakBool
+  Tweaks Galore/Tweak_NoMoreSiegeRaids.xml: TweaksGalore.PatchOperation_TweakBool
+  Tweaks Galore/Tweak_NoMoreWaterRaids.xml: TweaksGalore.PatchOperation_TweakBool
+  Tweaks Galore/Tweak_NotSoWildBerries.xml: TweaksGalore.PatchOperation_TweakBool
+  Tweaks Galore/Tweak_OldComponentNames.xml: TweaksGalore.PatchOperation_TweakBool
+  Tweaks Galore/Tweak_OldHealrootName.xml: TweaksGalore.PatchOperation_TweakBool
+  Tweaks Galore/Tweak_OldMegaslothName.xml: TweaksGalore.PatchOperation_TweakBool
+  Tweaks Galore/Tweak_PreReleaseShipParts.xml: TweaksGalore.PatchOperation_TweakBool
+  Tweaks Galore/Tweak_PrettyPreciousMetals.xml: TweaksGalore.PatchOperation_TweakBool
+  Tweaks Galore/Tweak_RangedShieldBelts.xml: TweaksGalore.PatchOperation_TweakBool
+  Tweaks Galore/Tweak_RecreationalSmokeleaf.xml: TweaksGalore.PatchOperation_TweakBool
+  Tweaks Galore/Tweak_SkilledStonecutting.xml: TweaksGalore.PatchOperation_TweakBool
+  Tweaks Galore/Tweak_StrongerSteel.xml: TweaksGalore.PatchOperation_TweakBool
+  Tweaks Galore/Tweak_SturdierBridges.xml: TweaksGalore.PatchOperation_TweakBool
+  Tweaks Galore/Tweak_UsefulBushes.xml: TweaksGalore.PatchOperation_TweakBool
+  Tweaks Galore/Tweak_UsefulGrass.xml: TweaksGalore.PatchOperation_TweakBool
+  Tweaks Galore/Tweak_NoNatureRequirement.xml: TweaksGalore.PatchOperation_TweakBool
+  Tweaks Galore/Tweak_ReplantableAnima.xml: TweaksGalore.PatchOperation_TweakBool
+  Tweaks Galore/Tweak_DelayedRoyalty.xml: TweaksGalore.PatchOperation_TweakBool
+  Tweaks Galore/Tweak_DisableBackstoryLimits.xml: TweaksGalore.PatchOperation_TweakBool
+  Tweaks Galore/Tweak_GloomlightTweaks.xml: TweaksGalore.PatchOperation_TweakBool
+  Tweaks Galore/Tweak_NoTradingPermit.xml: TweaksGalore.PatchOperation_TweakBool
+  Tweaks Galore/Tweak_ThroneroomTweaks.xml: TweaksGalore.PatchOperation_TweakBool
+  Tweaks Galore/Tweak_UninstallableMechShields.xml: TweaksGalore.PatchOperation_TweakBool
+  Tweaks Galore/Tweak_ReplantableGauranlen.xml: TweaksGalore.PatchOperation_TweakBool
+  Tweaks Galore/Tweak_DisableDesiredApparel.xml: TweaksGalore.PatchOperation_TweakBool
+  Tweaks Galore/Tweak_StrapsArentClothes.xml: TweaksGalore.PatchOperation_TweakBool
+  Tweaks Galore/Tweak_UnlockedIdeologyBuildings.xml: TweaksGalore.PatchOperation_TweakBool
+  Tweaks Galore/Tweak_ReplantablePolux.xml: TweaksGalore.PatchOperation_TweakBool
+  Tweaks Galore/Tweak_AncientDeconstructionBiotech.xml: TweaksGalore.PatchOperation_TweakBool
+  Tweaks Galore/Tweak_GrowableGrassBiotech.xml: TweaksGalore.PatchOperation_TweakBool
+  Tweaks Galore/Tweak_ReplantableHarbinger.xml: TweaksGalore.PatchOperation_TweakBool
+  Tweaks Galore/Tweak_ReplantableArchean.xml: TweaksGalore.PatchOperation_TweakBool
+  Tweaks Galore/Tweak_CheapGravAnchors.xml: TweaksGalore.PatchOperation_TweakBool
+  Tweaks Galore/Tweak_GravShipHullConduits.xml: TweaksGalore.PatchOperation_TweakBool
+  Tweaks Galore/Tweak_PoweredGravEngine.xml: TweaksGalore.PatchOperation_TweakBool
+  ReGrowth 2/General-Patches.xml: ModSettingsFramework.PatchOperationModOption
+  ReGrowth 2/General-Patches.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/JoyGiverDef[defName="RG_BatheJoyGiver"]/baseChance
+  ReGrowth 2/Retexture-Patches.xml: ModSettingsFramework.PatchOperationModOption
+  ReGrowth 2/Special-Patches.xml: ReGrowthCore.ReGrowthCore_SmartFarming
+  ReGrowth 2/Special-Patches.xml: ReGrowthCore.ReGrowthCore_PerspectiveOres
+  ReGrowth 2/Special-Patches.xml: ReGrowthCore.ReGrowthCore_MakeCamp
+  ReGrowth 2/Special-Patches.xml: ReGrowthCore.ReGrowthCore_WeatherStates
+  ReGrowth 2/Special-Patches.xml: ReGrowthCore.ReGrowthCore_ScatteredFlames
+  ReGrowth 2/VisualEffects-Patches.xml: ModSettingsFramework.PatchOperationModOption
+  ReGrowth 2/VisualEffects-Patches.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/ThingDef[@Name="RG_BaseFilthLeaves"]/statBases/Beauty
+  ReGrowth 2/VisualEffects-Patches.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/ThingDef[@Name="RG_BaseFilthLeaves"]/statBases/BeautyOutdoors
+  ReGrowth 2/VisualEffects-Patches.xml: ReGrowthCore.ReGrowthCore_SimpleFX
+  ReGrowth 2/VisualEffects-Patches.xml: ReGrowthCore.ReGrowthCore_SnowOnWalls
+  ReGrowth 2/VisualEffects-Patches.xml: ReGrowthCore.ReGrowthCore_Puddles
+  Tweaks Galore/Tweak_MushroomsOnlyDieInSunlight.xml: TweaksGalore.PatchOperation_TweakBool
+  Tweaks Galore/Tweak_VFEInsectoids_CraftableCreep.xml: TweaksGalore.PatchOperation_TweakBool
+  Tweaks Galore/Tweak_VFEInsectoids_DisableWallPopping.xml: TweaksGalore.PatchOperation_TweakBool
+  Tweaks Galore/Tweak_VFEInsectoids_FasterJellyFarms.xml: TweaksGalore.PatchOperation_TweakBool
+  Tweaks Galore/Tweak_VFEInsectoids_PermanentFoampods.xml: TweaksGalore.PatchOperation_TweakBool
+  Tweaks Galore/Tweak_VFEInsectoids_StrongerWalls.xml: TweaksGalore.PatchOperation_TweakBool
+
+== Types de def introuvables (DLL absente ?) ==
+  AchievementsExpanded.AchievementDef (mod oskarpotocki.vfe.insectoid2) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementTabDef (mod oskarpotocki.vfe.insectoid2) : type introuvable, repli sur les champs usuels
+
+== Champs texte non marqués ignorés (top 40) ==
+     436  TweakDef.defaultValue
+      18  UpdateLink.linkUrl
+      18  UpdateLink.linkTex
+       9  UpdateDef.date
+       6  TweakBaseDef.incompatible
+
+== Avertissements ==
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_Intro_Wimp.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_PawnLend.xml

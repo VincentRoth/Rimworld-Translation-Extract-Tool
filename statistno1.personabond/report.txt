@@ -1,0 +1,49 @@
+﻿Mod : Persona Bond Forge [statistno1.personabond]  — version jeu 1.6
+Entrées defs : 137, Keyed : 0
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Weapons Expanded, Vanilla Weapons Expanded - Laser
+Note : Defs du mod : 134 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 119 entrées en plus du mod seul
+Note : Aucun dossier Languages/English/Keyed dans le mod.
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+   100  ThingDef
+    14  Rimlaser.LaserGunDef
+     8  Rimlaser.LaserBeamDef
+     6  RecipeDef
+     3  WorkGiverDef
+     2  ResearchProjectDef
+     2  ThingCategoryDef
+     2  Rimlaser.SpinningLaserGunDef
+
+== Types de def introuvables (DLL absente ?) ==
+  AchievementsExpanded.AchievementDef (mod vanillaexpanded.vwe) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementTabDef (mod vanillaexpanded.vwe) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.Reward_EnemyRaid (mod vanillaexpanded.vwe) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.Reward_MapIncident (mod vanillaexpanded.vwe) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.Reward_RandomEvent (mod vanillaexpanded.vwe) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.Reward_RandomQuestItem (mod vanillaexpanded.vwe) : type introuvable, repli sur les champs usuels
+  Rimlaser.LaserGunDef (mod statistno1.personabond) : type introuvable, repli sur les champs usuels
+  Rimlaser.LaserBeamDef (mod statistno1.personabond) : type introuvable, repli sur les champs usuels
+  Rimlaser.SpinningLaserGunDef (mod statistno1.personabond) : type introuvable, repli sur les champs usuels
+
+== Champs texte non marqués ignorés (top 40) ==
+       5  LaserBeamDef.textures
+
+== Avertissements ==
+  ParentName introuvable : JDSExiledDawnBullet (def ThingDef/PBF_ThingDef_Bullet_Low_Plasma)
+  ParentName introuvable : JDSExiledDawnBullet (def ThingDef/Bonded_Mid_Density_Plasma_Bullet)
+  ParentName introuvable : JDSExiledDawnBullet (def ThingDef/Bonded_High_Density_Plasma_Bullet)
+  ParentName introuvable : JDSExiledDawnBullet (def ThingDef/Bonded_Rail_Plasma_Bullet)
+  ParentName introuvable : JDSExiledDawnBullet (def ThingDef/Bonded_Mini_Plasma_Bullet)
+  ParentName introuvable : Bullet_LaserColored (def ThingDef/PBF_ThingDef_Bullet_LaserRifle)
+  ParentName introuvable : Bullet_LaserColored (def ThingDef/PBF_ThingDefBullet_LaserPistol)
+  ParentName introuvable : Bullet_LaserColored (def ThingDef/PBF_ThingDefBullet_LaserHeavy)
+  ParentName introuvable : Bullet_LaserInc (def ThingDef/PBF_ThingDef_Bullet_LaserIncendiary)
+  ParentName introuvable : Bullet_LaserColored (def ThingDef/PBF_ThingDef_Bullet_LaserSniper)
+  ParentName introuvable : Bullet_LaserColored (def ThingDef/PBF_ThingDef_Bullet_LaserMinigun)
+  ParentName introuvable : BaseNonMakeableLaserGun (def ThingDef/PBF_ThingDef_Weapon_Rimlaser_DeathRay)
+  ParentName introuvable : Bullet_LaserDeathRay (def ThingDef/PBF_ThingDef_Bullet_DeathRay)
+  ParentName introuvable : Bullet_LaserGeneric (def ThingDef/PBF_ThingDef_Bullet_Tesla)
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_Intro_Wimp.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_PawnLend.xml

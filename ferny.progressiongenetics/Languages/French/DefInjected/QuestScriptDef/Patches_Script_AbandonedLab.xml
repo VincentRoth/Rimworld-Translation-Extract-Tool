@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>questName(priority=1)->[journey] the [adjectiveLab] [ruins]</li>
+    <li>journey->Journey to</li>
+    <li>journey->Expedition to</li>
+    <li>journey->Mission to</li>
+    <li>journey->Exploration of</li>
+    <li>journey->Investigation of</li>
+    <li>journey->Research into</li>
+    <li>adjectiveLab->Abandoned</li>
+    <li>adjectiveLab->Derelict</li>
+    <li>adjectiveLab->Dilapidated</li>
+    <li>adjectiveLab->Run down</li>
+    <li>adjectiveLab->Desolate</li>
+    <li>ruins->bestiagenetics lab</li>
+    <li>ruins->bestiagenics installation</li>
+    <li>ruins->animal genetics laboratory</li>
+    <li>ruins->animal research post</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [journey] [adjectiveLab] [ruins] -->
+  <GR_OpportunitySite_AbandonedLab.questNameRules.rulesStrings>
+    <li>questName(priority=1)-&gt;[journey] [ruins] [adjectiveLab]</li>
+    <li>journey-&gt;Voyage vers le</li>
+    <li>journey-&gt;Expédition vers le</li>
+    <li>journey-&gt;Mission au</li>
+    <li>journey-&gt;Exploration du</li>
+    <li>journey-&gt;Enquête sur le</li>
+    <li>journey-&gt;Recherches au</li>
+    <li>adjectiveLab-&gt;abandonné</li>
+    <li>adjectiveLab-&gt;délabré</li>
+    <li>adjectiveLab-&gt;décrépit</li>
+    <li>adjectiveLab-&gt;vétuste</li>
+    <li>adjectiveLab-&gt;désolé</li>
+    <li>ruins-&gt;laboratoire de bestiagénétique</li>
+    <li>ruins-&gt;centre de bestiagénie</li>
+    <li>ruins-&gt;laboratoire de génétique animale</li>
+    <li>ruins-&gt;poste de recherche animale</li>
+  </GR_OpportunitySite_AbandonedLab.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription(askerIsNull==true)->We've intercepted radio transmissions from a seemingly abandoned animal genetics lab not far from [map_definite]. The site may have some interesting ancient technology scattered around, so it could be a good idea to investigate it.\n\nWe should be well prepared, as genetic monstrosities may still be roaming the derelict installation.</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [map_definite] -->
+  <GR_OpportunitySite_AbandonedLab.questDescriptionRules.rulesStrings>
+    <li>questDescription(askerIsNull==true)-&gt;Nous avons intercepté des transmissions radio provenant d'un laboratoire de génétique animale apparemment abandonné, non loin de [map_definite]. Le site pourrait receler d'intéressantes technologies anciennes : il serait sans doute judicieux d'aller l'explorer.\n\nMieux vaut être bien préparés, car des monstruosités génétiques rôdent peut-être encore dans l'installation délabrée.</li>
+  </GR_OpportunitySite_AbandonedLab.questDescriptionRules.rulesStrings>
+
+</LanguageData>

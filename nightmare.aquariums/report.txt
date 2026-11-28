@@ -1,0 +1,62 @@
+﻿Mod : Aquariums! [nightmare.aquariums]  — version jeu 1.6
+Entrées defs : 570, Keyed : 90
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Fishing Expanded, ReBuild: Doors and Corners, Biomes! Islands, Biomes! Prehistoric, Vanilla Plants Expanded - More Plants, Vanilla Ideology Expanded - Memes and Structures
+Note : Defs du mod : 181 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 389
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 382 entrées en plus du mod seul
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+   409  ThingDef
+   110  Aquariums.FishTankDecorationDef
+    14  ResearchProjectDef
+    10  Aquariums.FishTankDecorationGroupDef
+    10  Aquariums.FishTankFloorDef
+     6  WorkGiverDef
+     4  RecipeDef
+     3  JobDef
+     3  ResearchTabDef
+     1  JoyKindDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Vanilla Fishing Expanded/UseWorktypePatch.xml: VCE_Fishing.PatchOperationModOption
+  ReBuild: Doors and Corners/Options_Patches_Doors.xml: ModSettingsFramework.PatchOperationModOption
+  ReBuild: Doors and Corners/Options_Patches_Floor.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/TerrainDef[@Name="RB_TileGrateMetalBase" or defName="RB_SterileGrateTile"]/pathCost
+  ReBuild: Doors and Corners/Options_Patches_General.xml: ModSettingsFramework.PatchOperationModOption
+  ReBuild: Doors and Corners/Options_Patches_Walls.xml: ModSettingsFramework.PatchOperationRadioButtons
+  ReBuild: Doors and Corners/Options_Patches_Walls.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/ThingDef[defName="RB_OverwallArmor"]/statBases/MaxHitPoints
+  ReBuild: Doors and Corners/Options_Patches_Walls.xml: ModSettingsFramework.PatchOperationModOption
+  ReBuild: Doors and Corners/Options_Patches_Walls.xml: ReBuildDoorsAndCorners.ReBuild_DiagonalWallToggles
+  ReBuild: Doors and Corners/Anomaly-Toggleable-Patches.xml: ModSettingsFramework.PatchOperationModOption
+  ReBuild: Doors and Corners/Toggleable-Patches_DubsSkylights.xml: ModSettingsFramework.PatchOperationModOption
+  ReBuild: Doors and Corners/Toggleable-Patches_RaiseTheRoof.xml: ModSettingsFramework.PatchOperationModOption
+  Biomes! Prehistoric/Toggleable-PlantDensity.xml: VEF.PatchOperationToggableSequence
+
+== Types de def introuvables (DLL absente ?) ==
+  VCE_Fishing.BiomeTempDef (mod vanillaexpanded.vcef) : type introuvable, repli sur les champs usuels
+  VCE_Fishing.FishableTerrainDef (mod vanillaexpanded.vcef) : type introuvable, repli sur les champs usuels
+  VCE_Fishing.FishDef (mod vanillaexpanded.vcef) : type introuvable, repli sur les champs usuels
+  BiomeVariantDef (mod biomesteam.biomesislands) : type introuvable, repli sur les champs usuels
+  VBE.BackgroundImageDef (mod biomesteam.biomesprehistoric) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementTabDef (mod vanillaexpanded.vcef) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementDef (mod vanillaexpanded.vcef) : type introuvable, repli sur les champs usuels
+  VSE.Expertise.ExpertiseDef (mod vanillaexpanded.vcef) : type introuvable, repli sur les champs usuels
+
+== Mods manquants ==
+  Biomes! Islands dépend de pathfinding.framework (introuvable)
+
+== Champs texte non marqués ignorés (top 40) ==
+     108  FishTankDecorationDef.decorationTags
+      20  FishTankFloorDef.decorationTags
+       2  ThingCompProperties_CustomizableFishTank.decorationTags
+       2  ThingCompProperties_FishTank.supportedFishTags
+       2  BuildingProperties.storageGroupTag
+
+== Avertissements ==
+  ParentName introuvable : Hopper (def ThingDef/Aqua_Hopper)
+  ParentName introuvable : StoneBridgeBase (def TerrainDef/VFEArch_BridgeCoral)
+  ParentName introuvable : CobblestoneBase (def TerrainDef/VFEArch_CobblestoneFloorCoral)
+  ParentName introuvable : StoneSlabsBase (def TerrainDef/VFEArch_SlabsCoral)
+  ParentName introuvable : PolishedStoneFloorBase (def TerrainDef/VFEArch_PolishedStoneFloorCoral)
+  ParentName introuvable : VFEC_MosaicsStoneBase (def TerrainDef/VFEC_MosaicsCoral)
+  ParentName introuvable : StoneBridgeBase (def TerrainDef/SBridgeDeepCoral)
+  ParentName introuvable : DankPyon_MineShaftBase (def RecipeDef/BiomesIslands_MakeStoneChunks_Coral)

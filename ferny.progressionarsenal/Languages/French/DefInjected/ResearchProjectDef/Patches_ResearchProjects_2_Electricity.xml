@@ -1,0 +1,145 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: IED trap -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 8) max=26 -->
+  <!-- FR du jeu de base : engins explosifs improvisés -->
+  <IEDs.label>piège improvisé</IEDs.label>
+
+  <!-- EN: Build a concealed improvised explosive trap from high-explosive mortar shells. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <!-- FR du jeu de base : Vous permet de construire des pièges improvisés à partir d'obus explosifs, électromagnétiques, extincteurs et antimatières. -->
+  <IEDs.description>Vous permet de construire un piège explosif improvisé et dissimulé à partir d'obus de mortier explosifs.</IEDs.description>
+
+  <!-- EN: 
+    <li>subject->IED traps</li>
+    <li>subject_story->turned unexploded munitions into concealed defenses</li>
+    <li>subject_gerund->building IED traps</li>
+   -->
+  <!-- FR du jeu de base : subject->les pièges explosifs improvisés | subject_story->a désarmé les obus restants de la guerre, les envoyant sur la nouvelle ligne de front en tant que mines | subject_story->a essuyé des tirs de mortier et n'a survécu qu'en fabriquant des pièges à partir des nombreux obus défectueux de l'ennemi | subject_story->a défendu les droits des petites communautés, où les obus non explosés constituaient un danger permanent | subject_gerund->la fabrication de pièges explosifs improvisés -->
+  <IEDs.generalRules.rulesStrings>
+    <li>subject-&gt;les pièges explosifs improvisés</li>
+    <li>subject_story-&gt;a transformé des munitions non explosées en défenses dissimulées</li>
+    <li>subject_gerund-&gt;la fabrication de pièges improvisés</li>
+  </IEDs.generalRules.rulesStrings>
+
+  <!-- EN: revolver -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 8) max=26 -->
+  <!-- FR du jeu de base : petite armurerie -->
+  <Gunsmithing.label>revolver</Gunsmithing.label>
+
+  <!-- EN: Craft compact repeating handguns with revolving cylinders and reliable metallic cartridges. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <!-- FR du jeu de base : Vous apprend à construire de simples armes à feu comme des revolvers, des fusils à pompe, des fusils à verrou et des lanceurs de balles incendiaires. -->
+  <Gunsmithing.description>Vous permet de fabriquer des armes de poing compactes à répétition, à barillet et à cartouches métalliques fiables.</Gunsmithing.description>
+
+  <!-- EN: 
+    <li>subject->revolvers</li>
+    <li>subject_story->built a unique 12-shot revolver and won shoot-out after shoot-out</li>
+    <li>subject_story->specialized in simple gunsmithing, providing shotguns and rifles for hunters</li>
+    <li>subject_story->set up as a gunsmith, achieving fame across the sector</li>
+    <li>subject_gerund->crafting revolvers</li>
+    <li>subject_gerund->crafting revolvers</li>
+   -->
+  <!-- FR du jeu de base : subject->les armes à feu simples | subject_story->a construit un revolver unique à 12 coups et a gagné fusillade après fusillade | subject_story->s'est spécialisé dans l'armurerie simple, fournissant des fusils de chasse et des carabines aux chasseurs | subject_story->s'est installé comme armurier et s'est fait connaître dans tout le secteur | subject_gerund->l'armurerie | subject_gerund->la fabrication d'armes à feu -->
+  <Gunsmithing.generalRules.rulesStrings>
+    <li>subject-&gt;les revolvers</li>
+    <li>subject_story-&gt;a construit un revolver unique à 12 coups et a gagné fusillade après fusillade</li>
+    <li>subject_story-&gt;s'est spécialisé dans l'armurerie simple, fournissant des fusils de chasse et des carabines aux chasseurs</li>
+    <li>subject_story-&gt;s'est installé comme armurier et s'est fait connaître dans tout le secteur</li>
+    <li>subject_gerund-&gt;la fabrication de revolvers</li>
+    <li>subject_gerund-&gt;la fabrication de revolvers</li>
+  </Gunsmithing.generalRules.rulesStrings>
+
+  <!-- EN: mortar -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 6) max=26 -->
+  <!-- FR du jeu de base : mortiers -->
+  <Mortars.label>mortier</Mortars.label>
+
+  <!-- EN: Build high-angle launchers that lob explosive rounds over obstacles, and manufacture high-explosive shells for bombardment. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <!-- FR du jeu de base : Vous apprend à construire des mortiers qui peuvent tirer des obus à longue portée par-dessus les murs. -->
+  <Mortars.description>Vous permet de construire des lanceurs à tir courbe qui envoient des projectiles explosifs par-dessus les obstacles, et fabriquer des obus explosifs pour le bombardement.</Mortars.description>
+
+  <!-- EN: autopistol -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 10) max=26 -->
+  <!-- FR du jeu de base : petite artillerie automatique -->
+  <BlowbackOperation.label>pistolet automatique</BlowbackOperation.label>
+
+  <!-- EN: Craft compact self-loading handguns that chamber a fresh cartridge after each shot. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <!-- FR du jeu de base : Vous apprend à construire des armes à feu semi-automatiques et automatiques simples comme des pistolets automatiques et des pistolets-mitrailleurs. -->
+  <BlowbackOperation.description>Vous permet de fabriquer des armes de poing compactes semi-automatiques qui chambrent une nouvelle cartouche après chaque tir.</BlowbackOperation.description>
+
+  <!-- EN: 
+    <li>subject->autopistols</li>
+    <li>subject_story->equipped its defenders with compact self-loading pistols</li>
+    <li>subject_gerund->crafting autopistols</li>
+   -->
+  <!-- FR du jeu de base : subject->les pistolets | subject->les armes à feu automatique | subject_story->a utilisé des pistolets-mitrailleurs dans les combats de tranchées qui se sont déroulés sur la planète | subject_story->a vendu des pistolets automatiques de faible puissance aux forces de l'ordre orbitales | subject_story->a fabriqué des fusils automatique pour les conscrits myopes | subject_gerund->la fabrication d'armes à feu automatique -->
+  <BlowbackOperation.generalRules.rulesStrings>
+    <li>subject-&gt;les pistolets automatiques</li>
+    <li>subject_story-&gt;a équipé ses défenseurs de pistolets semi-automatiques compacts</li>
+    <li>subject_gerund-&gt;la fabrication de pistolets automatiques</li>
+  </BlowbackOperation.generalRules.rulesStrings>
+
+  <!-- EN: heavy SMG -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 9) max=26 -->
+  <!-- FR du jeu de base : artillerie automatique perfectionnée -->
+  <GasOperation.label>pistolet-mitrailleur lourd</GasOperation.label>
+
+  <!-- EN: Craft compact automatic weapons that fire powerful wide-caliber rounds in controlled bursts. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <!-- FR du jeu de base : Vous apprend à fabriquer des armes à feu semi-automatiques et automatiques plus perfectionnées comme les fusils de chasse à barillet, les mitrailleuses légères et des mitrailleuses lourdes. -->
+  <GasOperation.description>Vous permet de fabriquer des armes automatiques compactes qui tirent de puissantes munitions de gros calibre en rafales contrôlées.</GasOperation.description>
+
+  <!-- EN: 
+    <li>subject->heavy submachine guns</li>
+    <li>subject_story->equipped its troops with compact large-caliber automatic weapons</li>
+    <li>subject_gerund->crafting heavy submachine guns</li>
+   -->
+  <!-- FR du jeu de base : subject->les armes lourdes | subject->les armes à feu de grande puissance | subject_story->a équipé les escouades d'armes spéciales de la garde d'un tyran de mitrailleuses légères | subject_story->a fourni des armes à feu lourdes à plusieurs armées planétaires | subject_story->a conçu de nouveaux types d'armes à feu de grande puissance, encore connues aujourd'hui | subject_gerund->la fabrication d'armes à feu lourdes -->
+  <GasOperation.generalRules.rulesStrings>
+    <li>subject-&gt;les pistolets-mitrailleurs lourds</li>
+    <li>subject_story-&gt;a équipé ses troupes d'armes automatiques compactes de gros calibre</li>
+    <li>subject_gerund-&gt;la fabrication de pistolets-mitrailleurs lourds</li>
+  </GasOperation.generalRules.rulesStrings>
+
+  <!-- EN: mini-turret -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 11) max=26 -->
+  <!-- FR du jeu de base : tourelles automatisées -->
+  <GunTurrets.label>mini-tourelle</GunTurrets.label>
+
+  <!-- EN: Build compact automated gun emplacements that track and fire upon nearby threats. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <!-- FR du jeu de base : Vous permet la construction de tourelles défensives automatisées. -->
+  <GunTurrets.description>Vous permet de construire des emplacements d'arme automatisés compacts qui suivent les menaces proches et tirent dessus.</GunTurrets.description>
+
+  <!-- EN: 
+    <li>subject->mini-turrets</li>
+    <li>subject_story->deployed compact automated guns to guard its perimeter</li>
+    <li>subject_gerund->constructing mini-turrets</li>
+   -->
+  <!-- FR du jeu de base : subject->les tourelles automatisées | subject_story->a travaillé sur les routines d'IA, pour permettre aux tourelles de défense d'identifier les amis et les ennemis | subject_story->a conçu un étui modulaire pour les canons des tourelles, capable de recevoir n'importe quel type d'arme | subject_story->a désactivé les tourelles de l'ennemi à distance, avant de mener la charge | subject_gerund->la construction de tourelles automatisées -->
+  <GunTurrets.generalRules.rulesStrings>
+    <li>subject-&gt;les mini-tourelles</li>
+    <li>subject_story-&gt;a déployé des armes automatiques compactes pour garder son périmètre</li>
+    <li>subject_gerund-&gt;la construction de mini-tourelles</li>
+  </GunTurrets.generalRules.rulesStrings>
+
+  <!-- EN: frontier pistol -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 15) max=26 -->
+  <VWEFT_FrontierWeapons.label>pistolet de la frontière</VWEFT_FrontierWeapons.label>
+
+  <!-- EN: Craft dependable short-barreled sidearms suited to close and medium-range frontier fighting. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <VWEFT_FrontierWeapons.description>Vous permet de fabriquer des armes de poing fiables à canon court, adaptées aux combats de la frontière à courte et moyenne portée.</VWEFT_FrontierWeapons.description>
+
+</LanguageData>

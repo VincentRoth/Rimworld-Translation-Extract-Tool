@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: MS-Ω bullet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <Bullet_MSomega_cy.label>balle MS-Ω</Bullet_MSomega_cy.label>
+
+  <!-- EN: MS-Ω bullet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <Bullet_MSomega_Fragment_cy.label>balle MS-Ω</Bullet_MSomega_Fragment_cy.label>
+
+  <!-- EN: MS-Ω missile -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <Bullet_MSomega_Missile_cy.label>missile MS-Ω</Bullet_MSomega_Missile_cy.label>
+
+  <!-- EN: Adjudicator -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <MSomegaArbiter_cy.comps.CompEquippableAbilityReloadable.chargeNoun>arbitre</MSomegaArbiter_cy.comps.CompEquippableAbilityReloadable.chargeNoun>
+
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <MSomegaArbiter_cy.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</MSomegaArbiter_cy.comps.CompEquippableAbilityReloadable.cooldownGerund>
+
+  <!-- EN: <color=#FFB300><b>MS-Ω Adjudicator</b></color> -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Conserver tels quels : <color=#FFB300> <b> </b> </color> -->
+  <!-- Limite souple (nom d'objet, indicative) : ~62 car. (EN: 46) max=62 soft -->
+  <MSomegaArbiter_cy.label>&lt;color=#FFB300&gt;&lt;b&gt;arbitre MS-Ω&lt;/b&gt;&lt;/color&gt;</MSomegaArbiter_cy.label>
+
+  <!-- EN: In the final months before the collapse of the Sunset Group, the MUSE Project finally hatched its achievement—the MS-Ω Adjudicator. The Dusk MS-Ω Adjudicator integrates numerous subsystems capable of pouring out volleys of split-tracking explosive projectiles at enemies. In combat, this weapon releases its internal micro-missile clusters according to battlefield conditions, delivering a fatal blow to enemy groups.\nSimultaneously, it has a built-in space-based plasma cannon strike guidance system that can precisely direct the Sunset Group's orbital support.\nUnfortunately, its perfect performance inevitably comes with an exorbitant production cost. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MSomegaArbiter_cy.description>Dans les derniers mois avant l'effondrement du groupe Sunset, le projet MUSE a enfin donné naissance à son chef-d'œuvre : l'arbitre MS-Ω. L'arbitre MS-Ω Dusk intègre de nombreux sous-systèmes capables de déverser sur l'ennemi des salves de projectiles explosifs à poursuite multiple. Au combat, cette arme libère ses grappes de micro-missiles internes selon la situation, portant un coup fatal aux groupes ennemis.\nElle intègre aussi un système de guidage de frappe de canon à plasma spatial qui peut diriger avec précision le soutien orbital du groupe Sunset.\nMalheureusement, ces performances parfaites ont inévitablement un coût de production exorbitant.</MSomegaArbiter_cy.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <MSomegaArbiter_cy.tools.stock.label>crosse</MSomegaArbiter_cy.tools.stock.label>
+
+  <!-- EN: <color=#FFB300><b>MS-Ω Adjudicator</b></color> -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Conserver tels quels : <color=#FFB300> <b> </b> </color> -->
+  <!-- Limite: ~62 car. (EN: 46) max=62 -->
+  <MSomegaArbiter_cy.verbs.Verb_Shoot_MSomega_cy.label>&lt;color=#FFB300&gt;&lt;b&gt;arbitre MS-Ω&lt;/b&gt;&lt;/color&gt;</MSomegaArbiter_cy.verbs.Verb_Shoot_MSomega_cy.label>
+
+</LanguageData>

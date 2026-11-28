@@ -1,0 +1,31 @@
+﻿Mod : VVE - Secondary Weapons [tgbm.vve.secondary.weapons]  — version jeu 1.6
+Entrées defs : 771, Keyed : 0
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Expanded Framework, Vanilla Vehicles Expanded - Tier 3, Vanilla Vehicles Expanded - Upgrades, VVE: Tier 3 Upgrades
+Note : Defs du mod : 651 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 120
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 403 entrées en plus du mod seul
+Note : Aucun dossier Languages/English/Keyed dans le mod.
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+   533  Vehicles.UpgradeTreeDef
+   215  Vehicles.VehicleTurretDef
+    23  ThingDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Vehicle Framework/Paratroopers.xml: Vehicles.PatchOperationFeature
+  Vehicle Framework/VehicleTraderStock.xml: Vehicles.PatchOperationFeature
+
+== Champs texte non marqués ignorés (top 40) ==
+     270  UpgradeNode.key
+     270  UpgradeNode.icon
+     137  FireMode.texPath
+     111  RoleUpgrade.key
+      93  VehicleTurret.key
+      75  RoleUpgrade.editKey
+      71  UpgradeNode.disableIfUpgradeNodesEnabled
+      71  RoleUpgrade.turretIds
+      38  CETurretDataDefModExtension.ammoSet
+      12  VehicleTurretDef.gizmoIconTexPath
+      11  TurretUpgrade.removeTurrets
+       9  VehicleTurret.parentKey
+       4  VerbProperties.commandIcon

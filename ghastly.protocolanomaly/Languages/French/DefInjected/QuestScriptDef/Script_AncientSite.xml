@@ -1,0 +1,59 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>questName->The [facility] [discovery]</li>
+    <li>questName->[facility] [discovery]</li>
+    <li>questName->[asker_nameDef] and the [facility]</li>
+    <li>facility->Facility</li>
+    <li>facility->Outpost</li>
+    <li>facility->Complex</li>
+    <li>facility->Installation</li>
+    <li>discovery->Discovery</li>
+    <li>discovery->Signal</li>
+    <li>discovery->Ruins</li>
+    <li>discovery->Anomaly</li>
+    <li>discovery->Remnant</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [facility] [discovery] [asker_nameDef] -->
+  <Gha_AncientSite.questNameRules.rulesStrings>
+    <li>questName-&gt;[discovery] [facility_de]</li>
+    <li>questName-&gt;[asker_nameDef] et [facility_le]</li>
+    <li>facility_de-&gt;de l'installation</li>
+    <li>facility_de-&gt;de l'avant-poste</li>
+    <li>facility_de-&gt;du complexe</li>
+    <li>facility_de-&gt;du site</li>
+    <li>facility_le-&gt;l'installation</li>
+    <li>facility_le-&gt;l'avant-poste</li>
+    <li>facility_le-&gt;le complexe</li>
+    <li>facility_le-&gt;le site</li>
+    <li>discovery-&gt;Découverte</li>
+    <li>discovery-&gt;Signal</li>
+    <li>discovery-&gt;Ruines</li>
+    <li>discovery-&gt;Anomalie</li>
+    <li>discovery-&gt;Vestiges</li>
+  </Gha_AncientSite.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription(askerIsNull==true)->We've intercepted a faint signal from an abandoned facility near [map_definite]. The origin of the signal is unclear, but it might hold valuable resources or lost technology.\n\nIt seems that [allSitePartsDescriptionsExceptFirst]. Be cautious, as the site shows signs of Horax influence.</li>
+    <li>questDescription(asker_factionLeader==True)->[asker_label], [asker_faction_leaderTitle] of [asker_faction_name], has informed us of an old facility not far from us. They believe it may contain lost technology or valuable resources, but it is likely dangerous.\n\n[asker_label] warns that [allSitePartsDescriptionsExceptFirst]. Prepare for potential dangers associated with Horax influence at the site.</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [map_definite] [allSitePartsDescriptionsExceptFirst] [asker_label] [asker_faction_leaderTitle] [asker_faction_name] -->
+  <Gha_AncientSite.questDescriptionRules.rulesStrings>
+    <li>questDescription(askerIsNull==true)-&gt;Nous avons intercepté un faible signal provenant d'une installation abandonnée près de [map_definite]. Son origine est incertaine, mais elle pourrait abriter des ressources précieuses ou une technologie perdue.\n\nIl semble que [allSitePartsDescriptionsExceptFirst]. Prudence : le site présente des signes de l'influence d'Horax.</li>
+    <li>questDescription(asker_factionLeader==True)-&gt;[asker_label], [asker_faction_leaderTitle] de [asker_faction_name], nous a signalé une vieille installation non loin de nous. [asker_label] estime qu'elle pourrait contenir une technologie perdue ou des ressources précieuses, mais elle est sans doute dangereuse.\n\n[asker_label] prévient que [allSitePartsDescriptionsExceptFirst]. Préparez-vous aux dangers liés à l'influence d'Horax sur le site.</li>
+  </Gha_AncientSite.questDescriptionRules.rulesStrings>
+
+  <!-- EN: Quest expired: [resolvedQuestName] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <Gha_AncientSite.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>Quête expirée : [resolvedQuestName]</Gha_AncientSite.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: Intercepted communications indicate the looted facility has been completely scavenged by others. The quest [resolvedQuestName] has expired. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <Gha_AncientSite.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>D'après des communications interceptées, l'installation a été entièrement pillée par d'autres. La quête [resolvedQuestName] a expiré.</Gha_AncientSite.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
+
+</LanguageData>

@@ -1,0 +1,70 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Settlement Quests -->
+  <SQ.ModName>Settlement Quests</SQ.ModName>
+
+  <!-- EN: Ask for quest -->
+  <SQ.AskForQuest>Demander une quête</SQ.AskForQuest>
+
+  <!-- EN: Ask for a quest from this settlement. Small chance of failure. -->
+  <!-- Contexte: Description / infobulle -->
+  <SQ.AskForQuestDesc>Demander une quête à cette colonie. Faible risque d'échec.</SQ.AskForQuestDesc>
+
+  <!-- EN: On cooldown. It will be available in {0}. -->
+  <!-- Conserver tels quels : {0} -->
+  <SQ.OnCooldown>En recharge. Disponible dans {0}.</SQ.OnCooldown>
+
+  <!-- EN: While asking around a tavern for a quest, you get into a fight with some drunken citizens. You failed to find a quest, and were damaged in the process. -->
+  <SQ.FailOutcomeFight>En cherchant une quête dans une taverne, vous vous êtes battu avec des habitants ivres. Vous n'avez trouvé aucune quête et vous êtes sorti amoché.</SQ.FailOutcomeFight>
+
+  <!-- EN: While seeking out a quest, you accidentally insult the settlements leader. In doing so you failed to find a quest, and have damaged relations with this faction. -->
+  <SQ.FailOutcomeInsult>En cherchant une quête, vous avez insulté par mégarde le chef de la colonie. Vous n'avez trouvé aucune quête, et vos relations avec cette faction en ont pâti.</SQ.FailOutcomeInsult>
+
+  <!-- EN: You asked  around the settlement for a quest, but you could not find any leads. You failed to find a quest. -->
+  <SQ.FailOutcomeNoLeads>Vous avez demandé une quête un peu partout dans la colonie, mais vous n'avez trouvé aucune piste. Vous n'avez trouvé aucune quête.</SQ.FailOutcomeNoLeads>
+
+  <!-- EN: While exploring the settlement, it looks like a local festival if taking place, and everyone is having a party. You fail to find a quest, but you do get to enjoy the festivities. -->
+  <SQ.CaravanParty>En explorant la colonie, vous tombez en pleine fête locale, et tout le monde fait la fête. Vous n'avez trouvé aucune quête, mais vous avez pu profiter des festivités.</SQ.CaravanParty>
+
+  <!-- EN: Disable bad failures -->
+  <SQ.DisableFail>Désactiver les mauvais échecs</SQ.DisableFail>
+
+  <!-- EN: If enabled, the other failures besides "no leads" are removed. -->
+  <!-- Contexte: Description / infobulle -->
+  <SQ.DisableFailDesc>Si activé, les échecs autres que « aucune piste » sont supprimés.</SQ.DisableFailDesc>
+
+  <!-- EN: Allow all quests -->
+  <SQ.AllowAll>Autoriser toutes les quêtes</SQ.AllowAll>
+
+  <!-- EN: If enabled, quests besides those that provide faction goodwill will be considered. This will make failure to find a quest much less common. Please note this may break immersion, as quest-giving factions may not match the settlement faction. -->
+  <!-- Contexte: Description / infobulle -->
+  <SQ.AllowAllDesc>Si activé, les quêtes autres que celles qui améliorent les relations avec une faction sont prises en compte. Les échecs deviennent alors bien plus rares. Attention : cela peut nuire à l'immersion, car la faction qui donne la quête peut ne pas être celle de la colonie.</SQ.AllowAllDesc>
+
+  <!-- EN: Goodwill quest retries -->
+  <SQ.GoodwillRetries>Tentatives de quête de relations</SQ.GoodwillRetries>
+
+  <!-- EN: (All quests enabled) -->
+  <SQ.GoodwillRetriesDisabled>(Toutes les quêtes activées)</SQ.GoodwillRetriesDisabled>
+
+  <!-- EN: (Goodwill quests only) -->
+  <SQ.AllQuestsDisabled>(Quêtes de relations seulement)</SQ.AllQuestsDisabled>
+
+  <!-- EN: How many times the mod attempts to roll a goodwill-positive quest \nbefore giving up. Higher values increase the chance of success \nbut reduce the chance of failure outcomes. -->
+  <!-- Contexte: Description / infobulle -->
+  <SQ.GoodwillRetriesDesc>Le nombre de fois où le mod tente de tirer une quête qui améliore les relations \navant d'abandonner. Une valeur élevée augmente les chances de succès \nmais réduit celles des échecs.</SQ.GoodwillRetriesDesc>
+
+  <!-- EN: Recommended: 6–15. Higher values make quests almost guaranteed. -->
+  <SQ.GoodwillRetriesHint>Conseillé : 6 à 15. Une valeur élevée rend les quêtes presque garanties.</SQ.GoodwillRetriesHint>
+
+  <!-- EN: Artificial failure chance -->
+  <SQ.ArtificialFailChance>Risque d'échec artificiel</SQ.ArtificialFailChance>
+
+  <!-- EN: When "Allow All Quests" is enabled, this adds a flat chance for \na quest request to fail even if a valid quest was generated.\nThis preserves uncertainty and prevents guaranteed outcomes. -->
+  <!-- Contexte: Description / infobulle -->
+  <SQ.ArtificialFailChanceDesc>Quand « Autoriser toutes les quêtes » est activé, ajoute un risque fixe \nqu'une demande de quête échoue même si une quête valide a été générée.\nCela préserve l'incertitude et évite les résultats garantis.</SQ.ArtificialFailChanceDesc>
+
+  <!-- EN: Recommended: 5–20%. Higher values increase unpredictability. -->
+  <SQ.ArtificialFailChanceHint>Conseillé : 5 à 20 %. Une valeur élevée rend les résultats plus imprévisibles.</SQ.ArtificialFailChanceHint>
+
+</LanguageData>

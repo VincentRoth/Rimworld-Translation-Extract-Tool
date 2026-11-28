@@ -1,0 +1,316 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>memeLeaderNoun(priority=1)->[cultureLeaderNoun]</li>
+    <li>r_leaderTitle(p=6)->[cultureLeaderAdjective] [cultureLeaderNoun]</li>
+    <li>r_leaderTitle(p=3)->[cultureLeaderTitle]</li>
+    <li>cultureLeaderAdjective->chief</li>
+    <li>cultureLeaderAdjective->senior</li>
+    <li>cultureLeaderAdjective->executive</li>
+    <li>cultureLeaderAdjective->managing</li>
+    <li>cultureLeaderAdjective->general</li>
+    <li>cultureLeaderNoun->officer</li>
+    <li>cultureLeaderNoun->director</li>
+    <li>cultureLeaderNoun->president</li>
+    <li>cultureLeaderNoun->chairman</li>
+    <li>cultureLeaderNoun->manager</li>
+    <li>cultureLeaderTitle->CEO</li>
+    <li>cultureLeaderTitle->CFO</li>
+    <li>cultureLeaderTitle->COO</li>
+    <li>cultureLeaderTitle->CTO</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [cultureLeaderNoun] [cultureLeaderAdjective] [cultureLeaderTitle] -->
+  <LeaderTitleMaker_USAC.rulePack.rulesStrings>
+    <li>memeLeaderNoun(priority=1)-&gt;[cultureLeaderNoun]</li>
+    <li>r_leaderTitle(p=6)-&gt;[cultureLeaderNoun] [cultureLeaderAdjective]</li>
+    <li>r_leaderTitle(p=3)-&gt;[cultureLeaderTitle]</li>
+    <li>cultureLeaderAdjective-&gt;en chef</li>
+    <li>cultureLeaderAdjective-&gt;principal</li>
+    <li>cultureLeaderAdjective-&gt;exécutif</li>
+    <li>cultureLeaderAdjective-&gt;délégué</li>
+    <li>cultureLeaderAdjective-&gt;général</li>
+    <li>cultureLeaderNoun-&gt;responsable</li>
+    <li>cultureLeaderNoun-&gt;directeur</li>
+    <li>cultureLeaderNoun-&gt;président</li>
+    <li>cultureLeaderNoun-&gt;administrateur</li>
+    <li>cultureLeaderNoun-&gt;gestionnaire</li>
+    <li>cultureLeaderTitle-&gt;PDG</li>
+    <li>cultureLeaderTitle-&gt;directeur financier</li>
+    <li>cultureLeaderTitle-&gt;directeur des opérations</li>
+    <li>cultureLeaderTitle-&gt;directeur technique</li>
+  </LeaderTitleMaker_USAC.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>r_ideoName(p=5)->[corpPrefix] [corpSuffix]</li>
+    <li>r_ideoName(p=3)->[corpPrefix][corpSuffix]ism</li>
+    <li>r_ideoName(p=2)->The [corpConcept]</li>
+    <li>corpPrefix->United</li>
+    <li>corpPrefix->Global</li>
+    <li>corpPrefix->Stellar</li>
+    <li>corpPrefix->Orbital</li>
+    <li>corpPrefix->Corporate</li>
+    <li>corpPrefix->Industrial</li>
+    <li>corpPrefix->Strategic</li>
+    <li>corpSuffix->Initiative</li>
+    <li>corpSuffix->Directive</li>
+    <li>corpSuffix->Protocol</li>
+    <li>corpSuffix->Mandate</li>
+    <li>corpSuffix->Doctrine</li>
+    <li>corpSuffix->Standard</li>
+    <li>corpConcept->Syndicate</li>
+    <li>corpConcept->Consortium</li>
+    <li>corpConcept->Conglomerate</li>
+    <li>corpConcept->Corporation</li>
+    <li>corpConcept->Enterprise</li>
+    <li>globalHyphenPrefix->astro</li>
+    <li>globalHyphenPrefix->stello</li>
+    <li>globalHyphenPrefix->corpo</li>
+    <li>globalHyphenPrefix->mega</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [corpPrefix] [corpSuffix] [corpConcept] -->
+  <NamerIdeo_USAC.rulePack.rulesStrings>
+    <li>r_ideoName(p=5)-&gt;[corpSuffix] [corpPrefix]</li>
+    <li>r_ideoName(p=3)-&gt;[corpIsm]</li>
+    <li>r_ideoName(p=2)-&gt;[corpConcept]</li>
+    <li>corpPrefix-&gt;unie</li>
+    <li>corpPrefix-&gt;mondiale</li>
+    <li>corpPrefix-&gt;stellaire</li>
+    <li>corpPrefix-&gt;orbitale</li>
+    <li>corpPrefix-&gt;corporative</li>
+    <li>corpPrefix-&gt;industrielle</li>
+    <li>corpPrefix-&gt;stratégique</li>
+    <li>corpSuffix-&gt;Initiative</li>
+    <li>corpSuffix-&gt;Directive</li>
+    <li>corpSuffix-&gt;Charte</li>
+    <li>corpSuffix-&gt;Mission</li>
+    <li>corpSuffix-&gt;Doctrine</li>
+    <li>corpSuffix-&gt;Norme</li>
+    <li>corpIsm-&gt;Corporatisme</li>
+    <li>corpIsm-&gt;Mondialisme</li>
+    <li>corpIsm-&gt;Industrialisme</li>
+    <li>corpIsm-&gt;Stellarisme</li>
+    <li>corpIsm-&gt;Orbitalisme</li>
+    <li>corpIsm-&gt;Stratégisme</li>
+    <li>corpConcept-&gt;le Syndicat</li>
+    <li>corpConcept-&gt;le Consortium</li>
+    <li>corpConcept-&gt;le Conglomérat</li>
+    <li>corpConcept-&gt;la Corporation</li>
+    <li>corpConcept-&gt;l'Entreprise</li>
+    <li>globalHyphenPrefix-&gt;astro</li>
+    <li>globalHyphenPrefix-&gt;stello</li>
+    <li>globalHyphenPrefix-&gt;corpo</li>
+    <li>globalHyphenPrefix-&gt;méga</li>
+  </NamerIdeo_USAC.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>name->[corpDeityPrefix][corpDeityEnd]</li>
+    <li>name->[corpDeityPrefix]-[corpDeityMid][corpDeityEnd]</li>
+    <li>corpDeityPrefix->Profit</li>
+    <li>corpDeityPrefix->Market</li>
+    <li>corpDeityPrefix->Capital</li>
+    <li>corpDeityPrefix->Asset</li>
+    <li>corpDeityPrefix->Equity</li>
+    <li>corpDeityPrefix->Index</li>
+    <li>corpDeityPrefix->Venture</li>
+    <li>corpDeityPrefix->Merger</li>
+    <li>corpDeityPrefix->Dividend</li>
+    <li>corpDeityPrefix->Stock</li>
+    <li>corpDeityMid->a</li>
+    <li>corpDeityMid->o</li>
+    <li>corpDeityMid->i</li>
+    <li>corpDeityMid->u</li>
+    <li>corpDeityEnd->us</li>
+    <li>corpDeityEnd->on</li>
+    <li>corpDeityEnd->ex</li>
+    <li>corpDeityEnd->or</li>
+    <li>corpDeityEnd->ax</li>
+    <li>corpDeityEnd->ix</li>
+    <li>corpDeityEnd(p=3)-></li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [corpDeityPrefix] [corpDeityEnd] [corpDeityMid] -->
+  <NamerDeity_USAC.rulePack.rulesStrings>
+    <li>name-&gt;[corpDeityPrefix][corpDeityEnd]</li>
+    <li>name-&gt;[corpDeityPrefix]-[corpDeityMid][corpDeityEnd]</li>
+    <li>corpDeityPrefix-&gt;Profit</li>
+    <li>corpDeityPrefix-&gt;Marché</li>
+    <li>corpDeityPrefix-&gt;Capital</li>
+    <li>corpDeityPrefix-&gt;Actif</li>
+    <li>corpDeityPrefix-&gt;Fonds</li>
+    <li>corpDeityPrefix-&gt;Indice</li>
+    <li>corpDeityPrefix-&gt;Fusion</li>
+    <li>corpDeityPrefix-&gt;Dividende</li>
+    <li>corpDeityPrefix-&gt;Bourse</li>
+    <li>corpDeityPrefix-&gt;Bilan</li>
+    <li>corpDeityMid-&gt;a</li>
+    <li>corpDeityMid-&gt;o</li>
+    <li>corpDeityMid-&gt;i</li>
+    <li>corpDeityMid-&gt;u</li>
+    <li>corpDeityEnd-&gt;us</li>
+    <li>corpDeityEnd-&gt;on</li>
+    <li>corpDeityEnd-&gt;ex</li>
+    <li>corpDeityEnd-&gt;or</li>
+    <li>corpDeityEnd-&gt;ax</li>
+    <li>corpDeityEnd-&gt;ix</li>
+    <li>corpDeityEnd(p=3)-&gt;</li>
+  </NamerDeity_USAC.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>r_deityType(p=5)->[corpGod] of [corpDomain]</li>
+    <li>r_deityType(p=3)->[corpGod] of [memeConcept]</li>
+    <li>corpGod->Patron</li>
+    <li>corpGod->Guardian</li>
+    <li>corpGod->Overseer</li>
+    <li>corpGod->Arbiter</li>
+    <li>corpGod->Executor</li>
+    <li>corpGod->Administrator</li>
+    <li>corpDomain->Profit</li>
+    <li>corpDomain->Commerce</li>
+    <li>corpDomain->Industry</li>
+    <li>corpDomain->Contracts</li>
+    <li>corpDomain->Acquisitions</li>
+    <li>corpDomain->Logistics</li>
+    <li>corpDomain->Operations</li>
+    <li>corpDomain->Resources</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [corpGod] [corpDomain] [memeConcept] -->
+  <DeityTypeMaker_USAC.rulePack.rulesStrings>
+    <li>r_deityType(p=5)-&gt;[corpGod] [corpDomain]</li>
+    <li>r_deityType(p=3)-&gt;[corpGod] de [memeConcept]</li>
+    <li>corpGod-&gt;protecteur</li>
+    <li>corpGod-&gt;gardien</li>
+    <li>corpGod-&gt;superviseur</li>
+    <li>corpGod-&gt;arbitre</li>
+    <li>corpGod-&gt;exécuteur</li>
+    <li>corpGod-&gt;administrateur</li>
+    <li>corpDomain-&gt;du profit</li>
+    <li>corpDomain-&gt;du commerce</li>
+    <li>corpDomain-&gt;de l'industrie</li>
+    <li>corpDomain-&gt;des contrats</li>
+    <li>corpDomain-&gt;des acquisitions</li>
+    <li>corpDomain-&gt;de la logistique</li>
+    <li>corpDomain-&gt;des opérations</li>
+    <li>corpDomain-&gt;des ressources</li>
+  </DeityTypeMaker_USAC.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>festivalName(p=5)->[corpEvent] [corpEventType]</li>
+    <li>festivalName(p=3)->[corpEventType] of [corpEventTheme]</li>
+    <li>corpEvent->Annual</li>
+    <li>corpEvent->Quarterly</li>
+    <li>corpEvent->Corporate</li>
+    <li>corpEvent->Executive</li>
+    <li>corpEvent->Strategic</li>
+    <li>corpEventType->Summit</li>
+    <li>corpEventType->Gala</li>
+    <li>corpEventType->Convention</li>
+    <li>corpEventType->Conference</li>
+    <li>corpEventType->Assembly</li>
+    <li>corpEventType->Ceremony</li>
+    <li>corpEventTheme->Excellence</li>
+    <li>corpEventTheme->Achievement</li>
+    <li>corpEventTheme->Innovation</li>
+    <li>corpEventTheme->Progress</li>
+    <li>corpEventTheme->Unity</li>
+    <li>corpEventTheme->Prosperity</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [corpEvent] [corpEventType] [corpEventTheme] -->
+  <NamerFestival_USAC.rulePack.rulesStrings>
+    <li>festivalName(p=5)-&gt;[corpEventType] [corpEvent]</li>
+    <li>festivalName(p=3)-&gt;[corpEventType] [corpEventTheme]</li>
+    <li>corpEvent-&gt;annuelle</li>
+    <li>corpEvent-&gt;trimestrielle</li>
+    <li>corpEvent-&gt;d'entreprise</li>
+    <li>corpEvent-&gt;de direction</li>
+    <li>corpEvent-&gt;stratégique</li>
+    <li>corpEventType-&gt;convention</li>
+    <li>corpEventType-&gt;conférence</li>
+    <li>corpEventType-&gt;assemblée</li>
+    <li>corpEventType-&gt;cérémonie</li>
+    <li>corpEventType-&gt;réunion</li>
+    <li>corpEventType-&gt;soirée de gala</li>
+    <li>corpEventTheme-&gt;de l'excellence</li>
+    <li>corpEventTheme-&gt;de la réussite</li>
+    <li>corpEventTheme-&gt;de l'innovation</li>
+    <li>corpEventTheme-&gt;du progrès</li>
+    <li>corpEventTheme-&gt;de l'unité</li>
+    <li>corpEventTheme-&gt;de la prospérité</li>
+  </NamerFestival_USAC.rulePack.rulesStrings>
+
+  <!-- EN: memeLeaderNoun(priority=1)->[cultureLeaderNoun] -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
+  <!-- Conserver tels quels : [cultureLeaderNoun] -->
+  <LeaderTitleMaker_USAC.rulePack.rulesStrings.0>memeLeaderNoun(priority=1)-&gt;[cultureLeaderNoun]</LeaderTitleMaker_USAC.rulePack.rulesStrings.0>
+
+  <!-- EN: r_leaderTitle(p=6)->[cultureLeaderAdjective] [cultureLeaderNoun] -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
+  <!-- Conserver tels quels : [cultureLeaderAdjective] [cultureLeaderNoun] -->
+  <LeaderTitleMaker_USAC.rulePack.rulesStrings.1>r_leaderTitle(p=6)-&gt;[cultureLeaderNoun] [cultureLeaderAdjective]</LeaderTitleMaker_USAC.rulePack.rulesStrings.1>
+
+  <!-- EN: r_leaderTitle(p=3)->[cultureLeaderTitle] -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
+  <!-- Conserver tels quels : [cultureLeaderTitle] -->
+  <LeaderTitleMaker_USAC.rulePack.rulesStrings.2>r_leaderTitle(p=3)-&gt;[cultureLeaderTitle]</LeaderTitleMaker_USAC.rulePack.rulesStrings.2>
+
+  <!-- EN: cultureLeaderAdjective->chief -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
+  <LeaderTitleMaker_USAC.rulePack.rulesStrings.3>cultureLeaderAdjective-&gt;en chef</LeaderTitleMaker_USAC.rulePack.rulesStrings.3>
+
+  <!-- EN: cultureLeaderAdjective->senior -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
+  <LeaderTitleMaker_USAC.rulePack.rulesStrings.4>cultureLeaderAdjective-&gt;principal</LeaderTitleMaker_USAC.rulePack.rulesStrings.4>
+
+  <!-- EN: cultureLeaderAdjective->executive -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
+  <LeaderTitleMaker_USAC.rulePack.rulesStrings.5>cultureLeaderAdjective-&gt;exécutif</LeaderTitleMaker_USAC.rulePack.rulesStrings.5>
+
+  <!-- EN: cultureLeaderAdjective->managing -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
+  <LeaderTitleMaker_USAC.rulePack.rulesStrings.6>cultureLeaderAdjective-&gt;délégué</LeaderTitleMaker_USAC.rulePack.rulesStrings.6>
+
+  <!-- EN: cultureLeaderAdjective->general -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
+  <LeaderTitleMaker_USAC.rulePack.rulesStrings.7>cultureLeaderAdjective-&gt;général</LeaderTitleMaker_USAC.rulePack.rulesStrings.7>
+
+  <!-- EN: cultureLeaderNoun->officer -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
+  <LeaderTitleMaker_USAC.rulePack.rulesStrings.8>cultureLeaderNoun-&gt;responsable</LeaderTitleMaker_USAC.rulePack.rulesStrings.8>
+
+  <!-- EN: cultureLeaderNoun->director -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
+  <LeaderTitleMaker_USAC.rulePack.rulesStrings.9>cultureLeaderNoun-&gt;directeur</LeaderTitleMaker_USAC.rulePack.rulesStrings.9>
+
+  <!-- EN: cultureLeaderNoun->president -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
+  <LeaderTitleMaker_USAC.rulePack.rulesStrings.10>cultureLeaderNoun-&gt;président</LeaderTitleMaker_USAC.rulePack.rulesStrings.10>
+
+  <!-- EN: cultureLeaderNoun->chairman -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
+  <LeaderTitleMaker_USAC.rulePack.rulesStrings.11>cultureLeaderNoun-&gt;administrateur</LeaderTitleMaker_USAC.rulePack.rulesStrings.11>
+
+  <!-- EN: cultureLeaderNoun->manager -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
+  <LeaderTitleMaker_USAC.rulePack.rulesStrings.12>cultureLeaderNoun-&gt;gestionnaire</LeaderTitleMaker_USAC.rulePack.rulesStrings.12>
+
+  <!-- EN: cultureLeaderTitle->CEO -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
+  <LeaderTitleMaker_USAC.rulePack.rulesStrings.13>cultureLeaderTitle-&gt;PDG</LeaderTitleMaker_USAC.rulePack.rulesStrings.13>
+
+  <!-- EN: cultureLeaderTitle->CFO -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
+  <LeaderTitleMaker_USAC.rulePack.rulesStrings.14>cultureLeaderTitle-&gt;directeur financier</LeaderTitleMaker_USAC.rulePack.rulesStrings.14>
+
+  <!-- EN: cultureLeaderTitle->COO -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
+  <LeaderTitleMaker_USAC.rulePack.rulesStrings.15>cultureLeaderTitle-&gt;directeur des opérations</LeaderTitleMaker_USAC.rulePack.rulesStrings.15>
+
+  <!-- EN: cultureLeaderTitle->CTO -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
+  <LeaderTitleMaker_USAC.rulePack.rulesStrings.16>cultureLeaderTitle-&gt;directeur technique</LeaderTitleMaker_USAC.rulePack.rulesStrings.16>
+
+</LanguageData>

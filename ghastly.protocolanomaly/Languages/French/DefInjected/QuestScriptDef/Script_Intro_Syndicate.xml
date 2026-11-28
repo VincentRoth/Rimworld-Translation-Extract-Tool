@@ -1,0 +1,144 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>questName->the [adjAny] [asker_royalTitleInCurrentFaction]</li>
+    <li>adjAny->hunted</li>
+    <li>adjAny->fleeing</li>
+    <li>adjAny->solitary</li>
+    <li>adjAny->ambushed</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [adjAny] [asker_royalTitleInCurrentFaction] -->
+  <Gha_Intro_Syndicate.questNameRules.rulesStrings>
+    <li>questName-&gt;[asker_royalTitleInCurrentFaction] [adjAny]</li>
+    <li>adjAny-&gt;en fuite</li>
+    <li>adjAny-&gt;en péril</li>
+    <li>adjAny-&gt;sans escorte</li>
+    <li>adjAny-&gt;dans une embuscade</li>
+  </Gha_Intro_Syndicate.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription->[asker_nameFull], a [asker_royalTitleInCurrentFaction] of [asker_faction_name] is calling from nearby. [asker_possessive] guards were killed in an ambush. [asker_pronoun] escaped, but is now being followed by (*Threat)fleshbeasts(/Threat).\n\n[asker_nameDef] wants you to keep [asker_objective] safe at [map_definite] for a few hours until [asker_possessive] shuttle can come pick [asker_objective] up.\n\n[asker_pronoun] will bestow [royalFavorReward] [asker_faction_royalFavorLabel] on whoever accepts this quest. This is enough [asker_faction_royalFavorLabel] to receive the royal title of auxiliary, and all benefits that come with it - including the first level of psychic powers.</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [asker_nameFull] [asker_royalTitleInCurrentFaction] [asker_faction_name] [asker_possessive] [asker_pronoun] [asker_nameDef] [asker_objective] [map_definite] [royalFavorReward] [asker_faction_royalFavorLabel] -->
+  <Gha_Intro_Syndicate.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;[asker_nameFull], [asker_royalTitleInCurrentFaction] de [asker_faction_name], appelle depuis les environs. Ses gardes ont été tués dans une embuscade. [asker_pronoun] a pu fuir, mais des (*Threat)abominations de chair(/Threat) sont à ses trousses.\n\n[asker_nameDef] veut que vous assuriez sa sécurité sur [map_definite] pendant quelques heures, jusqu'à ce que sa navette puisse venir [asker_objective] chercher.\n\n[asker_pronoun] accordera [royalFavorReward] de [asker_faction_royalFavorLabel] à qui acceptera cette quête. C'est assez de [asker_faction_royalFavorLabel] pour recevoir le titre d'auxiliaire et tous les avantages qui l'accompagnent, dont le premier niveau de pouvoirs psychiques.</li>
+  </Gha_Intro_Syndicate.questDescriptionRules.rulesStrings>
+
+  <!-- EN: The creatures which were following [asker_nameFull] have arrived in the area. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [asker_nameFull] -->
+  <Gha_Intro_Syndicate.root.nodes.Delay.node.node.customLetterText.slateRef>Les créatures qui suivaient [asker_nameFull] sont arrivées dans la zone.</Gha_Intro_Syndicate.root.nodes.Delay.node.node.customLetterText.slateRef>
+
+  <!-- EN: [animalKindDef_label] arrived -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [animalKindDef_label] -->
+  <Gha_Intro_Syndicate.root.nodes.Delay.node.elseNode.nodes.PawnsArrive.customLetterLabel.slateRef>Arrivée : [animalKindDef_label]</Gha_Intro_Syndicate.root.nodes.Delay.node.elseNode.nodes.PawnsArrive.customLetterLabel.slateRef>
+
+  <!-- EN: The [animalKindDef_label] that [asker_nameDef] was fleeing has arrived.\n\nIt turned out to be quite gentle and not aggressive at all. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [animalKindDef_label] [asker_nameDef] -->
+  <Gha_Intro_Syndicate.root.nodes.Delay.node.elseNode.nodes.PawnsArrive.customLetterText.slateRef>L'animal ([animalKindDef_label]) que fuyait [asker_nameDef] est arrivé.\n\nIl s'est révélé plutôt doux et pas du tout agressif.</Gha_Intro_Syndicate.root.nodes.Delay.node.elseNode.nodes.PawnsArrive.customLetterText.slateRef>
+
+  <!-- EN: Should depart on shuttle -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Auto (mémoire de traduction, autre mod : zal.orphanageanddaycare) : à relire -->
+  <Gha_Intro_Syndicate.root.nodes.ShuttleDelay.node.nodes.InspectString.inspectString.slateRef>Doit partir en navette</Gha_Intro_Syndicate.root.nodes.ShuttleDelay.node.nodes.InspectString.inspectString.slateRef>
+
+  <!-- EN: Shuttle arrived -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.usac.core) : à relire -->
+  <Gha_Intro_Syndicate.root.nodes.ShuttleDelay.node.nodes.Letter.label.slateRef>Navette arrivée</Gha_Intro_Syndicate.root.nodes.ShuttleDelay.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: The shuttle has arrived to collect [asker_nameDef]. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [asker_nameDef] -->
+  <Gha_Intro_Syndicate.root.nodes.ShuttleDelay.node.nodes.Letter.text.slateRef>La navette est arrivée pour récupérer [asker_nameDef].</Gha_Intro_Syndicate.root.nodes.ShuttleDelay.node.nodes.Letter.text.slateRef>
+
+  <!-- EN: Guest died: {SUBJECT_definite} -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : {SUBJECT_definite} -->
+  <Gha_Intro_Syndicate.root.nodes.askerDestroyed.node.nodes.Letter.label.slateRef>Invité décédé : {SUBJECT_definite}</Gha_Intro_Syndicate.root.nodes.askerDestroyed.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: {SUBJECT_definite}, who you were charged to protect, has died. [failLetterEndingCommon] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : {SUBJECT_definite} [failLetterEndingCommon] -->
+  <Gha_Intro_Syndicate.root.nodes.askerDestroyed.node.nodes.Letter.text.slateRef>{SUBJECT_definite}, que vous deviez protéger, est mort{SUBJECT_gender ? : e}. [failLetterEndingCommon]</Gha_Intro_Syndicate.root.nodes.askerDestroyed.node.nodes.Letter.text.slateRef>
+
+  <!-- EN: Unauthorized surgery: {SUBJECT_definite} -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : {SUBJECT_definite} -->
+  <Gha_Intro_Syndicate.root.nodes.askerSurgeryViolation.node.nodes.Letter.label.slateRef>Chirurgie non autorisée : {SUBJECT_definite}</Gha_Intro_Syndicate.root.nodes.askerSurgeryViolation.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: Unauthorized, violating surgery has been performed on {SUBJECT_definite}, who you were charged to protect. Because of this violation, [asker_pronoun] will now attempt to leave. [failLetterEndingCommon] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : {SUBJECT_definite} [asker_pronoun] [failLetterEndingCommon] -->
+  <Gha_Intro_Syndicate.root.nodes.askerSurgeryViolation.node.nodes.Letter.text.slateRef>Une opération chirurgicale non autorisée et abusive a été pratiquée sur {SUBJECT_definite}, que vous deviez protéger. À cause de cette violation, [asker_pronoun] va maintenant tenter de partir. [failLetterEndingCommon]</Gha_Intro_Syndicate.root.nodes.askerSurgeryViolation.node.nodes.Letter.text.slateRef>
+
+  <!-- EN: Xenogerm absorbed: {SUBJECT_definite} -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : {SUBJECT_definite} -->
+  <!-- Auto (officiel) : à relire -->
+  <Gha_Intro_Syndicate.root.nodes.askerXenogermAbsorbed.node.nodes.Letter.label.slateRef>Xénogerme absorbé : {SUBJECT_definite}</Gha_Intro_Syndicate.root.nodes.askerXenogermAbsorbed.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: {SUBJECT_definite}, who you were charged to protect, has had {SUBJECT_possessive} xenogerm forcibly absorbed. Because of this violation, {SUBJECT_pronoun} will now attempt to leave. [failLetterEndingCommon] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : {SUBJECT_definite} {SUBJECT_possessive} {SUBJECT_pronoun} [failLetterEndingCommon] -->
+  <Gha_Intro_Syndicate.root.nodes.askerXenogermAbsorbed.node.nodes.Letter.text.slateRef>{SUBJECT_definite}, que vous deviez protéger, a subi l'absorption forcée de son xénogerme. À cause de cette violation, {SUBJECT_pronoun} va maintenant tenter de partir. [failLetterEndingCommon]</Gha_Intro_Syndicate.root.nodes.askerXenogermAbsorbed.node.nodes.Letter.text.slateRef>
+
+  <!-- EN: Captured: {SUBJECT_definite} -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : {SUBJECT_definite} -->
+  <Gha_Intro_Syndicate.root.nodes.askerArrested.node.nodes.Letter.label.slateRef>Invité perdu : {SUBJECT_definite}</Gha_Intro_Syndicate.root.nodes.askerArrested.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: {SUBJECT_definite}, who you were charged to host, has been arrested. [failLetterEndingCommon] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : {SUBJECT_definite} [failLetterEndingCommon] -->
+  <Gha_Intro_Syndicate.root.nodes.askerArrested.node.nodes.Letter.text.slateRef>{SUBJECT_definite}, que vous deviez héberger, a été arrêté{SUBJECT_gender ? : e}. [failLetterEndingCommon]</Gha_Intro_Syndicate.root.nodes.askerArrested.node.nodes.Letter.text.slateRef>
+
+  <!-- EN: Guest lost: {SUBJECT_definite} -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : {SUBJECT_definite} -->
+  <!-- Auto (officiel) : à relire -->
+  <Gha_Intro_Syndicate.root.nodes.askerLeftMap.node.nodes.Letter.label.slateRef>Invité perdu : {SUBJECT_definite}</Gha_Intro_Syndicate.root.nodes.askerLeftMap.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: {SUBJECT_definite}, who you were charged to protect, has left the designated settlement. [failLetterEndingCommon] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : {SUBJECT_definite} [failLetterEndingCommon] -->
+  <Gha_Intro_Syndicate.root.nodes.askerLeftMap.node.nodes.Letter.text.slateRef>{SUBJECT_definite}, que vous deviez protéger, a quitté la colonie désignée. [failLetterEndingCommon]</Gha_Intro_Syndicate.root.nodes.askerLeftMap.node.nodes.Letter.text.slateRef>
+
+  <!-- EN: Guest lost: {SUBJECT_definite} -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : {SUBJECT_definite} -->
+  <!-- Auto (officiel) : à relire -->
+  <Gha_Intro_Syndicate.root.nodes.askerRanWild.node.nodes.Letter.label.slateRef>Invité perdu : {SUBJECT_definite}</Gha_Intro_Syndicate.root.nodes.askerRanWild.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: {SUBJECT_definite}, who you were charged to protect, has run wild. [failLetterEndingCommon] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : {SUBJECT_definite} [failLetterEndingCommon] -->
+  <Gha_Intro_Syndicate.root.nodes.askerRanWild.node.nodes.Letter.text.slateRef>{SUBJECT_definite}, que vous deviez protéger, est devenu{SUBJECT_gender ? : e} sauvage. [failLetterEndingCommon]</Gha_Intro_Syndicate.root.nodes.askerRanWild.node.nodes.Letter.text.slateRef>
+
+  <!-- EN: Shuttle destroyed -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.usac.core) : à relire -->
+  <Gha_Intro_Syndicate.root.nodes.pickupShipThingDestroyed.node.nodes.Letter.label.slateRef>Navette détruite</Gha_Intro_Syndicate.root.nodes.pickupShipThingDestroyed.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: The shuttle sent to collect [asker_nameDef] has been destroyed. [asker_pronoun] will now leave on foot. [failLetterEndingCommon] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [asker_nameDef] [asker_pronoun] [failLetterEndingCommon] -->
+  <Gha_Intro_Syndicate.root.nodes.pickupShipThingDestroyed.node.nodes.Letter.text.slateRef>La navette envoyée pour récupérer [asker_nameDef] a été détruite. [asker_pronoun] va maintenant partir à pied. [failLetterEndingCommon]</Gha_Intro_Syndicate.root.nodes.pickupShipThingDestroyed.node.nodes.Letter.text.slateRef>
+
+  <!-- EN: Quest failed: [resolvedQuestName] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancienthydroponicfarmfacilities.mo) : à relire -->
+  <Gha_Intro_Syndicate.root.nodes.pickupShipThingSentUnsatisfied.node.nodes.Letter.label.slateRef>Quête échouée : [resolvedQuestName]</Gha_Intro_Syndicate.root.nodes.pickupShipThingSentUnsatisfied.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: The shuttle sent to collect [asker_nameDef] has departed without [asker_objective]. [asker_pronoun] will now leave on foot. [failLetterEndingCommon] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [asker_nameDef] [asker_objective] [asker_pronoun] [failLetterEndingCommon] -->
+  <Gha_Intro_Syndicate.root.nodes.pickupShipThingSentUnsatisfied.node.nodes.Letter.text.slateRef>La navette envoyée pour récupérer [asker_nameDef] est partie sans [asker_objective]. [asker_pronoun] va maintenant partir à pied. [failLetterEndingCommon]</Gha_Intro_Syndicate.root.nodes.pickupShipThingSentUnsatisfied.node.nodes.Letter.text.slateRef>
+
+</LanguageData>

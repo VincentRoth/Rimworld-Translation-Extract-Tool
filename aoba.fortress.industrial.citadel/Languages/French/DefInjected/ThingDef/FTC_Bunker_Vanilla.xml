@@ -1,0 +1,362 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: quad machinegun bunker -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <FTC_Bunker_Turret.label>bunker à mitrailleuse quadruple</FTC_Bunker_Turret.label>
+
+  <!-- EN: a manned stationary machinegun bunker half buried beneath as a permanent fortification, Gunner can safely man the gun inside \n\n This is a permanent structure, site wisely. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <FTC_Bunker_Turret.description>Un bunker fixe à mitrailleuse, à demi enterré, servi par un opérateur : une fortification permanente. Le tireur peut servir l'arme en toute sécurité à l'intérieur.\n\n C'est un ouvrage permanent : choisissez bien son emplacement.</FTC_Bunker_Turret.description>
+
+  <!-- EN: Shots until ammo exhaust -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <FTC_Bunker_Turret.comps.CompRefuelable.fuelLabel>tirs avant épuisement des munitions</FTC_Bunker_Turret.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Ammunition -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <FTC_Bunker_Turret.comps.CompRefuelable.fuelGizmoLabel>Munitions</FTC_Bunker_Turret.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Cannot shoot: Needs ammo -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <FTC_Bunker_Turret.comps.CompRefuelable.outOfFuelMessage>Tir impossible : munitions nécessaires</FTC_Bunker_Turret.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: quad machine gun -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <FTC_Bunker_Gun.label>mitrailleuse quadruple</FTC_Bunker_Gun.label>
+
+  <!-- EN: four machinegun mounted inside bunker. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <FTC_Bunker_Gun.description>Quatre mitrailleuses installées dans le bunker.</FTC_Bunker_Gun.description>
+
+  <!-- EN: quad machine gun -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <FTC_Bunker_Gun.verbs.Verb_Shoot.label>mitrailleuse quadruple</FTC_Bunker_Gun.verbs.Verb_Shoot.label>
+
+  <!-- EN: autocannon bunker -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <FTC_Autocannon_Bunker.label>bunker à canon automatique</FTC_Autocannon_Bunker.label>
+
+  <!-- EN: a manned stationary autocannon bunker half buried beneath as a permanent fortification, Gunner can safely man the gun inside \n\n This is a permanent structure, site wisely. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <FTC_Autocannon_Bunker.description>Un bunker fixe à canon automatique, à demi enterré, servi par un opérateur : une fortification permanente. Le tireur peut servir l'arme en toute sécurité à l'intérieur.\n\n C'est un ouvrage permanent : choisissez bien son emplacement.</FTC_Autocannon_Bunker.description>
+
+  <!-- EN: Shots until barrel change -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <FTC_Autocannon_Bunker.comps.CompRefuelable.fuelLabel>Tirs avant changement de canon</FTC_Autocannon_Bunker.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Barrel durability -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <FTC_Autocannon_Bunker.comps.CompRefuelable.fuelGizmoLabel>Durabilité du canon</FTC_Autocannon_Bunker.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Cannot shoot: Needs new reinforced barrel -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <FTC_Autocannon_Bunker.comps.CompRefuelable.outOfFuelMessage>Tir impossible : nouveau canon renforcé nécessaire</FTC_Autocannon_Bunker.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: autocannon bunker gun -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <FTC_Autocannon_Bunker_Gun.label>canon automatique de bunker</FTC_Autocannon_Bunker_Gun.label>
+
+  <!-- EN: an autocannon mounted inside the bunker. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <FTC_Autocannon_Bunker_Gun.description>Un canon automatique installé dans le bunker.</FTC_Autocannon_Bunker_Gun.description>
+
+  <!-- EN: autocannon bunker gun -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <FTC_Autocannon_Bunker_Gun.verbs.Verb_Shoot.label>canon automatique de bunker</FTC_Autocannon_Bunker_Gun.verbs.Verb_Shoot.label>
+
+  <!-- EN: Tank Bunker -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <FTC_AntiTank_Turret.label>bunker à tourelle de char</FTC_AntiTank_Turret.label>
+
+  <!-- EN: a fixed tank turret mounting on a half-buried concrete box. n\n As a bunker fortification, the gunner could operate the weapon internally until it was destroyed.\n\n This is a permanent structure, site wisely. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <FTC_AntiTank_Turret.description>Une tourelle de char fixe montée sur une boîte en béton à demi enterrée.\n\n En tant que fortification de type bunker, le tireur peut servir l'arme de l'intérieur jusqu'à sa destruction.\n\n C'est un ouvrage permanent : choisissez bien son emplacement.</FTC_AntiTank_Turret.description>
+
+  <!-- EN: Shots until barrel change -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <FTC_AntiTank_Turret.comps.CompRefuelable.fuelLabel>Tirs avant changement de canon</FTC_AntiTank_Turret.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Barrel durability -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <FTC_AntiTank_Turret.comps.CompRefuelable.fuelGizmoLabel>Durabilité du canon</FTC_AntiTank_Turret.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Cannot shoot: Needs new reinforced barrel -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <FTC_AntiTank_Turret.comps.CompRefuelable.outOfFuelMessage>Tir impossible : nouveau canon renforcé nécessaire</FTC_AntiTank_Turret.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: anti tank cannon turret -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <FTC_AntiTank_Gun.label>tourelle à canon antichar</FTC_AntiTank_Gun.label>
+
+  <!-- EN: an anti tank cannon mounted on an armoured turret. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <FTC_AntiTank_Gun.description>Un canon antichar monté sur une tourelle blindée.</FTC_AntiTank_Gun.description>
+
+  <!-- EN: anti tank cannon turret -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <FTC_AntiTank_Gun.verbs.Verb_Shoot.label>tourelle à canon antichar</FTC_AntiTank_Gun.verbs.Verb_Shoot.label>
+
+  <!-- EN: coastal batterey -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <FTC_Batterey_Turret.label>batterie côtière</FTC_Batterey_Turret.label>
+
+  <!-- EN: A heavy navy gun mounted on a large concrete bunker that can effectively destroy enemies within range. n\n as a permanent fortification, Gunner can safely man the gun inside \n\n This is a permanent structure, site wisely. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <FTC_Batterey_Turret.description>Un lourd canon de marine monté sur un grand bunker en béton, qui détruit efficacement les ennemis à portée.\n\n En tant que fortification permanente, le tireur peut servir l'arme en toute sécurité à l'intérieur.\n\n C'est un ouvrage permanent : choisissez bien son emplacement.</FTC_Batterey_Turret.description>
+
+  <!-- EN: Shots until barrel change -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <FTC_Batterey_Turret.comps.CompRefuelable.fuelLabel>Tirs avant changement de canon</FTC_Batterey_Turret.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Barrel durability -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <FTC_Batterey_Turret.comps.CompRefuelable.fuelGizmoLabel>Durabilité du canon</FTC_Batterey_Turret.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Cannot shoot: Needs new reinforced barrel -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <FTC_Batterey_Turret.comps.CompRefuelable.outOfFuelMessage>Tir impossible : nouveau canon renforcé nécessaire</FTC_Batterey_Turret.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: coastal artillery -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <FTC_Batterey_Gun.label>artillerie côtière</FTC_Batterey_Gun.label>
+
+  <!-- EN: a navy gun turret. In the past era of sea power, the scope of a country's territorial waters was the maximum range of its coastal defense artillery. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <FTC_Batterey_Gun.description>Une tourelle de canon de marine. À l'époque de la puissance navale, les eaux territoriales d'un pays s'étendaient jusqu'à la portée maximale de son artillerie côtière.</FTC_Batterey_Gun.description>
+
+  <!-- EN: coastal artillery -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <FTC_Batterey_Gun.verbs.Verb_Shoot.label>artillerie côtière</FTC_Batterey_Gun.verbs.Verb_Shoot.label>
+
+  <!-- EN: heavy explosive shell -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <FT_Bullet_BatteryShell.label>obus explosif lourd</FT_Bullet_BatteryShell.label>
+
+  <!-- EN: mortar bunker -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <FTC_Mortar_Bunker.label>bunker à mortier</FTC_Mortar_Bunker.label>
+
+  <!-- EN: a mortar bunker half buried beneath as a permanent fortification, Gunner can safely man the gun inside \n\n This is a permanent structure, site wisely. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <FTC_Mortar_Bunker.description>Un bunker à mortier à demi enterré : une fortification permanente. Le tireur peut servir l'arme en toute sécurité à l'intérieur.\n\n C'est un ouvrage permanent : choisissez bien son emplacement.</FTC_Mortar_Bunker.description>
+
+  <!-- EN: Shots until barrel change -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <FTC_Mortar_Bunker.comps.CompRefuelable.fuelLabel>Tirs avant changement de canon</FTC_Mortar_Bunker.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Barrel durability -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <FTC_Mortar_Bunker.comps.CompRefuelable.fuelGizmoLabel>Durabilité du canon</FTC_Mortar_Bunker.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Cannot shoot: Needs new reinforced barrel -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <FTC_Mortar_Bunker.comps.CompRefuelable.outOfFuelMessage>Tir impossible : nouveau canon renforcé nécessaire</FTC_Mortar_Bunker.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: mortar -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~10 car. (EN: 6) max=10 soft -->
+  <FTC_Bunker_Mortar.label>mortier</FTC_Bunker_Mortar.label>
+
+  <!-- EN: a mortar mounted inside the bunker. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <FTC_Bunker_Mortar.description>Un mortier installé dans le bunker.</FTC_Bunker_Mortar.description>
+
+  <!-- EN: mortar -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <FTC_Bunker_Mortar.verbs.Verb_Shoot.label>mortier</FTC_Bunker_Mortar.verbs.Verb_Shoot.label>
+
+  <!-- EN: heavy explosive shell -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <FT_Bunker_MortarShell.label>obus explosif lourd</FT_Bunker_MortarShell.label>
+
+  <!-- EN: machinegun bunker -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <FTC_Wall_MG.label>bunker à mitrailleuse</FTC_Wall_MG.label>
+
+  <!-- EN: a manned stationary machinegun bunker half buried beneath as a permanent fortification, Gunner can safely man the gun inside \n\n This is a permanent structure, site wisely. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <FTC_Wall_MG.description>Un bunker fixe à mitrailleuse, à demi enterré, servi par un opérateur : une fortification permanente. Le tireur peut servir l'arme en toute sécurité à l'intérieur.\n\n C'est un ouvrage permanent : choisissez bien son emplacement.</FTC_Wall_MG.description>
+
+  <!-- EN: Shots until ammo exhaust -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <FTC_Wall_MG.comps.CompRefuelable.fuelLabel>tirs avant épuisement des munitions</FTC_Wall_MG.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Ammunition -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <FTC_Wall_MG.comps.CompRefuelable.fuelGizmoLabel>Munitions</FTC_Wall_MG.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Cannot shoot: Needs ammo -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <FTC_Wall_MG.comps.CompRefuelable.outOfFuelMessage>Tir impossible : munitions nécessaires</FTC_Wall_MG.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: quad machine gun -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <FTC_Wall_MG_Gun.label>mitrailleuse quadruple</FTC_Wall_MG_Gun.label>
+
+  <!-- EN: four machinegun mounted inside bunker. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <FTC_Wall_MG_Gun.description>Quatre mitrailleuses installées dans le bunker.</FTC_Wall_MG_Gun.description>
+
+  <!-- EN: quad machine gun -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <FTC_Wall_MG_Gun.verbs.Verb_Shoot.label>mitrailleuse quadruple</FTC_Wall_MG_Gun.verbs.Verb_Shoot.label>
+
+  <!-- EN: ATgun bunker -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <FTC_Wall_AT.label>bunker à canon antichar</FTC_Wall_AT.label>
+
+  <!-- EN: a manned stationary ATgun bunker half buried beneath as a permanent fortification, Gunner can safely man the gun inside \n\n This is a permanent structure, site wisely. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <FTC_Wall_AT.description>Un bunker fixe à canon antichar, à demi enterré, servi par un opérateur : une fortification permanente. Le tireur peut servir l'arme en toute sécurité à l'intérieur.\n\n C'est un ouvrage permanent : choisissez bien son emplacement.</FTC_Wall_AT.description>
+
+  <!-- EN: Shots until barrel change -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <FTC_Wall_AT.comps.CompRefuelable.fuelLabel>Tirs avant changement de canon</FTC_Wall_AT.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Barrel durability -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <FTC_Wall_AT.comps.CompRefuelable.fuelGizmoLabel>Durabilité du canon</FTC_Wall_AT.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Cannot shoot: Needs new reinforced barrel -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <FTC_Wall_AT.comps.CompRefuelable.outOfFuelMessage>Tir impossible : nouveau canon renforcé nécessaire</FTC_Wall_AT.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: anti tank cannon turret -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <FTC_Wall_AT_Gun.label>tourelle à canon antichar</FTC_Wall_AT_Gun.label>
+
+  <!-- EN: an anti tank cannon mounted on an armoured turret. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <FTC_Wall_AT_Gun.description>Un canon antichar monté sur une tourelle blindée.</FTC_Wall_AT_Gun.description>
+
+  <!-- EN: anti tank cannon turret -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <FTC_Wall_AT_Gun.verbs.Verb_Shoot.label>tourelle à canon antichar</FTC_Wall_AT_Gun.verbs.Verb_Shoot.label>
+
+  <!-- EN: howitzer bunker -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <FTC_Wall_Howitzer.label>bunker à obusier</FTC_Wall_Howitzer.label>
+
+  <!-- EN: a fixed artillery turret mounting on a concrete box. n\n As a turret fortification, the gunner could operate the weapon internally until it was destroyed, but could not receive direct orders.\n\n This is a permanent structure, site wisely. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <FTC_Wall_Howitzer.description>Une tourelle d'artillerie fixe montée sur une boîte en béton.\n\n En tant que tourelle fortifiée, le tireur peut servir l'arme de l'intérieur jusqu'à sa destruction, mais ne peut pas recevoir d'ordres directs.\n\n C'est un ouvrage permanent : choisissez bien son emplacement.</FTC_Wall_Howitzer.description>
+
+  <!-- EN: Shots until barrel change -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <FTC_Wall_Howitzer.comps.CompRefuelable.fuelLabel>Tirs avant changement de canon</FTC_Wall_Howitzer.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Barrel durability -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <FTC_Wall_Howitzer.comps.CompRefuelable.fuelGizmoLabel>Durabilité du canon</FTC_Wall_Howitzer.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Cannot shoot: Needs new reinforced barrel -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <FTC_Wall_Howitzer.comps.CompRefuelable.outOfFuelMessage>Tir impossible : nouveau canon renforcé nécessaire</FTC_Wall_Howitzer.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: coastal artillery -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <FTC_Wall_Howitzer_Turret.label>artillerie côtière</FTC_Wall_Howitzer_Turret.label>
+
+  <!-- EN: an howitzer mounted on an armoured turret. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <FTC_Wall_Howitzer_Turret.description>Un obusier monté sur une tourelle blindée.</FTC_Wall_Howitzer_Turret.description>
+
+  <!-- EN: coastal artillery -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <FTC_Wall_Howitzer_Turret.verbs.Verb_Shoot.label>artillerie côtière</FTC_Wall_Howitzer_Turret.verbs.Verb_Shoot.label>
+
+  <!-- EN: heavy explosive shell air burst -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
+  <FT_Test_HowitzerShell_AB.label>obus explosif lourd fusant</FT_Test_HowitzerShell_AB.label>
+
+  <!-- EN: heavy explosive shell -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <FT_Bunker_HowitzerShell.label>obus explosif lourd</FT_Bunker_HowitzerShell.label>
+
+  <!-- EN: flamethrower bunker -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <FTC_Wall_Flame.label>bunker à lance-flammes</FTC_Wall_Flame.label>
+
+  <!-- EN: a manned stationary flame thrower bunker half buried beneath as a permanent fortification, Gunner can safely man the gun inside \n\n This is a permanent structure, site wisely. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <FTC_Wall_Flame.description>Un bunker fixe à lance-flammes, à demi enterré, servi par un opérateur : une fortification permanente. Le tireur peut servir l'arme en toute sécurité à l'intérieur.\n\n C'est un ouvrage permanent : choisissez bien son emplacement.</FTC_Wall_Flame.description>
+
+  <!-- EN: Shots until ammo exhaust -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <FTC_Wall_Flame.comps.CompRefuelable.fuelLabel>tirs avant épuisement des munitions</FTC_Wall_Flame.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Ammunition -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <FTC_Wall_Flame.comps.CompRefuelable.fuelGizmoLabel>Munitions</FTC_Wall_Flame.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Cannot shoot: Needs ammo -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <FTC_Wall_Flame.comps.CompRefuelable.outOfFuelMessage>Tir impossible : munitions nécessaires</FTC_Wall_Flame.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: flame thrower -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <FTC_Wall_Flame_Gun.label>lance-flammes</FTC_Wall_Flame_Gun.label>
+
+  <!-- EN: flame thrower mounted inside the bunker. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <FTC_Wall_Flame_Gun.description>Un lance-flammes installé dans le bunker.</FTC_Wall_Flame_Gun.description>
+
+  <!-- EN: flame thrower -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <FTC_Wall_Flame_Gun.verbs.Verb_Shoot.label>lance-flammes</FTC_Wall_Flame_Gun.verbs.Verb_Shoot.label>
+
+  <!-- EN: inferno spewer shot -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <FT_Bullet_InfernoSpewer.label>jet de cracheur infernal</FT_Bullet_InfernoSpewer.label>
+
+</LanguageData>

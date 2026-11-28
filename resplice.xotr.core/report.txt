@@ -1,0 +1,30 @@
+﻿Mod : ReSplice: Core [resplice.xotr.core]  — version jeu 1.6
+Entrées defs : 98, Keyed : 51
+Note : Defs du mod : 97 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 1
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+    62  GeneDef
+    12  ThingDef
+     6  WorkGiverDef
+     4  HediffDef
+     3  PsychicRitualDef
+     3  RecipeDef
+     3  ResearchProjectDef
+     2  ModSettingsFramework.ModOptionCategoryDef
+     1  JobDef
+     1  GeneCategoryDef
+     1  PsychicRitualRoleDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  ReSplice: Core/Slider-Patches_Biotech.xml: ModSettingsFramework.PatchOperationSliderInt  xpath=Defs/GeneDef[defName="ArchiteMetabolism"]/biostatMet
+  ReSplice: Core/Slider-Patches_Biotech.xml: ModSettingsFramework.PatchOperationSliderInt  xpath=Defs/GeneDef[defName="ArchiteMetabolism"]/biostatArc
+  ReSplice: Core/Toggle-Patches_Anomaly.xml: ModSettingsFramework.PatchOperationModOption
+
+== Champs texte non marqués ignorés (top 40) ==
+      16  GeneExtension.backgroundPathXenogenes
+      16  GeneExtension.backgroundPathEndogenes
+      10  GeneDef.exclusionTags
+       4  ModOptionCategoryDef.modSettingsName
+       4  ModOptionCategoryDef.modPackageSettingsID

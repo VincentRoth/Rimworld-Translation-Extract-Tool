@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>questName->Mayday from [shipName]</li>
+    <li>questName->Distress call from [shipName]</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [shipName] -->
+  <AsuNib_Sky_Mayday.questNameRules.rulesStrings>
+    <li>TODO</li>
+    <li>TODO</li>
+  </AsuNib_Sky_Mayday.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription(skyTorn==false)->[skyOpening]\n\n[skyCrew]\n\n[skyInstruction]</li>
+    <li>questDescription(skyTorn==true)->[skyOpening] The rift could not hold all of the ship. Part of the hull came through. The rest is gone.\n\n[skyCrew]\n\n[skyInstruction]</li>
+    <li>skyOpening->We have intercepted a distress call from [shipName], a gravship adrift in orbit. It came through an archotech rift with its crew alive. Its life support is failing.</li>
+    <li>skyCrew(crewOne==true)->The one person aboard is from [colonyName], a colony from another world. A salvager gravship, [enemyShipName], is closing on the ship. It will reach it in [maydayTime].</li>
+    <li>skyCrew(crewOne==false)->The [crewCount] people aboard are from [colonyName], a colony from another world. A salvager gravship, [enemyShipName], is closing on the ship. It will reach it in [maydayTime].</li>
+    <li>skyInstruction->Fly to [shipName] before the salvagers board it. Drive them off and the survivors may join you. Turn on the crew to take the ship for yourself. Stay clear and strip whatever is left.</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [skyOpening] [skyCrew] [skyInstruction] [shipName] [colonyName] [enemyShipName] [maydayTime] [crewCount] -->
+  <AsuNib_Sky_Mayday.questDescriptionRules.rulesStrings>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+  </AsuNib_Sky_Mayday.questDescriptionRules.rulesStrings>
+
+  <!-- EN: Quest expired: [resolvedQuestName] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <AsuNib_Sky_Mayday.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>Quête expirée : [resolvedQuestName]</AsuNib_Sky_Mayday.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: Salvagers have stripped [shipName] bare. The quest [resolvedQuestName] has expired. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [shipName] [resolvedQuestName] -->
+  <AsuNib_Sky_Mayday.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>TODO</AsuNib_Sky_Mayday.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
+
+</LanguageData>

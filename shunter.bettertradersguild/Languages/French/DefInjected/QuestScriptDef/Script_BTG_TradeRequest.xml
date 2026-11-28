@@ -1,0 +1,53 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>questName->Shuttle Run to [settlement_label]</li>
+    <li>questName->Orbital Trade with [settlement_label]</li>
+    <li>questName->Shipment for [settlement_label]</li>
+    <li>questName->Delivery to [settlement_label]</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [settlement_label] -->
+  <BTG_TradeRequest.questNameRules.rulesStrings>
+    <li>questName-&gt;Navette pour [settlement_label]</li>
+    <li>questName-&gt;Commerce orbital avec [settlement_label]</li>
+    <li>questName-&gt;Cargaison pour [settlement_label]</li>
+    <li>questName-&gt;Livraison à [settlement_label]</li>
+  </BTG_TradeRequest.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription->A nearby orbital station, [settlement_label], has a special trade request. They would like to purchase:\n\n [requestedThingCount]x [requestedThing_label] [qualityInfo](worth [requestedThingMarketValue_money])\n\nIf you want to make the trade, send a shuttle with the requested items.</li>
+    <li>qualityInfo(requestedThingHasQuality==True,priority=1)->of normal+ quality</li>
+    <li>qualityInfo-></li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [settlement_label] [requestedThingCount] [requestedThing_label] [qualityInfo] [requestedThingMarketValue_money] -->
+  <BTG_TradeRequest.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;Une station orbitale voisine, [settlement_label], a une demande commerciale particulière. Elle souhaite acheter :\n\n [requestedThingCount] x [requestedThing_label] [qualityInfo](valeur : [requestedThingMarketValue_money])\n\nSi vous voulez conclure l'échange, envoyez une navette avec les objets demandés.</li>
+    <li>qualityInfo(requestedThingHasQuality==True,priority=1)-&gt;de qualité normale ou meilleure</li>
+    <li>qualityInfo-&gt;</li>
+  </BTG_TradeRequest.questDescriptionRules.rulesStrings>
+
+  <!-- EN: Quest failed: [resolvedQuestName] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancienthydroponicfarmfacilities.mo) : à relire -->
+  <BTG_TradeRequest.root.nodes.Letter.label.slateRef>Quête échouée : [resolvedQuestName]</BTG_TradeRequest.root.nodes.Letter.label.slateRef>
+
+  <!-- EN: [faction_name] became hostile to you. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [faction_name] -->
+  <BTG_TradeRequest.root.nodes.Letter.text.slateRef>[faction_name] vous est désormais hostile.</BTG_TradeRequest.root.nodes.Letter.text.slateRef>
+
+  <!-- EN: [asker_faction_royalFavorLabel] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [asker_faction_royalFavorLabel] -->
+  <BTG_TradeRequest.root.nodes.GiveRewards.nodeIfChosenPawnSignalUsed.label.slateRef>[asker_faction_royalFavorLabel]</BTG_TradeRequest.root.nodes.GiveRewards.nodeIfChosenPawnSignalUsed.label.slateRef>
+
+  <!-- EN: Who should be credited with [asker_faction_royalFavorLabel] for fulfilling the trade request? -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [asker_faction_royalFavorLabel] -->
+  <BTG_TradeRequest.root.nodes.GiveRewards.nodeIfChosenPawnSignalUsed.text.slateRef>Qui doit recevoir la faveur [asker_faction_royalFavorLabel] pour avoir satisfait cette commande ?</BTG_TradeRequest.root.nodes.GiveRewards.nodeIfChosenPawnSignalUsed.text.slateRef>
+
+</LanguageData>

@@ -1,0 +1,56 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: minified turret -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <FT_MinifiedTurret.label>tourelle démontée</FT_MinifiedTurret.label>
+
+  <!-- EN: Pick up {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <FT_MinifiedTurret.comps.CompUsable.useLabel>Ramasser {0_label}</FT_MinifiedTurret.comps.CompUsable.useLabel>
+
+  <!-- EN: Pick up {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <FT_Turret_Mortar.comps.CompUsable.useLabel>Ramasser {0_label}</FT_Turret_Mortar.comps.CompUsable.useLabel>
+
+  <!-- EN: Shots until barrel change -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <FT_Turret_Mortar.comps.CompRefuelable.fuelLabel>Tirs avant changement de canon</FT_Turret_Mortar.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Barrel durability -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <FT_Turret_Mortar.comps.CompRefuelable.fuelGizmoLabel>Durabilité du canon</FT_Turret_Mortar.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Cannot shoot: Needs new reinforced barrel -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <FT_Turret_Mortar.comps.CompRefuelable.outOfFuelMessage>Tir impossible : nouveau canon renforcé nécessaire</FT_Turret_Mortar.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: infantry mortar -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <FT_Turret_Mortar.label>mortier d'infanterie</FT_Turret_Mortar.label>
+
+  <!-- EN: A compact and lightweight field mortar for indirect fire. It has a shorter range compared to larger caliber equivalents, but has increased rate of fire and portability. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <FT_Turret_Mortar.description>Un mortier de campagne compact et léger pour le tir indirect. Sa portée est plus courte que celle des mortiers de plus gros calibre, mais sa cadence de tir et sa mobilité sont meilleures.</FT_Turret_Mortar.description>
+
+  <!-- EN: mortar -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~10 car. (EN: 6) max=10 soft -->
+  <FT_Artillery_Mortar.label>mortier</FT_Artillery_Mortar.label>
+
+  <!-- EN: A powerful indirect-firing weapon with ability to rapid deploy. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <FT_Artillery_Mortar.description>Une arme puissante à tir indirect, rapide à déployer.</FT_Artillery_Mortar.description>
+
+  <!-- EN: mortar -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <FT_Artillery_Mortar.verbs.Verb_Shoot.label>mortier</FT_Artillery_Mortar.verbs.Verb_Shoot.label>
+
+</LanguageData>

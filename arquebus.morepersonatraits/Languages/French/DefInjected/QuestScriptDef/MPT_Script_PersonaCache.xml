@@ -1,0 +1,84 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>questName(priority=1)->[situation] of [lootLabel]</li>
+    <li>questName(priority=2)->[stash] containing [lootLabel]</li>
+    <li>questName(priority=1)->[asker_nameDef]'s [stash] of [treasure]</li>
+    <li>questName->[stash] of [treasure]</li>
+    <li>stash->Stash</li>
+    <li>stash->Cache</li>
+    <li>stash->Collection</li>
+    <li>stash->Shack</li>
+    <li>treasure->Treasure</li>
+    <li>treasure->Valuables</li>
+    <li>treasure->Fortune</li>
+    <li>treasure->Goodies</li>
+    <li>treasure->Supplies</li>
+    <li>situation->Exile</li>
+    <li>situation->Impaling</li>
+    <li>situation->Banishment</li>
+    <li>situation->Grounding</li>
+    <li>situation->Stump</li>
+    <li>situation->Origin</li>
+    <li>situation->Ruins</li>
+    <li>situation->Extradition</li>
+    <li>situation->Final Restingplace</li>
+    <li>situation->Rest</li>
+    <li>situation->Graveyard</li>
+    <li>situation->Cemetery</li>
+    <li>situation->Garden</li>
+    <li>situation->Memorial</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [situation] [lootLabel] [stash] [asker_nameDef] [treasure] -->
+  <MPT_OpportunitySite_Persona_Cache.questNameRules.rulesStrings>
+    <li>questName(priority=1)-&gt;[situation] : [lootLabel]</li>
+    <li>questName(priority=2)-&gt;[stash] contenant [lootLabel]</li>
+    <li>questName(priority=1)-&gt;[stash] de [asker_nameDef]</li>
+    <li>questName-&gt;[stash]</li>
+    <li>stash-&gt;Planque au trésor</li>
+    <li>stash-&gt;Cache aux objets de valeur</li>
+    <li>stash-&gt;Trésor caché</li>
+    <li>stash-&gt;Cabane aux trésors</li>
+    <li>stash-&gt;Réserve de provisions</li>
+    <li>situation-&gt;Exil</li>
+    <li>situation-&gt;Empalement</li>
+    <li>situation-&gt;Bannissement</li>
+    <li>situation-&gt;Échouage</li>
+    <li>situation-&gt;Souche</li>
+    <li>situation-&gt;Origine</li>
+    <li>situation-&gt;Ruines</li>
+    <li>situation-&gt;Extradition</li>
+    <li>situation-&gt;Dernière demeure</li>
+    <li>situation-&gt;Repos</li>
+    <li>situation-&gt;Charnier</li>
+    <li>situation-&gt;Cimetière</li>
+    <li>situation-&gt;Jardin</li>
+    <li>situation-&gt;Mémorial</li>
+  </MPT_OpportunitySite_Persona_Cache.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription(askerIsNull==false)->We've intercepted messages from the persona weapon [lootLabel] not far from [map_definite]. It says that given it is a weapon, it cannot walk away on its own and requires picking up.</li>
+    <li>questDescription(askerIsNull==true)->We've intercepted messages about a powerful weapon not far from [map_definite].</li>
+    <li>questDescription(asker_factionLeader==True)->[asker_nameDef], [asker_faction_leaderTitle] of [asker_faction_name], has informed us of a persona weapon not far from us.</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [lootLabel] [map_definite] [asker_nameDef] [asker_faction_leaderTitle] [asker_faction_name] -->
+  <MPT_OpportunitySite_Persona_Cache.questDescriptionRules.rulesStrings>
+    <li>questDescription(askerIsNull==false)-&gt;Nous avons intercepté des messages de l'arme Bladelink [lootLabel], non loin de [map_definite]. Elle explique qu'étant une arme, elle ne peut pas partir seule et qu'il faut venir la chercher.</li>
+    <li>questDescription(askerIsNull==true)-&gt;Nous avons intercepté des messages à propos d'une arme puissante non loin de [map_definite].</li>
+    <li>questDescription(asker_factionLeader==True)-&gt;[asker_nameDef], [asker_faction_leaderTitle] de [asker_faction_name], nous a signalé une arme Bladelink non loin de nous.</li>
+  </MPT_OpportunitySite_Persona_Cache.questDescriptionRules.rulesStrings>
+
+  <!-- EN: Quest expired: [resolvedQuestName] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <MPT_OpportunitySite_Persona_Cache.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>Quête expirée : [resolvedQuestName]</MPT_OpportunitySite_Persona_Cache.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: Intercepted communications indicate the weapon has been claimed by others. The quest [resolvedQuestName] has expired. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <MPT_OpportunitySite_Persona_Cache.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>D'après des communications interceptées, l'arme a été récupérée par d'autres. La quête [resolvedQuestName] a expiré.</MPT_OpportunitySite_Persona_Cache.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
+
+</LanguageData>

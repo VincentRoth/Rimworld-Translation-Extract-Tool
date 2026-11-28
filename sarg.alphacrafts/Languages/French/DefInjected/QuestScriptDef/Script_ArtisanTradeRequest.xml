@@ -1,0 +1,51 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>questName->Artisan trade with [settlement_label]</li>
+    <li>questName->Selling crafts to [settlement_label]</li>
+    <li>questName->Trading supplies for [settlement_label]</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [settlement_label] -->
+  <AC_ArtisanTradeRequest.questNameRules.rulesStrings>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+  </AC_ArtisanTradeRequest.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription->A nearby settlement, [settlement_label], has a special artisan trade request. They would like to purchase:\n\n  [requestedThingCount]x [requestedThing_label] [qualityInfo](worth [requestedThingMarketValue_money])\n\nIf you want to make the trade, send a caravan with the requested items. The estimated travel time is [estimatedTravelTime_duration].</li>
+    <li>qualityInfo(requestedThingHasQuality==True,priority=1)->of normal+ quality</li>
+    <li>qualityInfo-></li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [settlement_label] [requestedThingCount] [requestedThing_label] [qualityInfo] [requestedThingMarketValue_money] [estimatedTravelTime_duration] -->
+  <AC_ArtisanTradeRequest.questDescriptionRules.rulesStrings>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+  </AC_ArtisanTradeRequest.questDescriptionRules.rulesStrings>
+
+  <!-- EN: Quest failed: [resolvedQuestName] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancienthydroponicfarmfacilities.mo) : à relire -->
+  <AC_ArtisanTradeRequest.root.nodes.Letter.label.slateRef>Quête échouée : [resolvedQuestName]</AC_ArtisanTradeRequest.root.nodes.Letter.label.slateRef>
+
+  <!-- EN: [faction_name] became hostile to you. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [faction_name] -->
+  <AC_ArtisanTradeRequest.root.nodes.Letter.text.slateRef>TODO</AC_ArtisanTradeRequest.root.nodes.Letter.text.slateRef>
+
+  <!-- EN: [asker_faction_royalFavorLabel] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [asker_faction_royalFavorLabel] -->
+  <AC_ArtisanTradeRequest.root.nodes.GiveRewards.nodeIfChosenPawnSignalUsed.label.slateRef>TODO</AC_ArtisanTradeRequest.root.nodes.GiveRewards.nodeIfChosenPawnSignalUsed.label.slateRef>
+
+  <!-- EN: Who should be credited with [asker_faction_royalFavorLabel] for fulfilling the trade request? -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [asker_faction_royalFavorLabel] -->
+  <AC_ArtisanTradeRequest.root.nodes.GiveRewards.nodeIfChosenPawnSignalUsed.text.slateRef>Qui doit recevoir la faveur [asker_faction_royalFavorLabel] pour avoir satisfait cette commande ?</AC_ArtisanTradeRequest.root.nodes.GiveRewards.nodeIfChosenPawnSignalUsed.text.slateRef>
+
+</LanguageData>

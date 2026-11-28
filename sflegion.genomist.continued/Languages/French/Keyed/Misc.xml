@@ -1,0 +1,167 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Target should be downed and have archite genes -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <Genomist.AbilityNeedsExtractArchiteMessage1>La cible doit être à terre et avoir des gènes archites</Genomist.AbilityNeedsExtractArchiteMessage1>
+
+  <!-- EN: Target should have archite genes -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <Genomist.AbilityNeedsExtractArchiteMessage2>La cible doit avoir des gènes archites</Genomist.AbilityNeedsExtractArchiteMessage2>
+
+  <!-- EN: Target should be downed first -->
+  <Genomist.AbilityRequiresDowned>La cible doit d'abord être à terre</Genomist.AbilityRequiresDowned>
+
+  <!-- EN: Target should have genes available -->
+  <Genomist.AbilityCannotBeDone>La cible doit avoir des gènes disponibles</Genomist.AbilityCannotBeDone>
+
+  <!-- EN: Select a Gene -->
+  <!-- Contexte: Texte de dialogue -->
+  <Genomist.DialogSelectGene>Choisir un gène</Genomist.DialogSelectGene>
+
+  <!-- EN: to clone -->
+  <!-- Contexte: Texte de dialogue -->
+  <Genomist.DialogCloneGene>à cloner</Genomist.DialogCloneGene>
+
+  <!-- EN: to remove -->
+  <!-- Contexte: Texte de dialogue -->
+  <Genomist.DialogRemoveGene>à retirer</Genomist.DialogRemoveGene>
+
+  <!-- EN: to extract -->
+  <!-- Contexte: Texte de dialogue -->
+  <Genomist.DialogExtractGene>à extraire</Genomist.DialogExtractGene>
+
+  <!-- EN: Success: {0} -->
+  <!-- Contexte: Texte de dialogue -->
+  <!-- Conserver tels quels : {0} -->
+  <Genomist.DialogChanceToSuccess>Réussite : {0}</Genomist.DialogChanceToSuccess>
+
+  <!-- EN: Injure: {0} -->
+  <!-- Contexte: Texte de dialogue -->
+  <!-- Conserver tels quels : {0} -->
+  <Genomist.DialogChanceForInjuryOrDeath>Blessure : {0}</Genomist.DialogChanceForInjuryOrDeath>
+
+  <!-- EN: Failure chance: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <Genomist.TipChanceToFail>Risque d'échec : {0}</Genomist.TipChanceToFail>
+
+  <!-- EN: Injury and/or death chance: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <Genomist.TipChanceForInjuryOrDeath>Risque de blessure ou de mort : {0}</Genomist.TipChanceForInjuryOrDeath>
+
+  <!-- EN: Successfully cloned {0} gene from {PAWN_nameDef}. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0} {PAWN_nameDef} -->
+  <Genomist.MessageSuccessCloningGene>Gène {0} cloné chez {PAWN_nameDef}.</Genomist.MessageSuccessCloningGene>
+
+  <!-- EN: Failed to clone {0} gene from {PAWN_nameDef}. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0} {PAWN_nameDef} -->
+  <Genomist.MessageFailCloningGene>Échec du clonage du gène {0} chez {PAWN_nameDef}.</Genomist.MessageFailCloningGene>
+
+  <!-- EN: Successfully removed {0} gene from {PAWN_nameDef}. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0} {PAWN_nameDef} -->
+  <Genomist.MessageSuccessRemovingGene>Gène {0} retiré de {PAWN_nameDef}.</Genomist.MessageSuccessRemovingGene>
+
+  <!-- EN: {PAWN_nameDef} got injured by gene alteration. Cause: {0} -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {PAWN_nameDef} {0} -->
+  <Genomist.MessageInjuredByGeneAlteration>{PAWN_nameDef} a été blessé{PAWN_gender ? : e} par la modification génétique. Cause : {0}</Genomist.MessageInjuredByGeneAlteration>
+
+  <!-- EN: {PAWN_nameDef} died by gene alteration. Cause: {0} -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {PAWN_nameDef} {0} -->
+  <Genomist.MessageDeathByGeneAlteration>{PAWN_nameDef} est mort{PAWN_gender ? : e} de la modification génétique. Cause : {0}</Genomist.MessageDeathByGeneAlteration>
+
+  <!-- EN: Genomics Roles -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <Genomist.SettingRoleSection>Rôles de génomique</Genomist.SettingRoleSection>
+
+  <!-- EN: Set to default config -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <Genomist.SettingButtonDefault>Rétablir la configuration par défaut</Genomist.SettingButtonDefault>
+
+  <!-- EN: Min. believer for Geneticist: {0} -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~45 car. (EN: 33) max=45 -->
+  <Genomist.SettingLabelRoleGTMinBeliever>Croyants min. pour un généticien : {0}</Genomist.SettingLabelRoleGTMinBeliever>
+
+  <!-- EN: Min. believer for Molecular Biologist: {0} -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~57 car. (EN: 42) max=57 -->
+  <Genomist.SettingLabelRoleMBMinBeliever>Croyants min. pour un biologiste moléculaire : {0}</Genomist.SettingLabelRoleMBMinBeliever>
+
+  <!-- EN: Remove work restriction on Molecular Biologist -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~62 car. (EN: 46) max=62 -->
+  <Genomist.SettingLabelRoleMBRemoveRestriction>Retirer la restriction de travail du biologiste moléculaire</Genomist.SettingLabelRoleMBRemoveRestriction>
+
+  <!-- EN: Molecular Biologist Ability -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <Genomist.SettingMBAbilitySection>Pouvoir du biologiste moléculaire</Genomist.SettingMBAbilitySection>
+
+  <!-- EN: Apply gene loss shock hediff upon cloning and removal -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~71 car. (EN: 53) max=71 -->
+  <Genomist.SettingLabelXenogermLoss>Appliquer l'état de choc de perte génique lors du clonage et du retrait</Genomist.SettingLabelXenogermLoss>
+
+  <!-- EN: Apply xenogermination coma hediff upon cloning and removal -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~78 car. (EN: 58) max=78 -->
+  <Genomist.SettingLabelXenogermComa>Appliquer l'état de coma de xénogermination lors du clonage et du retrait</Genomist.SettingLabelXenogermComa>
+
+  <!-- EN: Apply gene regrowing hediff upon cloning and removal -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~70 car. (EN: 52) max=70 -->
+  <Genomist.SettingLabelRegrowingGene>Appliquer l'état de repousse génique lors du clonage et du retrait</Genomist.SettingLabelRegrowingGene>
+
+  <!-- EN: Chance of injury and/or death of the target: {0} -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~65 car. (EN: 48) max=65 -->
+  <Genomist.SettingLabelAbilityInjuryOrDeathChance>Risque de blessure ou de mort de la cible : {0}</Genomist.SettingLabelAbilityInjuryOrDeathChance>
+
+  <!-- EN: Clone Gene Ability Probability -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <Genomist.SettingCloneAbilitySection>Probabilité du pouvoir de clonage de gène</Genomist.SettingCloneAbilitySection>
+
+  <!-- EN: Suppress Expression Ability Probability -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <Genomist.SettingSuppressAbilitySection>Probabilité du pouvoir de suppression d'expression</Genomist.SettingSuppressAbilitySection>
+
+  <!-- EN: Warmup Time (Seconds): -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <Genomist.SettingLabelWarmupTime>Temps de préparation (secondes) :</Genomist.SettingLabelWarmupTime>
+
+  <!-- EN: Minimum and Maximum Range of Cap Chance: {MIN} ~ {MAX} -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {MIN} {MAX} -->
+  <!-- Limite: ~73 car. (EN: 54) max=73 -->
+  <Genomist.SettingLabelCapRange>Plage min. et max. du plafond de chance : {MIN} ~ {MAX}</Genomist.SettingLabelCapRange>
+
+  <!-- EN: Market Value Factor Sensitivity: -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~44 car. (EN: 32) max=44 -->
+  <Genomist.SettingLabelMVFSensitivity>Sensibilité au facteur de valeur marchande :</Genomist.SettingLabelMVFSensitivity>
+
+  <!-- EN: Metabolism Sensitivity: -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <Genomist.SettingLabelMTBSensitivity>Sensibilité au métabolisme :</Genomist.SettingLabelMTBSensitivity>
+
+  <!-- EN: Complexity Sensitivity: -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <Genomist.SettingLabelCPXSensitivity>Sensibilité à la complexité :</Genomist.SettingLabelCPXSensitivity>
+
+  <!-- EN: Archite Capsule Sensitivity: -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~39 car. (EN: 28) max=39 -->
+  <Genomist.SettingLabelARCSensitivity>Sensibilité aux capsules d'archites :</Genomist.SettingLabelARCSensitivity>
+
+</LanguageData>

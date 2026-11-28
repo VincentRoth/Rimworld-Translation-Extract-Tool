@@ -1,0 +1,88 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: emergency vac barrier -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <LTS_EmergencyVacseal.label>barrière d'urgence anti-vide</LTS_EmergencyVacseal.label>
+
+  <!-- EN: a emergency vac barrier -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <LTS_EmergencyVacseal.labelNoun>une barrière d'urgence anti-vide</LTS_EmergencyVacseal.labelNoun>
+
+  <!-- EN: An installed emergency vac barrier. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <LTS_EmergencyVacseal.description>Une barrière d'urgence anti-vide installée.</LTS_EmergencyVacseal.description>
+
+  <!-- EN: active emergency vac barrier -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~39 car. (EN: 28) max=39 -->
+  <LTS_EmergencyVacsealActive.label>barrière d'urgence anti-vide active</LTS_EmergencyVacsealActive.label>
+
+  <!-- EN: this person is being protected by an emergency vac barrier. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <LTS_EmergencyVacsealActive.description>Cette personne est protégée par une barrière d'urgence anti-vide.</LTS_EmergencyVacsealActive.description>
+
+  <!-- EN: active emergency vac barrier -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~39 car. (EN: 28) max=39 -->
+  <LTS_EmergencyVacsealActive.labelNoun>barrière d'urgence anti-vide active</LTS_EmergencyVacsealActive.labelNoun>
+
+  <!-- EN: cerebrex node -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <LTS_CerebrexNodeImplant.label>nœud cérébrex</LTS_CerebrexNodeImplant.label>
+
+  <!-- EN: An installed interlink node scavenged from the cerebrex core of a mechhive. It can be used to summon mechanoids or mechanoid transport pods from the planet-wide mechanoid satellite network.\n\nThis implant is self-installable but since it interlaces deep within the brain tissue, it can only be removed after death. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <LTS_CerebrexNodeImplant.description>Un nœud d'interconnexion installé, récupéré sur le noyau cérébrex d'une ruche mécanoïde. Il permet d'appeler des mécanoïdes ou des capsules de transport mécanoïdes depuis le réseau satellitaire mécanoïde de la planète.\n\nCet implant est auto-installable, mais comme il s'entrelace profondément dans le tissu cérébral, il ne peut être retiré qu'après la mort.</LTS_CerebrexNodeImplant.description>
+
+  <!-- EN: An installed cerebrex node. Can only be removed after death. -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <LTS_CerebrexNodeImplant.descriptionShort>Un nœud cérébrex installé. Ne peut être retiré qu'après la mort.</LTS_CerebrexNodeImplant.descriptionShort>
+
+  <!-- EN: Reusable {HEDIFF_label} available -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Conserver tels quels : {HEDIFF_label} -->
+  <LTS_CerebrexNodeImplant.comps.HediffComp_LetterOnDeath.letterLabel>{HEDIFF_label} réutilisable disponible</LTS_CerebrexNodeImplant.comps.HediffComp_LetterOnDeath.letterLabel>
+
+  <!-- EN: {PAWN} has died with a {HEDIFF_label} installed. This can be removed and installed by someone else. -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Conserver tels quels : {PAWN} {HEDIFF_label} -->
+  <LTS_CerebrexNodeImplant.comps.HediffComp_LetterOnDeath.letterText>{PAWN} est mor{PAWN_gender ? t : te : t(e)} avec un {HEDIFF_label} installé. Il peut être retiré et installé par quelqu'un d'autre.</LTS_CerebrexNodeImplant.comps.HediffComp_LetterOnDeath.letterText>
+
+  <!-- EN: cerebrex node -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <LTS_CerebrexNodeImplant.labelNoun>nœud cérébrex</LTS_CerebrexNodeImplant.labelNoun>
+
+  <!-- EN: personal grav engine -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <LTS_Gravlifter.label>moteur grav personnel</LTS_Gravlifter.label>
+
+  <!-- EN: a personal grav engine -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <LTS_Gravlifter.labelNoun>TODO</LTS_Gravlifter.labelNoun>
+
+  <!-- EN: An installed miniature grav engine with a set of tiny thrusters that can create a weak field of altered gravity around it, allowing a person to hover over difficult terrain or through the vacuum of space. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <LTS_Gravlifter.description>TODO</LTS_Gravlifter.description>
+
+  <!-- EN: gunnery assistant -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <LTS_GunneryAssistant.label>assistant de tir</LTS_GunneryAssistant.label>
+
+  <!-- EN: a gunnery assistant -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <LTS_GunneryAssistant.labelNoun>TODO</LTS_GunneryAssistant.labelNoun>
+
+  <!-- EN: An installed gunnery assistant. This neural interface connects a gunner's brain directly to a weapon system, enhancing the gunner's control and accuracy. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <LTS_GunneryAssistant.description>TODO</LTS_GunneryAssistant.description>
+
+</LanguageData>

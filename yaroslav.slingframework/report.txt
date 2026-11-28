@@ -1,0 +1,40 @@
+﻿Mod : Sling Framework [yaroslav.slingframework]  — version jeu 1.6
+Entrées defs : 6, Keyed : 83
+Note : Defs du mod : 6 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
+Note : ATTENTION traduction déjà fournie par le mod. Le mod embarque déjà une traduction (French) : 5 clés defs + 66 Keyed. Couverture des textes extraits : 71/89 (80 %) ; défs probablement couvertes par d'anciennes clés indexées : 0 ; manquantes : 18.
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+     3  WorldObjectDef
+     1  ThingDef
+     1  KeyBindingCategoryDef
+     1  KeyBindingDef
+
+== Traduction déjà fournie par le mod ==
+  Le mod embarque déjà une traduction (French) : 5 clés defs + 66 Keyed. Couverture des textes extraits : 71/89 (80 %) ; défs probablement couvertes par d'anciennes clés indexées : 0 ; manquantes : 18.
+  Anciennes clés indexées dans la traduction du mod : 0 (le jeu les accepte, mais elles ne suivent pas les noms de handle actuels).
+  Clés du mod ne correspondant à aucune entrée extraite (obsolètes ou noms différents) : 0
+  Entrées extraites sans traduction dans le mod : 1 defs, 17 Keyed
+        1  KeyBindingCategoryDef  ex: SlingFramework.label
+    Keyed : SF_LaunchContainer
+    Keyed : SF_SelectContainer
+    Keyed : SF_ContainerHint
+    Keyed : SF_DropContainer
+    Keyed : SF_Land
+    Keyed : SF_NotReady
+    Keyed : SF_LandingFailed
+    Keyed : SF_LiftCherokee
+    Keyed : SF_LandCherokee
+    Keyed : SF_LaunchHint
+    Keyed : SF_LowerHint
+    Keyed : SF_Landed
+    Keyed : SF_ApproachVehicle
+    Keyed : SF_Attaching
+    Keyed : SF_LiftVehicle
+    Keyed : SF_LowerVehicle
+    Keyed : SF_Detaching
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Vehicle Framework/Paratroopers.xml: Vehicles.PatchOperationFeature
+  Vehicle Framework/VehicleTraderStock.xml: Vehicles.PatchOperationFeature

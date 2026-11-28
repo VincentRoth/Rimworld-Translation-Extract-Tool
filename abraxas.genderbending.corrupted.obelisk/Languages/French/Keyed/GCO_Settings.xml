@@ -1,0 +1,145 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Genderbending Corrupted Obelisk -->
+  <Genderbending_CorruptedObelisk>Genderbending Corrupted Obelisk</Genderbending_CorruptedObelisk>
+
+  <!-- EN: duplicate pawn genderbend chance: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <GCO_TriggerChanceSlider>chance de changement de sexe du clone : {0}</GCO_TriggerChanceSlider>
+
+  <!-- EN: duplicate male pawn genderbend chance: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <GCO_TriggerChanceSlider_Male>chance de changement de sexe d'un clone masculin : {0}</GCO_TriggerChanceSlider_Male>
+
+  <!-- EN: duplicate female pawn genderbend chance: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <GCO_TriggerChanceSlider_Female>chance de changement de sexe d'un clone féminin : {0}</GCO_TriggerChanceSlider_Female>
+
+  <!-- EN: duplicates being genderbent takes the original pawn's gender into account -->
+  <GCO_GenderSpecificChances>le changement de sexe des clones tient compte du sexe de l'original</GCO_GenderSpecificChances>
+
+  <!-- EN: duplicates being genderbent takes the original pawn's gender into account\n\nThe chance is to genderbend based on the original pawn gender.\n\nSetting male to 100% means that when a male interacts with the obelisk a female will be the duplicate. -->
+  <!-- Contexte: Infobulle -->
+  <GCO_GenderSpecificChances_Tip>le changement de sexe des clones tient compte du sexe de l'original\n\nLa chance de changement de sexe dépend du sexe de l'original.\n\nRégler « masculin » sur 100 % signifie que quand un homme interagit avec l'obélisque, son clone sera une femme.</GCO_GenderSpecificChances_Tip>
+
+  <!-- EN: duplicates and the original gain relationships to each other -->
+  <GCO_DuplicateRelation>les clones et l'original ont des relations entre eux</GCO_DuplicateRelation>
+
+  <!-- EN: the relationship follows the seed settings, and ranges from positive to negative.\n\nWill not add or remove relationships to already existing pawns.\n\nVanilla behavior would be similar to being disabled.\n\nDefault: enabled -->
+  <!-- Contexte: Infobulle -->
+  <GCO_DuplicateRelation_Tip>la relation suit les réglages de la graine et va du positif au négatif.\n\nN'ajoute ni ne retire de relations aux personnages existants.\n\nLe comportement vanilla équivaut à l'option désactivée.\n\nPar défaut : activé</GCO_DuplicateRelation_Tip>
+
+  <!-- EN: duplicate relationship is random -->
+  <GCO_RandomDuplicateRelationship>relation aléatoire entre clones</GCO_RandomDuplicateRelationship>
+
+  <!-- EN: the duplicate relationship is picked at random on each duplication.\n\nDefault: disabled -->
+  <!-- Contexte: Infobulle -->
+  <GCO_RandomDuplicateRelationship_Tip>la relation entre clones est tirée au hasard à chaque duplication.\n\nPar défaut : désactivé</GCO_RandomDuplicateRelationship_Tip>
+
+  <!-- EN: duplicates gain relations to the original's bloodrelations -->
+  <GCO_DuplicateFamilyBloodRelations>les clones ont des relations avec la famille de sang de l'original</GCO_DuplicateFamilyBloodRelations>
+
+  <!-- EN: sets a relationship to simulate genetic simularity between the duplicate and the original's family members\n\nWill not add or remove relationships to already existing pawns.\n\nVanilla behavior would be similar to being disabled.\n\nDefault: disabled -->
+  <!-- Contexte: Infobulle -->
+  <GCO_DuplicateFamilyBloodRelations_Tip>crée une relation qui simule la ressemblance génétique entre le clone et les membres de la famille de l'original.\n\nN'ajoute ni ne retire de relations aux personnages existants.\n\nLe comportement vanilla équivaut à l'option désactivée.\n\nPar défaut : désactivé</GCO_DuplicateFamilyBloodRelations_Tip>
+
+  <!-- EN: patch incestuous to exclude duplicates -->
+  <GCO_DuplicateSocialTabRomancePatch>ne pas compter les clones comme incestueux</GCO_DuplicateSocialTabRomancePatch>
+
+  <!-- EN: duplicate relations will no longer count as incestuous in the social tab.\n\nVanilla behavior would be similar to being disabled.\n\nDefault: enabled -->
+  <!-- Contexte: Infobulle -->
+  <GCO_DuplicateSocialTabRomancePatch_Tip>les relations entre clones ne seront plus considérées comme incestueuses dans l'onglet social.\n\nLe comportement vanilla équivaut à l'option désactivée.\n\nPar défaut : activé</GCO_DuplicateSocialTabRomancePatch_Tip>
+
+  <!-- EN: duplicates have special social interactions -->
+  <GCO_DuplicateInteractions>interactions sociales propres aux clones</GCO_DuplicateInteractions>
+
+  <!-- EN: duplicates chat with each other and gossip about each other to third parties.\n\nThird parties also comment about a pawn having a duplicate.\n\nBonding and friction chats give small opinion and mood effects based on the duplicate relationship.\n\nOnly applies to pawns that have a duplicate relationship.\n\nDefault: enabled -->
+  <!-- Contexte: Infobulle -->
+  <GCO_DuplicateInteractions_Tip>les clones discutent entre eux et font des commérages l'un sur l'autre auprès de tiers.\n\nLes tiers commentent aussi le fait qu'un personnage ait un clone.\n\nLes discussions de complicité et de friction ont de petits effets sur l'opinion et l'humeur selon la relation entre clones.\n\nNe s'applique qu'aux personnages ayant une relation de clone.\n\nPar défaut : activé</GCO_DuplicateInteractions_Tip>
+
+  <!-- EN: only genderbend from obelisk -->
+  <GCO_GenderbendObeliskOnly>changement de sexe par l'obélisque seulement</GCO_GenderbendObeliskOnly>
+
+  <!-- EN: duplicates being genderbent only occurs when the obelisk is used.\n\nIf disabled unnatural corpse of other sources using the duplication function will also be affected.\n\nDefault: enabled -->
+  <!-- Contexte: Infobulle -->
+  <GCO_GenderbendObeliskOnly_Tip>le changement de sexe des clones n'a lieu que lorsque l'obélisque est utilisé.\n\nDésactivé, le cadavre anormal et les autres sources qui utilisent la duplication sont aussi concernés.\n\nPar défaut : activé</GCO_GenderbendObeliskOnly_Tip>
+
+  <!-- EN: duplicate head and hair are seeded -->
+  <GCO_AppearanceSeeding>tête et coiffure du clone tirées d'une graine</GCO_AppearanceSeeding>
+
+  <!-- EN: the genderbent duplicate's head and hair are picked based on a SEED similar to the duplicate relations, so duplicating the same pawn always gives the same look.\n\nDisable to restore fully random head and hair per duplication.\n\nDefault: enabled -->
+  <!-- Contexte: Infobulle -->
+  <GCO_AppearanceSeeding_Tip>la tête et la coiffure du clone de l'autre sexe sont choisies d'après une GRAINE, comme les relations entre clones : dupliquer le même personnage donne donc toujours la même apparence.\n\nDésactiver pour revenir à une tête et une coiffure entièrement aléatoires à chaque duplication.\n\nPar défaut : activé</GCO_AppearanceSeeding_Tip>
+
+  <!-- EN: seed includes the pawn's name -->
+  <GCO_NameInSeed>la graine inclut le nom du personnage</GCO_NameInSeed>
+
+  <!-- EN: the seeded head, hair and relationship also take the original pawn's first and last name into account, so pawns sharing a backstory no longer share the same outcome.\n\nChanging the first or last name of a pawn will result in a different SEED. god mode and Character Editor are method which can be used to alter the first and last name.\n\nDisable to seed from backstories only.\n\nDefault: enabled -->
+  <!-- Contexte: Infobulle -->
+  <GCO_NameInSeed_Tip>la tête, la coiffure et la relation tirées de la graine tiennent aussi compte du prénom et du nom de l'original : les personnages qui partagent une histoire n'obtiennent plus le même résultat.\n\nChanger le prénom ou le nom d'un personnage donne une GRAINE différente. Le mode divin et Character Editor permettent de modifier le prénom et le nom.\n\nDésactiver pour ne tirer la graine que des histoires.\n\nPar défaut : activé</GCO_NameInSeed_Tip>
+
+  <!-- EN: duplicate keeps the equivalent head shape -->
+  <GCO_HeadRemap>le clone garde une forme de tête équivalente</GCO_HeadRemap>
+
+  <!-- EN: maps the genderbent duplicate pawn's head 1:1 by trying to swap the Male/Female Defs of the original pawn's head type.\n\nWARNING: May or may not work correctly for your heads.\n\nDefault: enabled -->
+  <!-- Contexte: Infobulle -->
+  <GCO_HeadRemap_Tip>fait correspondre 1:1 la tête du clone de l'autre sexe en échangeant les Defs masculine et féminine du type de tête de l'original.\n\nATTENTION : peut ne pas fonctionner correctement avec vos têtes.\n\nPar défaut : activé</GCO_HeadRemap_Tip>
+
+  <!-- EN: duplicate copies the look of an existing same-gender duplicate (anchoring) -->
+  <GCO_AppearanceCrawler>le clone copie l'apparence d'un clone existant du même sexe (ancrage)</GCO_AppearanceCrawler>
+
+  <!-- EN: when a genderbend happens, the duplicate looks through the original pawn's duplicate relations for one that already matches the new gender (the anchor) and copies its head.\n\nFalls back to the seeded pick when no matching duplicate is found.\n\nRequires the duplicate relations setting.\n\nDefault: enabled -->
+  <!-- Contexte: Infobulle -->
+  <GCO_AppearanceCrawler_Tip>lors d'un changement de sexe, le clone cherche parmi les clones de l'original un clone qui a déjà le nouveau sexe (l'ancre) et copie sa tête.\n\nSi aucun clone ne correspond, le choix par la graine est utilisé.\n\nNécessite l'option des relations entre clones.\n\nPar défaut : activé</GCO_AppearanceCrawler_Tip>
+
+  <!-- EN: duplicate also copies the hair (anchoring) -->
+  <GCO_HairAnchoring>le clone copie aussi la coiffure (ancrage)</GCO_HairAnchoring>
+
+  <!-- EN: the copied look includes the anchor duplicate pawn's current hair.\n\nNote it copies their current hair.\n\nDisable to keep the head anchored but let hair use the seeded pick.\n\nDefault: enabled -->
+  <!-- Contexte: Infobulle -->
+  <GCO_HairAnchoring_Tip>l'apparence copiée inclut la coiffure actuelle du clone servant d'ancre.\n\nAttention, c'est sa coiffure actuelle qui est copiée.\n\nDésactiver pour garder la tête ancrée mais choisir la coiffure par la graine.\n\nPar défaut : activé</GCO_HairAnchoring_Tip>
+
+  <!-- EN: which duplicate to copy from -->
+  <GCO_AppearanceAnchor>clone à copier</GCO_AppearanceAnchor>
+
+  <!-- EN: which same-gender duplicate the look is copied from when more than one exists.\n\nRandom is not recommended for consistency reasons.\n\nDefault: earliest created -->
+  <!-- Contexte: Infobulle -->
+  <GCO_AppearanceAnchor_Tip>le clone du même sexe dont l'apparence est copiée quand il en existe plusieurs.\n\nL'aléatoire est déconseillé pour la cohérence.\n\nPar défaut : le plus ancien</GCO_AppearanceAnchor_Tip>
+
+  <!-- EN: duplicates keep the original's facial animation face -->
+  <GCO_FacialAnimationCopy>les clones gardent le visage Facial Animation de l'original</GCO_FacialAnimationCopy>
+
+  <!-- EN: the duplicate tries copying the original pawn's [NL] Facial Animation face parts instead of rolling a brand new face.\n\nApplies to every duplicate, not only genderbent ones.\n\nOn a genderbend every face part that is not locked to one gender still carries over, only the locked ones are rerolled (SEEDed).\n\nDefault: enabled -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : [NL] -->
+  <GCO_FacialAnimationCopy_Tip>le clone essaie de copier les parties du visage [NL] Facial Animation de l'original au lieu de tirer un visage tout neuf.\n\nS'applique à tous les clones, pas seulement à ceux qui changent de sexe.\n\nLors d'un changement de sexe, toutes les parties du visage non réservées à un sexe sont conservées ; seules les parties réservées sont tirées de nouveau (par la GRAINE).\n\nPar défaut : activé</GCO_FacialAnimationCopy_Tip>
+
+  <!-- EN: duplicate also copies the face (anchoring) -->
+  <GCO_FacialAnimationAnchoring>le clone copie aussi le visage (ancrage)</GCO_FacialAnimationAnchoring>
+
+  <!-- EN: the whole face is copied from the anchor duplicate pawn rather than from the pawn being duplicated, so a lineage that changes gender more than once keeps one face per gender.\n\nDisable to always copy from the pawn being duplicated, rerolling only the face parts that cannot follow a gender change.\n\nDefault: enabled -->
+  <!-- Contexte: Infobulle -->
+  <GCO_FacialAnimationAnchoring_Tip>le visage entier est copié sur le clone servant d'ancre plutôt que sur le personnage dupliqué : une lignée qui change plusieurs fois de sexe garde ainsi un visage par sexe.\n\nDésactiver pour toujours copier le personnage dupliqué, en ne tirant de nouveau que les parties du visage qui ne peuvent pas suivre un changement de sexe.\n\nPar défaut : activé</GCO_FacialAnimationAnchoring_Tip>
+
+  <!-- EN: earliest created -->
+  <GCO_AppearanceAnchor_EarliestCreated>le plus ancien</GCO_AppearanceAnchor_EarliestCreated>
+
+  <!-- EN: random (seeded) -->
+  <GCO_AppearanceAnchor_Random>aléatoire (par graine)</GCO_AppearanceAnchor_Random>
+
+  <!-- EN: closest age to the original pawn -->
+  <GCO_AppearanceAnchor_ClosestAge>l'âge le plus proche de l'original</GCO_AppearanceAnchor_ClosestAge>
+
+  <!-- EN: reset to defaults -->
+  <GCO_ResetToDefaults>rétablir les valeurs par défaut</GCO_ResetToDefaults>
+
+  <!-- EN: sets every setting back to its default value.\n\nAlready duplicated pawns are not affected.\n\nCannot be undone, make a backup of the config file if you feel you'll miss it. -->
+  <!-- Contexte: Infobulle -->
+  <GCO_ResetToDefaults_Tip>rétablit toutes les options à leur valeur par défaut.\n\nLes personnages déjà dupliqués ne sont pas concernés.\n\nIrréversible : faites une copie du fichier de configuration si vous craignez de le regretter.</GCO_ResetToDefaults_Tip>
+
+  <!-- EN: Reset all Genderbending Corrupted Obelisk settings to their defaults? -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <GCO_ResetToDefaults_Confirm>Rétablir toutes les options de Genderbending Corrupted Obelisk à leurs valeurs par défaut ?</GCO_ResetToDefaults_Confirm>
+
+</LanguageData>

@@ -1,0 +1,835 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Research Commission -->
+  <RC_ModName>Research Commission</RC_ModName>
+
+  <!-- EN: {0} silver -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : akaired.rimworldcourier) : à relire -->
+  <RC_SilverAmount>{0} d'argent</RC_SilverAmount>
+
+  <!-- EN: “{0}” -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_Quoted>« {0} »</RC_Quoted>
+
+  <!-- EN: Research purchase blacklist -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <RC_BlacklistTitle>Liste noire d'achat</RC_BlacklistTitle>
+
+  <!-- EN: Blacklist -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : amch.eragon.hcgenefabrication) : à relire -->
+  <RC_BlacklistButton>Liste noire</RC_BlacklistButton>
+
+  <!-- EN: Manage research purchase blacklist ({0}) -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_BlacklistManage>Gérer la liste noire d'achat ({0})</RC_BlacklistManage>
+
+  <!-- EN: Choose research that cannot be purchased. Search by research or mod name. These settings apply to all saves. -->
+  <!-- Contexte: Infobulle -->
+  <RC_BlacklistSettingsTip>Choisissez les recherches qui ne peuvent pas être achetées. Recherche par nom de recherche ou de mod. Ces réglages s'appliquent à toutes les sauvegardes.</RC_BlacklistSettingsTip>
+
+  <!-- EN: Checked projects cannot be purchased or gain progress from mirror commissions. Normal research is unaffected. Search by research or mod name to make a bulk selection.\nSettings apply to all saves. Downloads blacklisted in progress are refunded when the transfer ends. -->
+  <!-- Contexte: Description / infobulle -->
+  <RC_BlacklistDescription>Les projets cochés ne peuvent pas être achetés ni progresser grâce aux commandes miroirs. La recherche normale n'est pas touchée. Recherchez par nom de recherche ou de mod pour faire une sélection groupée.\nLes réglages s'appliquent à toutes les sauvegardes. Les téléchargements en cours mis sur liste noire sont remboursés à la fin du transfert.</RC_BlacklistDescription>
+
+  <!-- EN: Show blacklisted only -->
+  <RC_BlacklistOnlyBlocked>N'afficher que la liste noire</RC_BlacklistOnlyBlocked>
+
+  <!-- EN: Block filtered projects -->
+  <RC_BlacklistBlockVisible>Bloquer les projets filtrés</RC_BlacklistBlockVisible>
+
+  <!-- EN: Unblock filtered projects -->
+  <RC_BlacklistAllowVisible>Débloquer les projets filtrés</RC_BlacklistAllowVisible>
+
+  <!-- EN: {0} blacklisted · {1} matching -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <RC_BlacklistCount>{0} sur liste noire · {1} correspondants</RC_BlacklistCount>
+
+  <!-- EN: No research matches the current filters. -->
+  <RC_BlacklistEmpty>Aucune recherche ne correspond aux filtres actuels.</RC_BlacklistEmpty>
+
+  <!-- EN: Unknown source -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.worldbuilder) : à relire -->
+  <RC_BlacklistUnknownSource>Source inconnue</RC_BlacklistUnknownSource>
+
+  <!-- EN: Not currently loaded; blacklist entry retained -->
+  <RC_BlacklistNotLoaded>Non chargé actuellement ; entrée de liste noire conservée</RC_BlacklistNotLoaded>
+
+  <!-- EN: This research is on the purchase blacklist. Manage it in mod settings or the research market. -->
+  <RC_ResearchBlacklisted>Cette recherche est sur la liste noire d'achat. Gérez-la dans les réglages du mod ou au marché de la recherche.</RC_ResearchBlacklisted>
+
+  <!-- EN: {0} is on the purchase blacklist, so this commission added no research progress. Its silver payment is unaffected. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_MessageMirrorBlacklisted>{0} est sur la liste noire d'achat : cette commande n'a fait progresser aucune recherche. Son paiement en argent n'est pas touché.</RC_MessageMirrorBlacklisted>
+
+  <!-- EN: Classic mode -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <RC_PageClassicTitle>Mode classique</RC_PageClassicTitle>
+
+  <!-- EN: Extended mode (default) -->
+  <RC_PageExtended>Mode étendu (par défaut)</RC_PageExtended>
+
+  <!-- EN: Commissions arrive as random quests.\n· Research for silver: finish the project on the research window's "Commissions" tab; inspectors visit and leave silver.\n· Silver for research: take silver to the seller's settlement by caravan to get the research.\n· Commission size and pay grow with colony wealth and research progress. -->
+  <!-- Contexte: Description / infobulle -->
+  <RC_ClassicDesc>Les commandes arrivent sous forme de quêtes aléatoires.\n· Recherche contre argent : terminez le projet dans l'onglet « Commandes » de la fenêtre de recherche ; des inspecteurs viennent et laissent de l'argent.\n· Argent contre recherche : apportez l'argent par caravane à la colonie du vendeur pour obtenir la recherche.\n· La taille et la rémunération des commandes augmentent avec la richesse de la colonie et l'avancée de la recherche.</RC_ClassicDesc>
+
+  <!-- EN: No quests; everything is settled in a standalone terminal.\n· Right-click a comms console and choose "View research commissions" to take commissions and buy research.\n· Paid with silver in orbital trade beacon range; uploads and downloads take about 30 seconds and need no colonist.\n· Deals with tribes go through a middleman who charges an extra {0} of the silver.\n· Commissions grow with your colony, more factions mean more offers, and the terminal lets you pick a commission tendency. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_ExtendedDesc>Pas de quêtes : tout se règle dans un terminal à part.\n· Faites un clic droit sur une console de com et choisissez « Voir les commandes de recherche » pour prendre des commandes et acheter des recherches.\n· Paiement avec l'argent à portée d'une balise orbitale ; envois et téléchargements prennent environ 30 secondes et ne mobilisent aucun colon.\n· Les affaires avec les tribus passent par un intermédiaire qui prélève {0} d'argent en plus.\n· Les commandes grandissent avec votre colonie, davantage de factions signifie davantage d'offres, et le terminal permet de choisir une tendance de commande.</RC_ExtendedDesc>
+
+  <!-- EN: Click to switch to this mode. Each mode keeps its own settings. -->
+  <!-- Contexte: Infobulle -->
+  <RC_SwitchModeTip>Cliquez pour passer à ce mode. Chaque mode garde ses propres réglages.</RC_SwitchModeTip>
+
+  <!-- EN: Research agency via comms console -->
+  <RC_CommsRequests>Agence de recherche par la console de com</RC_CommsRequests>
+
+  <!-- EN: Adds a "Research agency" option when calling a non-hostile faction: ask them to provide your current research project, or ask whether they need research done. They may refuse, and each faction has its own cooldown.\n\nAnomaly research, techprint research, research with no regular way to learn it and research above the faction's tech level cannot be requested. -->
+  <!-- Contexte: Infobulle -->
+  <RC_CommsRequestsTip>Ajoute une option « Agence de recherche » quand vous appelez une faction non hostile : demandez-lui de vous fournir votre projet de recherche actuel, ou si elle a besoin de faire faire une recherche. Elle peut refuser, et chaque faction a son propre temps de recharge.\n\nOn ne peut pas demander une recherche d'Anomaly, une recherche par schéma technique, une recherche qu'on ne peut pas apprendre normalement ni une recherche au-dessus du niveau technologique de la faction.</RC_CommsRequestsTip>
+
+  <!-- EN: No inspection or delivery trip -->
+  <RC_SkipDelivery>Pas d'inspection ni de trajet de livraison</RC_SkipDelivery>
+
+  <!-- EN: Research for silver: silver is dropped in as soon as the research is done; no inspectors visit.\nSilver for research: accepting the quest immediately takes the silver from orbital trade beacon range and completes the research; no caravan needed. -->
+  <!-- Contexte: Infobulle -->
+  <RC_SkipDeliveryTip>Recherche contre argent : l'argent est largué dès la recherche terminée ; aucun inspecteur ne vient.\nArgent contre recherche : accepter la quête prélève immédiatement l'argent à portée d'une balise orbitale et achève la recherche ; aucune caravane n'est nécessaire.</RC_SkipDeliveryTip>
+
+  <!-- EN: Add a bottom bar button -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <RC_MainButton>Ajouter un bouton à la barre du bas</RC_MainButton>
+
+  <!-- EN: Adds a "Commissions" button to the bottom menu bar that opens the research commission terminal. -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~126 car. (EN: 95) max=126 -->
+  <RC_MainButtonTip>Ajoute un bouton « Commandes » à la barre de menu du bas, qui ouvre le terminal des commandes de recherche.</RC_MainButtonTip>
+
+  <!-- EN: Offer refresh interval -->
+  <RC_RefreshInterval>Intervalle de renouvellement des offres</RC_RefreshInterval>
+
+  <!-- EN: Average time between new offers on the terminal; each actual wait varies by up to 25% either way. How long offers stay listed scales with it. -->
+  <!-- Contexte: Infobulle -->
+  <RC_RefreshIntervalTip>Durée moyenne entre deux nouvelles offres au terminal ; chaque attente réelle varie de 25 % au plus dans un sens ou dans l'autre. La durée d'affichage des offres en dépend aussi.</RC_RefreshIntervalTip>
+
+  <!-- EN: about every {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_RefreshIntervalValue>environ tous les {0}</RC_RefreshIntervalValue>
+
+  <!-- EN: Exchange rates -->
+  <RC_Rates>Taux de change</RC_Rates>
+
+  <!-- EN: Preset -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <RC_Preset>Préréglage</RC_Preset>
+
+  <!-- EN: Generous -->
+  <RC_PresetGenerous>Généreux</RC_PresetGenerous>
+
+  <!-- EN: Standard -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <RC_PresetStandard>Standard</RC_PresetStandard>
+
+  <!-- EN: Harsh -->
+  <RC_PresetHarsh>Sévère</RC_PresetHarsh>
+
+  <!-- EN: Custom -->
+  <!-- Auto (mémoire de traduction, autre mod : koth.inclusiveskintones) : à relire -->
+  <RC_PresetCustom>Personnalisée</RC_PresetCustom>
+
+  <!-- EN: Research for silver -->
+  <RC_SellRate>Recherche contre argent</RC_SellRate>
+
+  <!-- EN: Silver earned per research point of a commission you complete. -->
+  <!-- Contexte: Infobulle -->
+  <RC_SellRateTip>Argent gagné par point de recherche d'une commande que vous terminez.</RC_SellRateTip>
+
+  <!-- EN: Silver for research -->
+  <RC_BuyRate>Argent contre recherche</RC_BuyRate>
+
+  <!-- EN: Silver paid per research point you buy. -->
+  <!-- Contexte: Infobulle -->
+  <RC_BuyRateTip>Argent payé par point de recherche acheté.</RC_BuyRateTip>
+
+  <!-- EN: {0} silver/pt -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_PerPoint>{0} d'argent/pt</RC_PerPoint>
+
+  <!-- EN: Tech level multipliers -->
+  <RC_TechFactors>Multiplicateurs de niveau technologique</RC_TechFactors>
+
+  <!-- EN: Applied on top of the rate according to the project's tech level, for both commission rewards and purchase prices. -->
+  <!-- Contexte: Infobulle -->
+  <RC_TechFactorsTip>S'appliquent en plus du taux selon le niveau technologique du projet, pour les récompenses des commandes comme pour les prix d'achat.</RC_TechFactorsTip>
+
+  <!-- EN: Example: an industrial project with 1000 research points pays about {0} as a commission and costs about {1} to buy. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <RC_Example>Exemple : un projet industriel de 1000 points de recherche rapporte environ {0} en commande et coûte environ {1} à l'achat.</RC_Example>
+
+  <!-- EN: Client: {0} -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_ProjectDescClient>Client : {0}</RC_ProjectDescClient>
+
+  <!-- EN: Reward: {0} -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_ProjectDescReward>Récompense : {0}</RC_ProjectDescReward>
+
+  <!-- EN: This project is removed from here once it is finished. -->
+  <!-- Contexte: Description / infobulle -->
+  <RC_ProjectDescFooter>Ce projet est retiré d'ici une fois terminé.</RC_ProjectDescFooter>
+
+  <!-- EN: This project builds on {0}, which you already know; it starts at {1} progress. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <RC_MirrorKnownNote>Ce projet s'appuie sur {0}, que vous connaissez déjà ; il démarre avec {1} de progression.</RC_MirrorKnownNote>
+
+  <!-- EN: Finishing this project advances {0} on your tech tree by {1}. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <RC_MirrorUnknownNote>Terminer ce projet fait progresser {0} de {1} dans votre arbre technologique.</RC_MirrorUnknownNote>
+
+  <!-- EN: {0} research progress advanced by {1}. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <RC_MessageMirrorProgress>Progression de {0} augmentée de {1}.</RC_MessageMirrorProgress>
+
+  <!-- EN: {0} no longer meets the research requirements. No mirror research progress was granted; the commission's silver reward is unaffected. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_MessageMirrorProgressBlocked>{0} ne remplit plus les conditions de recherche. Aucune progression miroir n'a été accordée ; la récompense en argent de la commande n'est pas touchée.</RC_MessageMirrorProgressBlocked>
+
+  <!-- EN: {0} is looking for someone to carry out a piece of research for them. Commissioned project: {1} ({2}, {3} research). -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} -->
+  <RC_QuestDescRFSIntro>{0} cherche quelqu'un pour effectuer une recherche à sa place. Projet commandé : {1} ({2}, {3} de recherche).</RC_QuestDescRFSIntro>
+
+  <!-- EN: Once accepted, the project appears on the research window's "Commissions" tab. Finish it within {0}. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_QuestDescRFSSteps>Une fois la commande acceptée, le projet apparaît dans l'onglet « Commandes » de la fenêtre de recherche. Terminez-le dans un délai de {0}.</RC_QuestDescRFSSteps>
+
+  <!-- EN: Within half a day of finishing, inspectors from {0} will visit the colony, stay about two hours to check the results and leave {1} as payment. Keep them safe while they are here. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <RC_QuestDescRFSInspection>Dans la demi-journée qui suit la fin du projet, des inspecteurs de {0} viendront à la colonie, resteront environ deux heures pour vérifier les résultats et laisseront {1} en paiement. Assurez leur sécurité pendant leur séjour.</RC_QuestDescRFSInspection>
+
+  <!-- EN: Once the research is finished, the {0} payment is dropped in immediately. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_QuestDescRFSDirect>Une fois la recherche terminée, le paiement de {0} est largué immédiatement.</RC_QuestDescRFSDirect>
+
+  <!-- EN: Research due in {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_ExpiryResearch>Recherche à rendre dans {0}</RC_ExpiryResearch>
+
+  <!-- EN: Finish the research before {0} -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_ExpiryResearchTip>Terminer la recherche avant {0}</RC_ExpiryResearchTip>
+
+  <!-- EN: Waiting for inspectors -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
+  <RC_ExpiryInspectionPending>En attente des inspecteurs</RC_ExpiryInspectionPending>
+
+  <!-- EN: Inspection in progress -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
+  <RC_ExpiryInspecting>Inspection en cours</RC_ExpiryInspecting>
+
+  <!-- EN: Commission {0} accepted. The project was added to the research window's "Commissions" tab. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_MessageCommissionAccepted>Commande {0} acceptée. Le projet a été ajouté à l'onglet « Commandes » de la fenêtre de recherche.</RC_MessageCommissionAccepted>
+
+  <!-- EN: Commission researched -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <RC_LetterLabelCommissionResearched>Commande achevée</RC_LetterLabelCommissionResearched>
+
+  <!-- EN: The commissioned project {1} is finished. Inspectors from {0} will arrive within half a day to check the results. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {1} {0} -->
+  <RC_LetterCommissionResearchedInspection>Le projet commandé {1} est terminé. Des inspecteurs de {0} arriveront dans la demi-journée pour vérifier les résultats.</RC_LetterCommissionResearchedInspection>
+
+  <!-- EN: The commissioned project {1} is finished. The {2} from {0} has been dropped in. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {1} {2} {0} -->
+  <RC_LetterCommissionResearchedDirect>Le projet commandé {1} est terminé. Les {2} de {0} ont été largués.</RC_LetterCommissionResearchedDirect>
+
+  <!-- EN: Inspectors arriving -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <RC_LetterLabelInspectorsComing>Arrivée des inspecteurs</RC_LetterLabelInspectorsComing>
+
+  <!-- EN: Inspectors from {0} are on their way to check the results of {1}. They will stay near the colony for {2} and leave {3} when they go.\n\nKeep them safe: if any of them is downed, captured or killed, the commission fails. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} -->
+  <RC_LetterInspectorsComing>Des inspecteurs de {0} sont en route pour vérifier les résultats de {1}. Ils resteront près de la colonie pendant {2} et laisseront {3} en partant.\n\nAssurez leur sécurité : si l'un d'eux est mis à terre, capturé ou tué, la commande échoue.</RC_LetterInspectorsComing>
+
+  <!-- EN: The inspectors from {0} are in position and checking the research (about {1}). -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <RC_MessageInspectorsArrived>Les inspecteurs de {0} sont en place et vérifient la recherche (environ {1}).</RC_MessageInspectorsArrived>
+
+  <!-- EN: Inspection passed -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <RC_LetterLabelInspectionPassed>Inspection réussie</RC_LetterLabelInspectionPassed>
+
+  <!-- EN: The inspectors from {0} confirmed the results of {2}, left {1} and set off home. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {0} {2} {1} -->
+  <RC_LetterInspectionPassed>Les inspecteurs de {0} ont confirmé les résultats de {2}, laissé {1} et sont repartis chez eux.</RC_LetterInspectionPassed>
+
+  <!-- EN: Commission failed -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <RC_LetterLabelCommissionFailed>Commande échouée</RC_LetterLabelCommissionFailed>
+
+  <!-- EN: The commissioned project {0} was not finished in time. The commission is cancelled. -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_FailDeadline>Le projet commandé {0} n'a pas été terminé à temps. La commande est annulée.</RC_FailDeadline>
+
+  <!-- EN: {0} is now hostile to you. The commission {1} is cancelled. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <RC_FailClientHostile>{0} vous est désormais hostile. La commande {1} est annulée.</RC_FailClientHostile>
+
+  <!-- EN: The commissioned project {0} no longer exists. The commission is cancelled. -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_FailProjectLost>Le projet commandé {0} n'existe plus. La commande est annulée.</RC_FailProjectLost>
+
+  <!-- EN: The inspectors from {0} came to harm. The commission {1} has failed. -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <RC_FailInspectorsHarmed>Il est arrivé malheur aux inspecteurs de {0}. La commande {1} a échoué.</RC_FailInspectorsHarmed>
+
+  <!-- EN: The inspectors from {0} left before finishing their inspection. The commission {1} has failed. -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <RC_FailInspectorsGone>Les inspecteurs de {0} sont partis avant la fin de leur inspection. La commande {1} a échoué.</RC_FailInspectorsGone>
+
+  <!-- EN: Paid when the commission is completed: {0}. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_RewardSilverTip>Payé à l'achèvement de la commande : {0}.</RC_RewardSilverTip>
+
+  <!-- EN: {0} +{1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <RC_RewardResearchProgress>{0} +{1}</RC_RewardResearchProgress>
+
+  <!-- EN: Finishing the commissioned project advances {0} by {1}. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <RC_RewardResearchProgressTip>Terminer le projet commandé fait progresser {0} de {1}.</RC_RewardResearchProgressTip>
+
+  <!-- EN: {0} says they have research you might be interested in: {1} ({2}). Their price is {3}. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} -->
+  <RC_QuestDescSFRIntro>{0} indique avoir une recherche qui pourrait vous intéresser : {1} ({2}). Son prix : {3}.</RC_QuestDescSFRIntro>
+
+  <!-- EN: Once accepted, send a caravan carrying {1} to {0}. Hand over the silver there and the research is yours at once. The deal must be done within {2}. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {1} {0} {2} -->
+  <RC_QuestDescSFRCaravan>Une fois l'offre acceptée, envoyez une caravane transportant {1} jusqu'à {0}. Remettez l'argent sur place, et la recherche est à vous aussitôt. L'affaire doit être conclue dans un délai de {2}.</RC_QuestDescSFRCaravan>
+
+  <!-- EN: Accepting immediately takes {0} from orbital trade beacon range and completes the research. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_QuestDescSFRDirect>Accepter prélève immédiatement {0} à portée d'une balise orbitale et achève la recherche.</RC_QuestDescSFRDirect>
+
+  <!-- EN: Research: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_RewardResearch>Recherche : {0}</RC_RewardResearch>
+
+  <!-- EN: Requires {0} within orbital trade beacon range -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_RequirementBeaconSilver>Nécessite {0} à portée d'une balise orbitale</RC_RequirementBeaconSilver>
+
+  <!-- EN: Delivery due in {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_ExpiryDelivery>Livraison à effectuer dans {0}</RC_ExpiryDelivery>
+
+  <!-- EN: Deliver the silver before {0} -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_ExpiryDeliveryTip>Livrer l'argent avant {0}</RC_ExpiryDeliveryTip>
+
+  <!-- EN: Pay for {0} -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <RC_CommandDeliverSilver>Payer {0}</RC_CommandDeliverSilver>
+
+  <!-- EN: Hand over {0} at this settlement and immediately receive the research {1}. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- Limite: ~99 car. (EN: 74) max=99 -->
+  <RC_CommandDeliverSilverDesc>Remettre {0} dans cette colonie et recevoir immédiatement la recherche {1}.</RC_CommandDeliverSilverDesc>
+
+  <!-- EN: Hand over {0} in exchange for the research {1}? -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- Limite: ~64 car. (EN: 47) max=64 -->
+  <RC_CommandDeliverSilverConfirm>Remettre {0} en échange de la recherche {1} ?</RC_CommandDeliverSilverConfirm>
+
+  <!-- EN: The caravan does not carry enough silver (needs {0}) -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_MessageCaravanLacksSilver>La caravane ne transporte pas assez d'argent (il faut {0})</RC_MessageCaravanLacksSilver>
+
+  <!-- EN: Research deal: {0}, pay {1} ({2} left) -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <RC_SettlementDealInspect>Achat de recherche : {0}, payer {1} ({2} restant)</RC_SettlementDealInspect>
+
+  <!-- EN: Research acquired -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <RC_LetterLabelResearchAcquired>Recherche acquise</RC_LetterLabelResearchAcquired>
+
+  <!-- EN: You paid {2} and received the research {1} from {0}. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {2} {1} {0} -->
+  <RC_LetterResearchAcquired>Vous avez payé {2} et reçu la recherche {1} de {0}.</RC_LetterResearchAcquired>
+
+  <!-- EN: Research deal failed -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <RC_LetterLabelPurchaseFailed>Achat de recherche échoué</RC_LetterLabelPurchaseFailed>
+
+  <!-- EN: The silver was not delivered in time. The deal for {0} is off. -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_FailDeliveryDeadline>L'argent n'a pas été livré à temps. L'affaire {0} est annulée.</RC_FailDeliveryDeadline>
+
+  <!-- EN: {0} is now hostile to you. The deal for {1} is off. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <RC_FailSellerHostile>{0} vous est désormais hostile. L'affaire {1} est annulée.</RC_FailSellerHostile>
+
+  <!-- EN: The settlement no longer exists. The deal for {0} is off. -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_FailSettlementGone>La colonie n'existe plus. L'affaire {0} est annulée.</RC_FailSettlementGone>
+
+  <!-- EN: Not enough silver within orbital trade beacon range (needs {0}). The deal is off. -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_FailNoBeaconSilver>Pas assez d'argent à portée d'une balise orbitale (il faut {0}). L'affaire est annulée.</RC_FailNoBeaconSilver>
+
+  <!-- EN: {0} has already been researched. The related deal is cancelled. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_MessagePurchaseObsolete>{0} a déjà été recherché. L'affaire correspondante est annulée.</RC_MessagePurchaseObsolete>
+
+  <!-- EN: This research is not currently available for purchase. Special research cannot be traded; ordinary research requires its prerequisites, a powered research bench and all required facilities and unlocks. -->
+  <RC_ResearchNotPurchasableNow>Cette recherche n'est pas disponible à l'achat pour le moment. Les recherches spéciales ne s'échangent pas ; une recherche ordinaire nécessite ses prérequis, un poste de recherche alimenté et toutes les installations et déblocages requis.</RC_ResearchNotPurchasableNow>
+
+  <!-- EN: No safe, unroofed landing spot is available. {0} is held for delivery and will be sent when a suitable spot becomes available. -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_SilverDeliveryPending>Aucun point d'atterrissage sûr et sans toit n'est disponible. {0} est mis de côté et sera envoyé dès qu'un endroit convenable sera libre.</RC_SilverDeliveryPending>
+
+  <!-- EN: The pending payment of {0} has been sent by drop pod. -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_SilverDeliveryResumed>Le paiement en attente de {0} a été envoyé par capsule de largage.</RC_SilverDeliveryResumed>
+
+  <!-- EN: Research agency -->
+  <!-- Contexte: Option / entrée de menu -->
+  <RC_CommsOption>Agence de recherche</RC_CommsOption>
+
+  <!-- EN: {0}: Working together on research? Go on. -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_CommsIntro>{0} : Travailler ensemble sur une recherche ? Je vous écoute.</RC_CommsIntro>
+
+  <!-- EN: Request research: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_CommsRequestCurrent>Demander une recherche : {0}</RC_CommsRequestCurrent>
+
+  <!-- EN: Request your current research project -->
+  <RC_CommsRequestCurrentNone>Demander votre projet de recherche actuel</RC_CommsRequestCurrentNone>
+
+  <!-- EN: Ask whether they need research done -->
+  <RC_CommsAskNeed>Demander s'ils ont besoin d'une recherche</RC_CommsAskNeed>
+
+  <!-- EN: No research project in progress -->
+  <RC_CommsNoCurrentProject>Aucun projet de recherche en cours</RC_CommsNoCurrentProject>
+
+  <!-- EN: This project cannot be obtained through trade -->
+  <RC_CommsProjectNotTradeable>Ce projet ne peut pas s'obtenir par le commerce</RC_CommsProjectNotTradeable>
+
+  <!-- EN: {0}'s tech level ({1}) is too low to provide this project -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <RC_CommsTechTooHigh>Le niveau technologique de {0} ({1}) est trop bas pour fournir ce projet</RC_CommsTechTooHigh>
+
+  <!-- EN: This research is already being traded -->
+  <RC_CommsAlreadyOffered>Cette recherche fait déjà l'objet d'un échange</RC_CommsAlreadyOffered>
+
+  <!-- EN: {0} has no settlement your caravans can reach -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_CommsNoSettlement>{0} n'a aucune colonie que vos caravanes peuvent atteindre</RC_CommsNoSettlement>
+
+  <!-- EN: Can ask again in {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_CommsCooldown>Nouvelle demande possible dans {0}</RC_CommsCooldown>
+
+  <!-- EN: The colony has no research bench -->
+  <RC_CommsNoBench>La colonie n'a pas de poste de recherche</RC_CommsNoBench>
+
+  <!-- EN: {0}: Sorry, we can't spare anyone for that right now. Maybe another time. -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_CommsRefused>{0} : Désolé, nous ne pouvons libérer personne pour ça en ce moment. Une autre fois, peut-être.</RC_CommsRefused>
+
+  <!-- EN: {0}: We can't arrange that at the moment. Call us again later. -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_CommsUnavailable>{0} : Nous ne pouvons pas organiser ça pour le moment. Rappelez-nous plus tard.</RC_CommsUnavailable>
+
+  <!-- EN: {0}: As it happens, we know that one. We've sent you our terms. -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_CommsAcceptedPurchase>{0} : Justement, celle-là, nous la connaissons. Nous vous avons envoyé nos conditions.</RC_CommsAcceptedPurchase>
+
+  <!-- EN: {0}: We do have some research that needs doing. The details are on their way. -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_CommsAcceptedCommission>{0} : Nous avons effectivement une recherche à faire faire. Les détails sont en route.</RC_CommsAcceptedCommission>
+
+  <!-- EN: View research commissions -->
+  <RC_OpenTerminal>Voir les commandes de recherche</RC_OpenTerminal>
+
+  <!-- EN: Research commission terminal -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~39 car. (EN: 28) max=39 -->
+  <RC_TerminalTitle>Terminal des commandes de recherche</RC_TerminalTitle>
+
+  <!-- EN: Trade research with non-hostile factions -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~54 car. (EN: 40) max=54 -->
+  <RC_TerminalSubtitle>Échanger des recherches avec les factions non hostiles</RC_TerminalSubtitle>
+
+  <!-- EN: tribal transit fee {0} deducted -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_FeeDeducted>frais d'intermédiaire tribal de {0} déduits</RC_FeeDeducted>
+
+  <!-- EN: incl. tribal transit fee {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_FeeIncluded>frais d'intermédiaire tribal de {0} inclus</RC_FeeIncluded>
+
+  <!-- EN: Base reward {0}. The client is a tribe, so a middleman relays the deal and keeps {2} ({1}). -->
+  <!-- Conserver tels quels : {0} {2} {1} -->
+  <RC_FeeTipReward>Récompense de base : {0}. Le client est une tribu : un intermédiaire relaie l'affaire et garde {2} ({1}).</RC_FeeTipReward>
+
+  <!-- EN: Base price {0}. The seller is a tribe, so a middleman relays the deal and charges {2} extra ({1}). -->
+  <!-- Conserver tels quels : {0} {2} {1} -->
+  <RC_FeeTipPrice>Prix de base : {0}. Le vendeur est une tribu : un intermédiaire relaie l'affaire et prélève {2} de plus ({1}).</RC_FeeTipPrice>
+
+  <!-- EN: The results of {0} were uploaded to {1}. After the {3} tribal transit fee, the {2} reward has been dropped in. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {0} {1} {3} {2} -->
+  <RC_LetterUploadCompleteFee>Les résultats de {0} ont été envoyés à {1}. Après déduction des {3} de frais d'intermédiaire tribal, la récompense de {2} a été larguée.</RC_LetterUploadCompleteFee>
+
+  <!-- EN: This includes a {0} tribal transit fee. -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_DownloadConfirmFee>Ceci comprend {0} de frais d'intermédiaire tribal.</RC_DownloadConfirmFee>
+
+  <!-- EN: Classic mode is active; only unfinished extended mode commissions and downloads are kept here. -->
+  <RC_TerminalClassicLeftover>Le mode classique est actif ; seuls les commandes et téléchargements du mode étendu non terminés sont conservés ici.</RC_TerminalClassicLeftover>
+
+  <!-- EN: Silver in beacon range -->
+  <RC_BeaconSilverCaption>Argent à portée des balises</RC_BeaconSilverCaption>
+
+  <!-- EN: Silver within range of powered orbital trade beacons on this map. Purchases are paid from here; commission rewards land on safe, unroofed ground in or as close as possible to the home area. -->
+  <!-- Contexte: Infobulle -->
+  <RC_BeaconSilverTip>L'argent à portée des balises orbitales alimentées de cette carte. Les achats sont payés avec cet argent ; les récompenses des commandes atterrissent sur un sol sûr et sans toit, dans la zone principale ou au plus près.</RC_BeaconSilverTip>
+
+  <!-- EN: No powered beacon -->
+  <RC_NoBeacon>Aucune balise alimentée</RC_NoBeacon>
+
+  <!-- EN: Commissions ({0}) -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_TabOffers>Commandes ({0})</RC_TabOffers>
+
+  <!-- EN: Research market -->
+  <RC_TabMarket>Marché de la recherche</RC_TabMarket>
+
+  <!-- EN: In progress ({0}) -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_TabActive>En cours ({0})</RC_TabActive>
+
+  <!-- EN: Active commissions: {0}/{1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <RC_ActiveCount>Commandes actives : {0}/{1}</RC_ActiveCount>
+
+  <!-- EN: New commissions in about {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_NextOffers>Nouvelles commandes dans environ {0}</RC_NextOffers>
+
+  <!-- EN: No commissions available right now. New ones come in from time to time. -->
+  <RC_NoOffers>Aucune commande disponible pour le moment. De nouvelles arrivent de temps en temps.</RC_NoOffers>
+
+  <!-- EN: Client: {0} · {1} research · {2} to finish -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <RC_OfferDetails>Client : {0} · {1} de recherche · {2} pour terminer</RC_OfferDetails>
+
+  <!-- EN: Withdrawn in {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_OfferExpires>Retirée dans {0}</RC_OfferExpires>
+
+  <!-- EN: Once accepted, the project appears on the research window's "Commissions" tab. Finish it within {0}, then come back here to upload the results and collect the reward. -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_OfferTipSteps>Une fois la commande acceptée, le projet apparaît dans l'onglet « Commandes » de la fenêtre de recherche. Terminez-le dans un délai de {0}, puis revenez ici envoyer les résultats et toucher la récompense.</RC_OfferTipSteps>
+
+  <!-- EN: Reward -->
+  <RC_Reward>Récompense</RC_Reward>
+
+  <!-- EN: Accept -->
+  <!-- Auto (mémoire de traduction, autre mod : akaired.rimworldcourier) : à relire -->
+  <RC_Accept>Accepter</RC_Accept>
+
+  <!-- EN: Too many active commissions (max {0}) -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_TooManyActive>Trop de commandes actives ({0} max.)</RC_TooManyActive>
+
+  <!-- EN: {0} cannot commission anything right now -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_ClientUnavailable>{0} ne peut rien commander pour le moment</RC_ClientUnavailable>
+
+  <!-- EN: Only projects whose prerequisites are done and that a non-hostile faction knows are listed. -->
+  <RC_MarketInfo>Seuls sont listés les projets dont les prérequis sont terminés et qu'une faction non hostile connaît.</RC_MarketInfo>
+
+  <!-- EN: {0} research left · Seller: {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <RC_MarketDetails>{0} de recherche restante · Vendeur : {1}</RC_MarketDetails>
+
+  <!-- EN: No matching research. -->
+  <RC_MarketNoMatch>Aucune recherche correspondante.</RC_MarketNoMatch>
+
+  <!-- EN: No research for sale right now. -->
+  <RC_NoMarket>Aucune recherche à vendre pour le moment.</RC_NoMarket>
+
+  <!-- EN: Price -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.usac.core) : à relire -->
+  <RC_Price>Prix</RC_Price>
+
+  <!-- EN: Download -->
+  <RC_Download>Télécharger</RC_Download>
+
+  <!-- EN: Downloading -->
+  <RC_Downloading>Téléchargement</RC_Downloading>
+
+  <!-- EN: Pay {1} to download “{0}” from {2}? -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <!-- Conserver tels quels : {1} {0} {2} -->
+  <RC_DownloadConfirm>Payer {1} pour télécharger « {0} » auprès de {2} ?</RC_DownloadConfirm>
+
+  <!-- EN: Already downloading -->
+  <RC_AlreadyDownloading>Déjà en téléchargement</RC_AlreadyDownloading>
+
+  <!-- EN: This commission offer has expired or is no longer available. -->
+  <RC_OfferUnavailable>Cette offre de commande a expiré ou n'est plus disponible.</RC_OfferUnavailable>
+
+  <!-- EN: Not enough silver in beacon range (needs {0}) -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_NotEnoughSilver>Pas assez d'argent à portée des balises (il faut {0})</RC_NotEnoughSilver>
+
+  <!-- EN: No commissions or downloads in progress. -->
+  <RC_NoActive>Aucune commande ni aucun téléchargement en cours.</RC_NoActive>
+
+  <!-- EN: Researching -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <RC_StatusResearching>Recherche en cours</RC_StatusResearching>
+
+  <!-- EN: Ready to upload -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <RC_StatusReadyToUpload>Prêt à envoyer</RC_StatusReadyToUpload>
+
+  <!-- EN: Uploading -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <RC_StatusUploading>Envoi</RC_StatusUploading>
+
+  <!-- EN: Client: {0} · {1} left -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <RC_ActiveDetails>Client : {0} · {1} restant</RC_ActiveDetails>
+
+  <!-- EN: Client: {0} · Research done, upload to get paid -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_ActiveDetailsDone>Client : {0} · Recherche terminée, envoyez-la pour être payé</RC_ActiveDetailsDone>
+
+  <!-- EN: Click to show this project in the research window -->
+  <RC_ClickToShowInResearch>Cliquez pour afficher ce projet dans la fenêtre de recherche</RC_ClickToShowInResearch>
+
+  <!-- EN: Research this -->
+  <RC_SetCurrent>Rechercher ceci</RC_SetCurrent>
+
+  <!-- EN: Researching -->
+  <RC_IsCurrent>Recherche en cours</RC_IsCurrent>
+
+  <!-- EN: Already the current research project -->
+  <RC_IsCurrentResearch>Déjà le projet de recherche actuel</RC_IsCurrentResearch>
+
+  <!-- EN: This project cannot be researched right now -->
+  <RC_CannotResearchNow>Ce projet ne peut pas être recherché pour le moment</RC_CannotResearchNow>
+
+  <!-- EN: Upload -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <RC_Upload>Envoyer</RC_Upload>
+
+  <!-- EN: Abandon -->
+  <RC_Abandon>Abandonner</RC_Abandon>
+
+  <!-- EN: Abandon the commission {0}? The project and its research progress will be deleted. -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_AbandonConfirm>Abandonner la commande {0} ? Le projet et sa progression seront supprimés.</RC_AbandonConfirm>
+
+  <!-- EN: Commission {0} abandoned. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_MessageCommissionAbandoned>Commande {0} abandonnée.</RC_MessageCommissionAbandoned>
+
+  <!-- EN: {0} · about {1} s -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <RC_TransferProgress>{0} · environ {1} s</RC_TransferProgress>
+
+  <!-- EN: Download: {0} -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <RC_DownloadTitle>Téléchargement : {0}</RC_DownloadTitle>
+
+  <!-- EN: Seller: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_DownloadDetails>Vendeur : {0}</RC_DownloadDetails>
+
+  <!-- EN: Paid -->
+  <RC_Paid>Payé</RC_Paid>
+
+  <!-- EN: The project {1} commissioned by {0} is finished. Upload the results at the research commission terminal to collect {2}. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {1} {0} {2} -->
+  <RC_LetterTerminalResearchDone>Le projet {1} commandé par {0} est terminé. Envoyez les résultats depuis le terminal des commandes de recherche pour toucher {2}.</RC_LetterTerminalResearchDone>
+
+  <!-- EN: Upload complete -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <RC_LetterLabelUploadComplete>Envoi terminé</RC_LetterLabelUploadComplete>
+
+  <!-- EN: The results of {0} were uploaded to {1}. The {2} reward has been dropped in. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <RC_LetterUploadComplete>Les résultats de {0} ont été envoyés à {1}. La récompense de {2} a été larguée.</RC_LetterUploadComplete>
+
+  <!-- EN: Download complete -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <RC_LetterLabelDownloadComplete>Téléchargement terminé</RC_LetterLabelDownloadComplete>
+
+  <!-- EN: The research {0} downloaded from {1} is complete. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <RC_LetterDownloadComplete>La recherche {0} téléchargée auprès de {1} est terminée.</RC_LetterDownloadComplete>
+
+  <!-- EN: {0} was researched before the download finished. {1} refunded. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <RC_MessageDownloadRefund>{0} a été recherché avant la fin du téléchargement. {1} remboursé.</RC_MessageDownloadRefund>
+
+  <!-- EN: {0} no longer meets the purchase requirements, or its seller is unavailable. The download was cancelled and {1} refunded. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <RC_MessageDownloadUnavailableRefund>{0} ne remplit plus les conditions d'achat, ou son vendeur n'est pas disponible. Le téléchargement a été annulé et {1} remboursé.</RC_MessageDownloadUnavailableRefund>
+
+  <!-- EN: Offer slots: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_OfferCapacity>Emplacements d'offres : {0}</RC_OfferCapacity>
+
+  <!-- EN: The offer list and each refresh scale with the number of factions in the save: {0} factions right now, x{1}, about {2} new offers per refresh. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <RC_OfferCapacityTip>La liste d'offres et chaque renouvellement dépendent du nombre de factions de la partie : {0} factions actuellement, x{1}, soit environ {2} nouvelles offres par renouvellement.</RC_OfferCapacityTip>
+
+  <!-- EN: Tendency -->
+  <RC_TendencyCaption>Tendance</RC_TendencyCaption>
+
+  <!-- EN: {0}: {1}.\n\nWhen chosen, later refreshes bring only this tier: higher tiers mean more research and tighter deadlines, but much better pay. Offers already listed keep their terms. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <RC_TendencyChipTip>{0} : {1}.\n\nUne fois choisie, les renouvellements suivants n'apportent que ce palier : un palier plus élevé signifie plus de recherche et des délais plus serrés, mais une bien meilleure paie. Les offres déjà affichées gardent leurs conditions.</RC_TendencyChipTip>
+
+  <!-- EN: Standard -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <RC_Tendency_Standard>Standard</RC_Tendency_Standard>
+
+  <!-- EN: Challenge -->
+  <RC_Tendency_Challenge>Défi</RC_Tendency_Challenge>
+
+  <!-- EN: Breakthrough -->
+  <RC_Tendency_Breakthrough>Percée</RC_Tendency_Breakthrough>
+
+  <!-- EN: regular research amount, deadline and pay -->
+  <!-- Contexte: Description / infobulle -->
+  <RC_TendencyDesc_Standard>quantité de recherche, délai et paie normaux</RC_TendencyDesc_Standard>
+
+  <!-- EN: research x{0}, tighter deadline, pay x{1} -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <RC_TendencyDesc_Harder>recherche x{0}, délai plus serré, paie x{1}</RC_TendencyDesc_Harder>
+
+  <!-- EN: Commission tendency set to {0}. It applies from the next refresh. -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_TendencyChanged>Tendance de commande réglée sur {0}. Elle s'applique dès le prochain renouvellement.</RC_TendencyChanged>
+
+  <!-- EN: Commission tendency cleared. From the next refresh, offers mix all three tiers. -->
+  <RC_TendencyCleared>Tendance de commande effacée. Dès le prochain renouvellement, les offres mélangent les trois paliers.</RC_TendencyCleared>
+
+  <!-- EN: Click again to clear the tendency; later offers then mix all three tiers. -->
+  <RC_TendencyChipTipClear>Cliquez à nouveau pour effacer la tendance ; les offres suivantes mélangeront alors les trois paliers.</RC_TendencyChipTipClear>
+
+  <!-- EN: No tendency chosen: later offers mix all three tiers, standard ones most often. -->
+  <RC_TendencyChipTipMixed>Aucune tendance choisie : les offres suivantes mélangent les trois paliers, le palier standard le plus souvent.</RC_TendencyChipTipMixed>
+
+  <!-- EN: Tendency: {0} ({1}) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <RC_OfferTendencyLine>Tendance : {0} ({1})</RC_OfferTendencyLine>
+
+  <!-- EN: Classic: reset cooldowns -->
+  <RC_DevActionResetCooldowns>Classique : réinitialiser les temps de recharge</RC_DevActionResetCooldowns>
+
+  <!-- EN: Classic: inspectors arrive -->
+  <RC_DevActionArriveNow>Classique : arrivée des inspecteurs</RC_DevActionArriveNow>
+
+  <!-- EN: Extended: refresh offers -->
+  <RC_DevActionRefreshOffers>Étendu : renouveler les offres</RC_DevActionRefreshOffers>
+
+  <!-- EN: Research agency cooldowns reset for all factions ({0} were running). -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_DebugCooldownsReset>Temps de recharge de l'agence de recherche réinitialisés pour toutes les factions ({0} en cours).</RC_DebugCooldownsReset>
+
+  <!-- EN: Dev: inspectors arrive now -->
+  <RC_DebugArriveNow>Dév. : arrivée immédiate des inspecteurs</RC_DebugArriveNow>
+
+  <!-- EN: {0} inspection team(s) arrived immediately. -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_DebugInspectorsArrived>{0} équipe(s) d'inspection arrivée(s) immédiatement.</RC_DebugInspectorsArrived>
+
+  <!-- EN: No inspection is pending. -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
+  <RC_DebugNoPendingInspection>Aucune inspection en attente.</RC_DebugNoPendingInspection>
+
+  <!-- EN: Commission offers refreshed: {0} available. -->
+  <!-- Conserver tels quels : {0} -->
+  <RC_DebugOffersRefreshed>Offres de commande renouvelées : {0} disponible(s).</RC_DebugOffersRefreshed>
+
+  <!-- EN: (Debug) Reset research agency cooldown -->
+  <RC_DebugResetCooldown>(Débogage) Réinitialiser le temps de recharge de l'agence de recherche</RC_DebugResetCooldown>
+
+  <!-- EN: Dev: refresh offers -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <RC_DebugRefreshOffersButton>Dév. : renouveler les offres</RC_DebugRefreshOffersButton>
+
+</LanguageData>

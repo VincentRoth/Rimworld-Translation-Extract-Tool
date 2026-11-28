@@ -1,0 +1,84 @@
+﻿Mod : Vanilla Factions Expanded - Empire [oskarpotocki.vfe.empire]  — version jeu 1.6
+Entrées defs : 579, Keyed : 138
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Cooking Expanded, Vanilla Cooking Expanded - Sushi, Vanilla Factions Expanded - Deserters, Vanilla Furniture Expanded - Art, Vanilla Furniture Expanded, Vanilla Furniture Expanded - Spacer Module, Vanilla Factions Expanded - Medieval 2, Vanilla Furniture Expanded - Medical Module, Vanilla Psycasts Expanded, Vanilla Weapons Expanded - Coilguns
+Note : Defs du mod : 577 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 2
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 30 entrées en plus du mod seul
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+    95  ThingDef
+    90  PawnKindDef
+    58  RoyalTitlePermitDef
+    42  VFEEmpire.HonorDef
+    38  ThoughtDef
+    36  QuestScriptDef
+    35  RitualOutcomeEffectDef
+    27  RoyalTitleDef
+    21  VFEEmpire.TitheTypeDef
+    16  AbilityDef
+    15  FactionDef
+    15  RitualBehaviorDef
+    14  JobDef
+    12  HediffDef
+    12  ResearchProjectDef
+     8  VFEEmpire.RoyaltyTabDef
+     8  PreceptDef
+     7  ScenarioDef
+     6  DamageDef
+     6  RaidStrategyDef
+     2  InteractionDef
+     2  RoomRoleDef
+     2  ScenPartDef
+     2  StorytellerDef
+     2  TerrainDef
+     2  ToolCapacityDef
+     1  HistoryEventDef
+     1  IncidentDef
+     1  JoyKindDef
+     1  MainButtonDef
+     1  TransportShipDef
+     1  ExpectationDef
+
+== Types de def introuvables (DLL absente ?) ==
+  AchievementsExpanded.AchievementTabDef (mod vanillaexpanded.vcooke) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementDef (mod vanillaexpanded.vcooke) : type introuvable, repli sur les champs usuels
+  VSE.Expertise.ExpertiseDef (mod vanillaexpanded.vcooke) : type introuvable, repli sur les champs usuels
+  VCE_Fishing.BiomeTempDef (mod vanillaexpanded.vcef) : type introuvable, repli sur les champs usuels
+  VCE_Fishing.FishableTerrainDef (mod vanillaexpanded.vcef) : type introuvable, repli sur les champs usuels
+  VCE_Fishing.FishDef (mod vanillaexpanded.vcef) : type introuvable, repli sur les champs usuels
+
+== Champs texte non marqués ignorés (top 40) ==
+     126  RoomRequirement_ForbiddenBuildings.buildingTags
+      74  ApparelRequirement.requiredTags
+      74  ApparelRequirement.allowedTags
+      72  RoomRequirement_TerrainWithTags.tags
+      64  SpecificApparelRequirement.requiredTag
+      30  StorytellerCompProperties.enableIfAnyModActive
+      29  BackstoryCategoryFilter.categories
+      26  TagChance.tag
+      18  RoyalTitleDef.decreeTags
+      18  RoyalTitleDefExtension.iconPath
+      18  RoyalTitleDefExtension.greyIconPath
+      14  TitheTypeDef.iconPath
+      10  SymbolDef.thing
+      10  SymbolDef.stuff
+       8  PreceptDef.iconPath
+       6  SkyfallerProperties.shadow
+       4  JobGiver_GotoTravelDestination.ritualTagOnArrival
+       4  TitheTypeDef.resourceLabelPlural
+       4  ScenPart_PlanetLayer.tag
+       2  StructureLayoutDef.roofGrid
+       2  StructureLayoutDef.terrainGrid
+       2  StructureLayoutDef.modRequirements
+       2  MainButtonDef.iconPath
+       2  StageEndTrigger_RoleTagSet.roleIds
+       2  RitualOutcomeComp_ThroneForRole.roleId
+       2  StorytellerCompProperties.disableIfAnyModActive
+       2  ThingDef.replaceTags
+       1  ForcedFactionData.factionDisabledAtWorldGenerationMessage
+
+== Avertissements ==
+  ParentName introuvable : DukeBase (def RoyalTitleDef/)
+  ParentName introuvable : ConsulBase (def RoyalTitleDef/)
+  ParentName introuvable : StellarchBase (def RoyalTitleDef/)
+  ParentName introuvable : StellarchBase (def RoyalTitleDef/VFEE_HighStellarch)

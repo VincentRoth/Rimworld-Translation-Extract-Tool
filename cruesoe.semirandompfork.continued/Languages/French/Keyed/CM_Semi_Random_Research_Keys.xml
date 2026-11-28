@@ -1,0 +1,811 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Prohibit normal project selection -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~45 car. (EN: 33) max=45 -->
+  <CM_Semi_Random_Research_Setting_Feature_Enabled_Label>Interdire le choix normal des projets</CM_Semi_Random_Research_Setting_Feature_Enabled_Label>
+
+  <!-- EN: If disabled, the player may change research to anything, allowing them to circumvent the main feature when desired. -->
+  <!-- Contexte: Description / infobulle -->
+  <CM_Semi_Random_Research_Setting_Feature_Enabled_Description>Si désactivé, le joueur peut passer à n'importe quelle recherche et contourner la fonction principale quand il le souhaite.</CM_Semi_Random_Research_Setting_Feature_Enabled_Description>
+
+  <!-- EN: Reroll all choices every time -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~40 car. (EN: 29) max=40 -->
+  <CM_Semi_Random_Research_Setting_Reroll_All_Every_Time_Label>Retirer tous les choix à chaque fois</CM_Semi_Random_Research_Setting_Reroll_All_Every_Time_Label>
+
+  <!-- EN: If disabled, projects that are not selected will stay in the list until researched. -->
+  <!-- Contexte: Description / infobulle -->
+  <CM_Semi_Random_Research_Setting_Reroll_All_Every_Time_Description>Si désactivé, les projets non choisis restent dans la liste jusqu'à leur recherche.</CM_Semi_Random_Research_Setting_Reroll_All_Every_Time_Description>
+
+  <!-- EN: Allow manual rerolls -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <CM_Semi_Random_Research_Setting_Manual_Reroll_Label>Autoriser les nouveaux tirages manuels</CM_Semi_Random_Research_Setting_Manual_Reroll_Label>
+
+  <!-- EN: Whether the Reroll button in the research tab can replace the projects you are being offered. -->
+  <!-- Contexte: Description / infobulle -->
+  <CM_Semi_Random_Research_Setting_Manual_Reroll_Description>Indique si le bouton Nouveau tirage de l'onglet Recherche peut remplacer les projets proposés.</CM_Semi_Random_Research_Setting_Manual_Reroll_Description>
+
+  <!-- EN: Never -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : mse2.core) : à relire -->
+  <CM_Semi_Random_Research_Setting_Manual_Reroll_None_Label>Jamais</CM_Semi_Random_Research_Setting_Manual_Reroll_None_Label>
+
+  <!-- EN: The player cannot manually force a reroll of the available options. -->
+  <!-- Contexte: Description / infobulle -->
+  <CM_Semi_Random_Research_Setting_Manual_Reroll_None_Description>Le joueur ne peut pas forcer un nouveau tirage des options proposées.</CM_Semi_Random_Research_Setting_Manual_Reroll_None_Description>
+
+  <!-- EN: Once -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <CM_Semi_Random_Research_Setting_Manual_Reroll_Once_Label>Une fois</CM_Semi_Random_Research_Setting_Manual_Reroll_Once_Label>
+
+  <!-- EN: The player can force a reroll of the available projects once. A new reroll is gained every time a project is completed. -->
+  <!-- Contexte: Description / infobulle -->
+  <CM_Semi_Random_Research_Setting_Manual_Reroll_Once_Description>Le joueur peut forcer une fois un nouveau tirage des projets proposés. Un nouveau tirage est regagné à chaque projet terminé.</CM_Semi_Random_Research_Setting_Manual_Reroll_Once_Description>
+
+  <!-- EN: Always -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : mse2.core) : à relire -->
+  <CM_Semi_Random_Research_Setting_Manual_Reroll_Always_Label>Toujours</CM_Semi_Random_Research_Setting_Manual_Reroll_Always_Label>
+
+  <!-- EN: The player can force a reroll of the available projects at any time. -->
+  <!-- Contexte: Description / infobulle -->
+  <CM_Semi_Random_Research_Setting_Manual_Reroll_Always_Description>Le joueur peut forcer un nouveau tirage des projets proposés à tout moment.</CM_Semi_Random_Research_Setting_Manual_Reroll_Always_Description>
+
+  <!-- EN: Available project count -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <CM_Semi_Random_Research_Setting_Available_Projects_Count_Label>Nombre de projets proposés</CM_Semi_Random_Research_Setting_Available_Projects_Count_Label>
+
+  <!-- EN: The number of research projects offered to choose from. -->
+  <!-- Contexte: Description / infobulle -->
+  <CM_Semi_Random_Research_Setting_Available_Projects_Count_Description>Nombre de projets de recherche proposés au choix.</CM_Semi_Random_Research_Setting_Available_Projects_Count_Description>
+
+  <!-- EN: Complete lowest tech level first -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~44 car. (EN: 32) max=44 -->
+  <CM_Semi_Random_Research_Setting_Force_Lowest_Tech_Level_Label>Terminer d'abord le niveau technologique le plus bas</CM_Semi_Random_Research_Setting_Force_Lowest_Tech_Level_Label>
+
+  <!-- EN: If enabled, all projects come from the lowest tech level available, so it must be completed before projects from the next level are offered. -->
+  <!-- Contexte: Description / infobulle -->
+  <CM_Semi_Random_Research_Setting_Force_Lowest_Tech_Level_Description>Si activé, tous les projets viennent du plus bas niveau technologique disponible, qui doit être terminé avant que ceux du niveau suivant soient proposés.</CM_Semi_Random_Research_Setting_Force_Lowest_Tech_Level_Description>
+
+  <!-- EN: Restrict to faction tech level -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~41 car. (EN: 30) max=41 -->
+  <CM_Semi_Random_Research_Setting_Restrict_To_Faction_Tech_Level_Label>Limiter au niveau technologique de la faction</CM_Semi_Random_Research_Setting_Restrict_To_Faction_Tech_Level_Label>
+
+  <!-- EN: If enabled, only projects at or below the player faction's tech level are offered. -->
+  <!-- Contexte: Description / infobulle -->
+  <CM_Semi_Random_Research_Setting_Restrict_To_Faction_Tech_Level_Description>Si activé, seuls les projets de niveau technologique inférieur ou égal à celui de la faction du joueur sont proposés.</CM_Semi_Random_Research_Setting_Restrict_To_Faction_Tech_Level_Description>
+
+  <!-- EN: Allow one higher tech project -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~40 car. (EN: 29) max=40 -->
+  <CM_Semi_Random_Research_Setting_Allow_One_Higher_Tech_Project_Label>Autoriser un projet de niveau supérieur</CM_Semi_Random_Research_Setting_Allow_One_Higher_Tech_Project_Label>
+
+  <!-- EN: If enabled, one offered project may be above the tech level limit. -->
+  <!-- Contexte: Description / infobulle -->
+  <CM_Semi_Random_Research_Setting_Allow_One_Higher_Tech_Project_Description>Si activé, un des projets proposés peut dépasser la limite de niveau technologique.</CM_Semi_Random_Research_Setting_Allow_One_Higher_Tech_Project_Description>
+
+  <!-- EN: Allow switching between choices -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~43 car. (EN: 31) max=43 -->
+  <CM_Semi_Random_Research_Setting_Allow_Switching_Research_Label>Autoriser à changer de choix</CM_Semi_Random_Research_Setting_Allow_Switching_Research_Label>
+
+  <!-- EN: If enabled, the other choices stay available after one is selected. The choices still reroll after a project is finished (if rerolling is enabled). -->
+  <!-- Contexte: Description / infobulle -->
+  <CM_Semi_Random_Research_Setting_Allow_Switching_Research_Description>Si activé, les autres choix restent disponibles après en avoir choisi un. Les choix sont quand même retirés après un projet terminé (si les nouveaux tirages sont activés).</CM_Semi_Random_Research_Setting_Allow_Switching_Research_Description>
+
+  <!-- EN: Suppress projects for this many rerolls -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~53 car. (EN: 39) max=53 -->
+  <CM_Semi_Random_Research_Setting_Prevent_Rerolled_From_Appearing_Label>Écarter les projets pendant ce nombre de tirages</CM_Semi_Random_Research_Setting_Prevent_Rerolled_From_Appearing_Label>
+
+  <!-- EN: Prevents projects from reappearing as choices for this many rerolls. If nothing else could be offered, they may be offered again sooner. Completing a project also counts as a reroll. -->
+  <!-- Contexte: Description / infobulle -->
+  <CM_Semi_Random_Research_Setting_Prevent_Rerolled_From_Appearing_Description>Empêche les projets de revenir parmi les choix pendant ce nombre de tirages. Si rien d'autre ne pouvait être proposé, ils peuvent revenir plus tôt. Terminer un projet compte aussi comme un tirage.</CM_Semi_Random_Research_Setting_Prevent_Rerolled_From_Appearing_Description>
+
+  <!-- EN: Has no effect while manual rerolls are set to Never and "Reroll all choices every time" is off. -->
+  <!-- Contexte: Infobulle -->
+  <CM_Semi_Random_Research_Setting_Prevent_Rerolled_LockedTip>Sans effet tant que les tirages manuels sont réglés sur Jamais et que « Retirer tous les choix à chaque fois » est désactivé.</CM_Semi_Random_Research_Setting_Prevent_Rerolled_LockedTip>
+
+  <!-- EN: Offer choices if they are partially researched -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~62 car. (EN: 46) max=62 -->
+  <CM_Semi_Random_Research_Setting_Progress_Adds_Choice_Label>Proposer les projets partiellement recherchés</CM_Semi_Random_Research_Setting_Progress_Adds_Choice_Label>
+
+  <!-- EN: How partially researched projects are handled. A book is one way to get a partially researched project. -->
+  <!-- Contexte: Description / infobulle -->
+  <CM_Semi_Random_Research_Setting_Progress_Adds_Choice_Description>Traitement des projets partiellement recherchés. Un livre est un moyen d'obtenir un projet partiellement recherché.</CM_Semi_Random_Research_Setting_Progress_Adds_Choice_Description>
+
+  <!-- EN: Always -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : mse2.core) : à relire -->
+  <CM_Semi_Random_Research_Setting_Progress_Adds_Choice_Always_Label>Toujours</CM_Semi_Random_Research_Setting_Progress_Adds_Choice_Always_Label>
+
+  <!-- EN: Partially completed projects get no special treatment. They only appear if the randomizer selects them. -->
+  <!-- Contexte: Description / infobulle -->
+  <CM_Semi_Random_Research_Setting_Progress_Adds_Choice_Always_Description>Les projets partiellement terminés n'ont pas de traitement spécial. Ils n'apparaissent que si le tirage les choisit.</CM_Semi_Random_Research_Setting_Progress_Adds_Choice_Always_Description>
+
+  <!-- EN: Never -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : mse2.core) : à relire -->
+  <CM_Semi_Random_Research_Setting_Progress_Adds_Choice_Never_Label>Jamais</CM_Semi_Random_Research_Setting_Progress_Adds_Choice_Never_Label>
+
+  <!-- EN: Partially researched projects are never offered. -->
+  <!-- Contexte: Description / infobulle -->
+  <CM_Semi_Random_Research_Setting_Progress_Adds_Choice_Never_Description>Les projets partiellement recherchés ne sont jamais proposés.</CM_Semi_Random_Research_Setting_Progress_Adds_Choice_Never_Description>
+
+  <!-- EN: Replace choice -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <CM_Semi_Random_Research_Setting_Progress_Adds_Choice_ReplaceChoice_Label>Remplacer un choix</CM_Semi_Random_Research_Setting_Progress_Adds_Choice_ReplaceChoice_Label>
+
+  <!-- EN: A partially researched project replaces another choice when new choices are offered. Gaining progress does not remove a choice already on offer. -->
+  <!-- Contexte: Description / infobulle -->
+  <CM_Semi_Random_Research_Setting_Progress_Adds_Choice_ReplaceChoice_Description>Un projet partiellement recherché remplace un autre choix quand de nouveaux choix sont proposés. Progresser ne retire pas un choix déjà proposé.</CM_Semi_Random_Research_Setting_Progress_Adds_Choice_ReplaceChoice_Description>
+
+  <!-- EN: Additional choice -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <CM_Semi_Random_Research_Setting_Progress_Adds_Choice_AddChoice_Label>Choix supplémentaire</CM_Semi_Random_Research_Setting_Progress_Adds_Choice_AddChoice_Label>
+
+  <!-- EN: Partially researched projects are offered as additional choices. -->
+  <!-- Contexte: Description / infobulle -->
+  <CM_Semi_Random_Research_Setting_Progress_Adds_Choice_AddChoice_Description>Les projets partiellement recherchés sont proposés en choix supplémentaires.</CM_Semi_Random_Research_Setting_Progress_Adds_Choice_AddChoice_Description>
+
+  <!-- EN: Additional choice (gain only) -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~40 car. (EN: 29) max=40 -->
+  <CM_Semi_Random_Research_Setting_Progress_Adds_Choice_AddChoiceOnlyOnGain_Label>Choix supplémentaire (à la progression)</CM_Semi_Random_Research_Setting_Progress_Adds_Choice_AddChoiceOnlyOnGain_Label>
+
+  <!-- EN: An additional choice is offered only when the project gains progress.\n\nIf switching between choices is disabled, the choice is not added while a project of the same kind is being researched. Read a book while you could select a project if you want its project added to the choices. -->
+  <!-- Contexte: Description / infobulle -->
+  <CM_Semi_Random_Research_Setting_Progress_Adds_Choice_AddChoiceOnlyOnGain_Description>Un choix supplémentaire n'est proposé que quand le projet progresse.\n\nSi le changement de choix est désactivé, le choix n'est pas ajouté pendant la recherche d'un projet du même type. Lisez un livre au moment où vous pouvez choisir un projet si vous voulez que le sien soit ajouté aux choix.</CM_Semi_Random_Research_Setting_Progress_Adds_Choice_AddChoiceOnlyOnGain_Description>
+
+  <!-- EN: Number of projects to choose from -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~45 car. (EN: 33) max=45 -->
+  <CM_Semi_Random_Research_Setting_Type_Of_Projects_Count_Label>Nombre de projets au choix</CM_Semi_Random_Research_Setting_Type_Of_Projects_Count_Label>
+
+  <!-- EN: Whether the number of offered projects is fixed or grows with the size of your colony. -->
+  <!-- Contexte: Description / infobulle -->
+  <CM_Semi_Random_Research_Setting_Type_Of_Projects_Count_Description>Indique si le nombre de projets proposés est fixe ou augmente avec la taille de la colonie.</CM_Semi_Random_Research_Setting_Type_Of_Projects_Count_Description>
+
+  <!-- EN: Constant -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <CM_Semi_Random_Research_Setting_Static_Projects_Count_Label>Constant</CM_Semi_Random_Research_Setting_Static_Projects_Count_Label>
+
+  <!-- EN: The number of projects to choose from is constant. -->
+  <!-- Contexte: Description / infobulle -->
+  <CM_Semi_Random_Research_Setting_Static_Projects_Count_Description>Le nombre de projets au choix est constant.</CM_Semi_Random_Research_Setting_Static_Projects_Count_Description>
+
+  <!-- EN: Dynamic: colonists -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <CM_Semi_Random_Research_Setting_Dynamic_Projects_Count_Label>Dynamique : colons</CM_Semi_Random_Research_Setting_Dynamic_Projects_Count_Label>
+
+  <!-- EN: The number of projects to choose from depends on the number of colonists who can research. -->
+  <!-- Contexte: Description / infobulle -->
+  <CM_Semi_Random_Research_Setting_Dynamic_Projects_Count_Description>Le nombre de projets au choix dépend du nombre de colons capables de faire de la recherche.</CM_Semi_Random_Research_Setting_Dynamic_Projects_Count_Description>
+
+  <!-- EN: Additional choice per X colonists -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~45 car. (EN: 33) max=45 -->
+  <CM_Semi_Random_Research_Setting_Additional_Project_Per_XColonists_Label>Choix supplémentaire par X colons</CM_Semi_Random_Research_Setting_Additional_Project_Per_XColonists_Label>
+
+  <!-- EN: One more choice is offered for every X colonists who can research. -->
+  <!-- Contexte: Description / infobulle -->
+  <CM_Semi_Random_Research_Setting_Additional_Project_Per_XColonists_Description>Un choix de plus est proposé tous les X colons capables de faire de la recherche.</CM_Semi_Random_Research_Setting_Additional_Project_Per_XColonists_Description>
+
+  <!-- EN: Maximum number of choices -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <CM_Semi_Random_Research_Setting_Max_Projects_Label>Nombre maximal de choix</CM_Semi_Random_Research_Setting_Max_Projects_Label>
+
+  <!-- EN: Never offers more random projects than this. Depending on "Offer choices if they are partially researched", the total can go above it. This only limits the choices added by colonist count. -->
+  <!-- Contexte: Description / infobulle -->
+  <CM_Semi_Random_Research_Setting_Max_Projects_Description>Ne propose jamais plus de projets aléatoires que ce nombre. Selon « Proposer les projets partiellement recherchés », le total peut le dépasser. Ne limite que les choix ajoutés selon le nombre de colons.</CM_Semi_Random_Research_Setting_Max_Projects_Description>
+
+  <!-- EN: Only used when the number of projects to choose from is "Dynamic: colonists". -->
+  <!-- Contexte: Infobulle -->
+  <CM_Semi_Random_Research_Setting_PerColonist_LockedTip>Seulement si le nombre de projets au choix est « Dynamique : colons ».</CM_Semi_Random_Research_Setting_PerColonist_LockedTip>
+
+  <!-- EN: Balance cost of offered choices -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~43 car. (EN: 31) max=43 -->
+  <CM_Semi_Random_Research_Setting_Equalize_Cost_Label>Équilibrer le coût des choix proposés</CM_Semi_Random_Research_Setting_Equalize_Cost_Label>
+
+  <!-- EN: Picks half of the offered choices so that the average research cost of the choices is close to the average of all possible projects.\n\nPrevents being offered only expensive projects while cheap ones are available. -->
+  <!-- Contexte: Description / infobulle -->
+  <CM_Semi_Random_Research_Setting_Equalize_Cost_Description>Choisit la moitié des projets proposés de sorte que leur coût de recherche moyen soit proche de la moyenne de tous les projets possibles.\n\nÉvite de ne se voir proposer que des projets chers alors que des projets bon marché sont disponibles.</CM_Semi_Random_Research_Setting_Equalize_Cost_Description>
+
+  <!-- EN: Verbose logging -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <CM_Semi_Random_Research_Setting_Verbose_Logging_Label>Journal détaillé</CM_Semi_Random_Research_Setting_Verbose_Logging_Label>
+
+  <!-- EN: Logs how the offered choices are picked. Fills the log quickly, so keep it off unless you are debugging something. -->
+  <!-- Contexte: Description / infobulle -->
+  <CM_Semi_Random_Research_Setting_Verbose_Logging_Description>Journalise la façon dont les choix proposés sont tirés. Remplit vite le journal : laissez-le désactivé sauf pour déboguer.</CM_Semi_Random_Research_Setting_Verbose_Logging_Description>
+
+  <!-- EN: Available in development mode. -->
+  <!-- Contexte: Infobulle -->
+  <CM_Semi_Random_Research_Setting_Verbose_Logging_LockedTip>Disponible en mode développeur.</CM_Semi_Random_Research_Setting_Verbose_Logging_LockedTip>
+
+  <!-- EN: Available projects -->
+  <CM_Semi_Random_Research_Available_Projects>Projets disponibles</CM_Semi_Random_Research_Available_Projects>
+
+  <!-- EN: Reroll -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : saltgin.growthmomentreroll) : à relire -->
+  <CM_Semi_Random_Research_Reroll_Label>Relancer</CM_Semi_Random_Research_Reroll_Label>
+
+  <!-- EN: Semi Random Research -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <CM_Semi_Random_Research_SettingsCategory>Semi Random Research</CM_Semi_Random_Research_SettingsCategory>
+
+  <!-- EN: General -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Auto (mémoire de traduction, autre mod : resplice.xotr.core) : à relire -->
+  <CM_Semi_Random_Research_Setting_Section_General>Général</CM_Semi_Random_Research_Setting_Section_General>
+
+  <!-- EN: Display -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <CM_Semi_Random_Research_Setting_Section_Display>Affichage</CM_Semi_Random_Research_Setting_Section_Display>
+
+  <!-- EN: Research trees -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <CM_Semi_Random_Research_Setting_Section_Trees>Arbres de recherche</CM_Semi_Random_Research_Setting_Section_Trees>
+
+  <!-- EN: Troubleshooting -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Auto (mémoire de traduction, autre mod : smashphil.vehicleframework) : à relire -->
+  <CM_Semi_Random_Research_Setting_Section_Debug>Dépannage</CM_Semi_Random_Research_Setting_Section_Debug>
+
+  <!-- EN: Which projects are offered -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <CM_Semi_Random_Research_Setting_Section_Gameplay>Projets proposés</CM_Semi_Random_Research_Setting_Section_Gameplay>
+
+  <!-- EN: Rerolls -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <CM_Semi_Random_Research_Setting_Section_Reroll>Nouveaux tirages</CM_Semi_Random_Research_Setting_Section_Reroll>
+
+  <!-- EN: How many choices -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <CM_Semi_Random_Research_Setting_Section_Limits>Nombre de choix</CM_Semi_Random_Research_Setting_Section_Limits>
+
+  <!-- EN: Auto-open on completion -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <CM_Semi_Random_Research_Setting_AutoOpen_Label>Ouvrir à la fin d'un projet</CM_Semi_Random_Research_Setting_AutoOpen_Label>
+
+  <!-- EN: Automatically open the Semi Random Research window and pause the game when a project finishes. -->
+  <!-- Contexte: Description / infobulle -->
+  <CM_Semi_Random_Research_Setting_AutoOpen_Description>Ouvre automatiquement la fenêtre de Semi Random Research et met le jeu en pause quand un projet se termine.</CM_Semi_Random_Research_Setting_AutoOpen_Description>
+
+  <!-- EN: Show research rate graph -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <CM_Semi_Random_Research_Setting_ShowGraph_Label>Graphique du rythme de recherche</CM_Semi_Random_Research_Setting_ShowGraph_Label>
+
+  <!-- EN: Shows the research rate graph on the active research card. -->
+  <!-- Contexte: Description / infobulle -->
+  <CM_Semi_Random_Research_Setting_ShowGraph_Description>Affiche le graphique du rythme de recherche sur la carte de la recherche active.</CM_Semi_Random_Research_Setting_ShowGraph_Description>
+
+  <!-- EN: Show completion dates instead of time left -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~57 car. (EN: 42) max=57 -->
+  <CM_Semi_Random_Research_Setting_ShowCompletionDates_Label>Dates de fin au lieu du temps restant</CM_Semi_Random_Research_Setting_ShowCompletionDates_Label>
+
+  <!-- EN: Show research estimates (offers, the timings panel and tech level progress) as the in-game dates they should finish on, instead of the time remaining. -->
+  <!-- Contexte: Description / infobulle -->
+  <CM_Semi_Random_Research_Setting_ShowCompletionDates_Description>Affiche les estimations de recherche (offres, panneau des durées et progression du niveau technologique) sous forme de dates de fin en jeu plutôt que de temps restant.</CM_Semi_Random_Research_Setting_ShowCompletionDates_Description>
+
+  <!-- EN: Time the current tech level instead of all research -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~69 car. (EN: 51) max=69 -->
+  <CM_Semi_Random_Research_Setting_TimingsCurrentEra_Label>Durée du niveau technologique actuel seulement</CM_Semi_Random_Research_Setting_TimingsCurrentEra_Label>
+
+  <!-- EN: In the timings panel, show the time to finish the remaining standard research of your current tech level instead of all remaining research. -->
+  <!-- Contexte: Description / infobulle -->
+  <CM_Semi_Random_Research_Setting_TimingsCurrentEra_Description>Dans le panneau des durées, affiche le temps pour finir les recherches standard restantes de votre niveau technologique actuel plutôt que toutes les recherches restantes.</CM_Semi_Random_Research_Setting_TimingsCurrentEra_Description>
+
+  <!-- EN: Show completion letter -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <CM_Semi_Random_Research_Setting_ShowLetter_Label>Notification de fin</CM_Semi_Random_Research_Setting_ShowLetter_Label>
+
+  <!-- EN: Sends a letter when a research project is finished. -->
+  <!-- Contexte: Description / infobulle -->
+  <CM_Semi_Random_Research_Setting_ShowLetter_Description>Envoie une notification quand un projet de recherche se termine.</CM_Semi_Random_Research_Setting_ShowLetter_Description>
+
+  <!-- EN: Color and group by tech level -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~40 car. (EN: 29) max=40 -->
+  <CM_Semi_Random_Research_Setting_ColorGroup_Label>Couleurs et groupes par niveau technologique</CM_Semi_Random_Research_Setting_ColorGroup_Label>
+
+  <!-- EN: When enabled, standard research offers are colored and grouped under Neolithic/Medieval/Industrial era headers, and the top progress bar is split by era. When disabled, standard offers use a flat list with neutral colors and the top bar is a single uncolored total of all research. Anomaly and Gravship sections are unchanged. -->
+  <!-- Contexte: Description / infobulle -->
+  <CM_Semi_Random_Research_Setting_ColorGroup_Description>Si activé, les recherches standard proposées sont colorées et regroupées sous les en-têtes Néolithique / Médiéval / Industriel, et la barre de progression du haut est découpée par ère. Si désactivé, elles forment une liste simple aux couleurs neutres et la barre du haut est un total unique non coloré de toutes les recherches. Les sections Anomaly et vaisseau gravitationnel ne changent pas.</CM_Semi_Random_Research_Setting_ColorGroup_Description>
+
+  <!-- EN: Adaptive size -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <CM_Semi_Random_Research_Setting_AdaptiveSize_Label>Taille adaptative</CM_Semi_Random_Research_Setting_AdaptiveSize_Label>
+
+  <!-- EN: When enabled, the research window grows taller to show every offered or snoozed project instead of using a scroll bar. It never shrinks below its normal size, and a scroll bar still appears if the list is taller than the screen. -->
+  <!-- Contexte: Description / infobulle -->
+  <CM_Semi_Random_Research_Setting_AdaptiveSize_Description>Si activé, la fenêtre de recherche s'allonge pour montrer tous les projets proposés ou écartés au lieu d'une barre de défilement. Elle ne devient jamais plus petite que sa taille normale, et une barre de défilement apparaît encore si la liste dépasse l'écran.</CM_Semi_Random_Research_Setting_AdaptiveSize_Description>
+
+  <!-- EN: Switch button opens -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <CM_Semi_Random_Research_Setting_TreeButtonOpens_Label>Le bouton de bascule ouvre</CM_Semi_Random_Research_Setting_TreeButtonOpens_Label>
+
+  <!-- EN: Which research tree the switch button at the bottom of Semi Random Research opens. That button is named after the tree it will take you to. Only trees you have installed are listed. The Research tab itself reopens whichever window you last switched to, so this button is how you change it. Defaults to Node Research when it is installed, then YART, then Sleek Research Tab, then Nice Research Tab, then Research: Organized. -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~552 car. (EN: 423) max=552 -->
+  <CM_Semi_Random_Research_Setting_TreeButtonOpens_Description>L'arbre de recherche que le bouton de bascule en bas de Semi Random Research ouvre. Ce bouton porte le nom de l'arbre vers lequel il mène. Seuls les arbres installés sont listés. L'onglet Recherche rouvre la dernière fenêtre vers laquelle vous avez basculé : c'est donc ce bouton qui permet de la changer. Par défaut : Node Research s'il est installé, puis YART, puis Sleek Research Tab, puis Nice Research Tab, puis Research : Organized.</CM_Semi_Random_Research_Setting_TreeButtonOpens_Description>
+
+  <!-- EN: Suppress handover messages -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <CM_Semi_Random_Research_Setting_SuppressHandover_Label>Masquer les messages de bascule</CM_Semi_Random_Research_Setting_SuppressHandover_Label>
+
+  <!-- EN: Hide the messages shown when switching between Semi Random Research and another research tree (Node Research, YART, Sleek Research Tab, Nice Research Tab or Research: Organized). -->
+  <!-- Contexte: Description / infobulle -->
+  <CM_Semi_Random_Research_Setting_SuppressHandover_Description>Masque les messages affichés en basculant entre Semi Random Research et un autre arbre de recherche (Node Research, YART, Sleek Research Tab, Nice Research Tab ou Research : Organized).</CM_Semi_Random_Research_Setting_SuppressHandover_Description>
+
+  <!-- EN: Install Node Research, YART, Sleek Research Tab, Nice Research Tab or Research: Organized to use these. Without one, the switch button opens the vanilla research tree. -->
+  <!-- Contexte: Infobulle -->
+  <CM_Semi_Random_Research_Setting_Trees_LockedTip>Installez Node Research, YART, Sleek Research Tab, Nice Research Tab ou Research : Organized pour vous en servir. Sans eux, le bouton de bascule ouvre l'arbre de recherche vanilla.</CM_Semi_Random_Research_Setting_Trees_LockedTip>
+
+  <!-- EN: Locked on while Node Research is installed. Node Research controls tech-level progression. -->
+  <!-- Contexte: Infobulle -->
+  <CM_Semi_Random_Research_Setting_RestrictFaction_LockedTip>Forcé tant que Node Research est installé. Node Research gère la progression des niveaux technologiques.</CM_Semi_Random_Research_Setting_RestrictFaction_LockedTip>
+
+  <!-- EN: Disabled while Node Research is installed. Node Research controls tech-level progression. -->
+  <!-- Contexte: Infobulle -->
+  <CM_Semi_Random_Research_Setting_OneHigher_DisabledTip>Désactivé tant que Node Research est installé. Node Research gère la progression des niveaux technologiques.</CM_Semi_Random_Research_Setting_OneHigher_DisabledTip>
+
+  <!-- EN: Node Research -->
+  <CM_Semi_Random_Research_Tree_NodeResearch>Node Research</CM_Semi_Random_Research_Tree_NodeResearch>
+
+  <!-- EN: YART -->
+  <CM_Semi_Random_Research_Tree_YART>YART</CM_Semi_Random_Research_Tree_YART>
+
+  <!-- EN: Sleek Research Tab -->
+  <CM_Semi_Random_Research_Tree_Sleek>Sleek Research Tab</CM_Semi_Random_Research_Tree_Sleek>
+
+  <!-- EN: Nice Research Tab -->
+  <CM_Semi_Random_Research_Tree_Nice>Nice Research Tab</CM_Semi_Random_Research_Tree_Nice>
+
+  <!-- EN: Research: Organized -->
+  <CM_Semi_Random_Research_Tree_Organized>Research : Organized</CM_Semi_Random_Research_Tree_Organized>
+
+  <!-- EN: Currently researching -->
+  <CM_Semi_Random_Research_CurrentlyResearching>Recherche en cours</CM_Semi_Random_Research_CurrentlyResearching>
+
+  <!-- EN: Faction: -->
+  <CM_Semi_Random_Research_FactionPrefix>Faction :</CM_Semi_Random_Research_FactionPrefix>
+
+  <!-- EN: World: -->
+  <CM_Semi_Random_Research_WorldPrefix>Monde :</CM_Semi_Random_Research_WorldPrefix>
+
+  <!-- EN: Available dark research -->
+  <CM_Semi_Random_Research_AvailableDark>Études occultes disponibles</CM_Semi_Random_Research_AvailableDark>
+
+  <!-- EN: Available advanced dark research -->
+  <CM_Semi_Random_Research_AvailableAdvancedDark>Études occultes avancées disponibles</CM_Semi_Random_Research_AvailableAdvancedDark>
+
+  <!-- EN: Available gravtech research -->
+  <CM_Semi_Random_Research_AvailableGravtech>Recherches gravitechnologiques disponibles</CM_Semi_Random_Research_AvailableGravtech>
+
+  <!-- EN: Research tree -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <CM_Semi_Random_Research_TreeButton>Arbre de recherche</CM_Semi_Random_Research_TreeButton>
+
+  <!-- EN: Open the research tree. Prohibit normal project selection still applies if it is enabled. -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~118 car. (EN: 89) max=118 -->
+  <CM_Semi_Random_Research_TreeButtonTip>Ouvre l'arbre de recherche. « Interdire le choix normal des projets » s'applique toujours s'il est activé.</CM_Semi_Random_Research_TreeButtonTip>
+
+  <!-- EN: Open Node Research. Prohibit normal project selection still applies if it is enabled. -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~113 car. (EN: 85) max=113 -->
+  <CM_Semi_Random_Research_TreeButtonTip_Node>Ouvre Node Research. « Interdire le choix normal des projets » s'applique toujours s'il est activé.</CM_Semi_Random_Research_TreeButtonTip_Node>
+
+  <!-- EN: No rerolls -->
+  <CM_Semi_Random_Research_NoRerolls>Aucun nouveau tirage</CM_Semi_Random_Research_NoRerolls>
+
+  <!-- EN: Start research -->
+  <CM_Semi_Random_Research_StartResearch>Lancer la recherche</CM_Semi_Random_Research_StartResearch>
+
+  <!-- EN: Pause research -->
+  <CM_Semi_Random_Research_PauseResearch>Suspendre la recherche</CM_Semi_Random_Research_PauseResearch>
+
+  <!-- EN: Stop colonists from researching this project. It stays selected as current research until you resume. Other kinds of research carry on. -->
+  <!-- Contexte: Infobulle -->
+  <CM_Semi_Random_Research_PauseResearchTip>Empêche les colons de faire ce projet. Il reste la recherche en cours jusqu'à la reprise. Les autres types de recherche continuent.</CM_Semi_Random_Research_PauseResearchTip>
+
+  <!-- EN: Resume research -->
+  <CM_Semi_Random_Research_ResumeResearch>Reprendre la recherche</CM_Semi_Random_Research_ResumeResearch>
+
+  <!-- EN: Resume the current research project. -->
+  <!-- Contexte: Infobulle -->
+  <CM_Semi_Random_Research_ResumeResearchTip>Reprend le projet de recherche en cours.</CM_Semi_Random_Research_ResumeResearchTip>
+
+  <!-- EN: Research paused -->
+  <!-- Contexte: Alerte (à gauche, sous l'écran) -->
+  <CM_Semi_Random_Research_ResearchPausedAlert>Recherche suspendue</CM_Semi_Random_Research_ResearchPausedAlert>
+
+  <!-- EN: Research is paused. Colonists will not work on the paused project until you resume it. Click to open the research tab. -->
+  <!-- Contexte: Description / infobulle -->
+  <CM_Semi_Random_Research_ResearchPausedAlertDesc>La recherche est suspendue. Les colons ne travailleront pas sur le projet suspendu jusqu'à sa reprise. Cliquez pour ouvrir l'onglet Recherche.</CM_Semi_Random_Research_ResearchPausedAlertDesc>
+
+  <!-- EN: {0} is paused. Colonists will not work on it until you resume it. Other kinds of research carry on.\n\nClick to open the research tab. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <CM_Semi_Random_Research_ResearchPausedAlertDescProject>{0} est suspendu. Les colons n'y travailleront pas jusqu'à sa reprise. Les autres types de recherche continuent.\n\nCliquez pour ouvrir l'onglet Recherche.</CM_Semi_Random_Research_ResearchPausedAlertDescProject>
+
+  <!-- EN: Research paused. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <CM_Semi_Random_Research_ResearchPausedMessage>Recherche suspendue.</CM_Semi_Random_Research_ResearchPausedMessage>
+
+  <!-- EN: Paused -->
+  <CM_Semi_Random_Research_PausedTag>Suspendu</CM_Semi_Random_Research_PausedTag>
+
+  <!-- EN: Finished -->
+  <!-- Auto (mémoire de traduction, autre mod : neronix17.toolbox) : à relire -->
+  <CM_Semi_Random_Research_Finished>Terminé</CM_Semi_Random_Research_Finished>
+
+  <!-- EN: Locked -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.noderesearch) : à relire -->
+  <CM_Semi_Random_Research_Locked>Verrouillés</CM_Semi_Random_Research_Locked>
+
+  <!-- EN: Foundation -->
+  <CM_Semi_Random_Research_Foundation>Fondation</CM_Semi_Random_Research_Foundation>
+
+  <!-- EN: Emergence -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.noderesearch) : à relire -->
+  <CM_Semi_Random_Research_Emergence>Émergence</CM_Semi_Random_Research_Emergence>
+
+  <!-- EN: Dev: finish the selected project now -->
+  <!-- Contexte: Infobulle -->
+  <CM_Semi_Random_Research_FinishNowTip>Dév : terminer le projet choisi maintenant</CM_Semi_Random_Research_FinishNowTip>
+
+  <!-- EN: Open Semi Random Research settings -->
+  <!-- Contexte: Infobulle -->
+  <CM_Semi_Random_Research_SettingsTip>Ouvrir les réglages de Semi Random Research</CM_Semi_Random_Research_SettingsTip>
+
+  <!-- EN: Recently completed -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <CM_Semi_Random_Research_HistoryHeader>Terminés récemment</CM_Semi_Random_Research_HistoryHeader>
+
+  <!-- EN: No research has been completed yet. -->
+  <CM_Semi_Random_Research_HistoryEmpty>Aucune recherche terminée pour l'instant.</CM_Semi_Random_Research_HistoryEmpty>
+
+  <!-- EN: Click to show recently completed research. Pick a project to see what it unlocked. -->
+  <!-- Contexte: Infobulle -->
+  <CM_Semi_Random_Research_HistoryTip>Cliquez pour afficher les recherches terminées récemment. Choisissez un projet pour voir ce qu'il a débloqué.</CM_Semi_Random_Research_HistoryTip>
+
+  <!-- EN: Back -->
+  <CM_Semi_Random_Research_HistoryBack>Retour</CM_Semi_Random_Research_HistoryBack>
+
+  <!-- EN: Return to the current and available projects. -->
+  <!-- Contexte: Infobulle -->
+  <CM_Semi_Random_Research_HistoryBackTip>Revenir aux projets en cours et disponibles.</CM_Semi_Random_Research_HistoryBackTip>
+
+  <!-- EN: {0} ago -->
+  <!-- Conserver tels quels : {0} -->
+  <CM_Semi_Random_Research_HistoryAgo>Il y a {0}</CM_Semi_Random_Research_HistoryAgo>
+
+  <!-- EN: Just now -->
+  <CM_Semi_Random_Research_HistoryJustNow>À l'instant</CM_Semi_Random_Research_HistoryJustNow>
+
+  <!-- EN: Auto -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.motorized) : à relire -->
+  <CM_Semi_Random_Research_AutoToggleLabel>Auto</CM_Semi_Random_Research_AutoToggleLabel>
+
+  <!-- EN: Auto research: when nothing is being researched, the cheapest project on offer is started for you. The pick only happens once you close this window, so you always get the chance to choose yourself first. -->
+  <!-- Contexte: Infobulle -->
+  <CM_Semi_Random_Research_AutoToggleTip>Recherche automatique : quand rien n'est en recherche, le projet proposé le moins cher est lancé pour vous. Le choix n'a lieu qu'à la fermeture de cette fenêtre : vous avez toujours l'occasion de choisir vous-même d'abord.</CM_Semi_Random_Research_AutoToggleTip>
+
+  <!-- EN: Currently on. Click to turn off. -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~44 car. (EN: 32) max=44 -->
+  <CM_Semi_Random_Research_AutoToggleStateOn>Activée. Cliquez pour désactiver.</CM_Semi_Random_Research_AutoToggleStateOn>
+
+  <!-- EN: Currently off. Click to turn on. -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~44 car. (EN: 32) max=44 -->
+  <CM_Semi_Random_Research_AutoToggleStateOff>Désactivée. Cliquez pour activer.</CM_Semi_Random_Research_AutoToggleStateOff>
+
+  <!-- EN: Auto open -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <CM_Semi_Random_Research_AutoOpenToggleLabel>Ouverture auto</CM_Semi_Random_Research_AutoOpenToggleLabel>
+
+  <!-- EN: Open Research: Inflation settings -->
+  <!-- Contexte: Infobulle -->
+  <CM_Semi_Random_Research_InflationSettingsTip>Ouvrir les réglages de Research : Inflation</CM_Semi_Random_Research_InflationSettingsTip>
+
+  <!-- EN: Open Research: Total settings -->
+  <!-- Contexte: Infobulle -->
+  <CM_Semi_Random_Research_TotalSettingsTip>Ouvrir les réglages de Research : Total</CM_Semi_Random_Research_TotalSettingsTip>
+
+  <!-- EN: Open Pacing Manager settings -->
+  <!-- Contexte: Infobulle -->
+  <CM_Semi_Random_Research_PacingSettingsTip>Ouvrir les réglages de Pacing Manager</CM_Semi_Random_Research_PacingSettingsTip>
+
+  <!-- EN: Open Semi Random Research -->
+  <CM_Semi_Random_Research_OpenSemiRandom>Ouvrir Semi Random Research</CM_Semi_Random_Research_OpenSemiRandom>
+
+  <!-- EN: Return to Semi Random Research -->
+  <CM_Semi_Random_Research_ReturnToSemiRandom>Revenir à Semi Random Research</CM_Semi_Random_Research_ReturnToSemiRandom>
+
+  <!-- EN: Semi Random -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <CM_Semi_Random_Research_YartButton>Semi-aléatoire</CM_Semi_Random_Research_YartButton>
+
+  <!-- EN: +{0} more -->
+  <!-- Conserver tels quels : {0} -->
+  <CM_Semi_Random_Research_MoreUnlocks>+{0} de plus</CM_Semi_Random_Research_MoreUnlocks>
+
+  <!-- EN: Required for research -->
+  <CM_Semi_Random_Research_RequiredForResearch>Requis pour la recherche</CM_Semi_Random_Research_RequiredForResearch>
+
+  <!-- EN: Required for {0} unfinished research project(s): -->
+  <!-- Conserver tels quels : {0} -->
+  <CM_Semi_Random_Research_RequiredForResearchCount>Requis pour {0} projet(s) de recherche non terminé(s) :</CM_Semi_Random_Research_RequiredForResearchCount>
+
+  <!-- EN: +{0} more -->
+  <!-- Conserver tels quels : {0} -->
+  <CM_Semi_Random_Research_MoreResearch>+{0} de plus</CM_Semi_Random_Research_MoreResearch>
+
+  <!-- EN: Completing this project satisfies the remaining research prerequisite. Click to inspect. -->
+  <CM_Semi_Random_Research_FinalResearchPrerequisite>Terminer ce projet remplit le prérequis de recherche restant. Cliquez pour inspecter.</CM_Semi_Random_Research_FinalResearchPrerequisite>
+
+  <!-- EN: Also requires: {0}. Click to inspect. -->
+  <!-- Conserver tels quels : {0} -->
+  <CM_Semi_Random_Research_AlsoRequires>Nécessite aussi : {0}. Cliquez pour inspecter.</CM_Semi_Random_Research_AlsoRequires>
+
+  <!-- EN: Back to {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <CM_Semi_Random_Research_BackToResearch>Retour à {0}</CM_Semi_Random_Research_BackToResearch>
+
+  <!-- EN: Collecting data... -->
+  <CM_Semi_Random_Research_CollectingData>Collecte des données...</CM_Semi_Random_Research_CollectingData>
+
+  <!-- EN: Average -->
+  <CM_Semi_Random_Research_GraphAverage>Moyenne</CM_Semi_Random_Research_GraphAverage>
+
+  <!-- EN: Unknown -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.noderesearch) : à relire -->
+  <CM_Semi_Random_Research_Unknown>Inconnue</CM_Semi_Random_Research_Unknown>
+
+  <!-- EN: Complete -->
+  <CM_Semi_Random_Research_Complete>Accomplir</CM_Semi_Random_Research_Complete>
+
+  <!-- EN: {0} research/day -->
+  <!-- Conserver tels quels : {0} -->
+  <CM_Semi_Random_Research_RatePerDay>{0} recherche/jour</CM_Semi_Random_Research_RatePerDay>
+
+  <!-- EN: {0}/d -->
+  <!-- Conserver tels quels : {0} -->
+  <CM_Semi_Random_Research_RatePerDayShort>{0}/j</CM_Semi_Random_Research_RatePerDayShort>
+
+  <!-- EN: 0/d -->
+  <CM_Semi_Random_Research_RateZeroShort>0/j</CM_Semi_Random_Research_RateZeroShort>
+
+  <!-- EN: {0} hours -->
+  <!-- Conserver tels quels : {0} -->
+  <CM_Semi_Random_Research_ETA_Hours>{0} heures</CM_Semi_Random_Research_ETA_Hours>
+
+  <!-- EN: {0} day -->
+  <!-- Conserver tels quels : {0} -->
+  <CM_Semi_Random_Research_ETA_Day>{0} jour</CM_Semi_Random_Research_ETA_Day>
+
+  <!-- EN: {0} days -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : kaamalauppias.infocardplus) : à relire -->
+  <CM_Semi_Random_Research_ETA_Days>{0} jours</CM_Semi_Random_Research_ETA_Days>
+
+  <!-- EN: {0} year -->
+  <!-- Conserver tels quels : {0} -->
+  <CM_Semi_Random_Research_ETA_Year>{0} an</CM_Semi_Random_Research_ETA_Year>
+
+  <!-- EN: {0} years -->
+  <!-- Conserver tels quels : {0} -->
+  <CM_Semi_Random_Research_ETA_Years>{0} ans</CM_Semi_Random_Research_ETA_Years>
+
+  <!-- EN: {0} until complete -->
+  <!-- Conserver tels quels : {0} -->
+  <CM_Semi_Random_Research_ETA_UntilComplete>{0} avant la fin</CM_Semi_Random_Research_ETA_UntilComplete>
+
+  <!-- EN: Complete around {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <CM_Semi_Random_Research_ETA_CompleteAround>Fin vers {0}</CM_Semi_Random_Research_ETA_CompleteAround>
+
+  <!-- EN: Unknown (no 10-day average yet) -->
+  <CM_Semi_Random_Research_ETA_UnknownNoAverage>Inconnu (pas encore de moyenne sur 10 jours)</CM_Semi_Random_Research_ETA_UnknownNoAverage>
+
+  <!-- EN: ~{0} -->
+  <!-- Conserver tels quels : {0} -->
+  <CM_Semi_Random_Research_OfferDuration>~{0}</CM_Semi_Random_Research_OfferDuration>
+
+  <!-- EN: Research speed -->
+  <!-- Auto (mémoire de traduction, autre mod : petetimessix.researchreinvented) : à relire -->
+  <CM_Semi_Random_Research_TimingRate>Vitesse de recherche</CM_Semi_Random_Research_TimingRate>
+
+  <!-- EN: Standard research points per day, measured every hour and averaged over up to the last ten days. Every time estimate uses this speed. -->
+  <!-- Contexte: Infobulle -->
+  <CM_Semi_Random_Research_TimingRateTip>Points de recherche standard par jour, mesurés toutes les heures et moyennés sur les dix derniers jours au plus. Toutes les estimations de durée utilisent ce rythme.</CM_Semi_Random_Research_TimingRateTip>
+
+  <!-- EN: Current project -->
+  <CM_Semi_Random_Research_TimingCurrent>Projet en cours</CM_Semi_Random_Research_TimingCurrent>
+
+  <!-- EN: Time left on {0}: {1} research points. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <CM_Semi_Random_Research_TimingCurrentTip>Temps restant pour {0} : {1} points de recherche.</CM_Semi_Random_Research_TimingCurrentTip>
+
+  <!-- EN: Idle -->
+  <!-- Auto (mémoire de traduction, autre mod : neronix17.toolbox) : à relire -->
+  <CM_Semi_Random_Research_TimingIdle>Inactif</CM_Semi_Random_Research_TimingIdle>
+
+  <!-- EN: No standard research is in progress. -->
+  <!-- Contexte: Infobulle -->
+  <CM_Semi_Random_Research_TimingIdleTip>Aucune recherche standard en cours.</CM_Semi_Random_Research_TimingIdleTip>
+
+  <!-- EN: {0} is paused. Resume it to count down again. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <CM_Semi_Random_Research_TimingPausedTip>{0} est suspendu. Reprenez-le pour relancer le décompte.</CM_Semi_Random_Research_TimingPausedTip>
+
+  <!-- EN: All research -->
+  <!-- Auto (mémoire de traduction, autre mod : petetimessix.researchreinvented) : à relire -->
+  <CM_Semi_Random_Research_TimingTree>Toute la recherche</CM_Semi_Random_Research_TimingTree>
+
+  <!-- EN: Time to finish all {0} remaining standard projects, including those not yet available: {1} research points. Snoozed projects and those they set aside are left out, and tech levels or other requirements may hold some back for longer. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <CM_Semi_Random_Research_TimingTreeTip>Temps pour finir les {0} projets standard restants, y compris ceux pas encore disponibles : {1} points de recherche. Les projets écartés et ceux qu'ils mettent de côté ne sont pas comptés, et les niveaux technologiques ou d'autres prérequis peuvent en retarder certains.</CM_Semi_Random_Research_TimingTreeTip>
+
+  <!-- EN: {0} research -->
+  <!-- Conserver tels quels : {0} -->
+  <CM_Semi_Random_Research_TimingEra>Recherche {0}</CM_Semi_Random_Research_TimingEra>
+
+  <!-- EN: Time to finish all {0} remaining {1} standard projects, including those not yet available: {2} research points. Snoozed projects and those they set aside are left out, and other requirements may hold some back for longer. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <CM_Semi_Random_Research_TimingEraTip>Temps pour finir les {0} projets standard restants du niveau {1}, y compris ceux pas encore disponibles : {2} points de recherche. Les projets écartés et ceux qu'ils mettent de côté ne sont pas comptés, et d'autres prérequis peuvent en retarder certains.</CM_Semi_Random_Research_TimingEraTip>
+
+  <!-- EN: Expected to finish around {0}. -->
+  <!-- Conserver tels quels : {0} -->
+  <CM_Semi_Random_Research_TimingFinishes>Fin prévue vers {0}.</CM_Semi_Random_Research_TimingFinishes>
+
+  <!-- EN: Estimates appear once research progress has been measured. It is measured every hour and averaged over up to the last ten days. -->
+  <!-- Contexte: Infobulle -->
+  <CM_Semi_Random_Research_TimingNoRateTip>Les estimations apparaissent une fois la progression de la recherche mesurée. Elle est mesurée toutes les heures et moyennée sur les dix derniers jours au plus.</CM_Semi_Random_Research_TimingNoRateTip>
+
+  <!-- EN: Research ({0}/{1}) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <CM_Semi_Random_Research_ProgressTotal>Recherche ({0}/{1})</CM_Semi_Random_Research_ProgressTotal>
+
+  <!-- EN: {0}\n{1}/{2} ({3}%)\n{4}/{5}\n{6} -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} {4} {5} {6} -->
+  <CM_Semi_Random_Research_EraProgressTooltip>{0}\n{1}/{2} ({3} %)\n{4}/{5}\n{6}</CM_Semi_Random_Research_EraProgressTooltip>
+
+  <!-- EN: {0}/{1} ({2}%)\n{3}/{4}\n{5} -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} {4} {5} -->
+  <CM_Semi_Random_Research_UnifiedProgressTooltip>{0}/{1} ({2} %)\n{3}/{4}\n{5}</CM_Semi_Random_Research_UnifiedProgressTooltip>
+
+  <!-- EN: Ready to advance! -->
+  <CM_Semi_Random_Research_ReadyToAdvance>Prêt à progresser !</CM_Semi_Random_Research_ReadyToAdvance>
+
+  <!-- EN: Advance tech level -->
+  <CM_Semi_Random_Research_AdvanceTechLevel>Passer au niveau technologique suivant</CM_Semi_Random_Research_AdvanceTechLevel>
+
+  <!-- EN: Node Research: this era is the limit of what your tech level can research. Advance by finishing its Emergence project. -->
+  <CM_Semi_Random_Research_NodeResearchTechLimit>Node Research : cette ère est la limite de ce que votre niveau technologique peut rechercher. Progressez en terminant son projet d'émergence.</CM_Semi_Random_Research_NodeResearchTechLimit>
+
+  <!-- EN: Genesis: this era is the limit of what your tech level can research until your colony advances to the next era. -->
+  <CM_Semi_Random_Research_GenesisTechLimit>Genesis : cette ère est la limite de ce que votre niveau technologique peut rechercher jusqu'à ce que votre colonie passe à l'ère suivante.</CM_Semi_Random_Research_GenesisTechLimit>
+
+  <!-- EN: Progression: Core: {0}% of {1}% required to advance -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <CM_Semi_Random_Research_ProgressionCoreTooltip>Progression : Core : {0} % sur {1} % requis pour progresser</CM_Semi_Random_Research_ProgressionCoreTooltip>
+
+  <!-- EN: Ready to advance to the next tech level! -->
+  <CM_Semi_Random_Research_ProgressionCoreReady>Prêt à passer au niveau technologique suivant !</CM_Semi_Random_Research_ProgressionCoreReady>
+
+  <!-- EN: Need {0} more research project(s) -->
+  <!-- Conserver tels quels : {0} -->
+  <CM_Semi_Random_Research_ProgressionCoreNeedMore>Encore {0} projet(s) de recherche nécessaire(s)</CM_Semi_Random_Research_ProgressionCoreNeedMore>
+
+  <!-- EN: Semi Random Research is active. -->
+  <CM_Semi_Random_Research_Active>Semi Random Research est actif.</CM_Semi_Random_Research_Active>
+
+  <!-- EN: Research complete: {0} -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <!-- Auto (mémoire de traduction, autre mod : mjcg.mechresonance) : à relire -->
+  <CM_Semi_Random_Research_LetterTitle>Recherche terminée : {0}</CM_Semi_Random_Research_LetterTitle>
+
+  <!-- EN: Research completed: {0} -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {0} -->
+  <CM_Semi_Random_Research_LetterCompleted>Recherche terminée : {0}</CM_Semi_Random_Research_LetterCompleted>
+
+  <!-- EN: Average rate: {0} -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {0} -->
+  <CM_Semi_Random_Research_LetterAverageRate>Rythme moyen : {0}</CM_Semi_Random_Research_LetterAverageRate>
+
+  <!-- EN: Completed by: {0} -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {0} -->
+  <CM_Semi_Random_Research_LetterCompletedBy>Terminée par : {0}</CM_Semi_Random_Research_LetterCompletedBy>
+
+  <!-- EN: Auto-started research: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <CM_Semi_Random_Research_AutoStarted>Recherche lancée automatiquement : {0}</CM_Semi_Random_Research_AutoStarted>
+
+  <!-- EN: Switched to Node Research. Prohibit normal project selection is still on. -->
+  <CM_Semi_Random_Research_Handover_Node_Restricted>Passage à Node Research. « Interdire le choix normal des projets » reste activé.</CM_Semi_Random_Research_Handover_Node_Restricted>
+
+  <!-- EN: Switched to Node Research. Free selection enabled. -->
+  <CM_Semi_Random_Research_Handover_Node_Free>Passage à Node Research. Choix libre activé.</CM_Semi_Random_Research_Handover_Node_Free>
+
+  <!-- EN: Switched to Semi Random Research. Selection restricted. -->
+  <CM_Semi_Random_Research_Handover_Semi_Restricted>Passage à Semi Random Research. Choix restreint.</CM_Semi_Random_Research_Handover_Semi_Restricted>
+
+  <!-- EN: Switched to Semi Random Research. -->
+  <CM_Semi_Random_Research_Handover_Semi>Passage à Semi Random Research.</CM_Semi_Random_Research_Handover_Semi>
+
+  <!-- EN: Switched to YART. Prohibit normal project selection is still on. -->
+  <CM_Semi_Random_Research_Handover_Yart_Restricted>Passage à YART. « Interdire le choix normal des projets » reste activé.</CM_Semi_Random_Research_Handover_Yart_Restricted>
+
+  <!-- EN: Switched to YART. -->
+  <CM_Semi_Random_Research_Handover_Yart>Passage à YART.</CM_Semi_Random_Research_Handover_Yart>
+
+  <!-- EN: Switched to Sleek Research Tab. Prohibit normal project selection is still on. -->
+  <CM_Semi_Random_Research_Handover_Sleek_Restricted>Passage à Sleek Research Tab. « Interdire le choix normal des projets » reste activé.</CM_Semi_Random_Research_Handover_Sleek_Restricted>
+
+  <!-- EN: Switched to Sleek Research Tab. -->
+  <CM_Semi_Random_Research_Handover_Sleek>Passage à Sleek Research Tab.</CM_Semi_Random_Research_Handover_Sleek>
+
+  <!-- EN: Switched to Nice Research Tab. Prohibit normal project selection is still on. -->
+  <CM_Semi_Random_Research_Handover_Nice_Restricted>Passage à Nice Research Tab. « Interdire le choix normal des projets » reste activé.</CM_Semi_Random_Research_Handover_Nice_Restricted>
+
+  <!-- EN: Switched to Nice Research Tab. -->
+  <CM_Semi_Random_Research_Handover_Nice>Passage à Nice Research Tab.</CM_Semi_Random_Research_Handover_Nice>
+
+  <!-- EN: Switched to Research: Organized. Prohibit normal project selection is still on. -->
+  <CM_Semi_Random_Research_Handover_Organized_Restricted>Passage à Research : Organized. « Interdire le choix normal des projets » reste activé.</CM_Semi_Random_Research_Handover_Organized_Restricted>
+
+  <!-- EN: Switched to Research: Organized. -->
+  <CM_Semi_Random_Research_Handover_Organized>Passage à Research : Organized.</CM_Semi_Random_Research_Handover_Organized>
+
+</LanguageData>

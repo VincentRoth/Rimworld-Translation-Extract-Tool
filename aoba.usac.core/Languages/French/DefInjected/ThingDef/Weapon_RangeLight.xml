@@ -1,0 +1,81 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: full power rifle bullet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <USAC_Bullet_FullPowerRifle.label>balle de fusil pleine puissance</USAC_Bullet_FullPowerRifle.label>
+
+  <!-- EN: advanced auto rifle -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <USAC_Gun_AssaultRifle.label>fusil automatique avancé</USAC_Gun_AssaultRifle.label>
+
+  <!-- EN: An advanced precision rifle that strikes a fine balance between accuracy, power and weight. Its full-power ammunition punches through conventional ballistic plate, though it fires more slowly than a standard assault rifle. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <USAC_Gun_AssaultRifle.description>Un fusil de précision avancé qui équilibre finement précision, puissance et poids. Ses munitions pleine puissance percent les plaques balistiques classiques, mais il tire plus lentement qu'un fusil d'assaut standard.</USAC_Gun_AssaultRifle.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <USAC_Gun_AssaultRifle.tools.stock.label>crosse</USAC_Gun_AssaultRifle.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <USAC_Gun_AssaultRifle.tools.barrel.label>canon</USAC_Gun_AssaultRifle.tools.barrel.label>
+
+  <!-- EN: advanced auto rifle -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <USAC_Gun_AssaultRifle.verbs.Verb_Shoot.label>fusil automatique avancé</USAC_Gun_AssaultRifle.verbs.Verb_Shoot.label>
+
+  <!-- EN: advanced LMG -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <USAC_Gun_LightMachinegun.label>mitrailleuse avancée</USAC_Gun_LightMachinegun.label>
+
+  <!-- EN: A precision rifle rebuilt for sustained fire, with an air-cooled barrel and belt feed. Its full-power rounds punch through conventional ballistic protection, but the weapon is bulky enough that its user needs the rest of the squad covering them. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <USAC_Gun_LightMachinegun.description>Un fusil de précision transformé pour le tir soutenu, avec canon refroidi par air et alimentation par bande. Ses munitions pleine puissance percent les protections balistiques classiques, mais l'arme est si encombrante que son porteur a besoin de la couverture du reste de l'escouade.</USAC_Gun_LightMachinegun.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <USAC_Gun_LightMachinegun.tools.stock.label>crosse</USAC_Gun_LightMachinegun.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <USAC_Gun_LightMachinegun.tools.barrel.label>canon</USAC_Gun_LightMachinegun.tools.barrel.label>
+
+  <!-- EN: advanced LMG -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <USAC_Gun_LightMachinegun.verbs.Verb_Shoot.label>mitrailleuse avancée</USAC_Gun_LightMachinegun.verbs.Verb_Shoot.label>
+
+  <!-- EN: advanced marksman rifle -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <USAC_Gun_MarksmanRifle.label>fusil de tireur d'élite avancé</USAC_Gun_MarksmanRifle.label>
+
+  <!-- EN: A precision rifle modified for rapid follow-up shots at long range. Its full-power ammunition still defeats conventional ballistic protection at distance, which makes it an ideal marksman's weapon. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <USAC_Gun_MarksmanRifle.description>Un fusil de précision modifié pour enchaîner rapidement les tirs à longue portée. Ses munitions pleine puissance percent encore les protections balistiques classiques à distance, ce qui en fait l'arme idéale du tireur d'élite.</USAC_Gun_MarksmanRifle.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <USAC_Gun_MarksmanRifle.tools.stock.label>crosse</USAC_Gun_MarksmanRifle.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <USAC_Gun_MarksmanRifle.tools.barrel.label>canon</USAC_Gun_MarksmanRifle.tools.barrel.label>
+
+  <!-- EN: advanced marksman rifle -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <USAC_Gun_MarksmanRifle.verbs.Verb_Shoot.label>fusil de tireur d'élite avancé</USAC_Gun_MarksmanRifle.verbs.Verb_Shoot.label>
+
+</LanguageData>

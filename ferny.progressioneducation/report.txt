@@ -1,0 +1,68 @@
+﻿Mod : Progression: Education [ferny.progressioneducation]  — version jeu 1.6
+Entrées defs : 180, Keyed : 164
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Ancient urban ruins, Vanilla Cooking Expanded - Haute, Vanilla Cooking Expanded - Sushi, Vanilla Brewing Expanded, Vanilla Cooking Expanded, Vanilla Gravship Expanded - Chapter 1, Vanilla Gravship Expanded - Chapter 2, Vanilla Furniture Expanded - Farming, Vanilla Furniture Expanded - Production, Vanilla Factions Expanded - Tribals, Progression: Agriculture, Vanilla Furniture Expanded, Vanilla Factions Expanded - Medieval 2, Vanilla Weapons Expanded, Vanilla Cooking Expanded - Bakery, Vanilla Factions Expanded - Pirates, Progression: Scenarios, Vanilla Psycasts Expanded, Vanilla Quests Expanded - Ancients, Vanilla Factions Expanded - Settlers, Vanilla Vehicles Expanded, Giddy-Up 2 - Continued, Vehicle Framework, Progression: Furniture
+Note : Defs du mod : 152 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 26
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 16 entrées en plus du mod seul
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+    54  ThingDef
+    47  TraitDef
+    40  ResearchProjectDef
+    12  SkillDef
+    10  ProgressionEducation.ProficiencyTierDef
+     5  JobDef
+     3  ProgressionEducation.ProficiencyDef
+     3  ResearchTabDef
+     2  MainButtonDef
+     2  StatDef
+     1  DesignationCategoryDef
+     1  ScenPartDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Ancient urban ruins/InventoryStockGroup.xml: AncientMarket_Libraray.PatchOperationConditionModSetting
+  Ancient urban ruins/PatchesReplace.xml: AncientMarket_Libraray.PatchOperationConditionModSetting
+  Ancient urban ruins/Weapons_Guns.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Giddy-Up 2 - Continued/BiotechOffsets.xml: GiddyUp.PatchOperationDrawingOffset
+  Giddy-Up 2 - Continued/CoreOffsets.xml: GiddyUp.PatchOperationDrawingOffset
+  Giddy-Up 2 - Continued/IdeologyOffsets.xml: GiddyUp.PatchOperationDrawingOffset
+  Giddy-Up 2 - Continued/OdysseyOffsets.xml: GiddyUp.PatchOperationDrawingOffset
+
+== Types de def introuvables (DLL absente ?) ==
+  CombatExtended.AmmoCategoryDef (mod xmb.ancienturbanruins.mo) : type introuvable, repli sur les champs usuels
+  CombatExtended.AmmoSetDef (mod xmb.ancienturbanruins.mo) : type introuvable, repli sur les champs usuels
+  CombatExtended.AmmoDef (mod xmb.ancienturbanruins.mo) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementTabDef (mod vanillaexpanded.vcooke) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementDef (mod vanillaexpanded.vcooke) : type introuvable, repli sur les champs usuels
+  VSE.Expertise.ExpertiseDef (mod vanillaexpanded.vcooke) : type introuvable, repli sur les champs usuels
+  VCE_Fishing.BiomeTempDef (mod vanillaexpanded.vcef) : type introuvable, repli sur les champs usuels
+  VCE_Fishing.FishableTerrainDef (mod vanillaexpanded.vcef) : type introuvable, repli sur les champs usuels
+  VCE_Fishing.FishDef (mod vanillaexpanded.vcef) : type introuvable, repli sur les champs usuels
+  VanillaRacesExpandedInsector.GenelineGeneDef (mod vanillaexpanded.gravship2) : type introuvable, repli sur les champs usuels
+  VFEInsectoids.InsectWaveDef (mod vanillaexpanded.gravship2) : type introuvable, repli sur les champs usuels
+  VanillaMemesExpanded.SupportedDrinksForPreceptDefs (mod oskarpotocki.vfe.pirates) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.Reward_EnemyRaid (mod vanillaexpanded.vwe) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.Reward_MapIncident (mod vanillaexpanded.vwe) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.Reward_RandomEvent (mod vanillaexpanded.vwe) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.Reward_RandomQuestItem (mod vanillaexpanded.vwe) : type introuvable, repli sur les champs usuels
+
+== Champs texte non marqués ignorés (top 40) ==
+      17  ProficiencyTierDef.iconPath
+       4  ProficiencyTierDef.legacyNames
+       4  ThingDef.replaceTags
+
+== Avertissements ==
+  ParentName introuvable : 556x45mmNATOBase (def ThingDef/Ammo_556x45mmNATO_SSAAP)
+  ParentName introuvable : Base556x45mmNATOBullet (def ThingDef/Bullet_556x45mmNATO_SSAAP)
+  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_556x45mmNATO_SSAAP)
+  ParentName introuvable : VRE_EvolutionGene (def VanillaRacesExpandedInsector.GenelineGeneDef/VGE_Gene_SealedExoskeleton)
+  ParentName introuvable : VRE_EvolutionGene (def VanillaRacesExpandedInsector.GenelineGeneDef/VGE_Gene_MicrogravityAdapted)
+  ParentName introuvable : VRE_MutationGene (def VanillaRacesExpandedInsector.GenelineGeneDef/VGE_Gene_AstrofuelSacks)
+  ParentName introuvable : VRE_MutationGene (def VanillaRacesExpandedInsector.GenelineGeneDef/VGE_Gene_FloatingOrgans)
+  ParentName introuvable : VFEI2_BuildingInsectoidBase (def ThingDef/VFEI2_VGE_ArtificialExoHive)
+  ParentName introuvable : VFEI2_BuildingInsectoidBase (def ThingDef/VFEI2_VGE_Subcreeper)
+  ParentName introuvable : VFEI2_TurretBase (def ThingDef/VFEI2_Siegeworm)
+  ParentName introuvable : VFEI2_ThumperBase (def ThingDef/VFEI2_Thumper_Nullipede)
+  ParentName introuvable : VFEI2_PherocoreBase (def ThingDef/VFEI2_PherocoreExo)
+  ParentName introuvable : VWEL_Bullet_LaserGeneric (def ThingDef/VWEP_Bullet_WarcasketSalvagedLaserEradicator)
+  ParentName introuvable : VWEL_Bullet_LaserGeneric (def ThingDef/VWEL_Bullet_LaserRifle)

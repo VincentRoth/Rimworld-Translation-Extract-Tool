@@ -1,0 +1,302 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Policy builder -->
+  <APB.OpenFilter>Générateur de règles</APB.OpenFilter>
+
+  <!-- EN: Open the policy builder to build rules that toggle apparel in this policy by armor, insulation, coverage and other stats. -->
+  <!-- Contexte: Infobulle -->
+  <APB.OpenFilterTip>Ouvre le générateur de règles pour créer des règles qui autorisent ou interdisent les vêtements de cette tenue selon l'armure, l'isolation, la couverture et d'autres statistiques.</APB.OpenFilterTip>
+
+  <!-- EN: Apparel policy builder -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <APB.Title>Générateur de règles de tenue</APB.Title>
+
+  <!-- EN: Search attributes... -->
+  <APB.SearchHint>Chercher un attribut...</APB.SearchHint>
+
+  <!-- EN: Other -->
+  <!-- Auto (mémoire de traduction, autre mod : bodlosh.weaponstats) : à relire -->
+  <APB.OtherCategory>Autres</APB.OtherCategory>
+
+  <!-- EN: Filters -->
+  <APB.FacetsGroup>Filtres</APB.FacetsGroup>
+
+  <!-- EN: Global -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <APB.Global>Global</APB.Global>
+
+  <!-- EN: Global except utility -->
+  <APB.GlobalExceptUtility>Tout sauf utilitaires</APB.GlobalExceptUtility>
+
+  <!-- EN: Utility only -->
+  <APB.UtilityOnly>Utilitaires seulement</APB.UtilityOnly>
+
+  <!-- EN: Weapon -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <APB.WeaponScope>Arme</APB.WeaponScope>
+
+  <!-- EN: Applies to weapons only; it can't be limited to an apparel layer. -->
+  <!-- Contexte: Infobulle -->
+  <APB.WeaponScopeTip>S'applique seulement aux armes ; ne peut pas être limité à une couche de vêtement.</APB.WeaponScopeTip>
+
+  <!-- EN: Apparel -->
+  <!-- Auto (mémoire de traduction, autre mod : bodlosh.weaponstats) : à relire -->
+  <APB.PaletteApparel>Vêtements</APB.PaletteApparel>
+
+  <!-- EN: Weapons -->
+  <!-- Auto (mémoire de traduction, autre mod : bodlosh.weaponstats) : à relire -->
+  <APB.PaletteWeapons>armes</APB.PaletteWeapons>
+
+  <!-- EN: No rules yet.\nPick an attribute on the left to add one. -->
+  <APB.NoRules>Aucune règle.\nChoisissez un attribut à gauche pour en ajouter une.</APB.NoRules>
+
+  <!-- EN: Or create an expression to hold complex rules. -->
+  <APB.NoRulesExpression>Ou créez une expression pour regrouper des règles complexes.</APB.NoRulesExpression>
+
+  <!-- EN: Enable advanced expressions in the mod settings to create more complex statements. -->
+  <APB.NoRulesAdvancedHint>Activez les expressions avancées dans les réglages du mod pour créer des conditions plus complexes.</APB.NoRulesAdvancedHint>
+
+  <!-- EN: Pick... -->
+  <APB.Pick>Choisir...</APB.Pick>
+
+  <!-- EN: Applies to the whole policy; it can't be limited to a single layer. -->
+  <!-- Contexte: Infobulle -->
+  <APB.FacetScopeTip>S'applique à toute la tenue ; ne peut pas être limité à une seule couche.</APB.FacetScopeTip>
+
+  <!-- EN: Expressions -->
+  <APB.Expressions>Expressions</APB.Expressions>
+
+  <!-- EN: Add an expression rule: an "any of / all of" combination of conditions, so you can say things like "move speed > 0 unless armor > 2". A piece is disallowed when the expression is false for it. -->
+  <!-- Contexte: Infobulle -->
+  <APB.NewExpressionTip>Ajoute une règle d'expression : une combinaison « au moins une / toutes » de conditions, pour dire par exemple « vitesse de déplacement &gt; 0 sauf si armure &gt; 2 ». Un vêtement est interdit quand l'expression est fausse pour lui.</APB.NewExpressionTip>
+
+  <!-- EN: Which apparel this whole expression is evaluated against. -->
+  <!-- Contexte: Infobulle -->
+  <APB.ExprScopeTip>Vêtements sur lesquels toute cette expression est évaluée.</APB.ExprScopeTip>
+
+  <!-- EN: Any of -->
+  <APB.AnyOf>Au moins une</APB.AnyOf>
+
+  <!-- EN: All of -->
+  <APB.AllOf>Toutes</APB.AllOf>
+
+  <!-- EN: Not -->
+  <APB.Not>Non</APB.Not>
+
+  <!-- EN: (empty - press + to add a condition) -->
+  <APB.EmptyGroup>(vide : appuyez sur + pour ajouter une condition)</APB.EmptyGroup>
+
+  <!-- EN: Condition... -->
+  <APB.AddCondition>Condition...</APB.AddCondition>
+
+  <!-- EN: Group: all of -->
+  <APB.AddAllGroup>Groupe : toutes</APB.AddAllGroup>
+
+  <!-- EN: Group: any of -->
+  <APB.AddAnyGroup>Groupe : au moins une</APB.AddAnyGroup>
+
+  <!-- EN: Not -->
+  <APB.AddNot>Non</APB.AddNot>
+
+  <!-- EN: Pick an attribute to add as a condition. -->
+  <APB.PickForExpression>Choisissez un attribut à ajouter comme condition.</APB.PickForExpression>
+
+  <!-- EN: Cancel -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <APB.CancelPick>Annuler</APB.CancelPick>
+
+  <!-- EN: Quality -->
+  <!-- Auto (mémoire de traduction, autre mod : bodlosh.weaponstats) : à relire -->
+  <APB.Facet.Quality>Qualité</APB.Facet.Quality>
+
+  <!-- EN: Hit points -->
+  <APB.Facet.HitPoints>Points de vie</APB.Facet.HitPoints>
+
+  <!-- EN: Material -->
+  <APB.Facet.Material>Matériau</APB.Facet.Material>
+
+  <!-- EN: Forbid -->
+  <APB.Polarity.Forbid>Interdire</APB.Polarity.Forbid>
+
+  <!-- EN: Require -->
+  <APB.Polarity.Require>Exiger</APB.Polarity.Require>
+
+  <!-- EN: at least -->
+  <APB.Bound.AtLeast>au moins</APB.Bound.AtLeast>
+
+  <!-- EN: at most -->
+  <APB.Bound.AtMost>au plus</APB.Bound.AtMost>
+
+  <!-- EN: Allow -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancienturbanruins.mo) : à relire -->
+  <APB.Special.Allow>Autoriser</APB.Special.Allow>
+
+  <!-- EN: Disallow -->
+  <APB.Special.Disallow>Interdire</APB.Special.Disallow>
+
+  <!-- EN: positive -->
+  <APB.Mode.Positive>positif</APB.Mode.Positive>
+
+  <!-- EN: negative -->
+  <APB.Mode.Negative>négatif</APB.Mode.Negative>
+
+  <!-- EN: none -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <APB.Mode.None>aucun</APB.Mode.None>
+
+  <!-- EN: greater than -->
+  <APB.Mode.GreaterThan>supérieur à</APB.Mode.GreaterThan>
+
+  <!-- EN: less than -->
+  <APB.Mode.LessThan>inférieur à</APB.Mode.LessThan>
+
+  <!-- EN: equal to -->
+  <APB.Mode.EqualTo>égal à</APB.Mode.EqualTo>
+
+  <!-- EN: Copy -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.worldbuilder) : à relire -->
+  <APB.Copy>Copier</APB.Copy>
+
+  <!-- EN: Copy this ruleset to the clipboard so it can be pasted into another apparel policy. -->
+  <!-- Contexte: Infobulle -->
+  <APB.CopyTip>Copie ces règles dans le presse-papiers pour les coller dans une autre tenue.</APB.CopyTip>
+
+  <!-- EN: Paste -->
+  <!-- Auto (mémoire de traduction, autre mod : falconne.bwm) : à relire -->
+  <APB.Paste>Coller</APB.Paste>
+
+  <!-- EN: Replace this policy's ruleset with the copied one. Applies only after you press Apply or Save. -->
+  <!-- Contexte: Infobulle -->
+  <APB.PasteTip>Remplace les règles de cette tenue par celles copiées. Ne prend effet qu'après Appliquer ou Enregistrer.</APB.PasteTip>
+
+  <!-- EN: Save the current ruleset as a named document, or load and manage saved documents. Documents are shared across all your colonies. -->
+  <!-- Contexte: Infobulle -->
+  <APB.DocumentsTip>Enregistre les règles actuelles comme document nommé, ou charge et gère les documents enregistrés. Les documents sont communs à toutes vos colonies.</APB.DocumentsTip>
+
+  <!-- EN: Rule documents -->
+  <APB.Documents>Documents de règles</APB.Documents>
+
+  <!-- EN: Save -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <APB.SaveDoc>Enregistrer</APB.SaveDoc>
+
+  <!-- EN: Save the current ruleset as a document under this name. -->
+  <!-- Contexte: Infobulle -->
+  <APB.SaveDocTip>Enregistre les règles actuelles comme document sous ce nom.</APB.SaveDocTip>
+
+  <!-- EN: No saved documents yet.\nName the current ruleset above and press Save. -->
+  <APB.NoDocuments>Aucun document enregistré.\nNommez les règles actuelles ci-dessus et appuyez sur Enregistrer.</APB.NoDocuments>
+
+  <!-- EN: A document named '{0}' already exists. Replace it? -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <!-- Conserver tels quels : {0} -->
+  <APB.OverwriteDocConfirm>Un document nommé « {0} » existe déjà. Le remplacer ?</APB.OverwriteDocConfirm>
+
+  <!-- EN: Delete the document '{0}'? -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <!-- Conserver tels quels : {0} -->
+  <APB.DeleteDocConfirm>Supprimer le document « {0} » ?</APB.DeleteDocConfirm>
+
+  <!-- EN: Discard the current rules and replace them with the pasted ruleset? -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <APB.DiscardConfirm>Abandonner les règles actuelles et les remplacer par celles collées ?</APB.DiscardConfirm>
+
+  <!-- EN: Discard the current rules and load '{0}'? -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <!-- Conserver tels quels : {0} -->
+  <APB.DiscardLoadConfirm>Abandonner les règles actuelles et charger « {0} » ?</APB.DiscardLoadConfirm>
+
+  <!-- EN: Skipped {0} rule(s) that reference content not in this modlist. -->
+  <!-- Conserver tels quels : {0} -->
+  <APB.SkippedRules>{0} règle(s) ignorée(s) car elles concernent un contenu absent de cette liste de mods.</APB.SkippedRules>
+
+  <!-- EN: Advanced expressions -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <APB.Settings.AdvancedHeader>Expressions avancées</APB.Settings.AdvancedHeader>
+
+  <!-- EN: Enable advanced expressions -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <APB.Settings.AdvancedExpressions>Activer les expressions avancées</APB.Settings.AdvancedExpressions>
+
+  <!-- EN: Show the expression builder in the policy window, letting you combine conditions with any of / all of / not. Existing expressions keep applying when this is off. -->
+  <!-- Contexte: Description / infobulle -->
+  <APB.Settings.AdvancedExpressionsDesc>Affiche l'éditeur d'expressions dans la fenêtre des tenues, pour combiner des conditions avec au moins une / toutes / non. Les expressions existantes restent appliquées quand cette option est désactivée.</APB.Settings.AdvancedExpressionsDesc>
+
+  <!-- EN: Utility layers -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <APB.Settings.UtilityHeader>Couches utilitaires</APB.Settings.UtilityHeader>
+
+  <!-- EN: Choose which apparel layers count as "utility". Utility layers are skipped by "Global except utility" rules and targeted by "Utility only" rules. Checked means utility; a '*' marks a layer you have changed from its default. -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <APB.Settings.UtilityNote>Choisissez les couches de vêtements comptées comme « utilitaires ». Les règles « Tout sauf utilitaires » les ignorent et les règles « Utilitaires seulement » les visent. Coché signifie utilitaire ; un « * » marque une couche modifiée par rapport à sa valeur par défaut.</APB.Settings.UtilityNote>
+
+  <!-- EN: Reset all to defaults -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <APB.Settings.ResetAll>Tout rétablir par défaut</APB.Settings.ResetAll>
+
+  <!-- EN: Reset all utility-layer changes back to their defaults? -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <APB.Settings.ResetConfirm>Rétablir toutes les couches utilitaires par défaut ?</APB.Settings.ResetConfirm>
+
+  <!-- EN: Vanilla -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Auto (mémoire de traduction, autre mod : ogre.ogrestack) : à relire -->
+  <APB.Settings.Vanilla>Jeu de base</APB.Settings.Vanilla>
+
+  <!-- EN: DLC -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <APB.Settings.DLC>DLC</APB.Settings.DLC>
+
+  <!-- EN: Default: utility -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <APB.Settings.DefaultUtility>Par défaut : utilitaire</APB.Settings.DefaultUtility>
+
+  <!-- EN: Default: normal -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <APB.Settings.DefaultNormal>Par défaut : normale</APB.Settings.DefaultNormal>
+
+  <!-- EN: Evaluate stuffables as: -->
+  <APB.EvalAs>Évaluer les vêtements à matériau selon :</APB.EvalAs>
+
+  <!-- EN: How to read attributes that depend on what a piece is made of. "Highest" and "Lowest" use the best and worst material the piece allows. "Typical" uses what you will realistically get with an average random material. Pick a material to read the piece as if made of it. "Multiplier" is how much of the stuffable value apparel keeps. -->
+  <!-- Contexte: Infobulle -->
+  <APB.EvalAsTip>Façon de lire les attributs qui dépendent du matériau d'un vêtement. « Le plus haut » et « Le plus bas » utilisent le meilleur et le pire matériau autorisé. « Typique » utilise ce que vous obtiendrez en pratique avec un matériau aléatoire moyen. Choisissez un matériau pour lire le vêtement comme s'il en était fait. « Multiplicateur » est la part de la valeur du matériau que le vêtement conserve.</APB.EvalAsTip>
+
+  <!-- EN: Multiplier -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.pacingmanager) : à relire -->
+  <APB.Multiplier>Multiplicateur</APB.Multiplier>
+
+  <!-- EN: Lowest -->
+  <APB.Lens.Lowest>Le plus bas</APB.Lens.Lowest>
+
+  <!-- EN: Typical -->
+  <APB.Lens.Typical>Typique</APB.Lens.Typical>
+
+  <!-- EN: Highest -->
+  <APB.Lens.Highest>Le plus haut</APB.Lens.Highest>
+
+  <!-- EN: Apply -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <APB.Apply>Appliquer</APB.Apply>
+
+  <!-- EN: Recompute the policy from scratch: allow all apparel, then remove every piece disqualified by a rule. Overwrites the policy's current toggles, and saves these rules. -->
+  <!-- Contexte: Infobulle -->
+  <APB.ApplyTip>Recalcule la tenue de zéro : autorise tous les vêtements, puis retire chaque vêtement exclu par une règle. Écrase les choix actuels de la tenue et enregistre ces règles.</APB.ApplyTip>
+
+  <!-- EN: Save -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <APB.Save>Enregistrer</APB.Save>
+
+  <!-- EN: Save these rules without changing the policy's current apparel toggles. -->
+  <!-- Contexte: Infobulle -->
+  <APB.SaveTip>Enregistre ces règles sans modifier les choix actuels de vêtements de la tenue.</APB.SaveTip>
+
+  <!-- EN: Cancel -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <APB.Cancel>Annuler</APB.Cancel>
+
+</LanguageData>

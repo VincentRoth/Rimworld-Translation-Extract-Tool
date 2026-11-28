@@ -1,0 +1,51 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Wall Shotgun Turret -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <WallShotgunTurret.label>tourelle murale fusil à pompe</WallShotgunTurret.label>
+
+  <!-- EN: A turret built onto the side of the wall, its built to fire pellets like a shotgun. Primarily used in tight spaces where there is little room for movement. Its barrel needs replacing after extended use. The gun itself is reinforced so it will not explode. It is best suited for short range engagements. Its dumb AI brain can't be directly controlled, so beware of friendly fire. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <WallShotgunTurret.description>Une tourelle fixée au flanc d'un mur, conçue pour tirer des plombs comme un fusil à pompe. Surtout utilisée dans les espaces étroits où l'on a peu de place pour bouger. Son canon doit être remplacé après un usage prolongé. L'arme est renforcée et n'explose pas. Elle convient surtout aux combats à courte portée. Son IA rudimentaire ne peut pas être contrôlée directement : attention aux tirs amis.</WallShotgunTurret.description>
+
+  <!-- EN: Shots until barrel change -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <WallShotgunTurret.comps.CompRefuelable.fuelLabel>Tirs avant changement de canon</WallShotgunTurret.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Barrel durability -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <WallShotgunTurret.comps.CompRefuelable.fuelGizmoLabel>Durabilité du canon</WallShotgunTurret.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Needs new barrel -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <WallShotgunTurret.comps.CompRefuelable.outOfFuelMessage>Nécessite un nouveau canon</WallShotgunTurret.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: shotgun bullet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancientminingindustry.mo) : à relire -->
+  <Bullet_WallShotgunTurret.label>plomb de fusil à pompe</Bullet_WallShotgunTurret.label>
+
+  <!-- EN: Wall Shotgun Turret Gun -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <Wall_Shotgun_Turret_Gun.label>arme de tourelle murale fusil à pompe</Wall_Shotgun_Turret_Gun.label>
+
+  <!-- EN: A simple automatic gun made to be mounted on a turret. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <Wall_Shotgun_Turret_Gun.description>Une arme automatique simple conçue pour être montée sur une tourelle.</Wall_Shotgun_Turret_Gun.description>
+
+  <!-- EN: Wall Shotgun Turret Gun -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <Wall_Shotgun_Turret_Gun.verbs.Verb_Shoot.label>arme de tourelle murale fusil à pompe</Wall_Shotgun_Turret_Gun.verbs.Verb_Shoot.label>
+
+</LanguageData>

@@ -1,0 +1,99 @@
+﻿Mod : Alpha Animals [sarg.alphaanimals]  — version jeu 1.6
+Entrées defs : 5650, Keyed : 218
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Psycasts Expanded, Biomes! Islands, Vanilla Factions Expanded - Insectoids 2, Vanilla Achievements Expanded, Vanilla Storytellers Expanded - Winston Waves, Alpha Biomes, Vanilla Races Expanded - Insector
+Note : Defs du mod : 5650 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 597 entrées en plus du mod seul
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+  3240  PawnKindDef
+   999  ThingDef
+   606  BodyDef
+   237  HediffDef
+    82  AchievementsExpanded.AchievementDef
+    72  DamageDef
+    70  VEF.Abilities.AbilityDef
+    68  BodyPartDef
+    51  RecipeDef
+    50  AbilityDef
+    27  ToolCapacityDef
+    24  BodyPartGroupDef
+    24  ThoughtDef
+    18  IncidentDef
+    16  VanillaPsycastsExpanded.PsycasterPathDef
+    14  VSEWW.RewardDef
+    10  GeneDef
+     8  FactionDef
+     8  TerrainDef
+     8  MentalStateDef
+     4  GameConditionDef
+     3  LifeStageDef
+     2  InteractionDef
+     2  JobDef
+     2  QuestScriptDef
+     1  RulePackDef
+     1  ThingCategoryDef
+     1  AchievementsExpanded.AchievementTabDef
+     1  AchievementsExpanded.Reward_MapIncident
+     1  MentalBreakDef
+
+== Types de def introuvables (DLL absente ?) ==
+  VanillaPlantsExpandedMorePlants.AquaticGrowZoneTerrainsDef (mod biomesteam.biomescore) : type introuvable, repli sur les champs usuels
+  BiomeVariantDef (mod biomesteam.biomesislands) : type introuvable, repli sur les champs usuels
+  FactionColonies.BiomeResourceDef (mod sarg.alphabiomes) : type introuvable, repli sur les champs usuels
+
+== Mods manquants ==
+  Biomes! Islands dépend de pathfinding.framework (introuvable)
+
+== Champs texte non marqués ignorés (top 40) ==
+     280  AnimalStatExtension.statToAdd
+     280  AnimalStatExtension.statValues
+     280  AnimalStatExtension.statDescriptions
+     277  AlternateGraphic.texPath
+     130  AnimalStatExtension.ImageToShowInInfoCard
+      61  CompProperties_AnimalProduct.customResourceString
+      41  AchievementDef.bgtexPath
+      41  AchievementDef.texPath
+      35  AbilityDef.iconPath
+      26  CompProperties_EatWeirdFood.customThingToEat
+      14  CompProperties_Untameable.message
+      11  Ability_Damage_Extension.mote
+      11  Ability_Damage_Extension.moteFailed
+      10  CompProperties_AsexualReproduction.eggDef
+       9  CompProperties_AnimalProduct.randomItems
+       8  ExpandableGraphicData.texPath
+       8  ExpandableGraphicData.texPathFadeOut
+       8  CompProperties_HighlyFlammable.hediffToInflict
+       8  CompProperties_Metamorphosis.pawnToTurnInto
+       7  RewardDef.texPath
+       6  CompProperties_InitialHediff.hediffname
+       6  CompProperties_ThoughtEffecter.thoughtDef
+       6  CompProperties_GasProducer.gasType
+       4  CompProperties_DestroyThisItem.buttonLabel
+       4  CompProperties_DestroyThisItem.buttonDesc
+       4  CompProperties_DestroyThisItem.buttonIcon
+       4  CompProperties_DestroyThisItem.buttonCancelLabel
+       4  CompProperties_DestroyThisItem.buttonCancelDesc
+       4  CompProperties_DestroyThisItem.buttonCancelIcon
+       4  CompProperties_EatWeirdFood.defToAdvanceTo
+       4  CompProperties_GraphicByTerrain.terrains
+       4  CompProperties_GraphicByTerrain.suffix
+       4  CompProperties_GraphicByTerrain.hediffToApply
+       4  CompProperties_NearbyEffecter.thingsToAffect
+       4  CompProperties_NearbyEffecter.thingsToConvertTo
+       4  CompProperties_TerrainChanger.FirstStageTerrain
+       4  CompProperties_TerrainChanger.SecondStageTerrain
+       4  CompProperties_AsexualReproduction.GreenGooTarget
+       4  CompProperties_CorpseDecayer.corpseSound
+       4  CompProperties_EatWeirdFood.thingToDigIfMapEmpty
+
+== Avertissements ==
+  ParentName introuvable : StoneBridgeBase (def TerrainDef/VFEArch_BridgeCoral)
+  ParentName introuvable : CobblestoneBase (def TerrainDef/VFEArch_CobblestoneFloorCoral)
+  ParentName introuvable : StoneSlabsBase (def TerrainDef/VFEArch_SlabsCoral)
+  ParentName introuvable : PolishedStoneFloorBase (def TerrainDef/VFEArch_PolishedStoneFloorCoral)
+  ParentName introuvable : VFEC_MosaicsStoneBase (def TerrainDef/VFEC_MosaicsCoral)
+  ParentName introuvable : StoneBridgeBase (def TerrainDef/SBridgeDeepCoral)
+  ParentName introuvable : DankPyon_MineShaftBase (def RecipeDef/BiomesIslands_MakeStoneChunks_Coral)
+  ParentName introuvable : VG_ResourceBase (def ThingDef/RB_SpunSynthreadSilk)
+  ParentName introuvable : VG_ResourceBase (def ThingDef/RB_SpunHyperweaveSilk)

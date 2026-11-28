@@ -1,0 +1,70 @@
+﻿Mod : Way Better Romance [divinederivative.romance]  — version jeu 1.6
+Entrées defs : 119, Keyed : 114
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : VSIE - Rational Trait Development
+Note : Defs du mod : 108 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 1
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 4 entrées en plus du mod seul
+Note : Textes pris dans la traduction anglaise du mod (absents du XML des defs) : 10
+Note : ATTENTION traduction déjà fournie par le mod. Le mod embarque déjà une traduction (French) : 27 clés defs + 12 Keyed. Couverture des textes extraits : 25/233 (11 %) ; défs probablement couvertes par d'anciennes clés indexées : 10 ; manquantes : 198.
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+    29  ThoughtDef
+    28  PreceptDef
+    24  TraitDef
+    11  InteractionDef
+     9  JobDef
+     8  RulePackDef
+     5  HistoryEventDef
+     2  IssueDef
+     2  StatDef
+     1  JoyKindDef
+
+== Traduction déjà fournie par le mod ==
+  Le mod embarque déjà une traduction (French) : 27 clés defs + 12 Keyed. Couverture des textes extraits : 25/233 (11 %) ; défs probablement couvertes par d'anciennes clés indexées : 10 ; manquantes : 198.
+  Anciennes clés indexées dans la traduction du mod : 20 (le jeu les accepte, mais elles ne suivent pas les noms de handle actuels).
+  Clés du mod ne correspondant à aucune entrée extraite (obsolètes ou noms différents) : 0
+  Entrées extraites sans traduction dans le mod : 92 defs, 106 Keyed
+       28  PreceptDef  ex: LoverCount_Male_None.label
+       25  ThoughtDef  ex: RebuffedMyHookupAttempt.stages.turned_me_down.labelSocial
+       12  TraitDef  ex: Straight.degreeDatas.straight.labelFemale
+        8  InteractionDef  ex: TriedHookupWith.logRulesInitiator.rulesStrings
+        6  RulePackDef  ex: HookupSucceeded.rulePack.rulesStrings
+        5  HistoryEventDef  ex: TookLover_LoverCount_OneOrFewer.label
+        4  JobDef  ex: OrderedHookup.reportString
+        2  IssueDef  ex: LoverCount_Male.label
+        2  StatDef  ex: AsexualRating.label
+    Keyed : WBR.TryHookupButtonLabel
+    Keyed : WBR.TryHookupNoOptsMessage
+    Keyed : WBR.HookupFailedUnexpected
+    Keyed : WBR.CantRomanceInitiateMessageAromantic
+    Keyed : WBR.CantHookupReasonDead
+    Keyed : WBR.CantHookupReasonDanger
+    Keyed : WBR.CantHookupReasonNeed
+    Keyed : WBR.CantHookupReasonDowned
+    Keyed : WBR.CantHookupReasonMentalState
+    Keyed : WBR.CantHookupReasonDrafted
+    Keyed : WBR.CantHookupReasonInLabor
+    Keyed : WBR.CantHookupReasonBusy
+    Keyed : WBR.CantHookupTargetSlave
+    Keyed : WBR.CantHookupTargetAsexual
+    Keyed : WBR.CantHookupTargetGender
+    Keyed : WBR.CantHookupTargetInfertile
+    Keyed : WBR.CantHookupTargetPregnancy
+    Keyed : WBR.CantHookupTargetTrait
+    Keyed : WBR.CantHookupTargetIdeo
+    Keyed : WBR.CantHookupTargetUnreachable
+  Entrées dont la clé exacte manque mais que d'anciennes clés indexées couvrent peut-être : 10
+    ? RebuffedMyHookupAttempt.stages.turned_me_down.label
+    ? RebuffedMyHookupAttemptMood.stages.turned_down_by.label
+    ? RebuffedMyHookupAttemptMood.stages.turned_down_by.description
+    ? FailedHookupAttemptOnMe.stages.had_to_turn_them_down.label
+    ? Straight.degreeDatas.straight.label
+    ? Straight.degreeDatas.straight.description
+    ? Faithful.degreeDatas.faithful.label
+    ? Faithful.degreeDatas.faithful.description
+    ? Philanderer.degreeDatas.philanderer.label
+    ? Philanderer.degreeDatas.philanderer.description
+
+== Champs texte non marqués ignorés (top 40) ==
+       8  TraitDef.exclusionTags
+       4  IssueDef.iconPath

@@ -1,0 +1,60 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Shots until barrel change -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <Turret_XYLF4_cy.comps.CompRefuelable.fuelLabel>Tirs avant changement de canon</Turret_XYLF4_cy.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Barrel durability -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <Turret_XYLF4_cy.comps.CompRefuelable.fuelGizmoLabel>Durabilité du canon</Turret_XYLF4_cy.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Needs new barrel -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <Turret_XYLF4_cy.comps.CompRefuelable.outOfFuelMessage>Nécessite un nouveau canon</Turret_XYLF4_cy.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: XYL-F4 cluster missile launch silo -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~47 car. (EN: 34) max=47 soft -->
+  <Turret_XYLF4_cy.label>silo de missiles à sous-munitions XYL-F4</Turret_XYLF4_cy.label>
+
+  <!-- EN: As a land-based global strike vertical launch system for the Sunset Group, the XYL-F4 Cluster Missile Silo can sequentially launch 4 cluster missiles per volley. The missile carriers possess significant resistance to interception. Upon approaching the target airspace, they disperse into 20 small armor-piercing sub-munitions, creating a dense kill zone. While its individual projectile power is moderate and its rate of fire is slow, its excellent armor-piercing performance and coverage area make it a strategic weapon specialized for countering distant heavy armor formations.\n\nYou can install expansion modules for this turret. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Turret_XYLF4_cy.description>Système de lancement vertical de frappe globale basé au sol du groupe Sunset, le silo de missiles à sous-munitions XYL-F4 peut lancer successivement 4 missiles à sous-munitions par salve. Les porteurs de missiles résistent bien à l'interception. À l'approche de l'espace aérien ciblé, ils se dispersent en 20 petites sous-munitions perforantes, créant une zone de mort dense. La puissance de chaque projectile est modérée et la cadence lente, mais son excellent pouvoir perforant et sa zone couverte en font une arme stratégique spécialisée contre les formations blindées lointaines.\n\nVous pouvez installer des modules d'extension sur cette tourelle.</Turret_XYLF4_cy.description>
+
+  <!-- EN: true -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <Turret_XYLF4_cy.modExtensions.0.cooldownEndedMessage>true</Turret_XYLF4_cy.modExtensions.0.cooldownEndedMessage>
+
+  <!-- EN: XYLF4 missile -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <Bullet_XYLF4_cy.label>missile XYLF4</Bullet_XYLF4_cy.label>
+
+  <!-- EN: XYLF4 missile -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <Bullet_XYLF4_1_cy.label>missile XYLF4</Bullet_XYLF4_1_cy.label>
+
+  <!-- EN: XYLF4 missile -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <Bullet_XYLF4_map_cy.label>missile XYLF4</Bullet_XYLF4_map_cy.label>
+
+  <!-- EN: Gun_XYLF4_cy -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <Gun_XYLF4_cy.label>Gun_XYLF4_cy</Gun_XYLF4_cy.label>
+
+  <!-- EN: Gun_XYLF4_cy -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Gun_XYLF4_cy.description>Gun_XYLF4_cy</Gun_XYLF4_cy.description>
+
+  <!-- EN: Gun_XYLF4_cy -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <Gun_XYLF4_cy.verbs.Verb_ShootFixStat_Turret_cy.label>Gun_XYLF4_cy</Gun_XYLF4_cy.verbs.Verb_ShootFixStat_Turret_cy.label>
+
+</LanguageData>

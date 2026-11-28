@@ -1,0 +1,29 @@
+﻿Mod : Anima Bionics - Forked [seti.victor.animabodies]  — version jeu 1.6
+Entrées defs : 166, Keyed : 14
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Visible Cybernetics, Show Me Your Hands, Vanilla Psycasts Expanded
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
+Note : Defs du mod : 184 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 11 entrées en plus du mod seul
+Note : Aucun dossier Languages/English/Keyed dans le mod.
+Note : Menus XML Extensions au defName à point : 18 textes en 14 clés Keyed (DFP_XmlExtensionsMenu.xml) et 14 opérations de patch (Patches\DFP_XmlExtensionsMenu_tKeys.xml)
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+    63  RecipeDef
+    62  HediffDef
+    36  ThingDef
+     2  DamageDef
+     2  ResearchProjectDef
+     1  ToolCapacityDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Anima Bionics - Forked/Hediffs_Brain_Dryad.xml: XmlExtensions.PatchByCase
+
+== Champs texte non marqués ignorés (top 40) ==
+      13  SettingContainer.key
+      13  KeyedSettingContainer.defaultValue
+       6  RadioButton.value
+       3  SettingsMenuDef.modId
+
+== Avertissements ==
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\XmlExtensions.SettingsMenuDef\AnimaBionicsForked_Settings.xml

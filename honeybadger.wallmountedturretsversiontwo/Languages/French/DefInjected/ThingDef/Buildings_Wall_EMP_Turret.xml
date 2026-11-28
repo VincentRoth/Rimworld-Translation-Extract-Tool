@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Wall EMP Turret -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <WallEMPTurret.label>tourelle murale IEM</WallEMPTurret.label>
+
+  <!-- EN: A mini turret barrel upgraded with armour piercing rounds that discharge electromagnetic pulses on impact, disrupting electronics. Glitterworlds use these to deal with mechanoid invasions in urban areas. Has a long cool down to prevent the gun from short-circuiting itself. Its dumb AI brain can't be directly controlled, so beware of friendly fire. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <WallEMPTurret.description>Un canon de mini-tourelle amélioré avec des munitions perforantes qui libèrent des impulsions électromagnétiques à l'impact et perturbent l'électronique. Les mondes avancés s'en servent contre les invasions mécanoïdes en zone urbaine. Long temps de recharge pour éviter que l'arme ne se court-circuite. Son IA rudimentaire ne peut pas être contrôlée directement : attention aux tirs amis.</WallEMPTurret.description>
+
+  <!-- EN: Shots until needs rearming -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <WallEMPTurret.comps.CompRefuelable.fuelLabel>Tirs avant réarmement</WallEMPTurret.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Ammunition remaining -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <WallEMPTurret.comps.CompRefuelable.fuelGizmoLabel>Munitions restantes</WallEMPTurret.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Needs rearming -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <WallEMPTurret.comps.CompRefuelable.outOfFuelMessage>Doit être réarmée</WallEMPTurret.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: EMP turret bullet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <Bullet_WallEMPTurret.label>balle de tourelle IEM</Bullet_WallEMPTurret.label>
+
+  <!-- EN: Wall EMP Turret Gun -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <Wall_EMP_Turret_Gun.label>arme de tourelle murale IEM</Wall_EMP_Turret_Gun.label>
+
+  <!-- EN: A simple automatic gun made to be mounted on a turret. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <Wall_EMP_Turret_Gun.description>Une arme automatique simple conçue pour être montée sur une tourelle.</Wall_EMP_Turret_Gun.description>
+
+  <!-- EN: Wall EMP Turret Gun -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <Wall_EMP_Turret_Gun.verbs.Verb_Shoot.label>arme de tourelle murale IEM</Wall_EMP_Turret_Gun.verbs.Verb_Shoot.label>
+
+</LanguageData>

@@ -1,0 +1,92 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: {0} stacks -->
+  <!-- Conserver tels quels : {0} -->
+  <ASF_XStacks>{0} piles</ASF_XStacks>
+
+  <!-- EN: empty -->
+  <ASF_Empty>vide</ASF_Empty>
+
+  <!-- EN: You have filled the map. -->
+  <ASF_MapFilled>Vous avez rempli la carte.</ASF_MapFilled>
+
+  <!-- EN: Contents tab to display on adaptive storage buildings: -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <ASF_SettingContentsTabSelection>Onglet de contenu à afficher sur les meubles de stockage adaptatifs :</ASF_SettingContentsTabSelection>
+
+  <!-- EN: That's the tab saying 'Contents' on the bottom left panel with a building selected. 'None' displays contents in the vanilla way through 'Select x' gizmos on the bar to the right instead of tab. -->
+  <!-- Contexte: Description / infobulle -->
+  <ASF_SettingContentsTabDescription>C'est l'onglet « Contenu » du panneau en bas à gauche quand un meuble est sélectionné. « Aucun » affiche le contenu comme dans le jeu de base, par des boutons « Sélectionner x » dans la barre de droite au lieu d'un onglet.</ASF_SettingContentsTabDescription>
+
+  <!-- EN: maximum number of stacks per cell -->
+  <ASF_MaxNumStacks>nombre maximal de piles par case</ASF_MaxNumStacks>
+
+  <!-- EN: The maximum number of stacks that can go in a single space.  Buildings two-cells large will have twice as much storage capacity.\n\nNote that other factors may reduce storage capacity. -->
+  <!-- Contexte: Description / infobulle -->
+  <ASF_MaxNumStacksDesc>Le nombre maximal de piles que peut contenir une case. Les meubles de deux cases ont une capacité deux fois plus grande.\n\nD'autres facteurs peuvent réduire cette capacité.</ASF_MaxNumStacksDesc>
+
+  <!-- EN: Drop specific count -->
+  <ASF_DropSpecificCount>Déposer une quantité précise</ASF_DropSpecificCount>
+
+  <!-- EN: total storage capacity -->
+  <ASF_TotalStorageCapacity>capacité totale de stockage</ASF_TotalStorageCapacity>
+
+  <!-- EN: The maximum number of stacks fitting into this storage building for all cells combined.\n\n{sizeX} * {sizeZ} cells with individually set capacities. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {sizeX} {sizeZ} -->
+  <ASF_StorageCapacityDescriptionCustomized>Le nombre maximal de piles que peut contenir ce meuble, toutes cases confondues.\n\n{sizeX} * {sizeZ} cases aux capacités réglées séparément.</ASF_StorageCapacityDescriptionCustomized>
+
+  <!-- EN: The maximum number of stacks fitting into this storage building for all cells combined.\n\n{sizeX} * {sizeZ} cells with a maximum capacity of {maxItemsInCell} stacks per cell. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {sizeX} {sizeZ} {maxItemsInCell} -->
+  <ASF_StorageCapacityDescriptionStacksPerCell>Le nombre maximal de piles que peut contenir ce meuble, toutes cases confondues.\n\n{sizeX} * {sizeZ} cases avec une capacité maximale de {maxItemsInCell} piles par case.</ASF_StorageCapacityDescriptionStacksPerCell>
+
+  <!-- EN: Automatically open contents tab -->
+  <ASF_AutomaticallyOpenContentsTab>Ouvrir automatiquement l'onglet Contenu</ASF_AutomaticallyOpenContentsTab>
+
+  <!-- EN: Selecting a storage building automatically opens its Contents tab with this enabled, or storage settings when empty. -->
+  <!-- Contexte: Description / infobulle -->
+  <ASF_AutomaticallyOpenContentsTabDescription>Si activé, sélectionner un meuble de stockage ouvre automatiquement son onglet Contenu, ou ses réglages de stockage s'il est vide.</ASF_AutomaticallyOpenContentsTabDescription>
+
+  <!-- EN: Hide labels when zoomed out -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <ASF_HideLabelsZoomSetting>Masquer les étiquettes en zoom arrière</ASF_HideLabelsZoomSetting>
+
+  <!-- EN: Affects labels shown on the map, like [ count ] or Item xY. Only show them at a close zoom level when enabled. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : [ count ] -->
+  <ASF_HideLabelsZoomDescription>Concerne les étiquettes affichées sur la carte, comme [ quantité ] ou Objet xY. Si activé, elles ne s'affichent que vues de près.</ASF_HideLabelsZoomDescription>
+
+  <!-- EN: Hide labels until mouseover -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <ASF_HideLabelsMouseOverSetting>Étiquettes au survol seulement</ASF_HideLabelsMouseOverSetting>
+
+  <!-- EN: Affects labels shown on the map, like [ count ] or Item xY. Only show them when pointed at with the mouse when enabled. Overridden by the Toggleable Overlays mod when having that mod enabled. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : [ count ] -->
+  <ASF_HideLabelsMouseOverDescription>Concerne les étiquettes affichées sur la carte, comme [ quantité ] ou Objet xY. Si activé, elles ne s'affichent qu'au survol de la souris. Le mod Toggleable Overlays, s'il est actif, est prioritaire.</ASF_HideLabelsMouseOverDescription>
+
+  <!-- EN: Default label style -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <ASF_DefaultLabelStyleSetting>Étiquettes par défaut</ASF_DefaultLabelStyleSetting>
+
+  <!-- EN: What to display for storage labels on the map. Individual buildings can override this in their config. -->
+  <!-- Contexte: Description / infobulle -->
+  <ASF_DefaultLabelStyleDescription>Ce qu'affichent les étiquettes de stockage sur la carte. Chaque meuble peut avoir son propre réglage.</ASF_DefaultLabelStyleDescription>
+
+  <!-- EN: Maximum zoom level -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <ASF_MaxZoomLevelSetting>Niveau de zoom maximal</ASF_MaxZoomLevelSetting>
+
+  <!-- EN: The maximum zoom level to show labels for. They get hidden past this point. -->
+  <!-- Contexte: Description / infobulle -->
+  <ASF_MaxZoomLevelDescription>Le niveau de zoom maximal auquel les étiquettes s'affichent. Au-delà, elles sont masquées.</ASF_MaxZoomLevelDescription>
+
+  <!-- EN: Other items -->
+  <ASF_OtherItems>Autres objets</ASF_OtherItems>
+
+</LanguageData>

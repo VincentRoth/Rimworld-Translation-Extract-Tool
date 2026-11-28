@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>questName->bossgroup</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <Cinder_Boss.questNameRules.rulesStrings>
+    <li>questName-&gt;bossgroup</li>
+  </Cinder_Boss.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription->bossgroup</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <Cinder_Boss.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;bossgroup</li>
+  </Cinder_Boss.questDescriptionRules.rulesStrings>
+
+  <!-- EN: 
+    <li>bossDefeatedLetterLabel->[escortees0_label] defeated</li>
+    <li>bossDefeatedStudyChipLetterText->[defeated][study][manufacture]</li>
+    <li>bossDefeatedLetterText->[defeated][manufacture]</li>
+    <li>defeated->The hostile [escortees0_label] has been defeated and has dropped a [reward_label]!</li>
+    <li>manufacture->\n\nThis armor plate can be worn by anyone, providing defense against bullets.</li>
+    <li>study->\n\nYou can unlock subsequent technologies by studying [reward_label].</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [escortees0_label] [defeated] [study] [manufacture] [reward_label] -->
+  <Cinder_Boss.questContentRules.rulesStrings>
+    <li>bossDefeatedLetterLabel-&gt;[escortees0_label] vaincu</li>
+    <li>bossDefeatedStudyChipLetterText-&gt;[defeated][study][manufacture]</li>
+    <li>bossDefeatedLetterText-&gt;[defeated][manufacture]</li>
+    <li>defeated-&gt;Le [escortees0_label] hostile a été vaincu et a laissé tomber un [reward_label] !</li>
+    <li>manufacture-&gt;\n\nCette plaque de blindage peut être portée par n'importe qui et protège des balles.</li>
+    <li>study-&gt;\n\nVous pouvez débloquer les technologies suivantes en étudiant le [reward_label].</li>
+  </Cinder_Boss.questContentRules.rulesStrings>
+
+  <!-- EN: The combat unit has been summoned -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <Cinder_Boss.root.LetterLabelBossgroupSummoned>L'unité de combat a été appelée</Cinder_Boss.root.LetterLabelBossgroupSummoned>
+
+  <!-- EN: Your forged signal has been sent out, and the combat unit is about to arrive,please prepare for battle. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <Cinder_Boss.root.LetterBossgroupSummoned>Votre faux signal a été envoyé, et l'unité de combat va arriver. Préparez-vous au combat.</Cinder_Boss.root.LetterBossgroupSummoned>
+
+  <!-- EN: combat unit arrived. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <Cinder_Boss.root.LetterLabelBossgroupArrived>Unité de combat arrivée</Cinder_Boss.root.LetterLabelBossgroupArrived>
+
+  <!-- EN: combat unit arrived！ -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <Cinder_Boss.root.LetterBossgroupArrived>L'unité de combat est arrivée !</Cinder_Boss.root.LetterBossgroupArrived>
+
+  <!-- EN: Combat unit is approaching. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <Cinder_Boss.root.AlertBossgroupIncoming>L'unité de combat approche.</Cinder_Boss.root.AlertBossgroupIncoming>
+
+  <!-- EN: Combat unit is approaching. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <Cinder_Boss.root.AlertBossgroupIncomingDesc>L'unité de combat approche.</Cinder_Boss.root.AlertBossgroupIncomingDesc>
+
+</LanguageData>

@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Concrete mix with steel reinforcements that can be quickly poured to construct walls. Concrete takes time to dry and cure and will be very weak until it does so. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <PC_ConcreteReinforced.description>Du mélange à béton armé d'acier, qui se coule rapidement pour construire des murs. Le béton met du temps à sécher et à durcir, et reste très fragile en attendant.</PC_ConcreteReinforced.description>
+
+  <!-- EN: wet reinforced concrete -->
+  <!-- Contexte: Adjectif de matériau placé devant le nom (ex. « en bois ») - très court -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <PC_ConcreteReinforced.stuffProps.stuffAdjective>béton armé frais</PC_ConcreteReinforced.stuffProps.stuffAdjective>
+
+  <!-- EN: reinforced concrete mix -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <PC_ConcreteReinforced.label>mélange à béton armé</PC_ConcreteReinforced.label>
+
+  <!-- EN: dry -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <PC_ConcreteReinforced.modExtensions.0.verb>sécher</PC_ConcreteReinforced.modExtensions.0.verb>
+
+  <!-- EN: Reinforced concrete that has been dried. It is stronger than when it was first poured, but must still cure over time to reach full strength. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <PC_ConcreteReinforcedDried.description>Du béton armé qui a séché. Il est plus solide qu'à sa coulée, mais doit encore durcir avec le temps pour atteindre sa pleine résistance.</PC_ConcreteReinforcedDried.description>
+
+  <!-- EN: dried reinforced concrete -->
+  <!-- Contexte: Adjectif de matériau placé devant le nom (ex. « en bois ») - très court -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <PC_ConcreteReinforcedDried.stuffProps.stuffAdjective>béton armé sec</PC_ConcreteReinforcedDried.stuffProps.stuffAdjective>
+
+  <!-- EN: dried reinforced concrete -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <PC_ConcreteReinforcedDried.label>béton armé sec</PC_ConcreteReinforcedDried.label>
+
+  <!-- EN: cure -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <PC_ConcreteReinforcedDried.modExtensions.0.verb>durcir</PC_ConcreteReinforcedDried.modExtensions.0.verb>
+
+  <!-- EN: Reinforced concrete that has been dried and cured. It is stronger than all but the hardest natural stones. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <PC_ConcreteReinforcedCured.description>Du béton armé qui a séché et durci. Il est plus solide que toutes les pierres naturelles, sauf les plus dures.</PC_ConcreteReinforcedCured.description>
+
+  <!-- EN: cured reinforced concrete -->
+  <!-- Contexte: Adjectif de matériau placé devant le nom (ex. « en bois ») - très court -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <PC_ConcreteReinforcedCured.stuffProps.stuffAdjective>béton armé durci</PC_ConcreteReinforcedCured.stuffProps.stuffAdjective>
+
+  <!-- EN: cured reinforced concrete -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <PC_ConcreteReinforcedCured.label>béton armé durci</PC_ConcreteReinforcedCured.label>
+
+</LanguageData>

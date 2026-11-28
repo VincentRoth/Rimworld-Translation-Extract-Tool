@@ -1,0 +1,127 @@
+﻿Mod : Sunset Technology 3 [sunsetmoderteam.sunsettechnology3]  — version jeu 1.6
+Entrées defs : 1001, Keyed : 68
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : CeleTech Arsenal MKIII
+Note : Defs du mod : 1001 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+   455  ThingDef
+   129  RecipeDef
+   111  HediffDef
+    72  PawnKindDef
+    66  DamageDef
+    46  ResearchProjectDef
+    37  AbilityDef
+    18  BodyDef
+    12  ThoughtDef
+     9  BodyPartDef
+     9  WorkGiverDef
+     6  ScenarioDef
+     6  BodyPartGroupDef
+     4  IncidentDef
+     4  TerrainDef
+     4  WorldObjectDef
+     3  BiomeDef
+     3  ThingCategoryDef
+     2  GameConditionDef
+     2  JobDef
+     1  ResearchTabDef
+     1  DesignationCategoryDef
+     1  StatCategoryDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  CeleTech Arsenal MKIII/CE_Turret.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  CeleTech Arsenal MKIII/CE_Weapon_Ranged.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Sunset Technology 3/CY.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="CYJ22sniperRifle_cy"]
+  Sunset Technology 3/CY.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="CYCG23RailCrossbow_cy"]
+  Sunset Technology 3/CY.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="CALX9ChainBlastCannon_cy"]
+  Sunset Technology 3/DS.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="DSKZ14AR_cy"]
+  Sunset Technology 3/DS.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="DSKP23plasmaAutocannon_cy"]
+  Sunset Technology 3/DS.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="DSKS37Pistol_cy"]
+  Sunset Technology 3/GW.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="GWZ75AR_cy"]
+  Sunset Technology 3/GW.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="GWX22Shotgun_cy"]
+  Sunset Technology 3/GW.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="GWZJ12HeavyMG_cy"]
+  Sunset Technology 3/GW.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="GWP115PlasmaCannon_cy"]
+  Sunset Technology 3/GW.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="GWLZ33particleRifle_cy"]
+  Sunset Technology 3/GW.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="GWLZ54particleSMG_cy"]
+  Sunset Technology 3/LX.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="LXS58Pistol_cy"]
+  Sunset Technology 3/LX.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="LXC9SMG_cy"]
+  Sunset Technology 3/LX.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="LXB55Carbine_cy"]
+  Sunset Technology 3/LX.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="LXZ55AR_cy"]
+  Sunset Technology 3/LX.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="LXQJ55MG_cy"]
+  Sunset Technology 3/LX.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="LXJ12SniperRifle_cy"]
+  Sunset Technology 3/LX.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="LXJY55SniperSubsonic_cy"]
+  Sunset Technology 3/Module.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/SUNSET3.ExpansionModuleDef_Turret_cy[defName="ExpansionModule_MGTurret_cy"]
+  Sunset Technology 3/Module.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/SUNSET3.ExpansionModuleDef_Turret_cy[defName="ExpansionModule_MissileTurret_cy"]
+  Sunset Technology 3/Module.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/SUNSET3.ExpansionModuleDef_Turret_cy[defName="ExpansionModule_SGTurret_cy"]
+  Sunset Technology 3/XY.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Gun_XYM35_cy"]
+  Sunset Technology 3/XY.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Gun_XYM57_cy"]
+  Sunset Technology 3/XY.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Gun_XYN1A_cy"]
+  Sunset Technology 3/XY.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Gun_XYH75_cy"]
+  Sunset Technology 3/XY.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Gun_XYH55_cy"]
+  Sunset Technology 3/XY.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Gun_XYH155_cy"]
+  Sunset Technology 3/XY.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Gun_XYLG1_cy"]
+  Sunset Technology 3/XY.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Gun_XYLCIWS6_cy"]
+
+== Types de def introuvables (DLL absente ?) ==
+  CombatExtended.AmmoSetDef (mod tot.celetech.mkiii) : type introuvable, repli sur les champs usuels
+  CombatExtended.AmmoDef (mod tot.celetech.mkiii) : type introuvable, repli sur les champs usuels
+  CombatExtended.AmmoCategoryDef (mod tot.celetech.mkiii) : type introuvable, repli sur les champs usuels
+  MuzzleFlash.MuzzleFlashDef (mod tot.celetech.mkiii) : type introuvable, repli sur les champs usuels
+
+== Champs texte non marqués ignorés (top 40) ==
+       8  ExpansionModuleDef_cy.moduleTag
+       6  SkyfallerProperties.shadow
+       4  HediffDef.tags
+       4  RecipeDef.incompatibleWithHediffTags
+       4  ScenPart_PlanetLayer.tag
+       2  HediffCompProperties_FinalProtocol_cy.CoolDown
+
+== Avertissements ==
+  ParentName introuvable : MYDE_AerocraftFramework_XmlParent (def ThingDef/MYDE_CMC_J50X)
+  ParentName introuvable : MYDE_AerocraftFramework_WeaponBase_XmlParent (def ThingDef/CMC_J50_particleLance)
+  ParentName introuvable : MYDE_AerocraftFramework_WeaponBase_XmlParent (def ThingDef/CMC_J50_AAM)
+  ParentName introuvable : MYDE_AerocraftFramework_WeaponBase_XmlParent (def ThingDef/CMC_J50_AAM_EMP)
+  ParentName introuvable : MYDE_AerocraftFramework_XmlParent (def ThingDef/MYDE_AF_CMC_AeroFighter_WeaponGroup_missileVLS)
+  ParentName introuvable : MYDE_AerocraftFramework_XmlParent (def ThingDef/MYDE_AF_CMC_AeroFighter_WeaponGroup_missileVLS_EMP)
+  ParentName introuvable : SpacerMediumAmmoBase (def ThingDef/Ammo_CMC_12x80mmSmart_Base)
+  ParentName introuvable : BaseBulletCE (def ThingDef/Bullet_CMC_12x80mmSmart_Base)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_CMC_12x80mmSmart_Regular)
+  ParentName introuvable : SpacerMediumAmmoBase (def ThingDef/Ammo_CMC_20x220mmSmart_Base)
+  ParentName introuvable : BaseBulletCE (def ThingDef/Bullet_CMC_20x220mmSmart_Base)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_CMC_20x220mmSmart_Regular)
+  ParentName introuvable : SpacerMediumAmmoBase (def ThingDef/Ammo_CMC_30x390mm_Base)
+  ParentName introuvable : BaseBulletCE (def ThingDef/Bullet_CMC_30x390mm_Base)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_CMC_30x390mm_APDS)
+  ParentName introuvable : SpacerAmmoBase (def ThingDef/Ammo_Ammo_45x50mmMTPG_Base)
+  ParentName introuvable : BaseBulletCE (def ThingDef/Bullet_Ammo_45x50mmMTPG_Base)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_Ammo_45x50mmMTPG_HE)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_Ammo_45x50mmMTPG_S)
+  ParentName introuvable : HeavyAmmoBase (def ThingDef/Ammo_CMC_Ammo_45x630mm_Base)
+  ParentName introuvable : BaseBulletCE (def ThingDef/Bullet_CMC_Ammo_45x630mm_Base)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_CMC_Ammo_45x630mm_APHE)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_CMC_Ammo_45x630mm_APDS-EMP)
+  ParentName introuvable : MediumAmmoBase (def ThingDef/Ammo_CMC_4x20mmAmmo_Base)
+  ParentName introuvable : BaseBulletCE (def ThingDef/Bullet_CMC_4x20mmAmmo_Base)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_CMC_4x20mmAmmo_Regular)
+  ParentName introuvable : SmallAmmoBase (def ThingDef/Ammo_CMC_4x20mmsmartAmmo_Base)
+  ParentName introuvable : BaseBulletCE (def ThingDef/Bullet_CMC_4x20mmsmartAmmo_Base)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_CMC_4x20mmsmartAmmo_Regular)
+  ParentName introuvable : SpacerSmallAmmoBase (def ThingDef/6x36mmElectromagneticBase)
+  ParentName introuvable : BaseBulletCE (def ThingDef/Base6x36mmElectromagneticBullet)
+  ParentName introuvable : ChargeAmmoRecipeBase (def RecipeDef/MakeAmmo_6x36mmElectromagnetic_AP)
+  ParentName introuvable : ChargeAmmoRecipeBase (def RecipeDef/MakeAmmo_6x36mmElectromagnetic_Ion)
+  ParentName introuvable : SpacerSmallAmmoBase (def ThingDef/6x36mmElectromagneticSmartBase)
+  ParentName introuvable : BaseBulletCE (def ThingDef/Base6x36mmElectromagneticSmartBullet)
+  ParentName introuvable : ChargeAmmoRecipeBase (def RecipeDef/MakeAmmo_6x36mmElectromagneticS_AP)
+  ParentName introuvable : ChargeAmmoRecipeBase (def RecipeDef/MakeAmmo_6x36mmElectromagneticS_Ion)
+  ParentName introuvable : SpacerAmmoBase (def ThingDef/8x50mmElectromagneticBase)
+  ParentName introuvable : BaseBulletCE (def ThingDef/Base8x50mmElectromagneticBullet)
+  ParentName introuvable : ChargeAmmoRecipeBase (def RecipeDef/MakeAmmo_8x50mmElectromagnetic_AP)
+  ParentName introuvable : ChargeAmmoRecipeBase (def RecipeDef/MakeAmmo_8x50mmElectromagnetic_Ion)
+  ParentName introuvable : SpacerMediumAmmoBase (def ThingDef/Ammo_8x50mmMTSmart_Base)
+  ParentName introuvable : BaseBulletCE (def ThingDef/Bullet_8x50mmMTSmart_Base)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_8x50mmMTSmart_Regular)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_8x50mmMTSmart_HE)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_8x50mmMTSmart_ATB)

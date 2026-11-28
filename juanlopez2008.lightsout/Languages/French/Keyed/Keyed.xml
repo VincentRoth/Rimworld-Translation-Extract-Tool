@@ -1,0 +1,95 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Initializing LightsOut -->
+  <LightsOut_InitializingMod>Initialisation de LightsOut</LightsOut_InitializingMod>
+
+  <!-- EN: LightsOut -->
+  <LightsOut>LightsOut</LightsOut>
+
+  <!-- EN: On Standby -->
+  <LightsOut_OnStandby>En veille</LightsOut_OnStandby>
+
+  <!-- EN: Turn off lights in empty rooms -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~41 car. (EN: 30) max=41 -->
+  <LightsOut_Settings_EverythingButLightsOutLabel>Éteindre les lumières des pièces vides</LightsOut_Settings_EverythingButLightsOutLabel>
+
+  <!-- EN: If you turn this off, this mod becomes \"LightsOn\". On by default. -->
+  <!-- Contexte: Infobulle -->
+  <LightsOut_Settings_EverythingButLightsOutTooltip>Si vous désactivez ceci, ce mod devient « LightsOn ». Activé par défaut.</LightsOut_Settings_EverythingButLightsOutTooltip>
+
+  <!-- EN: Keep the lights on when your pawns go to bed -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~60 car. (EN: 44) max=60 -->
+  <LightsOut_Settings_NightLightsLabel>Laisser les lumières allumées quand les colons vont se coucher</LightsOut_Settings_NightLightsLabel>
+
+  <!-- EN: Enable this if your pawns are scared of the dark. Off by default. -->
+  <!-- Contexte: Infobulle -->
+  <LightsOut_Settings_NightLightsTooltip>Activez ceci si vos colons ont peur du noir. Désactivé par défaut.</LightsOut_Settings_NightLightsTooltip>
+
+  <!-- EN: Standby power draw (%) -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <LightsOut_Settings_LatentPowerDrawRateLabel>Consommation en veille (%)</LightsOut_Settings_LatentPowerDrawRateLabel>
+
+  <!-- EN: Percentage of normal power (or other resource) to draw when in standby. 0% by default (0-100%). -->
+  <!-- Contexte: Infobulle -->
+  <LightsOut_Settings_LatentPowerDrawRateTooltip>Pourcentage de la consommation normale d'énergie (ou d'une autre ressource) en veille. 0 % par défaut (0 à 100 %).</LightsOut_Settings_LatentPowerDrawRateTooltip>
+
+  <!-- EN: Power draw when in use (%) -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <LightsOut_Settings_ActivePowerDrawRateLabel>Consommation en marche (%)</LightsOut_Settings_ActivePowerDrawRateLabel>
+
+  <!-- EN: Percentage of normal power (or other resource) to draw when in use. 100% by default (100+%). -->
+  <!-- Contexte: Infobulle -->
+  <LightsOut_Settings_ActivePowerDrawRateTooltip>Pourcentage de la consommation normale d'énergie (ou d'une autre ressource) en marche. 100 % par défaut (100 % et plus).</LightsOut_Settings_ActivePowerDrawRateTooltip>
+
+  <!-- EN: Log extra debug information -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <LightsOut_Settings_DebugMessagesLabel>Journaliser des informations de débogage</LightsOut_Settings_DebugMessagesLabel>
+
+  <!-- EN: If enabled extra debug messages will be logged. Keep this off unless you're debugging this mod. -->
+  <!-- Contexte: Infobulle -->
+  <LightsOut_Settings_DebugMessagesTooltip>Si activé, des messages de débogage supplémentaires sont journalisés. Laissez désactivé, sauf pour déboguer ce mod.</LightsOut_Settings_DebugMessagesTooltip>
+
+  <!-- EN: Debug message keys -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <LightsOut_Settings_DebugMessageFilterLabel>Clés des messages de débogage</LightsOut_Settings_DebugMessageFilterLabel>
+
+  <!-- EN: A space-delimited list of debug message keys that should log. -->
+  <!-- Contexte: Infobulle -->
+  <LightsOut_Settings_DebugMessageFilterTooltip>Liste, séparée par des espaces, des clés de messages de débogage à journaliser.</LightsOut_Settings_DebugMessageFilterTooltip>
+
+  <!-- EN: Keep On -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <LightsOut_Gizmos_KeepOnLabel>Laisser allumé</LightsOut_Gizmos_KeepOnLabel>
+
+  <!-- EN: Prevent pawns from turning this light off. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~57 car. (EN: 42) max=57 -->
+  <LightsOut_Gizmos_KeepOnTooltip>Empêcher les colons d'éteindre cette lumière.</LightsOut_Gizmos_KeepOnTooltip>
+
+  <!-- EN: Allow animals to activate lights -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~44 car. (EN: 32) max=44 -->
+  <LightsOut_Settings_AnimalPartyLabel>Les animaux peuvent allumer les lumières</LightsOut_Settings_AnimalPartyLabel>
+
+  <!-- EN: Allows animals to activate/deactivate lights as they move around rooms -->
+  <!-- Contexte: Infobulle -->
+  <LightsOut_Settings_AnimalPartyTooltip>Les animaux peuvent allumer et éteindre les lumières en passant dans les pièces</LightsOut_Settings_AnimalPartyTooltip>
+
+  <!-- EN: Seconds to wait before turning off lights -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~56 car. (EN: 41) max=56 -->
+  <LightsOut_Settings_DelaySecondsLabel>Secondes avant d'éteindre les lumières</LightsOut_Settings_DelaySecondsLabel>
+
+  <!-- EN: The number of seconds between a pawn wanting to turn off a light and the light actually turning off. Useful to stop lights from flickering in high-traffic areas. -->
+  <!-- Contexte: Infobulle -->
+  <LightsOut_Settings_DelaySecondsTooltip>Nombre de secondes entre le moment où un colon veut éteindre une lumière et son extinction réelle. Utile pour éviter le clignotement dans les zones très fréquentées.</LightsOut_Settings_DelaySecondsTooltip>
+
+</LanguageData>

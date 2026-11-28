@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>questName->the [adjAny] Android</li>
+    <li>adjAny->hunted</li>
+    <li>adjAny->fleeing</li>
+    <li>adjAny->chased</li>
+    <li>adjAny->ambushed</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [adjAny] -->
+  <VREA_Quest_AndroidJoins.questNameRules.rulesStrings>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+    <li>TODO</li>
+  </VREA_Quest_AndroidJoins.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription->[asker_nameFull], an awakened android, is calling from nearby. [asker_pronoun] is being hunted by [enemyFaction_name]. Once an android experiences high emotional trauma or happiness, it can develop sentience and personality. Despite being synthetic, awakened androids exhibit human-like behavior and possess adaptable subroutines. Their artificial bodies grant disease immunity, but they require comfort and personal space. They indulge in human pursuits and strive to blend into society. A lot of societies don't agree with it and prefer androids as servants, not equals. The search party of [enemyFaction_pawnsPlural] is composed of: \n\n[raid/raidPawnKinds]\n\n[asker_nameFull] wants you to provide shelter at [map_definite]. If you accept, [asker_pronoun] will arrive immediately, but [asker_pronoun] will be followed by the search party that you will need to defeat.\n\nAndroids are synthetic, man-made constructs with metal bodies and neutroamine coursing through their veins. Operated by a persona subcore, androids are capable of all the same work kinds as humans, without the drawbacks usually associated with organic life.</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [asker_nameFull] [asker_pronoun] [enemyFaction_name] [enemyFaction_pawnsPlural] [raid/raidPawnKinds] [map_definite] -->
+  <VREA_Quest_AndroidJoins.questDescriptionRules.rulesStrings>
+    <li>TODO</li>
+  </VREA_Quest_AndroidJoins.questDescriptionRules.rulesStrings>
+
+  <!-- EN: {BASETEXT}\n\nBecause you accepted [asker_nameDef], the band of pirates pursuing [asker_objective] will arrive soon. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : {BASETEXT} [asker_nameDef] [asker_objective] -->
+  <VREA_Quest_AndroidJoins.root.nodes.PawnsArrive.customLetterText.slateRef>TODO</VREA_Quest_AndroidJoins.root.nodes.PawnsArrive.customLetterText.slateRef>
+
+  <!-- EN: {BASELABEL}: Pursuing enemies -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : {BASELABEL} -->
+  <VREA_Quest_AndroidJoins.root.nodes.Delay-0.node.parms.5.value.slateRef>TODO</VREA_Quest_AndroidJoins.root.nodes.Delay-0.node.parms.5.value.slateRef>
+
+  <!-- EN: {BASETEXT}\n\nThese are the enemies that were hunting [../asker_nameFull]. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : {BASETEXT} [../asker_nameFull] -->
+  <VREA_Quest_AndroidJoins.root.nodes.Delay-0.node.parms.6.value.slateRef>TODO</VREA_Quest_AndroidJoins.root.nodes.Delay-0.node.parms.6.value.slateRef>
+
+</LanguageData>

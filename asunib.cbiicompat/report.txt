@@ -1,0 +1,24 @@
+﻿Mod : Integrated Implants - Crypto Bionics Modular Compatibility [asunib.cbiicompat]  — version jeu 1.6
+Entrées defs : 130, Keyed : 0
+Note : Defs du mod : 130 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
+Note : Aucun dossier Languages/English/Keyed dans le mod.
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+    66  HediffDef
+    52  RecipeDef
+    12  AbilityDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  EBSG Framework/EBSG_BiotechPatch.xml: EBSGFramework.PatchOperationSetting
+
+== Champs texte non marqués ignorés (top 40) ==
+      14  ModuleSlot.slotID
+       8  HediffDef.tags
+       8  RecipeDef.incompatibleWithHediffTags
+       4  VerbProperties.commandIcon
+
+== Avertissements ==
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_Intro_Wimp.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_PawnLend.xml

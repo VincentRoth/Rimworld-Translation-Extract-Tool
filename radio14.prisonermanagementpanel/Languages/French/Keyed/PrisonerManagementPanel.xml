@@ -1,0 +1,204 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Manage Surgery Policies -->
+  <ManageSurgeryPolicies>Gérer les politiques chirurgicales</ManageSurgeryPolicies>
+
+  <!-- EN: Surgery Policy -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <SurgeryPolicy_TitleKey>Politique chirurgicale</SurgeryPolicy_TitleKey>
+
+  <!-- EN: Create and manage policy templates to control the surgical procedures for prisoners. -->
+  <SurgeryPolicy_TipKey>Créer et gérer des modèles de politique pour contrôler les opérations chirurgicales des prisonniers.</SurgeryPolicy_TipKey>
+
+  <!-- EN: Assign a surgery policy to the prisoner: Create a new policy or select an existing one. \n Surgery policies are one-time procedures. Once assigned, the prisoner will undergo the surgeries in the policy. \n After completion, the policy remains marked but will not be repeated, unless the policy itself is modified. \n\n Special Policies: \n None Policy: Schedule no surgeries. \n Clear All Surgeries: Removes all pending surgeries from this prisoner's surgery list. Does not affect surgeries currently in progress. -->
+  <SurgeryPolicy_Info>Attribuer une politique chirurgicale au prisonnier : créez une nouvelle politique ou choisissez-en une existante. \n Les politiques chirurgicales sont des actes ponctuels. Une fois la politique attribuée, le prisonnier subira les opérations qu'elle contient. \n Une fois terminée, la politique reste indiquée mais n'est pas répétée, sauf si elle est modifiée. \n\n Politiques spéciales : \n Aucune : ne planifie aucune opération. \n Annuler toutes les opérations : retire toutes les opérations en attente de la liste de ce prisonnier. N'affecte pas les opérations en cours.</SurgeryPolicy_Info>
+
+  <!-- EN: Clear All Surgeries -->
+  <SurgeryPolicy_ClearPolicy>Annuler toutes les opérations</SurgeryPolicy_ClearPolicy>
+
+  <!-- EN: This policy is a system preset policy. No surgeries will be scheduled for this prisoner. -->
+  <SurgeryPolicy_NonePolicy_Info>Cette politique est prédéfinie par le système. Aucune opération ne sera planifiée pour ce prisonnier.</SurgeryPolicy_NonePolicy_Info>
+
+  <!-- EN: This policy is a system preset policy. Removes all pending surgeries from this prisoner's surgery list. Does not affect surgeries currently in progress. -->
+  <SurgeryPolicy_ClearPolicy_Info>Cette politique est prédéfinie par le système. Retire toutes les opérations en attente de la liste de ce prisonnier. N'affecte pas les opérations en cours.</SurgeryPolicy_ClearPolicy_Info>
+
+  <!-- EN: Cannot delete system default surgery policy -->
+  <SurgeryPolicy_Delete_Report>Impossible de supprimer la politique chirurgicale par défaut du système</SurgeryPolicy_Delete_Report>
+
+  <!-- EN: This surgery policy is in use. Please remove it from all assigned characters first: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <SurgeryPolicy_WhenUseDelete_Report>Cette politique chirurgicale est utilisée. Retirez-la d'abord de tous les personnages concernés : {0}</SurgeryPolicy_WhenUseDelete_Report>
+
+  <!-- EN: Cannot delete default surgery policy -->
+  <SurgeryPolicy_Delete_Default_Report>Impossible de supprimer la politique chirurgicale par défaut</SurgeryPolicy_Delete_Default_Report>
+
+  <!-- EN: Selected Recipe -->
+  <SurgeryPolicy_Selected>Opération choisie</SurgeryPolicy_Selected>
+
+  <!-- EN: Expand -->
+  <!-- Auto (mémoire de traduction, autre mod : nightmare.core) : à relire -->
+  <SurgeryPolicy_List_Expand>Déplier</SurgeryPolicy_List_Expand>
+
+  <!-- EN: Collapse -->
+  <!-- Auto (mémoire de traduction, autre mod : nightmare.core) : à relire -->
+  <SurgeryPolicy_List_Collapse>Replier</SurgeryPolicy_List_Collapse>
+
+  <!-- EN: Select Surgery Application Mode: -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~44 car. (EN: 32) max=44 -->
+  <SurgeryApplyMode_ApplyModeSelection_Title>Mode d'application des opérations :</SurgeryApplyMode_ApplyModeSelection_Title>
+
+  <!-- EN: Replace All -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <SurgeryApplyMode_ReplaceAll_Label>Tout remplacer</SurgeryApplyMode_ReplaceAll_Label>
+
+  <!-- EN: Append -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <SurgeryApplyMode_Append_Label>Ajouter</SurgeryApplyMode_Append_Label>
+
+  <!-- EN: Partial Update -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <SurgeryApplyMode_PartialUpdate_Label>Mise à jour partielle</SurgeryApplyMode_PartialUpdate_Label>
+
+  <!-- EN: Unknown Mode -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <SurgeryApplyMode_Unknown_Label>Mode inconnu</SurgeryApplyMode_Unknown_Label>
+
+  <!-- EN: Clear all current surgeries and completely replace with policy surgeries. -->
+  <!-- Contexte: Infobulle -->
+  <SurgeryApplyMode_ReplaceAll_Tip>Annule toutes les opérations actuelles et les remplace entièrement par celles de la politique.</SurgeryApplyMode_ReplaceAll_Tip>
+
+  <!-- EN: Keep current surgeries and add policy surgeries. -->
+  <!-- Contexte: Infobulle -->
+  <SurgeryApplyMode_Append_Tip>Garde les opérations actuelles et ajoute celles de la politique.</SurgeryApplyMode_Append_Tip>
+
+  <!-- EN: Add only non-existing surgeries. -->
+  <!-- Contexte: Infobulle -->
+  <SurgeryApplyMode_PartialUpdate_Tip>N'ajoute que les opérations absentes.</SurgeryApplyMode_PartialUpdate_Tip>
+
+  <!-- EN: Error encountered, unknown mode. -->
+  <!-- Contexte: Infobulle -->
+  <SurgeryApplyMode_Unknown_Tip>Erreur : mode inconnu.</SurgeryApplyMode_Unknown_Tip>
+
+  <!-- EN: Race mismatch, unable to set -->
+  <SurgeryRace_UnableToSet>Race incompatible, impossible d'appliquer</SurgeryRace_UnableToSet>
+
+  <!-- EN: Stripping -->
+  <ColumnStrip_Doing>Déshabiller</ColumnStrip_Doing>
+
+  <!-- EN: Shift + click: Strip all\nShift + right click: Cancel all -->
+  <!-- Contexte: Infobulle -->
+  <ColumnStripShiftClickTip>Maj + clic : tout déshabiller\nMaj + clic droit : tout annuler</ColumnStripShiftClickTip>
+
+  <!-- EN: Gene extraction policy -->
+  <GeneExtraction_Policy>Politique d'extraction de gènes</GeneExtraction_Policy>
+
+  <!-- EN: Save -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <GeneExtraction_Save>Enregistrer</GeneExtraction_Save>
+
+  <!-- EN: Execute -->
+  <GeneExtraction_Doing>Exécuter</GeneExtraction_Doing>
+
+  <!-- EN: Cancel execution -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.captureexpansion) : à relire -->
+  <GeneExtraction_Cancel>Annuler l'exécution</GeneExtraction_Cancel>
+
+  <!-- EN: Optional genes -->
+  <!-- Contexte: Option / entrée de menu -->
+  <GeneExtraction_Optional>Gènes disponibles</GeneExtraction_Optional>
+
+  <!-- EN: Selected genes -->
+  <GeneExtraction_Selected>Gènes choisis</GeneExtraction_Selected>
+
+  <!-- EN: Search genes -->
+  <GeneExtraction_Search>Rechercher des gènes</GeneExtraction_Search>
+
+  <!-- EN: In this setting, select the genes you want to extract from prisoners. After saving and clicking execute, prisoners with matching genes will be automatically added to the gene extractor's task list.\n\nOperation Instructions:\n1. Click on genes in the left "Optional Genes" list to add them to the extraction list\n2. Click on genes in the right "Selected Genes" list to remove them\n3. Use the top search box to quickly find specific genes\n4. After selecting genes, click the "Save" button to save the current settings\n5. Click the "Execute" button to start the gene extraction process\n6. Click "Cancel Execution" to pause gene extraction, but this will not cancel tasks already in progress\n\nNote:\nOnly genes that can be extracted by gene extractors will be displayed in this list.\nThe execution process is a periodic task. After clicking execute, it will continue running until there are no qualifying prisoners or no available gene extractors. -->
+  <GeneExtraction_Info>Choisissez ici les gènes à extraire des prisonniers. Après avoir enregistré et cliqué sur « Exécuter », les prisonniers porteurs de ces gènes seront automatiquement ajoutés à la liste de tâches de l'extracteur de gènes.\n\nMode d'emploi :\n1. Cliquez sur des gènes de la liste « Gènes disponibles » à gauche pour les ajouter à la liste d'extraction\n2. Cliquez sur des gènes de la liste « Gènes choisis » à droite pour les retirer\n3. Utilisez le champ de recherche en haut pour trouver rapidement un gène\n4. Une fois les gènes choisis, cliquez sur « Enregistrer » pour enregistrer les réglages\n5. Cliquez sur « Exécuter » pour lancer l'extraction de gènes\n6. Cliquez sur « Annuler l'exécution » pour suspendre l'extraction, sans annuler les tâches déjà en cours\n\nRemarque :\nSeuls les gènes que l'extracteur de gènes peut extraire apparaissent dans cette liste.\nL'exécution est une tâche périodique. Après avoir cliqué sur « Exécuter », elle continue jusqu'à ce qu'il n'y ait plus de prisonnier concerné ou d'extracteur de gènes disponible.</GeneExtraction_Info>
+
+  <!-- EN: Gene extraction instructions -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~39 car. (EN: 28) max=39 -->
+  <GeneExtraction_Info_Title>Mode d'emploi de l'extraction de gènes</GeneExtraction_Info_Title>
+
+  <!-- EN: Confirm -->
+  <!-- Auto (mémoire de traduction, autre mod : riko.controlspine) : à relire -->
+  <GeneExtraction_Info_AText>Confirmer</GeneExtraction_Info_AText>
+
+  <!-- EN: No extraction policy enabled -->
+  <GeneExtraction_NoPolicy>Aucune politique d'extraction activée</GeneExtraction_NoPolicy>
+
+  <!-- EN: Matching genes -->
+  <GeneExtraction_MatchingGene>Gènes correspondants</GeneExtraction_MatchingGene>
+
+  <!-- EN: No matching genes -->
+  <GeneExtraction_NoMatchingGene>Aucun gène correspondant</GeneExtraction_NoMatchingGene>
+
+  <!-- EN: Bloodfeed default setting -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <BloodfeedDefaultSetting_Label>Alimentation sanguine par défaut</BloodfeedDefaultSetting_Label>
+
+  <!-- EN: When enabled, newly captured prisoners will automatically have the bloodfeed flag enabled -->
+  <!-- Contexte: Infobulle -->
+  <BloodfeedDefaultSettingTooltip>Si activé, l'alimentation sanguine est activée d'office pour les nouveaux prisonniers capturés</BloodfeedDefaultSettingTooltip>
+
+  <!-- EN: Hemogen farm default setting -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~39 car. (EN: 28) max=39 -->
+  <HemogenFarmDefaultSetting_Label>Exploitation d'hémogène par défaut</HemogenFarmDefaultSetting_Label>
+
+  <!-- EN: When enabled, newly captured prisoners will automatically have the hemogen farm flag enabled -->
+  <!-- Contexte: Infobulle -->
+  <HemogenFarmDefaultSettingTooltip>Si activé, l'exploitation d'hémogène est activée d'office pour les nouveaux prisonniers capturés</HemogenFarmDefaultSettingTooltip>
+
+  <!-- EN: Settings -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Auto (mémoire de traduction, autre mod : telefonmast.graphicssettings) : à relire -->
+  <PrisonerInteraction_DefaultSettings>Réglages</PrisonerInteraction_DefaultSettings>
+
+  <!-- EN: Prisoner interaction mode -->
+  <PrisonerInteraction_Mode>Mode d'interaction avec les prisonniers</PrisonerInteraction_Mode>
+
+  <!-- EN: Default setting -->
+  <PrisonerInteraction_DefaultValue>Réglage par défaut</PrisonerInteraction_DefaultValue>
+
+  <!-- EN: No races -->
+  <PrisonerInteraction_NoRaces>Aucune race</PrisonerInteraction_NoRaces>
+
+  <!-- EN: Universal -->
+  <PrisonerInteraction_Mode_EqualTreatment>Universel</PrisonerInteraction_Mode_EqualTreatment>
+
+  <!-- EN: Universal settings applied to all prisoners. -->
+  <!-- Contexte: Infobulle -->
+  <PrisonerInteraction_Mode_EqualTreatment_Tip>Réglages universels appliqués à tous les prisonniers.</PrisonerInteraction_Mode_EqualTreatment_Tip>
+
+  <!-- EN: By Race -->
+  <PrisonerInteraction_Mode_ByRace>Par race</PrisonerInteraction_Mode_ByRace>
+
+  <!-- EN: Configure settings separately for each race. -->
+  <!-- Contexte: Infobulle -->
+  <PrisonerInteraction_Mode_ByRace_Tip>Configurer les réglages séparément pour chaque race.</PrisonerInteraction_Mode_ByRace_Tip>
+
+  <!-- EN: Gender-Specific -->
+  <PrisonerInteraction_Mode_ByGender>Par sexe</PrisonerInteraction_Mode_ByGender>
+
+  <!-- EN: Configure settings separately based on gender only. -->
+  <!-- Contexte: Infobulle -->
+  <PrisonerInteraction_Mode_ByGender_Tip>Configurer les réglages séparément selon le sexe uniquement.</PrisonerInteraction_Mode_ByGender_Tip>
+
+  <!-- EN: Race and Gender -->
+  <PrisonerInteraction_Mode_ByRaceAndGender>Race et sexe</PrisonerInteraction_Mode_ByRaceAndGender>
+
+  <!-- EN: Configure settings separately for each combination of race and gender. -->
+  <!-- Contexte: Infobulle -->
+  <PrisonerInteraction_Mode_ByRaceAndGender_Tip>Configurer les réglages séparément pour chaque combinaison de race et de sexe.</PrisonerInteraction_Mode_ByRaceAndGender_Tip>
+
+</LanguageData>

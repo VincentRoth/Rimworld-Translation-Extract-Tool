@@ -1,0 +1,115 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Shots until barrel change -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <FT_Maxim4M.comps.CompRefuelable.fuelLabel>Tirs avant changement de canon</FT_Maxim4M.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Barrel durability -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <FT_Maxim4M.comps.CompRefuelable.fuelGizmoLabel>Durabilité du canon</FT_Maxim4M.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Cannot shoot: Needs new barrels -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <FT_Maxim4M.comps.CompRefuelable.outOfFuelMessage>Tir impossible : nouveaux canons nécessaires</FT_Maxim4M.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: quad machine gun -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <FT_Maxim4M.label>mitrailleuse quadruple</FT_Maxim4M.label>
+
+  <!-- EN: A tripod-mounted quad machine gun operated by a pawn. Provides sustained firepower and requires steel to refurbish its barrels after heavy use. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <FT_Maxim4M.description>Une mitrailleuse quadruple sur trépied servie par un colon. Elle fournit un feu nourri et demande de l'acier pour remettre ses canons en état après un usage intensif.</FT_Maxim4M.description>
+
+  <!-- EN: machine gun 4x mounted -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <FT_Gun_QuadMG.label>mitrailleuse quadruple montée</FT_Gun_QuadMG.label>
+
+  <!-- EN: What could be better than a fully automatic machine gun mounted on a turret? Four of them! -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <FT_Gun_QuadMG.description>Qu'y a-t-il de mieux qu'une mitrailleuse entièrement automatique montée sur une tourelle ? Quatre !</FT_Gun_QuadMG.description>
+
+  <!-- EN: machine gun 4x mounted -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <FT_Gun_QuadMG.verbs.Verb_Shoot.label>mitrailleuse quadruple montée</FT_Gun_QuadMG.verbs.Verb_Shoot.label>
+
+  <!-- EN: Shots until barrel change -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <FT_AutoCannon.comps.CompRefuelable.fuelLabel>Tirs avant changement de canon</FT_AutoCannon.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Barrel durability -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <FT_AutoCannon.comps.CompRefuelable.fuelGizmoLabel>Durabilité du canon</FT_AutoCannon.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Cannot shoot: Needs new barrels -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <FT_AutoCannon.comps.CompRefuelable.outOfFuelMessage>Tir impossible : nouveaux canons nécessaires</FT_AutoCannon.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: autocannon -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <FT_AutoCannon.label>canon automatique</FT_AutoCannon.label>
+
+  <!-- EN: A single barrel autocannon mounted on a tripod. Needs to be manned in order to fire. Requires steel to refurbish its barrels after heavy use. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <FT_AutoCannon.description>Un canon automatique à un seul tube monté sur trépied. Doit être servi pour tirer. Demande de l'acier pour remettre ses canons en état après un usage intensif.</FT_AutoCannon.description>
+
+  <!-- EN: autocannon -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <FT_Gun_Autocannon.label>canon automatique</FT_Gun_Autocannon.label>
+
+  <!-- EN: A self-loading large-bore cannon designed to attach to a turret. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <FT_Gun_Autocannon.description>Un canon à chargement automatique de gros calibre, conçu pour être monté sur une tourelle.</FT_Gun_Autocannon.description>
+
+  <!-- EN: autocannon -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <FT_Gun_Autocannon.verbs.Verb_Shoot.label>canon automatique</FT_Gun_Autocannon.verbs.Verb_Shoot.label>
+
+  <!-- EN: Shots until barrel change -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <FT_RecoillessGun.comps.CompRefuelable.fuelLabel>Tirs avant changement de canon</FT_RecoillessGun.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Barrel durability -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <FT_RecoillessGun.comps.CompRefuelable.fuelGizmoLabel>Durabilité du canon</FT_RecoillessGun.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Cannot shoot: Needs new barrels -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <FT_RecoillessGun.comps.CompRefuelable.outOfFuelMessage>Tir impossible : nouveaux canons nécessaires</FT_RecoillessGun.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: recoilless gun -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <FT_RecoillessGun.label>canon sans recul</FT_RecoillessGun.label>
+
+  <!-- EN: A recoilless gun mounted on a tripod. Mainly used for hardened targets such as vehicles and armored mechs. Needs to be manned in order to fire. Requires reinforced barrels to refurbish its barrel after heavy use. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <FT_RecoillessGun.description>Un canon sans recul monté sur trépied, surtout utilisé contre les cibles durcies comme les véhicules et les méchas blindés. Doit être servi pour tirer. Demande des canons renforcés pour remettre son canon en état après un usage intensif.</FT_RecoillessGun.description>
+
+  <!-- EN: recoilless cannon -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <FT_Gun_Recoilless.label>canon sans recul</FT_Gun_Recoilless.label>
+
+  <!-- EN: A Recoilless cannon designed to snipe the heavy-armed target in range. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <FT_Gun_Recoilless.description>Un canon sans recul conçu pour neutraliser à distance les cibles lourdement armées.</FT_Gun_Recoilless.description>
+
+  <!-- EN: recoilless cannon -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <FT_Gun_Recoilless.verbs.Verb_Shoot.label>canon sans recul</FT_Gun_Recoilless.verbs.Verb_Shoot.label>
+
+</LanguageData>

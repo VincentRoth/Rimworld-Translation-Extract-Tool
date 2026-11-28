@@ -1,0 +1,17 @@
+﻿Mod : 1trickPwnyta's Odyssey Patch [odysseypatch.1trickpwnyta]  — version jeu 1.6
+Entrées defs : 6, Keyed : 45
+Note : Defs du mod : 6 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+     5  RoomStatDef
+     1  JobDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  1trickPwnyta's Odyssey Patch/Patch_Buildings_Furniture.xml: OdysseyPatch.PatchOperationReplaceIf  xpath=/Defs/ThingDef[thingClass="Building_OutfitStand"]/thingClass
+  1trickPwnyta's Odyssey Patch/Patch_Buildings_Furniture.xml: OdysseyPatch.PatchOperationReplaceIf  xpath=/Defs/ThingDef[thingClass="Building_KidOutfitStand"]/thingClass
+
+== Avertissements ==
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_Intro_Wimp.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_PawnLend.xml

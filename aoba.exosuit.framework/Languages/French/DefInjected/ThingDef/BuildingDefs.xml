@@ -1,0 +1,77 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: dock point -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <MF_Building_ParkingSpot.label>aire de parking</MF_Building_ParkingSpot.label>
+
+  <!-- EN: A point designated for temporary parking the frame. suppose the frame is designed to be able to disembark temporarily. the pilot can leave the frame here and rest or receive treatment. However, due to the lack of relevant equipment, it can not unload the module for maintenance or repair and requires a longer boarding time. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MF_Building_ParkingSpot.description>Un point désigné pour garer temporairement le châssis. Le châssis est conçu pour permettre un débarquement temporaire : le pilote peut le quitter ici pour se reposer ou recevoir des soins. En revanche, faute d'équipement adapté, il est impossible de décharger les modules pour les entretenir ou les réparer, et l'embarquement prend plus de temps.</MF_Building_ParkingSpot.description>
+
+  <!-- EN: maintenance Gantry -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <MF_Building_MaintenanceBay.label>baie de maintenance</MF_Building_MaintenanceBay.label>
+
+  <!-- EN: A place for walker frame storage and maintenance, it has a gantry that allows you to do mechsuit loadout modification but requires at least one connected module storage shelve. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MF_Building_MaintenanceBay.description>Un lieu de stockage et d'entretien des châssis ambulants, doté d'un portique permettant de modifier l'équipement de l'exosuit, mais nécessitant au moins une étagère à modules connectée.</MF_Building_MaintenanceBay.description>
+
+  <!-- EN: module shelve -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <MF_Building_ComponentStorage.label>étagère à modules</MF_Building_ComponentStorage.label>
+
+  <!-- EN: a module storage rack, pawn can repair damaged module on it. and the maintenance bay can only select modules storaged in connected storage shelve. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MF_Building_ComponentStorage.description>Un rack de stockage de modules, sur lequel les colons peuvent réparer les modules endommagés. La baie de maintenance ne peut sélectionner que les modules stockés dans une étagère connectée.</MF_Building_ComponentStorage.description>
+
+  <!-- EN: payload shelve -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <MF_Building_PayloadStorage.label>étagère de charge utile</MF_Building_PayloadStorage.label>
+
+  <!-- EN: A storage shelf for inventory management, Pawn will take items automatically when boarding the exosuit. And when docking the exosuit, acceptable items for this shelf will automatically unload. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MF_Building_PayloadStorage.description>Une étagère de stockage pour la gestion d'inventaire : les colons prennent automatiquement des objets en montant dans l'exosuit. À l'amarrage de l'exosuit, les objets acceptés par cette étagère sont automatiquement déchargés.</MF_Building_PayloadStorage.description>
+
+  <!-- EN: scaffold -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <MF_Building_Scaffold.label>échafaudage</MF_Building_Scaffold.label>
+
+  <!-- EN: Metal scaffolding used to facilitate maintenance and disassembly during mecha maintenance, which can effectively reduce the work time of installation and disassembly. Each rack can be connected to up to 4 scaffolds. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MF_Building_Scaffold.description>Un échafaudage métallique facilitant la maintenance et le démontage lors de l'entretien des méchas, qui réduit efficacement le temps de travail d'installation et de démontage. Chaque baie peut être reliée à 4 échafaudages au maximum.</MF_Building_Scaffold.description>
+
+  <!-- EN: scaffold stair -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <MF_Building_ScaffoldStair.label>escalier métallique</MF_Building_ScaffoldStair.label>
+
+  <!-- EN: Metal scaffolding used to facilitate maintenance and disassembly during mecha maintenance, which can effectively reduce the work time of installation and disassembly. Each rack can be connected to up to 4 scaffolds. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MF_Building_ScaffoldStair.description>Un échafaudage métallique facilitant la maintenance et le démontage lors de l'entretien des méchas, qui réduit efficacement le temps de travail d'installation et de démontage. Chaque baie peut être reliée à 4 échafaudages au maximum.</MF_Building_ScaffoldStair.description>
+
+  <!-- EN: wreckage -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <MF_Building_Wreckage.label>épave</MF_Building_Wreckage.label>
+
+  <!-- EN: flying -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~10 car. (EN: 6) max=10 soft -->
+  <WG_PawnFlyer.label>en vol</WG_PawnFlyer.label>
+
+  <!-- EN: auto repair arm -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <MF_Building_AutoRepairArm.label>bras autoréparateur</MF_Building_AutoRepairArm.label>
+
+  <!-- EN: An automated repair arm that can automatically repair exosuits on the maintenance gantry it faces. Place it so that its wide side faces the gantry. Requires power to operate. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MF_Building_AutoRepairArm.description>Un bras de réparation automatisé qui répare automatiquement les exosuits placés sur la baie de maintenance à laquelle il fait face. Placez-le de façon que son côté large soit tourné vers la baie. Nécessite de l'énergie pour fonctionner.</MF_Building_AutoRepairArm.description>
+
+</LanguageData>

@@ -1,0 +1,36 @@
+﻿Mod : Titan Vehicles Upgrades [roundtwo.yepanotherupgrademod.sotiredofthisshit]  — version jeu 1.6
+Entrées defs : 87, Keyed : 0
+Note : Defs du mod : 87 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 1 entrées en plus du mod seul
+Note : Aucun dossier Languages/English/Keyed dans le mod.
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+    74  Vehicles.UpgradeTreeDef
+    12  Vehicles.VehicleTurretDef
+     1  ThingDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Vehicle Framework/Paratroopers.xml: Vehicles.PatchOperationFeature
+  Vehicle Framework/VehicleTraderStock.xml: Vehicles.PatchOperationFeature
+
+== Mods manquants ==
+  Titan Vehicles Upgrades dépend de jahv.spacervehicleshal.continued (introuvable)
+
+== Champs texte non marqués ignorés (top 40) ==
+      68  UpgradeNode.key
+      68  UpgradeNode.icon
+      60  UpgradeNode.disableIfUpgradeNodeEnabled
+      16  HealthUpgrade.key
+      10  VehicleTurret.key
+       7  FireMode.texPath
+       6  TurretUpgrade.removeTurrets
+       4  ArmorUpgrade.key
+       2  RoleUpgrade.key
+       2  RoleUpgrade.editKey
+       1  CETurretDataDefModExtension.ammoSet
+
+== Avertissements ==
+  ParentName introuvable : SEX_BunsenShortTurret (def Vehicles.VehicleTurretDef/SEX_TitanTank_Flamer)
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_Intro_Wimp.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_PawnLend.xml

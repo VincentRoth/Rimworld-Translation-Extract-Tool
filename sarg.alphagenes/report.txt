@@ -1,0 +1,118 @@
+﻿Mod : Alpha Genes [sarg.alphagenes]  — version jeu 1.6
+Entrées defs : 2666, Keyed : 71
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Alpha Biomes, Alpha Animals, Vanilla Factions Expanded - Insectoids 2, Vanilla Races Expanded - Phytokin, Vanilla Races Expanded - Sanguophage, Vanilla Races Expanded - Android, Vanilla Races Expanded - Fungoid, Vanilla Animals Expanded — Waste Animals, Vanilla Races Expanded - Insector, Alpha Mythology, Vanilla Weapons Expanded - Heavy Weapons, Vanilla Weapons Expanded - Frontier, Vanilla Factions Expanded - Pirates, Vanilla Genetics Expanded, Vanilla Races Expanded - Genie, Vanilla Races Expanded - Pigskin, Vanilla Psycasts Expanded
+Note : Defs du mod : 2666 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 249 entrées en plus du mod seul
+Note : Fichiers de mots (Strings) : 1 fichiers, 296 lignes, 0 traductions reprises
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+  1574  GeneDef
+   431  HediffDef
+   242  ThingDef
+   123  AbilityDef
+    51  XenotypeDef
+    38  ThoughtDef
+    24  GeneCategoryDef
+    20  DamageDef
+    18  WorkGiverDef
+    15  BodyDef
+    14  FactionDef
+    14  JobDef
+    13  ScenarioDef
+    12  TerrainDef
+    12  PawnKindDef
+     9  AlphaGenes.AnimalGeneTemplateDef
+     8  MentalStateDef
+     7  RulePackDef
+     6  TraitDef
+     6  BodyPartDef
+     4  BiomeDef
+     4  QuestScriptDef
+     4  RecipeDef
+     4  ToolCapacityDef
+     3  BodyPartGroupDef
+     2  MapGeneratorDef
+     2  SitePartDef
+     2  WeatherDef
+     2  MVCF.ModDef
+     1  MentalBreakDef
+     1  ThingCategoryDef
+
+== Types de def introuvables (DLL absente ?) ==
+  VanillaMemesExpanded.SupportedDrinksForPreceptDefs (mod oskarpotocki.vfe.pirates) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementDef (mod oskarpotocki.vfe.insectoid2) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementTabDef (mod oskarpotocki.vfe.insectoid2) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.Reward_MapIncident (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
+  VSEWW.RewardDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
+  VFECore.ExpandableProjectileDef (mod sarg.magicalmenagerie) : type introuvable, repli sur les champs usuels
+  RimBees.BeeCombinationDef (mod vanillaexpanded.vgeneticse) : type introuvable, repli sur les champs usuels
+  RimBees.BeeListDef (mod vanillaexpanded.vgeneticse) : type introuvable, repli sur les champs usuels
+  FactionColonies.BiomeResourceDef (mod sarg.alphabiomes) : type introuvable, repli sur les champs usuels
+
+== Champs texte non marqués ignorés (top 40) ==
+     762  GeneExtension.backgroundPathEndogenes
+     762  GeneExtension.backgroundPathXenogenes
+     598  GeneDef.exclusionTags
+     151  HeadTypeDef.graphicPath
+     148  SymbolDef.thing
+      42  StructureLayoutDef.terrainGrid
+      42  StructureLayoutDef.modRequirements
+      36  StructureLayoutDef.roofGrid
+      36  TagFilter.tags
+      22  GeneExtension.customBloodIcon
+      14  SymbolDef.stuff
+      10  HediffCompProperties_ChangeWeather.weatherDef
+       8  ScenPart_PlanetLayer.tag
+       8  ExpandableGraphicData.texPath
+       8  ExpandableGraphicData.texPathFadeOut
+       6  SymbolDef.styleCategory
+       6  BackstoryCategoryFilter.categories
+       6  HediffCompProperties_ThoughtEffecter.thoughtDef
+       5  WretchBlacklistDef.blackListedDefNameStrings
+       4  HediffCompProperties_DieAfterPeriod.DescriptionLabel
+       3  BlackListedAnimalsDef.blackListedAnimals
+       2  BlackListedTraitsDef.blackListedTraits
+       2  HediffCompProperties_Electrified.batteriesToAffect
+       2  HediffCompProperties_CorpseDecayer.corpseSound
+       2  HediffCompProperties_AsexualReproduction.asexualHatchedMessage
+       2  BuildingProperties.storageGroupTag
+       2  ModDef.ActivateFeatures
+       2  CompProperties_AbilityOcularConversion.plantList
+
+== Avertissements ==
+  ParentName introuvable : BaseLaserGun (def ThingDef/VWEFT_Gun_SalvagedLaserRevolver)
+  ParentName introuvable : BaseLaserGun (def ThingDef/VWEFT_Gun_SalvagedLaserRepeater)
+  ParentName introuvable : VWEL_Bullet_LaserGeneric (def ThingDef/VWEFT_Bullet_SalvagedLaserHuntingRifle)
+  ParentName introuvable : BaseLaserGun (def ThingDef/VWEFT_Gun_SalvagedLaserHuntingRifle)
+  ParentName introuvable : VWEL_Bullet_LaserGeneric (def ThingDef/VWEP_Bullet_WarcasketSalvagedLaserEradicator)
+  ParentName introuvable : VWEL_Bullet_LaserGeneric (def ThingDef/VWEL_Bullet_LaserRifle)
+  ParentName introuvable : BiomesCore_SaltWaterAnimal (def ThingDef/AA_Fangsquid)
+  ParentName introuvable : ROM_RawCHFoodBase (def ThingDef/GR_ROM_RawCHFood_FormlessMeat)
+  ParentName introuvable : RB_ResearchPapersBase (def ThingDef/RB_ResearchPapersBaseGenetic)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_OrganicBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_CattleBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_CluckingBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_ExplodingBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_HornedBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_HoundBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_HybernatingBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_MegaspideryBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_MousyBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_PurringBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_ScalyBeeBase)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Organic_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Cattle_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Clucking_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Exploding_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Horned_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Hound_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Hybernating_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Megaspidery_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Mousy_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Purring_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Scaly_Honeycomb)
+  ParentName introuvable : RB_HoneyBase (def ThingDef/RB_GeneticHoney)
+  ParentName introuvable : RB_BeesWaxBase (def ThingDef/RB_Genewax)
+  ParentName introuvable : VG_ResourceBase (def ThingDef/RB_SpunSynthreadSilk)
+  ParentName introuvable : VG_ResourceBase (def ThingDef/RB_SpunHyperweaveSilk)

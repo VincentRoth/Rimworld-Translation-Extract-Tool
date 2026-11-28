@@ -1,0 +1,134 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Launch Missile -->
+  <ScorerLaunch>Lancer le missile</ScorerLaunch>
+
+  <!-- EN: Launches the loaded tactical missile. The missile will be able to strike targets outside the large map at long range and retain map visibility for 3 days to assess the strike's effectiveness. Re-launching resets this time. -->
+  <!-- Contexte: Description / infobulle -->
+  <ScorerLaunchDesc>Lance le missile tactique chargé. Le missile pourra frapper des cibles hors de la grande carte à longue portée et conservera la visibilité de la carte pendant 3 jours pour évaluer l'efficacité de la frappe. Un nouveau lancement remet ce délai à zéro.</ScorerLaunchDesc>
+
+  <!-- EN: Huntdown -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <DMSE.Letter.HuntdownThreat.Label>Traque</DMSE.Letter.HuntdownThreat.Label>
+
+  <!-- EN: (TODO) blablabla, anyway {0} need you dead. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {0} -->
+  <DMSE.Letter.HuntdownThreat.Text>(À FAIRE) bla bla bla, de toute façon {0} veut votre mort.</DMSE.Letter.HuntdownThreat.Text>
+
+  <!-- EN: Huntdown squad -->
+  <!-- Contexte: Alerte (à gauche, sous l'écran) -->
+  <DMSE.Alert.HuntdownThreat>Escouade de traque</DMSE.Alert.HuntdownThreat>
+
+  <!-- EN: military police of colonial fleet are searching the signal of missing Stele, it is only a matter of time they find you and send a hunting squad. -->
+  <!-- Contexte: Description / infobulle -->
+  <DMSE.Alert.HuntdownThreat.Desc>la police militaire de la flotte coloniale cherche le signal de la Stele disparue ; ce n'est qu'une question de temps avant qu'elle vous trouve et envoie une escouade de traque.</DMSE.Alert.HuntdownThreat.Desc>
+
+  <!-- EN: Huntdown approaching -->
+  <!-- Contexte: Alerte (à gauche, sous l'écran) -->
+  <DMSE.Alert.HuntdownThreatCritical>Traque imminente</DMSE.Alert.HuntdownThreatCritical>
+
+  <!-- EN: the position of Stele has been tracked down, hunting squad and possible air strike will arrive in no time, transfer before it's too late. -->
+  <!-- Contexte: Description / infobulle -->
+  <DMSE.Alert.HuntdownThreatCritical.Desc>la position de la Stele a été repérée, une escouade de traque et peut-être une frappe aérienne arriveront sous peu ; transférez-vous avant qu'il ne soit trop tard.</DMSE.Alert.HuntdownThreatCritical.Desc>
+
+  <!-- EN: {0} drop pods will breach in {1} -->
+  <!-- Contexte: Alerte (à gauche, sous l'écran) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <DMSE.Alert.Pods>{0} capsules de largage perceront dans {1}</DMSE.Alert.Pods>
+
+  <!-- EN: Select flight mode -->
+  <DMSE.Flight.Select>Choisir le mode de vol</DMSE.Flight.Select>
+
+  <!-- EN: Regular flight -->
+  <DMSE.Flight.Regular>Vol normal</DMSE.Flight.Regular>
+
+  <!-- EN: Transfer flight -->
+  <DMSE.Flight.Transfer>Vol de transfert</DMSE.Flight.Transfer>
+
+  <!-- EN: Show advanced options -->
+  <DMSE.Flight.ShowAdvanced>Afficher les options avancées</DMSE.Flight.ShowAdvanced>
+
+  <!-- EN: Impact flight -->
+  <DMSE.Flight.Impact>Vol d'impact</DMSE.Flight.Impact>
+
+  <!-- EN: Hard impact flight -->
+  <DMSE.Flight.ImpactHard>Vol d'impact violent</DMSE.Flight.ImpactHard>
+
+  <!-- EN: Cannot transfer: ship state invalid. -->
+  <DMSE.Cannot.Reason.Null>Transfert impossible : état du vaisseau invalide.</DMSE.Cannot.Reason.Null>
+
+  <!-- EN: Cannot transfer: must be in space. -->
+  <DMSE.Cannot.Reason.NotInSpace>Transfert impossible : doit être dans l'espace.</DMSE.Cannot.Reason.NotInSpace>
+
+  <!-- EN: Cannot transfer: transfer thrusters {0}/{1}. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <DMSE.Cannot.Reason.TransferThruster>Transfert impossible : propulseurs de transfert {0}/{1}.</DMSE.Cannot.Reason.TransferThruster>
+
+  <!-- EN: Cannot transfer: no Fusion core connected. -->
+  <DMSE.Cannot.Reason.NoFusionCore>Transfert impossible : aucun noyau de fusion connecté.</DMSE.Cannot.Reason.NoFusionCore>
+
+  <!-- EN: Cannot transfer: no fuel. -->
+  <DMSE.Cannot.Reason.NoFuel>Transfert impossible : pas de carburant.</DMSE.Cannot.Reason.NoFuel>
+
+  <!-- EN: Cannot transfer: destination occupied. -->
+  <DMSE.Disabled.DestinationOccupied>Transfert impossible : destination occupée.</DMSE.Disabled.DestinationOccupied>
+
+  <!-- EN: Cannot transfer: destination must be in space. -->
+  <DMSE.Disabled.TargetedSurface>Transfert impossible : la destination doit être dans l'espace.</DMSE.Disabled.TargetedSurface>
+
+  <!-- EN: A valid flight module is installed on this ship. Please choose a flight mode: -->
+  <!-- Contexte: Description / infobulle -->
+  <DMSE.Flight.Select.Desc>Un module de vol valide est installé sur ce vaisseau. Veuillez choisir un mode de vol :</DMSE.Flight.Select.Desc>
+
+  <!-- EN: Your colonists know this is a real option, but not a wise one. -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Limite: ~83 car. (EN: 62) max=83 -->
+  <DMSE.Flight.Impact.Header>Vos colons savent que c'est une vraie option, mais pas une sage.</DMSE.Flight.Impact.Header>
+
+  <!-- EN: Even while the navigation console flashes crimson warnings, it still shows a feasible acceleration profile.\n\nBy activating the hard impact protocol, the fusion core will output full power under overload conditions, allowing the nuclear-thermal engines to accelerate this ship toward the planet at maximum thrust and collide with the surface.\n\nThis will turn both the ship and its momentum into an effective high-yield kinetic weapon, causing irreversible damage to the planet.\n\n\n\nAre you sure you want to proceed? -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <DMSE.Flight.Impact.Confirm>Même quand la console de navigation clignote d'avertissements cramoisis, elle affiche toujours un profil d'accélération réalisable.\n\nEn activant le protocole d'impact violent, le noyau de fusion fournira toute sa puissance en surcharge, permettant aux moteurs nucléothermiques d'accélérer ce vaisseau vers la planète à poussée maximale et de percuter la surface.\n\nCela transformera le vaisseau et son élan en une arme cinétique efficace de forte puissance, causant des dégâts irréversibles à la planète.\n\n\n\nÊtes-vous sûr de vouloir continuer ?</DMSE.Flight.Impact.Confirm>
+
+  <!-- EN: Fusion core heating up. Launching procedure in 6... -->
+  <DMSE_ShipWarmUpBegin>Le noyau de fusion chauffe. Procédure de lancement dans 6...</DMSE_ShipWarmUpBegin>
+
+  <!-- EN: Launching procedure in {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <DMSE_ShipWarmUpCountdown>Procédure de lancement dans {0}</DMSE_ShipWarmUpCountdown>
+
+  <!-- EN: The gravship streaked across the sky with a blazing trail, carrying immense mass into the ground. The horizon turned to light, and violent shockwaves followed, becoming storms and earthquakes that swept across the planet's surface. In a short span, countless lives and landscapes were erased in this world-shattering impact. -->
+  <DMSE.Impact.Ending.Intro>Le vaisseau gravitationnel a traversé le ciel en laissant une traînée flamboyante, emportant une masse immense vers le sol. L'horizon s'est changé en lumière, et de violentes ondes de choc ont suivi, devenues tempêtes et séismes qui ont balayé la surface de la planète. En peu de temps, d'innombrables vies et paysages ont été effacés par cet impact à l'échelle du monde.</DMSE.Impact.Ending.Intro>
+
+  <!-- EN: Fortunately, this was not the maximum output the nuclear-thermal engines could produce. After the disaster subsided, most people on the surface survived. Whatever the purpose behind it, this impact will be remembered forever in the history of this world. -->
+  <DMSE.Impact.Ending.Outro>Heureusement, ce n'était pas la puissance maximale que les moteurs nucléothermiques pouvaient produire. Une fois le désastre apaisé, la plupart des habitants de la surface ont survécu. Quelle qu'en soit la raison, cet impact restera à jamais dans l'histoire de ce monde.</DMSE.Impact.Ending.Outro>
+
+  <!-- EN: We may never know whether the crew aboard the gravship escaped at the last moment, or vanished entirely in the impact. -->
+  <DMSE.Impact.Ending.Aboard>Nous ne saurons peut-être jamais si l'équipage du vaisseau gravitationnel s'est échappé à la dernière seconde ou s'il a totalement disparu dans l'impact.</DMSE.Impact.Ending.Aboard>
+
+  <!-- EN: The gravship streaked across the sky with a blazing trail, carrying immense mass into the ground. The horizon turned to light, and violent shockwaves followed, becoming storms and earthquakes that swept across the planet's surface. In a short span, countless lives and landscapes were erased in this world-shattering impact. -->
+  <DMSE.Impact.Ending.FleetFailed.Intro>Le vaisseau gravitationnel a traversé le ciel en laissant une traînée flamboyante, emportant une masse immense vers le sol. L'horizon s'est changé en lumière, et de violentes ondes de choc ont suivi, devenues tempêtes et séismes qui ont balayé la surface de la planète. En peu de temps, d'innombrables vies et paysages ont été effacés par cet impact à l'échelle du monde.</DMSE.Impact.Ending.FleetFailed.Intro>
+
+  <!-- EN: After assessing the damage, colonial fleet command could only evacuate surface survivors. The projected terraforming cost forced the fleet to abandon development of this planet. Whatever the purpose behind it, both the fleet and this world will remember this impact forever. -->
+  <DMSE.Impact.Ending.FleetFailed.Outro>Après avoir évalué les dégâts, le commandement de la flotte coloniale n'a pu qu'évacuer les survivants de la surface. Le coût prévu de la terraformation a contraint la flotte à renoncer au développement de cette planète. Quelle qu'en soit la raison, la flotte comme ce monde se souviendront à jamais de cet impact.</DMSE.Impact.Ending.FleetFailed.Outro>
+
+  <!-- EN: The gravship cut across the sky, every thermonuclear engine roaring with overwhelming thrust, before driving its colossal mass into the ground. A wall of rising crust surged along the horizon, and the following superheated shockwave became a sea of fire that swept across the planet's surface. -->
+  <DMSE.Impact.Planetkiller.Ending.Intro>Le vaisseau gravitationnel a fendu le ciel, tous ses moteurs thermonucléaires rugissant d'une poussée écrasante, avant d'enfoncer sa masse colossale dans le sol. Un mur d'écorce soulevée a déferlé le long de l'horizon, et l'onde de choc surchauffée qui a suivi est devenue une mer de feu balayant la surface de la planète.</DMSE.Impact.Planetkiller.Ending.Intro>
+
+  <!-- EN: This was heavenly fire, a supreme judgment said in sacred texts to belong only to gods.\n\nWhatever the purpose behind it, this world may not recover life for a hundred years. -->
+  <DMSE.Impact.Planetkiller.Ending.Outro>C'était un feu céleste, un jugement suprême qui, disent les textes sacrés, n'appartient qu'aux dieux.\n\nQuelle qu'en soit la raison, ce monde ne retrouvera peut-être pas la vie avant cent ans.</DMSE.Impact.Planetkiller.Ending.Outro>
+
+  <!-- EN: No one could survive a cataclysm of this scale. -->
+  <DMSE.Impact.Planetkiller.Ending.Aboard>Personne ne pouvait survivre à un cataclysme de cette ampleur.</DMSE.Impact.Planetkiller.Ending.Aboard>
+
+  <!-- EN: {0} Crater -->
+  <!-- Conserver tels quels : {0} -->
+  <DMSE_Crater>Cratère {0}</DMSE_Crater>
+
+  <!-- EN: Map visible countdown:{0} -->
+  <!-- Conserver tels quels : {0} -->
+  <DMS_Exist>Compte à rebours de visibilité de la carte : {0}</DMS_Exist>
+
+</LanguageData>

@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Wall Incendiary Turret -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <WallFireTurret.label>tourelle murale incendiaire</WallFireTurret.label>
+
+  <!-- EN: An incendiary launcher built onto the side of a wall and modified to work autonamously. The barrel has been reinforced so it does not need replacing, however it can explode, and the chemfuel tanks will need replacing after extended use. Its dumb AI brain can't be directly controlled, so beware of friendly fire. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <WallFireTurret.description>Un lanceur incendiaire fixé au flanc d'un mur et modifié pour fonctionner seul. Le canon a été renforcé et n'a pas besoin d'être remplacé, mais il peut exploser, et les réservoirs de chemfuel doivent être remplacés après un usage prolongé. Son IA rudimentaire ne peut pas être contrôlée directement : attention aux tirs amis.</WallFireTurret.description>
+
+  <!-- EN: Shots until chemfuel tanks empty -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~44 car. (EN: 32) max=44 -->
+  <WallFireTurret.comps.CompRefuelable.fuelLabel>Tirs avant vidage des réservoirs de chemfuel</WallFireTurret.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Chemfuel shots remaining -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <WallFireTurret.comps.CompRefuelable.fuelGizmoLabel>Tirs au chemfuel restants</WallFireTurret.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Chemfuel tanks need replacing -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <WallFireTurret.comps.CompRefuelable.outOfFuelMessage>Les réservoirs de chemfuel doivent être remplacés</WallFireTurret.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: mini-turret bullet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <Bullet_WallIncendiaryTurret.label>balle de mini-tourelle</Bullet_WallIncendiaryTurret.label>
+
+  <!-- EN: Wall Incendiary Turret Gun -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <Wall_Incendiary_Turret_Gun.label>arme de tourelle murale incendiaire</Wall_Incendiary_Turret_Gun.label>
+
+  <!-- EN: An Incendiary Launcher built onto a turret. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Wall_Incendiary_Turret_Gun.description>Un lanceur incendiaire monté sur une tourelle.</Wall_Incendiary_Turret_Gun.description>
+
+  <!-- EN: Wall Incendiary Turret Gun -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <Wall_Incendiary_Turret_Gun.verbs.Verb_Shoot.label>arme de tourelle murale incendiaire</Wall_Incendiary_Turret_Gun.verbs.Verb_Shoot.label>
+
+</LanguageData>

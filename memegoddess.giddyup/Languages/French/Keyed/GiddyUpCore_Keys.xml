@@ -1,0 +1,234 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Mounted -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <GUC_StatPart_Mounted>À dos de monture</GUC_StatPart_Mounted>
+
+  <!-- EN: Mount move speed -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <GUC_StatPart_MountMoveSpeed>Vitesse de la monture</GUC_StatPart_MountMoveSpeed>
+
+  <!-- EN: Multiplier for handling skill of rider -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~52 car. (EN: 38) max=52 -->
+  <GUC_StatPart_HandlingMultiplier>Facteur de la compétence du cavalier</GUC_StatPart_HandlingMultiplier>
+
+  <!-- EN: Animal handling skill of rider -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~41 car. (EN: 30) max=41 -->
+  <GUC_StatPart_HandlingSkill>Compétence Dressage du cavalier</GUC_StatPart_HandlingSkill>
+
+  <!-- EN: Skill requirement for animal -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~39 car. (EN: 28) max=39 -->
+  <GUC_StatPart_SkillReq>Compétence requise pour l'animal</GUC_StatPart_SkillReq>
+
+  <!-- EN: Levels above skill requirement -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~41 car. (EN: 30) max=41 -->
+  <GUC_StatPart_LevelsAbove>Niveaux au-dessus du requis</GUC_StatPart_LevelsAbove>
+
+  <!-- EN: Speed impact per level -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <GUC_StatPart_HandlingMovementImpact>Effet sur la vitesse par niveau</GUC_StatPart_HandlingMovementImpact>
+
+  <!-- EN: Multiplier for mount type -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <GUC_StatPart_MountTypeMultiplier>Facteur du type de monture</GUC_StatPart_MountTypeMultiplier>
+
+  <!-- EN: Accuracy impact per animal handling level (Min: {0}% Max: {1}% Default: {2}% Current: {3}%) -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} -->
+  <!-- Limite: ~121 car. (EN: 91) max=121 -->
+  <GUC_HandlingAccuracyImpact_Title>Effet sur la précision par niveau Dressage (min : {0} %, max : {1} %, défaut : {2} %, actuel : {3} %)</GUC_HandlingAccuracyImpact_Title>
+
+  <!-- EN: If the animal handling skill of a pawn is below the level that would be needed to tame the animal, this is a per level-penalty. Otherwise it is a per-level bonus. -->
+  <!-- Contexte: Description / infobulle -->
+  <GUC_HandlingAccuracyImpact_Description>Si la compétence Dressage d'un personnage est inférieure au niveau requis pour apprivoiser l'animal, c'est un malus par niveau. Sinon, c'est un bonus par niveau.</GUC_HandlingAccuracyImpact_Description>
+
+  <!-- EN: Movement impact per animal handling level (Min: {0}% Max: {1}% Default: {2}% Current: {3}%) -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} -->
+  <!-- Limite: ~121 car. (EN: 91) max=121 -->
+  <GUC_HandlingMovementImpact_Title>Effet sur le déplacement par niveau Dressage (min : {0} %, max : {1} %, défaut : {2} %, actuel : {3} %)</GUC_HandlingMovementImpact_Title>
+
+  <!-- EN: If the animal handling skill of a pawn is below the level that would be needed to tame the animal, this is a per level-penalty. Otherwise it is a per-level bonus. -->
+  <!-- Contexte: Description / infobulle -->
+  <GUC_HandlingMovementImpact_Description>Si la compétence Dressage d'un personnage est inférieure au niveau requis pour apprivoiser l'animal, c'est un malus par niveau. Sinon, c'est un bonus par niveau.</GUC_HandlingMovementImpact_Description>
+
+  <!-- EN: Mounted accuracy penalty (Min: {0}% Max: {1}% Default: {2}% Current: {3}%) -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} -->
+  <!-- Limite: ~99 car. (EN: 74) max=99 -->
+  <GUC_AccuracyPenalty_Title>Malus de précision à dos de monture (min : {0} %, max : {1} %, défaut : {2} %, actuel : {3} %)</GUC_AccuracyPenalty_Title>
+
+  <!-- EN: Accuracy penalty when pawns are mounted -->
+  <!-- Contexte: Description / infobulle -->
+  <GUC_AccuracyPenalty_Description>Malus de précision des personnages sur une monture</GUC_AccuracyPenalty_Description>
+
+  <!-- EN: Filter by body size ({0}) -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <GUC_BodySizeFilter_Title>Filtrer par taille ({0})</GUC_BodySizeFilter_Title>
+
+  <!-- EN: Filter mountable animals by body size -->
+  <!-- Contexte: Description / infobulle -->
+  <GUC_BodySizeFilter_Description>Filtrer les animaux montables par taille</GUC_BodySizeFilter_Description>
+
+  <!-- EN: Cannot mount: -->
+  <GUC_CannotMount>Impossible de monter : </GUC_CannotMount>
+
+  <!-- EN: Not a mountable species -->
+  <!-- Contexte: Option / entrée de menu -->
+  <GUC_NotInModOptions>Espèce non montable</GUC_NotInModOptions>
+
+  <!-- EN: Animal busy -->
+  <GUC_AnimalBusy>Animal occupé</GUC_AnimalBusy>
+
+  <!-- EN: Animal immature -->
+  <GUC_NotFullyGrown>Animal trop jeune</GUC_NotFullyGrown>
+
+  <!-- EN: Animal requires taming -->
+  <GUC_NeedsObedience>L'animal doit être apprivoisé</GUC_NeedsObedience>
+
+  <!-- EN: Animal in poor condition -->
+  <GUC_IsPoorCondition>Animal en mauvais état</GUC_IsPoorCondition>
+
+  <!-- EN: Animal is roped -->
+  <GUC_IsRoped>Animal attaché</GUC_IsRoped>
+
+  <!-- EN: Mount -->
+  <GUC_Mount>Monter</GUC_Mount>
+
+  <!-- EN: Mount (god mode) -->
+  <GUC_Mount_GodMode>Monter (mode dieu)</GUC_Mount_GodMode>
+
+  <!-- EN: Dismount -->
+  <GUC_Dismount>Descendre</GUC_Dismount>
+
+  <!-- EN: Dismount without hitching -->
+  <GUC_DismountWithoutHitching>Descendre sans attacher</GUC_DismountWithoutHitching>
+
+  <!-- EN: Switch mount -->
+  <GUC_SwitchMount>Changer de monture</GUC_SwitchMount>
+
+  <!-- EN: Mountable animals -->
+  <GUC_Mountable_Tab>Animaux montables</GUC_Mountable_Tab>
+
+  <!-- EN: Draw behavior -->
+  <GUC_DrawBehavior_Tab>Ordre d'affichage</GUC_DrawBehavior_Tab>
+
+  <!-- EN: Any checked animals will have their rendering behavior swapped (drawn in front of pawns). -->
+  <!-- Contexte: Description / infobulle -->
+  <GUC_DrawBehavior_Description>Les animaux cochés voient leur ordre d'affichage inversé (dessinés devant les personnages).</GUC_DrawBehavior_Description>
+
+  <!-- EN: Core -->
+  <GUC_Core_Tab>Général</GUC_Core_Tab>
+
+  <!-- EN: Ride and Roll -->
+  <GUC_RnR_Tab>Ride and Roll</GUC_RnR_Tab>
+
+  <!-- EN: Battle Mounts -->
+  <GUC_BattleMounts_Tab>Montures de combat</GUC_BattleMounts_Tab>
+
+  <!-- EN: Caravans -->
+  <GUC_Caravans_Tab>Caravanes</GUC_Caravans_Tab>
+
+  <!-- EN: Ideology -->
+  <!-- Auto (mémoire de traduction, autre mod : mehni.numbers) : à relire -->
+  <GUC_Ideology_Tab>Idéologie</GUC_Ideology_Tab>
+
+  <!-- EN: Enable Ride and Roll module -->
+  <GU_Enable_RnR>Activer le module Ride and Roll</GU_Enable_RnR>
+
+  <!-- EN: Disabling this module will remove functionality related to pawns using mounts to get around the map out of convenience or for jobs. Changing this setting requires a restart. -->
+  <!-- Contexte: Description / infobulle -->
+  <GU_Enable_RnR_Description>Désactiver ce module retire les fonctions liées aux personnages qui se déplacent sur la carte à dos de monture, par commodité ou pour leurs tâches. Toute modification demande de redémarrer le jeu.</GU_Enable_RnR_Description>
+
+  <!-- EN: Enable Battle Mounts module -->
+  <GU_Enable_BattleMounts>Activer le module Montures de combat</GU_Enable_BattleMounts>
+
+  <!-- EN: Disabling this module will remove functionality related to pawns (both colonists and enemies) using animals as battle mounts. Changing this setting requires a restart. -->
+  <!-- Contexte: Description / infobulle -->
+  <GU_Enable_BattleMounts_Description>Désactiver ce module retire les fonctions liées aux personnages (colons et ennemis) qui utilisent des animaux comme montures de combat. Toute modification demande de redémarrer le jeu.</GU_Enable_BattleMounts_Description>
+
+  <!-- EN: Enable Caravans module -->
+  <GU_Enable_Caravans>Activer le module Caravanes</GU_Enable_Caravans>
+
+  <!-- EN: Disabling this module will remove functionality related to pawns (both colonists and friendlies) riding animals when they exit and enter the map. Changing this setting requires a restart. -->
+  <!-- Contexte: Description / infobulle -->
+  <GU_Enable_Caravans_Description>Désactiver ce module retire les fonctions liées aux personnages (colons et alliés) qui montent des animaux pour quitter la carte ou y entrer. Toute modification demande de redémarrer le jeu.</GU_Enable_Caravans_Description>
+
+  <!-- EN: Enable Mechanoids module -->
+  <GU_Enable_Mechanoids>Activer le module Mécanoïdes</GU_Enable_Mechanoids>
+
+  <!-- EN: Disabling this module will remove functionality related to pawns (both colonists and enemies) using mechanoids as mounts. Changing this setting requires a restart. -->
+  <!-- Contexte: Description / infobulle -->
+  <GU_Enable_Mechanoids_Description>Désactiver ce module retire les fonctions liées aux personnages (colons et ennemis) qui utilisent des mécanoïdes comme montures. Toute modification demande de redémarrer le jeu.</GU_Enable_Mechanoids_Description>
+
+  <!-- EN: Enable Saddle Up module -->
+  <GU_Enable_SaddleUp>Activer le module En selle</GU_Enable_SaddleUp>
+
+  <!-- EN: Disabling this module will remove the gizmo to go and mount a nearby animal or mech. -->
+  <!-- Contexte: Description / infobulle -->
+  <GU_Enable_SaddleUp_Description>Désactiver ce module retire le bouton qui permet d'aller monter un animal ou un mécanoïde proche.</GU_Enable_SaddleUp_Description>
+
+  <!-- EN: Enable Ideology module -->
+  <GU_Enable_Ideology>Activer le module Idéologie</GU_Enable_Ideology>
+
+  <!-- EN: Disabling this module will remove functionality related to Ideology DLC. Changing this setting requires a restart. -->
+  <!-- Contexte: Description / infobulle -->
+  <GU_Enable_Ideology_Description>Désactiver ce module retire les fonctions liées au DLC Ideology. Toute modification demande de redémarrer le jeu.</GU_Enable_Ideology_Description>
+
+  <!-- EN: Reset offset cache -->
+  <GU_Reset_Cache>Réinitialiser le cache des décalages</GU_Reset_Cache>
+
+  <!-- EN: Too young -->
+  <GU_Car_TooYoung>Trop jeune</GU_Car_TooYoung>
+
+  <!-- EN: Incompatible equipment -->
+  <GU_IncompatibleEquipment>Équipement incompatible</GU_IncompatibleEquipment>
+
+  <!-- EN: Rider incapable -->
+  <GU_CannotRide>Incapable de monter</GU_CannotRide>
+
+  <!-- EN: Too heavy -->
+  <GUC_TooHeavy>Trop lourd</GUC_TooHeavy>
+
+  <!-- EN: Disregard Age Limit -->
+  <GUC_DisAgeCap>Ignorer la limite d'âge</GUC_DisAgeCap>
+
+  <!-- EN: Edit draw offsets -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <GU_DrawOffsetEditor_Gizmo_Label>Modifier les décalages</GU_DrawOffsetEditor_Gizmo_Label>
+
+  <!-- EN: Open the drawing offset editor for {0}. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~53 car. (EN: 39) max=53 -->
+  <GU_DrawOffsetEditor_Gizmo_Description>Ouvrir l'éditeur de décalages d'affichage : {0}.</GU_DrawOffsetEditor_Gizmo_Description>
+
+  <!-- EN: {0} :: {1} :: {2} -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <GU_DrawOffsetEditor_Title>{0} :: {1} :: {2}</GU_DrawOffsetEditor_Title>
+
+  <!-- EN: Export Patches -->
+  <GU_DrawOffsetEditor_SavePatch>Exporter les patchs</GU_DrawOffsetEditor_SavePatch>
+
+  <!-- EN: Reset -->
+  <GU_DrawOffsetEditor_Reset>Réinitialiser</GU_DrawOffsetEditor_Reset>
+
+  <!-- EN: Failed to save the drawing offset patch for {0}. Check the log for details. -->
+  <!-- Conserver tels quels : {0} -->
+  <GU_DrawOffsetEditor_SaveFailed>Échec de l'enregistrement du patch de décalage : {0}. Consultez le journal pour plus de détails.</GU_DrawOffsetEditor_SaveFailed>
+
+</LanguageData>

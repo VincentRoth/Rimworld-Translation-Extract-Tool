@@ -1,0 +1,52 @@
+﻿Mod : Integrated Implants - EPOE Modular Compatibility [asunib.epoeiicompat]  — version jeu 1.6
+Entrées defs : 152, Keyed : 0
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : EPOE-Forked: Royalty DLC expansion
+Note : Defs du mod : 152 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 74 entrées en plus du mod seul
+Note : Aucun dossier Languages/English/Keyed dans le mod.
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+    84  HediffDef
+    68  RecipeDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  EBSG Framework/EBSG_BiotechPatch.xml: EBSGFramework.PatchOperationSetting
+  Expanded Prosthetics and Organ Engineering - Forked/ComponentCrafting.xml: XmlExtensions.OptionalPatch
+  Expanded Prosthetics and Organ Engineering - Forked/CraftingMethod.xml: XmlExtensions.UseSetting
+  Expanded Prosthetics and Organ Engineering - Forked/EMP_Toggle.xml: XmlExtensions.OptionalPatch
+  Expanded Prosthetics and Organ Engineering - Forked/ForcedLimbRemovalWarCrime.xml: XmlExtensions.OptionalPatch
+  Expanded Prosthetics and Organ Engineering - Forked/Items_MovedCraftingRecipe.xml: XmlExtensions.OptionalPatch
+  Expanded Prosthetics and Organ Engineering - Forked/Item_Textures.xml: XmlExtensions.OptionalPatch
+  Expanded Prosthetics and Organ Engineering - Forked/Legacy.xml: XmlExtensions.OptionalPatch
+  Expanded Prosthetics and Organ Engineering - Forked/Optimizers_Thought.xml: XmlExtensions.OptionalPatch
+  Expanded Prosthetics and Organ Engineering - Forked/OrgansCanRotOption.xml: XmlExtensions.OptionalPatch
+  Expanded Prosthetics and Organ Engineering - Forked/OriginalEPOE.xml: XmlExtensions.OptionalPatch
+  Expanded Prosthetics and Organ Engineering - Forked/DE_Surgery.xml: XmlExtensions.OptionalPatch
+  Expanded Prosthetics and Organ Engineering - Forked/RemoveTongueBeautyTag.xml: XmlExtensions.OptionalPatch
+  Expanded Prosthetics and Organ Engineering - Forked/VanillaBionicEyesFace.xml: XmlExtensions.OptionalPatch
+  EPOE-Forked: Royalty DLC expansion/Legacy.xml: XmlExtensions.OptionalPatch
+
+== Types de def introuvables (DLL absente ?) ==
+  MVCF.ModDef (mod lts.i) : type introuvable, repli sur les champs usuels
+  XmlExtensions.SettingsMenuDef (mod vat.epoeforked) : type introuvable, repli sur les champs usuels
+
+== Champs texte non marqués ignorés (top 40) ==
+      14  ModuleSlot.slotID
+       8  HediffDef.tags
+       8  RecipeDef.incompatibleWithHediffTags
+
+== Avertissements ==
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\HediffDef\Patches_Hediffs_BodyParts_Bionic.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\HediffDef\Patches_Hediffs_BodyParts_Prosthetic.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\HediffDef\Patches_HediffDefs_AdvancedBionics.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\HediffDef\Patches_HediffDefs_RoyaltyAffected.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\HediffDef\Patches_HediffDefs_SimpleProsthetics.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\HediffDef\Patches_HediffDefs_Surrogates.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\HediffDef\Patches_HediffDefs_Synthetics.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\RecipeDef\Patches_Hediffs_BodyParts_Bionic.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\RecipeDef\Patches_Hediffs_BodyParts_Prosthetic.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ThingDef\Patches_Hediffs_BodyParts_Bionic.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ThingDef\Patches_Hediffs_BodyParts_Prosthetic.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_Intro_Wimp.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_PawnLend.xml

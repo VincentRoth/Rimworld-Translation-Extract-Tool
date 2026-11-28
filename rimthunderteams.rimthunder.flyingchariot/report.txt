@@ -1,0 +1,53 @@
+﻿Mod : RimThunder - Flying Chariot [rimthunderteams.rimthunder.flyingchariot]  — version jeu 1.6
+Entrées defs : 105, Keyed : 0
+Note : Defs du mod : 105 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
+Note : Aucun dossier Languages/English/Keyed dans le mod.
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+    87  ThingDef
+    18  Vehicles.UpgradeTreeDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Vehicle Framework/Paratroopers.xml: Vehicles.PatchOperationFeature
+  Vehicle Framework/VehicleTraderStock.xml: Vehicles.PatchOperationFeature
+
+== Types de def introuvables (DLL absente ?) ==
+  CombatExtended.AmmoSetDef (mod rimthunder.core) : type introuvable, repli sur les champs usuels
+  CombatExtended.AmmoDef (mod rimthunder.core) : type introuvable, repli sur les champs usuels
+
+== Champs texte non marqués ignorés (top 40) ==
+      18  VehicleComponentProperties.tags
+      12  VehicleRole.key
+      12  UpgradeNode.key
+      12  UpgradeNode.icon
+      12  UpgradeNode.disableIfUpgradeNodeEnabled
+      12  RoleUpgrade.key
+      12  RoleUpgrade.editKey
+
+== Avertissements ==
+  ParentName introuvable : MediumAmmoBase (def ThingDef/100mmShell)
+  ParentName introuvable : BaseExplosiveBullet (def ThingDef/Base100mmShell)
+  ParentName introuvable : LauncherAmmoRecipeBase (def RecipeDef/MakeAmmo_100mmShell_HE)
+  ParentName introuvable : HeavyAmmoBase (def ThingDef/120mmTCBase)
+  ParentName introuvable : BaseExplosiveBullet (def ThingDef/Base120mmTC)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_120mmTC_HEAT)
+  ParentName introuvable : HeavyAmmoBase (def ThingDef/125mmTCBase)
+  ParentName introuvable : BaseExplosiveBullet (def ThingDef/Base125mmTC)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_125mmTC_HE)
+  ParentName introuvable : Base40x46mmGrenadeBullet (def ThingDef/BulletCE_RTCSmoke)
+  ParentName introuvable : Base40x46mmGrenadeBullet (def ThingDef/BulletCE_RTCSmokeSub)
+  ParentName introuvable : MediumAmmoBase (def ThingDef/Ammo57x348srBase)
+  ParentName introuvable : BaseBulletCE (def ThingDef/Base57x348srBullet)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_57x348sr_AP)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_57x348sr_HE)
+  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_57x348sr_Sabot)
+  ParentName introuvable : MediumAmmoBase (def ThingDef/9M133MBase)
+  ParentName introuvable : BaseExplosiveBullet (def ThingDef/Base9M133M)
+  ParentName introuvable : LauncherAmmoRecipeBase (def RecipeDef/MakeAmmo_9M133_HEAT)
+  ParentName introuvable : MediumAmmoBase (def ThingDef/BGM71TOWBase)
+  ParentName introuvable : BaseExplosiveBullet (def ThingDef/BaseTOW)
+  ParentName introuvable : LauncherAmmoRecipeBase (def RecipeDef/MakeAmmo_TOW2_HEAT)
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_Intro_Wimp.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_PawnLend.xml

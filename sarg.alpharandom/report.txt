@@ -1,0 +1,32 @@
+﻿Mod : Alpha Random [sarg.alpharandom]  — version jeu 1.6
+Entrées defs : 52, Keyed : 21
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Events Expanded, Vanilla Factions Expanded - Deserters, Alpha Biomes, Alpha Crafts, Vanilla Brewing Expanded, Vanilla Races Expanded - Genie, Vanilla Factions Expanded - Classical, Vanilla Races Expanded - Sanguophage, Jewelry
+Note : Defs du mod : 52 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+    45  ThingDef
+     3  HediffDef
+     2  StatDef
+     2  ThingCategoryDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Alpha Biomes/DesignatorsPatch.xml: AlphaBiomes.PatchOperationModOption
+  Alpha Crafts/DropdownModePatch.xml: AlphaCrafts.PatchOperation_Dropdown
+
+== Types de def introuvables (DLL absente ?) ==
+  VanillaCookingExpandedVariety.BlacklistedIngredientDefs (mod sarg.alphacrafts) : type introuvable, repli sur les champs usuels
+  VanillaCookingExpandedVariety.BlacklistedFoodDefs (mod sarg.alphacrafts) : type introuvable, repli sur les champs usuels
+  VSE.Expertise.ExpertiseDef (mod sarg.alphacrafts) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementTabDef (mod vanillaexpanded.vbrewe) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementDef (mod vanillaexpanded.vbrewe) : type introuvable, repli sur les champs usuels
+  FactionColonies.BiomeResourceDef (mod sarg.alphabiomes) : type introuvable, repli sur les champs usuels
+
+== Champs texte non marqués ignorés (top 40) ==
+       2  BlackListedTraitsDef.blackListedTraits
+       2  ThingSetMaker_Conditional_MakingFaction.makingFactionCategories
+
+== Avertissements ==
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_Intro_Wimp.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_PawnLend.xml

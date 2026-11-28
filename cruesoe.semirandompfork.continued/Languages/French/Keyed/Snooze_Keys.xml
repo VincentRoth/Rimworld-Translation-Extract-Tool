@@ -1,0 +1,97 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Allow snoozing projects -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <CM_Semi_Random_Research_Setting_AllowSnoozing_Label>Autoriser à écarter des projets</CM_Semi_Random_Research_Setting_AllowSnoozing_Label>
+
+  <!-- EN: When enabled, right-clicking an offered project snoozes it: it leaves the offers, its place stays empty until the next reroll or completed project, and it is not offered again until you unsnooze it from the history button. When disabled, snoozing is unavailable and any snoozed projects go back into the pool. Your snoozed list is kept, so turning this back on restores it. -->
+  <!-- Contexte: Description / infobulle -->
+  <CM_Semi_Random_Research_Setting_AllowSnoozing_Description>Si activé, un clic droit sur un projet proposé l'écarte : il quitte les offres, sa place reste vide jusqu'au prochain tirage ou projet terminé, et il n'est plus proposé tant que vous ne le rétablissez pas depuis le bouton d'historique. Si désactivé, écarter est impossible et les projets écartés reviennent dans la réserve. Votre liste d'écartés est gardée : réactiver l'option la restaure.</CM_Semi_Random_Research_Setting_AllowSnoozing_Description>
+
+  <!-- EN: Click to cycle through recently completed research and snoozed projects. Pick a completed project to see what it unlocked. -->
+  <!-- Contexte: Infobulle -->
+  <CM_Semi_Random_Research_HistoryCycleTip>Cliquez pour parcourir les recherches terminées récemment et les projets écartés. Choisissez un projet terminé pour voir ce qu'il a débloqué.</CM_Semi_Random_Research_HistoryCycleTip>
+
+  <!-- EN: Show snoozed projects that will not be offered. -->
+  <!-- Contexte: Infobulle -->
+  <CM_Semi_Random_Research_HistoryToSnoozedTip>Affiche les projets écartés qui ne seront pas proposés.</CM_Semi_Random_Research_HistoryToSnoozedTip>
+
+  <!-- EN: Snoozed projects -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <CM_Semi_Random_Research_SnoozedHeader>Projets écartés</CM_Semi_Random_Research_SnoozedHeader>
+
+  <!-- EN: No snoozed projects. Right-click an offered project to snooze it. -->
+  <CM_Semi_Random_Research_SnoozedEmpty>Aucun projet écarté. Clic droit sur un projet proposé pour l'écarter.</CM_Semi_Random_Research_SnoozedEmpty>
+
+  <!-- EN: Return to the current and available projects. -->
+  <!-- Contexte: Infobulle -->
+  <CM_Semi_Random_Research_SnoozedBackTip>Revenir aux projets en cours et disponibles.</CM_Semi_Random_Research_SnoozedBackTip>
+
+  <!-- EN: Click to unsnooze this project and allow it, and the research it was setting aside, to be offered again. -->
+  <!-- Contexte: Infobulle -->
+  <CM_Semi_Random_Research_UnsnoozeTip>Cliquez pour rétablir ce projet et permettre qu'il soit à nouveau proposé, ainsi que les recherches qu'il mettait de côté.</CM_Semi_Random_Research_UnsnoozeTip>
+
+  <!-- EN: Snoozed {0}. It will not be offered again, and its place stays empty until the next reroll. -->
+  <!-- Conserver tels quels : {0} -->
+  <CM_Semi_Random_Research_Snoozed>{0} écarté. Il ne sera plus proposé, et sa place reste vide jusqu'au prochain tirage.</CM_Semi_Random_Research_Snoozed>
+
+  <!-- EN: Unsnoozed {0}. -->
+  <!-- Conserver tels quels : {0} -->
+  <CM_Semi_Random_Research_Unsnoozed>{0} rétabli.</CM_Semi_Random_Research_Unsnoozed>
+
+  <!-- EN: That project no longer exists. -->
+  <CM_Semi_Random_Research_SnoozeMissing>Ce projet n'existe plus.</CM_Semi_Random_Research_SnoozeMissing>
+
+  <!-- EN: Snoozing is turned off in the mod settings. -->
+  <CM_Semi_Random_Research_SnoozeDisabled>L'option pour écarter est désactivée dans les réglages du mod.</CM_Semi_Random_Research_SnoozeDisabled>
+
+  <!-- EN: {0} is already finished. -->
+  <!-- Conserver tels quels : {0} -->
+  <CM_Semi_Random_Research_SnoozeFinished>{0} est déjà terminé.</CM_Semi_Random_Research_SnoozeFinished>
+
+  <!-- EN: {0} is a Node Research foundation and cannot be snoozed. -->
+  <!-- Conserver tels quels : {0} -->
+  <CM_Semi_Random_Research_SnoozeFoundation>{0} est une fondation de Node Research et ne peut pas être écarté.</CM_Semi_Random_Research_SnoozeFoundation>
+
+  <!-- EN: {0} is an emergence project and cannot be snoozed. -->
+  <!-- Conserver tels quels : {0} -->
+  <CM_Semi_Random_Research_SnoozeEmergence>{0} est un projet d'émergence et ne peut pas être écarté.</CM_Semi_Random_Research_SnoozeEmergence>
+
+  <!-- EN: Confirm snoozing when other projects depend on it -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~66 car. (EN: 49) max=66 -->
+  <CM_Semi_Random_Research_Setting_ConfirmDependentSnooze_Label>Confirmer avant d'écarter un projet dont d'autres dépendent</CM_Semi_Random_Research_Setting_ConfirmDependentSnooze_Label>
+
+  <!-- EN: Before snoozing a project that other research depends on, list the projects it would also set aside and ask for confirmation. -->
+  <!-- Contexte: Description / infobulle -->
+  <CM_Semi_Random_Research_Setting_ConfirmDependentSnooze_Description>Avant d'écarter un projet dont d'autres recherches dépendent, liste les projets qu'il mettrait aussi de côté et demande confirmation.</CM_Semi_Random_Research_Setting_ConfirmDependentSnooze_Description>
+
+  <!-- EN: Snooze {0}? -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <CM_Semi_Random_Research_ConfirmSnoozeTitle>Écarter {0} ?</CM_Semi_Random_Research_ConfirmSnoozeTitle>
+
+  <!-- EN: These projects depend on it and will also be set aside until you unsnooze it: -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <CM_Semi_Random_Research_ConfirmSnooze>Ces projets en dépendent et seront aussi mis de côté jusqu'à ce que vous le rétablissiez :</CM_Semi_Random_Research_ConfirmSnooze>
+
+  <!-- EN: Snooze -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <CM_Semi_Random_Research_SnoozeButton>Écarter</CM_Semi_Random_Research_SnoozeButton>
+
+  <!-- EN: Set aside by a snoozed prerequisite -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Limite: ~48 car. (EN: 35) max=48 -->
+  <CM_Semi_Random_Research_BlockedBySnoozeHeader>Mis de côté par un prérequis écarté</CM_Semi_Random_Research_BlockedBySnoozeHeader>
+
+  <!-- EN: Set aside because a prerequisite is snoozed: {0}. Unsnooze that project to have this one offered again. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <CM_Semi_Random_Research_BlockedBySnoozeTip>Mis de côté car un prérequis est écarté : {0}. Rétablissez ce projet pour que celui-ci soit à nouveau proposé.</CM_Semi_Random_Research_BlockedBySnoozeTip>
+
+</LanguageData>

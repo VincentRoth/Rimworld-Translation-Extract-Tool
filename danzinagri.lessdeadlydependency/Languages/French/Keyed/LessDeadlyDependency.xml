@@ -1,0 +1,65 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: chronic deficiency -->
+  <LDD_ChronicDeficiency>carence chronique</LDD_ChronicDeficiency>
+
+  <!-- EN: {PAWN_nameDef} needs to ingest {0} on a regular basis to stay healthy. After {DEFICIENCYDURATION} without {0}, {PAWN_pronoun} will suffer from {0} deficiency. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {PAWN_nameDef} {0} {DEFICIENCYDURATION} {PAWN_pronoun} -->
+  <!-- FR du jeu de base : {PAWN_nameDef} doit ingérer {0} régulièrement pour survivre. Après {DEFICIENCYDURATION} sans {0}, {PAWN_pronoun} souffrira d'une déficience de {0}. Après {COMADURATION}, {PAWN_pronoun} tombera dans le coma. Après {DEATHDURATION}, {PAWN_pronoun} mourra. -->
+  <GeneDefChemicalNeedDurationDesc>{PAWN_nameDef} doit consommer régulièrement : {0} pour rester en bonne santé. Après {DEFICIENCYDURATION} sans {0}, {PAWN_pronoun} souffrira d'une carence.</GeneDefChemicalNeedDurationDesc>
+
+  <!-- EN: Carriers of this gene need to ingest luciferium on a regular basis to stay healthy. After 10 days without luciferium, carriers will suffer from luciferium deficiency. After 20 days, it settles into a chronic deficiency that does not get any worse. It is never lethal, but it lasts until they ingest luciferium again. -->
+  <!-- Contexte: Description / infobulle -->
+  <LDD_HussarLuciferiumGeneDesc>Les porteurs de ce gène doivent consommer régulièrement du luciferium pour rester en bonne santé. Après 10 jours sans luciferium, ils souffriront d'une carence en luciferium. Après 20 jours, elle devient une carence chronique qui ne s'aggrave plus. Elle n'est jamais mortelle, mais dure jusqu'à ce qu'ils consomment à nouveau du luciferium.</LDD_HussarLuciferiumGeneDesc>
+
+  <!-- EN: Requires restart. -->
+  <LDD_RequiresRestart>Redémarrage nécessaire.</LDD_RequiresRestart>
+
+  <!-- EN: Instead of a coma and death, an unsatisfied dependency settles into a chronic deficiency at the point where the coma used to start (day 30 for vanilla dependencies). These caps apply at that stage. -->
+  <LDD_ChronicIntro>Au lieu du coma et de la mort, une dépendance non satisfaite devient une carence chronique au moment où le coma aurait commencé (jour 30 pour les dépendances du jeu de base). Ces plafonds s'appliquent à ce stade.</LDD_ChronicIntro>
+
+  <!-- EN: Consciousness cap: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <LDD_ConsciousnessCap>Plafond de conscience : {0}</LDD_ConsciousnessCap>
+
+  <!-- EN: Below 30% a pawn falls unconscious, so the slider stops there. Other injuries still stack on top, so leave some margin. -->
+  <!-- Contexte: Infobulle -->
+  <LDD_ConsciousnessCapTip>Sous 30 %, un colon perd connaissance : le curseur s'arrête donc là. Les autres blessures s'ajoutent, gardez une marge.</LDD_ConsciousnessCapTip>
+
+  <!-- EN: Moving cap: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <LDD_MovingCap>Plafond de mouvement : {0}</LDD_MovingCap>
+
+  <!-- EN: Below 15% a pawn can no longer walk, so the slider stops there. -->
+  <!-- Contexte: Infobulle -->
+  <LDD_MovingCapTip>Sous 15 %, un colon ne peut plus marcher : le curseur s'arrête donc là.</LDD_MovingCapTip>
+
+  <!-- EN: Manipulation cap: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <LDD_ManipulationCap>Plafond de manipulation : {0}</LDD_ManipulationCap>
+
+  <!-- EN: Sight cap: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <LDD_SightCap>Plafond de vue : {0}</LDD_SightCap>
+
+  <!-- EN: Hearing cap: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <LDD_HearingCap>Plafond d'ouïe : {0}</LDD_HearingCap>
+
+  <!-- EN: Include VRE - Hussar's luciferium dependency -->
+  <LDD_IncludeHussar>Inclure la dépendance au luciferium de VRE - Hussar</LDD_IncludeHussar>
+
+  <!-- EN: Hussar's luciferium dependency gene uses its own condition: coma after 20 days, death after 30. When ticked it gets the same chronic stage at day 20 instead. -->
+  <!-- Contexte: Infobulle -->
+  <LDD_IncludeHussarTip>Le gène de dépendance au luciferium des hussards a sa propre condition : coma après 20 jours, mort après 30. Coché, il passe à la place au même stade chronique au jour 20.</LDD_IncludeHussarTip>
+
+  <!-- EN: (VRE - Hussar is not loaded) -->
+  <LDD_HussarNotLoaded>(VRE - Hussar n'est pas chargé)</LDD_HussarNotLoaded>
+
+  <!-- EN: Reset to defaults -->
+  <!-- Auto (mémoire de traduction, autre mod : akaired.rimworldcourier) : à relire -->
+  <LDD_ResetDefaults>Rétablir les valeurs par défaut</LDD_ResetDefaults>
+
+</LanguageData>

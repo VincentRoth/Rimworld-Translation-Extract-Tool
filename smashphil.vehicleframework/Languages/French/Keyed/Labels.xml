@@ -1,0 +1,428 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Vehicle Framework -->
+  <VehicleFramework>Vehicle Framework</VehicleFramework>
+
+  <!-- EN: Vehicles -->
+  <VF_Vehicles>véhicules</VF_Vehicles>
+
+  <!-- EN: Load Cargo -->
+  <VF_LoadCargo>Charger la cargaison</VF_LoadCargo>
+
+  <!-- EN: Load Pawn -->
+  <VF_HaulPawnToVehicle>Charger un personnage</VF_HaulPawnToVehicle>
+
+  <!-- EN: Unload All Pawns -->
+  <VF_DisembarkAllPawns>Débarquer tout le monde</VF_DisembarkAllPawns>
+
+  <!-- EN: Unload {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <VF_DisembarkSinglePawn>Débarquer {0}</VF_DisembarkSinglePawn>
+
+  <!-- EN: Forward -->
+  <VF_GearForward>Marche avant</VF_GearForward>
+
+  <!-- EN: Reverse -->
+  <VF_GearReverse>Marche arrière</VF_GearReverse>
+
+  <!-- EN: Unable to exit vehicle. No valid cells to exit onto. -->
+  <VF_DisembarkNoExit>Impossible de sortir du véhicule : aucune case de sortie valide.</VF_DisembarkNoExit>
+
+  <!-- EN: {0} is being upgraded. -->
+  <!-- Conserver tels quels : {0} -->
+  <VF_DisabledByVehicleUpgrading>{0} est en cours d'amélioration.</VF_DisabledByVehicleUpgrading>
+
+  <!-- EN: Stop -->
+  <VF_StopVehicle>Arrêter</VF_StopVehicle>
+
+  <!-- EN: Turn Off -->
+  <VF_UndraftVehicle>Éteindre</VF_UndraftVehicle>
+
+  <!-- EN: Drafts vehicle allowing it to move. This will consume fuel if applicable even if the vehicle is idle. -->
+  <!-- Contexte: Description / infobulle -->
+  <VF_DraftVehicleDesc>Mobilise le véhicule pour qu'il puisse se déplacer. Il consomme alors du carburant, le cas échéant, même à l'arrêt.</VF_DraftVehicleDesc>
+
+  <!-- EN: Stop the vehicle immediately. -->
+  <!-- Contexte: Description / infobulle -->
+  <VF_StopVehicleDesc>Arrête immédiatement le véhicule.</VF_StopVehicleDesc>
+
+  <!-- EN: Undrafts vehicle, disabling the consumption of fuel and disallowing movement. -->
+  <!-- Contexte: Description / infobulle -->
+  <VF_UndraftVehicleDesc>Démobilise le véhicule : il ne consomme plus de carburant et ne peut plus se déplacer.</VF_UndraftVehicleDesc>
+
+  <!-- EN: Refuel {0}x {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <VF_RefuelFromInventoryCount>Ravitailler {0}x {1}</VF_RefuelFromInventoryCount>
+
+  <!-- EN: Refuel {0} using fuel stored in cargo. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <VF_RefuelFromInventoryDesc>Ravitailler {0} avec le carburant de la cargaison.</VF_RefuelFromInventoryDesc>
+
+  <!-- EN: {0} is already fully fueled. -->
+  <!-- Conserver tels quels : {0} -->
+  <VF_VehicleFullyFueled>{0} a déjà le plein.</VF_VehicleFullyFueled>
+
+  <!-- EN: No fuel in {0}. -->
+  <!-- Conserver tels quels : {0} -->
+  <VF_NoFuelInVehicle>Pas de carburant dans {0}.</VF_NoFuelInVehicle>
+
+  <!-- EN: Cannot refuel {0} while inflight. -->
+  <!-- Conserver tels quels : {0} -->
+  <VF_CantRefuelWhileFlying>Impossible de ravitailler {0} en vol.</VF_CantRefuelWhileFlying>
+
+  <!-- EN: Fuel: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <VF_VehicleFuelCost>Carburant : {0}</VF_VehicleFuelCost>
+
+  <!-- EN: Transfer to vehicle -->
+  <VF_TransferToVehicle_Order>Transférer dans le véhicule</VF_TransferToVehicle_Order>
+
+  <!-- EN: Transfer selected thing(s) to the target vehicle's cargo. -->
+  <!-- Contexte: Description / infobulle -->
+  <VF_TransferToVehicle_Order_Desc>Transférer les objets sélectionnés dans la cargaison du véhicule ciblé.</VF_TransferToVehicle_Order_Desc>
+
+  <!-- EN: Cancel transfer -->
+  <VF_TransferToVehicle_Cancel>Annuler le transfert</VF_TransferToVehicle_Cancel>
+
+  <!-- EN: Cancel transfer of selected thing(s) to any vehicle's cargo. -->
+  <!-- Contexte: Description / infobulle -->
+  <VF_TransferToVehicle_Cancel_Desc>Annuler le transfert des objets sélectionnés vers la cargaison de tout véhicule.</VF_TransferToVehicle_Cancel_Desc>
+
+  <!-- EN: Random Vehicle -->
+  <VF_RandomVehicle>Véhicule aléatoire</VF_RandomVehicle>
+
+  <!-- EN: Show All Items On Map -->
+  <VF_ShowAllItemsOnMap>Afficher tous les objets de la carte</VF_ShowAllItemsOnMap>
+
+  <!-- EN: Reset All Palettes -->
+  <VF_ResetColorPalettes>Réinitialiser les palettes</VF_ResetColorPalettes>
+
+  <!-- EN: Are you sure you want to reset all saved palettes back to default settings? This action cannot be undone. -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <VF_ResetColorPalettesConfirmation>Voulez-vous vraiment rétablir toutes les palettes enregistrées à leurs valeurs par défaut ? Cette action est irréversible.</VF_ResetColorPalettesConfirmation>
+
+  <!-- EN: Rotate vehicle -->
+  <VF_RotateVehicleRendering>Tourner le véhicule</VF_RotateVehicleRendering>
+
+  <!-- EN: Save Palette -->
+  <VF_SaveColorPalette>Enregistrer la palette</VF_SaveColorPalette>
+
+  <!-- EN: ColorOne -->
+  <VF_ColorOne>Couleur 1</VF_ColorOne>
+
+  <!-- EN: ColorTwo -->
+  <VF_ColorTwo>Couleur 2</VF_ColorTwo>
+
+  <!-- EN: ColorThree -->
+  <VF_ColorThree>Couleur 3</VF_ColorThree>
+
+  <!-- EN: Hex -->
+  <VF_ColorPickerHex>Hexa</VF_ColorPickerHex>
+
+  <!-- EN: Job Settings -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <VF_JobSettings>Paramètres des tâches</VF_JobSettings>
+
+  <!-- EN: Produced: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <VF_VehicleAgeReadout>Produit : {0}</VF_VehicleAgeReadout>
+
+  <!-- EN: Cargo: {0} -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <VF_StatsReport_CargoWeight>Cargo : {0}</VF_StatsReport_CargoWeight>
+
+  <!-- EN: Deployed -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <VF_StatsReport_Deployed>Déployé</VF_StatsReport_Deployed>
+
+  <!-- EN: Crew -->
+  <VF_CrewCount>Équipage</VF_CrewCount>
+
+  <!-- EN: Number of crew and passengers that can fit inside of this vehicle. -->
+  <!-- Contexte: Description / infobulle -->
+  <VF_CrewCountDesc>Nombre de membres d'équipage et de passagers que ce véhicule peut accueillir.</VF_CrewCountDesc>
+
+  <!-- EN: Vehicle can be painted through color menu. -->
+  <!-- Contexte: Description / infobulle -->
+  <VF_PaintableDesc>Le véhicule peut être peint par le menu des couleurs.</VF_PaintableDesc>
+
+  <!-- EN: Upgradeable -->
+  <VF_Upgradeable>Améliorable</VF_Upgradeable>
+
+  <!-- EN: Vehicle can be modifed through an upgrade tree -->
+  <!-- Contexte: Description / infobulle -->
+  <VF_UpgradeableDesc>Le véhicule peut être modifié par un arbre d'améliorations</VF_UpgradeableDesc>
+
+  <!-- EN: Fuel Type -->
+  <VF_FuelType>Type de carburant</VF_FuelType>
+
+  <!-- EN: What resource this vehicle consumes in order to operate. -->
+  <!-- Contexte: Description / infobulle -->
+  <VF_FuelTypeDesc>Ressource que ce véhicule consomme pour fonctionner.</VF_FuelTypeDesc>
+
+  <!-- EN: Cancel the upgrade that is in progress for {0}. -->
+  <!-- Conserver tels quels : {0} -->
+  <VF_CancelUpgrade>Annuler l'amélioration en cours de {0}.</VF_CancelUpgrade>
+
+  <!-- EN: Road area -->
+  <VF_RoadZoneExpand>Zone de route</VF_RoadZoneExpand>
+
+  <!-- EN: Create an area where vehicles will prioritize or avoid moving through.\n\n'Prioritize' areas applied on the edge of the map will designate where vehicle caravans should enter from. -->
+  <!-- Contexte: Description / infobulle -->
+  <VF_RoadZoneExpandDesc>Crée une zone que les véhicules privilégient ou évitent.\n\nLes zones « Privilégier » placées en bordure de carte indiquent par où les caravanes motorisées doivent entrer.</VF_RoadZoneExpandDesc>
+
+  <!-- EN: Clear road area -->
+  <VF_RoadZoneClear>Effacer la zone de route</VF_RoadZoneClear>
+
+  <!-- EN: Removes road zone. Vehicles will no longer have modified movement over the area. -->
+  <!-- Contexte: Description / infobulle -->
+  <VF_RoadZoneClearDesc>Supprime la zone de route. Les véhicules ne modifient plus leur trajet dans cette zone.</VF_RoadZoneClearDesc>
+
+  <!-- EN: Assign or clear name. -->
+  <!-- Contexte: Infobulle -->
+  <VF_RenameVehicleTooltip>Donner ou effacer un nom.</VF_RenameVehicleTooltip>
+
+  <!-- EN: Paint vehicle -->
+  <!-- Contexte: Infobulle -->
+  <VF_RecolorTooltip>peindre le véhicule</VF_RecolorTooltip>
+
+  <!-- EN: Click to Confirm Destination -->
+  <VF_DoubleClickShuttleTarget>Cliquez pour confirmer la destination</VF_DoubleClickShuttleTarget>
+
+  <!-- EN: Cycle colors between each other.\n\nColorOne > ColorTwo > ColorThree -->
+  <VF_SwapColors>Fait tourner les couleurs entre elles.\n\nCouleur 1 &gt; Couleur 2 &gt; Couleur 3</VF_SwapColors>
+
+  <!-- EN: Fish -->
+  <VF_StartFishing>Pêcher</VF_StartFishing>
+
+  <!-- EN: Gather fish from the water. -->
+  <!-- Contexte: Description / infobulle -->
+  <VF_StartFishingDesc>Pêcher du poisson dans l'eau.</VF_StartFishingDesc>
+
+  <!-- EN: No colonists onboard that are capable of fishing. -->
+  <!-- Contexte: Infobulle -->
+  <VF_NoFishermenTooltip>Aucun colon à bord n'est capable de pêcher.</VF_NoFishermenTooltip>
+
+  <!-- EN: No fish at this location. -->
+  <VF_NoFishAtSpot>Pas de poisson à cet endroit.</VF_NoFishAtSpot>
+
+  <!-- EN: Explosive -->
+  <VF_ExplosiveComponent>Explosif</VF_ExplosiveComponent>
+
+  <!-- EN: Edit Pawn Overlay -->
+  <!-- Contexte: Infobulle -->
+  <VF_EditPawnOverlayRendererTooltip>Modifier la superposition des personnages</VF_EditPawnOverlayRendererTooltip>
+
+  <!-- EN: Click for detailed information. -->
+  <!-- Contexte: Infobulle -->
+  <VF_ComponentClickMoreInfoTooltip>Cliquez pour plus de détails.</VF_ComponentClickMoreInfoTooltip>
+
+  <!-- EN: Deploy -->
+  <VF_Deploy>Déployer</VF_Deploy>
+
+  <!-- EN: Undeploy -->
+  <VF_Undeploy>Replier</VF_Undeploy>
+
+  <!-- EN: Deploy vehicle to enable use of turrets. -->
+  <!-- Contexte: Description / infobulle -->
+  <VF_DeployDescription>Déployer le véhicule pour utiliser ses tourelles.</VF_DeployDescription>
+
+  <!-- EN: Must be deployed. -->
+  <VF_MustBeDeployed>Doit être déployé.</VF_MustBeDeployed>
+
+  <!-- EN: Must be undeployed. -->
+  <VF_MustBeUndeployed>Doit être replié.</VF_MustBeUndeployed>
+
+  <!-- EN: Cannot fire while moving. -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <VF_VehicleRestriction_Stationary>Impossible de tirer en mouvement.</VF_VehicleRestriction_Stationary>
+
+  <!-- EN: {0} needs repairs. -->
+  <!-- Conserver tels quels : {0} -->
+  <VF_TurretComponentDisabled>{0} a besoin de réparations.</VF_TurretComponentDisabled>
+
+  <!-- EN: Patterns -->
+  <VF_Patterns>Motifs</VF_Patterns>
+
+  <!-- EN: Skins -->
+  <VF_Skins>Apparences</VF_Skins>
+
+  <!-- EN: Zoom -->
+  <VF_PatternZoom>Zoom</VF_PatternZoom>
+
+  <!-- EN: Scale the pattern up or down. -->
+  <!-- Contexte: Infobulle -->
+  <VF_PatternZoomTooltip>Agrandir ou réduire le motif.</VF_PatternZoomTooltip>
+
+  <!-- EN: Displacement X -->
+  <VF_PatternDisplacementX>Décalage X</VF_PatternDisplacementX>
+
+  <!-- EN: Displacement Y -->
+  <VF_PatternDisplacementY>Décalage Y</VF_PatternDisplacementY>
+
+  <!-- EN: Moves texture along the horizontal axis. -->
+  <!-- Contexte: Infobulle -->
+  <VF_PatternDisplacementXTooltip>Déplace la texture sur l'axe horizontal.</VF_PatternDisplacementXTooltip>
+
+  <!-- EN: Moves texture along the vertical axis. -->
+  <!-- Contexte: Infobulle -->
+  <VF_PatternDisplacementYTooltip>Déplace la texture sur l'axe vertical.</VF_PatternDisplacementYTooltip>
+
+  <!-- EN: Electricity -->
+  <VF_Electricity>électricité</VF_Electricity>
+
+  <!-- EN: Toggle connecting to the power grid. -->
+  <VF_ElectricFlick>Activer la connexion au réseau électrique.</VF_ElectricFlick>
+
+  <!-- EN: When on top of a power conduit, this connects to the power grid and transfers energy to recharge its battery.\n\nCurrently connected: {0} -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <VF_ElectricFlickDesc>Posé sur un conduit électrique, le véhicule se connecte au réseau et recharge sa batterie.\n\nConnecté : {0}</VF_ElectricFlickDesc>
+
+  <!-- EN: Cannot move. {0} needs more fuel. -->
+  <!-- Conserver tels quels : {0} -->
+  <VF_OutOfFuel>Impossible d'avancer : {0} a besoin de carburant.</VF_OutOfFuel>
+
+  <!-- EN: Autofill -->
+  <VF_AutoAssign>Remplir auto.</VF_AutoAssign>
+
+  <!-- EN: Assigned -->
+  <VF_Assigned>Affectés</VF_Assigned>
+
+  <!-- EN: Apply -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <VF_ApplyButton>Appliquer</VF_ApplyButton>
+
+  <!-- EN: Colonists -->
+  <VF_Colonists>Colons</VF_Colonists>
+
+  <!-- EN: Clear -->
+  <VF_ClearSeats>Effacer</VF_ClearSeats>
+
+  <!-- EN: Remove -->
+  <VF_RemoveFromRole>Retirer</VF_RemoveFromRole>
+
+  <!-- EN: Add -->
+  <VF_AddToRole>Ajouter</VF_AddToRole>
+
+  <!-- EN: Click to enter the planning mode for Vehicles where you can select specific vehicles you own, and plan your journey. Pathing is adjusted based on the vehicles selected. -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~221 car. (EN: 168) max=221 -->
+  <VF_RoutePlannerButtonTip>Cliquez pour passer en mode planification des véhicules : choisissez certains de vos véhicules et préparez votre trajet. L'itinéraire s'adapte aux véhicules choisis.</VF_RoutePlannerButtonTip>
+
+  <!-- EN: Select Vehicles -->
+  <VF_SelectVehiclesForPlanner>Choisir les véhicules</VF_SelectVehiclesForPlanner>
+
+  <!-- EN: Start Route -->
+  <VF_StartVehicleRoutePlanner>Lancer le trajet</VF_StartVehicleRoutePlanner>
+
+  <!-- EN: Confirm Name -->
+  <VF_OkName>Valider le nom</VF_OkName>
+
+  <!-- EN: Remove Name -->
+  <VF_RemoveName>Retirer le nom</VF_RemoveName>
+
+  <!-- EN: Unable to launch with Flight Speed = 0 -->
+  <VF_NoFlightSpeed>Décollage impossible avec une vitesse de vol de 0</VF_NoFlightSpeed>
+
+  <!-- EN: Cannot launch while {0} is moving. -->
+  <!-- Conserver tels quels : {0} -->
+  <VF_CannotLaunchWhileMoving>Impossible de décoller pendant que {0} se déplace.</VF_CannotLaunchWhileMoving>
+
+  <!-- EN: {0} cannot launch without being able to move. -->
+  <!-- Conserver tels quels : {0} -->
+  <VF_CannotLaunchImmobile>{0} ne peut pas décoller sans pouvoir se déplacer.</VF_CannotLaunchImmobile>
+
+  <!-- EN: {0} cannot launch at an angle. -->
+  <!-- Conserver tels quels : {0} -->
+  <VF_CannotLaunchRotated>{0} ne peut pas décoller en biais.</VF_CannotLaunchRotated>
+
+  <!-- EN: {0} cannot launch while over-encumbered. -->
+  <!-- Conserver tels quels : {0} -->
+  <VF_CannotLaunchOverEncumbered>{0} ne peut pas décoller en surcharge.</VF_CannotLaunchOverEncumbered>
+
+  <!-- EN: Cargo -->
+  <VF_TabCargo>Cargaison</VF_TabCargo>
+
+  <!-- EN: Pawns -->
+  <VF_TabPassengers>Personnages</VF_TabPassengers>
+
+  <!-- EN: Health -->
+  <VF_TabComponents>Santé</VF_TabComponents>
+
+  <!-- EN: Customize -->
+  <VF_TabUpgrades>Personnaliser</VF_TabUpgrades>
+
+  <!-- EN: Health -->
+  <VF_ComponentHealth>Santé</VF_ComponentHealth>
+
+  <!-- EN: Efficiency -->
+  <VF_ComponentEfficiency>Efficacité</VF_ComponentEfficiency>
+
+  <!-- EN: Armor -->
+  <VF_ComponentArmor>Armure</VF_ComponentArmor>
+
+  <!-- EN: Depth -->
+  <VF_Depth>Profondeur</VF_Depth>
+
+  <!-- EN: Internal -->
+  <VF_Depth_Internal>Interne</VF_Depth_Internal>
+
+  <!-- EN: External -->
+  <VF_Depth_External>Externe</VF_Depth_External>
+
+  <!-- EN: Undefined -->
+  <VF_Depth_Undefined>Non définie</VF_Depth_Undefined>
+
+  <!-- EN: Stats Effected -->
+  <VF_EfficiencyEffector>Stats affectées</VF_EfficiencyEffector>
+
+  <!-- EN: Base armor rating: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <VF_BaseArmorRating>Armure de base : {0}</VF_BaseArmorRating>
+
+  <!-- EN: No Return Trip -->
+  <VF_NoFuelReturnTrip>Pas de retour possible</VF_NoFuelReturnTrip>
+
+  <!-- EN: Out Of Range -->
+  <VF_NotEnoughFuel>Hors de portée</VF_NotEnoughFuel>
+
+  <!-- EN: {0} is incapable of space flight. -->
+  <!-- Conserver tels quels : {0} -->
+  <VF_NoSpaceFlight>{0} ne peut pas voler dans l'espace.</VF_NoSpaceFlight>
+
+  <!-- EN: Cancel landing in this map? Aerial vehicle will be kicked out to the world map. -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <VF_ConfirmationCancelLanding>Annuler l'atterrissage sur cette carte ? Le véhicule aérien sera renvoyé sur la carte du monde.</VF_ConfirmationCancelLanding>
+
+  <!-- EN: Not Enough Seats -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <VF_PawnsLeftBehindConfirm>Pas assez de places</VF_PawnsLeftBehindConfirm>
+
+  <!-- EN: Leave -->
+  <!-- Contexte: Description / infobulle -->
+  <VF_PawnsLeftBehindConfirmDesc>Laisser</VF_PawnsLeftBehindConfirmDesc>
+
+  <!-- EN: Cargo -->
+  <VF_Cargo>Cargaison</VF_Cargo>
+
+  <!-- EN: Properties -->
+  <VF_Properties>Propriétés</VF_Properties>
+
+  <!-- EN: Launch Properties -->
+  <VF_LauncherProperties>Propriétés de lancement</VF_LauncherProperties>
+
+  <!-- EN: Fuel -->
+  <VF_FueledTravelPropertes>Carburant</VF_FueledTravelPropertes>
+
+  <!-- EN: Max Workers per Job -->
+  <VF_JobLimitations>Ouvriers max. par tâche</VF_JobLimitations>
+
+</LanguageData>

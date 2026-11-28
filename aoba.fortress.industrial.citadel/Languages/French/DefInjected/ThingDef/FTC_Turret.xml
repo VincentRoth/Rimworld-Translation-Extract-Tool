@@ -1,0 +1,152 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: multi-railed rocket launcher -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <FTC_Katyusha_Turret.label>lance-roquettes multiple</FTC_Katyusha_Turret.label>
+
+  <!-- EN: A manned, stationary rocket artillery launcher with eight rails, each mounting two rockets. Capable of firing a sixteen-rocket salvo in a single launch. However, it's far from accurate and consumes a huge amount of chemfuel each time it fires. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <FTC_Katyusha_Turret.description>Un lance-roquettes d'artillerie fixe servi par un opérateur, à huit rails portant chacun deux roquettes. Il peut tirer une salve de seize roquettes d'un coup. En revanche, il est loin d'être précis et consomme énormément de chemfuel à chaque tir.</FTC_Katyusha_Turret.description>
+
+  <!-- EN: Shots until no propellant -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <FTC_Katyusha_Turret.comps.CompRefuelable.fuelLabel>tirs avant épuisement du propergol</FTC_Katyusha_Turret.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: propellant amount -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <FTC_Katyusha_Turret.comps.CompRefuelable.fuelGizmoLabel>quantité de propergol</FTC_Katyusha_Turret.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Cannot shoot: Needs more propellant -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <FTC_Katyusha_Turret.comps.CompRefuelable.outOfFuelMessage>Tir impossible : propergol nécessaire</FTC_Katyusha_Turret.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: multi-railed rocket launcher -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <FTC_Katyusha_Gun.label>lance-roquettes multiple</FTC_Katyusha_Gun.label>
+
+  <!-- EN: A rail-mounted rocket launcher that lobs explosive shells over walls. Extremely inaccurate, but capable of delivering devastating saturation fire. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <FTC_Katyusha_Gun.description>Un lance-roquettes sur rails qui envoie des obus explosifs par-dessus les murs. Extrêmement imprécis, mais capable d'un tir de saturation dévastateur.</FTC_Katyusha_Gun.description>
+
+  <!-- EN: multi-railed rocket launcher -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~39 car. (EN: 28) max=39 -->
+  <FTC_Katyusha_Gun.verbs.Verb_MultiShoot.label>lance-roquettes multiple</FTC_Katyusha_Gun.verbs.Verb_MultiShoot.label>
+
+  <!-- EN: Twin Heavy flak gun -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <FTC_TurretTwinHeavyFlak.label>canon antiaérien lourd jumelé</FTC_TurretTwinHeavyFlak.label>
+
+  <!-- EN: A pair of high caliber flak been lay flat to engage ground target. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <FTC_TurretTwinHeavyFlak.description>Une paire de canons antiaériens de gros calibre, abaissés pour tirer sur des cibles au sol.</FTC_TurretTwinHeavyFlak.description>
+
+  <!-- EN: Shots until barrel change -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <FTC_TurretTwinHeavyFlak.comps.CompRefuelable.fuelLabel>Tirs avant changement de canon</FTC_TurretTwinHeavyFlak.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Barrel durability -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <FTC_TurretTwinHeavyFlak.comps.CompRefuelable.fuelGizmoLabel>Durabilité du canon</FTC_TurretTwinHeavyFlak.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Cannot shoot: Needs new reinforced barrel -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <FTC_TurretTwinHeavyFlak.comps.CompRefuelable.outOfFuelMessage>Tir impossible : nouveau canon renforcé nécessaire</FTC_TurretTwinHeavyFlak.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: Twin Heavy Flak gun -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <FTC_Gun_TurretTwinHeavyFlak.label>canon antiaérien lourd jumelé</FTC_Gun_TurretTwinHeavyFlak.label>
+
+  <!-- EN: A pair of high caliber flak cannon lay flat to engage ground target. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <FTC_Gun_TurretTwinHeavyFlak.description>Une paire de canons antiaériens de gros calibre, abaissés pour tirer sur des cibles au sol.</FTC_Gun_TurretTwinHeavyFlak.description>
+
+  <!-- EN: Twin Heavy Flak gun -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <FTC_Gun_TurretTwinHeavyFlak.verbs.Verb_Shoot.label>canon antiaérien lourd jumelé</FTC_Gun_TurretTwinHeavyFlak.verbs.Verb_Shoot.label>
+
+  <!-- EN: machinegun turret -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <FTC_TwinMG_Turret.label>tourelle à mitrailleuse</FTC_TwinMG_Turret.label>
+
+  <!-- EN: a fixed machine gun turret mounting on a half-buried concrete box. n\n As a turret fortification, the gunner could operate the weapon internally until it was destroyed, but could not receive direct orders.\n\n This is a permanent structure, site wisely. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <FTC_TwinMG_Turret.description>Une tourelle à mitrailleuse fixe montée sur une boîte en béton à demi enterrée.\n\n En tant que tourelle fortifiée, le tireur peut servir l'arme de l'intérieur jusqu'à sa destruction, mais ne peut pas recevoir d'ordres directs.\n\n C'est un ouvrage permanent : choisissez bien son emplacement.</FTC_TwinMG_Turret.description>
+
+  <!-- EN: Shots until barrel change -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <FTC_TwinMG_Turret.comps.CompRefuelable.fuelLabel>Tirs avant changement de canon</FTC_TwinMG_Turret.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Barrel durability -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <FTC_TwinMG_Turret.comps.CompRefuelable.fuelGizmoLabel>Durabilité du canon</FTC_TwinMG_Turret.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Cannot shoot: Out of ammo -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <FTC_TwinMG_Turret.comps.CompRefuelable.outOfFuelMessage>Tir impossible : plus de munitions</FTC_TwinMG_Turret.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: machine gun turret -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <FTC_TwinMG_Gun.label>tourelle de mitrailleuse</FTC_TwinMG_Gun.label>
+
+  <!-- EN: Twin machine gun mounted on an armoured turret. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <FTC_TwinMG_Gun.description>Une mitrailleuse jumelée montée sur une tourelle blindée.</FTC_TwinMG_Gun.description>
+
+  <!-- EN: machine gun turret -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <FTC_TwinMG_Gun.verbs.Verb_Shoot.label>tourelle de mitrailleuse</FTC_TwinMG_Gun.verbs.Verb_Shoot.label>
+
+  <!-- EN: autocannon turret -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <FTC_Autocannon_Turret.label>tourelle à canon automatique</FTC_Autocannon_Turret.label>
+
+  <!-- EN: a fixed autocannon gun turret mounting on a half-buried concrete box. n\n As a turret fortification, the gunner could operate the weapon internally until it was destroyed, but could not receive direct orders.\n\n This is a permanent structure, site wisely. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <FTC_Autocannon_Turret.description>Une tourelle à canon automatique fixe montée sur une boîte en béton à demi enterrée.\n\n En tant que tourelle fortifiée, le tireur peut servir l'arme de l'intérieur jusqu'à sa destruction, mais ne peut pas recevoir d'ordres directs.\n\n C'est un ouvrage permanent : choisissez bien son emplacement.</FTC_Autocannon_Turret.description>
+
+  <!-- EN: Shots until barrel change -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <FTC_Autocannon_Turret.comps.CompRefuelable.fuelLabel>Tirs avant changement de canon</FTC_Autocannon_Turret.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Barrel durability -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <FTC_Autocannon_Turret.comps.CompRefuelable.fuelGizmoLabel>Durabilité du canon</FTC_Autocannon_Turret.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Cannot shoot: Needs new barrels -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <FTC_Autocannon_Turret.comps.CompRefuelable.outOfFuelMessage>Tir impossible : nouveaux canons nécessaires</FTC_Autocannon_Turret.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: autocannon turret -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <FTC_Autocannon_Gun.label>tourelle à canon automatique</FTC_Autocannon_Gun.label>
+
+  <!-- EN: an autocannon mounted on an armoured turret. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <FTC_Autocannon_Gun.description>Un canon automatique monté sur une tourelle blindée.</FTC_Autocannon_Gun.description>
+
+  <!-- EN: autocannon turret -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <FTC_Autocannon_Gun.verbs.Verb_Shoot.label>tourelle à canon automatique</FTC_Autocannon_Gun.verbs.Verb_Shoot.label>
+
+</LanguageData>

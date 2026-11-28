@@ -1,0 +1,57 @@
+﻿Mod : Giddy-Up 2 - Continued [memegoddess.giddyup]  — version jeu 1.6
+Entrées defs : 26, Keyed : 145
+Note : Defs du mod : 26 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 13 entrées en plus du mod seul
+Note : ATTENTION traduction déjà fournie par le mod. Le mod embarque déjà une traduction (French) : 13 clés defs + 68 Keyed. Couverture des textes extraits : 65/171 (38 %) ; défs probablement couvertes par d'anciennes clés indexées : 0 ; manquantes : 106.
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+     6  ConceptDef
+     6  RecipeDef
+     4  JobDef
+     3  PawnColumnDef
+     3  HediffDef
+     2  ResearchProjectDef
+     2  ThingDef
+
+== Traduction déjà fournie par le mod ==
+  Le mod embarque déjà une traduction (French) : 13 clés defs + 68 Keyed. Couverture des textes extraits : 65/171 (38 %) ; défs probablement couvertes par d'anciennes clés indexées : 0 ; manquantes : 106.
+  Anciennes clés indexées dans la traduction du mod : 0 (le jeu les accepte, mais elles ne suivent pas les noms de handle actuels).
+  Clés du mod ne correspondant à aucune entrée extraite (obsolètes ou noms différents) : 4
+    ~ Mount_BattleMount.reportString
+    ~ MountableByAnyone.headerTip
+    ~ MountableByMaster.headerTip
+    ~ Mounted_BattleMount.reportString
+  Entrées extraites sans traduction dans le mod : 17 defs, 89 Keyed
+        6  RecipeDef  ex: GU_Mech_CraftGiddyUpModule.label
+        3  PawnColumnDef  ex: MountableByColonists.headerTip
+        3  HediffDef  ex: GU_Mech_GiddyUpModule.label
+        2  ResearchProjectDef  ex: GU_Mech_GiddyUpModule.label
+        2  ThingDef  ex: GU_Mech_GiddyUpModule.label
+        1  JobDef  ex: WaitForRider.reportString
+    Keyed : BM_MinHandlingLevel_Title
+    Keyed : BM_MinHandlingLevel_Description
+    Keyed : GUM_ModName
+    Keyed : GUM_AllowedMechs
+    Keyed : GUM_DisCarCap
+    Keyed : GUM_DisCarCapText
+    Keyed : GU_BME_Tabs_Title
+    Keyed : GU_BME_tab1
+    Keyed : GU_BME_MountChance_Title
+    Keyed : GU_BME_MountChance_Description
+    Keyed : GU_BME_BodySizeFilter_Title
+    Keyed : GU_BME_BodySizeFilter_Description
+    Keyed : GU_BME_Mechselection_Title
+    Keyed : GU_BME_Mechselection_Description
+    Keyed : GU_BME_Reason_NotActivated
+    Keyed : GU_BME_Reason_NotHacked
+    Keyed : GU_BME_Reason_NoModule
+    Keyed : GU_BME_Reason_Turret
+    Keyed : GU_BME_Reason_NotAllowed
+    Keyed : GU_Mechanoids_Tab
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Giddy-Up 2 - Continued/BiotechOffsets.xml: GiddyUp.PatchOperationDrawingOffset
+  Giddy-Up 2 - Continued/CoreOffsets.xml: GiddyUp.PatchOperationDrawingOffset
+  Giddy-Up 2 - Continued/IdeologyOffsets.xml: GiddyUp.PatchOperationDrawingOffset
+  Giddy-Up 2 - Continued/OdysseyOffsets.xml: GiddyUp.PatchOperationDrawingOffset

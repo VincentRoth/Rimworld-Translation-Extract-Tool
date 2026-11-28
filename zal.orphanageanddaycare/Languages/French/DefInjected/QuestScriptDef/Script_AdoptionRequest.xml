@@ -1,0 +1,57 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>questName->Adoption request</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <AdoptionRequest.questNameRules.rulesStrings>
+    <li>questName-&gt;Demande d'adoption</li>
+  </AdoptionRequest.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription(asker_factionLeader==True)->[asker_faction_leaderTitle] [asker_nameFull] of [asker_faction_name] contacts you with an adoption request, [asker_possessive] [thirdParty], a [asker_faction_pawnSingular], wishes to adopt [adoptee_nameFull]. \n\n[willSendShuttle]</li>
+    <li>questDescription(asker_royalInCurrentFaction==True)->[asker_royalTitleInCurrentFaction] [asker_nameFull] of [asker_faction_name] contacts you with an adoption request, [asker_pronoun] wishes to adopt [adoptee_nameFull]. \n\n[willSendShuttle]</li>
+    <li>willSendShuttle->[asker_pronoun] will send a shuttle to pick up [adoptee_nameDef].</li>
+    <li>thirdParty->friend</li>
+    <li>thirdParty->comrade</li>
+    <li>thirdParty->acquintance</li>
+    <li>thirdParty->trusted ally</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [asker_faction_leaderTitle] [asker_nameFull] [asker_faction_name] [asker_possessive] [thirdParty] [asker_faction_pawnSingular] [adoptee_nameFull] [willSendShuttle] [asker_royalTitleInCurrentFaction] [asker_pronoun] [adoptee_nameDef] -->
+  <AdoptionRequest.questDescriptionRules.rulesStrings>
+    <li>questDescription(asker_factionLeader==True)-&gt;[asker_nameFull], [asker_faction_leaderTitle] de [asker_faction_name], vous contacte avec une demande d'adoption : [thirdParty], membre de sa faction, souhaite adopter [adoptee_nameFull].\n\n[willSendShuttle]</li>
+    <li>questDescription(asker_royalInCurrentFaction==True)-&gt;[asker_nameFull], [asker_royalTitleInCurrentFaction] de [asker_faction_name], vous contacte avec une demande d'adoption : [asker_pronoun] souhaite adopter [adoptee_nameFull].\n\n[willSendShuttle]</li>
+    <li>willSendShuttle-&gt;Une navette viendra chercher [adoptee_nameDef].</li>
+    <li>thirdParty-&gt;un ami à {asker_gender ? lui : elle}</li>
+    <li>thirdParty-&gt;un camarade à {asker_gender ? lui : elle}</li>
+    <li>thirdParty-&gt;une de ses connaissances</li>
+    <li>thirdParty-&gt;un allié de confiance</li>
+  </AdoptionRequest.questDescriptionRules.rulesStrings>
+
+  <!-- EN: Should depart on shuttle -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <AdoptionRequest.root.nodes.ShuttleDelay.node.nodes.InspectString.inspectString.slateRef>Doit partir en navette</AdoptionRequest.root.nodes.ShuttleDelay.node.nodes.InspectString.inspectString.slateRef>
+
+  <!-- EN: Shuttle arrived -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.usac.core) : à relire -->
+  <AdoptionRequest.root.nodes.ShuttleDelay.node.nodes.Letter.label.slateRef>Navette arrivée</AdoptionRequest.root.nodes.ShuttleDelay.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: The shuttle has arrived to collect [adoptee_nameFull]. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [adoptee_nameFull] -->
+  <AdoptionRequest.root.nodes.ShuttleDelay.node.nodes.Letter.text.slateRef>La navette est arrivée pour chercher [adoptee_nameFull].</AdoptionRequest.root.nodes.ShuttleDelay.node.nodes.Letter.text.slateRef>
+
+  <!-- EN: Shuttle destroyed -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.usac.core) : à relire -->
+  <AdoptionRequest.root.nodes.pickupShipThingDestroyed.node.nodes.Letter.label.slateRef>Navette détruite</AdoptionRequest.root.nodes.pickupShipThingDestroyed.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: The shuttle sent to collect [adoptee_nameFull] has been destroyed. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [adoptee_nameFull] -->
+  <AdoptionRequest.root.nodes.pickupShipThingDestroyed.node.nodes.Letter.text.slateRef>La navette envoyée chercher [adoptee_nameFull] a été détruite.</AdoptionRequest.root.nodes.pickupShipThingDestroyed.node.nodes.Letter.text.slateRef>
+
+</LanguageData>

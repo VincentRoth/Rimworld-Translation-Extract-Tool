@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: talk about science -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <RR_ScienceTalk.label>parler de science</RR_ScienceTalk.label>
+
+  <!-- EN: 
+    <li>r_logentry->[RECIPIENT_nameDef] [talkabout] [knowledge] related to [subject] with [INITIATOR_nameDef].</li>
+    <li>talkabout->shared</li>
+    <li>talkabout->talked about</li>
+    <li>talkabout->discussed</li>
+    <li>talkabout->had a discussion about</li>
+    <li>subject->current research</li>
+    <li>subject->current project</li>
+    <li>knowledge->knowledge</li>
+    <li>knowledge->science</li>
+    <li>knowledge->previous experiments</li>
+    <li>knowledge->[RECIPIENT_possessive] knowledge</li>
+   -->
+  <!-- Conserver tels quels : [RECIPIENT_nameDef] [talkabout] [knowledge] [subject] [INITIATOR_nameDef] [RECIPIENT_possessive] -->
+  <RR_ScienceTalk.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[RECIPIENT_nameDef] a [talkabout] [knowledge] en lien avec [subject] avec [INITIATOR_nameDef].</li>
+    <li>talkabout-&gt;partagé</li>
+    <li>talkabout-&gt;parlé de</li>
+    <li>talkabout-&gt;discuté de</li>
+    <li>talkabout-&gt;échangé sur</li>
+    <li>subject-&gt;la recherche en cours</li>
+    <li>subject-&gt;le projet en cours</li>
+    <li>knowledge-&gt;ses connaissances</li>
+    <li>knowledge-&gt;la science</li>
+    <li>knowledge-&gt;d'anciennes expériences</li>
+    <li>knowledge-&gt;son savoir</li>
+  </RR_ScienceTalk.logRulesInitiator.rulesStrings>
+
+</LanguageData>

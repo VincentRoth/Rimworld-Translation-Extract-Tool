@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: duplicate gossip -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <GCO_DuplicateGossip.label>commérage sur un clone</GCO_DuplicateGossip.label>
+
+  <!-- EN: 
+    <li>r_logentry->[INITIATOR_nameDef] complained to [RECIPIENT_nameDef] about [INITIATOR_possessive] duplicate.</li>
+    <li>r_logentry->[INITIATOR_nameDef] told [RECIPIENT_nameDef] what it feels like to meet yourself.</li>
+    <li>r_logentry->[INITIATOR_nameDef] wondered aloud to [RECIPIENT_nameDef] about [duplicateSubject].</li>
+   -->
+  <!-- Conserver tels quels : [INITIATOR_nameDef] [RECIPIENT_nameDef] [INITIATOR_possessive] [duplicateSubject] -->
+  <GCO_DuplicateGossip.logRulesInitiator.rulesStrings>
+    <li>r_logentry->[INITIATOR_nameDef] s'est plaint{INITIATOR_gender ? : e} de son clone auprès de [RECIPIENT_nameDef].</li>
+    <li>r_logentry->[INITIATOR_nameDef] a raconté à [RECIPIENT_nameDef] ce que l'on ressent en se rencontrant soi-même.</li>
+    <li>r_logentry->[INITIATOR_nameDef] s'est interrogé{INITIATOR_gender ? : e} à voix haute devant [RECIPIENT_nameDef] sur [duplicateSubject].</li>
+  </GCO_DuplicateGossip.logRulesInitiator.rulesStrings>
+
+  <!-- EN: duplicate romance gossip -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <GCO_DuplicateLoverGossip.label>commérage sur une romance entre clones</GCO_DuplicateLoverGossip.label>
+
+  <!-- EN: 
+    <li>r_logentry->[INITIATOR_nameDef] gushed to [RECIPIENT_nameDef] about being in love with [INITIATOR_possessive] own duplicate.</li>
+    <li>r_logentry->[INITIATOR_nameDef] joked to [RECIPIENT_nameDef] about being [INITIATOR_possessive] own type.</li>
+    <li>r_logentry->[INITIATOR_nameDef] defended [INITIATOR_possessive] relationship with [INITIATOR_possessive] duplicate to [RECIPIENT_nameDef].</li>
+    <li>r_logentry->[INITIATOR_nameDef] told [RECIPIENT_nameDef] that nobody understands [INITIATOR_objective] like [INITIATOR_possessive] partner.</li>
+   -->
+  <!-- Conserver tels quels : [INITIATOR_nameDef] [RECIPIENT_nameDef] [INITIATOR_possessive] [INITIATOR_objective] -->
+  <GCO_DuplicateLoverGossip.logRulesInitiator.rulesStrings>
+    <li>r_logentry->[INITIATOR_nameDef] a confié avec enthousiasme à [RECIPIENT_nameDef] être amoureux{INITIATOR_gender ? : se} de son propre clone.</li>
+    <li>r_logentry->[INITIATOR_nameDef] a plaisanté avec [RECIPIENT_nameDef] sur le fait d'être son propre genre.</li>
+    <li>r_logentry->[INITIATOR_nameDef] a défendu sa relation avec son clone devant [RECIPIENT_nameDef].</li>
+    <li>r_logentry->[INITIATOR_nameDef] a dit à [RECIPIENT_nameDef] que personne ne [INITIATOR_objective] comprend comme son partenaire.</li>
+  </GCO_DuplicateLoverGossip.logRulesInitiator.rulesStrings>
+
+</LanguageData>

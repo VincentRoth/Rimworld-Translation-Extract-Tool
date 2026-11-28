@@ -1,0 +1,230 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Bulk loading {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <BulkLoadForTransporters.ReportString.Loading>Chargement groupé de {0}</BulkLoadForTransporters.ReportString.Loading>
+
+  <!-- EN: Bulk loading -->
+  <BulkLoadForTransporters.ReportString.Loading_Generic>Chargement groupé</BulkLoadForTransporters.ReportString.Loading_Generic>
+
+  <!-- EN: Bulk loading into {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <BulkLoadForTransporters.ReportString.LoadingPortal>Chargement groupé dans {0}</BulkLoadForTransporters.ReportString.LoadingPortal>
+
+  <!-- EN: Bulk loading -->
+  <BulkLoadForTransporters.ReportString.LoadingPortal_Generic>Chargement groupé</BulkLoadForTransporters.ReportString.LoadingPortal_Generic>
+
+  <!-- EN: Bulk unloading {0}. -->
+  <!-- Conserver tels quels : {0} -->
+  <BulkLoadForTransporters.ReportString.Unloading>Déchargement groupé de {0}.</BulkLoadForTransporters.ReportString.Unloading>
+
+  <!-- EN: Bulk unloading -->
+  <BulkLoadForTransporters.ReportString.Unloading_Generic>Déchargement groupé</BulkLoadForTransporters.ReportString.Unloading_Generic>
+
+  <!-- EN: Prioritize bulk loading {0} -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <BulkLoadForTransporters.PriorityLoadCommand>Prioriser le chargement groupé de {0}</BulkLoadForTransporters.PriorityLoadCommand>
+
+  <!-- EN: Prioritize bulk unloading {0} -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~40 car. (EN: 29) max=40 -->
+  <BulkLoadForTransporters.PriorityUnloadCommand>Prioriser le déchargement groupé de {0}</BulkLoadForTransporters.PriorityUnloadCommand>
+
+  <!-- EN: Could not create a bulk load plan for {0}. -->
+  <!-- Conserver tels quels : {0} -->
+  <BulkLoadForTransporters.NoHaulPlanFound>Impossible de préparer un chargement groupé pour {0}.</BulkLoadForTransporters.NoHaulPlanFound>
+
+  <!-- EN: Bulk loading is already in progress -->
+  <BulkLoadForTransporters.CannotLoad.AlreadyLoading>Un chargement groupé est déjà en cours</BulkLoadForTransporters.CannotLoad.AlreadyLoading>
+
+  <!-- EN: The remaining cargo has been claimed by other haulers -->
+  <BulkLoadForTransporters.CannotLoad.ClaimedByOtherHaulers>Le reste du chargement est réservé par d'autres transporteurs</BulkLoadForTransporters.CannotLoad.ClaimedByOtherHaulers>
+
+  <!-- EN: The required cargo is being carried by other haulers -->
+  <BulkLoadForTransporters.CannotLoad.CarriedByOtherHaulers>Le chargement nécessaire est porté par d'autres transporteurs</BulkLoadForTransporters.CannotLoad.CarriedByOtherHaulers>
+
+  <!-- EN: No loadable cargo is currently available -->
+  <BulkLoadForTransporters.CannotLoad.NoCargoFound>Aucun chargement disponible pour le moment</BulkLoadForTransporters.CannotLoad.NoCargoFound>
+
+  <!-- EN: Cannot bulk load: incapable of hauling -->
+  <BulkLoadForTransporters.CannotLoad.HaulingDisabled>Chargement groupé impossible : incapable de transporter</BulkLoadForTransporters.CannotLoad.HaulingDisabled>
+
+  <!-- EN: Debug Settings (Developer Mode Only) -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Limite: ~49 car. (EN: 36) max=49 -->
+  <BulkLoadForTransporters.Settings.Header.Debug>Réglages de débogage (mode développeur seulement)</BulkLoadForTransporters.Settings.Header.Debug>
+
+  <!-- EN: Debugging log options. Detailed options are only visible and effective in Developer Mode. -->
+  <!-- Contexte: Infobulle -->
+  <BulkLoadForTransporters.Settings.Header.Debug.Tooltip>Options du journal de débogage. Le détail n'est visible et actif qu'en mode développeur.</BulkLoadForTransporters.Settings.Header.Debug.Tooltip>
+
+  <!-- EN: Log WorkGiver -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <BulkLoadForTransporters.Settings.Debug.LogWorkGiver>Journal du WorkGiver</BulkLoadForTransporters.Settings.Debug.LogWorkGiver>
+
+  <!-- EN: Enable this if colonists are NOT starting bulk jobs when you expect, or ARE starting them when they shouldn't. This log tracks the "Should I work?" decision process. -->
+  <!-- Contexte: Infobulle -->
+  <BulkLoadForTransporters.Settings.Debug.LogWorkGiver.Tooltip>À activer si les colons NE commencent PAS de chargement groupé quand vous l'attendez, ou en commencent quand ils ne devraient pas. Ce journal suit la décision « Dois-je travailler ? ».</BulkLoadForTransporters.Settings.Debug.LogWorkGiver.Tooltip>
+
+  <!-- EN: Log Planner -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <BulkLoadForTransporters.Settings.Debug.LogPlanner>Journal du planificateur</BulkLoadForTransporters.Settings.Debug.LogPlanner>
+
+  <!-- EN: Enable this if a bulk job has started, but the pawn gets stuck "waiting", doesn't pick up the expected items, picks up the wrong amount, or pathing seems inefficient. This log tracks the "What should I pick up, and in what order?" planning process. -->
+  <!-- Contexte: Infobulle -->
+  <BulkLoadForTransporters.Settings.Debug.LogPlanner.Tooltip>À activer si un chargement groupé a commencé mais que le personnage reste bloqué « en attente », ne ramasse pas les objets attendus, en prend la mauvaise quantité ou suit un trajet peu efficace. Ce journal suit la planification « Que ramasser, et dans quel ordre ? ».</BulkLoadForTransporters.Settings.Debug.LogPlanner.Tooltip>
+
+  <!-- EN: Log Toils -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <BulkLoadForTransporters.Settings.Debug.LogToils>Journal des étapes</BulkLoadForTransporters.Settings.Debug.LogToils>
+
+  <!-- EN: Enable this if a pawn fails to go to an item, the unloading process fails, or an item is not handled correctly (e.g., not properly placed in inventory/hands). This log tracks the "How am I physically executing this job, step-by-step?" process. -->
+  <!-- Contexte: Infobulle -->
+  <BulkLoadForTransporters.Settings.Debug.LogToils.Tooltip>À activer si un personnage ne va pas jusqu'à un objet, si le déchargement échoue ou si un objet est mal traité (ex. mal placé dans l'inventaire ou les mains). Ce journal suit le déroulement « Comment j'exécute cette tâche, étape par étape ? ».</BulkLoadForTransporters.Settings.Debug.LogToils.Tooltip>
+
+  <!-- EN: Log Manager -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <BulkLoadForTransporters.Settings.Debug.LogManager>Journal du gestionnaire</BulkLoadForTransporters.Settings.Debug.LogManager>
+
+  <!-- EN: Enable this if multiple colonists are trying to haul the same item, specific items are being ignored, or the loading progress is calculated incorrectly. This log tracks the "Who has claimed what?" concurrency state. -->
+  <!-- Contexte: Infobulle -->
+  <BulkLoadForTransporters.Settings.Debug.LogManager.Tooltip>À activer si plusieurs colons essaient de transporter le même objet, si certains objets sont ignorés ou si la progression du chargement est mal calculée. Ce journal suit l'état des réservations « Qui a réservé quoi ? ».</BulkLoadForTransporters.Settings.Debug.LogManager.Tooltip>
+
+  <!-- EN: Enable Bulk Load Transporters -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Limite: ~40 car. (EN: 29) max=40 -->
+  <BulkLoadForTransporters.Settings.Header.BulkLoad>Chargement groupé des transporteurs</BulkLoadForTransporters.Settings.Header.BulkLoad>
+
+  <!-- EN: Settings for the core feature: loading transport pods, shuttles, etc., in bulk. -->
+  <!-- Contexte: Infobulle -->
+  <BulkLoadForTransporters.Settings.Header.BulkLoad.Tooltip>Réglages de la fonction principale : charger en une fois les capsules de transport, navettes, etc.</BulkLoadForTransporters.Settings.Header.BulkLoad.Tooltip>
+
+  <!-- EN: Enable Bulk Load Portals -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <BulkLoadForTransporters.Settings.Header.BulkLoadPortal>Chargement groupé des portails</BulkLoadForTransporters.Settings.Header.BulkLoadPortal>
+
+  <!-- EN: Enables the bulk loading feature for pit gates, cave exits, and other portals. -->
+  <!-- Contexte: Infobulle -->
+  <BulkLoadForTransporters.Settings.Header.BulkLoadPortal.Tooltip>Active le chargement groupé pour les portes de fosse, sorties de grotte et autres portails.</BulkLoadForTransporters.Settings.Header.BulkLoadPortal.Tooltip>
+
+  <!-- EN: Enable Bulk Unload Carriers -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <BulkLoadForTransporters.Settings.Header.BulkUnload>Déchargement groupé des porteurs</BulkLoadForTransporters.Settings.Header.BulkUnload>
+
+  <!-- EN: Settings for the additional feature: unloading pack animals and other carriers in bulk. -->
+  <!-- Contexte: Infobulle -->
+  <BulkLoadForTransporters.Settings.Header.BulkUnload.Tooltip>Réglages de la fonction annexe : décharger en une fois les animaux de bât et autres porteurs.</BulkLoadForTransporters.Settings.Header.BulkUnload.Tooltip>
+
+  <!-- EN: General Settings -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <!-- Auto (mémoire de traduction, autre mod : nals.facialanimation) : à relire -->
+  <BulkLoadForTransporters.Settings.Header.General>Réglages généraux</BulkLoadForTransporters.Settings.Header.General>
+
+  <!-- EN: Force surplus into inventory (ignore mass) -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <BulkLoadForTransporters.Settings.CheatIgnoreInventoryMass>Forcer le surplus dans l'inventaire (ignorer la masse)</BulkLoadForTransporters.Settings.CheatIgnoreInventoryMass>
+
+  <!-- EN: When enabled, any surplus items left in a pawn's hands after delivery will be forced back into their inventory, even if it makes them over-encumbered. This prevents items from being dropped on the ground, ensuring a smoother workflow at the cost of realism. -->
+  <!-- Contexte: Infobulle -->
+  <BulkLoadForTransporters.Settings.CheatIgnoreInventoryMass.Tooltip>Si activé, les objets restés en trop dans les mains d'un personnage après la livraison sont remis de force dans son inventaire, même s'il devient surchargé. Les objets ne sont pas lâchés par terre : le travail est plus fluide, au détriment du réalisme.</BulkLoadForTransporters.Settings.CheatIgnoreInventoryMass.Tooltip>
+
+  <!-- EN: Update Frequency (Ticks): {0} -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <BulkLoadForTransporters.Settings.AiUpdateFrequency>Fréquence de mise à jour (ticks) : {0}</BulkLoadForTransporters.Settings.AiUpdateFrequency>
+
+  <!-- EN: Lower values mean faster colonists' reaction but may cost more performance. Higher values improve performance.\nDefault: 60 (1 second). -->
+  <!-- Contexte: Infobulle -->
+  <BulkLoadForTransporters.Settings.AiUpdateFrequency.Tooltip>Une valeur basse fait réagir les colons plus vite mais peut coûter en performances. Une valeur haute améliore les performances.\nPar défaut : 60 (1 seconde).</BulkLoadForTransporters.Settings.AiUpdateFrequency.Tooltip>
+
+  <!-- EN: Enable PUAH Inventory Cleaner -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <BulkLoadForTransporters.Settings.EnableSoftlockCleaner>Nettoyeur d'inventaire PUAH</BulkLoadForTransporters.Settings.EnableSoftlockCleaner>
+
+  <!-- EN: [Recommended] Periodically checks for and drops items from the Pick Up And Haul inventories of pawns who are incapable of hauling. This prevents items from getting "soft-locked" on non-haulers. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : [Recommended] -->
+  <BulkLoadForTransporters.Settings.EnableSoftlockCleaner.Tooltip>[Recommandé] Vérifie régulièrement l'inventaire Pick Up And Haul des personnages incapables de transporter et lâche leurs objets. Les objets ne restent pas « coincés » chez eux.</BulkLoadForTransporters.Settings.EnableSoftlockCleaner.Tooltip>
+
+  <!-- EN: Reserve carrier during bulk unload -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <BulkLoadForTransporters.Settings.ReserveCarrierOnUnload>Réserver le porteur pendant le déchargement</BulkLoadForTransporters.Settings.ReserveCarrierOnUnload>
+
+  <!-- EN: Determines if the carrier is reserved during the unloading process.\n\nEnabled: The job is uninterruptible, similar to vanilla behavior.\n\nDisabled: The job will be automatically cancelled if there is another task like roping needs the carrier. -->
+  <!-- Contexte: Infobulle -->
+  <BulkLoadForTransporters.Settings.ReserveCarrierOnUnload.Tooltip>Indique si le porteur est réservé pendant le déchargement.\n\nActivé : la tâche ne peut pas être interrompue, comme en vanilla.\n\nDésactivé : la tâche est annulée automatiquement si une autre tâche, comme l'encordage, a besoin du porteur.</BulkLoadForTransporters.Settings.ReserveCarrierOnUnload.Tooltip>
+
+  <!-- EN: Opportunity Scan Radius (cells): {0} -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <BulkLoadForTransporters.Settings.OpportunityScanRadius>Rayon de recherche d'occasions (cases) : {0}</BulkLoadForTransporters.Settings.OpportunityScanRadius>
+
+  <!-- EN: Unlimited -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <BulkLoadForTransporters.Settings.OpportunityScanRadius.Unlimited>Illimité</BulkLoadForTransporters.Settings.OpportunityScanRadius.Unlimited>
+
+  <!-- EN: When a hauler has items in their Pick Up And Haul inventory, how far will they look for transport pod loading opportunities?\nDefault: 90. Set to max for unlimited (whole map) scanning. -->
+  <!-- Contexte: Infobulle -->
+  <BulkLoadForTransporters.Settings.OpportunityScanRadius.Tooltip>Quand un transporteur a des objets dans son inventaire Pick Up And Haul, jusqu'où cherche-t-il une capsule de transport à charger ?\nPar défaut : 90. Au maximum, la recherche couvre toute la carte.</BulkLoadForTransporters.Settings.OpportunityScanRadius.Tooltip>
+
+  <!-- EN: Pathfinding Accuracy vs. Performance: {0} -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <BulkLoadForTransporters.Settings.PathfindingCandidates>Précision du trajet ou performances : {0}</BulkLoadForTransporters.Settings.PathfindingCandidates>
+
+  <!-- EN: Controls the trade-off between pathfinding accuracy and performance. Higher values result in more intelligent routes but require more processing.\n\n1: Colonists decide which item to pick up next based only on straight-line distance. \n\n2-6: Colonists first identify the N closest targets by straight-line distance, then calculate the actual walking distance for only that group to find the truly optimal target. \n\nDefault: 3. -->
+  <!-- Contexte: Infobulle -->
+  <BulkLoadForTransporters.Settings.PathfindingCandidates.Tooltip>Règle le compromis entre précision du calcul de trajet et performances. Une valeur haute donne des trajets plus intelligents mais demande plus de calcul.\n\n1 : les colons choisissent le prochain objet d'après la seule distance en ligne droite.\n\n2-6 : les colons repèrent d'abord les N cibles les plus proches en ligne droite, puis calculent la distance réelle à pied pour ce groupe seulement afin de trouver la vraie meilleure cible.\n\nPar défaut : 3.</BulkLoadForTransporters.Settings.PathfindingCandidates.Tooltip>
+
+  <!-- EN: Visual Delay (Ticks): {0} -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <BulkLoadForTransporters.Settings.VisualUnloadDelay>Délai visuel (ticks) : {0}</BulkLoadForTransporters.Settings.VisualUnloadDelay>
+
+  <!-- EN: Controls the small visual delay when processing each item into a transporter. A lower value makes processing faster.\nDefault: 15. Set to 0 to make it instant. -->
+  <!-- Contexte: Infobulle -->
+  <BulkLoadForTransporters.Settings.VisualUnloadDelay.Tooltip>Règle le petit délai visuel du chargement de chaque objet dans un transporteur. Une valeur basse accélère le chargement.\nPar défaut : 15. 0 pour un chargement instantané.</BulkLoadForTransporters.Settings.VisualUnloadDelay.Tooltip>
+
+  <!-- EN: Interrupt bulk load jobs on save -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <BulkLoadForTransporters.Settings.CleanupOnSave>Interrompre le chargement groupé à la sauvegarde</BulkLoadForTransporters.Settings.CleanupOnSave>
+
+  <!-- EN: [Recommended] This option ensures the mod can be safely removed from a save game.\n\nWhen enabled, any ongoing bulk loading jobs will be safely interrupted whenever you save the game. This prevents game-breaking freezes when you load that save after uninstalling this mod.\n\nIf you do not intend to uninstall this mod, you can disable this option to prevent ongoing loading jobs from being interrupted by saving. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : [Recommended] -->
+  <BulkLoadForTransporters.Settings.CleanupOnSave.Tooltip>[Recommandé] Cette option permet de retirer le mod d'une partie sans risque.\n\nSi activée, tout chargement groupé en cours est interrompu proprement à chaque sauvegarde. Cela évite un blocage du jeu quand vous chargez cette sauvegarde après avoir désinstallé le mod.\n\nSi vous ne comptez pas désinstaller ce mod, vous pouvez la désactiver pour que la sauvegarde n'interrompe pas les chargements en cours.</BulkLoadForTransporters.Settings.CleanupOnSave.Tooltip>
+
+  <!-- EN: Auto-open 'Contents' tab for transporters -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <BulkLoadForTransporters.Settings.AutoOpenTransporterContents>Ouvrir l'onglet « Contenu » des transporteurs</BulkLoadForTransporters.Settings.AutoOpenTransporterContents>
+
+  <!-- EN: When you select a transport pod or shuttle, automatically open the 'Contents' tab. -->
+  <!-- Contexte: Infobulle -->
+  <BulkLoadForTransporters.Settings.AutoOpenTransporterContents.Tooltip>Ouvre automatiquement l'onglet « Contenu » quand vous sélectionnez une capsule de transport ou une navette.</BulkLoadForTransporters.Settings.AutoOpenTransporterContents.Tooltip>
+
+  <!-- EN: Auto-open 'Gear' tab for carriers -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <BulkLoadForTransporters.Settings.AutoOpenCarrierGear>Ouvrir l'onglet « Équipement » des porteurs</BulkLoadForTransporters.Settings.AutoOpenCarrierGear>
+
+  <!-- EN: When you select a pack animal (carrier), automatically open the 'Gear' tab to see its inventory. -->
+  <!-- Contexte: Infobulle -->
+  <BulkLoadForTransporters.Settings.AutoOpenCarrierGear.Tooltip>Ouvre automatiquement l'onglet « Équipement » quand vous sélectionnez un animal de bât (porteur), pour voir son inventaire.</BulkLoadForTransporters.Settings.AutoOpenCarrierGear.Tooltip>
+
+  <!-- EN: Reset to Defaults -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <!-- Auto (mémoire de traduction, autre mod : riko.controlspine) : à relire -->
+  <BulkLoadForTransporters.Settings.ResetButton>Valeurs par défaut</BulkLoadForTransporters.Settings.ResetButton>
+
+  <!-- EN: Are you sure you want to reset all settings to their default values? -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <BulkLoadForTransporters.Settings.ResetConfirmDialog>Voulez-vous vraiment remettre tous les réglages à leurs valeurs par défaut ?</BulkLoadForTransporters.Settings.ResetConfirmDialog>
+
+</LanguageData>

@@ -1,0 +1,126 @@
+﻿Mod : CeleTech Arsenal MKIII [tot.celetech.mkiii]  — version jeu 1.6
+Entrées defs : 1326, Keyed : 616
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : 飞行器框架 Aerocraft Framework[Unofficial], Save Our Ship 2
+Note : Defs du mod : 1265 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 210 entrées en plus du mod seul
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+   800  ThingDef
+   129  RecipeDef
+   120  ResearchProjectDef
+    93  HediffDef
+    38  DamageDef
+    36  CombatExtended.AmmoDef
+    20  AbilityDef
+    14  CombatExtended.AmmoCategoryDef
+    13  ThingCategoryDef
+    12  TraitDef
+    11  CombatExtended.AmmoSetDef
+    10  CeleTech.Base.TurretUpgradeDef
+     9  WorkGiverDef
+     6  JobDef
+     4  WorldObjectDef
+     3  TraderKindDef
+     2  ApparelLayerDef
+     2  ThoughtDef
+     1  DesignationCategoryDef
+     1  ResearchTabDef
+     1  StatCategoryDef
+     1  ToolCapacityDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  飞行器框架 Aerocraft Framework[Unofficial]/CombatExtended.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  CeleTech Arsenal MKIII/CE_Turret.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  CeleTech Arsenal MKIII/CE_Weapon_Ranged.xml: CombatExtended.PatchOperationMakeGunCECompatible
+
+== Types de def introuvables (DLL absente ?) ==
+  CombatExtended.AmmoSetDef (mod myde.aerocraftframework) : type introuvable, repli sur les champs usuels
+  CombatExtended.AmmoDef (mod tot.celetech.mkiii) : type introuvable, repli sur les champs usuels
+  CombatExtended.AmmoCategoryDef (mod tot.celetech.mkiii) : type introuvable, repli sur les champs usuels
+  MuzzleFlash.MuzzleFlashDef (mod tot.celetech.mkiii) : type introuvable, repli sur les champs usuels
+
+== Champs texte non marqués ignorés (top 40) ==
+      86  CompProperties_WeaponRenderStatic.TexturePath_Camo
+      84  CompProperties_WeaponRenderStatic.TexturePath
+      56  CompProperties_AnimatedDraw_Projectile.texturePath
+      52  CompProperties_AccessoryHolder.allowedAccessoryDefs
+      50  ModExtension_AccessoryVisual.mountedTexPath
+      40  AccessorySlotProps.allowedDefs
+      34  StockGenerator_BuyTradeTag.tag
+      22  AccessorySlotProps.factoryDefaultDef
+      11  CompProperties_AnimatedDraw_Projectile_Inregular.texturePath
+      10  CompProperties_DrawTurretBarrel.SoundReloading
+      10  TurretUpgradeDef.iconPath
+      10  CompProperties_SecondaryVerb_Rework.mainCommandIcon
+      10  CompProperties_SecondaryVerb_Rework.secondaryCommandIcon
+      10  CompProperties_AppWeaTransferWeaponPart.expectedApparelDefName
+      10  CompProperties_AppWeaTransferWeaponPart.autoGenerateApparelDefName
+      10  CompProperties_AppWeaTransferAppPart.autoGenerateWeaponDefName
+      10  CompProperties_AppWeaTransferAppPart.allowedDefNames
+      10  CompProperties_AppWeaTransferAppPart.expectedWeaponDefName
+      10  CompProperties_AppWeaTransferAppPart.TextWeaponSilhouetteTexPath
+      10  CompProperties_AppWeaTransferAppPart.LabelOverride
+       8  CompProperties_TurretLifter.texturePath
+       8  CompProperties_TurretLifter.doorLeftTexturePath
+       8  CompProperties_TurretLifter.doorRightTexturePath
+       8  CompProperties_TurretLifter.gunTopTexturePath
+       8  CompProperties_TurretLifter.gunBarrelTexturePath
+       8  CompProperties_DroneMovement.shadowTexPath
+       6  HediffDef.tags
+       6  RecipeDef.incompatibleWithHediffTags
+       6  CompProperties_WeaponRenderDynamic.TexturePath
+       4  TurretExtension_CMC.turrettopspritePath
+       3  SkyfallerProperties.shadow
+       3  CompProperties_DrawTurretBarrelCE.SoundReloading
+       2  AbilityDef.warmupMoteSocialSymbol
+       2  CompProperties_ApparelHediffAdder.UIPath
+       2  CompProperties_ApparelHediffAdder.HediffName
+       2  CompProperties_Explosive.extraInspectStringKey
+       2  CompProperties_FullProjectileInterceptor.gizmoTipKey
+       2  StockGenerator_CMCClones.apparelDefNames
+       2  CompProperties_SecondaryAmmo.mainCommandIcon
+       2  CompProperties_SecondaryAmmo.secondaryCommandIcon
+
+== Avertissements ==
+  ParentName introuvable : Base50mmRocket (def ThingDef/Bullet_50mmRocket_HE_ForFourPropeller_ExtraWeapon_Rocket_Weapon)
+  ParentName introuvable : SpacerMediumAmmoBase (def ThingDef/Ammo_CMC_12x80mmSmart_Base)
+  ParentName introuvable : BaseBulletCE (def ThingDef/Bullet_CMC_12x80mmSmart_Base)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_CMC_12x80mmSmart_Regular)
+  ParentName introuvable : SpacerMediumAmmoBase (def ThingDef/Ammo_CMC_20x220mmSmart_Base)
+  ParentName introuvable : BaseBulletCE (def ThingDef/Bullet_CMC_20x220mmSmart_Base)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_CMC_20x220mmSmart_Regular)
+  ParentName introuvable : SpacerMediumAmmoBase (def ThingDef/Ammo_CMC_30x390mm_Base)
+  ParentName introuvable : BaseBulletCE (def ThingDef/Bullet_CMC_30x390mm_Base)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_CMC_30x390mm_APDS)
+  ParentName introuvable : SpacerAmmoBase (def ThingDef/Ammo_Ammo_45x50mmMTPG_Base)
+  ParentName introuvable : BaseBulletCE (def ThingDef/Bullet_Ammo_45x50mmMTPG_Base)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_Ammo_45x50mmMTPG_HE)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_Ammo_45x50mmMTPG_S)
+  ParentName introuvable : HeavyAmmoBase (def ThingDef/Ammo_CMC_Ammo_45x630mm_Base)
+  ParentName introuvable : BaseBulletCE (def ThingDef/Bullet_CMC_Ammo_45x630mm_Base)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_CMC_Ammo_45x630mm_APHE)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_CMC_Ammo_45x630mm_APDS-EMP)
+  ParentName introuvable : MediumAmmoBase (def ThingDef/Ammo_CMC_4x20mmAmmo_Base)
+  ParentName introuvable : BaseBulletCE (def ThingDef/Bullet_CMC_4x20mmAmmo_Base)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_CMC_4x20mmAmmo_Regular)
+  ParentName introuvable : SmallAmmoBase (def ThingDef/Ammo_CMC_4x20mmsmartAmmo_Base)
+  ParentName introuvable : BaseBulletCE (def ThingDef/Bullet_CMC_4x20mmsmartAmmo_Base)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_CMC_4x20mmsmartAmmo_Regular)
+  ParentName introuvable : SpacerSmallAmmoBase (def ThingDef/6x36mmElectromagneticBase)
+  ParentName introuvable : BaseBulletCE (def ThingDef/Base6x36mmElectromagneticBullet)
+  ParentName introuvable : ChargeAmmoRecipeBase (def RecipeDef/MakeAmmo_6x36mmElectromagnetic_AP)
+  ParentName introuvable : ChargeAmmoRecipeBase (def RecipeDef/MakeAmmo_6x36mmElectromagnetic_Ion)
+  ParentName introuvable : SpacerSmallAmmoBase (def ThingDef/6x36mmElectromagneticSmartBase)
+  ParentName introuvable : BaseBulletCE (def ThingDef/Base6x36mmElectromagneticSmartBullet)
+  ParentName introuvable : ChargeAmmoRecipeBase (def RecipeDef/MakeAmmo_6x36mmElectromagneticS_AP)
+  ParentName introuvable : ChargeAmmoRecipeBase (def RecipeDef/MakeAmmo_6x36mmElectromagneticS_Ion)
+  ParentName introuvable : SpacerAmmoBase (def ThingDef/8x50mmElectromagneticBase)
+  ParentName introuvable : BaseBulletCE (def ThingDef/Base8x50mmElectromagneticBullet)
+  ParentName introuvable : ChargeAmmoRecipeBase (def RecipeDef/MakeAmmo_8x50mmElectromagnetic_AP)
+  ParentName introuvable : ChargeAmmoRecipeBase (def RecipeDef/MakeAmmo_8x50mmElectromagnetic_Ion)
+  ParentName introuvable : SpacerMediumAmmoBase (def ThingDef/Ammo_8x50mmMTSmart_Base)
+  ParentName introuvable : BaseBulletCE (def ThingDef/Bullet_8x50mmMTSmart_Base)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_8x50mmMTSmart_Regular)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_8x50mmMTSmart_HE)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_8x50mmMTSmart_ATB)

@@ -1,0 +1,80 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: conversion ritual (leader) -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 26) max=22 -->
+  <VME_LeaderConversionRitual.label>TODO</VME_LeaderConversionRitual.label>
+
+  <!-- EN: Try to persuade someone to adopt your beliefs. If it goes well, they will lose some certainty in their ideoligion and may convert. If it backfires, they will gain certainty in their old beliefs.\n\nTo start this ritual at a specific place, select a ritual spot or matching altar/ideogram. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VME_LeaderConversionRitual.description>TODO</VME_LeaderConversionRitual.description>
+
+  <!-- EN: convert (leader) -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 16) max=22 -->
+  <VME_LeaderConvert.label>TODO</VME_LeaderConvert.label>
+
+  <!-- EN: Attempt to convert someone to the speaker's ideoligion. This will reduce the target's certainty in their own beliefs. The certainty reduction depends on the speaker's negotiation ability. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VME_LeaderConvert.description>TODO</VME_LeaderConvert.description>
+
+  <!-- EN: {INITIATOR_labelShort} has converted {RECIPIENT_labelShort} to {IDEO}. -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) -->
+  <!-- Conserver tels quels : {INITIATOR_labelShort} {RECIPIENT_labelShort} {IDEO} -->
+  <!-- Auto (officiel) : à relire -->
+  <VME_LeaderConvert.comps.CompAbilityEffect_Convert.successMessage>{INITIATOR_labelShort} a converti {RECIPIENT_labelShort} en {IDEO}</VME_LeaderConvert.comps.CompAbilityEffect_Convert.successMessage>
+
+  <!-- EN: {INITIATOR_labelShort} failed to convert {RECIPIENT_labelShort}. {RECIPIENT_labelShort} was upset by the attempt, but {RECIPIENT_possessive} certainty fell from {CERTAINTYBEFORE} to {CERTAINTYAFTER}. -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) -->
+  <!-- Conserver tels quels : {INITIATOR_labelShort} {RECIPIENT_labelShort} {RECIPIENT_possessive} {CERTAINTYBEFORE} {CERTAINTYAFTER} -->
+  <VME_LeaderConvert.comps.CompAbilityEffect_Convert.failMessage>TODO</VME_LeaderConvert.comps.CompAbilityEffect_Convert.failMessage>
+
+  <!-- EN: preach health (leader) -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 22) max=22 -->
+  <VME_LeaderPreachHealth.label>TODO</VME_LeaderPreachHealth.label>
+
+  <!-- EN: Preach moral strength to a sick or wounded person through the concepts of your ideology. This will improve their rate of wound healing and immunity gain. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VME_LeaderPreachHealth.description>TODO</VME_LeaderPreachHealth.description>
+
+  <!-- EN: reassure (leader) -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 17) max=22 -->
+  <VME_LeaderReassure.label>TODO</VME_LeaderReassure.label>
+
+  <!-- EN: Increase someone's certainty in their own beliefs. The regained certainty is based on the speaker's negotiation ability. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VME_LeaderReassure.description>TODO</VME_LeaderReassure.description>
+
+  <!-- EN: {INITIATOR_labelShort} has reassured {RECIPIENT_labelShort}, increasing {RECIPIENT_possessive} certainty in {IDEO} from {BEFORECERTAINTY} to {AFTERCERTAINTY}. -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) -->
+  <!-- Conserver tels quels : {INITIATOR_labelShort} {RECIPIENT_labelShort} {RECIPIENT_possessive} {IDEO} {BEFORECERTAINTY} {AFTERCERTAINTY} -->
+  <VME_LeaderReassure.comps.CompAbilityEffect_Reassure.successMessage>TODO</VME_LeaderReassure.comps.CompAbilityEffect_Reassure.successMessage>
+
+  <!-- EN: Counsel (leader) -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 16) max=22 -->
+  <VME_LeaderCounsel.label>TODO</VME_LeaderCounsel.label>
+
+  <!-- EN: Offer counsel to a person to cancel the effect of a sad memory. The chance of success depends on the speaker's social skills and their relationship with the listener. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VME_LeaderCounsel.description>TODO</VME_LeaderCounsel.description>
+
+  <!-- EN: {INITIATOR_labelShort} successfully counselled {RECIPIENT_labelShort}, canceling the mood impact of {2}. -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) -->
+  <!-- Conserver tels quels : {INITIATOR_labelShort} {RECIPIENT_labelShort} {2} -->
+  <VME_LeaderCounsel.comps.CompAbilityEffect_Counsel.successMessage>TODO</VME_LeaderCounsel.comps.CompAbilityEffect_Counsel.successMessage>
+
+  <!-- EN: {INITIATOR_labelShort} successfully counselled {RECIPIENT_labelShort}, increasing {RECIPIENT_possessive} mood by {MOODBONUS}. -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) -->
+  <!-- Conserver tels quels : {INITIATOR_labelShort} {RECIPIENT_labelShort} {RECIPIENT_possessive} {MOODBONUS} -->
+  <VME_LeaderCounsel.comps.CompAbilityEffect_Counsel.successMessageNoNegativeThought>TODO</VME_LeaderCounsel.comps.CompAbilityEffect_Counsel.successMessageNoNegativeThought>
+
+  <!-- EN: {INITIATOR_labelShort} botched the attempt to counsel {RECIPIENT_labelShort}. {RECIPIENT_labelShort} has become upset. -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) -->
+  <!-- Conserver tels quels : {INITIATOR_labelShort} {RECIPIENT_labelShort} -->
+  <VME_LeaderCounsel.comps.CompAbilityEffect_Counsel.failMessage>TODO</VME_LeaderCounsel.comps.CompAbilityEffect_Counsel.failMessage>
+
+</LanguageData>

@@ -1,0 +1,38 @@
+﻿Mod : Smarter Capture Them [lke.smarter.capturethem]  — version jeu 1.6
+Entrées defs : 14, Keyed : 18
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : [RH2] BCD: First Aid
+Note : Defs du mod : 14 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
+Note : ATTENTION traduction déjà fournie par le mod. Le mod embarque déjà une traduction (French) : 0 clés defs + 3 Keyed. Couverture des textes extraits : 3/32 (9 %) ; défs probablement couvertes par d'anciennes clés indexées : 0 ; manquantes : 29.
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+     9  WorkGiverDef
+     5  WorkTypeDef
+
+== Traduction déjà fournie par le mod ==
+  Le mod embarque déjà une traduction (French) : 0 clés defs + 3 Keyed. Couverture des textes extraits : 3/32 (9 %) ; défs probablement couvertes par d'anciennes clés indexées : 0 ; manquantes : 29.
+  Anciennes clés indexées dans la traduction du mod : 0 (le jeu les accepte, mais elles ne suivent pas les noms de handle actuels).
+  Clés du mod ne correspondant à aucune entrée extraite (obsolètes ou noms différents) : 0
+  Entrées extraites sans traduction dans le mod : 14 defs, 15 Keyed
+        9  WorkGiverDef  ex: CaptureThemCapture.label
+        5  WorkTypeDef  ex: CaptureThemCapture.labelShort
+    Keyed : DesignatorCapturePawn_CE
+    Keyed : DesignatorCapturePawnDesc_CE
+    Keyed : DesignatorCapturePawn_FirstAid
+    Keyed : DesignatorCapturePawnDesc_FirstAid
+    Keyed : SmarterCaptureThem
+    Keyed : bleedoutMinHoursSetting
+    Keyed : giveUpMissingOrganSetting
+    Keyed : giveUpMissingOrganSettingDesc
+    Keyed : maxBleedoutFirstAid
+    Keyed : checkForDangerSetting
+    Keyed : checkForDangerSettingDesc
+    Keyed : doVanillaTendSetting
+    Keyed : doVanillaTendSettingDesc
+    Keyed : doArrestFirstSetting
+    Keyed : doArrestFirstSettingDesc
+
+== Avertissements ==
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_Intro_Wimp.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_PawnLend.xml

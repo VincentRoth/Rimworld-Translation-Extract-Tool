@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: concealed autocannon turret -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VFES_Turret_FloorTurretAutoCannon.label>tourelle autocanon dissimulée</VFES_Turret_FloorTurretAutoCannon.label>
+
+  <!-- EN: A compact automatic autocannon turret equipped with retractable armor plating and a submersion mechanism. It only takes half as much damage when submerged. Requires steel to refurbish its barrels after heavy use. May explode when damaged. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFES_Turret_FloorTurretAutoCannon.description>TODO</VFES_Turret_FloorTurretAutoCannon.description>
+
+  <!-- EN: Shots until barrel change -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VFES_Turret_FloorTurretAutoCannon.comps.CompRefuelable.fuelLabel>Tirs avant changement de canon</VFES_Turret_FloorTurretAutoCannon.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Barrel durability -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VFES_Turret_FloorTurretAutoCannon.comps.CompRefuelable.fuelGizmoLabel>Durabilité du canon</VFES_Turret_FloorTurretAutoCannon.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Needs new barrel -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <VFES_Turret_FloorTurretAutoCannon.comps.CompRefuelable.outOfFuelMessage>Nécessite un nouveau canon</VFES_Turret_FloorTurretAutoCannon.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: autocannon -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <Gun_AutocannonTurretPopup.label>canon automatique</Gun_AutocannonTurretPopup.label>
+
+  <!-- EN: A self-loading large-bore cannon designed to attach to a turret. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (officiel) : à relire -->
+  <Gun_AutocannonTurretPopup.description>Un canon de gros calibre à chargement automatique conçu pour être fixé sur une tourelle.</Gun_AutocannonTurretPopup.description>
+
+  <!-- EN: autocannon -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (officiel) : à relire -->
+  <Gun_AutocannonTurretPopup.verbs.Verb_Shoot.label>canon automatique</Gun_AutocannonTurretPopup.verbs.Verb_Shoot.label>
+
+</LanguageData>

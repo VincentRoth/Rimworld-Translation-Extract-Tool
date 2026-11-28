@@ -1,0 +1,172 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Architect Menu Optimizer -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <AMO_SettingsCategory>Architect Menu Optimizer</AMO_SettingsCategory>
+
+  <!-- EN: Performance Optimizations -->
+  <AMO_SectionPerformance>Optimisations</AMO_SectionPerformance>
+
+  <!-- EN: Cache Tuning -->
+  <AMO_SectionCacheTuning>Réglages du cache</AMO_SectionCacheTuning>
+
+  <!-- EN: Pagination -->
+  <AMO_SectionPagination>Pagination</AMO_SectionPagination>
+
+  <!-- EN: Experimental Optimizations -->
+  <AMO_SectionExperimental>Optimisations expérimentales</AMO_SectionExperimental>
+
+  <!-- EN: Debug -->
+  <!-- Auto (mémoire de traduction, autre mod : smashphil.vehicleframework) : à relire -->
+  <AMO_SectionDebug>Débogage</AMO_SectionDebug>
+
+  <!-- EN: Cache visibility checks -->
+  <AMO_CacheVisibility>Mettre en cache la visibilité</AMO_CacheVisibility>
+
+  <!-- EN: Cache research/prerequisite/PlaceWorker visibility checks for building designators. Highest impact optimization. -->
+  <!-- Contexte: Description / infobulle -->
+  <AMO_CacheVisibilityDesc>Met en cache les vérifications de visibilité des boutons de construction (recherche, prérequis, PlaceWorker). C'est l'optimisation la plus efficace.</AMO_CacheVisibilityDesc>
+
+  <!-- EN: Cache button sorting -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <AMO_CacheGizmoGrid>Mettre en cache le tri</AMO_CacheGizmoGrid>
+
+  <!-- EN: Cache the sorted order of buttons to avoid re-sorting every frame. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~88 car. (EN: 66) max=88 -->
+  <AMO_CacheGizmoGridDesc>Met en cache l'ordre des boutons pour ne pas les trier à chaque image.</AMO_CacheGizmoGridDesc>
+
+  <!-- EN: Cache label text -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <AMO_CacheLabels>Mettre en cache le texte</AMO_CacheLabels>
+
+  <!-- EN: Cache label strings to avoid per-frame memory allocation. -->
+  <!-- Contexte: Description / infobulle -->
+  <AMO_CacheLabelsDesc>Met en cache le texte des libellés pour éviter des allocations de mémoire à chaque image.</AMO_CacheLabelsDesc>
+
+  <!-- EN: Cache icon colors -->
+  <AMO_CacheIconColor>Mettre en cache les couleurs</AMO_CacheIconColor>
+
+  <!-- EN: Cache icon draw colors to avoid per-frame ideology/material color lookups. -->
+  <!-- Contexte: Description / infobulle -->
+  <AMO_CacheIconColorDesc>Met en cache les couleurs des icônes pour éviter de rechercher les couleurs d'idéologie et de matériau à chaque image.</AMO_CacheIconColorDesc>
+
+  <!-- EN: Cache material lookups -->
+  <AMO_CacheStuffDef>Mettre en cache les matériaux</AMO_CacheStuffDef>
+
+  <!-- EN: Cache default material lookups to avoid enumerating all resources every frame. -->
+  <!-- Contexte: Description / infobulle -->
+  <AMO_CacheStuffDefDesc>Met en cache la recherche des matériaux par défaut pour ne pas parcourir toutes les ressources à chaque image.</AMO_CacheStuffDefDesc>
+
+  <!-- EN: Cache text measurements -->
+  <AMO_CacheTextMeasure>Mettre en cache les mesures de texte</AMO_CacheTextMeasure>
+
+  <!-- EN: Cache Text.CalcHeight/CalcSize results to avoid expensive Unity text layout calls. -->
+  <!-- Contexte: Description / infobulle -->
+  <AMO_CacheTextMeasureDesc>Met en cache les résultats de Text.CalcHeight/CalcSize pour éviter de coûteux calculs de mise en page dans Unity.</AMO_CacheTextMeasureDesc>
+
+  <!-- EN: Visibility cache max age (ticks): {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <AMO_VisibilityCacheMaxAge>Âge maximal du cache de visibilité (ticks) : {0}</AMO_VisibilityCacheMaxAge>
+
+  <!-- EN: Material cache max age (ticks): {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <AMO_StuffDefCacheMaxAge>Âge maximal du cache des matériaux (ticks) : {0}</AMO_StuffDefCacheMaxAge>
+
+  <!-- EN: Enable pagination for building submenu -->
+  <AMO_EnablePagination>Paginer les sous-menus de bâtiments</AMO_EnablePagination>
+
+  <!-- EN: Split building submenus with many buildings into pages instead of showing all at once. -->
+  <!-- Contexte: Description / infobulle -->
+  <AMO_EnablePaginationDesc>Répartit en pages les sous-menus qui contiennent beaucoup de bâtiments, au lieu de tout afficher d'un coup.</AMO_EnablePaginationDesc>
+
+  <!-- EN: Buildings per page: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <AMO_ItemsPerPage>Bâtiments par page : {0}</AMO_ItemsPerPage>
+
+  <!-- EN: Switch to the next page of buildings. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~51 car. (EN: 37) max=51 -->
+  <AMO_PageGizmoDesc>Passer à la page suivante.</AMO_PageGizmoDesc>
+
+  <!-- EN: Enable pagination for building main menu -->
+  <AMO_EnableCategoryPagination>Paginer le menu principal de construction</AMO_EnableCategoryPagination>
+
+  <!-- EN: Split the building main menu buttons into pages instead of showing all at once. -->
+  <!-- Contexte: Description / infobulle -->
+  <AMO_EnableCategoryPaginationDesc>Répartit en pages les boutons du menu principal de construction, au lieu de tout afficher d'un coup.</AMO_EnableCategoryPaginationDesc>
+
+  <!-- EN: Buttons per page: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <AMO_CategoriesPerPage>Boutons par page : {0}</AMO_CategoriesPerPage>
+
+  <!-- EN: Next page {0}/{1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <AMO_CategoryPage>Page suivante {0}/{1}</AMO_CategoryPage>
+
+  <!-- EN: Enable developer mode to access experimental settings. -->
+  <AMO_ExperimentalDevModeOnly>Activez le mode développeur pour accéder aux réglages expérimentaux.</AMO_ExperimentalDevModeOnly>
+
+  <!-- EN: Show experimental features -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <AMO_ShowExperimentalButton>Fonctions expérimentales</AMO_ShowExperimentalButton>
+
+  <!-- EN: These features have not been thoroughly tested and may produce unexpected issues. -->
+  <AMO_ExperimentalWarning>Ces fonctions n'ont pas été testées à fond et peuvent causer des problèmes inattendus.</AMO_ExperimentalWarning>
+
+  <!-- EN: Amortized visibility checks -->
+  <AMO_AmortizedVisibility>Vérifications de visibilité étalées</AMO_AmortizedVisibility>
+
+  <!-- EN: Spread visibility recalculation across multiple frames. Returns stale cached values for expired entries and refreshes a small batch each frame. Reduces per-frame spikes at the cost of slightly delayed visibility updates. -->
+  <!-- Contexte: Description / infobulle -->
+  <AMO_AmortizedVisibilityDesc>Étale le calcul de la visibilité sur plusieurs images. Les entrées expirées renvoient leur ancienne valeur, et un petit lot est actualisé à chaque image. Réduit les pics de calcul, mais la visibilité se met à jour avec un léger retard.</AMO_AmortizedVisibilityDesc>
+
+  <!-- EN: Visibility batch size per frame: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <AMO_VisibilityBatchSize>Taille du lot de visibilité par image : {0}</AMO_VisibilityBatchSize>
+
+  <!-- EN: Cache gizmo grouping -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <AMO_CacheGizmoGrouping>Mettre en cache les groupes</AMO_CacheGizmoGrouping>
+
+  <!-- EN: Reuse building button groups while their grouping state is unchanged. Custom grouping behavior falls back to the original calculation. Changes take effect immediately. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~220 car. (EN: 167) max=220 -->
+  <AMO_CacheGizmoGroupingDesc>Réutilise les groupes de boutons de construction tant que leur regroupement ne change pas. Les regroupements personnalisés gardent le calcul d'origine. Effet immédiat.</AMO_CacheGizmoGroupingDesc>
+
+  <!-- EN: Event-driven cache invalidation -->
+  <AMO_EventDrivenInvalidation>Cache invalidé par les événements</AMO_EventDrivenInvalidation>
+
+  <!-- EN: Refresh visibility after difficulty changes, anomaly level changes, and hidden item discoveries. Cache expiry remains a fallback for other changes. Changes take effect immediately. -->
+  <!-- Contexte: Description / infobulle -->
+  <AMO_EventDrivenInvalidationDesc>Actualise la visibilité quand la difficulté ou le niveau d'anomalie change, ou quand un objet caché est découvert. Les autres changements attendent l'expiration du cache. Effet immédiat.</AMO_EventDrivenInvalidationDesc>
+
+  <!-- EN: Cache gizmo width -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <AMO_CacheGizmoWidth>Mettre en cache la largeur</AMO_CacheGizmoWidth>
+
+  <!-- EN: Reuse variable button widths within a frame for the same available width. Standard fixed-width buttons use their original calculation. Changes take effect immediately. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~220 car. (EN: 167) max=220 -->
+  <AMO_CacheGizmoWidthDesc>Réutilise la largeur des boutons variables au sein d'une même image, pour une même largeur disponible. Les boutons de largeur fixe gardent le calcul d'origine. Effet immédiat.</AMO_CacheGizmoWidthDesc>
+
+  <!-- EN: Show cache statistics overlay -->
+  <AMO_DebugMode>Afficher les statistiques du cache</AMO_DebugMode>
+
+  <!-- EN: Display cache hit/miss rates in the architect menu for debugging. -->
+  <!-- Contexte: Description / infobulle -->
+  <AMO_DebugModeDesc>Affiche les taux de réussite et d'échec du cache dans le menu Architecte, pour le débogage.</AMO_DebugModeDesc>
+
+  <!-- EN: Clear All Caches -->
+  <AMO_ClearAllCaches>Vider tous les caches</AMO_ClearAllCaches>
+
+  <!-- EN: All caches cleared. -->
+  <AMO_CachesCleared>Tous les caches sont vidés.</AMO_CachesCleared>
+
+</LanguageData>

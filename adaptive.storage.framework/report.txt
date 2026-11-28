@@ -1,0 +1,36 @@
+﻿Mod : Adaptive Storage Framework [adaptive.storage.framework]  — version jeu 1.6
+Entrées defs : 18, Keyed : 22
+Note : Defs du mod : 18 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
+Note : ATTENTION traduction déjà fournie par le mod. Le mod embarque déjà une traduction (French) : 0 clés defs + 6 Keyed. Couverture des textes extraits : 6/40 (15 %) ; défs probablement couvertes par d'anciennes clés indexées : 0 ; manquantes : 34.
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+    18  AdaptiveStorage.ContentLabelStyleDef
+
+== Traduction déjà fournie par le mod ==
+  Le mod embarque déjà une traduction (French) : 0 clés defs + 6 Keyed. Couverture des textes extraits : 6/40 (15 %) ; défs probablement couvertes par d'anciennes clés indexées : 0 ; manquantes : 34.
+  Anciennes clés indexées dans la traduction du mod : 0 (le jeu les accepte, mais elles ne suivent pas les noms de handle actuels).
+  Clés du mod ne correspondant à aucune entrée extraite (obsolètes ou noms différents) : 0
+  Entrées extraites sans traduction dans le mod : 18 defs, 16 Keyed
+       18  AdaptiveStorage.ContentLabelStyleDef  ex: Automatic.label
+    Keyed : ASF_SettingContentsTabDescription
+    Keyed : ASF_DropSpecificCount
+    Keyed : ASF_TotalStorageCapacity
+    Keyed : ASF_StorageCapacityDescriptionCustomized
+    Keyed : ASF_StorageCapacityDescriptionStacksPerCell
+    Keyed : ASF_AutomaticallyOpenContentsTab
+    Keyed : ASF_AutomaticallyOpenContentsTabDescription
+    Keyed : ASF_HideLabelsZoomSetting
+    Keyed : ASF_HideLabelsZoomDescription
+    Keyed : ASF_HideLabelsMouseOverSetting
+    Keyed : ASF_HideLabelsMouseOverDescription
+    Keyed : ASF_DefaultLabelStyleSetting
+    Keyed : ASF_DefaultLabelStyleDescription
+    Keyed : ASF_MaxZoomLevelSetting
+    Keyed : ASF_MaxZoomLevelDescription
+    Keyed : ASF_OtherItems
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Adaptive Storage Framework/AdjustStoredWeaponRotation.xml: PostInheritanceOperation.Patch
+  Adaptive Storage Framework/EnhanceFixedStorageSettings.xml: PostInheritanceOperation.Patch
