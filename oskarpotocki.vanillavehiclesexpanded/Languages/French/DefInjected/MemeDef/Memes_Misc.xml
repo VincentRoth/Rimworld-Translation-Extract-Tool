@@ -3,11 +3,11 @@
 
   <!-- EN: skyseekers -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <VVE_Skyseekers.label>TODO</VVE_Skyseekers.label>
+  <VVE_Skyseekers.label>chercheurs de ciel</VVE_Skyseekers.label>
 
   <!-- EN: Elevation, both physical and spiritual, is achieved by soaring through the skies. -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <VVE_Skyseekers.description>TODO</VVE_Skyseekers.description>
+  <VVE_Skyseekers.description>L'élévation, physique comme spirituelle, s'atteint en volant dans les cieux.</VVE_Skyseekers.description>
 
   <!-- EN: 
     <li>memeAdjective->flying</li>
@@ -19,12 +19,15 @@
    -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <VVE_Skyseekers.generalRules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>memeAdjective-&gt;volant</li>
+    <li>memeAdjective-&gt;aérien</li>
+    <li>memeAdjective-&gt;libre</li>
+    <li>memeAdjective_Fem-&gt;volante</li>
+    <li>memeAdjective_Fem-&gt;aérienne</li>
+    <li>memeAdjective_Fem-&gt;libre</li>
+    <li>memeLeaderNoun-&gt;aviateur</li>
+    <li>memeMoralist-&gt;voyant du ciel</li>
+    <li>memeConcept-&gt;le vol</li>
   </VVE_Skyseekers.generalRules.rulesStrings>
 
   <!-- EN: 
@@ -49,48 +52,48 @@
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <!-- Conserver tels quels : [deity0_name] [deity0_possessive] [place_summary] [place_name] [memberNamePlural] [foeLeader] [deity0_pronoun] [founderName] [foeLeader_pronoun] [foeLeader_objective] [founder_possessive] [founder_pronoun] [inTheEnd] [itIsSaid] -->
   <VVE_Skyseekers.descriptionMaker.rules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>creation(tag=meme_Skyseekers)        -&gt;[deity0_name] tourna le regard de tous ses fidèles vers les cieux infinis.</li>
+    <li>episode(uses=1,tag=meme_Skyseekers)  -&gt;S'adressant aux croyants, [deity0_name] dit : « Ce n'est qu'en conquérant les cieux que vous atteindrez la véritable illumination. »</li>
+    <li>intro(tag=meme_Skyseekers)           -&gt;[place_summary] [place_name] fut toujours en proie aux conflits. Les [memberNamePlural] étaient sans cesse assiégés par leurs ennemis, ce qui attristait profondément [deity0_name].</li>
+    <li>conflict(tag=meme_Skyseekers)        -&gt;[deity0_name] fut témoin des assauts incessants d'un terrible [foeLeader], un chef de guerre, et décida de donner des vaisseaux ailés à ses fidèles, pour qu'ils puissent voler dans les cieux au-dessus de leurs ennemis.</li>
+    <li>founderJoin(tag=meme_Skyseekers)     -&gt;[founderName], le plus grand de nos aviateurs, fut averti du plan du [foeLeader] par [deity0_name], et quand l'ennemi attaqua, une immense escadrille de chasseurs l'attendait de pied ferme.</li>
+    <li>victory(tag=meme_Skyseekers)         -&gt;Le [foeLeader] fut promptement bombardé depuis le ciel, au nom de [deity0_name].</li>
+    <li>setup(tag=meme_Skyseekers)           -&gt;[founderName] était pilote, le meilleur de sa promotion. Des décennies durant, [founderName] pilota toutes sortes d'appareils, civils comme militaires.</li>
+    <li>story(uses=1,tag=meme_Skyseekers)    -&gt;[founderName] comprit mieux que quiconque que la vraie liberté consiste à voler dans les cieux infinis, bien au-dessus de tous les problèmes.</li>
+    <li>lessonIntro(tag=meme_Skyseekers)         -&gt;Les anciens aviateurs de la Terre avaient entièrement raison. Ils nous ont appris que</li>
+    <li>lesson(tag=meme_Skyseekers)              -&gt;la seule vraie liberté consiste à voler dans les cieux infinis</li>
+    <li>lessonReinforcement(tag=meme_Skyseekers) -&gt;Nous fondrons sur nos ennemis depuis les cieux inaccessibles, telle une justice divine et rapide.</li>
+    <li>archistBasis(tag=meme_Skyseekers)    -&gt;Les archotechs sont de purs esprits, des êtres du ciel.</li>
+    <li>archistFact(tag=meme_Skyseekers)     -&gt;En volant dans les cieux, nous nous rapprochons des archotechs.</li>
+    <li>archistProphecy(tag=meme_Skyseekers) -&gt;[inTheEnd], seuls ceux qui dépassent les limites de la terre pourront aussi dépasser leur corps physique.</li>
+    <li>animistBasis(tag=meme_Skyseekers)    -&gt;Les esprits nous enseignent que les cieux infinis renferment le secret d'une existence pure.</li>
+    <li>animistFact(tag=meme_Skyseekers)     -&gt;Ce n'est qu'en volant dans les cieux que nous pouvons nous rapprocher des esprits.</li>
+    <li>animistProphecy(tag=meme_Skyseekers) -&gt;[itIsSaid] seuls ceux qui dépassent les limites de la terre pourront aussi communier avec le monde spirituel.</li>
   </VVE_Skyseekers.descriptionMaker.rules.rulesStrings>
 
   <!-- EN: Skyseekers -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <VVE_Skyseekers.symbolPacks.0.ideoName>TODO</VVE_Skyseekers.symbolPacks.0.ideoName>
+  <VVE_Skyseekers.symbolPacks.0.ideoName>Chercheurs de ciel</VVE_Skyseekers.symbolPacks.0.ideoName>
 
   <!-- EN: skyseekers -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <VVE_Skyseekers.symbolPacks.0.theme>TODO</VVE_Skyseekers.symbolPacks.0.theme>
+  <VVE_Skyseekers.symbolPacks.0.theme>chercheurs de ciel</VVE_Skyseekers.symbolPacks.0.theme>
 
   <!-- EN: skyseeker -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <VVE_Skyseekers.symbolPacks.0.adjective>TODO</VVE_Skyseekers.symbolPacks.0.adjective>
+  <VVE_Skyseekers.symbolPacks.0.adjective>chercheur de ciel</VVE_Skyseekers.symbolPacks.0.adjective>
 
   <!-- EN: pilot -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <VVE_Skyseekers.symbolPacks.0.member>TODO</VVE_Skyseekers.symbolPacks.0.member>
+  <VVE_Skyseekers.symbolPacks.0.member>pilote</VVE_Skyseekers.symbolPacks.0.member>
 
   <!-- EN: nauticals -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <VVE_Nauticals.label>TODO</VVE_Nauticals.label>
+  <VVE_Nauticals.label>marins</VVE_Nauticals.label>
 
   <!-- EN: Embracing the vastness of the waters offers a deep connection to life's mysteries. -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <VVE_Nauticals.description>TODO</VVE_Nauticals.description>
+  <VVE_Nauticals.description>Embrasser l'immensité des eaux offre un lien profond avec les mystères de la vie.</VVE_Nauticals.description>
 
   <!-- EN: 
     <li>memeAdjective->sailing</li>
@@ -102,12 +105,15 @@
    -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <VVE_Nauticals.generalRules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>memeAdjective-&gt;navigant</li>
+    <li>memeAdjective-&gt;marin</li>
+    <li>memeAdjective-&gt;hauturier</li>
+    <li>memeAdjective_Fem-&gt;navigante</li>
+    <li>memeAdjective_Fem-&gt;marine</li>
+    <li>memeAdjective_Fem-&gt;hauturière</li>
+    <li>memeLeaderNoun-&gt;navigateur</li>
+    <li>memeMoralist-&gt;voyant des eaux</li>
+    <li>memeConcept-&gt;la navigation</li>
   </VVE_Nauticals.generalRules.rulesStrings>
 
   <!-- EN: 
@@ -132,48 +138,48 @@
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <!-- Conserver tels quels : [deity0_name] [deity0_possessive] [place_summary] [place_name] [memberNamePlural] [foeLeader] [deity0_pronoun] [founderName] [foeLeader_pronoun] [foeLeader_objective] [founder_possessive] [founder_pronoun] [inTheEnd] [itIsSaid] -->
   <VVE_Nauticals.descriptionMaker.rules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>creation(tag=meme_Nauticals)        -&gt;[deity0_name] tourna le regard de tous ses fidèles vers les mers infinies.</li>
+    <li>episode(uses=1,tag=meme_Nauticals)  -&gt;S'adressant aux croyants, [deity0_name] dit : « Ce n'est qu'en conquérant les mers que vous atteindrez la véritable illumination. »</li>
+    <li>intro(tag=meme_Nauticals)           -&gt;[place_summary] [place_name] fut toujours en proie aux conflits. Les [memberNamePlural] étaient sans cesse assiégés par leurs ennemis, ce qui attristait profondément [deity0_name].</li>
+    <li>conflict(tag=meme_Nauticals)        -&gt;[deity0_name] fut témoin des assauts incessants d'un terrible [foeLeader], un chef de guerre, et décida de donner des voiles à ses fidèles, pour qu'ils puissent naviguer sur les mers afin d'éviter leurs ennemis et de leur tendre des embuscades.</li>
+    <li>founderJoin(tag=meme_Nauticals)     -&gt;[founderName], le plus grand de nos navigateurs, fut averti du plan du [foeLeader] par [deity0_name], et quand l'ennemi attaqua, une immense flotte de navires gigantesques l'attendait de pied ferme.</li>
+    <li>victory(tag=meme_Nauticals)         -&gt;Le [foeLeader] fut promptement attaqué depuis la mer, au nom de [deity0_name].</li>
+    <li>setup(tag=meme_Nauticals)           -&gt;[founderName] était navigateur, le meilleur de sa promotion. Des décennies durant, [founderName] navigua sur toutes sortes de navires, civils comme militaires.</li>
+    <li>story(uses=1,tag=meme_Nauticals)    -&gt;[founderName] comprit mieux que quiconque que la vraie liberté consiste à naviguer sur les mers, car si les eaux sont capricieuses, elles sont aussi justes.</li>
+    <li>lessonIntro(tag=meme_Nauticals)         -&gt;Les anciens navigateurs de la Terre avaient entièrement raison. Ils nous ont appris que</li>
+    <li>lesson(tag=meme_Nauticals)              -&gt;la seule vraie liberté consiste à naviguer sur les mers infinies</li>
+    <li>lessonReinforcement(tag=meme_Nauticals) -&gt;Nous fondrons sur nos ennemis depuis les eaux sauvages, telle une justice divine et rapide.</li>
+    <li>archistBasis(tag=meme_Nauticals)    -&gt;Les purs esprits des archotechs sont fluides comme l'eau, des êtres inconstants et changeants.</li>
+    <li>archistFact(tag=meme_Nauticals)     -&gt;En naviguant sur les mers, nous rendons hommage à leur nature imprévisible et capricieuse.</li>
+    <li>archistProphecy(tag=meme_Nauticals) -&gt;[inTheEnd], seuls ceux qui dépassent les limites de la terre pourront aussi dépasser leur corps physique.</li>
+    <li>animistBasis(tag=meme_Nauticals)    -&gt;Les esprits nous enseignent que l'imprévisibilité des mers renferme le secret d'une existence pure.</li>
+    <li>animistFact(tag=meme_Nauticals)     -&gt;Ce n'est qu'en naviguant sur les mers que nous pouvons nous rapprocher des esprits.</li>
+    <li>animistProphecy(tag=meme_Nauticals) -&gt;[itIsSaid] seuls ceux qui dépassent les limites de la terre pourront aussi communier avec le monde spirituel.</li>
   </VVE_Nauticals.descriptionMaker.rules.rulesStrings>
 
   <!-- EN: Nauticals -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <VVE_Nauticals.symbolPacks.0.ideoName>TODO</VVE_Nauticals.symbolPacks.0.ideoName>
+  <VVE_Nauticals.symbolPacks.0.ideoName>Marins</VVE_Nauticals.symbolPacks.0.ideoName>
 
   <!-- EN: nauticals -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <VVE_Nauticals.symbolPacks.0.theme>TODO</VVE_Nauticals.symbolPacks.0.theme>
+  <VVE_Nauticals.symbolPacks.0.theme>marins</VVE_Nauticals.symbolPacks.0.theme>
 
   <!-- EN: nautical -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <VVE_Nauticals.symbolPacks.0.adjective>TODO</VVE_Nauticals.symbolPacks.0.adjective>
+  <VVE_Nauticals.symbolPacks.0.adjective>marin</VVE_Nauticals.symbolPacks.0.adjective>
 
   <!-- EN: seaman -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <VVE_Nauticals.symbolPacks.0.member>TODO</VVE_Nauticals.symbolPacks.0.member>
+  <VVE_Nauticals.symbolPacks.0.member>matelot</VVE_Nauticals.symbolPacks.0.member>
 
   <!-- EN: travelers -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <VVE_Travelers.label>TODO</VVE_Travelers.label>
+  <VVE_Travelers.label>voyageurs</VVE_Travelers.label>
 
   <!-- EN: The world is vast and meant to be explored in all its facets. -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <VVE_Travelers.description>TODO</VVE_Travelers.description>
+  <VVE_Travelers.description>Le monde est vaste et doit être exploré sous toutes ses facettes.</VVE_Travelers.description>
 
   <!-- EN: 
     <li>memeAdjective->explorer</li>
@@ -185,12 +191,15 @@
    -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <VVE_Travelers.generalRules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>memeAdjective-&gt;explorateur</li>
+    <li>memeAdjective-&gt;voyageur</li>
+    <li>memeAdjective-&gt;nomade</li>
+    <li>memeAdjective_Fem-&gt;exploratrice</li>
+    <li>memeAdjective_Fem-&gt;voyageuse</li>
+    <li>memeAdjective_Fem-&gt;nomade</li>
+    <li>memeConcept-&gt;le voyage</li>
+    <li>memeLeaderNoun-&gt;explorateur</li>
+    <li>memeLeaderNoun-&gt;voyageur</li>
   </VVE_Travelers.generalRules.rulesStrings>
 
   <!-- EN: 
@@ -215,32 +224,32 @@
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <!-- Conserver tels quels : [deity0_name] [deity0_possessive] [memberNamePlural] [founderName] [founder_pronoun] [founder_possessive] [inTheEnd] [itIsSaid] -->
   <VVE_Travelers.descriptionMaker.rules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>creation(tag=meme_Traveler)        -&gt;[deity0_name] écrivit ses commandements sur onze tablettes de plastacier. Le cinquième commandement disait : « Je ne m'empêcherai pas d'explorer le monde. »</li>
+    <li>episode(uses=1,tag=meme_Traveler)  -&gt;Selon les préceptes de [deity0_name], nous voyagions joyeusement au loin, hors de nos colonies, pour voir tout ce que notre monde avait à offrir.</li>
+    <li>intro(tag=meme_Traveler)           -&gt;Les [memberNamePlural] étaient agités, car [deity0_name] leur avait commandé d'explorer les terres alentour, et ils étaient las d'errer en vivant de la terre.</li>
+    <li>conflict(tag=meme_Traveler)        -&gt;Un des anciens voulut défier les commandements de [deity0_name] et fermer les colonies à toute nouvelle exploration.</li>
+    <li>founderJoin(tag=meme_Traveler)     -&gt;[founderName], le Grand Explorateur, se lassa de l'insolence de l'ancien et usurpa son pouvoir. Dès lors, les [memberNamePlural] furent les explorateurs les plus habiles du pays, s'aventurant très loin.</li>
+    <li>victory(tag=meme_Traveler)         -&gt;C'est ainsi que nous fûmes saisis par l'envie de voyager, et que nous parcourûmes le monde entier pour en explorer jusqu'aux confins les plus lointains.</li>
+    <li>setup(tag=meme_Traveler)           -&gt;[founderName] était un explorateur chevronné, avide de découvertes, qui voyageait jusqu'aux confins du monde.</li>
+    <li>story(uses=1,tag=meme_Traveler)    -&gt;En quête du frisson de l'aventure, [founderName] réunit un petit groupe de fidèles et affréta un vaisseau pour voyager jusqu'à la Bordure. Ses découvertes devinrent légendaires : il cartographia une foule de nouveaux mondes étranges et de nouvelles civilisations, allant hardiment là où... euh, pardon, je me suis un peu emballé.</li>
+    <li>lessonIntro(tag=meme_Traveler)         -&gt;Les humains craignent l'inconnu, c'est un fait. Il est parfaitement clair que</li>
+    <li>lesson(tag=meme_Traveler)              -&gt;nous devons explorer ce qui nous entoure. Ignorer ce qui est autour de nous mène tout droit au désastre</li>
+    <li>lessonReinforcement(tag=meme_Traveler) -&gt;Seuls les vrais explorateurs ne sont jamais pris au dépourvu.</li>
+    <li>archistBasis(tag=meme_Traveler)    -&gt;Les archotechs savent toujours tout. Ignorer ce qui vous entoure est presque obscène à leurs yeux.</li>
+    <li>archistFact(tag=meme_Traveler)     -&gt;Les archotechs nous enseignent qu'explorer et voyager sont un chemin vers la transcendance.</li>
+    <li>archistProphecy(tag=meme_Traveler) -&gt;[inTheEnd], ceux qui passent leur vie à se cacher ne transcenderont pas, tandis que ceux qu'habite l'envie de voyager rejoindront les archotechs.</li>
+    <li>animistBasis(tag=meme_Traveler)    -&gt;Les esprits gouvernent tout, des concepts les plus abstraits aux plus concrets. Chaque lieu a son propre esprit : c'est pourquoi découvrir et parcourir tous ces lieux nous rapproche des esprits.</li>
+    <li>animistFact(tag=meme_Traveler)     -&gt;L'esprit de l'envie de voyager est puissant : il insuffle une passion pour la liberté et l'exploration. On ne sait jamais ce que réserve la route.</li>
+    <li>animistProphecy(tag=meme_Traveler) -&gt;[itIsSaid] seuls ceux qui savent vivre sans racines et errer librement peuvent vraiment apaiser les esprits.</li>
   </VVE_Travelers.descriptionMaker.rules.rulesStrings>
 
   <!-- EN: Travelers -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <VVE_Travelers.symbolPacks.0.ideoName>TODO</VVE_Travelers.symbolPacks.0.ideoName>
+  <VVE_Travelers.symbolPacks.0.ideoName>Voyageurs</VVE_Travelers.symbolPacks.0.ideoName>
 
   <!-- EN: travelling -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <VVE_Travelers.symbolPacks.0.theme>TODO</VVE_Travelers.symbolPacks.0.theme>
+  <VVE_Travelers.symbolPacks.0.theme>voyage</VVE_Travelers.symbolPacks.0.theme>
 
   <!-- EN: traveler -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
@@ -252,11 +261,11 @@
 
   <!-- EN: roadragers -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <VVE_Roadragers.label>TODO</VVE_Roadragers.label>
+  <VVE_Roadragers.label>fous du volant</VVE_Roadragers.label>
 
   <!-- EN: For us, the road is sacred, and vehicular dominance is both a belief and a testament to our power. We view the roar of our engines and the rush of asphalt beneath our tires as sacred. -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <VVE_Roadragers.description>TODO</VVE_Roadragers.description>
+  <VVE_Roadragers.description>Pour nous, la route est sacrée, et la domination motorisée est à la fois une croyance et une preuve de notre puissance. Le rugissement de nos moteurs et l'asphalte qui défile sous nos pneus sont sacrés à nos yeux.</VVE_Roadragers.description>
 
   <!-- EN: 
     <li>memeAdjective->roadraging</li>
@@ -268,12 +277,15 @@
    -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <VVE_Roadragers.generalRules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>memeAdjective-&gt;routier</li>
+    <li>memeAdjective-&gt;maraudeur</li>
+    <li>memeAdjective-&gt;post-apocalyptique</li>
+    <li>memeAdjective_Fem-&gt;routière</li>
+    <li>memeAdjective_Fem-&gt;maraudeuse</li>
+    <li>memeAdjective_Fem-&gt;post-apocalyptique</li>
+    <li>memeLeaderNoun-&gt;seigneur de guerre</li>
+    <li>memeMoralist-&gt;prêtre de l'octane</li>
+    <li>memeConcept-&gt;les voitures</li>
   </VVE_Roadragers.generalRules.rulesStrings>
 
   <!-- EN: 
@@ -298,39 +310,39 @@
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <!-- Conserver tels quels : [deity0_name] [deity0_pronoun] [deity0_possessive] [place_summary] [place_name] [foeLeader] [foeLeader_possessive] [foeSoldiers] [founderName] [relic0_name] [founder_pronoun] [inTheEnd] [itIsSaid] -->
   <VVE_Roadragers.descriptionMaker.rules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>creation(tag=meme_Roadragers)        -&gt;[deity0_name] n'avait d'yeux que pour le rugissement des moteurs et ordonna à tous les fidèles de prendre la route.</li>
+    <li>episode(uses=1,tag=meme_Roadragers)  -&gt;S'adressant à ses croyants, [deity0_name] dit : « Je vous porterai moi-même jusqu'aux portes du Valhalla. Vous roulerez pour l'éternité, rutilants et chromés ! »</li>
+    <li>intro(tag=meme_Roadragers)           -&gt;[place_summary] [place_name] luisait de l'huile de moteur fraîche tombée de nos véhicules sacrés, preuve de la gloire de [deity0_name].</li>
+    <li>conflict(tag=meme_Roadragers)        -&gt;Un [foeLeader] enragé, voulant mettre la main sur nos voitures, tenta d'attaquer avec l'aide de ses nombreux [foeSoldiers].</li>
+    <li>founderJoin(tag=meme_Roadragers)     -&gt;[deity0_name] confia à notre fondateur, [founderName], [relic0_name], qui servit à oindre et à gonfler le moteur V8 de sa voiture de course sur mesure, pour résister à l'assaut.</li>
+    <li>victory(tag=meme_Roadragers)         -&gt;Le massacre fut sublime. [founderName] abattit d'innombrables ennemis, et nous célébrâmes en prenant la route à bord de tous nos véhicules.</li>
+    <li>setup(tag=meme_Roadragers)           -&gt;[founderName] comprit que le rugissement d'un moteur est la seule vraie mesure de la puissance.</li>
+    <li>story(uses=1,tag=meme_Roadragers)    -&gt;[founderName] répétait toujours la même leçon : « Je vous porterai moi-même jusqu'aux portes du Valhalla. Vous roulerez pour l'éternité, rutilants et chromés ! »</li>
+    <li>lessonIntro(tag=meme_Roadragers)         -&gt;Ce n'est que par le rugissement de nos moteurs que l'on parvient au plaisir. Vous devez comprendre que</li>
+    <li>lesson(tag=meme_Roadragers)              -&gt;je suis votre rédempteur. C'est par ma main que vous renaîtrez des cendres de ce monde</li>
+    <li>lessonReinforcement(tag=meme_Roadragers) -&gt;Je vous porterai moi-même jusqu'aux portes du Valhalla. Vous roulerez pour l'éternité, rutilants et chromés !</li>
+    <li>archistBasis(tag=meme_Roadragers)    -&gt;Les archotechs comprennent que la puissance n'est pas seulement un moyen. La puissance est une fin en soi.</li>
+    <li>archistFact(tag=meme_Roadragers)     -&gt;Les archotechs resteront ébahis devant le puissant rugissement de nos moteurs. C'est par leur main que nous renaîtrons des cendres de ce monde.</li>
+    <li>archistProphecy(tag=meme_Roadragers) -&gt;[inTheEnd], ils nous porteront jusqu'aux portes du Valhalla. Nous roulerons pour l'éternité, rutilants et chromés !</li>
+    <li>animistBasis(tag=meme_Roadragers)    -&gt;Les esprits comprennent que la puissance n'est pas seulement un moyen. La puissance est une fin en soi.</li>
+    <li>animistFact(tag=meme_Roadragers)     -&gt;C'est par leur main que nous renaîtrons des cendres de ce monde.</li>
+    <li>animistProphecy(tag=meme_Roadragers) -&gt;[itIsSaid] seuls ceux qui font entendre le rugissement de leur moteur par-dessus tout seront portés par les esprits jusqu'aux portes du Valhalla. Ils rouleront pour l'éternité, rutilants et chromés !</li>
   </VVE_Roadragers.descriptionMaker.rules.rulesStrings>
 
   <!-- EN: Roadragers -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <VVE_Roadragers.symbolPacks.0.ideoName>TODO</VVE_Roadragers.symbolPacks.0.ideoName>
+  <VVE_Roadragers.symbolPacks.0.ideoName>Fous du volant</VVE_Roadragers.symbolPacks.0.ideoName>
 
   <!-- EN: roadraging -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <VVE_Roadragers.symbolPacks.0.theme>TODO</VVE_Roadragers.symbolPacks.0.theme>
+  <VVE_Roadragers.symbolPacks.0.theme>rage au volant</VVE_Roadragers.symbolPacks.0.theme>
 
   <!-- EN: roadraging -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <VVE_Roadragers.symbolPacks.0.adjective>TODO</VVE_Roadragers.symbolPacks.0.adjective>
+  <VVE_Roadragers.symbolPacks.0.adjective>rage au volant</VVE_Roadragers.symbolPacks.0.adjective>
 
   <!-- EN: roadrager -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <VVE_Roadragers.symbolPacks.0.member>TODO</VVE_Roadragers.symbolPacks.0.member>
+  <VVE_Roadragers.symbolPacks.0.member>fou du volant</VVE_Roadragers.symbolPacks.0.member>
 
 </LanguageData>
