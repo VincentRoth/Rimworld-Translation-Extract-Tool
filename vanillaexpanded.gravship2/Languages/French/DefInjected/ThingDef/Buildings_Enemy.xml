@@ -4,11 +4,11 @@
   <!-- EN: hostile warcomputer -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
-  <VGE_HostileWarcomputer.label>TODO</VGE_HostileWarcomputer.label>
+  <VGE_HostileWarcomputer.label>ordinateur de guerre hostile</VGE_HostileWarcomputer.label>
 
   <!-- EN: The tactical core of an orbital warplatform. This advanced supercomputer maintains active target locks and manages the platform's long-range artillery systems. It can be accessed and hacked to download a payload of gravdata, scaling based on progress on the currently selected gravtech research project. Destroying or hacking the warcomputer will disable the platform entirely. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <VGE_HostileWarcomputer.description>TODO</VGE_HostileWarcomputer.description>
+  <VGE_HostileWarcomputer.description>Le cœur tactique d'une plateforme de guerre orbitale. Ce superordinateur avancé maintient des verrouillages de cibles actifs et gère les systèmes d'artillerie longue portée de la plateforme. On peut y accéder et le pirater pour télécharger une charge de données gravitationnelles, proportionnelle à l'avancement du projet de recherche gravtech actuellement sélectionné. Détruire ou pirater l'ordinateur de guerre désactivera entièrement la plateforme.</VGE_HostileWarcomputer.description>
 
   <!-- EN: Contains: Gravcore -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
@@ -17,20 +17,20 @@
 
   <!-- EN: Warcomputer -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <VGE_HostileWarcomputer.comps.CompLetterOnRevealed.label>TODO</VGE_HostileWarcomputer.comps.CompLetterOnRevealed.label>
+  <VGE_HostileWarcomputer.comps.CompLetterOnRevealed.label>Ordinateur de guerre</VGE_HostileWarcomputer.comps.CompLetterOnRevealed.label>
 
   <!-- EN: You've discovered a hostile warcomputer running an orbital warplatform. Destroy it to disable all platform weaponry and obtain a gravcore. -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <VGE_HostileWarcomputer.comps.CompLetterOnRevealed.text>TODO</VGE_HostileWarcomputer.comps.CompLetterOnRevealed.text>
+  <VGE_HostileWarcomputer.comps.CompLetterOnRevealed.text>Vous avez découvert un ordinateur de guerre hostile qui fait fonctionner une plateforme de guerre orbitale. Détruisez-le pour désactiver tout l'armement de la plateforme et obtenir un cœur à graviton.</VGE_HostileWarcomputer.comps.CompLetterOnRevealed.text>
 
   <!-- EN: enemy gravjumper engine -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <VGE_EnemyGravjumperEngine.label>TODO</VGE_EnemyGravjumperEngine.label>
+  <VGE_EnemyGravjumperEngine.label>moteur de gravisauteur ennemi</VGE_EnemyGravjumperEngine.label>
 
   <!-- EN: A compact gravtech engine designed for short-range jumps within a planet's atmosphere. The gravjumper engine creates a brief, localized distortion in gravitational flow, allowing rapid vertical lift, but does not produce forward thrust. It can't function far from a large gravity well like a planet, so it is useless for interplanetary travel.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources, including a gravcore. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <VGE_EnemyGravjumperEngine.description>TODO</VGE_EnemyGravjumperEngine.description>
+  <VGE_EnemyGravjumperEngine.description>Un moteur gravtech compact conçu pour des sauts à courte portée dans l'atmosphère d'une planète. Le moteur de gravisauteur crée une brève distorsion localisée du flux gravitationnel, permettant une montée verticale rapide, mais ne produit aucune poussée vers l'avant. Il ne peut pas fonctionner loin d'un grand puits gravitationnel comme une planète : il est donc inutile pour les voyages interplanétaires.\n\nCe dispositif appartient à l'ennemi et ne peut être décrypté ni déverrouillé. Il peut néanmoins être démantelé pour obtenir de précieuses ressources, dont un cœur à graviton.</VGE_EnemyGravjumperEngine.description>
 
   <!-- EN: Contains: Gravcore -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
@@ -39,20 +39,20 @@
 
   <!-- EN: Gravjumper engine -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <VGE_EnemyGravjumperEngine.comps.CompLetterOnRevealed.label>TODO</VGE_EnemyGravjumperEngine.comps.CompLetterOnRevealed.label>
+  <VGE_EnemyGravjumperEngine.comps.CompLetterOnRevealed.label>Moteur de gravisauteur</VGE_EnemyGravjumperEngine.comps.CompLetterOnRevealed.label>
 
   <!-- EN: You've discovered an enemy gravjumper engine. Destroy it to obtain a gravcore and permanently disable the vessel's ability to move. -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <VGE_EnemyGravjumperEngine.comps.CompLetterOnRevealed.text>TODO</VGE_EnemyGravjumperEngine.comps.CompLetterOnRevealed.text>
+  <VGE_EnemyGravjumperEngine.comps.CompLetterOnRevealed.text>Vous avez découvert un moteur de gravisauteur ennemi. Détruisez-le pour obtenir un cœur à graviton et désactiver définitivement la capacité de déplacement de l'appareil.</VGE_EnemyGravjumperEngine.comps.CompLetterOnRevealed.text>
 
   <!-- EN: enemy gravship engine -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <VGE_EnemyGravEngine.label>TODO</VGE_EnemyGravEngine.label>
+  <VGE_EnemyGravEngine.label>moteur de vaisseau ennemi</VGE_EnemyGravEngine.label>
 
   <!-- EN: The ultratech heart of a gravship. The grav engine generates lift by inverting and intensifying the effect of gravity in a field around itself. This engine can lift upwards, but does not produce forward thrust.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources, including a gravcore. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <VGE_EnemyGravEngine.description>TODO</VGE_EnemyGravEngine.description>
+  <VGE_EnemyGravEngine.description>Le cœur ultratech d'un vaisseau gravitationnel. Le moteur à graviton génère de la portance en inversant et en intensifiant l'effet de la gravité dans un champ autour de lui. Ce moteur peut soulever vers le haut, mais ne produit aucune poussée vers l'avant.\n\nCe dispositif appartient à l'ennemi et ne peut être décrypté ni déverrouillé. Il peut néanmoins être démantelé pour obtenir de précieuses ressources, dont un cœur à graviton.</VGE_EnemyGravEngine.description>
 
   <!-- EN: Contains: Gravcore -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
@@ -61,20 +61,20 @@
 
   <!-- EN: Gravship engine -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <VGE_EnemyGravEngine.comps.CompLetterOnRevealed.label>TODO</VGE_EnemyGravEngine.comps.CompLetterOnRevealed.label>
+  <VGE_EnemyGravEngine.comps.CompLetterOnRevealed.label>Moteur de vaisseau</VGE_EnemyGravEngine.comps.CompLetterOnRevealed.label>
 
   <!-- EN: You've discovered an enemy gravship engine. Destroy it to obtain a gravcore and permanently disable the ship's ability to move. -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <VGE_EnemyGravEngine.comps.CompLetterOnRevealed.text>TODO</VGE_EnemyGravEngine.comps.CompLetterOnRevealed.text>
+  <VGE_EnemyGravEngine.comps.CompLetterOnRevealed.text>Vous avez découvert un moteur de vaisseau ennemi. Détruisez-le pour obtenir un cœur à graviton et désactiver définitivement la capacité de déplacement du vaisseau.</VGE_EnemyGravEngine.comps.CompLetterOnRevealed.text>
 
   <!-- EN: enemy gravhulk engine -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <VGE_EnemyGravhulkEngine.label>TODO</VGE_EnemyGravhulkEngine.label>
+  <VGE_EnemyGravhulkEngine.label>moteur de gravicolosse ennemi</VGE_EnemyGravhulkEngine.label>
 
   <!-- EN: The gravhulk is a colossal class of gravship, engineered to transport entire megacolonies, orbital platforms, or mobile city-cores across the skies of a planet. The grav engine generates lift by inverting and intensifying the effect of gravity in a field around itself. This engine can lift upwards, but does not produce forward thrust. It can't function far from a large gravity well like a planet, so it is useless for interplanetary travel.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources, including a gravcore. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <VGE_EnemyGravhulkEngine.description>TODO</VGE_EnemyGravhulkEngine.description>
+  <VGE_EnemyGravhulkEngine.description>Le gravicolosse est une classe colossale de vaisseau gravitationnel, conçue pour transporter des mégacolonies entières, des plateformes orbitales ou des cœurs de cités mobiles à travers le ciel d'une planète. Le moteur à graviton génère de la portance en inversant et en intensifiant l'effet de la gravité dans un champ autour de lui. Ce moteur peut soulever vers le haut, mais ne produit aucune poussée vers l'avant. Il ne peut pas fonctionner loin d'un grand puits gravitationnel comme une planète : il est donc inutile pour les voyages interplanétaires.\n\nCe dispositif appartient à l'ennemi et ne peut être décrypté ni déverrouillé. Il peut néanmoins être démantelé pour obtenir de précieuses ressources, dont un cœur à graviton.</VGE_EnemyGravhulkEngine.description>
 
   <!-- EN: Contains: Gravcore -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
@@ -83,20 +83,20 @@
 
   <!-- EN: Gravhulk engine -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <VGE_EnemyGravhulkEngine.comps.CompLetterOnRevealed.label>TODO</VGE_EnemyGravhulkEngine.comps.CompLetterOnRevealed.label>
+  <VGE_EnemyGravhulkEngine.comps.CompLetterOnRevealed.label>Moteur de gravicolosse</VGE_EnemyGravhulkEngine.comps.CompLetterOnRevealed.label>
 
   <!-- EN: You've discovered an enemy gravhulk engine. Destroy it to obtain a gravcore and permanently cripple this massive vessel's mobility. -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <VGE_EnemyGravhulkEngine.comps.CompLetterOnRevealed.text>TODO</VGE_EnemyGravhulkEngine.comps.CompLetterOnRevealed.text>
+  <VGE_EnemyGravhulkEngine.comps.CompLetterOnRevealed.text>Vous avez découvert un moteur de gravicolosse ennemi. Détruisez-le pour obtenir un cœur à graviton et paralyser définitivement la mobilité de cet immense appareil.</VGE_EnemyGravhulkEngine.comps.CompLetterOnRevealed.text>
 
   <!-- EN: enemy gravlock tether -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <VGE_EnemyGravlockTether.label>TODO</VGE_EnemyGravlockTether.label>
+  <VGE_EnemyGravlockTether.label>attache de verrou gravitationnel ennemie</VGE_EnemyGravlockTether.label>
 
   <!-- EN: The gravlock tether is the core stabilization unit of an orbital station, anchoring it in a fixed position. A specialized conversion of the gravhulk engine, this device generates a stabilized gravitational field to maintain the station's orbital trajectory.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources, including a gravcore. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <VGE_EnemyGravlockTether.description>TODO</VGE_EnemyGravlockTether.description>
+  <VGE_EnemyGravlockTether.description>L'attache de verrou gravitationnel est l'unité de stabilisation centrale d'une station orbitale, qui l'ancre à une position fixe. Conversion spécialisée du moteur de gravicolosse, ce dispositif génère un champ gravitationnel stabilisé pour maintenir la trajectoire orbitale de la station.\n\nCe dispositif appartient à l'ennemi et ne peut être décrypté ni déverrouillé. Il peut néanmoins être démantelé pour obtenir de précieuses ressources, dont un cœur à graviton.</VGE_EnemyGravlockTether.description>
 
   <!-- EN: Contains: Gravcore -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
@@ -105,159 +105,159 @@
 
   <!-- EN: Gravlock tether -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <VGE_EnemyGravlockTether.comps.CompLetterOnRevealed.label>TODO</VGE_EnemyGravlockTether.comps.CompLetterOnRevealed.label>
+  <VGE_EnemyGravlockTether.comps.CompLetterOnRevealed.label>Attache de verrou gravitationnel</VGE_EnemyGravlockTether.comps.CompLetterOnRevealed.label>
 
   <!-- EN: You've discovered an enemy gravlock tether, anchoring an orbital base in place. Destroy it to obtain a gravcore. -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <VGE_EnemyGravlockTether.comps.CompLetterOnRevealed.text>TODO</VGE_EnemyGravlockTether.comps.CompLetterOnRevealed.text>
+  <VGE_EnemyGravlockTether.comps.CompLetterOnRevealed.text>Vous avez découvert une attache de verrou gravitationnel ennemie, qui ancre une base orbitale en place. Détruisez-la pour obtenir un cœur à graviton.</VGE_EnemyGravlockTether.comps.CompLetterOnRevealed.text>
 
   <!-- EN: enemy pilot cockpit -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
-  <VGE_EnemyPilotCockpit.label>TODO</VGE_EnemyPilotCockpit.label>
+  <VGE_EnemyPilotCockpit.label>cockpit de pilotage ennemi</VGE_EnemyPilotCockpit.label>
 
   <!-- EN: An interface that allows launching and piloting a gravjumper. It draws power directly from the grav engine.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <VGE_EnemyPilotCockpit.description>TODO</VGE_EnemyPilotCockpit.description>
+  <VGE_EnemyPilotCockpit.description>Une interface permettant de lancer et de piloter un gravisauteur. Elle tire son énergie directement du moteur à graviton.\n\nCe dispositif appartient à l'ennemi et ne peut être décrypté ni déverrouillé. Il peut néanmoins être démantelé pour obtenir de précieuses ressources.</VGE_EnemyPilotCockpit.description>
 
   <!-- EN: enemy pilot console -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
-  <VGE_EnemyPilotConsole.label>TODO</VGE_EnemyPilotConsole.label>
+  <VGE_EnemyPilotConsole.label>console de pilotage ennemie</VGE_EnemyPilotConsole.label>
 
   <!-- EN: An interface that allows launching and piloting a gravship. It draws power directly from the grav engine.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <VGE_EnemyPilotConsole.description>TODO</VGE_EnemyPilotConsole.description>
+  <VGE_EnemyPilotConsole.description>Une interface permettant de lancer et de piloter un vaisseau. Elle tire son énergie directement du moteur à graviton.\n\nCe dispositif appartient à l'ennemi et ne peut être décrypté ni déverrouillé. Il peut néanmoins être démantelé pour obtenir de précieuses ressources.</VGE_EnemyPilotConsole.description>
 
   <!-- EN: enemy pilot bridge -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
-  <VGE_EnemyPilotBridge.label>TODO</VGE_EnemyPilotBridge.label>
+  <VGE_EnemyPilotBridge.label>passerelle de pilotage ennemie</VGE_EnemyPilotBridge.label>
 
   <!-- EN: An interface that allows launching and piloting a gravhulk. It draws power directly from the grav engine.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <VGE_EnemyPilotBridge.description>TODO</VGE_EnemyPilotBridge.description>
+  <VGE_EnemyPilotBridge.description>Une interface permettant de lancer et de piloter un gravicolosse. Elle tire son énergie directement du moteur à graviton.\n\nCe dispositif appartient à l'ennemi et ne peut être décrypté ni déverrouillé. Il peut néanmoins être démantelé pour obtenir de précieuses ressources.</VGE_EnemyPilotBridge.description>
 
   <!-- EN: enemy targeting terminal -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <VGE_EnemyTargetingTerminal.label>TODO</VGE_EnemyTargetingTerminal.label>
+  <VGE_EnemyTargetingTerminal.label>terminal de ciblage ennemi</VGE_EnemyTargetingTerminal.label>
 
   <!-- EN: An enemy control terminal responsible for calibrating the nearby gravship artillery turrets.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <VGE_EnemyTargetingTerminal.description>TODO</VGE_EnemyTargetingTerminal.description>
+  <VGE_EnemyTargetingTerminal.description>Un terminal de contrôle ennemi chargé de calibrer les tourelles d'artillerie de vaisseau proches.\n\nCe dispositif appartient à l'ennemi et ne peut être décrypté ni déverrouillé. Il peut néanmoins être démantelé pour obtenir de précieuses ressources.</VGE_EnemyTargetingTerminal.description>
 
   <!-- EN: enemy targeting console -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <VGE_EnemyTargetingConsole.label>TODO</VGE_EnemyTargetingConsole.label>
+  <VGE_EnemyTargetingConsole.label>console de ciblage ennemie</VGE_EnemyTargetingConsole.label>
 
   <!-- EN: A large, enemy targeting console responsible for calibrating the reload sequence of nearby gravship artillery pieces.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <VGE_EnemyTargetingConsole.description>TODO</VGE_EnemyTargetingConsole.description>
+  <VGE_EnemyTargetingConsole.description>Une grande console de ciblage ennemie chargée de calibrer la séquence de rechargement des pièces d'artillerie de vaisseau proches.\n\nCe dispositif appartient à l'ennemi et ne peut être décrypté ni déverrouillé. Il peut néanmoins être démantelé pour obtenir de précieuses ressources.</VGE_EnemyTargetingConsole.description>
 
   <!-- EN: enemy algae oxygenator -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <VGE_EnemyAlgaeOxygenator.label>TODO</VGE_EnemyAlgaeOxygenator.label>
+  <VGE_EnemyAlgaeOxygenator.label>oxygénateur à algues ennemi</VGE_EnemyAlgaeOxygenator.label>
 
   <!-- EN: A vital device that processes harvested oxyalgae into breathable oxygen. Converts biomass into gas and pumps it into the oxygen network to supply pressurized rooms and equipment.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <VGE_EnemyAlgaeOxygenator.description>TODO</VGE_EnemyAlgaeOxygenator.description>
+  <VGE_EnemyAlgaeOxygenator.description>Un dispositif vital qui transforme les oxyalgues récoltées en oxygène respirable. Il convertit la biomasse en gaz et le pompe dans le réseau d'oxygène pour alimenter les pièces pressurisées et l'équipement.\n\nCe dispositif appartient à l'ennemi et ne peut être décrypté ni déverrouillé. Il peut néanmoins être démantelé pour obtenir de précieuses ressources.</VGE_EnemyAlgaeOxygenator.description>
 
   <!-- EN: enemy astrofuel synthesizer -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
-  <VGE_EnemyAstrofuelSynthesizer.label>TODO</VGE_EnemyAstrofuelSynthesizer.label>
+  <VGE_EnemyAstrofuelSynthesizer.label>synthétiseur d'astrofuel ennemi</VGE_EnemyAstrofuelSynthesizer.label>
 
   <!-- EN: A specialized structure that refines chemfuel into high-grade astrofuel.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <VGE_EnemyAstrofuelSynthesizer.description>TODO</VGE_EnemyAstrofuelSynthesizer.description>
+  <VGE_EnemyAstrofuelSynthesizer.description>Une structure spécialisée qui raffine le chemfuel en astrofuel de haute qualité.\n\nCe dispositif appartient à l'ennemi et ne peut être décrypté ni déverrouillé. Il peut néanmoins être démantelé pour obtenir de précieuses ressources.</VGE_EnemyAstrofuelSynthesizer.description>
 
   <!-- EN: enemy gauss bombard -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
-  <VGE_EnemyGaussBombard.label>TODO</VGE_EnemyGaussBombard.label>
+  <VGE_EnemyGaussBombard.label>bombarde de gauss ennemie</VGE_EnemyGaussBombard.label>
 
   <!-- EN: A heavy, slow-firing electromagnetic launcher that discharges bursts of two kinetic impactors. Designed to bombard locations designated by an orbital bombardment targeter.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <VGE_EnemyGaussBombard.description>TODO</VGE_EnemyGaussBombard.description>
+  <VGE_EnemyGaussBombard.description>Un lanceur électromagnétique lourd à cadence lente qui décharge des rafales de deux impacteurs cinétiques. Conçu pour bombarder les emplacements désignés par un cibleur de bombardement orbital.\n\nCe dispositif appartient à l'ennemi et ne peut être décrypté ni déverrouillé. Il peut néanmoins être démantelé pour obtenir de précieuses ressources.</VGE_EnemyGaussBombard.description>
 
   <!-- EN: enemy gauss bombard -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
-  <VGE_Gun_EnemyGaussBombard.label>TODO</VGE_Gun_EnemyGaussBombard.label>
+  <VGE_Gun_EnemyGaussBombard.label>bombarde de gauss ennemie</VGE_Gun_EnemyGaussBombard.label>
 
   <!-- EN: A heavy, slow-firing electromagnetic launcher. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <VGE_Gun_EnemyGaussBombard.description>TODO</VGE_Gun_EnemyGaussBombard.description>
+  <VGE_Gun_EnemyGaussBombard.description>Un lanceur électromagnétique lourd à cadence lente.</VGE_Gun_EnemyGaussBombard.description>
 
   <!-- EN: enemy gauss bombard -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~27 car. (EN: 19) max=27 -->
-  <VGE_Gun_EnemyGaussBombard.verbs.Verb_ShootWithSmoke.label>TODO</VGE_Gun_EnemyGaussBombard.verbs.Verb_ShootWithSmoke.label>
+  <VGE_Gun_EnemyGaussBombard.verbs.Verb_ShootWithSmoke.label>bombarde de gauss ennemie</VGE_Gun_EnemyGaussBombard.verbs.Verb_ShootWithSmoke.label>
 
   <!-- EN: gauss bombard shot -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
-  <VGE_Bullet_GaussBombard.label>TODO</VGE_Bullet_GaussBombard.label>
+  <VGE_Bullet_GaussBombard.label>tir de bombarde de gauss</VGE_Bullet_GaussBombard.label>
 
   <!-- EN: enemy gauss gun -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
-  <VGE_EnemyGaussGun.label>TODO</VGE_EnemyGaussGun.label>
+  <VGE_EnemyGaussGun.label>canon de gauss ennemi</VGE_EnemyGaussGun.label>
 
   <!-- EN: A small, single-barrel electromagnetic cannon that launches dense uranium slugs at extreme velocities. Designed for both local bombardments and medium-range engagements, it can also target other gravships in orbit. It draws power directly from the grav engine and does not require a linked terminal to function.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <VGE_EnemyGaussGun.description>TODO</VGE_EnemyGaussGun.description>
+  <VGE_EnemyGaussGun.description>Un petit canon électromagnétique monotube qui lance des obus d'uranium denses à des vitesses extrêmes. Conçu pour les bombardements locaux comme pour les engagements à moyenne portée, il peut aussi cibler d'autres vaisseaux en orbite. Il tire son énergie directement du moteur à graviton et n'a pas besoin d'un terminal lié pour fonctionner.\n\nCe dispositif appartient à l'ennemi et ne peut être décrypté ni déverrouillé. Il peut néanmoins être démantelé pour obtenir de précieuses ressources.</VGE_EnemyGaussGun.description>
 
   <!-- EN: enemy gauss gun -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
-  <VGE_Gun_EnemyGaussGun.label>TODO</VGE_Gun_EnemyGaussGun.label>
+  <VGE_Gun_EnemyGaussGun.label>canon de gauss ennemi</VGE_Gun_EnemyGaussGun.label>
 
   <!-- EN: enemy gauss gun -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~22 car. (EN: 15) max=22 -->
-  <VGE_Gun_EnemyGaussGun.verbs.Verb_ShootWithSmoke.label>TODO</VGE_Gun_EnemyGaussGun.verbs.Verb_ShootWithSmoke.label>
+  <VGE_Gun_EnemyGaussGun.verbs.Verb_ShootWithSmoke.label>canon de gauss ennemi</VGE_Gun_EnemyGaussGun.verbs.Verb_ShootWithSmoke.label>
 
   <!-- EN: enemy javelin pod -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
-  <VGE_EnemyJavelinPod.label>TODO</VGE_EnemyJavelinPod.label>
+  <VGE_EnemyJavelinPod.label>nacelle de javelots ennemie</VGE_EnemyJavelinPod.label>
 
   <!-- EN: A compact multi-tube missile platform that launches a volley of six guided astrofuel javelins. Meant for fast, hard-hitting strikes against exposed gravships and unarmored surface forces. It draws power directly from the grav engine and does not require a linked terminal to function.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <VGE_EnemyJavelinPod.description>TODO</VGE_EnemyJavelinPod.description>
+  <VGE_EnemyJavelinPod.description>Une plateforme de missiles compacte multitubes qui lance une volée de six javelots guidés à l'astrofuel. Destinée aux frappes rapides et percutantes contre des vaisseaux exposés et des forces terrestres non blindées. Elle tire son énergie directement du moteur à graviton et n'a pas besoin d'un terminal lié pour fonctionner.\n\nCe dispositif appartient à l'ennemi et ne peut être décrypté ni déverrouillé. Il peut néanmoins être démantelé pour obtenir de précieuses ressources.</VGE_EnemyJavelinPod.description>
 
   <!-- EN: enemy javelin pod -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
-  <VGE_Gun_EnemyJavelinPod.label>TODO</VGE_Gun_EnemyJavelinPod.label>
+  <VGE_Gun_EnemyJavelinPod.label>nacelle de javelots ennemie</VGE_Gun_EnemyJavelinPod.label>
 
   <!-- EN: enemy javelin pod -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~25 car. (EN: 17) max=25 -->
-  <VGE_Gun_EnemyJavelinPod.verbs.Verb_ShootWithWorldTargeting.label>TODO</VGE_Gun_EnemyJavelinPod.verbs.Verb_ShootWithWorldTargeting.label>
+  <VGE_Gun_EnemyJavelinPod.verbs.Verb_ShootWithWorldTargeting.label>nacelle de javelots ennemie</VGE_Gun_EnemyJavelinPod.verbs.Verb_ShootWithWorldTargeting.label>
 
   <!-- EN: enemy anticraft caster -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <VGE_EnemyAnticraftCaster.label>TODO</VGE_EnemyAnticraftCaster.label>
+  <VGE_EnemyAnticraftCaster.label>projecteur anti-navire ennemi</VGE_EnemyAnticraftCaster.label>
 
   <!-- EN: A medium gravship-mounted energy weapon that fires short, razor-sharp bursts of cutting beam with surgical precision. Built to punch holes through critical systems, the caster trades sustained suppression for rapid, accurate strikes. It draws power directly from the grav engine and does not require a linked terminal to function.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <VGE_EnemyAnticraftCaster.description>TODO</VGE_EnemyAnticraftCaster.description>
+  <VGE_EnemyAnticraftCaster.description>Une arme énergétique moyenne montée sur vaisseau, qui tire de courtes rafales de faisceau de coupe acérées avec une précision chirurgicale. Conçu pour percer les systèmes critiques, le projecteur sacrifie la suppression soutenue au profit de frappes rapides et précises. Il tire son énergie directement du moteur à graviton et n'a pas besoin d'un terminal lié pour fonctionner.\n\nCe dispositif appartient à l'ennemi et ne peut être décrypté ni déverrouillé. Il peut néanmoins être démantelé pour obtenir de précieuses ressources.</VGE_EnemyAnticraftCaster.description>
 
   <!-- EN: enemy anticraft caster -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <VGE_Gun_EnemyAnticraftCaster.label>TODO</VGE_Gun_EnemyAnticraftCaster.label>
+  <VGE_Gun_EnemyAnticraftCaster.label>projecteur anti-navire ennemi</VGE_Gun_EnemyAnticraftCaster.label>
 
   <!-- EN: enemy anticraft caster -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~31 car. (EN: 22) max=31 -->
-  <VGE_Gun_EnemyAnticraftCaster.verbs.Verb_ShootWithWorldTargeting.label>TODO</VGE_Gun_EnemyAnticraftCaster.verbs.Verb_ShootWithWorldTargeting.label>
+  <VGE_Gun_EnemyAnticraftCaster.verbs.Verb_ShootWithWorldTargeting.label>projecteur anti-navire ennemi</VGE_Gun_EnemyAnticraftCaster.verbs.Verb_ShootWithWorldTargeting.label>
 
   <!-- EN: Contains: Gravcore -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
@@ -266,30 +266,30 @@
 
   <!-- EN: Beam emitter -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <VGE_EnemyAnticraftBeam.comps.CompLetterOnRevealed.label>TODO</VGE_EnemyAnticraftBeam.comps.CompLetterOnRevealed.label>
+  <VGE_EnemyAnticraftBeam.comps.CompLetterOnRevealed.label>Émetteur de rayon</VGE_EnemyAnticraftBeam.comps.CompLetterOnRevealed.label>
 
   <!-- EN: You've discovered an anticraft beam. This powerful orbital weapon can annihilate any gravship that challenges it. Destroy it to secure the airspace and obtain a gravcore. -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <VGE_EnemyAnticraftBeam.comps.CompLetterOnRevealed.text>TODO</VGE_EnemyAnticraftBeam.comps.CompLetterOnRevealed.text>
+  <VGE_EnemyAnticraftBeam.comps.CompLetterOnRevealed.text>Vous avez découvert un rayon anti-navire. Cette puissante arme orbitale peut anéantir tout vaisseau qui la défie. Détruisez-la pour sécuriser l'espace aérien et obtenir un cœur à graviton.</VGE_EnemyAnticraftBeam.comps.CompLetterOnRevealed.text>
 
   <!-- EN: enemy anticraft beam -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <VGE_EnemyAnticraftBeam.label>TODO</VGE_EnemyAnticraftBeam.label>
+  <VGE_EnemyAnticraftBeam.label>rayon anti-navire ennemi</VGE_EnemyAnticraftBeam.label>
 
   <!-- EN: A massive anti-ship beam weapon intended to destroy flying craft, but also capable of firing onto the surface from space. Ships using ultratech signal jammers can delay the targeting of these weapons.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be destroyed to yield some valuable resources, including a gravcore. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <VGE_EnemyAnticraftBeam.description>TODO</VGE_EnemyAnticraftBeam.description>
+  <VGE_EnemyAnticraftBeam.description>Une arme à faisceau anti-navire massive, destinée à détruire les engins volants, mais capable aussi de tirer sur la surface depuis l'espace. Les vaisseaux équipés de brouilleurs de signal ultratech peuvent retarder le ciblage de ces armes.\n\nCe dispositif appartient à l'ennemi et ne peut être décrypté ni déverrouillé. Il peut néanmoins être détruit pour obtenir de précieuses ressources, dont un cœur à graviton.</VGE_EnemyAnticraftBeam.description>
 
   <!-- EN: enemy anticraft beam -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <VGE_Gun_EnemyAnticraftBeam.label>TODO</VGE_Gun_EnemyAnticraftBeam.label>
+  <VGE_Gun_EnemyAnticraftBeam.label>rayon anti-navire ennemi</VGE_Gun_EnemyAnticraftBeam.label>
 
   <!-- EN: enemy anticraft beam -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~28 car. (EN: 20) max=28 -->
-  <VGE_Gun_EnemyAnticraftBeam.verbs.Verb_AnticraftBeam.label>TODO</VGE_Gun_EnemyAnticraftBeam.verbs.Verb_AnticraftBeam.label>
+  <VGE_Gun_EnemyAnticraftBeam.verbs.Verb_AnticraftBeam.label>rayon anti-navire ennemi</VGE_Gun_EnemyAnticraftBeam.verbs.Verb_AnticraftBeam.label>
 
   <!-- EN: anticraft beam -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -300,7 +300,7 @@
   <!-- EN: anticraft beam strike -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <VGE_EnemyAnticraftBeamStrike.label>TODO</VGE_EnemyAnticraftBeamStrike.label>
+  <VGE_EnemyAnticraftBeamStrike.label>frappe de rayon anti-navire</VGE_EnemyAnticraftBeamStrike.label>
 
   <!-- EN: Mote -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -310,123 +310,123 @@
   <!-- EN: enemy point defense turret -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
-  <VGE_EnemyPointDefenseTurret.label>TODO</VGE_EnemyPointDefenseTurret.label>
+  <VGE_EnemyPointDefenseTurret.label>tourelle de défense ponctuelle ennemie</VGE_EnemyPointDefenseTurret.label>
 
   <!-- EN: A specialized defensive turret built exclusively for gravships. It intercepts explosive projectiles and incoming drop pods within its protective radius, but cannot engage ground targets. Interception chance scales with the target’s velocity.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <VGE_EnemyPointDefenseTurret.description>TODO</VGE_EnemyPointDefenseTurret.description>
+  <VGE_EnemyPointDefenseTurret.description>Une tourelle défensive spécialisée conçue exclusivement pour les vaisseaux. Elle intercepte les projectiles explosifs et les capsules de largage entrantes dans son rayon de protection, mais ne peut pas engager de cibles au sol. La probabilité d'interception dépend de la vitesse de la cible.\n\nCe dispositif appartient à l'ennemi et ne peut être décrypté ni déverrouillé. Il peut néanmoins être démantelé pour obtenir de précieuses ressources.</VGE_EnemyPointDefenseTurret.description>
 
   <!-- EN: point defense gun -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
-  <VGE_Gun_EnemyPointDefense.label>TODO</VGE_Gun_EnemyPointDefense.label>
+  <VGE_Gun_EnemyPointDefense.label>canon de défense ponctuelle</VGE_Gun_EnemyPointDefense.label>
 
   <!-- EN: A rapid-fire gun for point-defense applications. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <VGE_Gun_EnemyPointDefense.description>TODO</VGE_Gun_EnemyPointDefense.description>
+  <VGE_Gun_EnemyPointDefense.description>Un canon à tir rapide pour les applications de défense ponctuelle.</VGE_Gun_EnemyPointDefense.description>
 
   <!-- EN: point defense gun -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~25 car. (EN: 17) max=25 -->
-  <VGE_Gun_EnemyPointDefense.verbs.Verb_Shoot.label>TODO</VGE_Gun_EnemyPointDefense.verbs.Verb_Shoot.label>
+  <VGE_Gun_EnemyPointDefense.verbs.Verb_Shoot.label>canon de défense ponctuelle</VGE_Gun_EnemyPointDefense.verbs.Verb_Shoot.label>
 
   <!-- EN: enemy shield generator -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <VGE_EnemyShieldGenerator.label>TODO</VGE_EnemyShieldGenerator.label>
+  <VGE_EnemyShieldGenerator.label>générateur de bouclier ennemi</VGE_EnemyShieldGenerator.label>
 
   <!-- EN: A shielding device that can protect a gravship. It modulates the grav field to create a short-lived momentum repulsor surface that blocks projectiles. It works against normal shots and mortars. Those inside can still shoot out. It must be charged before use.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <VGE_EnemyShieldGenerator.description>TODO</VGE_EnemyShieldGenerator.description>
+  <VGE_EnemyShieldGenerator.description>Un dispositif de bouclier capable de protéger un vaisseau. Il module le champ gravitationnel pour créer une surface répulsive d'impulsion éphémère qui bloque les projectiles. Il agit contre les tirs normaux et les mortiers. Ceux qui se trouvent à l'intérieur peuvent toujours tirer vers l'extérieur. Il doit être chargé avant usage.\n\nCe dispositif appartient à l'ennemi et ne peut être décrypté ni déverrouillé. Il peut néanmoins être démantelé pour obtenir de précieuses ressources.</VGE_EnemyShieldGenerator.description>
 
   <!-- EN: large enemy shield generator -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
-  <VGE_EnemyLargeShieldGenerator.label>TODO</VGE_EnemyLargeShieldGenerator.label>
+  <VGE_EnemyLargeShieldGenerator.label>grand générateur de bouclier ennemi</VGE_EnemyLargeShieldGenerator.label>
 
   <!-- EN: A large-scale shielding device that can protect a gravship. It modulates the grav field to create a short-lived momentum repulsor surface that blocks projectiles. It works against normal shots and mortars. Those inside can still shoot out. It must be charged before use.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <VGE_EnemyLargeShieldGenerator.description>TODO</VGE_EnemyLargeShieldGenerator.description>
+  <VGE_EnemyLargeShieldGenerator.description>Un dispositif de bouclier à grande échelle capable de protéger un vaisseau. Il module le champ gravitationnel pour créer une surface répulsive d'impulsion éphémère qui bloque les projectiles. Il agit contre les tirs normaux et les mortiers. Ceux qui se trouvent à l'intérieur peuvent toujours tirer vers l'extérieur. Il doit être chargé avant usage.\n\nCe dispositif appartient à l'ennemi et ne peut être décrypté ni déverrouillé. Il peut néanmoins être démantelé pour obtenir de précieuses ressources.</VGE_EnemyLargeShieldGenerator.description>
 
   <!-- EN: enemy signal jammer -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
-  <VGE_EnemySignalJammer.label>TODO</VGE_EnemySignalJammer.label>
+  <VGE_EnemySignalJammer.label>brouilleur de signal ennemi</VGE_EnemySignalJammer.label>
 
   <!-- EN: An advanced jamming array that disrupts local guidance signals, preventing the deployment of gravships and drop pods in its immediate vicinity. This particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <VGE_EnemySignalJammer.description>TODO</VGE_EnemySignalJammer.description>
+  <VGE_EnemySignalJammer.description>Un réseau de brouillage avancé qui perturbe les signaux de guidage locaux, empêchant le déploiement de vaisseaux et de capsules de largage à proximité immédiate. Ce dispositif appartient à l'ennemi et ne peut être décrypté ni déverrouillé. Il peut néanmoins être démantelé pour obtenir de précieuses ressources.</VGE_EnemySignalJammer.description>
 
   <!-- EN: ancient gravmine -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
-  <VGE_AncientGravmine.label>TODO</VGE_AncientGravmine.label>
+  <VGE_AncientGravmine.label>ancienne gravimine</VGE_AncientGravmine.label>
 
   <!-- EN: An ancient and incredibly unstable high-explosive device designed for space-based combat. It features a large detection radius that triggers a powerful blast detonation upon the approach. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <VGE_AncientGravmine.description>TODO</VGE_AncientGravmine.description>
+  <VGE_AncientGravmine.description>Un engin hautement explosif ancien et incroyablement instable, conçu pour le combat spatial. Doté d'un grand rayon de détection, il déclenche une puissante explosion à l'approche.</VGE_AncientGravmine.description>
 
   <!-- EN: enemy small thruster -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <VGE_EnemySmallThruster.label>TODO</VGE_EnemySmallThruster.label>
+  <VGE_EnemySmallThruster.label>petit propulseur ennemi</VGE_EnemySmallThruster.label>
 
   <!-- EN: An astrofuel thruster that increases the range and maximum size of the gravship.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <VGE_EnemySmallThruster.description>TODO</VGE_EnemySmallThruster.description>
+  <VGE_EnemySmallThruster.description>Un propulseur à astrofuel qui augmente la portée et la taille maximale du vaisseau.\n\nCe dispositif appartient à l'ennemi et ne peut être décrypté ni déverrouillé. Il peut néanmoins être démantelé pour obtenir de précieuses ressources.</VGE_EnemySmallThruster.description>
 
   <!-- EN: enemy large thruster -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <VGE_EnemyLargeThruster.label>TODO</VGE_EnemyLargeThruster.label>
+  <VGE_EnemyLargeThruster.label>grand propulseur ennemi</VGE_EnemyLargeThruster.label>
 
   <!-- EN: An advanced astrofuel thruster with a heat-resistant vacstone liner. It greatly increases the range and maximum size of the gravship.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <VGE_EnemyLargeThruster.description>TODO</VGE_EnemyLargeThruster.description>
+  <VGE_EnemyLargeThruster.description>Un propulseur à astrofuel avancé doté d'un revêtement de vaccolithe résistant à la chaleur. Il augmente considérablement la portée et la taille maximale du vaisseau.\n\nCe dispositif appartient à l'ennemi et ne peut être décrypté ni déverrouillé. Il peut néanmoins être démantelé pour obtenir de précieuses ressources.</VGE_EnemyLargeThruster.description>
 
   <!-- EN: enemy giant thruster -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <VGE_EnemyGiantThruster.label>TODO</VGE_EnemyGiantThruster.label>
+  <VGE_EnemyGiantThruster.label>propulseur géant ennemi</VGE_EnemyGiantThruster.label>
 
   <!-- EN: A massive, reinforced astrofuel thruster built with advanced alloys and ultra-dense vacstone plating. It massively increases the range and maximum size of the gravship\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <VGE_EnemyGiantThruster.description>TODO</VGE_EnemyGiantThruster.description>
+  <VGE_EnemyGiantThruster.description>Un propulseur à astrofuel massif et renforcé, construit avec des alliages avancés et un blindage de vaccolithe ultra-dense. Il augmente massivement la portée et la taille maximale du vaisseau.\n\nCe dispositif appartient à l'ennemi et ne peut être décrypté ni déverrouillé. Il peut néanmoins être démantelé pour obtenir de précieuses ressources.</VGE_EnemyGiantThruster.description>
 
   <!-- EN: enemy grav field extender -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
-  <VGE_EnemyGravFieldExtender.label>TODO</VGE_EnemyGravFieldExtender.label>
+  <VGE_EnemyGravFieldExtender.label>amplificateur de champ gravitationnel ennemi</VGE_EnemyGravFieldExtender.label>
 
   <!-- EN: An ultratech device used to increase the size of a gravship. It extends the area in which substructure can be built, and increases the amount of substructure that a gravship can support.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <VGE_EnemyGravFieldExtender.description>TODO</VGE_EnemyGravFieldExtender.description>
+  <VGE_EnemyGravFieldExtender.description>Un dispositif ultratech servant à augmenter la taille d'un vaisseau. Il étend la zone où l'on peut construire une sous-structure et augmente la quantité de sous-structure qu'un vaisseau peut supporter.\n\nCe dispositif appartient à l'ennemi et ne peut être décrypté ni déverrouillé. Il peut néanmoins être démantelé pour obtenir de précieuses ressources.</VGE_EnemyGravFieldExtender.description>
 
   <!-- EN: enemy grav field amplifier -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
-  <VGE_EnemyGravFieldAmplifier.label>TODO</VGE_EnemyGravFieldAmplifier.label>
+  <VGE_EnemyGravFieldAmplifier.label>intensificateur de champ gravitationnel ennemi</VGE_EnemyGravFieldAmplifier.label>
 
   <!-- EN: An advanced ultratech device that dramatically increases the size of a gravship.  It extends the area in which substructure can be built, and increases the amount of substructure that a gravship can support.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <VGE_EnemyGravFieldAmplifier.description>TODO</VGE_EnemyGravFieldAmplifier.description>
+  <VGE_EnemyGravFieldAmplifier.description>Un dispositif ultratech avancé qui augmente considérablement la taille d'un vaisseau. Il étend la zone où l'on peut construire une sous-structure et augmente la quantité de sous-structure qu'un vaisseau peut supporter.\n\nCe dispositif appartient à l'ennemi et ne peut être décrypté ni déverrouillé. Il peut néanmoins être démantelé pour obtenir de précieuses ressources.</VGE_EnemyGravFieldAmplifier.description>
 
   <!-- EN: ancient signal jammer -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <VGE_AncientSignalJammer.label>TODO</VGE_AncientSignalJammer.label>
+  <VGE_AncientSignalJammer.label>ancien brouilleur de signal</VGE_AncientSignalJammer.label>
 
   <!-- EN: An archaic broadcasting array emitting a high-frequency interference field that cripples long-range communications and disrupts gravship navigational locks. As long as it’s active, gravship or shuttle launches from this area will not be possible, and comms consoles will not be able to be used. It contains a valuable gravcore. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <VGE_AncientSignalJammer.description>TODO</VGE_AncientSignalJammer.description>
+  <VGE_AncientSignalJammer.description>Un réseau d'émission archaïque qui émet un champ d'interférences haute fréquence paralysant les communications longue portée et perturbant les verrouillages de navigation des vaisseaux. Tant qu'il est actif, aucun lancement de vaisseau ou de navette ne sera possible depuis cette zone, et les consoles de communication seront inutilisables. Il contient un précieux cœur à graviton.</VGE_AncientSignalJammer.description>
 
   <!-- EN: Signal jammer -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <VGE_AncientSignalJammer.comps.CompLetterOnRevealed.label>TODO</VGE_AncientSignalJammer.comps.CompLetterOnRevealed.label>
+  <VGE_AncientSignalJammer.comps.CompLetterOnRevealed.label>Brouilleur de signal</VGE_AncientSignalJammer.comps.CompLetterOnRevealed.label>
 
   <!-- EN: You've discovered an ancient signal jammer actively preventing vessels from leaving the area. Destroy it to lift the lockdown and obtain a gravcore. -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <VGE_AncientSignalJammer.comps.CompLetterOnRevealed.text>TODO</VGE_AncientSignalJammer.comps.CompLetterOnRevealed.text>
+  <VGE_AncientSignalJammer.comps.CompLetterOnRevealed.text>Vous avez découvert un ancien brouilleur de signal qui empêche activement les appareils de quitter la zone. Détruisez-le pour lever le confinement et obtenir un cœur à graviton.</VGE_AncientSignalJammer.comps.CompLetterOnRevealed.text>
 
   <!-- EN: Contains: Gravcore -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
@@ -440,58 +440,58 @@
 
   <!-- EN: Gauss cannon -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <VGE_EnemyGaussCannon.comps.CompLetterOnRevealed.label>TODO</VGE_EnemyGaussCannon.comps.CompLetterOnRevealed.label>
+  <VGE_EnemyGaussCannon.comps.CompLetterOnRevealed.label>Canon de gauss lourd</VGE_EnemyGaussCannon.comps.CompLetterOnRevealed.label>
 
   <!-- EN: You've discovered a gauss cannon, a devastating piece of orbital artillery. Destroy it to eliminate the threat and obtain a gravcore. -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <VGE_EnemyGaussCannon.comps.CompLetterOnRevealed.text>TODO</VGE_EnemyGaussCannon.comps.CompLetterOnRevealed.text>
+  <VGE_EnemyGaussCannon.comps.CompLetterOnRevealed.text>Vous avez découvert un canon de gauss lourd, une dévastatrice pièce d'artillerie orbitale. Détruisez-le pour éliminer la menace et obtenir un cœur à graviton.</VGE_EnemyGaussCannon.comps.CompLetterOnRevealed.text>
 
   <!-- EN: enemy gauss cannon -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
-  <VGE_EnemyGaussCannon.label>TODO</VGE_EnemyGaussCannon.label>
+  <VGE_EnemyGaussCannon.label>canon de gauss lourd ennemi</VGE_EnemyGaussCannon.label>
 
   <!-- EN: A massive, single-barrel anti-ship cannon that uses powerful electromagnets to launch large metallic darts at extreme velocities. While formidable, ships equipped with ultratech signal jammers can temporarily paralyze its targeting systems, rendering it unable to fire during the disruption.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be destroyed to yield some valuable resources, including a gravcore. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <VGE_EnemyGaussCannon.description>TODO</VGE_EnemyGaussCannon.description>
+  <VGE_EnemyGaussCannon.description>Un canon anti-navire massif à un seul canon, qui utilise de puissants électroaimants pour lancer de grandes fléchettes métalliques à des vitesses extrêmes. Bien que redoutable, il peut voir ses systèmes de ciblage temporairement paralysés par les vaisseaux équipés de brouilleurs de signal ultratech, ce qui l'empêche de tirer pendant la perturbation.\n\nCe dispositif appartient à l'ennemi et ne peut être décrypté ni déverrouillé. Il peut néanmoins être détruit pour obtenir de précieuses ressources, dont un cœur à graviton.</VGE_EnemyGaussCannon.description>
 
   <!-- EN: enemy gauss cannon -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
-  <VGE_Gun_EnemyGaussCannon.label>TODO</VGE_Gun_EnemyGaussCannon.label>
+  <VGE_Gun_EnemyGaussCannon.label>canon de gauss lourd ennemi</VGE_Gun_EnemyGaussCannon.label>
 
   <!-- EN: An incredibly powerful anti-ship gauss artillery mounted on an orbital station. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <VGE_Gun_EnemyGaussCannon.description>TODO</VGE_Gun_EnemyGaussCannon.description>
+  <VGE_Gun_EnemyGaussCannon.description>Une artillerie gauss anti-navire incroyablement puissante, montée sur une station orbitale.</VGE_Gun_EnemyGaussCannon.description>
 
   <!-- EN: enemy gauss cannon -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~26 car. (EN: 18) max=26 -->
-  <VGE_Gun_EnemyGaussCannon.verbs.Verb_ShootWithSmoke.label>TODO</VGE_Gun_EnemyGaussCannon.verbs.Verb_ShootWithSmoke.label>
+  <VGE_Gun_EnemyGaussCannon.verbs.Verb_ShootWithSmoke.label>canon de gauss lourd ennemi</VGE_Gun_EnemyGaussCannon.verbs.Verb_ShootWithSmoke.label>
 
   <!-- EN: gauss cannon shot -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
-  <VGE_Bullet_GaussCannon.label>TODO</VGE_Bullet_GaussCannon.label>
+  <VGE_Bullet_GaussCannon.label>tir de canon de gauss lourd</VGE_Bullet_GaussCannon.label>
 
   <!-- EN: defender turret -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
-  <VGE_Turret_DefenderTurret.label>TODO</VGE_Turret_DefenderTurret.label>
+  <VGE_Turret_DefenderTurret.label>tourelle défensive</VGE_Turret_DefenderTurret.label>
 
   <!-- EN: An armored security turret containing containing a built-in power source. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <VGE_Turret_DefenderTurret.description>TODO</VGE_Turret_DefenderTurret.description>
+  <VGE_Turret_DefenderTurret.description>Une tourelle de sécurité blindée dotée d'une source d'énergie intégrée.</VGE_Turret_DefenderTurret.description>
 
   <!-- EN: defender turret bullet -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <VGE_Bullet_DefenderTurret.label>TODO</VGE_Bullet_DefenderTurret.label>
+  <VGE_Bullet_DefenderTurret.label>munition de tourelle défensive</VGE_Bullet_DefenderTurret.label>
 
   <!-- EN: defender turret gun -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
-  <VGE_Gun_DefenderTurret.label>TODO</VGE_Gun_DefenderTurret.label>
+  <VGE_Gun_DefenderTurret.label>canon de tourelle défensive</VGE_Gun_DefenderTurret.label>
 
   <!-- EN: A simple automatic gun made to be mounted on a turret. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
@@ -500,73 +500,73 @@
   <!-- EN: defender turret gun -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~27 car. (EN: 19) max=27 -->
-  <VGE_Gun_DefenderTurret.verbs.Verb_Shoot.label>TODO</VGE_Gun_DefenderTurret.verbs.Verb_Shoot.label>
+  <VGE_Gun_DefenderTurret.verbs.Verb_Shoot.label>canon de tourelle défensive</VGE_Gun_DefenderTurret.verbs.Verb_Shoot.label>
 
   <!-- EN: enemy gravship minigun turret -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
-  <VGE_EnemyGravshipMinigunTurret.label>TODO</VGE_EnemyGravshipMinigunTurret.label>
+  <VGE_EnemyGravshipMinigunTurret.label>tourelle minigun de vaisseau ennemie</VGE_EnemyGravshipMinigunTurret.label>
 
   <!-- EN: A compact gravship-mounted heavy automatic turret. Its multi-barrel mechanism unleashes sustained fire at high speed, shredding lightly armored targets at mid-range. It may explode when damaged.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <VGE_EnemyGravshipMinigunTurret.description>TODO</VGE_EnemyGravshipMinigunTurret.description>
+  <VGE_EnemyGravshipMinigunTurret.description>Une tourelle automatique lourde et compacte montée sur vaisseau. Son mécanisme multicanon déchaîne un tir soutenu à grande vitesse, qui déchiquette les cibles peu blindées à moyenne portée. Elle peut exploser lorsqu'elle est endommagée.\n\nCe dispositif appartient à l'ennemi et ne peut être décrypté ni déverrouillé. Il peut néanmoins être démantelé pour obtenir de précieuses ressources.</VGE_EnemyGravshipMinigunTurret.description>
 
   <!-- EN: gravship minigun -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
-  <VGE_Gun_EnemyGravshipMinigun.label>TODO</VGE_Gun_EnemyGravshipMinigun.label>
+  <VGE_Gun_EnemyGravshipMinigun.label>minigun de vaisseau</VGE_Gun_EnemyGravshipMinigun.label>
 
   <!-- EN: gravship minigun -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~23 car. (EN: 16) max=23 -->
-  <VGE_Gun_EnemyGravshipMinigun.verbs.Verb_Shoot.label>TODO</VGE_Gun_EnemyGravshipMinigun.verbs.Verb_Shoot.label>
+  <VGE_Gun_EnemyGravshipMinigun.verbs.Verb_Shoot.label>minigun de vaisseau</VGE_Gun_EnemyGravshipMinigun.verbs.Verb_Shoot.label>
 
   <!-- EN: enemy gravship autocannon turret -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~44 car. (EN: 32) max=44 soft -->
-  <VGE_EnemyGravshipAutocannonTurret.label>TODO</VGE_EnemyGravshipAutocannonTurret.label>
+  <VGE_EnemyGravshipAutocannonTurret.label>tourelle autocanon de vaisseau ennemie</VGE_EnemyGravshipAutocannonTurret.label>
 
   <!-- EN: A compact gravship-mounted automatic turret. Its large-caliber shells do heavy damage over significant ranges, but despite its efficiency, the barrel must be refurbished after heavy use. It cannot fire at close-up targets, and may explode when damaged.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <VGE_EnemyGravshipAutocannonTurret.description>TODO</VGE_EnemyGravshipAutocannonTurret.description>
+  <VGE_EnemyGravshipAutocannonTurret.description>Une tourelle automatique compacte montée sur vaisseau. Ses obus de gros calibre infligent de lourds dégâts sur de longues distances, mais malgré son efficacité, le canon doit être remis en état après un usage intensif. Elle ne peut pas tirer sur des cibles proches et peut exploser lorsqu'elle est endommagée.\n\nCe dispositif appartient à l'ennemi et ne peut être décrypté ni déverrouillé. Il peut néanmoins être démantelé pour obtenir de précieuses ressources.</VGE_EnemyGravshipAutocannonTurret.description>
 
   <!-- EN: gravship autocannon -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
-  <VGE_Gun_EnemyGravshipAutocannon.label>TODO</VGE_Gun_EnemyGravshipAutocannon.label>
+  <VGE_Gun_EnemyGravshipAutocannon.label>autocanon de vaisseau</VGE_Gun_EnemyGravshipAutocannon.label>
 
   <!-- EN: gravship autocannon -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~27 car. (EN: 19) max=27 -->
-  <VGE_Gun_EnemyGravshipAutocannon.verbs.Verb_Shoot.label>TODO</VGE_Gun_EnemyGravshipAutocannon.verbs.Verb_Shoot.label>
+  <VGE_Gun_EnemyGravshipAutocannon.verbs.Verb_Shoot.label>autocanon de vaisseau</VGE_Gun_EnemyGravshipAutocannon.verbs.Verb_Shoot.label>
 
   <!-- EN: enemy gravship uranium slug turret -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~47 car. (EN: 34) max=47 soft -->
-  <VGE_EnemyGravshipUraniumSlugTurret.label>TODO</VGE_EnemyGravshipUraniumSlugTurret.label>
+  <VGE_EnemyGravshipUraniumSlugTurret.label>tourelle de précision de vaisseau ennemie</VGE_EnemyGravshipUraniumSlugTurret.label>
 
   <!-- EN: A compact gravship-mounted armor-piercing turret. Its ultra-dense uranium shells can punch through heavy armor, but it requires new uranium slugs to be loaded after use. More efficient than its ground version, it consumes fewer slugs per shot. It's more accurate at longer ranges, and can't fire at all close up. May explode when damaged.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <VGE_EnemyGravshipUraniumSlugTurret.description>TODO</VGE_EnemyGravshipUraniumSlugTurret.description>
+  <VGE_EnemyGravshipUraniumSlugTurret.description>Une tourelle perforante compacte montée sur vaisseau. Ses obus d'uranium ultra-denses peuvent percer les blindages lourds, mais il faut charger de nouveaux obus d'uranium après usage. Plus efficace que sa version terrestre, elle consomme moins d'obus par tir. Elle est plus précise à longue portée et ne peut pas du tout tirer à courte distance. Peut exploser lorsqu'elle est endommagée.\n\nCe dispositif appartient à l'ennemi et ne peut être décrypté ni déverrouillé. Il peut néanmoins être démantelé pour obtenir de précieuses ressources.</VGE_EnemyGravshipUraniumSlugTurret.description>
 
   <!-- EN: gravship uranium slug gun -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
-  <VGE_Gun_EnemyGravshipUraniumSlug.label>TODO</VGE_Gun_EnemyGravshipUraniumSlug.label>
+  <VGE_Gun_EnemyGravshipUraniumSlug.label>canon de précision de vaisseau</VGE_Gun_EnemyGravshipUraniumSlug.label>
 
   <!-- EN: gravship uranium slug gun -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~35 car. (EN: 25) max=35 -->
-  <VGE_Gun_EnemyGravshipUraniumSlug.verbs.Verb_Shoot.label>TODO</VGE_Gun_EnemyGravshipUraniumSlug.verbs.Verb_Shoot.label>
+  <VGE_Gun_EnemyGravshipUraniumSlug.verbs.Verb_Shoot.label>canon de précision de vaisseau</VGE_Gun_EnemyGravshipUraniumSlug.verbs.Verb_Shoot.label>
 
   <!-- EN: enemy oxygen pump -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
-  <VGE_EnemyOxygenPump.label>TODO</VGE_EnemyOxygenPump.label>
+  <VGE_EnemyOxygenPump.label>pompe à oxygène ennemie</VGE_EnemyOxygenPump.label>
 
   <!-- EN: A unit connected to the gravship’s life support network. It keeps rooms heated and pressurized. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <VGE_EnemyOxygenPump.description>TODO</VGE_EnemyOxygenPump.description>
+  <VGE_EnemyOxygenPump.description>Une unité reliée au réseau de survie du vaisseau. Elle maintient les pièces chauffées et pressurisées.</VGE_EnemyOxygenPump.description>
 
   <!-- EN: An ancient light containing a long-lasting battery. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
@@ -576,44 +576,44 @@
   <!-- EN: enemy gravship light -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <VGE_EnemyGravshipLight_red.label>TODO</VGE_EnemyGravshipLight_red.label>
+  <VGE_EnemyGravshipLight_red.label>lampe de vaisseau ennemie</VGE_EnemyGravshipLight_red.label>
 
   <!-- EN: enemy gauss howitzer -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <VGE_EnemyGaussHowitzer.label>TODO</VGE_EnemyGaussHowitzer.label>
+  <VGE_EnemyGaussHowitzer.label>obusier de gauss ennemi</VGE_EnemyGaussHowitzer.label>
 
   <!-- EN: A triple-barrel electromagnetic artillery piece that fires dense uranium slugs at high velocity. Designed for both local bombardments and long-range engagements, it can also target other gravships in orbit. It draws power directly from the grav engine and does not require a linked terminal to function.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <VGE_EnemyGaussHowitzer.description>TODO</VGE_EnemyGaussHowitzer.description>
+  <VGE_EnemyGaussHowitzer.description>Une pièce d'artillerie électromagnétique à trois canons qui tire des obus d'uranium denses à grande vitesse. Conçue pour les bombardements locaux comme pour les engagements à longue portée, elle peut aussi cibler d'autres vaisseaux en orbite. Elle tire son énergie directement du moteur à graviton et n'a pas besoin d'un terminal lié pour fonctionner.\n\nCe dispositif appartient à l'ennemi et ne peut être décrypté ni déverrouillé. Il peut néanmoins être démantelé pour obtenir de précieuses ressources.</VGE_EnemyGaussHowitzer.description>
 
   <!-- EN: enemy gauss howitzer -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <VGE_Gun_EnemyGaussHowitzer.label>TODO</VGE_Gun_EnemyGaussHowitzer.label>
+  <VGE_Gun_EnemyGaussHowitzer.label>obusier de gauss ennemi</VGE_Gun_EnemyGaussHowitzer.label>
 
   <!-- EN: enemy gauss howitzer -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~28 car. (EN: 20) max=28 -->
-  <VGE_Gun_EnemyGaussHowitzer.verbs.Verb_ShootWithSmoke.label>TODO</VGE_Gun_EnemyGaussHowitzer.verbs.Verb_ShootWithSmoke.label>
+  <VGE_Gun_EnemyGaussHowitzer.verbs.Verb_ShootWithSmoke.label>obusier de gauss ennemi</VGE_Gun_EnemyGaussHowitzer.verbs.Verb_ShootWithSmoke.label>
 
   <!-- EN: enemy javelin launcher -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <VGE_EnemyJavelinLauncher.label>TODO</VGE_EnemyJavelinLauncher.label>
+  <VGE_EnemyJavelinLauncher.label>lanceur de javelots ennemi</VGE_EnemyJavelinLauncher.label>
 
   <!-- EN: A heavy multi-tube missile platform that fires a spread of 12 long-range guided astrofuel-propelled javelins. Designed for saturation strikes against surface targets and rival gravships in orbit. It draws power directly from the grav engine and does not require a linked terminal to function.\n\nThis particular device is owned by the enemy and can't be decrypted or unlocked. It can still be deconstructed to yield some valuable resources. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <VGE_EnemyJavelinLauncher.description>TODO</VGE_EnemyJavelinLauncher.description>
+  <VGE_EnemyJavelinLauncher.description>Une lourde plateforme de missiles à tubes multiples qui tire une salve de 12 javelots guidés à longue portée, propulsés à l'astrofuel. Conçue pour les frappes de saturation contre des cibles au sol et des vaisseaux rivaux en orbite. Elle puise son énergie directement dans le moteur à graviton et n'a pas besoin de terminal relié pour fonctionner.\n\nCet appareil appartient à l'ennemi et ne peut être ni décrypté ni déverrouillé. Il peut toutefois être démantelé pour obtenir de précieuses ressources.</VGE_EnemyJavelinLauncher.description>
 
   <!-- EN: enemy javelin launcher -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <VGE_Gun_EnemyJavelinLauncher.label>TODO</VGE_Gun_EnemyJavelinLauncher.label>
+  <VGE_Gun_EnemyJavelinLauncher.label>lanceur de javelots ennemi</VGE_Gun_EnemyJavelinLauncher.label>
 
   <!-- EN: enemy javelin launcher -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~31 car. (EN: 22) max=31 -->
-  <VGE_Gun_EnemyJavelinLauncher.verbs.Verb_ShootWithWorldTargeting.label>TODO</VGE_Gun_EnemyJavelinLauncher.verbs.Verb_ShootWithWorldTargeting.label>
+  <VGE_Gun_EnemyJavelinLauncher.verbs.Verb_ShootWithWorldTargeting.label>lanceur de javelots ennemi</VGE_Gun_EnemyJavelinLauncher.verbs.Verb_ShootWithWorldTargeting.label>
 
 </LanguageData>

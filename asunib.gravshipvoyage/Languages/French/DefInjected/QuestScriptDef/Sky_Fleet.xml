@@ -9,9 +9,9 @@
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [fleetName] -->
   <AsuNib_Sky_LostFleet.questNameRules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>questName-&gt;Épave : [fleetName]</li>
+    <li>questName(skyOrbit==false)-&gt;Chute : [fleetName]</li>
+    <li>questName(skyOrbit==true)-&gt;Dérive : [fleetName]</li>
   </AsuNib_Sky_LostFleet.questNameRules.rulesStrings>
 
   <!-- EN: 
@@ -27,14 +27,14 @@
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [skyOpening] [colonyName] [skyInstruction] [fleetName] [hullCount] [skyStrip] -->
   <AsuNib_Sky_LostFleet.questDescriptionRules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>questDescription(skyTorn==false)-&gt;[skyOpening]\n\nIls ont été construits par [colonyName], une colonie d'un autre monde.\n\n[skyInstruction]</li>
+    <li>questDescription(skyTorn==true)-&gt;[skyOpening]\n\nIls ont été construits par [colonyName], une colonie d'un autre monde. La faille n'a pas pu retenir toute la flotte. Des morceaux de coques sont passés. Le reste a disparu.\n\n[skyInstruction]</li>
+    <li>skyOpening(skyOrbit==false)-&gt;Nous avons trouvé une flotte qui ne devrait pas exister. [fleetName], [hullCount] vaisseaux au total, a traversé ensemble une faille archotech et s'est écrasée sur la planète. Personne à bord ne répond.</li>
+    <li>skyOpening(skyOrbit==true)-&gt;Nous avons trouvé une flotte de vaisseaux à la dérive en orbite. [fleetName], [hullCount] vaisseaux au total, a traversé ensemble une faille archotech et n'a pas bougé depuis. Personne à bord ne répond.</li>
+    <li>skyStrip(skyOrbit==false)-&gt;Dépouillez les coques de tout ce qui vaut la peine d'être pris.</li>
+    <li>skyStrip(skyOrbit==true)-&gt;Rejoignez les épaves et dépouillez-les.</li>
+    <li>skyInstruction(skyFleetMod==true)-&gt;[skyStrip] Revendiquez leurs moteurs à graviton pour ramener les vaisseaux chez vous en flotte.</li>
+    <li>skyInstruction(skyFleetMod==false)-&gt;[skyStrip] Un seul vaisseau peut voler à la fois : ces coques sont donc de la récupération. Un moteur à graviton revendiqué peut être désinstallé et ramené chez vous.</li>
   </AsuNib_Sky_LostFleet.questDescriptionRules.rulesStrings>
 
   <!-- EN: Quest expired: [resolvedQuestName] -->
@@ -45,6 +45,6 @@
   <!-- EN: Scavengers have stripped [fleetName] bare. The quest [resolvedQuestName] has expired. -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [fleetName] [resolvedQuestName] -->
-  <AsuNib_Sky_LostFleet.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>TODO</AsuNib_Sky_LostFleet.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
+  <AsuNib_Sky_LostFleet.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>Des charognards ont dépouillé [fleetName] jusqu'à l'os. La quête [resolvedQuestName] a expiré.</AsuNib_Sky_LostFleet.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
 
 </LanguageData>

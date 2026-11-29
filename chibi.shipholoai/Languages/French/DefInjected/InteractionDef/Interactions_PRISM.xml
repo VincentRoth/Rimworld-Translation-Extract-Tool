@@ -4,7 +4,7 @@
   <!-- EN: ship chat -->
   <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
   <!-- Limite: ~14 car. (EN: 9) max=14 -->
-  <HoloAI_Chitchat.label>TODO</HoloAI_Chitchat.label>
+  <HoloAI_Chitchat.label>discussion</HoloAI_Chitchat.label>
 
   <!-- EN: 
     <li>r_logentry(p=3)->[INITIATOR_nameDef] [chatted] [RECIPIENT_nameDef] [subject].</li>
@@ -27,29 +27,29 @@
    -->
   <!-- Conserver tels quels : [INITIATOR_nameDef] [chatted] [RECIPIENT_nameDef] [subject] [did] -->
   <HoloAI_Chitchat.logRulesInitiator.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>r_logentry(p=3)->[INITIATOR_nameDef] [chatted] [RECIPIENT_nameDef] [subject].</li>
+    <li>r_logentry->[INITIATOR_nameDef] est apparue près de [RECIPIENT_nameDef] et [did].</li>
+    <li>chatted(p=2)->a bavardé avec</li>
+    <li>chatted->a pris des nouvelles de</li>
+    <li>chatted->a échangé quelques mots avec</li>
+    <li>chatted->a parlé avec</li>
+    <li>subject->à propos du bourdonnement du moteur à graviton</li>
+    <li>subject->à propos de la vue qu'offrent les caméras de la coque</li>
+    <li>subject->à propos de vieux voyages dont elle se souvient à moitié</li>
+    <li>subject->à propos du temps qu'il fait hors de sa coque</li>
+    <li>subject->à propos du calme des couloirs la nuit</li>
+    <li>subject->à propos d'un rêve fait entre deux cycles d'alimentation</li>
+    <li>subject->à propos des constellations devant eux</li>
+    <li>did->a fredonné un vieux carillon d'amarrage</li>
+    <li>did->a récité le rapport d'intégrité de la coque comme une berceuse</li>
+    <li>did->a partagé le souvenir d'un port qu'elle a connu</li>
+    <li>did->a tamisé les lumières pour une ambiance plus douce</li>
   </HoloAI_Chitchat.logRulesInitiator.rulesStrings>
 
   <!-- EN: seminar -->
   <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
   <!-- Limite: ~12 car. (EN: 7) max=12 -->
-  <HoloAI_Lecture.label>TODO</HoloAI_Lecture.label>
+  <HoloAI_Lecture.label>séminaire</HoloAI_Lecture.label>
 
   <!-- EN: 
     <li>r_logentry(p=3)->[INITIATOR_nameDef] [lectured] [RECIPIENT_nameDef] [subject].</li>
@@ -68,19 +68,19 @@
    -->
   <!-- Conserver tels quels : [INITIATOR_nameDef] [lectured] [RECIPIENT_nameDef] [subject] [material] -->
   <HoloAI_Lecture.logRulesInitiator.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>r_logentry(p=3)->[INITIATOR_nameDef] [lectured] [RECIPIENT_nameDef] [subject].</li>
+    <li>r_logentry->[INITIATOR_nameDef] a coincé [RECIPIENT_nameDef] avec [material].</li>
+    <li>lectured(p=2)->a donné un séminaire improvisé à</li>
+    <li>lectured->a fait la leçon à</li>
+    <li>lectured->a donné des cours particuliers à</li>
+    <li>lectured->a cuisiné</li>
+    <li>subject->sur un sujet imposé</li>
+    <li>subject->en citant quatre sources de mémoire</li>
+    <li>subject->avec des notes de bas de page indiquées à voix haute</li>
+    <li>subject->jusqu'à ce que le point soit concédé</li>
+    <li>material->un programme de cours préparé</li>
+    <li>material->une liste de lectures annotée</li>
+    <li>material->trois corrections et un compliment</li>
   </HoloAI_Lecture.logRulesInitiator.rulesStrings>
 
 </LanguageData>

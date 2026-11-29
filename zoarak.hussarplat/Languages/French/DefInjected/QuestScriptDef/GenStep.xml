@@ -28,28 +28,28 @@
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [ancientPlatAdj] [mechAdj] [platform] [greekLetter] [RomanNumeral] [SylE] [place_end] -->
   <OpportunitySite_AbandonedHussarPlatform.questNameRules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>questName(p=3)-&gt;[platform] [mechAdj] [ancientPlatAdj]</li>
+    <li>questName-&gt;[platform] [mechAdj] [greekLetter]</li>
+    <li>questName-&gt;[platform] [mechAdj] [RomanNumeral]</li>
+    <li>mechAdj -&gt; Hussar</li>
+    <li>ancientPlatAdj-&gt;à l'abandon</li>
+    <li>ancientPlatAdj-&gt;en déshérence</li>
+    <li>platform(p=2)-&gt;station</li>
+    <li>platform-&gt;plateforme</li>
+    <li>platform-&gt;plateforme orbitale</li>
+    <li>platform-&gt;pivot orbital</li>
+    <li>platform(p=0.5)-&gt;porte céleste</li>
+    <li>platform(p=0.5)-&gt;quai spatial</li>
+    <li>platform(p=0.5)-&gt;portail</li>
+    <li>greekLetter-&gt;Alpha</li>
+    <li>greekLetter-&gt;Bêta</li>
+    <li>greekLetter-&gt;Thêta</li>
+    <li>greekLetter-&gt;Delta</li>
+    <li>greekLetter-&gt;Zêta</li>
+    <li>greekLetter-&gt;Sigma</li>
+    <li>greekLetter-&gt;Oméga</li>
+    <li>PlaceOutlander(p=3)-&gt;[SylE][place_end]</li>
+    <li>PlaceOutlander-&gt;[SylE][SylE][place_end]</li>
   </OpportunitySite_AbandonedHussarPlatform.questNameRules.rulesStrings>
 
   <!-- EN: 
@@ -57,7 +57,7 @@
    -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) | fichiers de mots (symbole->chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : les listes traduites vont dans Strings/ au même chemin. À modifier seulement pour découper une liste (féminin, élision, pluriel), comme l'officiel (GlobalUtility : BusinessType_Feminine->Words/Nouns/BusinessTypes_Feminine), en adaptant aussi rulesStrings -->
   <OpportunitySite_AbandonedHussarPlatform.questNameRules.rulesFiles>
-    <li>place_end->WordParts/PlaceEndings</li>
+    <li>place_end-&gt;WordParts/PlaceEndings</li>
   </OpportunitySite_AbandonedHussarPlatform.questNameRules.rulesFiles>
 
   <!-- EN: 
@@ -66,7 +66,7 @@
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [discoveryMethod] -->
   <OpportunitySite_AbandonedHussarPlatform.questDescriptionRules.rulesStrings>
-    <li>TODO</li>
+    <li>questDescription-&gt;[discoveryMethod] l'emplacement d'une plateforme orbitale Hussar abandonnée. Vous entendez de faibles gloussements qui tentent de communiquer avec la plateforme. En outre, des signaux électroniques sont détectés.\n\nVous pouvez forcer l'entrée pour obtenir le butin génétique à l'intérieur, mais la plateforme dispose probablement de systèmes de défense. Ne venez pas sans préparation : les Hussar ne laisseront rien passer sans combat.\n\nVous pouvez vous rendre sur des sites orbitaux en vaisseau gravitationnel, en navette ou en capsule de transport.</li>
   </OpportunitySite_AbandonedHussarPlatform.questDescriptionRules.rulesStrings>
 
   <!-- EN: You have discovered -->
@@ -82,6 +82,6 @@
   <!-- EN: Intercepted communications indicate the platform has been claimed by others. The quest [resolvedQuestName] has expired. -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [resolvedQuestName] -->
-  <OpportunitySite_AbandonedHussarPlatform.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>TODO</OpportunitySite_AbandonedHussarPlatform.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
+  <OpportunitySite_AbandonedHussarPlatform.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>Des communications interceptées indiquent que la plateforme a été revendiquée par d'autres. La quête [resolvedQuestName] a expiré.</OpportunitySite_AbandonedHussarPlatform.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
 
 </LanguageData>

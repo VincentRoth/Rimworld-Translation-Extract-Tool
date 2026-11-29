@@ -9,9 +9,9 @@
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [shipName] -->
   <AsuNib_Sky_Derelict.questNameRules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>questName-&gt;Épave : [shipName]</li>
+    <li>questName(skyOrbit==false)-&gt;Chute : [shipName]</li>
+    <li>questName(skyOrbit==true)-&gt;Dérive : [shipName]</li>
   </AsuNib_Sky_Derelict.questNameRules.rulesStrings>
 
   <!-- EN: 
@@ -25,12 +25,12 @@
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [skyOpening] [colonyName] [skyInstruction] [shipName] -->
   <AsuNib_Sky_Derelict.questDescriptionRules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>questDescription(skyTorn==false)-&gt;[skyOpening]\n\nIl a été construit par [colonyName], une colonie d'un autre monde.\n\n[skyInstruction]</li>
+    <li>questDescription(skyTorn==true)-&gt;[skyOpening]\n\nIl a été construit par [colonyName], une colonie d'un autre monde. La faille n'a pas pu retenir tout le vaisseau. Une partie de la coque est passée. Le reste a disparu.\n\n[skyInstruction]</li>
+    <li>skyOpening(skyOrbit==false)-&gt;Nous avons trouvé un vaisseau qui ne devrait pas exister. [shipName] a traversé une faille archotech et s'est écrasé sur la planète. Personne à bord ne répond.</li>
+    <li>skyOpening(skyOrbit==true)-&gt;Nous avons trouvé un vaisseau à la dérive en orbite. [shipName] a traversé une faille archotech et n'a pas bougé depuis. Personne à bord ne répond.</li>
+    <li>skyInstruction(skyOrbit==false)-&gt;Dépouillez la coque de tout ce qui vaut la peine d'être pris. Revendiquez le moteur à graviton pour prendre le vaisseau lui-même.</li>
+    <li>skyInstruction(skyOrbit==true)-&gt;Rejoignez l'épave et dépouillez-la. Revendiquez le moteur à graviton pour prendre le vaisseau lui-même.</li>
   </AsuNib_Sky_Derelict.questDescriptionRules.rulesStrings>
 
   <!-- EN: Quest expired: [resolvedQuestName] -->
@@ -41,6 +41,6 @@
   <!-- EN: Scavengers have stripped [shipName] bare. The quest [resolvedQuestName] has expired. -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [shipName] [resolvedQuestName] -->
-  <AsuNib_Sky_Derelict.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>TODO</AsuNib_Sky_Derelict.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
+  <AsuNib_Sky_Derelict.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>Des charognards ont dépouillé [shipName] jusqu'à l'os. La quête [resolvedQuestName] a expiré.</AsuNib_Sky_Derelict.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
 
 </LanguageData>
