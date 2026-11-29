@@ -87,157 +87,157 @@
   <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
   <!-- Conserver tels quels : [station_adjective] [station_noun] [subject] [pirate_treasure] [concept_badass] [Color_Pirate] [space_noun] [NamePerson] [AdjectiveBadass] -->
   <VGE_NamerPirateOrbitalStation.rulePack.rulesStrings>
-    <li>r_name(p=2)->[station_noun_m] [station_adjective_m]</li>
-    <li>r_name(p=2)->[station_noun_f] [station_adjective_f]</li>
-    <li>r_name(p=2)->[pirate_treasure] [subject]</li>
-    <li>r_name(p=1)->[station_noun] [concept_du]</li>
-    <li>r_name(p=1)->[station_noun] [concept_de]</li>
-    <li>r_name(p=0.5)->[station_noun_m] [Color_Pirate_m]</li>
-    <li>r_name(p=0.5)->[station_noun_f] [Color_Pirate_f]</li>
-    <li>r_name(p=0.5)->[station_noun] [space_de]</li>
-    <li>r_name(p=0.5)->[space_noun] [concept_de]</li>
-    <li>r_name(p=0.1)->[concept_m] [station_adjective_m]</li>
-    <li>r_name(p=0.1)->[concept_f] [station_adjective_f]</li>
-    <li>subject(p=5)->[NamePerson]</li>
-    <li>subject(p=1)->[NamePerson] [AdjectiveBadass]</li>
-    <li>subject->[NamePerson] [Color_Pirate_subject]</li>
-    <li>station_noun->[station_noun_m]</li>
-    <li>station_noun->[station_noun_f]</li>
-    <li>station_noun->Tortuga</li>
-    <li>station_noun_f(p=3)->station</li>
-    <li>station_noun_f(p=2)->base</li>
-    <li>station_noun_f->crique</li>
-    <li>station_noun_f->forteresse</li>
-    <li>station_noun_m(p=2)->avant-poste</li>
-    <li>station_noun_m(p=2)->repaire</li>
-    <li>station_noun_m->antre</li>
-    <li>station_noun_m->port</li>
-    <li>station_noun_m->havre</li>
-    <li>station_noun_m->perchoir</li>
-    <li>station_noun_m->nexus</li>
-    <li>station_noun_m->quai</li>
-    <li>station_noun_m->bastion</li>
-    <li>station_noun_m->rocher</li>
-    <li>station_adjective_m(p=2)->sanglant</li>
-    <li>station_adjective_m(p=2)->brisé</li>
-    <li>station_adjective_m->noir</li>
-    <li>station_adjective_m->caché</li>
-    <li>station_adjective_m->maudit</li>
-    <li>station_adjective_m->rouillé</li>
-    <li>station_adjective_m->de fer</li>
-    <li>station_adjective_m->de ferraille</li>
-    <li>station_adjective_m->renégat</li>
-    <li>station_adjective_m->mort</li>
-    <li>station_adjective_m->oublié</li>
-    <li>station_adjective_m->cramoisi</li>
-    <li>station_adjective_f(p=2)->sanglante</li>
-    <li>station_adjective_f(p=2)->brisée</li>
-    <li>station_adjective_f->noire</li>
-    <li>station_adjective_f->cachée</li>
-    <li>station_adjective_f->maudite</li>
-    <li>station_adjective_f->rouillée</li>
-    <li>station_adjective_f->de fer</li>
-    <li>station_adjective_f->de ferraille</li>
-    <li>station_adjective_f->renégate</li>
-    <li>station_adjective_f->morte</li>
-    <li>station_adjective_f->oubliée</li>
-    <li>station_adjective_f->cramoisie</li>
-    <li>concept_du->du pillage</li>
-    <li>concept_du->de la mutinerie</li>
-    <li>concept_du->de la ruine</li>
-    <li>concept_du->de la malice</li>
-    <li>concept_du->de la cupidité</li>
-    <li>concept_du->de la trahison</li>
-    <li>concept_du->de la terreur</li>
-    <li>concept_du->de la vengeance</li>
-    <li>concept_du->de l'ombre</li>
-    <li>concept_du->du chaos</li>
-    <li>concept_du->du sang</li>
-    <li>concept_du->de l'agonie</li>
-    <li>concept_du->de la vermine</li>
-    <li>concept_du->du crâne</li>
-    <li>concept_de->de pillage</li>
-    <li>concept_de->de mutinerie</li>
-    <li>concept_de->de ruine</li>
-    <li>concept_de->de malice</li>
-    <li>concept_de->de cupidité</li>
-    <li>concept_de->de trahison</li>
-    <li>concept_de->de terreur</li>
-    <li>concept_de->de vengeance</li>
-    <li>concept_de->d'ombre</li>
-    <li>concept_de->de chaos</li>
-    <li>concept_de->de sang</li>
-    <li>concept_de->d'agonie</li>
-    <li>concept_de->de vermine</li>
-    <li>concept_de->de crâne</li>
-    <li>concept_m->pillage</li>
-    <li>concept_m->chaos</li>
-    <li>concept_m->sang</li>
-    <li>concept_m->crâne</li>
-    <li>concept_f->mutinerie</li>
-    <li>concept_f->ruine</li>
-    <li>concept_f->malice</li>
-    <li>concept_f->cupidité</li>
-    <li>concept_f->trahison</li>
-    <li>concept_f->terreur</li>
-    <li>concept_f->vengeance</li>
-    <li>concept_f->ombre</li>
-    <li>concept_f->agonie</li>
-    <li>concept_f->vermine</li>
-    <li>pirate_treasure(p=2)->le magot de</li>
-    <li>pirate_treasure(p=2)->la cache de</li>
-    <li>pirate_treasure(p=2)->la fortune de</li>
-    <li>pirate_treasure->la folie de</li>
-    <li>pirate_treasure->le butin de</li>
-    <li>pirate_treasure->le domaine de</li>
-    <li>pirate_treasure->la perte de</li>
-    <li>pirate_treasure->le pari de</li>
-    <li>pirate_treasure->le repos de</li>
-    <li>pirate_treasure->la fin de</li>
-    <li>pirate_treasure->le trophée de</li>
-    <li>pirate_treasure->le havre de</li>
-    <li>space_noun->étoile</li>
-    <li>space_noun->vide</li>
-    <li>space_noun->comète</li>
-    <li>space_noun->orbite</li>
-    <li>space_noun->nébuleuse</li>
-    <li>space_noun->astéroïde</li>
-    <li>space_noun->météore</li>
-    <li>space_noun->lune</li>
-    <li>space_noun->abîme</li>
-    <li>space_de->de l'étoile</li>
-    <li>space_de->du vide</li>
-    <li>space_de->de la comète</li>
-    <li>space_de->de l'orbite</li>
-    <li>space_de->de la nébuleuse</li>
-    <li>space_de->de l'astéroïde</li>
-    <li>space_de->du météore</li>
-    <li>space_de->de la lune</li>
-    <li>space_de->de l'abîme</li>
-    <li>Color_Pirate_m->noir</li>
-    <li>Color_Pirate_m->cramoisi</li>
-    <li>Color_Pirate_m->rouge</li>
-    <li>Color_Pirate_m->d'obsidienne</li>
-    <li>Color_Pirate_m->de rouille</li>
-    <li>Color_Pirate_m->de sang</li>
-    <li>Color_Pirate_m->de fer</li>
-    <li>Color_Pirate_m->d'argent</li>
-    <li>Color_Pirate_f->noire</li>
-    <li>Color_Pirate_f->cramoisie</li>
-    <li>Color_Pirate_f->rouge</li>
-    <li>Color_Pirate_f->d'obsidienne</li>
-    <li>Color_Pirate_f->de rouille</li>
-    <li>Color_Pirate_f->de sang</li>
-    <li>Color_Pirate_f->de fer</li>
-    <li>Color_Pirate_f->d'argent</li>
-    <li>Color_Pirate_subject->de jais</li>
-    <li>Color_Pirate_subject->écarlate</li>
-    <li>Color_Pirate_subject->rouge</li>
-    <li>Color_Pirate_subject->d'obsidienne</li>
-    <li>Color_Pirate_subject->de rouille</li>
-    <li>Color_Pirate_subject->de sang</li>
-    <li>Color_Pirate_subject->de fer</li>
-    <li>Color_Pirate_subject->d'argent</li>
+    <li>r_name(p=2)-&gt;[station_noun_m] [station_adjective_m]</li>
+    <li>r_name(p=2)-&gt;[station_noun_f] [station_adjective_f]</li>
+    <li>r_name(p=2)-&gt;[pirate_treasure] [subject]</li>
+    <li>r_name(p=1)-&gt;[station_noun] [concept_du]</li>
+    <li>r_name(p=1)-&gt;[station_noun] [concept_de]</li>
+    <li>r_name(p=0.5)-&gt;[station_noun_m] [Color_Pirate_m]</li>
+    <li>r_name(p=0.5)-&gt;[station_noun_f] [Color_Pirate_f]</li>
+    <li>r_name(p=0.5)-&gt;[station_noun] [space_de]</li>
+    <li>r_name(p=0.5)-&gt;[space_noun] [concept_de]</li>
+    <li>r_name(p=0.1)-&gt;[concept_m] [station_adjective_m]</li>
+    <li>r_name(p=0.1)-&gt;[concept_f] [station_adjective_f]</li>
+    <li>subject(p=5)-&gt;[NamePerson]</li>
+    <li>subject(p=1)-&gt;[NamePerson] [AdjectiveBadass]</li>
+    <li>subject-&gt;[NamePerson] [Color_Pirate_subject]</li>
+    <li>station_noun-&gt;[station_noun_m]</li>
+    <li>station_noun-&gt;[station_noun_f]</li>
+    <li>station_noun-&gt;Tortuga</li>
+    <li>station_noun_f(p=3)-&gt;station</li>
+    <li>station_noun_f(p=2)-&gt;base</li>
+    <li>station_noun_f-&gt;crique</li>
+    <li>station_noun_f-&gt;forteresse</li>
+    <li>station_noun_m(p=2)-&gt;avant-poste</li>
+    <li>station_noun_m(p=2)-&gt;repaire</li>
+    <li>station_noun_m-&gt;antre</li>
+    <li>station_noun_m-&gt;port</li>
+    <li>station_noun_m-&gt;havre</li>
+    <li>station_noun_m-&gt;perchoir</li>
+    <li>station_noun_m-&gt;nexus</li>
+    <li>station_noun_m-&gt;quai</li>
+    <li>station_noun_m-&gt;bastion</li>
+    <li>station_noun_m-&gt;rocher</li>
+    <li>station_adjective_m(p=2)-&gt;sanglant</li>
+    <li>station_adjective_m(p=2)-&gt;brisé</li>
+    <li>station_adjective_m-&gt;noir</li>
+    <li>station_adjective_m-&gt;caché</li>
+    <li>station_adjective_m-&gt;maudit</li>
+    <li>station_adjective_m-&gt;rouillé</li>
+    <li>station_adjective_m-&gt;de fer</li>
+    <li>station_adjective_m-&gt;de ferraille</li>
+    <li>station_adjective_m-&gt;renégat</li>
+    <li>station_adjective_m-&gt;mort</li>
+    <li>station_adjective_m-&gt;oublié</li>
+    <li>station_adjective_m-&gt;cramoisi</li>
+    <li>station_adjective_f(p=2)-&gt;sanglante</li>
+    <li>station_adjective_f(p=2)-&gt;brisée</li>
+    <li>station_adjective_f-&gt;noire</li>
+    <li>station_adjective_f-&gt;cachée</li>
+    <li>station_adjective_f-&gt;maudite</li>
+    <li>station_adjective_f-&gt;rouillée</li>
+    <li>station_adjective_f-&gt;de fer</li>
+    <li>station_adjective_f-&gt;de ferraille</li>
+    <li>station_adjective_f-&gt;renégate</li>
+    <li>station_adjective_f-&gt;morte</li>
+    <li>station_adjective_f-&gt;oubliée</li>
+    <li>station_adjective_f-&gt;cramoisie</li>
+    <li>concept_du-&gt;du pillage</li>
+    <li>concept_du-&gt;de la mutinerie</li>
+    <li>concept_du-&gt;de la ruine</li>
+    <li>concept_du-&gt;de la malice</li>
+    <li>concept_du-&gt;de la cupidité</li>
+    <li>concept_du-&gt;de la trahison</li>
+    <li>concept_du-&gt;de la terreur</li>
+    <li>concept_du-&gt;de la vengeance</li>
+    <li>concept_du-&gt;de l'ombre</li>
+    <li>concept_du-&gt;du chaos</li>
+    <li>concept_du-&gt;du sang</li>
+    <li>concept_du-&gt;de l'agonie</li>
+    <li>concept_du-&gt;de la vermine</li>
+    <li>concept_du-&gt;du crâne</li>
+    <li>concept_de-&gt;de pillage</li>
+    <li>concept_de-&gt;de mutinerie</li>
+    <li>concept_de-&gt;de ruine</li>
+    <li>concept_de-&gt;de malice</li>
+    <li>concept_de-&gt;de cupidité</li>
+    <li>concept_de-&gt;de trahison</li>
+    <li>concept_de-&gt;de terreur</li>
+    <li>concept_de-&gt;de vengeance</li>
+    <li>concept_de-&gt;d'ombre</li>
+    <li>concept_de-&gt;de chaos</li>
+    <li>concept_de-&gt;de sang</li>
+    <li>concept_de-&gt;d'agonie</li>
+    <li>concept_de-&gt;de vermine</li>
+    <li>concept_de-&gt;de crâne</li>
+    <li>concept_m-&gt;pillage</li>
+    <li>concept_m-&gt;chaos</li>
+    <li>concept_m-&gt;sang</li>
+    <li>concept_m-&gt;crâne</li>
+    <li>concept_f-&gt;mutinerie</li>
+    <li>concept_f-&gt;ruine</li>
+    <li>concept_f-&gt;malice</li>
+    <li>concept_f-&gt;cupidité</li>
+    <li>concept_f-&gt;trahison</li>
+    <li>concept_f-&gt;terreur</li>
+    <li>concept_f-&gt;vengeance</li>
+    <li>concept_f-&gt;ombre</li>
+    <li>concept_f-&gt;agonie</li>
+    <li>concept_f-&gt;vermine</li>
+    <li>pirate_treasure(p=2)-&gt;le magot de</li>
+    <li>pirate_treasure(p=2)-&gt;la cache de</li>
+    <li>pirate_treasure(p=2)-&gt;la fortune de</li>
+    <li>pirate_treasure-&gt;la folie de</li>
+    <li>pirate_treasure-&gt;le butin de</li>
+    <li>pirate_treasure-&gt;le domaine de</li>
+    <li>pirate_treasure-&gt;la perte de</li>
+    <li>pirate_treasure-&gt;le pari de</li>
+    <li>pirate_treasure-&gt;le repos de</li>
+    <li>pirate_treasure-&gt;la fin de</li>
+    <li>pirate_treasure-&gt;le trophée de</li>
+    <li>pirate_treasure-&gt;le havre de</li>
+    <li>space_noun-&gt;étoile</li>
+    <li>space_noun-&gt;vide</li>
+    <li>space_noun-&gt;comète</li>
+    <li>space_noun-&gt;orbite</li>
+    <li>space_noun-&gt;nébuleuse</li>
+    <li>space_noun-&gt;astéroïde</li>
+    <li>space_noun-&gt;météore</li>
+    <li>space_noun-&gt;lune</li>
+    <li>space_noun-&gt;abîme</li>
+    <li>space_de-&gt;de l'étoile</li>
+    <li>space_de-&gt;du vide</li>
+    <li>space_de-&gt;de la comète</li>
+    <li>space_de-&gt;de l'orbite</li>
+    <li>space_de-&gt;de la nébuleuse</li>
+    <li>space_de-&gt;de l'astéroïde</li>
+    <li>space_de-&gt;du météore</li>
+    <li>space_de-&gt;de la lune</li>
+    <li>space_de-&gt;de l'abîme</li>
+    <li>Color_Pirate_m-&gt;noir</li>
+    <li>Color_Pirate_m-&gt;cramoisi</li>
+    <li>Color_Pirate_m-&gt;rouge</li>
+    <li>Color_Pirate_m-&gt;d'obsidienne</li>
+    <li>Color_Pirate_m-&gt;de rouille</li>
+    <li>Color_Pirate_m-&gt;de sang</li>
+    <li>Color_Pirate_m-&gt;de fer</li>
+    <li>Color_Pirate_m-&gt;d'argent</li>
+    <li>Color_Pirate_f-&gt;noire</li>
+    <li>Color_Pirate_f-&gt;cramoisie</li>
+    <li>Color_Pirate_f-&gt;rouge</li>
+    <li>Color_Pirate_f-&gt;d'obsidienne</li>
+    <li>Color_Pirate_f-&gt;de rouille</li>
+    <li>Color_Pirate_f-&gt;de sang</li>
+    <li>Color_Pirate_f-&gt;de fer</li>
+    <li>Color_Pirate_f-&gt;d'argent</li>
+    <li>Color_Pirate_subject-&gt;de jais</li>
+    <li>Color_Pirate_subject-&gt;écarlate</li>
+    <li>Color_Pirate_subject-&gt;rouge</li>
+    <li>Color_Pirate_subject-&gt;d'obsidienne</li>
+    <li>Color_Pirate_subject-&gt;de rouille</li>
+    <li>Color_Pirate_subject-&gt;de sang</li>
+    <li>Color_Pirate_subject-&gt;de fer</li>
+    <li>Color_Pirate_subject-&gt;d'argent</li>
   </VGE_NamerPirateOrbitalStation.rulePack.rulesStrings>
 
 </LanguageData>
