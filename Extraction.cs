@@ -289,6 +289,7 @@ public sealed class Extraction
     bool Accept(FieldInfoEx f, string value, string path)
     {
         if (f.NoTranslate) return false;
+        if (Companions.IsNeverTranslate(path)) return false;
         if (string.IsNullOrWhiteSpace(value)) return false;
         // XML Extensions setting ("{Key.SubKey}"): replaced by the text the player typed, a translation would overwrite it
         if (Regex.IsMatch(value.Trim(), @"^\{[A-Za-z]\w*(\.\w+)+\}$")) return false;

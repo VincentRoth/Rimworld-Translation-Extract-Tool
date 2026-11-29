@@ -24,6 +24,11 @@ public sealed class CompanionFile
     /// <summary>Champs que le code compare ou utilise comme clé mais à traduire quand même (choix de l'utilisateur),
     /// clé "Namespace.Type.champ" (FieldUsageIndex.Key).</summary>
     public List<TranslateAnyway> TranslateAnyway { get; set; } = new();
+    /// <summary>Chemins (regex sur le chemin de la clé) de champs marqués [MustTranslate] mais qui sont des identifiants :
+    /// jamais extraits (ex. VEF StructureSetDef.structureLayouts.N.pattern).</summary>
+    public List<NeverTranslate> NeverTranslate { get; set; } = new();
+    System.Collections.Generic.List<System.Text.RegularExpressions.Regex>? neverRx;
+    public bool IsNeverTranslate(string path) => (neverRx ??= NeverTranslate.Select(n => new System.Text.RegularExpressions.Regex(n.PathRegex)).ToList()).Any(r => r.IsMatch(path));
     HashSet<string>? anywayKeys;
     public HashSet<string> TranslateAnywayKeys() => anywayKeys ??= TranslateAnyway.Select(t => t.Field).ToHashSet();
 
@@ -39,4 +44,10 @@ public sealed class TranslateAnyway
 {
     public string Field { get; set; } = "";       // FieldUsageIndex.Key : "Namespace.Type.champ"
     public string Note { get; set; } = "";        // raison du choix, effet en jeu
+}
+
+public sealed class NeverTranslate
+{
+    public string PathRegex { get; set; } = "";   // regex appliquée au chemin de la clé (ex. "\.structureLayouts\.\d+\.pattern$")
+    public string Note { get; set; } = "";
 }

@@ -54,6 +54,11 @@
 
   // Champs que le code utilise comme identifiant (non extraits, FieldUsage.cs) mais traduits par choix de l'utilisateur.
   // Clé : "Namespace.Type.champ" (report.txt, section « Champs ignorés : utilisés comme identifiant »).
+  // Champs [MustTranslate] qui sont des identifiants : jamais extraits (regex sur le chemin de la clé).
+  "neverTranslate": [
+    { "pathRegex": "(^|\\.)structureLayouts\\.\\d+\\.pattern$", "note": "VEF StructureSetDef : motif d'identifiants de cartes (KCSG), traduire casse la génération des structures (VGE2, 29/11/2026)" }
+  ],
+
   "translateAnyway": [
     // Museums : PostExposeData retrouve l'enseigne choisie en comparant ce libellé ; une partie sauvegardée avec le
     // libellé anglais perd une fois son choix d'enseigne. Sinon le menu reste en anglais (choix du 27/11/2026).
