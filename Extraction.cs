@@ -459,9 +459,11 @@ public sealed class Extraction
         {
             if (present.Contains(kv.Key)) continue;
             var f = types.Field(type, kv.Key);
-            if (f == null || f.Field.Name != kv.Key || !f.MustTranslate || f.NoTranslate || !IsString(f.Field.FieldTypeSafe())) continue;
-            if (string.IsNullOrWhiteSpace(kv.Value)) continue;
+            if (f == null || f.Field.Name != kv.Key || f.NoTranslate || !IsString(f.Field.FieldTypeSafe())) continue;
+            if (string.IsNullOrWhiteSpace(kv.Value) || string.Equals(kv.Value, kv.Key, StringComparison.OrdinalIgnoreCase)) continue;   // default = the field name: a placeholder, not a text
             var p = path == "" ? kv.Key : path + "." + kv.Key;
+            // unmarked field (CompProperties_BulletproofPlate.durabilityDescKey, AOBA Framework): same text-like test as a value written in the XML
+            if (!f.MustTranslate && !Accept(f, kv.Value, p)) continue;
             ctx.AddString(p, kv.Value, true, "string", "valeur par défaut fixée par le code (champ absent du XML)");
         }
     }
