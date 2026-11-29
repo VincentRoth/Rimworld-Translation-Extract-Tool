@@ -1,6 +1,25 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: offering additional {0} on covered body parts, will lose durability after taking damage.\n{1} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: adds {0} to covered body parts. The plates lose durability as they take damage.
+{1} -->
+  <USAC_Apparel_ExoSkeleton.comps.CompBulletproofPlate.durabilityDescKey>ajoute {0} aux parties du corps couvertes. Les plaques perdent en durabilité en encaissant des dégâts. {1}</USAC_Apparel_ExoSkeleton.comps.CompBulletproofPlate.durabilityDescKey>
+
+  <!-- EN: durability can be replenished using {0}, restoring {1} points per material. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Durability can be replenished with {0}, restoring {1} points per unit. -->
+  <USAC_Apparel_ExoSkeleton.comps.CompBulletproofPlate.refillDescKey>La durabilité se restaure avec {0}, à raison de {1} points par unité.</USAC_Apparel_ExoSkeleton.comps.CompBulletproofPlate.refillDescKey>
+
+  <!-- EN: replenished plates {0} ({1}x {2}) -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: replenish plates {0} ({1}x {2}) -->
+  <USAC_Apparel_ExoSkeleton.comps.CompBulletproofPlate.refillVerbKey>restaurer les plaques {0} ({1}x {2})</USAC_Apparel_ExoSkeleton.comps.CompBulletproofPlate.refillVerbKey>
+
   <!-- EN: hardiman powered unit -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
@@ -17,21 +36,5 @@
   <!-- EN: exosuit bottom -->
   <!-- Contexte: ThingDef : texte associé à l'objet | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
   <USAC_Apparel_ExoSkeleton.apparel.renderNodeProperties.1.debugLabel>bas de l'exosquelette</USAC_Apparel_ExoSkeleton.apparel.renderNodeProperties.1.debugLabel>
-
-  <!-- EN: adds {0} to covered body parts. The plates lose durability as they take damage.
-{1} -->
-  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
-  <!-- Conserver tels quels : {0} {1} -->
-  <USAC_Apparel_ExoSkeleton.comps.CompBulletproofPlate.durabilityDescKey>ajoute {0} aux parties du corps couvertes. Les plaques perdent en durabilité en encaissant des dégâts. {1}</USAC_Apparel_ExoSkeleton.comps.CompBulletproofPlate.durabilityDescKey>
-
-  <!-- EN: Durability can be replenished with {0}, restoring {1} points per unit. -->
-  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
-  <!-- Conserver tels quels : {0} {1} -->
-  <USAC_Apparel_ExoSkeleton.comps.CompBulletproofPlate.refillDescKey>La durabilité se restaure avec {0}, à raison de {1} points par unité.</USAC_Apparel_ExoSkeleton.comps.CompBulletproofPlate.refillDescKey>
-
-  <!-- EN: replenish plates {0} ({1}x {2}) -->
-  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
-  <!-- Conserver tels quels : {0} {1} {2} -->
-  <USAC_Apparel_ExoSkeleton.comps.CompBulletproofPlate.refillVerbKey>restaurer les plaques {0} ({1}x {2})</USAC_Apparel_ExoSkeleton.comps.CompBulletproofPlate.refillVerbKey>
 
 </LanguageData>

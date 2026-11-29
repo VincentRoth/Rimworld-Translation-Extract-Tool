@@ -1,22 +1,19 @@
 ﻿Mod : VPE - Neurophage [vpe.neurophage.sentinel]  — version jeu 1.6
-Entrées defs : 77, Keyed : 48
-Note : Defs du mod : 77 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Entrées defs : 93, Keyed : 48
+Note : Defs du mod : 93 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
+    48  VEF.Abilities.AbilityDef
     38  HediffDef
-    32  VEF.Abilities.AbilityDef
      3  GameConditionDef
      3  VanillaPsycastsExpanded.PsycasterPathDef
      1  ThingDef
 
 == Champs texte non marqués ignorés (top 40) ==
       32  AbilityDef.iconPath
+       4  SubSoundDef.name
        2  PsycasterPathDef.background
        2  PsycasterPathDef.altBackground
        2  PsycasterPathDef.tab
-
-== Avertissements ==
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_Intro_Wimp.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_PawnLend.xml

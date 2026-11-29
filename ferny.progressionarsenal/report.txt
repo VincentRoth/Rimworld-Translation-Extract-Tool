@@ -1,72 +1,25 @@
 ﻿Mod : Progression: Arsenal [ferny.progressionarsenal]  — version jeu 1.6
-Entrées defs : 775, Keyed : 0
-Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Factions Expanded - Classical, Vanilla Factions Expanded - Pirates, Toxin Warcasket, Eventide Warcasket, Shipcracker Warcasket, Overlord Warcasket, Vanilla Furniture Expanded - Security, Reel's Turret Pipeline, Vanilla Factions Expanded - Medieval 2, Vanilla Weapons Expanded, Vanilla Weapons Expanded - Makeshift, Vanilla Weapons Expanded - Frontier, Non-Lethal: Re-Examined, Epochs - Pyrinth, Altered Carbon 2: ReSleeved, Genetics! Mushkin, Vanilla Factions Expanded - Settlers, Vanilla Factions Expanded - Tribals, Alpha Genes, Vanilla Weapons Expanded - Non-Lethal, Arsenal - Orbital Security, Ancient mining industry, Alpha Biomes, Vanilla Weapons Expanded - Heavy Weapons, [TW1.6]幻彩林地 Rainbow forest, Vanilla Factions Expanded - Deserters, VFE-Deserters: Remote Deadlife IED, Vanilla Factions Expanded - Empire, Vanilla Races Expanded - Waster, Vanilla Weapons Expanded - Laser, Laser Weapons: Re-Examined, Vanilla Weapons Expanded - Coilguns, Vanilla Weapons Expanded - Quickdraw, Mechanoid Upgrades, Security: Re-Examined, Progression: Furniture, As above, So below II, Ushankas Glittertech Expansion, Ushankas Biological Warfare, Fireworks, Bionic modularity, Vanilla Weapons Expanded - Tribal, Integrated Implants, Vanilla Weapons Expanded - Bioferrite, Biomes! Fossils, Too Many Mods - Compats and Rebalances
-Note : Defs du mod : 699 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 76
-Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 678 entrées en plus du mod seul
+Entrées defs : 777, Keyed : 0
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Factions Expanded - Classical, Vanilla Factions Expanded - Pirates, Toxin Warcasket, Eventide Warcasket, Shipcracker Warcasket, Overlord Warcasket, Hemophage Warcasket, Vanilla Furniture Expanded - Security, Reel's Turret Pipeline, Vanilla Factions Expanded - Medieval 2, Vanilla Weapons Expanded, Vanilla Weapons Expanded - Makeshift, Vanilla Weapons Expanded - Frontier, Non-Lethal: Re-Examined, Epochs - Pyrinth, Altered Carbon 2: ReSleeved, Genetics! Mushkin, Vanilla Factions Expanded - Settlers, Vanilla Factions Expanded - Tribals, Alpha Genes, Vanilla Weapons Expanded - Non-Lethal, Arsenal - Orbital Security, Ancient mining industry, Alpha Biomes, Vanilla Weapons Expanded - Heavy Weapons, [TW1.6]幻彩林地 Rainbow forest, Vanilla Factions Expanded - Deserters, VFE-Deserters: Remote Deadlife IED, Vanilla Factions Expanded - Empire, Vanilla Races Expanded - Waster, Vanilla Weapons Expanded - Laser, Laser Weapons: Re-Examined, Vanilla Weapons Expanded - Coilguns, Vanilla Weapons Expanded - Quickdraw, Mechanoid Upgrades, Security: Re-Examined, Progression: Furniture, As above, So below II, Ushankas Glittertech Expansion, Ushankas Biological Warfare, Fireworks, Bionic modularity, Vanilla Weapons Expanded - Tribal, Integrated Implants, Vanilla Weapons Expanded - Bioferrite, Biomes! Fossils, Too Many Mods - Compats and Rebalances
+Note : Defs du mod : 701 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 76
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 680 entrées en plus du mod seul
 Note : Aucun dossier Languages/English/Keyed dans le mod.
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
-   765  ResearchProjectDef
+   767  ResearchProjectDef
      7  ThingDef
      3  ResearchTabDef
 
 == Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
-  Toxin Warcasket/CombatExtended.xml: ToxinWarcasket.PatchOperationModActive
-  Toxin Warcasket/HazardVacuumResistance.xml: ToxinWarcasket.PatchOperationSetting
-  Toxin Warcasket/SpacerTier.xml: ToxinWarcasket.PatchOperationSetting
-  Toxin Warcasket/ToxinVacuumResistance.xml: ToxinWarcasket.PatchOperationSetting
-  Overlord Warcasket/CerebrexNodeArt.xml: OverlordWarcasket.PatchOperationSetting
   Altered Carbon 2: ReSleeved/Toggleable-Patches.xml: AlteredCarbon.AlteredCarbonSettingsWorker_General
-  Altered Carbon 2: ReSleeved/Toggleable-Patches.xml: ModSettingsFramework.PatchOperationModOption
   Altered Carbon 2: ReSleeved/Toggleable-Patches.xml: AlteredCarbon.AlteredCarbonSettingsWorker_SleeveGrowing
   Altered Carbon 2: ReSleeved/Toggleable-Patches.xml: AlteredCarbon.AlteredCarbonSettingsWorker_EditStack
-  Alpha Biomes/DesignatorsPatch.xml: AlphaBiomes.PatchOperationModOption
   Ancient mining industry/Buildings_Security.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Mechanoid Upgrades/RangedMechanoid_Turret.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Bionic modularity/Settings_Stuff.xml: BionicModularity.PatchOperation_SettingBool_UnBuyableModules
   Bionic modularity/Settings_Stuff.xml: BionicModularity.PatchOperation_SettingBool_AltJumpPack
   Bionic modularity/Settings_Stuff.xml: BionicModularity.PatchOperation_SettingBool_Omnimodularity
-  Too Many Mods - Compats and Rebalances/AA1A_EquipmentRebalance.xml: TooManyMods.PatchOperationIfToggled
-  Too Many Mods - Compats and Rebalances/AA1B_GeneRebalance.xml: TooManyMods.PatchOperationIfToggled
-  Too Many Mods - Compats and Rebalances/AA1C_TraitRebalance.xml: TooManyMods.PatchOperationIfToggled
-  Too Many Mods - Compats and Rebalances/AA1D1_ImplantRebalance.xml: TooManyMods.PatchOperationIfToggled
-  Too Many Mods - Compats and Rebalances/AA1D2_OtherRebalance.xml: TooManyMods.PatchOperationIfToggled
-  Too Many Mods - Compats and Rebalances/AA2A_Biocoding.xml: TooManyMods.PatchOperationIfToggled
-  Too Many Mods - Compats and Rebalances/AA2B_Techprint.xml: TooManyMods.PatchOperationIfToggled
-  Too Many Mods - Compats and Rebalances/AA3A_StrongerEnemies.xml: TooManyMods.PatchOperationIfToggled
-  Too Many Mods - Compats and Rebalances/AA3B_ShamblerXenotype.xml: TooManyMods.PatchOperationIfToggled
-  Too Many Mods - Compats and Rebalances/AA3C_MoodRebalance.xml: TooManyMods.PatchOperationIfToggled
-  Too Many Mods - Compats and Rebalances/AA4C_NameChange.xml: TooManyMods.PatchOperationIfToggled
-  Too Many Mods - Compats and Rebalances/AA5A_Wings.xml: TooManyMods.PatchOperationIfToggled
-  Too Many Mods - Compats and Rebalances/AA5B_Horns.xml: TooManyMods.PatchOperationIfToggled
-  Too Many Mods - Compats and Rebalances/AA5D_Tails.xml: TooManyMods.PatchOperationIfToggled
-  Too Many Mods - Compats and Rebalances/AA6A_FactionPatches.xml: TooManyMods.PatchOperationIfToggled
-  Too Many Mods - Compats and Rebalances/AA6B_ResearchMerging.xml: TooManyMods.PatchOperationIfToggled
-  Too Many Mods - Compats and Rebalances/AA6B_ResearchMerging2.xml: TooManyMods.PatchOperationIfToggled
-  Too Many Mods - Compats and Rebalances/AA6B_ResearchMerging3.xml: TooManyMods.PatchOperationIfToggled
-  Too Many Mods - Compats and Rebalances/AA6B_ResearchMerging4.xml: TooManyMods.PatchOperationIfToggled
-  Too Many Mods - Compats and Rebalances/AA7A_TableMerging.xml: TooManyMods.PatchOperationIfToggled
-  Too Many Mods - Compats and Rebalances/AA8_Storage.xml: TooManyMods.PatchOperationIfToggled
-  Too Many Mods - Compats and Rebalances/AA9_ModularBionics.xml: TooManyMods.PatchOperationIfToggled
-  Too Many Mods - Compats and Rebalances/AlphaGenes.xml: TooManyMods.PatchOperationIfToggled
-  Too Many Mods - Compats and Rebalances/AlphaGenes_BaSRaidCompat.xml: TooManyMods.PatchOperationIfToggled
-  Too Many Mods - Compats and Rebalances/AlphaGenes_NoCustomGenepacks.xml: TooManyMods.PatchOperationIfToggled
-  Too Many Mods - Compats and Rebalances/AlphaImplants.xml: TooManyMods.PatchOperationIfToggled
-  Too Many Mods - Compats and Rebalances/AncientUrbanRuins.xml: TooManyMods.PatchOperationIfToggled
-  Too Many Mods - Compats and Rebalances/BigAndSmall.xml: TooManyMods.PatchOperationIfToggled
-  Too Many Mods - Compats and Rebalances/BigAndSmall_HideBodySizeDescription.xml: TooManyMods.PatchOperationIfToggled
-  Too Many Mods - Compats and Rebalances/ReBuildDoorsAndCorners.xml: TooManyMods.PatchOperationIfToggled
-  Too Many Mods - Compats and Rebalances/ReSpliceCharmweavers.xml: TooManyMods.PatchOperationIfToggled
-  Too Many Mods - Compats and Rebalances/RimsenalFactions.xml: TooManyMods.PatchOperationIfToggled
-  Too Many Mods - Compats and Rebalances/VanillaFactionsExpandedClassical.xml: TooManyMods.PatchOperationIfToggled
-  Too Many Mods - Compats and Rebalances/VanillaFactionsExpandedTribals.xml: TooManyMods.PatchOperationIfToggled
-  Too Many Mods - Compats and Rebalances/VanillaPsycastsExpanded.xml: TooManyMods.PatchOperationIfToggled
-  Too Many Mods - Compats and Rebalances/VanillaQuestExpandedAncients.xml: TooManyMods.PatchOperationIfToggled
-  Too Many Mods - Compats and Rebalances/VanillaRacesExpandedStarjack.xml: TooManyMods.PatchOperationIfToggled
-  Too Many Mods - Compats and Rebalances/VanillaVehiclesExpanded.xml: TooManyMods.PatchOperationIfToggled
-  Too Many Mods - Compats and Rebalances/WVCXenotypesAndGenes_GenepackTweaks.xml: TooManyMods.PatchOperationIfToggled
-  Too Many Mods - Compats and Rebalances/ZZ8_GeneCategory.xml: TooManyMods.PatchOperationIfToggled
 
 == Types de def introuvables (DLL absente ?) ==
   VanillaMemesExpanded.SupportedDrinksForPreceptDefs (mod oskarpotocki.vfe.pirates) : type introuvable, repli sur les champs usuels
@@ -172,5 +125,3 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : VBGE_BaseOutlander (def KCSG.SettlementLayoutDef/TMM_BaseCorp)
   ParentName introuvable : VBGE_BaseOutlander (def KCSG.SettlementLayoutDef/TMM_FederationDefence)
   ParentName introuvable : VBGE_BaseEmpire (def KCSG.SettlementLayoutDef/TMM_SpacerExpedition)
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_Intro_Wimp.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_PawnLend.xml

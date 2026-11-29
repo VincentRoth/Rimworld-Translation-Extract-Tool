@@ -1,6 +1,7 @@
 ﻿Mod : Industrial Hardleather, Concrete and Cheese [talias.vfehardleatherconcrete]  — version jeu 1.6
 Entrées defs : 30, Keyed : 0
-Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Factions Expanded - Medieval 2, Vanilla Factions Expanded - Classical, Vanilla Cooking Expanded, Vanilla Expanded Framework
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Factions Expanded - Medieval 2, Vanilla Factions Expanded - Classical, Vanilla Cooking Expanded
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
 Note : Defs du mod : 30 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 30 entrées en plus du mod seul
 Note : Aucun dossier Languages/English/Keyed dans le mod.
@@ -10,20 +11,26 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
     24  PipeSystem.ProcessDef
      6  ThingDef
 
-== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
-  Industrial Hardleather, Concrete and Cheese/patches.xml: VEF.PatchOperationToggableSequence
-  Industrial Hardleather, Concrete and Cheese/cheese_processes.xml: XmlExtensions.Conditional  xpath=/Defs/ThingDef[defName="VCE_CheesePress"]
-
 == Types de def introuvables (DLL absente ?) ==
   AchievementsExpanded.AchievementTabDef (mod vanillaexpanded.vcooke) : type introuvable, repli sur les champs usuels
   AchievementsExpanded.AchievementDef (mod vanillaexpanded.vcooke) : type introuvable, repli sur les champs usuels
   VSE.Expertise.ExpertiseDef (mod vanillaexpanded.vcooke) : type introuvable, repli sur les champs usuels
 
 == Champs texte non marqués ignorés (top 40) ==
-       3  CompProperties_AdvancedResourceProcessor.notWorkingKey
-       2  CompProperties_AdvancedResourceProcessor.inProgressTexture
-       2  CompProperties_AdvancedResourceProcessor.finishedTexture
+      16  ProcessDef.noProperTempDestroyed
+      16  ProcessDef.noPowerDestroysMessage
+      16  ProcessDef.noPowerDestroysInitialWarning
+      16  ProcessDef.messageIfOutsideLightRangesWarning
+      16  ProcessDef.messageIfOutsideLightRanges
+      16  ProcessDef.messageIfRainingWarning
+      16  ProcessDef.messageIfRaining
+       6  CompProperties_AdvancedResourceProcessor.notWorkingKey
+       4  CompProperties_AdvancedResourceProcessor.inProgressTexture
+       4  CompProperties_AdvancedResourceProcessor.finishedTexture
 
 == Avertissements ==
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_Intro_Wimp.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_PawnLend.xml
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\ThingDef\leather_buildings.xml
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\ThingDef\concrete_buildings.xml
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\ThingDef\cheese_buildings.xml
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\PipeSystem.ProcessDef\leather_processes.xml
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\PipeSystem.ProcessDef\concrete_processes.xml

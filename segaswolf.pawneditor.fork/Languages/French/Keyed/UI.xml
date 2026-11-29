@@ -526,7 +526,8 @@
   <!-- EN: Show only shuffable backstories -->
   <PawnEditor.ShuffableOnly>Seulement les histoires tirables</PawnEditor.ShuffableOnly>
 
-  <!-- EN: Show only shuffable backstories, which are backstories used for generating random pawns. This excludes player-added backstories (from purchasing Name In Game DLC). -->
+  <!-- EN: Show only shuffable backstories, which are backstories used for generating random pawns. This excludes player-added backstories (from purchasing Name In Game DLC).  -->
+  <!-- Espaces à conserver : une espace à la fin (texte assemblé par le code) -->
   <!-- Contexte: Description / infobulle -->
   <PawnEditor.ShuffableOnlyDesc>N'affiche que les histoires tirables, utilisées pour générer des personnages au hasard. Exclut les histoires ajoutées par des joueurs (achat du DLC Name In Game). </PawnEditor.ShuffableOnlyDesc>
 
@@ -1577,5 +1578,50 @@
   <!-- EN: {0} (kept the one it clashed with) -->
   <!-- Conserver tels quels : {0} -->
   <PawnEditor.TraitKeptTargets>{0} (celui en conflit a été gardé)</PawnEditor.TraitKeptTargets>
+
+  <!-- EN: trait: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <PawnEditor.OneTrait>trait : {0}</PawnEditor.OneTrait>
+
+  <!-- EN: Right-click to reroll just this trait. -->
+  <PawnEditor.OneTrait.RightClick>Clic droit pour retirer au sort ce seul trait.</PawnEditor.OneTrait.RightClick>
+
+  <!-- EN: Pawn Editor: couldn't find another trait to replace {0}, so it was kept. -->
+  <!-- Conserver tels quels : {0} -->
+  <PawnEditor.OneTraitFailed>Pawn Editor : impossible de trouver un autre trait pour remplacer {0}, il a donc été conservé.</PawnEditor.OneTraitFailed>
+
+  <!-- EN: backstory - childhood only -->
+  <PawnEditor.ChildhoodBackstory>historique - enfance uniquement</PawnEditor.ChildhoodBackstory>
+
+  <!-- EN: backstory - adulthood only -->
+  <PawnEditor.AdulthoodBackstory>historique - âge adulte uniquement</PawnEditor.AdulthoodBackstory>
+
+  <!-- EN: Copy gear -->
+  <PawnEditor.CopyGear>Copier l'équipement</PawnEditor.CopyGear>
+
+  <!-- EN: Copied the gear of {PAWN_nameDef}. Paste it on another pawn from Gear > Quick actions. -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <PawnEditor.GearCopied>L'équipement de {PAWN_nameDef} a été copié. Collez-le sur un autre personnage depuis Équipement &gt; Actions rapides.</PawnEditor.GearCopied>
+
+  <!-- EN: Paste all gear from {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <PawnEditor.PasteGear>Coller tout l'équipement de {0}</PawnEditor.PasteGear>
+
+  <!-- EN: Paste {0} from {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <PawnEditor.PasteGearPart>Coller {0} de {1}</PawnEditor.PasteGearPart>
+
+  <!-- EN: Pasted gear from {0} onto {PAWN_nameDef}. -->
+  <!-- Conserver tels quels : {0} {PAWN_nameDef} -->
+  <PawnEditor.GearPasted>Équipement de {0} collé sur {PAWN_nameDef}.</PawnEditor.GearPasted>
+
+  <!-- EN: This replaces what {PAWN_nameDef} has there with copies of {0}'s gear. Gear changes can't be undone. -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <!-- Conserver tels quels : {PAWN_nameDef} {0} -->
+  <PawnEditor.PasteGear.Confirm>Cela remplace ce que {PAWN_nameDef} porte à cet endroit par des copies de l'équipement de {0}. Les modifications d'équipement sont irréversibles.</PawnEditor.PasteGear.Confirm>
+
+  <!-- EN: Rimpsyche: edit this pawn's personality in Rimpsyche's own window. Blueprints and duplicates keep the personality. -->
+  <!-- Contexte: Infobulle -->
+  <PawnEditor.RimPsyche.Tip>Rimpsyche : modifiez la personnalité de ce personnage dans la fenêtre propre à Rimpsyche. Les plans et les doublons conservent la personnalité.</PawnEditor.RimPsyche.Tip>
 
 </LanguageData>

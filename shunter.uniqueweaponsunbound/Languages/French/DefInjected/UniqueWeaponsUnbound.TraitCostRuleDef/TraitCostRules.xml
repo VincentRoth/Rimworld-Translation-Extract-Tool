@@ -6,7 +6,7 @@
   <!-- Limite: ~35 car. (EN: 25) max=35 -->
   <UWU_BaseCostFromTechLevel.label>TODO</UWU_BaseCostFromTechLevel.label>
 
-  <!-- EN: Provides a fallback base cost derived from the weapon's tech level. Ensures all weapons have a customization cost even if they lack a craftable recipe. Neolithic uses wood, medieval uses steel, industrial uses steel and components, and spacer and above use plasteel and advanced components -->
+  <!-- EN: Provides a fallback base cost derived from the weapon's tech level. Ensures all weapons have a customization cost even if they lack a craftable recipe. Neolithic uses wood, medieval uses steel, industrial uses steel and components, and spacer and above use plasteel and advanced components. -->
   <!-- Contexte: Description / infobulle - longueur libre -->
   <UWU_BaseCostFromTechLevel.description>TODO</UWU_BaseCostFromTechLevel.description>
 
@@ -51,7 +51,7 @@
   <!-- Limite: ~28 car. (EN: 20) max=28 -->
   <UWU_ToxSwap.label>TODO</UWU_ToxSwap.label>
 
-  <!-- EN: Replaces components with herbal medicine (3x the component count), reflecting the organic toxins needed. Weapons whose costs carry no components instead add herbal medicine scaled to the weapon's crafting complexity. -->
+  <!-- EN: Replaces components with three times as much herbal medicine, reflecting the organic toxins needed. Weapons whose costs carry no components instead add herbal medicine scaled to the weapon's crafting complexity. -->
   <!-- Contexte: Description / infobulle - longueur libre -->
   <UWU_ToxSwap.description>TODO</UWU_ToxSwap.description>
 
@@ -60,7 +60,7 @@
   <!-- Limite: ~35 car. (EN: 25) max=35 -->
   <UWU_IncendiarySwap.label>TODO</UWU_IncendiarySwap.label>
 
-  <!-- EN: Replaces components with chemfuel (10x the component count), reflecting the volatile fuel needed. Advanced components count as components here. Weapons whose costs carry no components instead add chemfuel scaled to the weapon's crafting complexity. -->
+  <!-- EN: Replaces components with ten times as much chemfuel, reflecting the volatile fuel needed. Advanced components count as components here. Weapons whose costs carry no components instead add chemfuel scaled to the weapon's crafting complexity. -->
   <!-- Contexte: Description / infobulle - longueur libre -->
   <UWU_IncendiarySwap.description>TODO</UWU_IncendiarySwap.description>
 
@@ -96,7 +96,7 @@
   <!-- Limite: ~30 car. (EN: 21) max=30 -->
   <UWU_HeavyScrap.label>TODO</UWU_HeavyScrap.label>
 
-  <!-- EN: Replaces all costs with a single steel slag chunk. Scrap modifications are crude and cheap — just bolt on some junk. -->
+  <!-- EN: Replaces all costs with a single steel slag chunk. Scrap modifications are crude and cheap, so bolted-on junk is all it takes. -->
   <!-- Contexte: Description / infobulle - longueur libre -->
   <UWU_HeavyScrap.description>TODO</UWU_HeavyScrap.description>
 
@@ -195,7 +195,7 @@
   <!-- Limite: ~36 car. (EN: 26) max=36 -->
   <UWU_MaterialOverride.label>TODO</UWU_MaterialOverride.label>
 
-  <!-- EN: Detects material names in the trait label (e.g. "gold" in "Gold Inlay") and replaces raw resource costs with an equal market value of that material. Acts as a catch-all for traits without a specific thematic rule. -->
+  <!-- EN: Detects a material named in the trait label, such as the gold in gold inlay, and replaces raw resource costs with an equal market value of that material. Acts as a catch-all for traits without a specific thematic rule. -->
   <!-- Contexte: Description / infobulle - longueur libre -->
   <UWU_MaterialOverride.description>TODO</UWU_MaterialOverride.description>
 

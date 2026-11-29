@@ -12,25 +12,18 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
      2  StyleCategoryDef
 
 == Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
-  Alpha Crafts/DropdownModePatch.xml: AlphaCrafts.PatchOperation_Dropdown
-  Alpha Biomes/DesignatorsPatch.xml: AlphaBiomes.PatchOperationModOption
   Ancient urban ruins/InventoryStockGroup.xml: AncientMarket_Libraray.PatchOperationConditionModSetting
   Ancient urban ruins/PatchesReplace.xml: AncientMarket_Libraray.PatchOperationConditionModSetting
   Ancient urban ruins/Weapons_Guns.xml: CombatExtended.PatchOperationMakeGunCECompatible
   ReBuild: Doors and Corners/Options_Patches_Doors.xml: ModSettingsFramework.PatchOperationModOption
   ReBuild: Doors and Corners/Options_Patches_Floor.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/TerrainDef[@Name="RB_TileGrateMetalBase" or defName="RB_SterileGrateTile"]/pathCost
-  ReBuild: Doors and Corners/Options_Patches_General.xml: ModSettingsFramework.PatchOperationModOption
   ReBuild: Doors and Corners/Options_Patches_Walls.xml: ModSettingsFramework.PatchOperationRadioButtons
   ReBuild: Doors and Corners/Options_Patches_Walls.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/ThingDef[defName="RB_OverwallArmor"]/statBases/MaxHitPoints
-  ReBuild: Doors and Corners/Options_Patches_Walls.xml: ModSettingsFramework.PatchOperationModOption
   ReBuild: Doors and Corners/Options_Patches_Walls.xml: ReBuildDoorsAndCorners.ReBuild_DiagonalWallToggles
   ReBuild: Doors and Corners/Anomaly-Toggleable-Patches.xml: ModSettingsFramework.PatchOperationModOption
-  ReBuild: Doors and Corners/Toggleable-Patches_DubsSkylights.xml: ModSettingsFramework.PatchOperationModOption
-  ReBuild: Doors and Corners/Toggleable-Patches_RaiseTheRoof.xml: ModSettingsFramework.PatchOperationModOption
   Gulden Biome (Continued)/BerryFungusPatch.xml: GuldenBiome.FungusIsFungus  xpath=Defs/ThingDef[defName="GuldenRawFungus"]/ingestible/foodType
   Gulden Biome (Continued)/LockAurelianStonePatch.xml: GuldenBiome.LockAurelianPatch  xpath=Defs/ThingDef[defName="AurelianStone"]/building
   Gulden Biome (Continued)/LockAurelianStonePatch.xml: GuldenBiome.LockAurelianPatch  xpath=Defs/BiomeDef[defName="TemperateGuldenForest"]/extraRockTypes
-  Flooring Floors/Groups.xml: XmlExtensions.OptionalPatch
 
 == Types de def introuvables (DLL absente ?) ==
   VEF.Buildings.HiddenDesignatorsDef (mod cruesoe.progressionlessfurniture) : type introuvable, repli sur les champs usuels
@@ -57,34 +50,6 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : 556x45mmNATOBase (def ThingDef/Ammo_556x45mmNATO_SSAAP)
   ParentName introuvable : Base556x45mmNATOBullet (def ThingDef/Bullet_556x45mmNATO_SSAAP)
   ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_556x45mmNATO_SSAAP)
-  ParentName introuvable : ROM_RawCHFoodBase (def ThingDef/GR_ROM_RawCHFood_FormlessMeat)
-  ParentName introuvable : RB_ResearchPapersBase (def ThingDef/RB_ResearchPapersBaseGenetic)
-  ParentName introuvable : RB_BeeBase (def ThingDef/RB_OrganicBeeBase)
-  ParentName introuvable : RB_BeeBase (def ThingDef/RB_CattleBeeBase)
-  ParentName introuvable : RB_BeeBase (def ThingDef/RB_CluckingBeeBase)
-  ParentName introuvable : RB_BeeBase (def ThingDef/RB_ExplodingBeeBase)
-  ParentName introuvable : RB_BeeBase (def ThingDef/RB_HornedBeeBase)
-  ParentName introuvable : RB_BeeBase (def ThingDef/RB_HoundBeeBase)
-  ParentName introuvable : RB_BeeBase (def ThingDef/RB_HybernatingBeeBase)
-  ParentName introuvable : RB_BeeBase (def ThingDef/RB_MegaspideryBeeBase)
-  ParentName introuvable : RB_BeeBase (def ThingDef/RB_MousyBeeBase)
-  ParentName introuvable : RB_BeeBase (def ThingDef/RB_PurringBeeBase)
-  ParentName introuvable : RB_BeeBase (def ThingDef/RB_ScalyBeeBase)
-  ParentName introuvable : RB_CombBase (def ThingDef/RB_Organic_Honeycomb)
-  ParentName introuvable : RB_CombBase (def ThingDef/RB_Cattle_Honeycomb)
-  ParentName introuvable : RB_CombBase (def ThingDef/RB_Clucking_Honeycomb)
-  ParentName introuvable : RB_CombBase (def ThingDef/RB_Exploding_Honeycomb)
-  ParentName introuvable : RB_CombBase (def ThingDef/RB_Horned_Honeycomb)
-  ParentName introuvable : RB_CombBase (def ThingDef/RB_Hound_Honeycomb)
-  ParentName introuvable : RB_CombBase (def ThingDef/RB_Hybernating_Honeycomb)
-  ParentName introuvable : RB_CombBase (def ThingDef/RB_Megaspidery_Honeycomb)
-  ParentName introuvable : RB_CombBase (def ThingDef/RB_Mousy_Honeycomb)
-  ParentName introuvable : RB_CombBase (def ThingDef/RB_Purring_Honeycomb)
-  ParentName introuvable : RB_CombBase (def ThingDef/RB_Scaly_Honeycomb)
-  ParentName introuvable : RB_HoneyBase (def ThingDef/RB_GeneticHoney)
-  ParentName introuvable : RB_BeesWaxBase (def ThingDef/RB_Genewax)
-  ParentName introuvable : AdaptiveStorageMinifiableBase (def ThingDef/PFS_Shelf)
-  ParentName introuvable : AdaptiveStorageMinifiableBase (def ThingDef/PFS_DisplayPod)
   ParentName introuvable : GothicDimondsTile (def TerrainDef/Tile_DimondAurelian)
   ParentName introuvable : GothicRosetteTile (def TerrainDef/Tile_RosetteAurelian)
   ParentName introuvable : GothicSmallStarsTile (def TerrainDef/Tile_SmallStarsAurelian)
@@ -128,6 +93,37 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : OutlandWeaveTriangleBase (def TerrainDef/Outland_WeaveTriangle_Aurelian)
   ParentName introuvable : RG_BoulderRockMediumBase (def ThingDef/RG_BoulderRockMediumAurelianStone)
   ParentName introuvable : RG_BoulderRockLargeBase (def ThingDef/RG_BoulderRockLargeAurelianStone)
+  ParentName introuvable : ROM_RawCHFoodBase (def ThingDef/GR_ROM_RawCHFood_FormlessMeat)
+  ParentName introuvable : RB_ResearchPapersBase (def ThingDef/RB_ResearchPapersBaseGenetic)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_OrganicBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_CattleBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_CluckingBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_ExplodingBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_HornedBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_HoundBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_HybernatingBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_MegaspideryBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_MousyBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_PurringBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_ScalyBeeBase)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Organic_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Cattle_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Clucking_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Exploding_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Horned_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Hound_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Hybernating_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Megaspidery_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Mousy_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Purring_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Scaly_Honeycomb)
+  ParentName introuvable : RB_HoneyBase (def ThingDef/RB_GeneticHoney)
+  ParentName introuvable : RB_BeesWaxBase (def ThingDef/RB_Genewax)
+  ParentName introuvable : AdaptiveStorageMinifiableBase (def ThingDef/PFS_Shelf)
+  ParentName introuvable : AdaptiveStorageMinifiableBase (def ThingDef/PFS_DisplayPod)
+  ParentName introuvable : AdaptiveStorageBase (def ThingDef/PFK_AdaptiveClothingRack)
+  ParentName introuvable : LWM_DeepStorage (def ThingDef/PFK_DeepShelfSmall)
+  ParentName introuvable : LWM_DeepStorage (def ThingDef/PFK_DeepClothingRack)
   ParentName introuvable : BeddingBase (def ThingDef/TripleBedding)
   ParentName introuvable : BeddingBase (def ThingDef/QuadBedding)
   ParentName introuvable : BeddingBase (def ThingDef/PentaBedding)
@@ -136,6 +132,3 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : BlanketBase (def ThingDef/TripleRoyalBlanket)
   ParentName introuvable : BlanketBase (def ThingDef/QuadRoyalBlanket)
   ParentName introuvable : BlanketBase (def ThingDef/PentaRoyalBlanket)
-  ParentName introuvable : AdaptiveStorageBase (def ThingDef/PFK_AdaptiveClothingRack)
-  ParentName introuvable : LWM_DeepStorage (def ThingDef/PFK_DeepShelfSmall)
-  ParentName introuvable : LWM_DeepStorage (def ThingDef/PFK_DeepClothingRack)

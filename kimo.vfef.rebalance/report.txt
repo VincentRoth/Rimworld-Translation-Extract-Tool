@@ -13,16 +13,17 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
 == Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
   ReBuild: Doors and Corners/Options_Patches_Doors.xml: ModSettingsFramework.PatchOperationModOption
   ReBuild: Doors and Corners/Options_Patches_Floor.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/TerrainDef[@Name="RB_TileGrateMetalBase" or defName="RB_SterileGrateTile"]/pathCost
-  ReBuild: Doors and Corners/Options_Patches_General.xml: ModSettingsFramework.PatchOperationModOption
   ReBuild: Doors and Corners/Options_Patches_Walls.xml: ModSettingsFramework.PatchOperationRadioButtons
   ReBuild: Doors and Corners/Options_Patches_Walls.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/ThingDef[defName="RB_OverwallArmor"]/statBases/MaxHitPoints
-  ReBuild: Doors and Corners/Options_Patches_Walls.xml: ModSettingsFramework.PatchOperationModOption
   ReBuild: Doors and Corners/Options_Patches_Walls.xml: ReBuildDoorsAndCorners.ReBuild_DiagonalWallToggles
   ReBuild: Doors and Corners/Anomaly-Toggleable-Patches.xml: ModSettingsFramework.PatchOperationModOption
-  ReBuild: Doors and Corners/Toggleable-Patches_DubsSkylights.xml: ModSettingsFramework.PatchOperationModOption
-  ReBuild: Doors and Corners/Toggleable-Patches_RaiseTheRoof.xml: ModSettingsFramework.PatchOperationModOption
   Dubs Bad Hygiene/HygienePatches.xml: DubsBadHygiene.PatchOperationAddDesignator  xpath=*/DesignationCategoryDef[defName = "Temperature"]/specialDesignatorClasses
 
-== Avertissements ==
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_Intro_Wimp.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_PawnLend.xml
+== Champs texte non marqués ignorés (top 40) ==
+      24  ProcessDef.noProperTempDestroyed
+      24  ProcessDef.noPowerDestroysMessage
+      24  ProcessDef.noPowerDestroysInitialWarning
+      24  ProcessDef.messageIfOutsideLightRangesWarning
+      24  ProcessDef.messageIfOutsideLightRanges
+      24  ProcessDef.messageIfRainingWarning
+      24  ProcessDef.messageIfRaining

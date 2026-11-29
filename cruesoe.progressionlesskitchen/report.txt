@@ -11,12 +11,6 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
     20  ThingDef
      7  RecipeDef
 
-== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
-  Vanilla Fishing Expanded/UseWorktypePatch.xml: VCE_Fishing.PatchOperationModOption
-  Industrial Hardleather, Concrete and Cheese/patches.xml: VEF.PatchOperationToggableSequence
-  Industrial Hardleather, Concrete and Cheese/cheese_processes.xml: XmlExtensions.Conditional  xpath=/Defs/ThingDef[defName="VCE_CheesePress"]
-  Alpha Crafts/DropdownModePatch.xml: AlphaCrafts.PatchOperation_Dropdown
-
 == Types de def introuvables (DLL absente ?) ==
   ProcessorFramework.ProcessDef (mod cruesoe.progressionlesskitchen) : type introuvable, repli sur les champs usuels
   AchievementsExpanded.AchievementTabDef (mod vanillaexpanded.vcooke) : type introuvable, repli sur les champs usuels
@@ -135,45 +129,4 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : VRE_EvolutionGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_MechanoidRendingClaws)
   ParentName introuvable : VRE_MutationGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_EcholocativeFeedbackLoop)
   ParentName introuvable : VRE_MutationGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_PhotosensitiveExoskeleton)
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchProjectDef\Patches_Core Research Projects.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchProjectDef\Patches_clocks_researchproject.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchProjectDef\Patches_royalty_researchprojects.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchProjectDef\Patches_Biotech_ResearchProjects.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchProjectDef\Patches_steves doors research project.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchProjectDef\Patches_vefurniture_researchprojects.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchProjectDef\Patches_appliances_researchprojects.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchProjectDef\Patches_ballgames_researchprojects.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchProjectDef\Patches_MergedResearch.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchProjectDef\Patches_Advanced Warcasket Sets.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchProjectDef\Patches_Core Projects.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchProjectDef\Patches_Multibarrel Child Projects.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchProjectDef\Patches_Rocketswarm Child Projects.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchProjectDef\Patches_Warcasket Weapon Projects.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchProjectDef\Patches_VFE Security Charge Projects.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchProjectDef\Patches_VFE Security Projects.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchProjectDef\Patches_VFE Medieval 2 Projects.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchProjectDef\Patches_Medieval Overhaul Mace Projects.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchProjectDef\Patches_Medieval Overhaul Projects.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchProjectDef\Patches_Biotech Projects.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchProjectDef\Patches_VE Weapons Projects.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchProjectDef\Patches_VE Weapons Spacer Projects.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchProjectDef\Patches_VWE Frontier Projects.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchProjectDef\Patches_Roo Satyr Projects.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchProjectDef\Patches_VWE Tribal Projects.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchProjectDef\Patches_Firefoam Things Projects.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchProjectDef\Patches_VWE Non-Lethal Projects.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchProjectDef\Patches_Orbital Security Projects.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchProjectDef\Patches_Advanced Armaments Projects.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchProjectDef\Patches_Arsenal Orbital Security Projects.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchProjectDef\Patches_Ion Weaponry Projects.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchProjectDef\Patches_Pulse Weaponry Projects.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchProjectDef\Patches_Phase Weaponry Projects.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchProjectDef\Patches_Impact Weaponry Projects.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchProjectDef\Patches_Spacer Arsenal Projects.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchProjectDef\Patches_VWE Laser Projects.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchProjectDef\Patches_Laser Re-Examined Projects.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchProjectDef\Patches_VWE Coilguns Projects.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchProjectDef\Patches_VWE Quickdraw Projects.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_Intro_Wimp.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_PawnLend.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\BodyPartGroupDef\Patches_BodyPartGroups.xml
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\ThingDef\Patches_cheese_buildings.xml

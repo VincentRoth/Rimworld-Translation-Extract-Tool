@@ -1,6 +1,7 @@
 ﻿Mod : All Production Gives XP [kattalisk.allproductionxp]  — version jeu 1.6
 Entrées defs : 22, Keyed : 0
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Fortifications - Industrial, Dubs Bad Hygiene, Vanilla Plants Expanded - More Plants, Vanilla Gravship Expanded - Chapter 1
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
 Note : Defs du mod : 22 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 13 entrées en plus du mod seul
 Note : Aucun dossier Languages/English/Keyed dans le mod.
@@ -10,17 +11,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
     22  XmlExtensions.SettingsMenuDef
 
 == Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
-  All Production Gives XP/ChemfuelPatch.xml: XmlExtensions.OptionalPatch
-  All Production Gives XP/SmeltingPatch.xml: XmlExtensions.OptionalPatch
-  All Production Gives XP/StonecuttingPatch.xml: XmlExtensions.OptionalPatch
-  Fortifications - Industrial/XMLEPatch.xml: XmlExtensions.OptionalPatch
   Dubs Bad Hygiene/HygienePatches.xml: DubsBadHygiene.PatchOperationAddDesignator  xpath=*/DesignationCategoryDef[defName = "Temperature"]/specialDesignatorClasses
-  All Production Gives XP/ClothCraftingPatch.xml: XmlExtensions.OptionalPatch
-  All Production Gives XP/DBHCraftingPatch.xml: XmlExtensions.OptionalPatch
-  All Production Gives XP/FTCraftingPatch.xml: XmlExtensions.OptionalPatch
-  All Production Gives XP/AstrofuelPatch.xml: XmlExtensions.OptionalPatch
-  All Production Gives XP/SteelCraftingPatch.xml: XmlExtensions.OptionalPatch
-  All Production Gives XP/CanolaPatch.xml: XmlExtensions.OptionalPatch
 
 == Types de def introuvables (DLL absente ?) ==
   CombatExtended.AmmoSetDef (mod aoba.fortress.industrial) : type introuvable, repli sur les champs usuels
@@ -29,9 +20,9 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   VSE.Expertise.ExpertiseDef (mod vanillaexpanded.gravship) : type introuvable, repli sur les champs usuels
 
 == Champs texte non marqués ignorés (top 40) ==
-      25  SettingContainer.key
-      25  KeyedSettingContainer.defaultValue
-       2  SettingsMenuDef.modId
+      44  SettingContainer.key
+      44  KeyedSettingContainer.defaultValue
+       3  SettingsMenuDef.modId
 
 == Avertissements ==
   ParentName introuvable : BaseExplosiveBullet (def ThingDef/BaseFT105mmHowitzerShell)
@@ -75,10 +66,3 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_37x223mmR_AP-HE)
   ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_37x223mmR_Incendiary)
   ParentName introuvable : BiomesCore_FloatingGarden (def TerrainDef/FloatinggardenConcrete)
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_Intro_Wimp.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_PawnLend.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ThingDef\Patches_FT_Security_AutoTurrets_CE.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ThingDef\Patches_FT_Security_Deployable_CE.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ThingDef\Patches_FT_Security_Heavy_CE.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ThingDef\Patches_FT_Security_Light_CE.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ThingDef\Patches_FT_Security_Medium_CE.xml

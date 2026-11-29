@@ -1,12 +1,12 @@
 ﻿Mod : Vanilla Psycasts Expanded [vanillaexpanded.vpsycastse]  — version jeu 1.6
-Entrées defs : 864, Keyed : 120
+Entrées defs : 1014, Keyed : 120
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Armour Expanded
-Note : Defs du mod : 864 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Defs du mod : 1014 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
-   302  VEF.Abilities.AbilityDef
+   452  VEF.Abilities.AbilityDef
    185  HediffDef
    104  ThingDef
     90  PawnKindDef
@@ -42,6 +42,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
 
 == Champs texte non marqués ignorés (top 40) ==
      300  AbilityDef.iconPath
+     264  SubSoundDef.name
       58  SymbolDef.thing
       30  PsycasterPathDef.background
       30  PsycasterPathDef.altBackground
@@ -56,6 +57,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
        6  CompProperties_DiseaseImmunity.hediffsToRemove
        4  ExpandableGraphicData.texPath
        4  ExpandableGraphicData.texPathFadeOut
+       4  SkyfallerProperties.shadow
        4  CompProperties_BreakLink.gizmoImage
        4  CompProperties_BreakLink.gizmoLabel
        4  CompProperties_BreakLink.gizmoDesc

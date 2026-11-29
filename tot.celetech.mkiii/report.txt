@@ -41,14 +41,17 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   MuzzleFlash.MuzzleFlashDef (mod tot.celetech.mkiii) : type introuvable, repli sur les champs usuels
 
 == Champs texte non marqués ignorés (top 40) ==
+     142  SubSoundDef.name
       86  CompProperties_WeaponRenderStatic.TexturePath_Camo
       84  CompProperties_WeaponRenderStatic.TexturePath
+      78  CompProperties_WeaponMag.reloadRingTexture
       56  CompProperties_AnimatedDraw_Projectile.texturePath
       52  CompProperties_AccessoryHolder.allowedAccessoryDefs
       50  ModExtension_AccessoryVisual.mountedTexPath
       40  AccessorySlotProps.allowedDefs
       34  StockGenerator_BuyTradeTag.tag
       22  AccessorySlotProps.factoryDefaultDef
+      11  SkyfallerProperties.shadow
       11  CompProperties_AnimatedDraw_Projectile_Inregular.texturePath
       10  CompProperties_DrawTurretBarrel.SoundReloading
       10  TurretUpgradeDef.iconPath
@@ -71,16 +74,13 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
        6  RecipeDef.incompatibleWithHediffTags
        6  CompProperties_WeaponRenderDynamic.TexturePath
        4  TurretExtension_CMC.turrettopspritePath
-       3  SkyfallerProperties.shadow
        3  CompProperties_DrawTurretBarrelCE.SoundReloading
        2  AbilityDef.warmupMoteSocialSymbol
        2  CompProperties_ApparelHediffAdder.UIPath
        2  CompProperties_ApparelHediffAdder.HediffName
-       2  CompProperties_Explosive.extraInspectStringKey
-       2  CompProperties_FullProjectileInterceptor.gizmoTipKey
-       2  StockGenerator_CMCClones.apparelDefNames
-       2  CompProperties_SecondaryAmmo.mainCommandIcon
-       2  CompProperties_SecondaryAmmo.secondaryCommandIcon
+       2  CompProperties_CMCShield.baseBubbleTexPath
+       2  CompProperties_CMCShield.shieldMainTexPath
+       2  CompProperties_CMCShield.breakHediffDefName
 
 == Avertissements ==
   ParentName introuvable : Base50mmRocket (def ThingDef/Bullet_50mmRocket_HE_ForFourPropeller_ExtraWeapon_Rocket_Weapon)

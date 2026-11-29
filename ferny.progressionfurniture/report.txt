@@ -15,26 +15,18 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
 == Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
   ReBuild: Doors and Corners/Options_Patches_Doors.xml: ModSettingsFramework.PatchOperationModOption
   ReBuild: Doors and Corners/Options_Patches_Floor.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/TerrainDef[@Name="RB_TileGrateMetalBase" or defName="RB_SterileGrateTile"]/pathCost
-  ReBuild: Doors and Corners/Options_Patches_General.xml: ModSettingsFramework.PatchOperationModOption
   ReBuild: Doors and Corners/Options_Patches_Walls.xml: ModSettingsFramework.PatchOperationRadioButtons
   ReBuild: Doors and Corners/Options_Patches_Walls.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/ThingDef[defName="RB_OverwallArmor"]/statBases/MaxHitPoints
-  ReBuild: Doors and Corners/Options_Patches_Walls.xml: ModSettingsFramework.PatchOperationModOption
   ReBuild: Doors and Corners/Options_Patches_Walls.xml: ReBuildDoorsAndCorners.ReBuild_DiagonalWallToggles
   ReBuild: Doors and Corners/Anomaly-Toggleable-Patches.xml: ModSettingsFramework.PatchOperationModOption
-  ReBuild: Doors and Corners/Toggleable-Patches_DubsSkylights.xml: ModSettingsFramework.PatchOperationModOption
-  ReBuild: Doors and Corners/Toggleable-Patches_RaiseTheRoof.xml: ModSettingsFramework.PatchOperationModOption
-  ReGrowth 2/General-Patches.xml: ModSettingsFramework.PatchOperationModOption
   ReGrowth 2/General-Patches.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/JoyGiverDef[defName="RG_BatheJoyGiver"]/baseChance
-  ReGrowth 2/Retexture-Patches.xml: ModSettingsFramework.PatchOperationModOption
+  ReGrowth 2/General-Patches.xml: ModSettingsFramework.PatchOperationModOption
   ReGrowth 2/Special-Patches.xml: ReGrowthCore.ReGrowthCore_SmartFarming
   ReGrowth 2/Special-Patches.xml: ReGrowthCore.ReGrowthCore_PerspectiveOres
   ReGrowth 2/Special-Patches.xml: ReGrowthCore.ReGrowthCore_MakeCamp
   ReGrowth 2/Special-Patches.xml: ReGrowthCore.ReGrowthCore_WeatherStates
-  ReGrowth 2/Special-Patches.xml: ReGrowthCore.ReGrowthCore_ScatteredFlames
-  ReGrowth 2/VisualEffects-Patches.xml: ModSettingsFramework.PatchOperationModOption
   ReGrowth 2/VisualEffects-Patches.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/ThingDef[@Name="RG_BaseFilthLeaves"]/statBases/Beauty
   ReGrowth 2/VisualEffects-Patches.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/ThingDef[@Name="RG_BaseFilthLeaves"]/statBases/BeautyOutdoors
-  ReGrowth 2/VisualEffects-Patches.xml: ReGrowthCore.ReGrowthCore_SimpleFX
   ReGrowth 2/VisualEffects-Patches.xml: ReGrowthCore.ReGrowthCore_SnowOnWalls
   ReGrowth 2/VisualEffects-Patches.xml: ReGrowthCore.ReGrowthCore_Puddles
   Gulden Biome (Continued)/BerryFungusPatch.xml: GuldenBiome.FungusIsFungus  xpath=Defs/ThingDef[defName="GuldenRawFungus"]/ingestible/foodType
@@ -43,9 +35,6 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   Ancient urban ruins/InventoryStockGroup.xml: AncientMarket_Libraray.PatchOperationConditionModSetting
   Ancient urban ruins/PatchesReplace.xml: AncientMarket_Libraray.PatchOperationConditionModSetting
   Ancient urban ruins/Weapons_Guns.xml: CombatExtended.PatchOperationMakeGunCECompatible
-  Alpha Crafts/DropdownModePatch.xml: AlphaCrafts.PatchOperation_Dropdown
-  Alpha Biomes/DesignatorsPatch.xml: AlphaBiomes.PatchOperationModOption
-  Flooring Floors/Groups.xml: XmlExtensions.OptionalPatch
 
 == Types de def introuvables (DLL absente ?) ==
   VFETribals.TribalResearchProjectDef (mod ferny.progressionfurniture) : type introuvable, repli sur les champs usuels

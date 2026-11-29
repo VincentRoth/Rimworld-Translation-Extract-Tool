@@ -15,33 +15,19 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
      1  TraderKindDef
 
 == Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
-  ReGrowth 2/General-Patches.xml: ModSettingsFramework.PatchOperationModOption
   ReGrowth 2/General-Patches.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/JoyGiverDef[defName="RG_BatheJoyGiver"]/baseChance
-  ReGrowth 2/Retexture-Patches.xml: ModSettingsFramework.PatchOperationModOption
+  ReGrowth 2/General-Patches.xml: ModSettingsFramework.PatchOperationModOption
   ReGrowth 2/Special-Patches.xml: ReGrowthCore.ReGrowthCore_SmartFarming
   ReGrowth 2/Special-Patches.xml: ReGrowthCore.ReGrowthCore_PerspectiveOres
   ReGrowth 2/Special-Patches.xml: ReGrowthCore.ReGrowthCore_MakeCamp
   ReGrowth 2/Special-Patches.xml: ReGrowthCore.ReGrowthCore_WeatherStates
-  ReGrowth 2/Special-Patches.xml: ReGrowthCore.ReGrowthCore_ScatteredFlames
-  ReGrowth 2/VisualEffects-Patches.xml: ModSettingsFramework.PatchOperationModOption
   ReGrowth 2/VisualEffects-Patches.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/ThingDef[@Name="RG_BaseFilthLeaves"]/statBases/Beauty
   ReGrowth 2/VisualEffects-Patches.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/ThingDef[@Name="RG_BaseFilthLeaves"]/statBases/BeautyOutdoors
-  ReGrowth 2/VisualEffects-Patches.xml: ReGrowthCore.ReGrowthCore_SimpleFX
   ReGrowth 2/VisualEffects-Patches.xml: ReGrowthCore.ReGrowthCore_SnowOnWalls
   ReGrowth 2/VisualEffects-Patches.xml: ReGrowthCore.ReGrowthCore_Puddles
-  Vehicle Framework/Paratroopers.xml: Vehicles.PatchOperationFeature
-  Vehicle Framework/VehicleTraderStock.xml: Vehicles.PatchOperationFeature
-  Alpha Biomes/DesignatorsPatch.xml: AlphaBiomes.PatchOperationModOption
   Gulden Biome (Continued)/BerryFungusPatch.xml: GuldenBiome.FungusIsFungus  xpath=Defs/ThingDef[defName="GuldenRawFungus"]/ingestible/foodType
   Gulden Biome (Continued)/LockAurelianStonePatch.xml: GuldenBiome.LockAurelianPatch  xpath=Defs/ThingDef[defName="AurelianStone"]/building
   Gulden Biome (Continued)/LockAurelianStonePatch.xml: GuldenBiome.LockAurelianPatch  xpath=Defs/BiomeDef[defName="TemperateGuldenForest"]/extraRockTypes
-  Big and Small - Framework/AndroidFuelDefs.xml: BigAndSmall.PatchOp_RobotsEnabled
-  Big and Small - Framework/AndroidFuelPatches.xml: BigAndSmall.PatchOp_RobotsEnabled
-  Big and Small - Framework/AndroidRecharger.xml: BigAndSmall.PatchOp_RobotsEnabled
-  Big and Small - Framework/Bionics_Legs.xml: BigAndSmall.PatchOp_AddBionics
-  Big and Small - Framework/Bionics_Spines.xml: BigAndSmall.PatchOp_AddBionics
-  Big and Small - Framework/FantasyRenamed.xml: BigAndSmall.PatchOp_SciFiEnabled
-  Big and Small - Framework/FantasyRenamed.xml: BigAndSmall.PatchOp_FantasyEnabled
   Ancient urban ruins/InventoryStockGroup.xml: AncientMarket_Libraray.PatchOperationConditionModSetting
   Ancient urban ruins/PatchesReplace.xml: AncientMarket_Libraray.PatchOperationConditionModSetting
   Ancient urban ruins/Weapons_Guns.xml: CombatExtended.PatchOperationMakeGunCECompatible
@@ -71,6 +57,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
 == Champs texte non marqués ignorés (top 40) ==
       16  ReplaceData.replace
       16  ReplaceData.with
+       2  SubSoundDef.name
 
 == Avertissements ==
   ParentName introuvable : VWEL_Bullet_LaserGeneric (def ThingDef/VWEP_Bullet_WarcasketSalvagedLaserEradicator)
@@ -131,8 +118,3 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : 556x45mmNATOBase (def ThingDef/Ammo_556x45mmNATO_SSAAP)
   ParentName introuvable : Base556x45mmNATOBullet (def ThingDef/Bullet_556x45mmNATO_SSAAP)
   ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_556x45mmNATO_SSAAP)
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchProjectDef\Patches_ResearchProjects_5_Ship.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ThingDef\Patches_Buildings_Ship.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_Intro_Wimp.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_PawnLend.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ScenarioDef\Patches_vfe ancients patch.xml

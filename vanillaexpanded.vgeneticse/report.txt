@@ -1,7 +1,7 @@
 ﻿Mod : Vanilla Genetics Expanded [vanillaexpanded.vgeneticse]  — version jeu 1.6
-Entrées defs : 6934, Keyed : 209
+Entrées defs : 6936, Keyed : 209
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Alpha Animals, Biomes! Prehistoric, Vanilla Achievements Expanded, Vanilla Chemfuel Expanded, Vanilla Factions Expanded - Insectoids 2, Vanilla Animals Expanded — Endangered, Vanilla Animals Expanded, Vanilla Cooking Expanded
-Note : Defs du mod : 6931 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Defs du mod : 6933 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 1921 entrées en plus du mod seul
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
@@ -28,8 +28,8 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
      8  BodyPartGroupDef
      8  FactionDef
      8  QuestScriptDef
+     6  VEF.Abilities.AbilityDef
      5  WorkTypeDef
-     4  VEF.Abilities.AbilityDef
      4  NeedDef
      4  InteractionDef
      4  SitePartDef
@@ -59,11 +59,13 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
      275  AnimalStatExtension.statToAdd
      275  AnimalStatExtension.statValues
      275  AnimalStatExtension.statDescriptions
+     275  AnimalStatExtension.ImageToShowInInfoCard
      228  SymbolDef.thing
       89  ExtractableAnimalsList.tier
       78  CompProperties_InitialHediff.hediffname
       50  AlternateGraphic.texPath
       49  CompProperties_AnimalProduct.customResourceString
+      39  SubSoundDef.name
       28  CompProperties_DieUnlessReset.message
       28  AchievementDef.bgtexPath
       28  AchievementDef.texPath
@@ -77,13 +79,23 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
        4  ExpandableGraphicData.texPathFadeOut
        4  CompProperties_DigPeriodically.customThingToDig
        4  MemeDef.iconPath
+       4  ProcessDef.noProperTempDestroyed
+       4  ProcessDef.noPowerDestroysMessage
+       4  ProcessDef.noPowerDestroysInitialWarning
+       4  ProcessDef.messageIfOutsideLightRangesWarning
+       4  ProcessDef.messageIfOutsideLightRanges
+       4  ProcessDef.messageIfRainingWarning
+       4  ProcessDef.messageIfRaining
        2  CompProperties_Refueling.buildingsToAffect
        2  CompProperties_FilthProducer.filthType
        2  CompProperties_HighlyFlammable.hediffToInflict
        2  CompProperties_ThoughtEffecter.thoughtDef
+       2  CompProperties_ThoughtEffecter.thoughtDefWhenSuffering
        2  CompProperties_DigWhenHungry.customThingsToDig
        1  CompProperties_Metamorphosis.pawnToTurnInto
+       1  CompProperties_Metamorphosis.reportString
        1  CompProperties_AnimalProduct.additionalItems
+       1  CompProperties_AsexualReproduction.asexualHatchedMessage
 
 == Avertissements ==
   ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_VenomSpit)

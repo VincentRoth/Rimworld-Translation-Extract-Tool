@@ -1,6 +1,7 @@
 ﻿Mod : Settlements buy more [victor.buymore]  — version jeu 1.6
 Entrées defs : 3, Keyed : 0
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Factions Expanded - Classical, Vanilla Factions Expanded - Medieval 2, Vanilla Factions Expanded - Pirates, Alpha Animals
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
 Note : Defs du mod : 3 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
 Note : Aucun dossier Languages/English/Keyed dans le mod.
@@ -8,12 +9,6 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
 
 == Entrées par type de def ==
      3  XmlExtensions.SettingsMenuDef
-
-== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
-  Settlements buy more/TraderKinds_Base_Neolithic.xml: XmlExtensions.OptionalPatch
-  Settlements buy more/TraderKinds_Base_Outlander.xml: XmlExtensions.OptionalPatch
-  Settlements buy more/TraderKinds_Base_Republic.xml: XmlExtensions.OptionalPatch
-  Settlements buy more/TraderKinds_Base_Medieval.xml: XmlExtensions.OptionalPatch
 
 == Types de def introuvables (DLL absente ?) ==
   VanillaMemesExpanded.SupportedDrinksForPreceptDefs (mod oskarpotocki.vfe.pirates) : type introuvable, repli sur les champs usuels
@@ -27,7 +22,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   VanillaRacesExpandedInsector.GenelineGeneDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
 
 == Champs texte non marqués ignorés (top 40) ==
-       2  SettingsMenuDef.modId
+       3  SettingsMenuDef.modId
 
 == Avertissements ==
   ParentName introuvable : VWEL_Bullet_LaserGeneric (def ThingDef/VWEP_Bullet_WarcasketSalvagedLaserEradicator)
@@ -91,6 +86,3 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : VRE_EvolutionGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_MechanoidRendingClaws)
   ParentName introuvable : VRE_MutationGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_EcholocativeFeedbackLoop)
   ParentName introuvable : VRE_MutationGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_PhotosensitiveExoskeleton)
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_Intro_Wimp.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_PawnLend.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\BodyPartGroupDef\Patches_BodyPartGroups.xml

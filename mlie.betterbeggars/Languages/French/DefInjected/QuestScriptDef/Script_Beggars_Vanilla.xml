@@ -29,29 +29,29 @@
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [beggarSingle] [seekingSingle] [alms] [beggarPlural] [seekingPlural] -->
   <Beggars_WantThing_Vanilla.questNameRules.rulesStrings>
-    <li>questName(beggarCount==1)->Un [beggarSingle] [seekingSingle] [alms]</li>
-    <li>questName(beggarCount>=2)->Des [beggarPlural] [seekingPlural] [alms]</li>
-    <li>beggarSingle->mendiant</li>
-    <li>beggarSingle->vagabond</li>
-    <li>beggarSingle->errant</li>
-    <li>beggarSingle->voyageur</li>
-    <li>beggarPlural->[beggarSingle]s</li>
-    <li>seekingSingle->cherche</li>
-    <li>seekingSingle->demande</li>
-    <li>seekingSingle->implore</li>
-    <li>seekingSingle->sollicite</li>
-    <li>seekingSingle->espère</li>
-    <li>seekingSingle->réclame</li>
-    <li>seekingPlural->cherchent</li>
-    <li>seekingPlural->demandent</li>
-    <li>seekingPlural->implorent</li>
-    <li>seekingPlural->espèrent</li>
-    <li>seekingPlural->sollicitent</li>
-    <li>seekingPlural->réclament</li>
-    <li>alms->l'aumône</li>
-    <li>alms->de l'aide</li>
-    <li>alms->la charité</li>
-    <li>alms->des ressources</li>
+    <li>questName(beggarCount==1)-&gt;Un [beggarSingle] [seekingSingle] [alms]</li>
+    <li>questName(beggarCount&gt;=2)-&gt;Des [beggarPlural] [seekingPlural] [alms]</li>
+    <li>beggarSingle-&gt;mendiant</li>
+    <li>beggarSingle-&gt;vagabond</li>
+    <li>beggarSingle-&gt;errant</li>
+    <li>beggarSingle-&gt;voyageur</li>
+    <li>beggarPlural-&gt;[beggarSingle]s</li>
+    <li>seekingSingle-&gt;cherche</li>
+    <li>seekingSingle-&gt;demande</li>
+    <li>seekingSingle-&gt;implore</li>
+    <li>seekingSingle-&gt;sollicite</li>
+    <li>seekingSingle-&gt;espère</li>
+    <li>seekingSingle-&gt;réclame</li>
+    <li>seekingPlural-&gt;cherchent</li>
+    <li>seekingPlural-&gt;demandent</li>
+    <li>seekingPlural-&gt;implorent</li>
+    <li>seekingPlural-&gt;espèrent</li>
+    <li>seekingPlural-&gt;sollicitent</li>
+    <li>seekingPlural-&gt;réclament</li>
+    <li>alms-&gt;l'aumône</li>
+    <li>alms-&gt;de l'aide</li>
+    <li>alms-&gt;la charité</li>
+    <li>alms-&gt;des ressources</li>
   </Beggars_WantThing_Vanilla.questNameRules.rulesStrings>
 
   <!-- EN: 
@@ -97,44 +97,44 @@
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [groupLabelSingle] [groupLabelPlural] [requestedThingCount] [requestedThing_label] [beggars0_objective] [requestedThingDefName] [approachInfo] [requestInfo] [claimInfo] [interactionInfo] [moveOnInfo] [travelerInfo] [traverObjective] [beggars0_nameDef] [beggingForInfo] [beggars0_possessive] [requestedThingDefNameSingleOrPlural] [visitDurationTicks_duration] -->
   <Beggars_WantThing_Vanilla.questDescriptionRules.rulesStrings>
-    <li>groupLabelPlural->voyageurs</li>
-    <li>groupLabelSingle->voyageur</li>
-    <li>travelerInfo(beggarCount==1)->Ce [groupLabelSingle] n'appartient</li>
-    <li>travelerInfo(beggarCount>=2)->Ces [groupLabelPlural] n'appartiennent</li>
-    <li>beggingForInfo->[requestedThing_label] x[requestedThingCount]</li>
-    <li>traverObjective(beggarCount==1)->[beggars0_nameDef]</li>
-    <li>traverObjective(beggarCount>=2)->ces [groupLabelPlural]</li>
-    <li>requestedThingDefNameSingleOrPlural(requestedThingCount==1)->composant</li>
-    <li>requestedThingDefNameSingleOrPlural(requestedThingCount>=2)->composants</li>
-    <li>questDescription->[approachInfo]. [requestInfo]. [claimInfo].\n\n[interactionInfo].\n\n[moveOnInfo].\n\n[travelerInfo] à aucune faction. Si vous le souhaitez, vous pouvez choisir de tuer, d'arrêter, de vendre [traverObjective] ou d'en prélever les organes, sans conséquence diplomatique.</li>
-    <li>approachInfo(beggarCount==1)->Un pauvre [groupLabelSingle] nommé [beggars0_nameDef] approche en quête d'aide</li>
-    <li>approachInfo(beggarCount>=2)->Un groupe de pauvres [groupLabelPlural] approche en quête d'aide</li>
-    <li>requestInfo(beggarCount==1)->[beggars0_nameDef] mendie [beggingForInfo]</li>
-    <li>requestInfo(beggarCount>=2)->Les [groupLabelPlural] mendient [beggingForInfo]</li>
-    <li>claimInfo(beggarCount==1,requestedThingDefName==Silver)->[beggars0_nameDef] veut cet argent pour rembourser une dette à une bande de pirates qui le traque</li>
-    <li>claimInfo(beggarCount==1,requestedThingDefName==MedicineHerbal)->[beggars0_nameDef] a besoin de ces médicaments pour soigner un voyageur blessé non loin d'ici</li>
-    <li>claimInfo(beggarCount==1,requestedThingDefName==MedicineIndustrial)->[beggars0_nameDef] veut ces médicaments pour sauver son fidèle animal, blessé sur la route</li>
-    <li>claimInfo(beggarCount==1,requestedThingDefName==Penoxycyline)->[beggars0_nameDef] a besoin de [requestedThing_label] pour immuniser un ami souffrant contre des maladies mortelles</li>
-    <li>claimInfo(beggarCount==1,requestedThingDefName==Beer)->[beggars0_nameDef] veut noyer son chagrin après avoir perdu un compagnon de route dans un terrible accident</li>
-    <li>claimInfo(beggarCount==1,requestedThingDefName==Gold)->[beggars0_nameDef] veut cet or pour faire du commerce dans la prochaine colonie</li>
-    <li>claimInfo(beggarCount==1,requestedThingDefName==Steel)->[beggars0_nameDef] veut cet acier pour bâtir un bidonville ailleurs</li>
-    <li>claimInfo(beggarCount==1,requestedThingDefName==WoodLog)->[beggars0_nameDef] veut ce bois pour construire un abri ailleurs</li>
-    <li>claimInfo(beggarCount==1,requestedThingDefName==ComponentIndustrial)->[beggars0_nameDef] veut ces [requestedThingDefNameSingleOrPlural] pour réparer un climatiseur dans la colonie abandonnée où séjourne son groupe</li>
-    <li>claimInfo(beggarCount==1,requestedThingDefName==Cloth)->[beggars0_nameDef] veut ce tissu pour se faire de nouveaux vêtements</li>
-    <li>claimInfo(beggarCount>=2,requestedThingDefName==Silver)->Ils veulent cet argent pour racheter un ami récemment enlevé</li>
-    <li>claimInfo(beggarCount>=2,requestedThingDefName==MedicineHerbal)->Ils ont besoin de ces médicaments pour tenter une opération vitale sur un compagnon de route attaqué par des mécanoïdes</li>
-    <li>claimInfo(beggarCount>=2,requestedThingDefName==MedicineIndustrial)->Ils ont besoin de ces médicaments pour aider leurs amis d'une colonie voisine dévastée par des pillards</li>
-    <li>claimInfo(beggarCount>=2,requestedThingDefName==Penoxycyline)->Ils veulent [requestedThing_label] pour voyager en sécurité pendant qu'ils cherchent un nouveau foyer</li>
-    <li>claimInfo(beggarCount>=2,requestedThingDefName==Beer)->Ils veulent [requestedThing_label] pour noyer leur chagrin après avoir perdu leur foyer dans une terrible attaque</li>
-    <li>claimInfo(beggarCount>=2,requestedThingDefName==Gold)->Ils veulent [requestedThing_label] pour faire du commerce dans la prochaine colonie</li>
-    <li>claimInfo(beggarCount>=2,requestedThingDefName==Steel)->Ils veulent [requestedThing_label] pour bâtir un bidonville ailleurs</li>
-    <li>claimInfo(beggarCount>=2,requestedThingDefName==WoodLog)->Ils veulent [requestedThing_label] pour construire un abri ailleurs</li>
-    <li>claimInfo(beggarCount>=2,requestedThingDefName==ComponentIndustrial)->Ils veulent [requestedThing_label] pour réparer un générateur dans la colonie abandonnée où ils séjournent</li>
-    <li>claimInfo(beggarCount>=2,requestedThingDefName==Cloth)->Ils veulent [requestedThing_label] pour fabriquer des sacs de couchage</li>
-    <li>interactionInfo(beggarCount==1)->Vous pouvez donner des objets à [beggars0_nameDef] en sélectionnant un colon, puis en faisant un clic droit sur ce personnage</li>
-    <li>interactionInfo(beggarCount>=2)->Vous pouvez donner des objets aux [groupLabelPlural] en sélectionnant un colon, puis en faisant un clic droit sur [beggars0_nameDef]</li>
-    <li>moveOnInfo(beggarCount==1)->[beggars0_nameDef] reprendra la route dans [visitDurationTicks_duration]</li>
-    <li>moveOnInfo(beggarCount>=2)->Les [groupLabelPlural] reprendront la route dans [visitDurationTicks_duration]</li>
+    <li>groupLabelPlural-&gt;voyageurs</li>
+    <li>groupLabelSingle-&gt;voyageur</li>
+    <li>travelerInfo(beggarCount==1)-&gt;Ce [groupLabelSingle] n'appartient</li>
+    <li>travelerInfo(beggarCount&gt;=2)-&gt;Ces [groupLabelPlural] n'appartiennent</li>
+    <li>beggingForInfo-&gt;[requestedThing_label] x[requestedThingCount]</li>
+    <li>traverObjective(beggarCount==1)-&gt;[beggars0_nameDef]</li>
+    <li>traverObjective(beggarCount&gt;=2)-&gt;ces [groupLabelPlural]</li>
+    <li>requestedThingDefNameSingleOrPlural(requestedThingCount==1)-&gt;composant</li>
+    <li>requestedThingDefNameSingleOrPlural(requestedThingCount&gt;=2)-&gt;composants</li>
+    <li>questDescription-&gt;[approachInfo]. [requestInfo]. [claimInfo].\n\n[interactionInfo].\n\n[moveOnInfo].\n\n[travelerInfo] à aucune faction. Si vous le souhaitez, vous pouvez choisir de tuer, d'arrêter, de vendre [traverObjective] ou d'en prélever les organes, sans conséquence diplomatique.</li>
+    <li>approachInfo(beggarCount==1)-&gt;Un pauvre [groupLabelSingle] nommé [beggars0_nameDef] approche en quête d'aide</li>
+    <li>approachInfo(beggarCount&gt;=2)-&gt;Un groupe de pauvres [groupLabelPlural] approche en quête d'aide</li>
+    <li>requestInfo(beggarCount==1)-&gt;[beggars0_nameDef] mendie [beggingForInfo]</li>
+    <li>requestInfo(beggarCount&gt;=2)-&gt;Les [groupLabelPlural] mendient [beggingForInfo]</li>
+    <li>claimInfo(beggarCount==1,requestedThingDefName==Silver)-&gt;[beggars0_nameDef] veut cet argent pour rembourser une dette à une bande de pirates qui le traque</li>
+    <li>claimInfo(beggarCount==1,requestedThingDefName==MedicineHerbal)-&gt;[beggars0_nameDef] a besoin de ces médicaments pour soigner un voyageur blessé non loin d'ici</li>
+    <li>claimInfo(beggarCount==1,requestedThingDefName==MedicineIndustrial)-&gt;[beggars0_nameDef] veut ces médicaments pour sauver son fidèle animal, blessé sur la route</li>
+    <li>claimInfo(beggarCount==1,requestedThingDefName==Penoxycyline)-&gt;[beggars0_nameDef] a besoin de [requestedThing_label] pour immuniser un ami souffrant contre des maladies mortelles</li>
+    <li>claimInfo(beggarCount==1,requestedThingDefName==Beer)-&gt;[beggars0_nameDef] veut noyer son chagrin après avoir perdu un compagnon de route dans un terrible accident</li>
+    <li>claimInfo(beggarCount==1,requestedThingDefName==Gold)-&gt;[beggars0_nameDef] veut cet or pour faire du commerce dans la prochaine colonie</li>
+    <li>claimInfo(beggarCount==1,requestedThingDefName==Steel)-&gt;[beggars0_nameDef] veut cet acier pour bâtir un bidonville ailleurs</li>
+    <li>claimInfo(beggarCount==1,requestedThingDefName==WoodLog)-&gt;[beggars0_nameDef] veut ce bois pour construire un abri ailleurs</li>
+    <li>claimInfo(beggarCount==1,requestedThingDefName==ComponentIndustrial)-&gt;[beggars0_nameDef] veut ces [requestedThingDefNameSingleOrPlural] pour réparer un climatiseur dans la colonie abandonnée où séjourne son groupe</li>
+    <li>claimInfo(beggarCount==1,requestedThingDefName==Cloth)-&gt;[beggars0_nameDef] veut ce tissu pour se faire de nouveaux vêtements</li>
+    <li>claimInfo(beggarCount&gt;=2,requestedThingDefName==Silver)-&gt;Ils veulent cet argent pour racheter un ami récemment enlevé</li>
+    <li>claimInfo(beggarCount&gt;=2,requestedThingDefName==MedicineHerbal)-&gt;Ils ont besoin de ces médicaments pour tenter une opération vitale sur un compagnon de route attaqué par des mécanoïdes</li>
+    <li>claimInfo(beggarCount&gt;=2,requestedThingDefName==MedicineIndustrial)-&gt;Ils ont besoin de ces médicaments pour aider leurs amis d'une colonie voisine dévastée par des pillards</li>
+    <li>claimInfo(beggarCount&gt;=2,requestedThingDefName==Penoxycyline)-&gt;Ils veulent [requestedThing_label] pour voyager en sécurité pendant qu'ils cherchent un nouveau foyer</li>
+    <li>claimInfo(beggarCount&gt;=2,requestedThingDefName==Beer)-&gt;Ils veulent [requestedThing_label] pour noyer leur chagrin après avoir perdu leur foyer dans une terrible attaque</li>
+    <li>claimInfo(beggarCount&gt;=2,requestedThingDefName==Gold)-&gt;Ils veulent [requestedThing_label] pour faire du commerce dans la prochaine colonie</li>
+    <li>claimInfo(beggarCount&gt;=2,requestedThingDefName==Steel)-&gt;Ils veulent [requestedThing_label] pour bâtir un bidonville ailleurs</li>
+    <li>claimInfo(beggarCount&gt;=2,requestedThingDefName==WoodLog)-&gt;Ils veulent [requestedThing_label] pour construire un abri ailleurs</li>
+    <li>claimInfo(beggarCount&gt;=2,requestedThingDefName==ComponentIndustrial)-&gt;Ils veulent [requestedThing_label] pour réparer un générateur dans la colonie abandonnée où ils séjournent</li>
+    <li>claimInfo(beggarCount&gt;=2,requestedThingDefName==Cloth)-&gt;Ils veulent [requestedThing_label] pour fabriquer des sacs de couchage</li>
+    <li>interactionInfo(beggarCount==1)-&gt;Vous pouvez donner des objets à [beggars0_nameDef] en sélectionnant un colon, puis en faisant un clic droit sur ce personnage</li>
+    <li>interactionInfo(beggarCount&gt;=2)-&gt;Vous pouvez donner des objets aux [groupLabelPlural] en sélectionnant un colon, puis en faisant un clic droit sur [beggars0_nameDef]</li>
+    <li>moveOnInfo(beggarCount==1)-&gt;[beggars0_nameDef] reprendra la route dans [visitDurationTicks_duration]</li>
+    <li>moveOnInfo(beggarCount&gt;=2)-&gt;Les [groupLabelPlural] reprendront la route dans [visitDurationTicks_duration]</li>
   </Beggars_WantThing_Vanilla.questDescriptionRules.rulesStrings>
 
   <!-- EN: 
@@ -150,18 +150,18 @@
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [groupLabelSingleOrPlural] [wasWere] [hasHave] -->
   <Beggars_WantThing_Vanilla.questContentRules.rulesStrings>
-    <li>letterLabelBeggarsBetrayed->[groupLabelSingleOrPlural] trahi[sPl]</li>
-    <li>letterTextBeggarsBetrayed->[leLes] [groupLabelSingleOrPlural] qui [wasWere] chercher votre charité [hasHave] été trahi[sPl]. Les colons aux croyances charitables seront mécontents.</li>
-    <li>hasHave(beggarCount==1)->a</li>
-    <li>hasHave(beggarCount>=2)->ont</li>
-    <li>wasWere(beggarCount==1)->était venu</li>
-    <li>wasWere(beggarCount>=2)->étaient venus</li>
-    <li>leLes(beggarCount==1)->Le</li>
-    <li>leLes(beggarCount>=2)->Les</li>
-    <li>sPl(beggarCount==1)-></li>
-    <li>sPl(beggarCount>=2)->s</li>
-    <li>groupLabelSingleOrPlural(beggarCount==1)->voyageur</li>
-    <li>groupLabelSingleOrPlural(beggarCount>=2)->voyageurs</li>
+    <li>letterLabelBeggarsBetrayed-&gt;[groupLabelSingleOrPlural] trahi[sPl]</li>
+    <li>letterTextBeggarsBetrayed-&gt;[leLes] [groupLabelSingleOrPlural] qui [wasWere] chercher votre charité [hasHave] été trahi[sPl]. Les colons aux croyances charitables seront mécontents.</li>
+    <li>hasHave(beggarCount==1)-&gt;a</li>
+    <li>hasHave(beggarCount&gt;=2)-&gt;ont</li>
+    <li>wasWere(beggarCount==1)-&gt;était venu</li>
+    <li>wasWere(beggarCount&gt;=2)-&gt;étaient venus</li>
+    <li>leLes(beggarCount==1)-&gt;Le</li>
+    <li>leLes(beggarCount&gt;=2)-&gt;Les</li>
+    <li>sPl(beggarCount==1)-&gt;</li>
+    <li>sPl(beggarCount&gt;=2)-&gt;s</li>
+    <li>groupLabelSingleOrPlural(beggarCount==1)-&gt;voyageur</li>
+    <li>groupLabelSingleOrPlural(beggarCount&gt;=2)-&gt;voyageurs</li>
   </Beggars_WantThing_Vanilla.questContentRules.rulesStrings>
 
 </LanguageData>

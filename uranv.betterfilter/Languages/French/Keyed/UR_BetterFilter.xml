@@ -131,6 +131,12 @@
   <!-- Contexte: Infobulle -->
   <UR.BetterFilter.SelectPropertyTooltip>Choisir une propriété numérique</UR.BetterFilter.SelectPropertyTooltip>
 
+  <!-- EN: Target: -->
+  <UR.BetterFilter.TargetPath>Cible :</UR.BetterFilter.TargetPath>
+
+  <!-- EN: Select enum values... -->
+  <UR.BetterFilter.SelectEnumValue>Choisir les valeurs...</UR.BetterFilter.SelectEnumValue>
+
   <!-- EN: (Loose) -->
   <UR.BetterFilter.Loose>(Souple)</UR.BetterFilter.Loose>
 
@@ -380,24 +386,169 @@
   <!-- Contexte: Message affiché en haut à gauche -->
   <UR.BetterFilter.ApplyMessage>Réglages du filtre avancé appliqués.</UR.BetterFilter.ApplyMessage>
 
-  <!-- EN: No applicable filters. Enable at least one filter in mod settings. -->
+  <!-- EN: No applicable filters. Tick "Apply" for at least one filter on the "Filter Settings" page of the mod settings. -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: No applicable filters. Enable at least one filter in mod settings. -->
   <UR.BetterFilter.ApplyEmptyWarning>Aucun filtre applicable. Activez au moins un filtre dans les réglages du mod.</UR.BetterFilter.ApplyEmptyWarning>
 
   <!-- EN: Reset Default -->
   <UR.BetterFilter.ResetDefault>Rétablir par défaut</UR.BetterFilter.ResetDefault>
 
+  <!-- EN: Convert legacy TXT filters -->
+  <UR.BetterFilter.ConvertLegacyFilters>Convertir les anciens filtres TXT</UR.BetterFilter.ConvertLegacyFilters>
+
+  <!-- EN: Converted: {0}, skipped: {1}, failed: {2}. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <UR.BetterFilter.LegacyConversionMessage>Convertis : {0}, ignorés : {1}, échoués : {2}.</UR.BetterFilter.LegacyConversionMessage>
+
   <!-- EN: Introduction -->
   <UR.BetterFilter.TabIntroduction>Présentation</UR.BetterFilter.TabIntroduction>
 
-  <!-- EN: [New Buttons]\n\nStorage Zone - Invert\nA new "Invert" button between "Clear All" and "Allow All" flips the allow/disallow state of every item in one click. Filter statuses are not affected.\n\nStorage Zone - Expand/Collapse One Level\nTwo arrow buttons beside the search bar expand or collapse the item category tree one level at a time, avoiding the lag of expanding all categories at once.\n\nStorage Zone - Paste Settings\nRight-click the "Paste Settings" gizmo to access two overlay modes in addition to vanilla overwrite:\n  · Add Allowed (OR): currently disallowed + clipboard allowed → allowed\n  · Add Disallowed (AND): currently allowed + clipboard disallowed → disallowed\nHP and quality ranges remain unchanged for these special paste operations.\n\nPolicy Management - Copy/Paste\nOutfit and food policy dialogs now include Copy and Paste buttons, each with an independent clipboard. Paste offers Overwrite, Add Allowed, and Add Disallowed modes.\n\nPolicy Management - Advanced Filter\nOutfit and food policy dialogs now include an "Advanced Filter" button that opens the filter-component dialog. The preview is context-aware: apparel policies show only apparel items; food policies show only items with Nutrition > 0.\n\n[New Filters]\n\nThis mod adds 10 SpecialThingFilter workers in 5 complementary pairs:\n  · Perishable / Non-Perishable — whether refrigeration is needed\n  · Deteriorating / Non-Deteriorating — whether it degrades outdoors\n  · Has Quality / No Quality — whether it has quality grades\n  · Has Hit Points / No Hit Points — whether it has durability\n  · Non-Stackable / Stackable — stack limit is 1 or 2+\nAll filters are based on static ThingDef properties for predictable results.\n\n[Filter Category]\n\nThese new filters, together with selected vanilla static-property filters, are grouped under a new "Filter" category at the top of the filter tree.\n\n[Apply Filter]\n\nThe "Apply" button in the filter category pushes filter-worker states down to individual ThingDefs (disallowed filter → disallow matching items) and then re-allows the filter workers. The list of participating filters can be configured in mod settings. Only static-property filters are recommended. -->
-  <!-- Conserver tels quels : [New Buttons] [New Filters] [Filter Category] [Apply Filter] -->
+  <!-- EN: [New Buttons]\n\nStorage Zone - Invert\nA new "Invert" button between "Clear All" and "Allow All" flips the allow/disallow state of every item in one click. Filter statuses are not affected.\n\nStorage Zone - Expand/Collapse One Level\nTwo arrow buttons beside the search bar expand or collapse the item category tree one level at a time, avoiding the lag of expanding all categories at once.\n\nStorage Zone - Paste Settings\nRight-click the "Paste Settings" gizmo to access two overlay modes in addition to vanilla overwrite:\n  · Add Allowed (OR): currently disallowed + clipboard allowed → allowed\n  · Add Disallowed (AND): currently allowed + clipboard disallowed → disallowed\nHP and quality ranges remain unchanged for these special paste operations.\n\nPolicy Management - Copy/Paste\nOutfit and food policy dialogs now include Copy and Paste buttons, each with an independent clipboard. Paste offers Overwrite, Add Allowed, and Add Disallowed modes.\n\nPolicy Management - Advanced Filter\nOutfit and food policy dialogs now include an "Advanced Filter" button that opens the filter-component dialog. The preview is context-aware: apparel policies show only apparel items; food policies show only items with Nutrition > 0.\n\n[New Filters]\n\nThis mod adds 10 SpecialThingFilter workers in 5 complementary pairs:\n  · Perishable / Non-Perishable — whether refrigeration is needed\n  · Deteriorating / Non-Deteriorating — whether it degrades outdoors\n  · Has Quality / No Quality — whether it has quality grades\n  · Has Hit Points / No Hit Points — whether it has durability\n  · Non-Stackable / Stackable — stack limit is 1 or 2+\nAll filters are based on static ThingDef properties for predictable results.\n\n[Filter Category]\n\nA new "Filter" category at the top of the storage item tree shows filters in one place. By default it holds the filters of this mod and of the base game. Filters from other mods stay where those mods put them; you can select each one on the "Filter Settings" page of the mod settings.\n\n[Apply Filter]\n\nThe "Apply" button in the filter category pushes each disallowed filter down to individual items (disallowed filter → disallow matching items) and then re-allows the filter. Only static filters take part. Set the scope on the "Filter Settings" page.\n\n[Filter Settings]\n\nThe "Filter Settings" page lists every loaded filter by source: base game and DLC first, then this mod, then other mods by name. Each filter has three options:\n  · Type — A static filter reads only fixed properties of the item type (for example perishable, stack limit). A dynamic filter reads the state of each single item (for example tainted apparel). Static filters are available as Filter Worker options in the advanced filter and are hidden from its preview list. Dynamic filters stay in the preview list. The type of base-game filters and of this mod's filters is fixed. The type of other mods' filters is detected automatically and you can change it.\n  · Move to group — Show the filter in the "Filter" category at the top. Filters that the game never shows are gray.\n  · Apply — Include the filter in the "Apply" button. Static filters only.\n\nWhen a loaded save has new filters from other mods, you get a letter. Use the option at the top of this page to turn the letter off.\n\n[Match Property Settings]\n\nThe "Match Property Settings" page lists the properties that numeric filters and enum filters can select in the advanced filter, in the sections "Numeric" and "Enum". Left-click a row to enable or disable it. A disabled property is hidden from the advanced filter. Built-in properties can only be enabled or disabled. You can add custom properties (type, display name, target path). Right-click a disabled custom property to delete it. -->
+  <!-- Conserver tels quels : [New Buttons] [New Filters] [Filter Category] [Apply Filter] [Filter Settings] [Match Property Settings] -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: [New Buttons]\n\nStorage Zone - Invert\nA new "Invert" button between "Clear All" and "Allow All" flips the allow/disallow state of every item in one click. Filter statuses are not affected.\n\nStorage Zone - Expand/Collapse One Level\nTwo arrow buttons beside the search bar expand or collapse the item category tree one level at a time, avoiding the lag of expanding all categories at once.\n\nStorage Zone - Paste Settings\nRight-click the "Paste Settings" gizmo to access two overlay modes in addition to vanilla overwrite:\n  · Add Allowed (OR): currently disallowed + clipboard allowed → allowed\n  · Add Disallowed (AND): currently allowed + clipboard disallowed → disallowed\nHP and quality ranges remain unchanged for these special paste operations.\n\nPolicy Management - Copy/Paste\nOutfit and food policy dialogs now include Copy and Paste buttons, each with an independent clipboard. Paste offers Overwrite, Add Allowed, and Add Disallowed modes.\n\nPolicy Management - Advanced Filter\nOutfit and food policy dialogs now include an "Advanced Filter" button that opens the filter-component dialog. The preview is context-aware: apparel policies show only apparel items; food policies show only items with Nutrition > 0.\n\n[New Filters]\n\nThis mod adds 10 SpecialThingFilter workers in 5 complementary pairs:\n  · Perishable / Non-Perishable — whether refrigeration is needed\n  · Deteriorating / Non-Deteriorating — whether it degrades outdoors\n  · Has Quality / No Quality — whether it has quality grades\n  · Has Hit Points / No Hit Points — whether it has durability\n  · Non-Stackable / Stackable — stack limit is 1 or 2+\nAll filters are based on static ThingDef properties for predictable results.\n\n[Filter Category]\n\nThese new filters, together with selected vanilla static-property filters, are grouped under a new "Filter" category at the top of the filter tree.\n\n[Apply Filter]\n\nThe "Apply" button in the filter category pushes filter-worker states down to individual ThingDefs (disallowed filter → disallow matching items) and then re-allows the filter workers. The list of participating filters can be configured in mod settings. Only static-property filters are recommended. -->
   <UR.BetterFilter.IntroductionContent>[Nouveaux boutons]\n\nZone de stockage - Inverser\nUn nouveau bouton « Inverser », entre « Tout effacer » et « Tout autoriser », inverse en un clic l'état autorisé/interdit de chaque objet. L'état des filtres n'est pas modifié.\n\nZone de stockage - Déplier/replier d'un niveau\nDeux boutons fléchés à côté de la barre de recherche déplient ou replient l'arbre des catégories d'objets un niveau à la fois, sans le ralentissement d'un dépliage complet.</UR.BetterFilter.IntroductionContent>
 
-  <!-- EN: Applicable Filter Workers -->
-  <UR.BetterFilter.TabAppliable>Filtres spéciaux applicables</UR.BetterFilter.TabAppliable>
+  <!-- EN: Match Property Settings -->
+  <UR.BetterFilter.TabFilterTargets>Propriétés de correspondance</UR.BetterFilter.TabFilterTargets>
 
-  <!-- EN: 'Apply' in this mod only applies to the following Filters. By default, only static ThingDef property filters (non-behavioral) are included. -->
+  <!-- EN: Properties that numeric filters and enum filters can select in the advanced filter. Left-click a row to enable or disable it. Right-click a disabled custom property to delete it. -->
   <!-- Contexte: Description / infobulle -->
-  <UR.BetterFilter.TabAppliableDesc>Dans ce mod, « Appliquer » ne s'applique qu'aux filtres suivants. Par défaut, seuls les filtres sur les propriétés fixes des objets (hors comportement) sont inclus.</UR.BetterFilter.TabAppliableDesc>
+  <UR.BetterFilter.FilterTargetsDesc>Propriétés que les filtres numériques et les filtres par valeur peuvent sélectionner dans le filtre avancé. Clic gauche sur une ligne pour l'activer ou la désactiver. Clic droit sur une propriété personnalisée désactivée pour la supprimer.</UR.BetterFilter.FilterTargetsDesc>
+
+  <!-- EN: Add Match Property -->
+  <UR.BetterFilter.AddFilterTarget>Ajouter une propriété de correspondance</UR.BetterFilter.AddFilterTarget>
+
+  <!-- EN: Edit -->
+  <!-- Auto (mémoire de traduction, autre mod : coolnether123.betterworktab) : à relire -->
+  <UR.BetterFilter.Edit>Modifier</UR.BetterFilter.Edit>
+
+  <!-- EN: Type -->
+  <!-- Auto (mémoire de traduction, autre mod : oels.nanamewalls) : à relire -->
+  <UR.BetterFilter.TargetType>Type</UR.BetterFilter.TargetType>
+
+  <!-- EN: Name -->
+  <!-- Auto (mémoire de traduction, autre mod : azravos.factioncustomizer) : à relire -->
+  <UR.BetterFilter.TargetName>Nom</UR.BetterFilter.TargetName>
+
+  <!-- EN: A display name is required. -->
+  <UR.BetterFilter.TargetNameRequired>Un nom d'affichage est requis.</UR.BetterFilter.TargetNameRequired>
+
+  <!-- EN: An XPath target is required. -->
+  <UR.BetterFilter.TargetPathRequired>Une cible XPath est requise.</UR.BetterFilter.TargetPathRequired>
+
+  <!-- EN: The target type is invalid. -->
+  <UR.BetterFilter.TargetTypeInvalid>Le type de cible n'est pas valide.</UR.BetterFilter.TargetTypeInvalid>
+
+  <!-- EN: A target with the same type and XPath already exists. -->
+  <UR.BetterFilter.TargetDuplicate>Une cible du même type et du même XPath existe déjà.</UR.BetterFilter.TargetDuplicate>
+
+  <!-- EN: Filter Settings -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <UR.BetterFilter.TabFilterSettings>Réglages des filtres</UR.BetterFilter.TabFilterSettings>
+
+  <!-- EN: A static filter reads only fixed properties of the item type. "Apply" can write it into per-item permissions, and the advanced filter offers it as a Filter Worker option. A dynamic filter reads the state of each single item and stays in the item list of the advanced filter. Hover a row or a column title for details. -->
+  <!-- Contexte: Description / infobulle -->
+  <UR.BetterFilter.FilterSettingsDesc>Un filtre statique ne lit que des propriétés fixes du type d'objet. « Appliquer » peut l'écrire dans les autorisations par objet, et le filtre avancé le propose comme option de filtre spécial. Un filtre dynamique lit l'état de chaque objet et reste dans la liste d'objets du filtre avancé. Survolez une ligne ou un titre de colonne pour plus de détails.</UR.BetterFilter.FilterSettingsDesc>
+
+  <!-- EN: Filter -->
+  <!-- Auto (mémoire de traduction, autre mod : lemore.loadoutcabinet) : à relire -->
+  <UR.BetterFilter.ColumnFilter>Filtre</UR.BetterFilter.ColumnFilter>
+
+  <!-- EN: Category -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <UR.BetterFilter.ColumnCategory>Catégorie</UR.BetterFilter.ColumnCategory>
+
+  <!-- EN: Type -->
+  <!-- Auto (mémoire de traduction, autre mod : oels.nanamewalls) : à relire -->
+  <UR.BetterFilter.ColumnKind>Type</UR.BetterFilter.ColumnKind>
+
+  <!-- EN: Move to group -->
+  <UR.BetterFilter.ColumnMove>Déplacer dans le groupe</UR.BetterFilter.ColumnMove>
+
+  <!-- EN: Apply -->
+  <!-- Auto (mémoire de traduction, même mod) : à relire -->
+  <UR.BetterFilter.ColumnApply>Appliquer</UR.BetterFilter.ColumnApply>
+
+  <!-- EN: Static: the result depends only on the item type.\nDynamic: the result depends on the state of each single item.\n\nThe type of base-game filters and of this mod's filters is fixed. The type of other mods' filters is detected automatically. Click the button to change it. -->
+  <!-- Contexte: Infobulle -->
+  <UR.BetterFilter.ColumnKindTip>Statique : le résultat ne dépend que du type d'objet.\nDynamique : le résultat dépend de l'état de chaque objet.\n\nLe type des filtres du jeu de base et de ceux de ce mod est fixe. Celui des filtres d'autres mods est détecté automatiquement. Cliquez sur le bouton pour le changer.</UR.BetterFilter.ColumnKindTip>
+
+  <!-- EN: When ticked, the filter is shown in the "Filter" category at the top of the storage item tree.\n\nScope: the filter moves only when its own category is the root category of the current storage tree or a parent of it. A filter in a sub-category stays in place.\n\nNote: if another mod draws extra UI next to its own filter, that UI can stop showing after the move.\n\nGray filters are never shown by the game and cannot be ticked. -->
+  <!-- Contexte: Infobulle -->
+  <UR.BetterFilter.ColumnMoveTip>Si coché, le filtre s'affiche dans la catégorie « Filtre » en haut de l'arbre des objets du stockage.\n\nPortée : le filtre ne se déplace que si sa propre catégorie est la catégorie racine de l'arbre de stockage actuel ou l'un de ses parents. Un filtre d'une sous-catégorie reste en place.\n\nRemarque : si un autre mod dessine une interface supplémentaire à côté de son propre filtre, elle peut cesser de s'afficher après le déplacement.\n\nLes filtres grisés ne sont jamais affichés par le jeu et ne peuvent pas être cochés.</UR.BetterFilter.ColumnMoveTip>
+
+  <!-- EN: When ticked, the "Apply" button of the storage UI processes this filter: it writes a disallowed filter into per-item permissions and then re-allows the filter.\n\nStatic filters only. -->
+  <!-- Contexte: Infobulle -->
+  <UR.BetterFilter.ColumnApplyTip>Si coché, le bouton « Appliquer » de l'interface de stockage traite ce filtre : il écrit un filtre interdit dans les autorisations par objet, puis réautorise le filtre.\n\nFiltres statiques uniquement.</UR.BetterFilter.ColumnApplyTip>
+
+  <!-- EN: Static -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <UR.BetterFilter.KindStatic>Statique</UR.BetterFilter.KindStatic>
+
+  <!-- EN: Dynamic -->
+  <!-- Auto (mémoire de traduction, autre mod : lovelydovey.sex.witheuterpe) : à relire -->
+  <UR.BetterFilter.KindDynamic>Dynamique</UR.BetterFilter.KindDynamic>
+
+  <!-- EN: {0} (fixed) -->
+  <!-- Conserver tels quels : {0} -->
+  <UR.BetterFilter.KindFixed>{0} (fixe)</UR.BetterFilter.KindFixed>
+
+  <!-- EN: {0} (detected: {1}) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <UR.BetterFilter.KindDetected>{0} (détecté : {1})</UR.BetterFilter.KindDetected>
+
+  <!-- EN: Base game and DLC -->
+  <UR.BetterFilter.SourceOfficial>Jeu de base et DLC</UR.BetterFilter.SourceOfficial>
+
+  <!-- EN: Unknown source -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.worldbuilder) : à relire -->
+  <UR.BetterFilter.SourceUnknown>Source inconnue</UR.BetterFilter.SourceUnknown>
+
+  <!-- EN: defName: {0}\nWorker class: {1}\nType: {2}\nStorable item types it can match: {3} -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} -->
+  <UR.BetterFilter.FilterTip>defName : {0}\nClasse de worker : {1}\nType : {2}\nTypes d'objets stockables correspondants : {3}</UR.BetterFilter.FilterTip>
+
+  <!-- EN: The definition of this filter makes it not configurable. The game does not show it in item lists. -->
+  <UR.BetterFilter.FilterTipNotConfigurable>La définition de ce filtre le rend non configurable. Le jeu ne l'affiche pas dans les listes d'objets.</UR.BetterFilter.FilterTipNotConfigurable>
+
+  <!-- EN: This filter matches no storable item. The game hides it in every storage UI. -->
+  <UR.BetterFilter.FilterTipNoMatch>Ce filtre ne correspond à aucun objet stockable. Le jeu le masque dans toutes les interfaces de stockage.</UR.BetterFilter.FilterTipNoMatch>
+
+  <!-- EN: Numeric -->
+  <UR.BetterFilter.TargetSectionNumeric>Numérique</UR.BetterFilter.TargetSectionNumeric>
+
+  <!-- EN: Enum -->
+  <UR.BetterFilter.TargetSectionEnum>Valeur</UR.BetterFilter.TargetSectionEnum>
+
+  <!-- EN: Left-click: enable or disable. A disabled property is hidden from the advanced filter. -->
+  <!-- Contexte: Infobulle -->
+  <UR.BetterFilter.TargetRowTip>Clic gauche : activer ou désactiver. Une propriété désactivée est masquée du filtre avancé.</UR.BetterFilter.TargetRowTip>
+
+  <!-- EN: Right-click when disabled: delete this property. -->
+  <UR.BetterFilter.TargetRowTipDelete>Clic droit si désactivée : supprimer cette propriété.</UR.BetterFilter.TargetRowTipDelete>
+
+  <!-- EN: Send a letter when a loaded save has new filters -->
+  <UR.BetterFilter.NotifyNewFilters>Envoyer une lettre quand une sauvegarde chargée contient de nouveaux filtres</UR.BetterFilter.NotifyNewFilters>
+
+  <!-- EN: When filters from other mods appear for the first time, one letter lists them. When this option is off, the filters are still recorded on the "Filter Settings" page. -->
+  <!-- Contexte: Infobulle -->
+  <UR.BetterFilter.NotifyNewFiltersTip>Quand des filtres d'autres mods apparaissent pour la première fois, une lettre les énumère. Si cette option est désactivée, les filtres restent enregistrés dans la page « Réglages des filtres ».</UR.BetterFilter.NotifyNewFiltersTip>
+
+  <!-- EN: New filters found -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <UR.BetterFilter.NewFiltersLetterLabel>Nouveaux filtres</UR.BetterFilter.NewFiltersLetterLabel>
+
+  <!-- EN: [UR] Better Filter found these new filters from other mods:\n\n{0}\n\nNew filters stay in place and are not included in "Apply". Go to Options → Mod Settings → [UR] Better Filter Settings → "Filter Settings" to change the type, the move to the "Filter" group, and the "Apply" scope.\n\nYou can turn this letter off on the "Introduction" page of the same settings. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : [UR] {0} -->
+  <UR.BetterFilter.NewFiltersLetterText>[UR] Better Filter a trouvé ces nouveaux filtres venant d'autres mods :\n\n{0}\n\nLes nouveaux filtres restent en place et ne sont pas inclus dans « Appliquer ». Allez dans Options → Paramètres des Mods → [UR] Better Filter Settings → « Réglages des filtres » pour changer le type, le déplacement vers le groupe « Filtre » et la portée de « Appliquer ».\n\nVous pouvez désactiver cette lettre dans la page « Présentation » des mêmes réglages.</UR.BetterFilter.NewFiltersLetterText>
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <UR.BetterFilter.TabAppliable>Filtres spéciaux applicables</UR.BetterFilter.TabAppliable> EN: Applicable Filter Workers -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <UR.BetterFilter.TabAppliableDesc>Dans ce mod, « Appliquer » ne s'applique qu'aux filtres suivants. Par défaut, seuls les filtres sur les propriétés fixes des objets (hors comportement) sont inclus.</UR.BetterFilter.TabAppliableDesc> EN: 'Apply' in this mod only applies to the following Filters. By default, only static ThingDef property filters (non-behavioral) are included. -->
 
 </LanguageData>

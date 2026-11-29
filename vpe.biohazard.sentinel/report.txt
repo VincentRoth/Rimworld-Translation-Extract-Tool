@@ -1,12 +1,12 @@
 ﻿Mod : VPE - Biohazard | Biosoother [vpe.biohazard.sentinel]  — version jeu 1.6
-Entrées defs : 75, Keyed : 0
-Note : Defs du mod : 75 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Entrées defs : 94, Keyed : 0
+Note : Defs du mod : 94 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
 Note : Aucun dossier Languages/English/Keyed dans le mod.
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
-    38  VEF.Abilities.AbilityDef
+    57  VEF.Abilities.AbilityDef
     13  ThingDef
     12  HediffDef
      6  VanillaPsycastsExpanded.PsycasterPathDef
@@ -18,7 +18,4 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
        4  PsycasterPathDef.background
        4  PsycasterPathDef.altBackground
        4  PsycasterPathDef.tab
-
-== Avertissements ==
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_Intro_Wimp.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_PawnLend.xml
+       2  SubSoundDef.name

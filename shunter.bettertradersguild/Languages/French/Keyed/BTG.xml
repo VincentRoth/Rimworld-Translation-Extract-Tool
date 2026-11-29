@@ -61,8 +61,9 @@
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
   <BTG_Settings_EnableCargoVault>Activer l'accès aux chambres fortes</BTG_Settings_EnableCargoVault>
 
-  <!-- EN: When enabled, each settlement's cargo vault hatch can be hacked to access trade inventory.\nWhen disabled, cargo vaults spawn sealed and inaccessible.\nOnly affects newly generated settlements, and requires the custom settlement map generator.\nThe smuggler's den vault is controlled by its quest reward instead of this setting. -->
+  <!-- EN: When enabled, each settlement's cargo vault hatch can be hacked to access trade inventory. When disabled, cargo vaults spawn sealed and inaccessible. Only affects newly generated settlements, and requires the custom settlement map generator. -->
   <!-- Contexte: Description / infobulle -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: When enabled, each settlement's cargo vault hatch can be hacked to access trade inventory.\nWhen disabled, cargo vaults spawn sealed and inaccessible.\nOnly affects newly generated settlements, and requires the custom settlement map generator.\nThe smuggler's den vault is controlled by its quest reward instead of this setting. -->
   <BTG_Settings_EnableCargoVaultDesc>Si activé, la trappe de la chambre forte de chaque colonie peut être piratée pour accéder aux marchandises.\nSi désactivé, les chambres fortes apparaissent scellées et inaccessibles.\nNe concerne que les colonies générées par la suite, et nécessite le générateur de carte de colonie personnalisé.\nLa chambre forte du repaire de contrebandiers dépend de la récompense de sa quête, et non de ce réglage.</BTG_Settings_EnableCargoVaultDesc>
 
   <!-- EN: Cargo vault stack limit: {0} -->
@@ -70,8 +71,9 @@
   <!-- Conserver tels quels : {0} -->
   <BTG_Settings_CargoVaultMaxStacks>Limite de piles des chambres fortes : {0}</BTG_Settings_CargoVaultMaxStacks>
 
-  <!-- EN: The maximum number of item stacks a cargo vault will contain when it is hacked open. The rest will stay in the settlement's trade inventory.\nLower this if a modded trader's vault slows or crashes the game. Slide fully right for no limit. -->
+  <!-- EN: The maximum number of item stacks a cargo vault will contain when it is hacked open. The rest will stay in the settlement's trade inventory.\n\nLower this if a modded trader's vault slows or crashes the game. Slide fully right for no limit. -->
   <!-- Contexte: Description / infobulle -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: The maximum number of item stacks a cargo vault will contain when it is hacked open. The rest will stay in the settlement's trade inventory.\nLower this if a modded trader's vault slows or crashes the game. Slide fully right for no limit. -->
   <BTG_Settings_CargoVaultMaxStacksDesc>Le nombre maximal de piles d'objets que contient une chambre forte une fois piratée. Le reste demeure dans les marchandises de la colonie.\nRéduisez-le si la chambre forte d'un marchand ajouté par un mod ralentit ou fait planter le jeu. Poussez le curseur tout à droite pour supprimer la limite.</BTG_Settings_CargoVaultMaxStacksDesc>
 
   <!-- EN: Cargo vault wealth limit: {0} -->
@@ -84,8 +86,9 @@
   <!-- Conserver tels quels : {0} -->
   <BTG_Settings_CargoVaultMaxWealthValue>{0} d'argent</BTG_Settings_CargoVaultMaxWealthValue>
 
-  <!-- EN: The maximum market value of the items a cargo vault will contain when it is hacked open. The rest will stay in the settlement's trade inventory.\nSlide fully right for no limit. -->
+  <!-- EN: The maximum market value of the items a cargo vault will contain when it is hacked open. The rest will stay in the settlement's trade inventory. Slide fully right for no limit. -->
   <!-- Contexte: Description / infobulle -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: The maximum market value of the items a cargo vault will contain when it is hacked open. The rest will stay in the settlement's trade inventory.\nSlide fully right for no limit. -->
   <BTG_Settings_CargoVaultMaxWealthDesc>La valeur marchande maximale des objets que contient une chambre forte une fois piratée. Le reste demeure dans les marchandises de la colonie.\nPoussez le curseur tout à droite pour supprimer la limite.</BTG_Settings_CargoVaultMaxWealthDesc>
 
   <!-- EN: Unlimited -->
@@ -109,25 +112,34 @@
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
   <BTG_Settings_Default>(par défaut)</BTG_Settings_Default>
 
-  <!-- EN: How often orbital traders rotate at Traders Guild settlements. -->
+  <!-- EN: How often orbital traders rotate at Traders Guild settlements. Lower values will give more variety, but less time to reach distant settlements. -->
   <!-- Contexte: Description / infobulle -->
-  <BTG_Settings_TraderRotationDesc1>La fréquence à laquelle les marchands orbitaux se relaient dans les colonies de la guilde des commerçants.</BTG_Settings_TraderRotationDesc1>
-
-  <!-- EN: Lower values will give more variety, but less time to reach distant settlements. -->
-  <!-- Contexte: Description / infobulle -->
-  <BTG_Settings_TraderRotationDesc2>Une valeur basse donne plus de variété, mais moins de temps pour atteindre les colonies lointaines.</BTG_Settings_TraderRotationDesc2>
+  <BTG_Settings_TraderRotationDesc>TODO</BTG_Settings_TraderRotationDesc>
 
   <!-- EN: Use custom settlement map generator -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
   <BTG_Settings_UseCustomLayouts>Utiliser le générateur de carte de colonie personnalisé</BTG_Settings_UseCustomLayouts>
 
-  <!-- EN: When enabled, Traders Guild settlements will generate with furnished, lived-in interiors. When disabled, they will use the vanilla layouts, or allow other mods' map generation to run.\nThe smuggler's den always uses its own map generator. -->
+  <!-- EN: When enabled, Traders Guild settlements will generate with furnished, lived-in interiors. When disabled, they will use the vanilla layouts, or allow other mods' map generation to run. -->
   <!-- Contexte: Description / infobulle -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: When enabled, Traders Guild settlements will generate with furnished, lived-in interiors. When disabled, they will use the vanilla layouts, or allow other mods' map generation to run.\nThe smuggler's den always uses its own map generator. -->
   <BTG_Settings_UseCustomLayoutsDesc>Si activé, les colonies de la guilde des commerçants sont générées avec des intérieurs meublés et habités. Si désactivé, elles utilisent les plans du jeu de base, ou laissent s'appliquer la génération de carte d'autres mods.\nLe repaire de contrebandiers utilise toujours son propre générateur de carte.</BTG_Settings_UseCustomLayoutsDesc>
+
+  <!-- EN: Larger settlement maps -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <BTG_Settings_LargerSettlementMaps>TODO</BTG_Settings_LargerSettlementMaps>
+
+  <!-- EN: When enabled, orbital settlements will generate on a larger map, with room to land a big gravship beside the platform. When disabled, they will use the vanilla map size. -->
+  <!-- Contexte: Description / infobulle -->
+  <BTG_Settings_LargerSettlementMapsDesc>TODO</BTG_Settings_LargerSettlementMapsDesc>
 
   <!-- EN: Vanilla Gravship Expanded - Chapter 2 is active: its Traders Guild station is generated instead, with some of this mod's additions layered on top. -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
   <BTG_Settings_UseCustomLayoutsVGE2Note>Vanilla Gravship Expanded - Chapter 2 est actif : sa station de la guilde des commerçants est générée à la place, avec certains ajouts de ce mod par-dessus.</BTG_Settings_UseCustomLayoutsVGE2Note>
+
+  <!-- EN: Vanilla Gravship Expanded - Chapter 2 is active: it already makes these maps larger. -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <BTG_Settings_LargerSettlementMapsVGE2Note>TODO</BTG_Settings_LargerSettlementMapsVGE2Note>
 
   <!-- EN: Vanilla Gravship Expanded - Chapter 2 is active: the settings below currently only affect the smuggler's den. Its Traders Guild stations keep vanilla garrisons and defeat rules for now. -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
@@ -146,24 +158,27 @@
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
   <BTG_Settings_SpacerTierDefenders>Défenseurs de technologie spatiale (redémarrage requis)</BTG_Settings_SpacerTierDefenders>
 
-  <!-- EN: When enabled, Traders Guild defenders will carry spacer-tech weapons, armor and implants of better quality, and garrisons will include more elite fighters. When disabled, they will use vanilla equipment and the vanilla garrison mix.\nCitizens and children will have vacuum protection either way. -->
+  <!-- EN: When enabled, Traders Guild defenders will carry spacer-tech weapons, armor and implants of better quality, and garrisons will include more elite fighters. When disabled, they will use vanilla equipment and the vanilla garrison mix. -->
   <!-- Contexte: Description / infobulle -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: When enabled, Traders Guild defenders will carry spacer-tech weapons, armor and implants of better quality, and garrisons will include more elite fighters. When disabled, they will use vanilla equipment and the vanilla garrison mix.\nCitizens and children will have vacuum protection either way. -->
   <BTG_Settings_SpacerTierDefendersDesc>Si activé, les défenseurs de la guilde des commerçants portent des armes, des armures et des implants de technologie spatiale de meilleure qualité, et les garnisons comptent davantage de combattants d'élite. Si désactivé, ils utilisent l'équipement et la composition de garnison du jeu de base.\nLes citoyens et les enfants sont protégés du vide dans les deux cas.</BTG_Settings_SpacerTierDefendersDesc>
 
   <!-- EN: Entrenched defender AI -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
   <BTG_Settings_EntrenchedDefenders>IA de défenseurs retranchés</BTG_Settings_EntrenchedDefenders>
 
-  <!-- EN: When enabled, defenders will stay inside their base to eat and rest, and will never assault or chase intruders into vacuum. When disabled, they will defend the base and then assault, as in vanilla.\nSettlement garrisons need the custom settlement map generator for this. The smuggler's den garrison does not.\nThis is decided when a map is generated, so it will only affect maps you enter afterwards. -->
+  <!-- EN: When enabled, defenders will stay inside their base to eat and rest, and will never assault or chase intruders into vacuum. When disabled, they will defend the base and then assault, as in vanilla.\n\nThis will only affect maps generated afterwards. Settlement garrisons also need the custom settlement map generator. -->
   <!-- Contexte: Description / infobulle -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: When enabled, defenders will stay inside their base to eat and rest, and will never assault or chase intruders into vacuum. When disabled, they will defend the base and then assault, as in vanilla.\nSettlement garrisons need the custom settlement map generator for this. The smuggler's den garrison does not.\nThis is decided when a map is generated, so it will only affect maps you enter afterwards. -->
   <BTG_Settings_EntrenchedDefendersDesc>Si activé, les défenseurs restent dans leur base pour manger et se reposer, et ne lancent jamais d'assaut ni ne poursuivent les intrus dans le vide. Si désactivé, ils défendent la base puis passent à l'assaut, comme dans le jeu de base.\nLes garnisons des colonies ont besoin pour cela du générateur de carte de colonie personnalisé, mais pas celle du repaire de contrebandiers.\nCe choix est fait à la génération de la carte : il ne concerne donc que les cartes où vous entrerez ensuite.</BTG_Settings_EntrenchedDefendersDesc>
 
   <!-- EN: Scale defenders to colony threat level -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
   <BTG_Settings_ScaleDefenders>Adapter les défenseurs au niveau de menace de la colonie</BTG_Settings_ScaleDefenders>
 
-  <!-- EN: When enabled, a settlement's starting garrison will grow with your colony's wealth and the difficulty, like raids do. It will never be weaker than the vanilla garrison. When disabled, every settlement will have a similar garrison no matter how far you have progressed.\nThe smuggler's den garrison is sized by its quest instead. -->
+  <!-- EN: When enabled, a settlement's starting garrison will grow with your colony's wealth and the difficulty, like raids do. It will never be weaker than the vanilla garrison. When disabled, every settlement will have a similar garrison no matter how far you have progressed. -->
   <!-- Contexte: Description / infobulle -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: When enabled, a settlement's starting garrison will grow with your colony's wealth and the difficulty, like raids do. It will never be weaker than the vanilla garrison. When disabled, every settlement will have a similar garrison no matter how far you have progressed.\nThe smuggler's den garrison is sized by its quest instead. -->
   <BTG_Settings_ScaleDefendersDesc>Si activé, la garnison initiale d'une colonie grandit avec la richesse de votre colonie et la difficulté, comme les raids. Elle ne sera jamais plus faible que la garnison du jeu de base. Si désactivé, toutes les colonies ont une garnison comparable, quelle que soit votre progression.\nLa taille de la garnison du repaire de contrebandiers dépend plutôt de sa quête.</BTG_Settings_ScaleDefendersDesc>
 
   <!-- EN: Defender strength multiplier: {0}x -->
@@ -171,8 +186,9 @@
   <!-- Conserver tels quels : {0} -->
   <BTG_Settings_ThreatMultiplier>Multiplicateur de force des défenseurs : x{0}</BTG_Settings_ThreatMultiplier>
 
-  <!-- EN: Higher values will give settlements more and stronger defenders when you first enter them.\nThe smuggler's den garrison is sized by its quest instead. -->
+  <!-- EN: Higher values will give settlements more and stronger defenders when you first enter them. -->
   <!-- Contexte: Description / infobulle -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Higher values will give settlements more and stronger defenders when you first enter them.\nThe smuggler's den garrison is sized by its quest instead. -->
   <BTG_Settings_ThreatMultiplierDesc>Une valeur élevée donne aux colonies des défenseurs plus nombreux et plus forts lors de votre première visite.\nLa taille de la garnison du repaire de contrebandiers dépend plutôt de sa quête.</BTG_Settings_ThreatMultiplierDesc>
 
   <!-- EN: Garrison defeat threshold: {0}% -->
@@ -180,8 +196,9 @@
   <!-- Conserver tels quels : {0} -->
   <BTG_Settings_SecurityDefeatThreshold>Seuil de défaite de la garnison : {0} %</BTG_Settings_SecurityDefeatThreshold>
 
-  <!-- EN: The share of the original defenders that must be downed before the faction gives up a settlement or the smuggler's den.\nGuards and patrolling sentry drones count. Turrets and worker mechs do not.\nAt 100% they will fight to the last defender. -->
+  <!-- EN: The share of the original defenders that must be downed before the faction gives up a settlement or the smuggler's den. Guards and patrolling sentry drones count. Turrets and worker mechs do not. -->
   <!-- Contexte: Description / infobulle -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: The share of the original defenders that must be downed before the faction gives up a settlement or the smuggler's den.\nGuards and patrolling sentry drones count. Turrets and worker mechs do not.\nAt 100% they will fight to the last defender. -->
   <BTG_Settings_SecurityDefeatThresholdDesc>La part des défenseurs d'origine qui doit être mise à terre pour que la faction abandonne une colonie ou le repaire de contrebandiers.\nLes gardes et les drones sentinelles en patrouille comptent, mais pas les tourelles ni les mécanoïdes ouvriers.\nÀ 100 %, ils se battent jusqu'au dernier défenseur.</BTG_Settings_SecurityDefeatThresholdDesc>
 
   <!-- EN: Life support unit power output: {0}W -->
@@ -189,8 +206,9 @@
   <!-- Conserver tels quels : {0} -->
   <BTG_Settings_LifeSupportPower>Puissance des unités de survie : {0} W</BTG_Settings_LifeSupportPower>
 
-  <!-- EN: The power produced by each life support unit.\nThis changes every life support unit, so it will affect all orbital platforms, not only Traders Guild settlements. -->
+  <!-- EN: The power produced by each life support unit. This changes every life support unit, so it will affect all orbital platforms, not only Traders Guild settlements. -->
   <!-- Contexte: Description / infobulle -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: The power produced by each life support unit.\nThis changes every life support unit, so it will affect all orbital platforms, not only Traders Guild settlements. -->
   <BTG_Settings_LifeSupportDesc>L'énergie produite par chaque unité de survie.\nCe réglage modifie toutes les unités de survie : il concerne donc toutes les plateformes orbitales, et pas seulement les colonies de la guilde des commerçants.</BTG_Settings_LifeSupportDesc>
 
   <!-- EN: Trade request quest weight: {0} -->
@@ -198,8 +216,9 @@
   <!-- Conserver tels quels : {0} -->
   <BTG_Settings_TradeRequestQuestWeight>Poids de la quête de demande commerciale : {0}</BTG_Settings_TradeRequestQuestWeight>
 
-  <!-- EN: How often the storyteller offers the guild's shuttle trade request quest, weighed against every other quest it could pick.\nSet to 0 to stop the quest being offered at all. -->
+  <!-- EN: How often the storyteller offers the guild's shuttle trade request quest, weighed against every other quest it could pick. Set to 0 to stop the quest being offered at all. -->
   <!-- Contexte: Description / infobulle -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: How often the storyteller offers the guild's shuttle trade request quest, weighed against every other quest it could pick.\nSet to 0 to stop the quest being offered at all. -->
   <BTG_Settings_TradeRequestQuestWeightDesc>La fréquence à laquelle le narrateur propose la quête de demande commerciale par navette de la guilde, par rapport à toutes les autres quêtes qu'il pourrait choisir.\nRéglez sur 0 pour que la quête ne soit plus jamais proposée.</BTG_Settings_TradeRequestQuestWeightDesc>
 
   <!-- EN: Smuggler's den quest weight: {0} -->
@@ -207,8 +226,9 @@
   <!-- Conserver tels quels : {0} -->
   <BTG_Settings_SmugglersDenQuestWeight>Poids de la quête du repaire de contrebandiers : {0}</BTG_Settings_SmugglersDenQuestWeight>
 
-  <!-- EN: How often the storyteller offers the smuggler's den quest, weighed against every other quest it could pick.\nSet to 0 to stop the quest being offered at all. -->
+  <!-- EN: How often the storyteller offers the smuggler's den quest, weighed against every other quest it could pick. Set to 0 to stop the quest being offered at all. -->
   <!-- Contexte: Description / infobulle -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: How often the storyteller offers the smuggler's den quest, weighed against every other quest it could pick.\nSet to 0 to stop the quest being offered at all. -->
   <BTG_Settings_SmugglersDenQuestWeightDesc>La fréquence à laquelle le narrateur propose la quête du repaire de contrebandiers, par rapport à toutes les autres quêtes qu'il pourrait choisir.\nRéglez sur 0 pour que la quête ne soit plus jamais proposée.</BTG_Settings_SmugglersDenQuestWeightDesc>
 
   <!-- EN: Better Traders Guild -->
@@ -223,8 +243,9 @@
   <!-- Conserver tels quels : {0} -->
   <BTG_Settings_ResupplyMealsPerDefender>Repas de ravitaillement par défenseur : {0}</BTG_Settings_ResupplyMealsPerDefender>
 
-  <!-- EN: The number of packaged survival meals delivered for each surviving defender when a starving garrison calls for resupply. Defenders will use a comms console to make the call once the food inside their base has run out.\nSet to 0 to disable resupply calls. Only one drop can land on a map every 6 hours.\nRequires entrenched defender AI. -->
+  <!-- EN: The number of packaged survival meals delivered for each surviving defender when a starving garrison calls for resupply. Defenders will use a comms console to make the call once the food inside their base has run out.\n\nSet to 0 to disable resupply calls. Requires entrenched defender AI. -->
   <!-- Contexte: Description / infobulle -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: The number of packaged survival meals delivered for each surviving defender when a starving garrison calls for resupply. Defenders will use a comms console to make the call once the food inside their base has run out.\nSet to 0 to disable resupply calls. Only one drop can land on a map every 6 hours.\nRequires entrenched defender AI. -->
   <BTG_Settings_ResupplyMealsPerDefenderDesc>Le nombre de rations de survie livrées pour chaque défenseur survivant quand une garnison affamée demande un ravitaillement. Les défenseurs utilisent une console de com pour lancer l'appel une fois que la nourriture de leur base est épuisée.\nRéglez sur 0 pour désactiver les demandes de ravitaillement. Un seul largage peut atterrir sur une carte toutes les 6 heures.\nNécessite l'IA de défenseurs retranchés.</BTG_Settings_ResupplyMealsPerDefenderDesc>
 
   <!-- EN: Call in reinforcements -->
@@ -311,5 +332,9 @@
   <!-- EN: The Traders Guild is behind you now, along with the split margins and the crowded docking bays. There are no hard feelings. You just have bigger plans.\n\nYour shuttle is burning toward the unclaimed wilds, and silver alone won't keep you alive out here. The Guild will still deal with old friends, but first you need a home. -->
   <!-- Contexte: Texte de dialogue -->
   <BTG_GameStartDialog_IndependentTraders>La guilde des commerçants est derrière vous désormais, avec ses marges partagées et ses quais d'amarrage bondés. Sans rancune : vous voyez simplement plus grand.\n\nVotre navette fonce vers les terres sauvages non revendiquées, et l'argent seul ne vous gardera pas en vie ici. La guilde traitera toujours avec ses vieux amis, mais il vous faut d'abord un foyer.</BTG_GameStartDialog_IndependentTraders>
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <BTG_Settings_TraderRotationDesc1>La fréquence à laquelle les marchands orbitaux se relaient dans les colonies de la guilde des commerçants.</BTG_Settings_TraderRotationDesc1> EN: How often orbital traders rotate at Traders Guild settlements. -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <BTG_Settings_TraderRotationDesc2>Une valeur basse donne plus de variété, mais moins de temps pour atteindre les colonies lointaines.</BTG_Settings_TraderRotationDesc2> EN: Lower values will give more variety, but less time to reach distant settlements. -->
 
 </LanguageData>

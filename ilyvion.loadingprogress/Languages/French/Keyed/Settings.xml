@@ -65,7 +65,8 @@
   <!-- Contexte: Infobulle -->
   <LoadingProgress.LoadingTimeAsCountDown.Tip>Si activé, le mod affiche le temps de chargement en compte à rebours à partir du temps estimé. Pratique pour voir combien de temps il reste avant que le jeu soit chargé.</LoadingProgress.LoadingTimeAsCountDown.Tip>
 
-  <!-- EN: - Show loading time progress bar -->
+  <!-- EN:  - Show loading time progress bar -->
+  <!-- Espaces à conserver : une espace au début (texte assemblé par le code) -->
   <LoadingProgress.LastLoadingTimeProgressBar> - Barre de progression du temps de chargement</LoadingProgress.LastLoadingTimeProgressBar>
 
   <!-- EN: When enabled, the mod will show a progress bar during loading that indicates how much time has passed since the game started loading compared to the expected time. -->
@@ -100,28 +101,32 @@
   <!-- Contexte: Infobulle -->
   <LoadingProgress.TrackStartupLoadingImpact.Tip>Si activé, le mod suit l'impact des mods et du jeu de base sur le chargement au démarrage, avec le détail de ce qui cause les plus gros délais.</LoadingProgress.TrackStartupLoadingImpact.Tip>
 
-  <!-- EN: - Time other mods' Harmony patches separately -->
+  <!-- EN:  - Time other mods' Harmony patches separately -->
+  <!-- Espaces à conserver : une espace au début (texte assemblé par le code) -->
   <LoadingProgress.TimeHarmonyHooks> - Chronométrer à part les patchs Harmony des autres mods</LoadingProgress.TimeHarmonyHooks>
 
   <!-- EN: When enabled, the time each Harmony patch takes while the game loads is credited to the mod the patch belongs to, under 'Harmony hooks on' and the patched method's name. When disabled, a patch's time goes to whatever step was running when it ran.\n\nOn some setups, having this on has kept saved games from loading, so it is off by default. If your saves don't load with it on, turn it off and leave it off. It takes effect at the next startup. -->
   <!-- Contexte: Infobulle -->
   <LoadingProgress.TimeHarmonyHooks.Tip>Si activé, le temps de chaque patch Harmony pendant le chargement est attribué au mod auquel il appartient, sous « Crochets Harmony sur » et le nom de la méthode patchée. Si désactivé, le temps d'un patch va à l'étape en cours quand il s'exécute.\n\nSur certaines configurations, cette option a empêché le chargement de sauvegardes : elle est donc désactivée par défaut. Si vos sauvegardes ne se chargent pas avec elle, désactivez-la pour de bon. Elle prend effet au prochain démarrage.</LoadingProgress.TimeHarmonyHooks.Tip>
 
-  <!-- EN: - Automatically save startup impact report -->
+  <!-- EN:  - Automatically save startup impact report -->
+  <!-- Espaces à conserver : une espace au début (texte assemblé par le code) -->
   <LoadingProgress.AutoSaveStartupImpactReport> - Enregistrer automatiquement le rapport d'impact</LoadingProgress.AutoSaveStartupImpactReport>
 
   <!-- EN: When enabled, the startup impact report is automatically saved to StartupImpactData.xml in your RimWorld save data folder after every game startup, without having to open the startup impact window and press Save.\n\nThis lets external tools, such as the RimSort mod manager, show each mod's startup load time. -->
   <!-- Contexte: Infobulle -->
   <LoadingProgress.AutoSaveStartupImpactReport.Tip>Si activé, le rapport d'impact au démarrage est enregistré automatiquement dans StartupImpactData.xml, dans le dossier des données de sauvegarde de RimWorld, après chaque démarrage, sans ouvrir la fenêtre d'impact ni appuyer sur Enregistrer.\n\nDes outils externes, comme le gestionnaire de mods RimSort, peuvent ainsi afficher le temps de chargement de chaque mod.</LoadingProgress.AutoSaveStartupImpactReport.Tip>
 
-  <!-- EN: - Show base game's background-thread startup impact -->
+  <!-- EN:  - Show base game's background-thread startup impact -->
+  <!-- Espaces à conserver : une espace au début (texte assemblé par le code) -->
   <LoadingProgress.ShowBaseGameOffThreadImpact> - Impact des tâches de fond du jeu de base</LoadingProgress.ShowBaseGameOffThreadImpact>
 
   <!-- EN: When enabled, the startup impact window shows a second bar under the base game's impact bar, breaking down the time the base game spent doing work on background threads during startup, separately from its main thread work.\n\nThis is off by default because most people won't find it particularly informative, but it's here if you want the extra detail. -->
   <!-- Contexte: Infobulle -->
   <LoadingProgress.ShowBaseGameOffThreadImpact.Tip>Si activé, la fenêtre d'impact affiche une seconde barre sous celle du jeu de base, qui détaille le temps passé par le jeu de base sur des tâches de fond au démarrage, à part de son travail principal.\n\nDésactivé par défaut car peu instructif pour la plupart des gens, mais disponible si vous voulez ce détail.</LoadingProgress.ShowBaseGameOffThreadImpact.Tip>
 
-  <!-- EN: - Show startup impact times in seconds and milliseconds only -->
+  <!-- EN:  - Show startup impact times in seconds and milliseconds only -->
+  <!-- Espaces à conserver : une espace au début (texte assemblé par le code) -->
   <LoadingProgress.ShowStartupImpactTimesInSecondsOnly> - Temps d'impact en secondes et millisecondes seulement</LoadingProgress.ShowStartupImpactTimesInSecondsOnly>
 
   <!-- EN: When enabled, the startup impact window and exported reports show every time in seconds or milliseconds, such as 324.3 s.\n\nWhen disabled, times of a minute or longer also include minutes, and hours from an hour up, such as 5:24.3 or 1:02:05.4. -->
@@ -173,7 +178,8 @@
   <!-- Contexte: Infobulle -->
   <LoadingProgress.CustomPlacementPreview.Tip>Faites glisser cette fenêtre là où la fenêtre de chargement doit apparaître, puis fermez-la. Elle ne peut pas sortir de l'écran, et sa position est relative à la taille de l'écran : elle reste au même endroit relatif si vous changez de résolution.</LoadingProgress.CustomPlacementPreview.Tip>
 
-  <!-- EN: - Sessions to keep: {0} -->
+  <!-- EN:  - Sessions to keep: {0} -->
+  <!-- Espaces à conserver : une espace au début (texte assemblé par le code) -->
   <!-- Conserver tels quels : {0} -->
   <LoadingProgress.SessionsToKeep> - Sessions gardées : {0}</LoadingProgress.SessionsToKeep>
 
@@ -181,14 +187,16 @@
   <!-- Contexte: Infobulle -->
   <LoadingProgress.SessionsToKeep.Tip>Nombre de sessions d'impact au démarrage gardées sur le disque.\n\nUne session occupe environ 950 octets par mod : avec 230 mods, environ 220 Ko chacune. La plus ancienne est supprimée une fois la limite atteinte.\n\nCe réglage est distinct de « Estimations gardées » ci-dessus, qui compte les temps de chargement servant à l'estimation et non les sessions sur le disque.</LoadingProgress.SessionsToKeep.Tip>
 
-  <!-- EN: - Keep pinned sessions past that limit -->
+  <!-- EN:  - Keep pinned sessions past that limit -->
+  <!-- Espaces à conserver : une espace au début (texte assemblé par le code) -->
   <LoadingProgress.KeepPinnedSessions> - Garder les sessions épinglées au-delà de la limite</LoadingProgress.KeepPinnedSessions>
 
   <!-- EN: When enabled, a pinned session is never the one dropped when the limit is reached, and does not occupy one of the slots.\n\nTurn this off to have pinned sessions age out like any other, with the pin affecting only where they appear in the list. -->
   <!-- Contexte: Infobulle -->
   <LoadingProgress.KeepPinnedSessions.Tip>Si activé, une session épinglée n'est jamais celle supprimée quand la limite est atteinte, et n'occupe pas de place.\n\nDésactivez-le pour que les sessions épinglées vieillissent comme les autres, l'épingle ne jouant que sur leur place dans la liste.</LoadingProgress.KeepPinnedSessions.Tip>
 
-  <!-- EN: - Keep sessions from startups that never finished -->
+  <!-- EN:  - Keep sessions from startups that never finished -->
+  <!-- Espaces à conserver : une espace au début (texte assemblé par le code) -->
   <LoadingProgress.KeepUnfinishedBoots> - Garder les sessions des démarrages inachevés</LoadingProgress.KeepUnfinishedBoots>
 
   <!-- EN: A startup that hangs or crashes partway through writes no report at all today, which loses the runs with the most diagnostic value.\n\nWhen enabled, a small marker is kept while the game loads and removed once it finishes. One still present at the next startup becomes a history entry recording when that startup began and which loading stage it reached. There is no per-mod breakdown for such a run, because the game stopped before there was one. -->

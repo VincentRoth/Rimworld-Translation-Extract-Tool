@@ -18,11 +18,6 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
      3  WorkGiverDef
      1  ResearchTabDef
 
-== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
-  Vehicle Framework/Paratroopers.xml: Vehicles.PatchOperationFeature
-  Vehicle Framework/VehicleTraderStock.xml: Vehicles.PatchOperationFeature
-  Fortifications - Industrial/XMLEPatch.xml: XmlExtensions.OptionalPatch
-
 == Types de def introuvables (DLL absente ?) ==
   CombatExtended.AmmoSetDef (mod aoba.fortress.industrial) : type introuvable, repli sur les champs usuels
   CombatExtended.AmmoDef (mod aoba.fortress.industrial) : type introuvable, repli sur les champs usuels
@@ -30,6 +25,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   XmlExtensions.SettingsMenuDef (mod aoba.fortress.industrial) : type introuvable, repli sur les champs usuels
 
 == Champs texte non marqués ignorés (top 40) ==
+      12  SubSoundDef.name
        4  VehicleComponentProperties.tags
        4  FireMode.texPath
        2  VehicleRole.key
@@ -105,15 +101,3 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : BaseExplosiveBullet (def ThingDef/BaseTOW)
   ParentName introuvable : LauncherAmmoRecipeBase (def RecipeDef/MakeAmmo_TOW2_HEAT)
   ParentName introuvable : BiomesCore_FloatingGarden (def TerrainDef/FloatinggardenConcrete)
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ThingDef\Patches_Buildings_Ship.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ThingDef\Patches_FT_Security_AutoTurrets_CE.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ThingDef\Patches_FT_Security_Deployable_CE.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ThingDef\Patches_FT_Security_Heavy_CE.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ThingDef\Patches_FT_Security_Light_CE.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ThingDef\Patches_FT_Security_Medium_CE.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ThingDef\Patches_FTC_Bunker_CE.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ThingDef\Patches_FTC_Gun.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ThingDef\Patches_FTC_Turret_CE.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchProjectDef\Patches_ResearchProjects_5_Ship.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_Intro_Wimp.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_PawnLend.xml

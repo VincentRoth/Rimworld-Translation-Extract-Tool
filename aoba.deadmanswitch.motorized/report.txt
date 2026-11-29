@@ -13,8 +13,6 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
     12  RecipeDef
 
 == Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
-  Vehicle Framework/Paratroopers.xml: Vehicles.PatchOperationFeature
-  Vehicle Framework/VehicleTraderStock.xml: Vehicles.PatchOperationFeature
   The Dead Man's Switch/Security_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   The Dead Man's Switch/CiviGuns_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   The Dead Man's Switch/MiliGunsGatling_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
@@ -35,6 +33,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
       40  VehicleComponentProperties.tags
       40  FireMode.texPath
       38  VehicleTurret.key
+      32  SubSoundDef.name
       20  VehicleTurretDef.gizmoIconTexPath
       16  UpgradeNode.key
       16  UpgradeNode.icon
@@ -46,7 +45,6 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
        6  RoleUpgrade.key
        4  UpgradeNode.label
        4  UpgradeNode.disableIfUpgradeNodeEnabled
-       2  VehicleRole.turretIds
 
 == Avertissements ==
   ParentName introuvable : BaseExplosiveBullet (def ThingDef/Base60mmMortarShell_DF)
@@ -93,9 +91,3 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_Ru125mmTCADV_Sabot)
   ParentName introuvable : BaseExplosiveBullet (def ThingDef/DMSAC_Bullet_StugnaATGM)
   ParentName introuvable : BaseExplosiveBullet (def ThingDef/DMSAC_Bullet_80mmS8DF_Thermobaric)
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ThingDef\Patches_Manufactured.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\RecipeDef\Patches_Recipe.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\RecipeDef\Patches_125mmBase.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ResearchTabDef\Patches_ResearchProject.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_Intro_Wimp.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_PawnLend.xml

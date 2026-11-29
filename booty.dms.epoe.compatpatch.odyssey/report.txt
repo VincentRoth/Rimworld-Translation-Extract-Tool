@@ -1,15 +1,12 @@
 ﻿Mod : DMS-EPOE Compatibility Patch 1.6 [booty.dms.epoe.compatpatch.odyssey]  — version jeu 1.6
-Entrées defs : 79, Keyed : 0
+Entrées defs : 0, Keyed : 0
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Expanded Prosthetics and Organ Engineering - Forked
-Note : Defs du mod : 0 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 79
-Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 79 entrées en plus du mod seul
+Note : Defs du mod : 0 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
 Note : Aucun dossier Languages/English/Keyed dans le mod.
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
-    65  HediffDef
-     9  RecipeDef
-     5  ThingDef
 
 == Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
   The Dead Man's Switch/Security_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
@@ -19,19 +16,6 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   The Dead Man's Switch/MiliGunsLight_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   The Dead Man's Switch/MiliGunsMounted_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   The Dead Man's Switch/MiliGuns_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
-  Expanded Prosthetics and Organ Engineering - Forked/ComponentCrafting.xml: XmlExtensions.OptionalPatch
-  Expanded Prosthetics and Organ Engineering - Forked/CraftingMethod.xml: XmlExtensions.UseSetting
-  Expanded Prosthetics and Organ Engineering - Forked/EMP_Toggle.xml: XmlExtensions.OptionalPatch
-  Expanded Prosthetics and Organ Engineering - Forked/ForcedLimbRemovalWarCrime.xml: XmlExtensions.OptionalPatch
-  Expanded Prosthetics and Organ Engineering - Forked/Items_MovedCraftingRecipe.xml: XmlExtensions.OptionalPatch
-  Expanded Prosthetics and Organ Engineering - Forked/Item_Textures.xml: XmlExtensions.OptionalPatch
-  Expanded Prosthetics and Organ Engineering - Forked/Legacy.xml: XmlExtensions.OptionalPatch
-  Expanded Prosthetics and Organ Engineering - Forked/Optimizers_Thought.xml: XmlExtensions.OptionalPatch
-  Expanded Prosthetics and Organ Engineering - Forked/OrgansCanRotOption.xml: XmlExtensions.OptionalPatch
-  Expanded Prosthetics and Organ Engineering - Forked/OriginalEPOE.xml: XmlExtensions.OptionalPatch
-  Expanded Prosthetics and Organ Engineering - Forked/DE_Surgery.xml: XmlExtensions.OptionalPatch
-  Expanded Prosthetics and Organ Engineering - Forked/RemoveTongueBeautyTag.xml: XmlExtensions.OptionalPatch
-  Expanded Prosthetics and Organ Engineering - Forked/VanillaBionicEyesFace.xml: XmlExtensions.OptionalPatch
 
 == Types de def introuvables (DLL absente ?) ==
   VEF.Planet.HireableFactionDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
@@ -56,3 +40,14 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_Tarbosaurus_ShotgunGun)
   ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_Dozer_KordMG)
   ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/DMS_SyntheticSkin)
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\HediffDef\Patches_Hediffs_BodyParts_Bionic.xml
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\HediffDef\Patches_Hediffs_BodyParts_Prosthetic.xml
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\HediffDef\Patches_HediffDefs_AdvancedBionics.xml
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\HediffDef\Patches_HediffDefs_RoyaltyAffected.xml
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\HediffDef\Patches_HediffDefs_SimpleProsthetics.xml
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\HediffDef\Patches_HediffDefs_Surrogates.xml
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\HediffDef\Patches_HediffDefs_Synthetics.xml
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\ThingDef\Patches_Hediffs_BodyParts_Bionic.xml
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\ThingDef\Patches_Hediffs_BodyParts_Prosthetic.xml
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\RecipeDef\Patches_Hediffs_BodyParts_Bionic.xml
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\RecipeDef\Patches_Hediffs_BodyParts_Prosthetic.xml

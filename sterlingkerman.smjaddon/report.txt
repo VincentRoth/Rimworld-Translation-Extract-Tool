@@ -1,68 +1,13 @@
 ﻿Mod : Some more jobs Compatibility Add-On [sterlingkerman.smjaddon]  — version jeu 1.6
 Entrées defs : 0, Keyed : 0
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Keyz' Allow Utilities, Vanilla Genetics Expanded, Vanilla Books Expanded, Achtung!
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
 Note : Defs du mod : 0 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
 Note : Aucun dossier Languages/English/Keyed dans le mod.
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
-
-== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
-  Some more jobs Compatibility Add-On/AnomalySMJ_Patch.xml: XmlExtensions.UseSetting
-  Some more jobs/Biotech_priorityInType.xml: XmlExtensions.UseSetting
-  Some more jobs/Biotech_workType.xml: XmlExtensions.OptionalPatch
-  Some more jobs/Ideology_priorityInType.xml: XmlExtensions.UseSetting
-  Some more jobs/Ideology_workType.xml: XmlExtensions.UseSetting
-  Some more jobs/Ideology_workType.xml: XmlExtensions.OptionalPatch
-  Some more jobs/Odyssey_priorityInType.xml: XmlExtensions.UseSetting
-  Some more jobs/Odyssey_workType.xml: XmlExtensions.OptionalPatch
-  Some more jobs/Categorized Cleaning - Combo.xml: XmlExtensions.UseSetting
-  Some more jobs/MarkForDestruction.xml: XmlExtensions.UseSetting
-  Some more jobs/PleaseHaulPerishables.xml: XmlExtensions.UseSetting
-  Some more jobs/SeparateTreeChoppingPriority.xml: XmlExtensions.UseSetting
-  Some more jobs/Shoo.xml: XmlExtensions.UseSetting
-  Some more jobs/XNDCarpenterTables.xml: XmlExtensions.UseSetting
-  Some more jobs/requiredGiverWorkType.xml: XmlExtensions.UseSetting
-  Some more jobs/priorityInType.xml: XmlExtensions.UseSetting
-  Some more jobs/workType.xml: XmlExtensions.OptionalPatch
-  Some more jobs/11_Construction.xml: XmlExtensions.UseSetting
-  Some more jobs/11_Construction.xml: XmlExtensions.OptionalPatch
-  Some more jobs/12_Growing.xml: XmlExtensions.UseSetting
-  Some more jobs/12_Growing.xml: XmlExtensions.OptionalPatch
-  Some more jobs/13_Mining.xml: XmlExtensions.UseSetting
-  Some more jobs/13_Mining.xml: XmlExtensions.OptionalPatch
-  Some more jobs/14_PlantCutting.xml: XmlExtensions.UseSetting
-  Some more jobs/14_PlantCutting.xml: XmlExtensions.OptionalPatch
-  Some more jobs/15_Smithing.xml: XmlExtensions.UseSetting
-  Some more jobs/15_Smithing.xml: XmlExtensions.OptionalPatch
-  Some more jobs/17_Art.xml: XmlExtensions.UseSetting
-  Some more jobs/17_Art.xml: XmlExtensions.OptionalPatch
-  Some more jobs/18_Crafting.xml: XmlExtensions.UseSetting
-  Some more jobs/18_Crafting.xml: XmlExtensions.OptionalPatch
-  Some more jobs/19_Hauling.xml: XmlExtensions.UseSetting
-  Some more jobs/19_Hauling.xml: XmlExtensions.OptionalPatch
-  Some more jobs/20_Cleaning.xml: XmlExtensions.UseSetting
-  Some more jobs/20_Cleaning.xml: XmlExtensions.OptionalPatch
-  Some more jobs/21_Research.xml: XmlExtensions.UseSetting
-  Some more jobs/21_Research.xml: XmlExtensions.OptionalPatch
-  Some more jobs/3_Doctor.xml: XmlExtensions.UseSetting
-  Some more jobs/3_Doctor.xml: XmlExtensions.OptionalPatch
-  Some more jobs/5_Childcare.xml: XmlExtensions.UseSetting
-  Some more jobs/5_Childcare.xml: XmlExtensions.OptionalPatch
-  Some more jobs/7_Warden.xml: XmlExtensions.UseSetting
-  Some more jobs/7_Warden.xml: XmlExtensions.OptionalPatch
-  Some more jobs/8_Handling.xml: XmlExtensions.UseSetting
-  Some more jobs/8_Handling.xml: XmlExtensions.OptionalPatch
-  Some more jobs/9_Cooking.xml: XmlExtensions.UseSetting
-  Some more jobs/9_Cooking.xml: XmlExtensions.OptionalPatch
-  Some more jobs/naturalPriority.xml: XmlExtensions.UseSetting
-  Some more jobs Compatibility Add-On/AllowUtilitiesSMJ_Patch.xml: XmlExtensions.UseSetting
-  Some more jobs Compatibility Add-On/TreeChoppingSpeedStatSMJ_Patch.xml: XmlExtensions.UseSetting
-  Some more jobs Compatibility Add-On/QuarrySMJ_Patch.xml: XmlExtensions.UseSetting
-  Some more jobs Compatibility Add-On/VanillaGeneticsExpandedSMJ_Patch.xml: XmlExtensions.UseSetting
-  Some more jobs Compatibility Add-On/MiscTrainingSMJ_Patch.xml: XmlExtensions.UseSetting
-  Some more jobs Compatibility Add-On/VanillaBooksExpandedSMJ_Patch.xml: XmlExtensions.UseSetting
 
 == Types de def introuvables (DLL absente ?) ==
   XmlExtensions.SettingsMenuDef (mod yoann.somemorejobs) : type introuvable, repli sur les champs usuels
@@ -98,5 +43,3 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : RB_CombBase (def ThingDef/RB_Scaly_Honeycomb)
   ParentName introuvable : RB_HoneyBase (def ThingDef/RB_GeneticHoney)
   ParentName introuvable : RB_BeesWaxBase (def ThingDef/RB_Genewax)
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_Intro_Wimp.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_PawnLend.xml

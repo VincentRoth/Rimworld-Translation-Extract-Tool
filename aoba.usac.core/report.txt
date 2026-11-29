@@ -1,9 +1,9 @@
 ﻿Mod : Ascension Megacorp [aoba.usac.core]  — version jeu 1.6
 Entrées defs : 1067, Keyed : 392
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : The Dead Man's Switch, Fortifications - Industrial, Fortification Industrial - Citadel, Vanilla Weapons Expanded - Heavy Weapons, Hospitality (Continued), Ancient urban ruins, Fortification Industrial -Nuclear Dawn
-Note : Defs du mod : 991 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Defs du mod : 994 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 36 entrées en plus du mod seul
-Note : Textes pris dans la traduction anglaise du mod (absents du XML des defs) : 75
+Note : Textes pris dans la traduction anglaise du mod (absents du XML des defs) : 72
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
@@ -76,6 +76,8 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
       52  USACProductDef.category
       43  CrateLootItem.thingDef
       28  StorytellerCompProperties.enableIfAnyModActive
+      16  SubSoundDef.name
+      14  SkyfallerProperties.shadow
        6  BackstoryCategoryFilter.categories
        6  CompProperties_VisualPawnContainer.overlayTexPath
        6  MechWeaponExtension.UsableWeaponTags
@@ -83,7 +85,6 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
        4  WorldObjectCompProperties_PeriodicAirSupport.letterLabel
        4  WorldObjectCompProperties_PeriodicAirSupport.letterText
        4  ScenPart_PlanetLayer.tag
-       4  SkyfallerProperties.shadow
        4  ModExtension_CorpseBagTrader.corpseBagDefName
        2  CompProperties_ActiveProtectionSystem.interceptThings
        2  FactionDef.royalTitleTags

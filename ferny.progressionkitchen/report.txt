@@ -12,12 +12,6 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
      8  VFETribals.TribalResearchProjectDef
      7  RecipeDef
 
-== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
-  Vanilla Fishing Expanded/UseWorktypePatch.xml: VCE_Fishing.PatchOperationModOption
-  Industrial Hardleather, Concrete and Cheese/patches.xml: VEF.PatchOperationToggableSequence
-  Industrial Hardleather, Concrete and Cheese/cheese_processes.xml: XmlExtensions.Conditional  xpath=/Defs/ThingDef[defName="VCE_CheesePress"]
-  Alpha Crafts/DropdownModePatch.xml: AlphaCrafts.PatchOperation_Dropdown
-
 == Types de def introuvables (DLL absente ?) ==
   VFETribals.TribalResearchProjectDef (mod ferny.progressionkitchen) : type introuvable, repli sur les champs usuels
   ProcessorFramework.ProcessDef (mod ferny.progressionkitchen) : type introuvable, repli sur les champs usuels
@@ -141,6 +135,4 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   Dossier DefInjected corrigé : VFETribals.TribalResearchProjectDef -> ResearchProjectDef (hot milk project.xml, traductions reprises)
   Dossier DefInjected corrigé : VFETribals.TribalResearchProjectDef -> ResearchProjectDef (rose tea project.xml, traductions reprises)
   Dossier DefInjected corrigé : VFETribals.TribalResearchProjectDef -> ResearchProjectDef (fat kibble project.xml, traductions reprises)
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\BodyPartGroupDef\Patches_BodyPartGroups.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_Intro_Wimp.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_PawnLend.xml
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\ThingDef\Patches_cheese_buildings.xml

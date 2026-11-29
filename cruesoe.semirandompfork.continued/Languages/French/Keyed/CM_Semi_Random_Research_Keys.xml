@@ -348,14 +348,28 @@
   <!-- Contexte: Description / infobulle -->
   <CM_Semi_Random_Research_Setting_AdaptiveSize_Description>Si activé, la fenêtre de recherche s'allonge pour montrer tous les projets proposés ou écartés au lieu d'une barre de défilement. Elle ne devient jamais plus petite que sa taille normale, et une barre de défilement apparaît encore si la liste dépasse l'écran.</CM_Semi_Random_Research_Setting_AdaptiveSize_Description>
 
+  <!-- EN: Match UI Rethemed theme -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <CM_Semi_Random_Research_Setting_MatchUIRethemed_Label>Adopter le thème UI Rethemed</CM_Semi_Random_Research_Setting_MatchUIRethemed_Label>
+
+  <!-- EN: When enabled, the research window, the snooze confirmation and this settings page use UI Rethemed's look: its palette, rounded cards, title bar and buttons. Era colors can be changed on UI Rethemed - Core's settings page. -->
+  <!-- Contexte: Description / infobulle -->
+  <CM_Semi_Random_Research_Setting_MatchUIRethemed_Description>Si activé, la fenêtre de recherche, la confirmation d'écartement et cette page de réglages reprennent le style d'UI Rethemed : sa palette, ses cartes arrondies, sa barre de titre et ses boutons. Les couleurs d'ère se changent dans la page de réglages d'UI Rethemed - Core.</CM_Semi_Random_Research_Setting_MatchUIRethemed_Description>
+
+  <!-- EN: Needs UI Rethemed - Core. -->
+  <!-- Contexte: Infobulle -->
+  <CM_Semi_Random_Research_Setting_MatchUIRethemed_LockedTip>Nécessite UI Rethemed - Core.</CM_Semi_Random_Research_Setting_MatchUIRethemed_LockedTip>
+
   <!-- EN: Switch button opens -->
   <!-- Contexte: Texte de bouton - TRÈS court -->
   <!-- Limite: ~27 car. (EN: 19) max=27 -->
   <CM_Semi_Random_Research_Setting_TreeButtonOpens_Label>Le bouton de bascule ouvre</CM_Semi_Random_Research_Setting_TreeButtonOpens_Label>
 
-  <!-- EN: Which research tree the switch button at the bottom of Semi Random Research opens. That button is named after the tree it will take you to. Only trees you have installed are listed. The Research tab itself reopens whichever window you last switched to, so this button is how you change it. Defaults to Node Research when it is installed, then YART, then Sleek Research Tab, then Nice Research Tab, then Research: Organized. -->
+  <!-- EN: Which research tree the switch button at the bottom of Semi Random Research opens. That button is named after the tree it will take you to. Only trees you have installed are listed. The Research tab itself reopens whichever window you last switched to, so this button is how you change it. Defaults to Node Research when it is installed, then YART, then Sleek Research Tab, then Nice Research Tab, then Research: Organized 2, then Research: Organized, then UI Rethemed - Research. -->
   <!-- Contexte: Texte de bouton - TRÈS court -->
-  <!-- Limite: ~552 car. (EN: 423) max=552 -->
+  <!-- Limite: ~626 car. (EN: 480) max=626 -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Which research tree the switch button at the bottom of Semi Random Research opens. That button is named after the tree it will take you to. Only trees you have installed are listed. The Research tab itself reopens whichever window you last switched to, so this button is how you change it. Defaults to Node Research when it is installed, then YART, then Sleek Research Tab, then Nice Research Tab, then Research: Organized. -->
   <CM_Semi_Random_Research_Setting_TreeButtonOpens_Description>L'arbre de recherche que le bouton de bascule en bas de Semi Random Research ouvre. Ce bouton porte le nom de l'arbre vers lequel il mène. Seuls les arbres installés sont listés. L'onglet Recherche rouvre la dernière fenêtre vers laquelle vous avez basculé : c'est donc ce bouton qui permet de la changer. Par défaut : Node Research s'il est installé, puis YART, puis Sleek Research Tab, puis Nice Research Tab, puis Research : Organized.</CM_Semi_Random_Research_Setting_TreeButtonOpens_Description>
 
   <!-- EN: Suppress handover messages -->
@@ -363,12 +377,14 @@
   <!-- Limite: ~36 car. (EN: 26) max=36 -->
   <CM_Semi_Random_Research_Setting_SuppressHandover_Label>Masquer les messages de bascule</CM_Semi_Random_Research_Setting_SuppressHandover_Label>
 
-  <!-- EN: Hide the messages shown when switching between Semi Random Research and another research tree (Node Research, YART, Sleek Research Tab, Nice Research Tab or Research: Organized). -->
+  <!-- EN: Hide the messages shown when switching between Semi Random Research and another research tree (Node Research, YART, Sleek Research Tab, Nice Research Tab, Research: Organized, Research: Organized 2 or UI Rethemed - Research). -->
   <!-- Contexte: Description / infobulle -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Hide the messages shown when switching between Semi Random Research and another research tree (Node Research, YART, Sleek Research Tab, Nice Research Tab or Research: Organized). -->
   <CM_Semi_Random_Research_Setting_SuppressHandover_Description>Masque les messages affichés en basculant entre Semi Random Research et un autre arbre de recherche (Node Research, YART, Sleek Research Tab, Nice Research Tab ou Research : Organized).</CM_Semi_Random_Research_Setting_SuppressHandover_Description>
 
-  <!-- EN: Install Node Research, YART, Sleek Research Tab, Nice Research Tab or Research: Organized to use these. Without one, the switch button opens the vanilla research tree. -->
+  <!-- EN: Install Node Research, YART, Sleek Research Tab, Nice Research Tab, Research: Organized, Research: Organized 2 or UI Rethemed - Research to use these. Without one, the switch button opens the vanilla research tree. -->
   <!-- Contexte: Infobulle -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Install Node Research, YART, Sleek Research Tab, Nice Research Tab or Research: Organized to use these. Without one, the switch button opens the vanilla research tree. -->
   <CM_Semi_Random_Research_Setting_Trees_LockedTip>Installez Node Research, YART, Sleek Research Tab, Nice Research Tab ou Research : Organized pour vous en servir. Sans eux, le bouton de bascule ouvre l'arbre de recherche vanilla.</CM_Semi_Random_Research_Setting_Trees_LockedTip>
 
   <!-- EN: Locked on while Node Research is installed. Node Research controls tech-level progression. -->
@@ -394,13 +410,21 @@
   <!-- EN: Research: Organized -->
   <CM_Semi_Random_Research_Tree_Organized>Research : Organized</CM_Semi_Random_Research_Tree_Organized>
 
+  <!-- EN: Research: Organized 2 -->
+  <CM_Semi_Random_Research_Tree_Organized2>Recherche : Organized 2</CM_Semi_Random_Research_Tree_Organized2>
+
+  <!-- EN: UI Rethemed - Research -->
+  <CM_Semi_Random_Research_Tree_UIRethemed>UI Rethemed - Recherche</CM_Semi_Random_Research_Tree_UIRethemed>
+
   <!-- EN: Currently researching -->
   <CM_Semi_Random_Research_CurrentlyResearching>Recherche en cours</CM_Semi_Random_Research_CurrentlyResearching>
 
-  <!-- EN: Faction: -->
+  <!-- EN: Faction:  -->
+  <!-- Espaces à conserver : une espace à la fin (texte assemblé par le code) -->
   <CM_Semi_Random_Research_FactionPrefix>Faction : </CM_Semi_Random_Research_FactionPrefix>
 
-  <!-- EN: World: -->
+  <!-- EN: World:  -->
+  <!-- Espaces à conserver : une espace à la fin (texte assemblé par le code) -->
   <CM_Semi_Random_Research_WorldPrefix>Monde : </CM_Semi_Random_Research_WorldPrefix>
 
   <!-- EN: Available dark research -->
@@ -433,14 +457,16 @@
   <!-- EN: Start research -->
   <CM_Semi_Random_Research_StartResearch>Lancer la recherche</CM_Semi_Random_Research_StartResearch>
 
-  <!-- EN: Pause research -->
+  <!-- EN: Pause -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Pause research -->
   <CM_Semi_Random_Research_PauseResearch>Suspendre la recherche</CM_Semi_Random_Research_PauseResearch>
 
   <!-- EN: Stop colonists from researching this project. It stays selected as current research until you resume. Other kinds of research carry on. -->
   <!-- Contexte: Infobulle -->
   <CM_Semi_Random_Research_PauseResearchTip>Empêche les colons de faire ce projet. Il reste la recherche en cours jusqu'à la reprise. Les autres types de recherche continuent.</CM_Semi_Random_Research_PauseResearchTip>
 
-  <!-- EN: Resume research -->
+  <!-- EN: Resume -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Resume research -->
   <CM_Semi_Random_Research_ResumeResearch>Reprendre la recherche</CM_Semi_Random_Research_ResumeResearch>
 
   <!-- EN: Resume the current research project. -->
@@ -807,5 +833,17 @@
 
   <!-- EN: Switched to Research: Organized. -->
   <CM_Semi_Random_Research_Handover_Organized>Passage à Research : Organized.</CM_Semi_Random_Research_Handover_Organized>
+
+  <!-- EN: Switched to Research: Organized 2. Prohibit normal project selection is still on. -->
+  <CM_Semi_Random_Research_Handover_Organized2_Restricted>Passage à Recherche : Organized 2. L'interdiction du choix normal des projets reste active.</CM_Semi_Random_Research_Handover_Organized2_Restricted>
+
+  <!-- EN: Switched to Research: Organized 2. -->
+  <CM_Semi_Random_Research_Handover_Organized2>Passage à Recherche : Organized 2.</CM_Semi_Random_Research_Handover_Organized2>
+
+  <!-- EN: Switched to UI Rethemed - Research. Prohibit normal project selection is still on. -->
+  <CM_Semi_Random_Research_Handover_UIRethemed_Restricted>Passage à UI Rethemed - Recherche. L'interdiction du choix normal des projets reste active.</CM_Semi_Random_Research_Handover_UIRethemed_Restricted>
+
+  <!-- EN: Switched to UI Rethemed - Research. -->
+  <CM_Semi_Random_Research_Handover_UIRethemed>Passage à UI Rethemed - Recherche.</CM_Semi_Random_Research_Handover_UIRethemed>
 
 </LanguageData>

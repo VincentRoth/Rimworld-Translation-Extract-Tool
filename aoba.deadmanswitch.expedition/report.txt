@@ -1,12 +1,12 @@
 ﻿Mod : The Dead Man's Switch - Expedition [aoba.deadmanswitch.expedition]  — version jeu 1.6
-Entrées defs : 363, Keyed : 37
+Entrées defs : 366, Keyed : 37
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Cinders of the Embergarden, Vanilla Gravship Expanded - Chapter 1, Orbital Platforms, The Dead Man's Switch - AncientCorps, Alpha Animals, Vanilla Genetics Expanded, Vanilla Events Expanded, [SR]Raid Extension (fork), Vanilla Expanded Framework
-Note : Defs du mod : 350 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Defs du mod : 353 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 69 entrées en plus du mod seul
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
-   198  ThingDef
+   201  ThingDef
     78  RecipeDef
     30  PawnKindDef
     10  ResearchProjectDef
@@ -86,10 +86,17 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   RimBees.BeeListDef (mod vanillaexpanded.vgeneticse) : type introuvable, repli sur les champs usuels
   VanillaRacesExpandedInsector.GenelineGeneDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
 
+== Champs ignorés : utilisés comme identifiant par le code (comparés, clé de dictionnaire, clé Keyed...) ==
+   Une traduction casserait la recherche (cas Facial Animation RightEyeLabel). Une traduction déjà saisie passe en OBSOLETE.
+       4  DMSE.CompPropertiesLandFillable.landfillText  [transkey : DMSE.CompLandFillable+<CompFloatMenuOptions>d__2::MoveNext]  ex. comps.CompLandFillable.landfillText = Landfill
+
 == Champs texte non marqués ignorés (top 40) ==
+       6  SkyfallerProperties.shadow
+       4  SubSoundDef.name
        4  ScenPart_PlanetLayer.tag
-       4  SkyfallerProperties.shadow
        4  CompPropertiesLandFillable.iconPath
+       3  CompProperties_GravMaintainable.toggleMaintainLabelKey
+       3  CompProperties_GravMaintainable.toggleMaintainDescKey
        2  ThingDef.replaceTags
        2  MechWeaponExtension.UsableWeaponTags
        1  ExtractOptions.texPath

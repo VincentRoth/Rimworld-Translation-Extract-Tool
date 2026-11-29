@@ -10,6 +10,12 @@
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
   <VPE_CounterFieldSTNL.description>Déclenche au bon moment une décharge d'énergie dans la paume de la main pour renvoyer les dégâts à l'attaquant.</VPE_CounterFieldSTNL.description>
 
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
+  <VPE_CounterFieldSTNL.jobReportString>Utilise la capacité : {0}</VPE_CounterFieldSTNL.jobReportString>
+
   <!-- EN: Shield -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 6) max=22 -->
@@ -20,6 +26,12 @@
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
   <VPE_MudShieldSTNL.description>Forme un bouclier qui absorbe jusqu'à 80 % des dégâts reçus ; il disparaît quand la concentration psychique est épuisée. (1 % de concentration psychique par seconde / 5 % perdus par coup reçu)</VPE_MudShieldSTNL.description>
 
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
+  <VPE_MudShieldSTNL.jobReportString>Utilise la capacité : {0}</VPE_MudShieldSTNL.jobReportString>
+
   <!-- EN: Piercing Claw -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 13) max=22 -->
@@ -28,6 +40,12 @@
   <!-- EN: Sacrifice 30% of your blood to gain the piercing claw effect that will inflict pierce debuff on target enemies, pierce will induce blood loss in the target enemy once it reaches 100%.\n\nPiercing Claw's duration can be extended by damaging creatures.\nCan kill the user. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
   <VPE_PiercingClawSTNL.description>Sacrifie 30 % de votre sang pour obtenir l'effet griffe perforante, qui inflige un malus de perforation aux ennemis ciblés ; la perforation provoque une perte de sang chez l'ennemi quand elle atteint 100 %.\n\nLa durée de Griffe perforante peut être prolongée en blessant des créatures.\nPeut tuer le lanceur.</VPE_PiercingClawSTNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
+  <VPE_PiercingClawSTNL.jobReportString>Utilise la capacité : {0}</VPE_PiercingClawSTNL.jobReportString>
 
   <!-- EN: Thunder Step -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
@@ -38,6 +56,12 @@
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
   <VPE_ThunderStepSTNL.description>Fait tomber un éclair à votre position, puis vous déplace jusqu'à l'endroit ciblé.</VPE_ThunderStepSTNL.description>
 
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
+  <VPE_ThunderStepSTNL.jobReportString>Utilise la capacité : {0}</VPE_ThunderStepSTNL.jobReportString>
+
   <!-- EN: Void Field -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 10) max=22 -->
@@ -46,6 +70,12 @@
   <!-- EN: One of the forbidden Void spells, suppresses the psychic sensitivity of creatures in the area of effect, preventing them from using psychic abilities. Capable of revealing invisible entities. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
   <VPE_VoidFieldSTNL.description>Un des sorts interdits du néant : étouffe la sensibilité psychique des créatures de la zone d'effet et les empêche d'utiliser des capacités psychiques. Peut révéler les entités invisibles.</VPE_VoidFieldSTNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
+  <VPE_VoidFieldSTNL.jobReportString>Utilise la capacité : {0}</VPE_VoidFieldSTNL.jobReportString>
 
   <!-- EN: Possess Frame -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
@@ -56,6 +86,12 @@
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
   <VPE_PossessFrameSTNL.description>Un des sorts interdits du néant : transfère votre conscience dans le cadre de sort et l'envoie se fixer au bras de la cible. Le cadre téléverse alors votre conscience dans la cible et transfère la sienne dans votre ancien corps : vous échangez de corps.\n\nNécessite un cadre de sort.</VPE_PossessFrameSTNL.description>
 
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
+  <VPE_PossessFrameSTNL.jobReportString>Utilise la capacité : {0}</VPE_PossessFrameSTNL.jobReportString>
+
   <!-- EN: Ability Reconstruction -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 22) max=22 -->
@@ -64,6 +100,12 @@
   <!-- EN: One of the basic spells used by bladers when facing tough opponents. Refunds psycast points spent on abilities and level-ups, allowing for quick adaptation. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
   <VPE_AbilityReconstructionSTNL.description>Un des sorts de base des lames psychiques face aux adversaires coriaces. Rembourse les points de pouvoir dépensés en capacités et en niveaux, pour s'adapter vite.</VPE_AbilityReconstructionSTNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
+  <VPE_AbilityReconstructionSTNL.jobReportString>Utilise la capacité : {0}</VPE_AbilityReconstructionSTNL.jobReportString>
 
   <!-- EN: Partial Reconstruction -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
@@ -74,6 +116,12 @@
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
   <VPE_PartialReconstructionSTNL.description>Un des sorts de base des lames psychiques : consomme de l'énergie psychique pour refermer la pire plaie qui saigne, ou soigne la pire blessure suivante si le lanceur ne saigne pas.</VPE_PartialReconstructionSTNL.description>
 
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
+  <VPE_PartialReconstructionSTNL.jobReportString>Utilise la capacité : {0}</VPE_PartialReconstructionSTNL.jobReportString>
+
   <!-- EN: Trailblazer's Oath -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 18) max=22 -->
@@ -82,6 +130,12 @@
   <!-- EN: A master level spell used by legendary Trailblazers. Harmonizes the user with intense metal resonance, increasing attack for a short duration. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
   <VPE_TrailblazersOathSTNL.description>Un sort de niveau maître utilisé par les pionniers légendaires. Harmonise le lanceur avec une intense résonance métallique, ce qui augmente son attaque pendant un court moment.</VPE_TrailblazersOathSTNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
+  <VPE_TrailblazersOathSTNL.jobReportString>Utilise la capacité : {0}</VPE_TrailblazersOathSTNL.jobReportString>
 
   <!-- EN: Railgun -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
@@ -92,6 +146,12 @@
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
   <VPE_RailgunSTNL.description>Un des sorts de base des constructs. Tire un faisceau d'énergie qui blesse tous ceux qu'il traverse.</VPE_RailgunSTNL.description>
 
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
+  <VPE_RailgunSTNL.jobReportString>Utilise la capacité : {0}</VPE_RailgunSTNL.jobReportString>
+
   <!-- EN: Missile Barrage -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 15) max=22 -->
@@ -100,6 +160,12 @@
   <!-- EN: An advanced construct spell, manifests a barrage of missiles to attack the target. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
   <VPE_MissileBarrageSTNL.description>Un sort de construct avancé : fait apparaître une salve de missiles qui attaque la cible.</VPE_MissileBarrageSTNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
+  <VPE_MissileBarrageSTNL.jobReportString>Utilise la capacité : {0}</VPE_MissileBarrageSTNL.jobReportString>
 
   <!-- EN: EX-Railgun -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
@@ -110,6 +176,12 @@
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
   <VPE_EXRailgunSTNL.description>Un des sorts de construct de niveau maître : tire sur une cible un faisceau d'énergie ; chaque créature entre le lanceur et la cible subit des dégâts directs, puis explose peu après.</VPE_EXRailgunSTNL.description>
 
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
+  <VPE_EXRailgunSTNL.jobReportString>Utilise la capacité : {0}</VPE_EXRailgunSTNL.jobReportString>
+
   <!-- EN: Lightning Bolt -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 14) max=22 -->
@@ -118,6 +190,12 @@
   <!-- EN: One of the basic Church spells, Unleashes psychic energy to summon a lightning strike at the target location. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
   <VPE_LightningBoltSTNL.description>Un des sorts de base de l'Église : libère de l'énergie psychique pour faire tomber un éclair à l'endroit ciblé.</VPE_LightningBoltSTNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
+  <VPE_LightningBoltSTNL.jobReportString>Utilise la capacité : {0}</VPE_LightningBoltSTNL.jobReportString>
 
   <!-- EN: Spears Of Punishment -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
@@ -128,6 +206,12 @@
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
   <VPE_SpearsOfPunishmentSTNL.description>Un des sorts avancés de l'Église : invoque un cercle de lances de foudre autour de la cible, qui l'empalent et libèrent une puissante décharge IEM capable d'étourdir les cibles organiques.</VPE_SpearsOfPunishmentSTNL.description>
 
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
+  <VPE_SpearsOfPunishmentSTNL.jobReportString>Utilise la capacité : {0}</VPE_SpearsOfPunishmentSTNL.jobReportString>
+
   <!-- EN: Lightning Tornado -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 17) max=22 -->
@@ -136,6 +220,12 @@
   <!-- EN: A master level spell of the Church, manifests a lightning storm to pull enemies toward the caster, detonating it to unleash a devastating explosion capable of stunning creatures for a long time. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
   <VPE_LightningTornadoSTNL.description>Un sort de niveau maître de l'Église : fait apparaître un orage qui attire les ennemis vers le lanceur, puis le fait exploser en une déflagration dévastatrice capable d'étourdir longtemps les créatures.</VPE_LightningTornadoSTNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
+  <VPE_LightningTornadoSTNL.jobReportString>Utilise la capacité : {0}</VPE_LightningTornadoSTNL.jobReportString>
 
   <!-- EN: Ethereal Orb -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
@@ -146,6 +236,12 @@
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
   <VPE_EtherealOrbSTNL.description>Un des sorts de base nécro : fait apparaître un orbe lumineux d'énergie psychique, qui explose.</VPE_EtherealOrbSTNL.description>
 
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
+  <VPE_EtherealOrbSTNL.jobReportString>Utilise la capacité : {0}</VPE_EtherealOrbSTNL.jobReportString>
+
   <!-- EN: Terra Inferno -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 13) max=22 -->
@@ -155,6 +251,12 @@
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
   <VPE_TerraInfernoSTNL.description>Un des sorts nécro avancés : injecte de l'énergie psychique directement dans le sol, qui se propage et déclenche des explosions enflammées.</VPE_TerraInfernoSTNL.description>
 
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
+  <VPE_TerraInfernoSTNL.jobReportString>Utilise la capacité : {0}</VPE_TerraInfernoSTNL.jobReportString>
+
   <!-- EN: Minimum Pain -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 12) max=22 -->
@@ -163,5 +265,11 @@
   <!-- EN: One of the master Necro spells, consumes a massive amount of psyfocus to unleash a devastating explosion that destroys everything in the area, damaging even the caster until going down from the pain or death. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
   <VPE_MinimumPainSTNL.description>Un des sorts nécro de niveau maître : consomme une quantité massive de concentration psychique pour déclencher une explosion dévastatrice qui détruit tout dans la zone, blessant même le lanceur jusqu'à ce qu'il tombe de douleur ou meure.</VPE_MinimumPainSTNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
+  <VPE_MinimumPainSTNL.jobReportString>Utilise la capacité : {0}</VPE_MinimumPainSTNL.jobReportString>
 
 </LanguageData>

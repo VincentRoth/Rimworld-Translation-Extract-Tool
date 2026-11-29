@@ -14,23 +14,15 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
 == Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
   ReBuild: Doors and Corners/Options_Patches_Doors.xml: ModSettingsFramework.PatchOperationModOption
   ReBuild: Doors and Corners/Options_Patches_Floor.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/TerrainDef[@Name="RB_TileGrateMetalBase" or defName="RB_SterileGrateTile"]/pathCost
-  ReBuild: Doors and Corners/Options_Patches_General.xml: ModSettingsFramework.PatchOperationModOption
   ReBuild: Doors and Corners/Options_Patches_Walls.xml: ModSettingsFramework.PatchOperationRadioButtons
   ReBuild: Doors and Corners/Options_Patches_Walls.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/ThingDef[defName="RB_OverwallArmor"]/statBases/MaxHitPoints
-  ReBuild: Doors and Corners/Options_Patches_Walls.xml: ModSettingsFramework.PatchOperationModOption
   ReBuild: Doors and Corners/Options_Patches_Walls.xml: ReBuildDoorsAndCorners.ReBuild_DiagonalWallToggles
   ReBuild: Doors and Corners/Anomaly-Toggleable-Patches.xml: ModSettingsFramework.PatchOperationModOption
-  ReBuild: Doors and Corners/Toggleable-Patches_DubsSkylights.xml: ModSettingsFramework.PatchOperationModOption
-  ReBuild: Doors and Corners/Toggleable-Patches_RaiseTheRoof.xml: ModSettingsFramework.PatchOperationModOption
   Adaptive Storage Framework/AdjustStoredWeaponRotation.xml: PostInheritanceOperation.Patch
   Adaptive Storage Framework/EnhanceFixedStorageSettings.xml: PostInheritanceOperation.Patch
-  Alpha Biomes/DesignatorsPatch.xml: AlphaBiomes.PatchOperationModOption
-  Vehicle Framework/Paratroopers.xml: Vehicles.PatchOperationFeature
-  Vehicle Framework/VehicleTraderStock.xml: Vehicles.PatchOperationFeature
   Ancient mining industry/Buildings_Security.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Biomes! Caverns/MOPatchesForCompat.xml: MedievalOverhaul.PatchOperation_ToggleSettings
   Dubs Bad Hygiene/HygienePatches.xml: DubsBadHygiene.PatchOperationAddDesignator  xpath=*/DesignationCategoryDef[defName = "Temperature"]/specialDesignatorClasses
-  Flooring Floors/Groups.xml: XmlExtensions.OptionalPatch
 
 == Types de def introuvables (DLL absente ?) ==
   VanillaPlantsExpandedMorePlants.AquaticGrowZoneTerrainsDef (mod biomesteam.biomescore) : type introuvable, repli sur les champs usuels
@@ -74,8 +66,3 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : ExtractSeed (def RecipeDef/BMT_ExtractSeed_RoyalBracket)
   ParentName introuvable : VBE_MixJuiceBase (def RecipeDef/BMT_BlendShimmersmoothie)
   ParentName introuvable : SweetSodaBase (def RecipeDef/BMT_BlendShimmersmoothie)
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_Intro_Wimp.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_PawnLend.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\TipSetDef\Patches_Tips.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\TerrainDef\Patches_Terrain_Floors_Patches-ExpandedWoodworking(Continued).xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\TerrainDef\Patches_Terrain_Floors_Patches-Odyssey.xml

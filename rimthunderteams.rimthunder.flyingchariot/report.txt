@@ -9,10 +9,6 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
     87  ThingDef
     18  Vehicles.UpgradeTreeDef
 
-== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
-  Vehicle Framework/Paratroopers.xml: Vehicles.PatchOperationFeature
-  Vehicle Framework/VehicleTraderStock.xml: Vehicles.PatchOperationFeature
-
 == Types de def introuvables (DLL absente ?) ==
   CombatExtended.AmmoSetDef (mod rimthunder.core) : type introuvable, repli sur les champs usuels
   CombatExtended.AmmoDef (mod rimthunder.core) : type introuvable, repli sur les champs usuels
@@ -25,6 +21,8 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
       12  UpgradeNode.disableIfUpgradeNodeEnabled
       12  RoleUpgrade.key
       12  RoleUpgrade.editKey
+      10  SubSoundDef.name
+       6  CompProperties_VehicleLauncher.shadow
 
 == Avertissements ==
   ParentName introuvable : MediumAmmoBase (def ThingDef/100mmShell)
@@ -49,5 +47,3 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : MediumAmmoBase (def ThingDef/BGM71TOWBase)
   ParentName introuvable : BaseExplosiveBullet (def ThingDef/BaseTOW)
   ParentName introuvable : LauncherAmmoRecipeBase (def RecipeDef/MakeAmmo_TOW2_HEAT)
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_Intro_Wimp.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_PawnLend.xml

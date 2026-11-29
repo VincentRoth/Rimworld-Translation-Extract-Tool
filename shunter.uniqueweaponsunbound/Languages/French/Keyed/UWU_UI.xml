@@ -26,11 +26,11 @@
   <!-- Conserver tels quels : {0} -->
   <UWU_RequiresExpertise>TODO</UWU_RequiresExpertise>
 
-  <!-- EN: no colonist has {0} {1} -->
+  <!-- EN: no colonist has {0} level {1} -->
   <!-- Conserver tels quels : {0} {1} -->
   <UWU_NoColonistWithSkill>TODO</UWU_NoColonistWithSkill>
 
-  <!-- EN: no colonist on this map has {0} {1} -->
+  <!-- EN: no colonist on this map has {0} level {1} -->
   <!-- Conserver tels quels : {0} {1} -->
   <UWU_NoColonistOnMapWithSkill>TODO</UWU_NoColonistOnMapWithSkill>
 
@@ -68,23 +68,6 @@
   <!-- Conserver tels quels : {0} -->
   <UWU_DevTechLevelBeyondComprehension>TODO</UWU_DevTechLevelBeyondComprehension>
 
-  <!-- EN: Cancel -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
-  <UWU_Cancel>Annuler</UWU_Cancel>
-
-  <!-- EN: Reset -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
-  <UWU_Reset>Réinitialiser</UWU_Reset>
-
-  <!-- EN: Confirm -->
-  <!-- Contexte: Dialogue de confirmation -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.usac.core) : à relire -->
-  <UWU_Confirm>Confirmer</UWU_Confirm>
-
-  <!-- EN: Randomize -->
-  <!-- Auto (mémoire de traduction, autre mod : ferny.worldbuilder) : à relire -->
-  <UWU_Randomize>Aléatoire</UWU_Randomize>
-
   <!-- EN: Traits -->
   <!-- Auto (mémoire de traduction, autre mod : jaxe.rimhud) : à relire -->
   <UWU_TabTraits>Traits</UWU_TabTraits>
@@ -93,30 +76,34 @@
   <UWU_TabTexture>TODO</UWU_TabTexture>
 
   <!-- EN: Color -->
-  <UWU_TabColor>TODO</UWU_TabColor>
+  <!-- Auto (mémoire de traduction, autre mod : krafs.levelup) : à relire -->
+  <UWU_TabColor>Couleur</UWU_TabColor>
 
-  <!-- EN: This weapon is an ideology relic. Its name can only be changed when forming or reforming an ideoligion. -->
+  <!-- EN: This weapon is a relic. Its name can only be changed when forming or reforming the ideoligion. -->
   <!-- Contexte: Infobulle -->
   <UWU_RelicNameTooltip>TODO</UWU_RelicNameTooltip>
 
   <!-- EN: Select at least one trait first -->
   <UWU_SelectTraitFirst>TODO</UWU_SelectTraitFirst>
 
-  <!-- EN: Auto-regenerate name when traits change -->
+  <!-- EN: Rename automatically when traits change -->
   <UWU_AutoRegenName>TODO</UWU_AutoRegenName>
 
   <!-- EN: Hide negative traits -->
   <UWU_HideNegativeTraits>TODO</UWU_HideNegativeTraits>
 
-  <!-- EN: Select traits to customize texture -->
+  <!-- EN: Select at least one trait to customize the texture -->
   <UWU_SelectTraitsForTexture>TODO</UWU_SelectTraitsForTexture>
 
-  <!-- EN: Select traits to customize color -->
+  <!-- EN: Select at least one trait to customize the color -->
   <UWU_SelectTraitsForColor>TODO</UWU_SelectTraitsForColor>
 
-  <!-- EN: Color determined by {0} -->
+  <!-- EN: Color is set by {0} -->
   <!-- Conserver tels quels : {0} -->
   <UWU_ColorDeterminedBy>TODO</UWU_ColorDeterminedBy>
+
+  <!-- EN: Trait color -->
+  <UWU_TraitColor>TODO</UWU_TraitColor>
 
   <!-- EN: Weapon colors -->
   <UWU_WeaponColors>TODO</UWU_WeaponColors>
@@ -127,37 +114,39 @@
   <!-- EN: Structure colors -->
   <UWU_StructureColors>TODO</UWU_StructureColors>
 
-  <!-- EN: Net refund: -->
+  <!-- EN: Net refund:  -->
+  <!-- Espaces à conserver : une espace à la fin (texte assemblé par le code) -->
   <UWU_NetRefund>TODO</UWU_NetRefund>
 
   <!-- EN: None -->
   <UWU_RefundNone>TODO</UWU_RefundNone>
 
-  <!-- EN: Net cost: -->
+  <!-- EN: Net cost:  -->
+  <!-- Espaces à conserver : une espace à la fin (texte assemblé par le code) -->
   <UWU_NetCost>TODO</UWU_NetCost>
 
   <!-- EN: Free -->
   <UWU_CostFree>TODO</UWU_CostFree>
 
-  <!-- EN: Missing resources -->
+  <!-- EN: Missing ingredients -->
   <UWU_MissingResources>TODO</UWU_MissingResources>
 
-  <!-- EN: Required materials are insufficient, forbidden, reserved by another pawn, or unreachable from this pawn's position. -->
+  <!-- EN: Some ingredients are missing, forbidden, reserved by someone else, or out of this colonist's reach. -->
   <UWU_NotEnoughMaterials>TODO</UWU_NotEnoughMaterials>
 
-  <!-- EN: Could not customize {0}: no viable haul plan. -->
+  <!-- EN: Could not customize {0}: could not gather enough ingredients. -->
   <!-- Conserver tels quels : {0} -->
   <UWU_CouldNotStartPlanInfeasible>TODO</UWU_CouldNotStartPlanInfeasible>
 
-  <!-- EN: Could not customize {0}: failed to reserve {1} x{2}. -->
+  <!-- EN: Could not customize {0}: {1} x{2} could not be reserved. -->
   <!-- Conserver tels quels : {0} {1} {2} -->
   <UWU_CouldNotStartReservationConflict>TODO</UWU_CouldNotStartReservationConflict>
 
-  <!-- EN: Could not customize {0}: failed to reserve {1} x{2} (held by {3}). -->
+  <!-- EN: Could not customize {0}: {1} x{2} is reserved by {3}. -->
   <!-- Conserver tels quels : {0} {1} {2} {3} -->
   <UWU_CouldNotStartReservationConflictHeldBy>TODO</UWU_CouldNotStartReservationConflictHeldBy>
 
-  <!-- EN: Could not customize {0}: internal error. See log. -->
+  <!-- EN: Could not customize {0}: an error occurred. See error log for more information. -->
   <!-- Conserver tels quels : {0} -->
   <UWU_CouldNotStartInternalError>TODO</UWU_CouldNotStartInternalError>
 
@@ -170,8 +159,9 @@
   <!-- EN: Extra damage -->
   <UWU_ExtraDamage>TODO</UWU_ExtraDamage>
 
-  <!-- EN: Burst speed -->
-  <UWU_BurstSpeed>TODO</UWU_BurstSpeed>
+  <!-- EN: Fire rate -->
+  <!-- Auto (mémoire de traduction, autre mod : andromeda.nicebilltab) : à relire -->
+  <UWU_BurstSpeed>Cadence de tir</UWU_BurstSpeed>
 
   <!-- EN: Burst count -->
   <UWU_BurstCount>TODO</UWU_BurstCount>
@@ -196,20 +186,16 @@
   <!-- EN: Cannot be the only trait -->
   <UWU_CannotBeOnlyTrait>TODO</UWU_CannotBeOnlyTrait>
 
-  <!-- EN: {0} cannot be the only trait -->
-  <!-- Conserver tels quels : {0} -->
-  <UWU_TraitCannotBeOnlyTrait>TODO</UWU_TraitCannotBeOnlyTrait>
-
-  <!-- EN: Must disarm from hostile -->
+  <!-- EN: Only on weapons held by hostiles -->
   <UWU_OnlyOnHostiles>TODO</UWU_OnlyOnHostiles>
 
-  <!-- EN: Warning: this is the only weapon in your pool with this trait. Removing it will remove the trait from the pool of traits you can apply to other weapons. -->
+  <!-- EN: Warning: This is your only weapon with this trait. If you remove the trait, you will not be able to add it to other weapons until you find another weapon that has it. -->
   <UWU_LastTraitSourceWarning>TODO</UWU_LastTraitSourceWarning>
 
   <!-- EN: No traits match your search. -->
   <UWU_NoTraitsMatchSearch>TODO</UWU_NoTraitsMatchSearch>
 
-  <!-- EN: No traits available yet.\n\nRecover unique weapons via quests or world loot\nto unlock their traits for customization. -->
+  <!-- EN: No traits available yet.\n\nFind unique weapons through quests or exploration to unlock their traits. -->
   <UWU_NoTraitsDiscovered>TODO</UWU_NoTraitsDiscovered>
 
   <!-- EN: All available traits for this weapon are negative. Disable "Hide negative traits" below to view them. -->
@@ -229,57 +215,54 @@
   <!-- EN: blue -->
   <UWU_ColorFallback>TODO</UWU_ColorFallback>
 
-  <!-- EN: Customizing {0} -->
+  <!-- EN: customizing {0}. -->
   <!-- Conserver tels quels : {0} -->
   <UWU_CustomizingWeapon>TODO</UWU_CustomizingWeapon>
 
-  <!-- EN: Adding {0} to {1} -->
+  <!-- EN: adding {0} to {1}. -->
   <!-- Conserver tels quels : {0} {1} -->
   <UWU_AddingTrait>TODO</UWU_AddingTrait>
 
-  <!-- EN: Removing {0} from {1} -->
+  <!-- EN: removing {0} from {1}. -->
   <!-- Conserver tels quels : {0} {1} -->
   <UWU_RemovingTrait>TODO</UWU_RemovingTrait>
 
-  <!-- EN: Customizing appearance of {0} -->
+  <!-- EN: customizing appearance of {0}. -->
   <!-- Conserver tels quels : {0} -->
   <UWU_ApplyingCosmetics>TODO</UWU_ApplyingCosmetics>
 
-  <!-- EN: Placing {0} on {1} -->
+  <!-- EN: placing {0} on {1}. -->
   <!-- Conserver tels quels : {0} {1} -->
   <UWU_PlacingWeapon>TODO</UWU_PlacingWeapon>
 
-  <!-- EN: Gathering materials for {0} -->
+  <!-- EN: gathering ingredients for {0}. -->
   <!-- Conserver tels quels : {0} -->
   <UWU_GatheringMaterials>TODO</UWU_GatheringMaterials>
 
-  <!-- EN: Admiring work -->
+  <!-- EN: admiring work. -->
   <UWU_AdmiringWork>TODO</UWU_AdmiringWork>
 
-  <!-- EN: Not enough resources to customize this weapon. -->
-  <UWU_InsufficientResources>TODO</UWU_InsufficientResources>
-
-  <!-- EN: {0} customization interrupted: ingredients lost before {1} could be applied. -->
+  <!-- EN: {0} customization interrupted: ingredients were lost before {1} could be added. -->
   <!-- Conserver tels quels : {0} {1} -->
   <UWU_IngredientShortfall>TODO</UWU_IngredientShortfall>
 
-  <!-- EN: {0} customization interrupted: workbench is no longer available. -->
+  <!-- EN: {0} customization interrupted: the workbench is no longer available. -->
   <!-- Conserver tels quels : {0} -->
   <UWU_BailWorkbenchUnavailable>TODO</UWU_BailWorkbenchUnavailable>
 
-  <!-- EN: {0} customization interrupted: workbench became unreachable. -->
+  <!-- EN: {0} customization interrupted: the workbench can no longer be reached. -->
   <!-- Conserver tels quels : {0} -->
   <UWU_BailWorkbenchUnreachable>TODO</UWU_BailWorkbenchUnreachable>
 
-  <!-- EN: {0} customization interrupted: workbench has no power or fuel. -->
+  <!-- EN: {0} customization interrupted: the workbench has no power or fuel. -->
   <!-- Conserver tels quels : {0} -->
   <UWU_BailWorkbenchInactive>TODO</UWU_BailWorkbenchInactive>
 
-  <!-- EN: {0} customization interrupted: weapon was lost. -->
+  <!-- EN: {0} customization interrupted: the weapon was lost. -->
   <!-- Conserver tels quels : {0} -->
   <UWU_BailWeaponLost>TODO</UWU_BailWeaponLost>
 
-  <!-- EN: {0} customization interrupted: weapon is no longer accessible. -->
+  <!-- EN: {0} customization interrupted: the weapon is no longer accessible. -->
   <!-- Conserver tels quels : {0} -->
   <UWU_BailWeaponInaccessible>TODO</UWU_BailWeaponInaccessible>
 
@@ -315,21 +298,21 @@
   <!-- Conserver tels quels : {0} -->
   <UWU_BailUnexpected>TODO</UWU_BailUnexpected>
 
-  <!-- EN: {0} customization interrupted: the customization dialog could not be opened. See log. -->
+  <!-- EN: {0} customization interrupted: the customization window could not be opened. See error log for more information. -->
   <!-- Contexte: Texte de dialogue -->
   <!-- Conserver tels quels : {0} -->
   <UWU_BailDialogOpenFailed>TODO</UWU_BailDialogOpenFailed>
 
-  <!-- EN: {0} customization dialog errored and was closed. See log. -->
+  <!-- EN: The customization window for {0} closed because of an error. See error log for more information. -->
   <!-- Contexte: Texte de dialogue -->
   <!-- Conserver tels quels : {0} -->
   <UWU_DialogErrored>TODO</UWU_DialogErrored>
 
-  <!-- EN: {0} customized, but ability state could not be reconciled. See log. -->
+  <!-- EN: {0} was customized, but its abilities could not be updated. See error log for more information. -->
   <!-- Conserver tels quels : {0} -->
   <UWU_FinalizeAbilitySyncFailed>TODO</UWU_FinalizeAbilitySyncFailed>
 
-  <!-- EN: {0} customized, but the final color could not be applied. See log. -->
+  <!-- EN: {0} was customized, but the final color could not be applied. See error log for more information. -->
   <!-- Conserver tels quels : {0} -->
   <UWU_FinalizeColorFailed>TODO</UWU_FinalizeColorFailed>
 
@@ -362,53 +345,78 @@
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
   <UWU_SettingsMiscellaneous>TODO</UWU_SettingsMiscellaneous>
 
-  <!-- EN: (default) -->
-  <UWU_DefaultSuffix>TODO</UWU_DefaultSuffix>
+  <!-- EN:  (default) -->
+  <!-- Espaces à conserver : une espace au début (texte assemblé par le code) -->
+  <!-- Auto (mémoire de traduction, autre mod : krelinos.socialexpfromtrade) : à relire -->
+  <UWU_DefaultSuffix>(par défaut)</UWU_DefaultSuffix>
 
-  <!-- EN: (recommended) -->
+  <!-- EN:  (recommended) -->
+  <!-- Espaces à conserver : une espace au début (texte assemblé par le code) -->
   <UWU_RecommendedSuffix>TODO</UWU_RecommendedSuffix>
 
-  <!-- EN: (vanilla) -->
-  <UWU_VanillaSuffix>TODO</UWU_VanillaSuffix>
+  <!-- EN:  (vanilla) -->
+  <!-- Espaces à conserver : une espace au début (texte assemblé par le code) -->
+  <!-- Auto (mémoire de traduction, autre mod : shunter.bettertradersguild) : à relire -->
+  <UWU_VanillaSuffix>(jeu de base)</UWU_VanillaSuffix>
 
-  <!-- EN: (experimental) -->
+  <!-- EN:  (experimental) -->
+  <!-- Espaces à conserver : une espace au début (texte assemblé par le code) -->
   <UWU_ExperimentalSuffix>TODO</UWU_ExperimentalSuffix>
+
+  <!-- EN: enabled -->
+  <UWU_Enabled>TODO</UWU_Enabled>
+
+  <!-- EN: disabled -->
+  <UWU_Disabled>TODO</UWU_Disabled>
 
   <!-- EN: Trait cost multiplier: {0}% -->
   <!-- Conserver tels quels : {0} -->
   <UWU_TraitCostMultiplier>TODO</UWU_TraitCostMultiplier>
 
+  <!-- EN: Adjust the material cost of customizing weapons. At 0%, customization is free. Default: {0}%. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <UWU_TraitCostMultiplierDesc>TODO</UWU_TraitCostMultiplierDesc>
+
   <!-- EN: Trait refund rate: {0}% -->
   <!-- Conserver tels quels : {0} -->
   <UWU_TraitRefundRate>TODO</UWU_TraitRefundRate>
 
-  <!-- EN: Trait refund rate has no effect while trait cost multiplier is 0%. -->
+  <!-- EN: The share of a trait's cost that is returned when the trait is removed. Negative traits cost this share to add or remove instead. Default: {0}%. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <UWU_TraitRefundRateDesc>TODO</UWU_TraitRefundRateDesc>
+
+  <!-- EN: The trait refund rate has no effect while the trait cost multiplier is 0%. -->
   <UWU_RefundRateNoEffect>TODO</UWU_RefundRateNoEffect>
 
   <!-- EN: Derive base cost from crafting recipe -->
   <UWU_UseRecipeBaseCost>TODO</UWU_UseRecipeBaseCost>
 
-  <!-- EN: When enabled, the base material cost for adding traits is derived from the weapon's crafting recipe. When disabled, a flat cost based on generic resources at the weapon's tech level are used instead. Disabling this prevents cheap-to-craft weapons from having unreasonably low trait costs, but may also prevent distinct/modded weapons from having appropriately thematic costs. -->
+  <!-- EN: When enabled, the cost of adding a trait will be based on the weapon's crafting recipe. When disabled, every weapon of the same tech level will use the same flat cost, so cheap weapons no longer have cheap traits. Default: {0}. -->
   <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
   <UWU_UseRecipeBaseCostDesc>TODO</UWU_UseRecipeBaseCostDesc>
 
   <!-- EN: Rare trait cost cap: {0}x -->
   <!-- Conserver tels quels : {0} -->
   <UWU_RarityCostCap>TODO</UWU_RarityCostCap>
 
-  <!-- EN: A trait's rarity is how rarely it appears on unique weapons found in the world. Rarer traits cost more, up to this many times their base cost. At 1x, rarity does not affect cost. -->
+  <!-- EN: A trait's rarity is how rarely it appears on unique weapons found in the world. Rarer traits cost more, up to this many times their base cost. At 1x, rarity does not affect cost. Default: {0}x. -->
   <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
   <UWU_RarityCostCapDesc>TODO</UWU_RarityCostCapDesc>
 
   <!-- EN: Advanced trait minimum cost: {0}% -->
   <!-- Conserver tels quels : {0} -->
   <UWU_ComplexityFloorScale>TODO</UWU_ComplexityFloorScale>
 
-  <!-- EN: Spacer-tech traits cost a minimum number of advanced components on weapons built without components, such as melee weapons or bows. The minimum scales with crafting work, quality, and trait rarity. 0% removes it. -->
+  <!-- EN: Spacer-tech traits will always cost a minimum number of advanced components, even on weapons made without components, such as melee weapons and bows. At 0%, there is no minimum. Default: {0}%. -->
   <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
   <UWU_ComplexityFloorScaleDesc>TODO</UWU_ComplexityFloorScaleDesc>
 
-  <!-- EN: This setting has no effect while trait cost multiplier is 0%. -->
+  <!-- EN: This setting has no effect while the trait cost multiplier is 0%. -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
   <UWU_CostSettingNoEffect>TODO</UWU_CostSettingNoEffect>
 
@@ -416,116 +424,120 @@
   <!-- Conserver tels quels : {0} -->
   <UWU_MinimumQuality>TODO</UWU_MinimumQuality>
 
-  <!-- EN: Restrict customization to weapons of at least this quality. Awful imposes no restriction. Weapons below the minimum will still show the customization option, but it will be disabled with an explanation. -->
+  <!-- EN: The lowest quality a weapon can have and still be customized. At awful, every weapon qualifies. Default: {0}. -->
   <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
   <UWU_MinimumQualityDesc>TODO</UWU_MinimumQualityDesc>
 
   <!-- EN: Require customization research -->
   <UWU_RequireCustomizationResearch>TODO</UWU_RequireCustomizationResearch>
 
-  <!-- EN: Require the completion of the {0}, {1}, or {2} research projects before customizing weapons of the corresponding tech level. When disabled, these research projects are hidden from the research tree. -->
+  <!-- EN: When enabled, a weapon can only be customized after researching {0}, {1} or {2}, depending on its tech level. When disabled, these projects will be hidden from the research window. Default: {3}. -->
   <!-- Contexte: Description / infobulle -->
-  <!-- Conserver tels quels : {0} {1} {2} -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} -->
   <UWU_RequireCustomizationResearchDesc>TODO</UWU_RequireCustomizationResearchDesc>
 
   <!-- EN: Require weapon crafting research -->
   <UWU_RequireRecipeResearch>TODO</UWU_RequireRecipeResearch>
 
-  <!-- EN: Require the completion of any research that would enable crafting the weapon. For example, customizing a {0} would require {1}. -->
+  <!-- EN: When enabled, a weapon can only be customized once the research needed to craft it is complete. For example, customizing a {0} will require {1}. Default: {2}. -->
   <!-- Contexte: Description / infobulle -->
-  <!-- Conserver tels quels : {0} {1} -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
   <UWU_RequireRecipeResearchDesc>TODO</UWU_RequireRecipeResearchDesc>
 
   <!-- EN: Require appropriate workbench -->
   <UWU_RequireWorkbench>TODO</UWU_RequireWorkbench>
 
-  <!-- EN: Require that the workbench matches the weapon's tech level. When disabled, any workbench that can craft weapons is sufficient for customizing all weapons. -->
+  <!-- EN: When enabled, a weapon must be customized at a workbench of its own tech level. When disabled, any workbench that can craft weapons will do. Default: {0}. -->
   <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
   <UWU_RequireWorkbenchDesc>TODO</UWU_RequireWorkbenchDesc>
 
   <!-- EN: Allow customizing uncraftable weapons -->
   <UWU_AllowUncraftable>TODO</UWU_AllowUncraftable>
 
-  <!-- EN: Allow customization of weapons that have no crafting recipe. -->
-  <!-- Contexte: Description / infobulle -->
-  <UWU_AllowUncraftableDesc>TODO</UWU_AllowUncraftableDesc>
-
-  <!-- EN: Allow customizing ultratech-level weapons -->
-  <UWU_AllowUltratech>TODO</UWU_AllowUltratech>
-
-  <!-- EN: Allow customization of ultratech weapons, requiring {0} research. -->
+  <!-- EN: When enabled, weapons that have no crafting recipe can also be customized. Default: {0}. -->
   <!-- Contexte: Description / infobulle -->
   <!-- Conserver tels quels : {0} -->
+  <UWU_AllowUncraftableDesc>TODO</UWU_AllowUncraftableDesc>
+
+  <!-- EN: Allow customizing ultratech weapons -->
+  <UWU_AllowUltratech>TODO</UWU_AllowUltratech>
+
+  <!-- EN: When enabled, ultratech weapons can be customized once {0} is researched. Default: {1}. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} {1} -->
   <UWU_AllowUltratechDesc>TODO</UWU_AllowUltratechDesc>
 
-  <!-- EN: Automatically enabled because "Allow customizing archotech-level weapons" is on. Both tiers share the same research gate. -->
+  <!-- EN: Always enabled while "Allow customizing archotech weapons" is enabled, because both need the same research. -->
   <!-- Contexte: Description / infobulle -->
   <UWU_AllowUltratechImpliedDesc>TODO</UWU_AllowUltratechImpliedDesc>
 
-  <!-- EN: Allow customizing archotech-level weapons -->
+  <!-- EN: Allow customizing archotech weapons -->
   <UWU_AllowArchotech>TODO</UWU_AllowArchotech>
 
-  <!-- EN: Allow customization of archotech weapons, requiring {0} research. -->
+  <!-- EN: When enabled, archotech weapons can be customized once {0} is researched. Default: {1}. -->
   <!-- Contexte: Description / infobulle -->
-  <!-- Conserver tels quels : {0} -->
+  <!-- Conserver tels quels : {0} {1} -->
   <UWU_AllowArchotechDesc>TODO</UWU_AllowArchotechDesc>
 
   <!-- EN: Require minimum crafting skill -->
   <UWU_SkillCheckEnable>TODO</UWU_SkillCheckEnable>
 
-  <!-- EN: Require crafting skill before a weapon can be customized. Choose whose skill is checked and what is required below. -->
+  <!-- EN: When enabled, customizing a weapon will require crafting skill. The options below set whose skill counts and how much is needed. Default: {0}. -->
   <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
   <UWU_SkillCheckEnableDesc>TODO</UWU_SkillCheckEnableDesc>
 
   <!-- EN: Skill check applies to -->
   <UWU_SkillCheckSubject>TODO</UWU_SkillCheckSubject>
 
-  <!-- EN: Whose skill is checked. What is required is set below. -->
+  <!-- EN: The colonist whose skill must meet the requirement. -->
   <!-- Contexte: Description / infobulle -->
   <UWU_SkillCheckSubjectDesc>TODO</UWU_SkillCheckSubjectDesc>
 
   <!-- EN: No one -->
   <UWU_SkillCheckSubjectNone>TODO</UWU_SkillCheckSubjectNone>
 
-  <!-- EN: Any pawn can customize weapons. -->
+  <!-- EN: Anyone can customize weapons. -->
   <!-- Contexte: Description / infobulle -->
   <UWU_SkillCheckSubjectNoneDesc>TODO</UWU_SkillCheckSubjectNoneDesc>
 
-  <!-- EN: The pawn doing the customization -->
+  <!-- EN: The colonist doing the work -->
   <UWU_SkillCheckSubjectPawn>TODO</UWU_SkillCheckSubjectPawn>
 
-  <!-- EN: The pawn ordered to customize the weapon must meet the requirement. When selecting a pawn for a weapon on the ground, hovering an under-skilled colonist shows their shortfall. -->
+  <!-- EN: The colonist ordered to customize the weapon must have the skill themselves. -->
   <!-- Contexte: Description / infobulle -->
   <UWU_SkillCheckSubjectPawnDesc>TODO</UWU_SkillCheckSubjectPawnDesc>
 
   <!-- EN: The most skilled colonist on the map -->
   <UWU_SkillCheckSubjectMap>TODO</UWU_SkillCheckSubjectMap>
 
-  <!-- EN: Any colonist on the weapon's map may meet the requirement on the colony's behalf. The pawn doing the work does not need the skill themselves. -->
+  <!-- EN: At least one colonist on the weapon's map must have the skill. The colonist doing the work does not need it. -->
   <!-- Contexte: Description / infobulle -->
   <UWU_SkillCheckSubjectMapDesc>TODO</UWU_SkillCheckSubjectMapDesc>
 
   <!-- EN: The most skilled colonist anywhere -->
   <UWU_SkillCheckSubjectWorld>TODO</UWU_SkillCheckSubjectWorld>
 
-  <!-- EN: Any colonist anywhere in the world, including caravans and transports, may meet the requirement on the colony's behalf. -->
+  <!-- EN: At least one of your colonists must have the skill, wherever they are, including in caravans and transports. -->
   <!-- Contexte: Description / infobulle -->
   <UWU_SkillCheckSubjectWorldDesc>TODO</UWU_SkillCheckSubjectWorldDesc>
 
   <!-- EN: Skill requirement -->
   <UWU_SkillCheckKind>TODO</UWU_SkillCheckKind>
 
-  <!-- EN: What the checked pawn must have. -->
+  <!-- EN: How much skill is required. -->
   <!-- Contexte: Description / infobulle -->
   <UWU_SkillCheckKindDesc>TODO</UWU_SkillCheckKindDesc>
 
-  <!-- EN: Has no effect while the skill check applies to no one. -->
+  <!-- EN: This setting has no effect while the skill check applies to no one. -->
   <UWU_SkillCheckKindNoEffect>TODO</UWU_SkillCheckKindNoEffect>
 
   <!-- EN: Based on the weapon's crafting recipe -->
   <UWU_SkillCheckKindRecipe>TODO</UWU_SkillCheckKindRecipe>
 
-  <!-- EN: Use the skill requirements of the weapon's crafting recipe, so whoever could craft a weapon can customize it. Weapons without a recipe require a minimum crafting skill by tech level: {0}. -->
+  <!-- EN: Use the skill requirements of the weapon's crafting recipe, so anyone who could craft a weapon can customize it. A weapon without a recipe will require a minimum crafting skill for its tech level: {0}. -->
   <!-- Contexte: Description / infobulle -->
   <!-- Conserver tels quels : {0} -->
   <UWU_SkillCheckKindRecipeDesc>TODO</UWU_SkillCheckKindRecipeDesc>
@@ -547,11 +559,12 @@
   <!-- Conserver tels quels : {0} -->
   <UWU_SkillCheckKindFlat>TODO</UWU_SkillCheckKindFlat>
 
-  <!-- EN: Require at least this crafting skill level for every weapon. -->
+  <!-- EN: Require at least this crafting skill level for every weapon. Default: {0}. -->
   <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
   <UWU_SkillCheckKindFlatDesc>TODO</UWU_SkillCheckKindFlatDesc>
 
-  <!-- EN: Adjusting this selects "Minimum crafting skill". -->
+  <!-- EN: Adjusting this slider will select "Minimum crafting skill". -->
   <UWU_SkillCheckFlatSliderSelects>TODO</UWU_SkillCheckFlatSliderSelects>
 
   <!-- EN: Weaponsmithing expertise (Vanilla Skills Expanded) -->
@@ -561,74 +574,97 @@
   <!-- Contexte: Description / infobulle -->
   <UWU_SkillCheckKindWeaponsmithDesc>TODO</UWU_SkillCheckKindWeaponsmithDesc>
 
-  <!-- EN: Allow weapon def conversion -->
+  <!-- EN: Allow making weapons unique -->
   <UWU_AllowDefConversion>TODO</UWU_AllowDefConversion>
 
-  <!-- EN: Allow weapons to convert between base and unique defs during customization. When disabled, only already-unique weapons can be customized, and removing all traits keeps the weapon as a zero-trait unique instead of reverting to its base weapon. -->
+  <!-- EN: When enabled, adding a trait to a weapon that is not unique will turn it into its unique version, and removing every trait will turn it back. When disabled, only weapons that are already unique can be customized, and one with no traits left will stay unique. Default: {0}. -->
   <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
   <UWU_AllowDefConversionDesc>TODO</UWU_AllowDefConversionDesc>
 
   <!-- EN: Enable Ideology color options -->
   <UWU_EnableIdeoColors>TODO</UWU_EnableIdeoColors>
 
-  <!-- EN: Show Ideology and miscellaneous color palettes in the weapon customization color picker. -->
+  <!-- EN: Show Ideology and miscellaneous color palettes in the weapon customization color picker. Default: {0}. -->
   <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
   <UWU_EnableIdeoColorsDesc>TODO</UWU_EnableIdeoColorsDesc>
 
   <!-- EN: Enable structure color options -->
   <UWU_EnableStructureColors>TODO</UWU_EnableStructureColors>
 
-  <!-- EN: Show structure color palette in the weapon customization color picker. -->
+  <!-- EN: Show the structure color palette in the weapon customization color picker. Default: {0}. -->
   <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
   <UWU_EnableStructureColorsDesc>TODO</UWU_EnableStructureColorsDesc>
+
+  <!-- EN: Enforce trait colors -->
+  <UWU_EnforceTraitColors>TODO</UWU_EnforceTraitColors>
+
+  <!-- EN: Some traits, such as gold inlay and tox rounds, set the color of the weapon. When enabled, a weapon with one of these traits will always use that color. When disabled, adding the trait will select its color, but any other color can be picked instead. Default: {0}. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <UWU_EnforceTraitColorsDesc>TODO</UWU_EnforceTraitColorsDesc>
 
   <!-- EN: Enforce trait count limit -->
   <UWU_EnforceMaxTraitLimit>TODO</UWU_EnforceMaxTraitLimit>
 
-  <!-- EN: Vanilla unique weapons generate with no more than three traits. Enable this to enforce the same limit during customization. Disable to allow any number of traits (other rules such as category and exclusion restrictions still apply). -->
+  <!-- EN: Unique weapons found in the world never have more than three traits. When enabled, the same limit will apply to customization. When disabled, a weapon can have any number of traits that do not conflict. Default: {0}. -->
   <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
   <UWU_EnforceMaxTraitLimitDesc>TODO</UWU_EnforceMaxTraitLimitDesc>
 
-  <!-- EN: Enforce sole-trait restrictions -->
+  <!-- EN: Enforce lone trait restrictions -->
   <UWU_EnforceSoleTrait>TODO</UWU_EnforceSoleTrait>
 
-  <!-- EN: Some traits cannot be the only trait on a weapon during vanilla generation. Enable this to enforce the same restriction during customization. -->
+  <!-- EN: Some traits never appear as the only trait on a unique weapon found in the world. When enabled, the same restriction will apply to customization. Default: {0}. -->
   <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
   <UWU_EnforceSoleTraitDesc>TODO</UWU_EnforceSoleTraitDesc>
 
   <!-- EN: Restrict available traits to discovered weapons -->
   <UWU_RestrictTraitsToDiscovered>TODO</UWU_RestrictTraitsToDiscovered>
 
-  <!-- EN: Lightweight progression system. When enabled, the customization dialog only offers traits found on unique weapons currently visible to the colony: on a loaded map (not fogged, sealed, or possessed by hostiles) or in a player-faction caravan. No persistent state is added to saves; toggling this off restores the full trait list immediately. -->
+  <!-- EN: When enabled, only traits found on unique weapons on your maps or in your caravans can be added. Weapons hidden by fog, sealed away or carried by hostiles do not count. When disabled, every trait can be added. Default: {0}. -->
   <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
   <UWU_RestrictTraitsToDiscoveredDesc>TODO</UWU_RestrictTraitsToDiscoveredDesc>
 
   <!-- EN: Enable ground weapon right-click menu -->
   <UWU_EnableGroundCustomization>TODO</UWU_EnableGroundCustomization>
 
-  <!-- EN: Show "Customize" options when right-clicking weapons on the ground. Disable this to reduce float menu clutter, especially with storage mods that stack items in the same cell. Weapons can still be customized by selecting them and using the gizmo button. -->
+  <!-- EN: When enabled, right-clicking a weapon on the ground will offer to customize it. When disabled, the right-click menu stays shorter, and weapons can still be customized by selecting them and pressing the Customize button. Default: {0}. -->
   <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
   <UWU_EnableGroundCustomizationDesc>TODO</UWU_EnableGroundCustomizationDesc>
 
   <!-- EN: Sequential -->
   <UWU_HaulPlannerSequential>TODO</UWU_HaulPlannerSequential>
 
-  <!-- EN: Vanilla behavior. Pawns carry up to one ingredient stack at a time, always grabbing the nearest first. Simple and predictable, but means lots of short trips for resource-heavy customizations. -->
+  <!-- EN: Colonists will carry one stack of ingredients at a time, taking the nearest first, the same way they do for bills. This is simple and predictable, but expensive customizations will take many short trips. -->
   <!-- Contexte: Description / infobulle -->
   <UWU_HaulPlannerSequentialDesc>TODO</UWU_HaulPlannerSequentialDesc>
 
   <!-- EN: Sweep -->
   <UWU_HaulPlannerSweep>TODO</UWU_HaulPlannerSweep>
 
-  <!-- EN: Pawns plan ahead and use spare inventory space to carry more at once, while also routing more efficiently between pickups. Much fewer trips than Sequential, with negligible planning overhead. -->
+  <!-- EN: Colonists will plan ahead, using spare inventory space to carry more at once and taking a shorter route between pickups. This takes far fewer trips than Sequential and has almost no effect on performance. -->
   <!-- Contexte: Description / infobulle -->
   <UWU_HaulPlannerSweepDesc>TODO</UWU_HaulPlannerSweepDesc>
 
   <!-- EN: Thorough -->
   <UWU_HaulPlannerThorough>TODO</UWU_HaulPlannerThorough>
 
-  <!-- EN: Like Sweep, but also weighs which stacks to draw from when the map has multiple candidates, rather than always taking the closest. Slower to plan, but usually finds the shortest runs when ingredients are scattered or carrying capacity is tight. Falls back to Sweep for hauls too complex to fully analyze. -->
+  <!-- EN: Like Sweep, but colonists will also weigh which stacks to take from when there are several to choose from, instead of always taking the closest. This is slower to plan, but will usually find the shortest trips when ingredients are scattered or carrying capacity is tight. It will fall back to Sweep for hauls too complex to analyze fully. -->
   <!-- Contexte: Description / infobulle -->
   <UWU_HaulPlannerThoroughDesc>TODO</UWU_HaulPlannerThoroughDesc>
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <UWU_Cancel>Annuler</UWU_Cancel> EN: Cancel -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <UWU_Reset>Réinitialiser</UWU_Reset> EN: Reset -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <UWU_Confirm>Confirmer</UWU_Confirm> EN: Confirm -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <UWU_Randomize>Aléatoire</UWU_Randomize> EN: Randomize -->
 
 </LanguageData>

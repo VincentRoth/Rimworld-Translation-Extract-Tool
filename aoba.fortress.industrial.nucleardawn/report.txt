@@ -1,6 +1,7 @@
 ﻿Mod : Fortification Industrial -Nuclear Dawn [aoba.fortress.industrial.nucleardawn]  — version jeu 1.6
 Entrées defs : 94, Keyed : 0
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Achievements Expanded, XML Extensions
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
 Note : Defs du mod : 89 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 28 entrées en plus du mod seul
 Note : Aucun dossier Languages/English/Keyed dans le mod.
@@ -16,19 +17,15 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
      3  CombatExtended.AmmoDef
      3  CombatExtended.AmmoCategoryDef
 
-== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
-  Fortifications - Industrial/XMLEPatch.xml: XmlExtensions.OptionalPatch
-  Fortification Industrial -Nuclear Dawn/XMLEPatch.xml: XmlExtensions.OptionalPatch
-
 == Types de def introuvables (DLL absente ?) ==
   CombatExtended.AmmoSetDef (mod aoba.fortress.industrial) : type introuvable, repli sur les champs usuels
   CombatExtended.AmmoDef (mod aoba.fortress.industrial) : type introuvable, repli sur les champs usuels
   CombatExtended.AmmoCategoryDef (mod aoba.fortress.industrial) : type introuvable, repli sur les champs usuels
 
 == Champs texte non marqués ignorés (top 40) ==
-       2  SettingContainer.key
-       2  KeyedSettingContainer.defaultValue
-       1  SettingsMenuDef.modId
+       4  SettingContainer.key
+       4  KeyedSettingContainer.defaultValue
+       2  SettingsMenuDef.modId
 
 == Avertissements ==
   ParentName introuvable : BaseExplosiveBullet (def ThingDef/BaseFT105mmHowitzerShell)

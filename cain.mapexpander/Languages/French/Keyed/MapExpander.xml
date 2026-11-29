@@ -249,7 +249,8 @@
   <!-- EN: Trim -->
   <MapExpander_TrimSide>Rogner</MapExpander_TrimSide>
 
-  <!-- EN: Protected objects or destinations block trimming. Open the full report to find and jump to every blocker. -->
+  <!-- EN: Protected objects or destinations block this resize. Open the full report to find and jump to every blocker. -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Protected objects or destinations block trimming. Open the full report to find and jump to every blocker. -->
   <MapExpander_ProblemTrimDetailed>Des objets ou destinations protégés empêchent de rogner. Ouvrez le rapport complet pour trouver chaque obstacle et vous y rendre.</MapExpander_ProblemTrimDetailed>
 
   <!-- EN: Map resize: objects and locations -->
@@ -262,12 +263,14 @@
   <!-- Limite: ~27 car. (EN: 19) max=27 -->
   <MapExpander_ReviewTitle>Vérifier le terrain retiré</MapExpander_ReviewTitle>
 
-  <!-- EN: {0} protected objects or locations block this trim. Every entry is listed below with its position. Jump to any entry, or use the letter targets to see arrows on the map. Removable entries need confirmation before deletion. -->
+  <!-- EN: {0} protected objects or locations block this resize. Every entry is listed below with its position. Jump to any entry, or use the letter targets to see arrows on the map. Removable entries need confirmation before deletion. -->
   <!-- Conserver tels quels : {0} -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: {0} protected objects or locations block this trim. Every entry is listed below with its position. Jump to any entry, or use the letter targets to see arrows on the map. Removable entries need confirmation before deletion. -->
   <MapExpander_BlockersIntro>{0} objets ou emplacements protégés empêchent de rogner. Chaque entrée est listée ci-dessous avec sa position. Allez à n'importe quelle entrée, ou utilisez les cibles de la lettre pour voir des flèches sur la carte. Les entrées supprimables demandent une confirmation avant suppression.</MapExpander_BlockersIntro>
 
-  <!-- EN: Review all {0} removal or route-reset entries below. Confirming deletes natural land/resources, wild animals, filth, loose items, corpses that are not your own and unowned ruin remains inside the removed strips, and resets listed wild animal routes. Cancel leaves the map unchanged. -->
+  <!-- EN: Review all {0} removal or route-reset entries below. Confirming deletes natural land/resources, wild animals, filth, loose items, corpses that are not your own and unowned ruin remains inside the removed strips or the separator rows between floors, and resets listed wild animal routes. Cancel leaves the map unchanged. -->
   <!-- Conserver tels quels : {0} -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Review all {0} removal or route-reset entries below. Confirming deletes natural land/resources, wild animals, filth, loose items, corpses that are not your own and unowned ruin remains inside the removed strips, and resets listed wild animal routes. Cancel leaves the map unchanged. -->
   <MapExpander_CleanupIntro>Vérifiez les {0} entrées de suppression ou de réinitialisation de trajet ci-dessous. Confirmer supprime le terrain et les ressources naturels, les animaux sauvages, la saleté, les objets au sol, les cadavres qui ne sont pas les vôtres et les restes de ruines sans propriétaire dans les bandes retirées, et réinitialise les trajets des animaux sauvages listés. Annuler laisse la carte intacte.</MapExpander_CleanupIntro>
 
   <!-- EN: Remove / reset -->
@@ -300,7 +303,8 @@
   <!-- Conserver tels quels : {0} -->
   <MapExpander_ResetWildJob>{0} : trajet d'errance réinitialisé (animal gardé)</MapExpander_ResetWildJob>
 
-  <!-- EN: Full trim report -->
+  <!-- EN: Full resize report -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Full trim report -->
   <MapExpander_ShowBlockers>Rapport complet de rognage</MapExpander_ShowBlockers>
 
   <!-- EN: Jump to -->
@@ -343,19 +347,32 @@
   <!-- EN: The resized AASB2 column exceeds its enabled cell budget. Choose smaller floors, or explicitly disable AASB2's map-size clamp in its own settings. -->
   <MapExpander_AasbBudget>La colonne AASB2 redimensionnée dépasse son budget de cases. Choisissez des étages plus petits, ou désactivez explicitement la limite de taille de carte d'AASB2 dans ses propres réglages.</MapExpander_AasbBudget>
 
-  <!-- EN: AASB2's separator space contains objects. Clear those objects before resizing the floors. -->
-  <MapExpander_AasbGutterOccupied>L'espace de séparation d'AASB2 contient des objets. Retirez-les avant de redimensionner les étages.</MapExpander_AasbGutterOccupied>
+  <!-- EN: {0} (in the separator rows between floors) -->
+  <!-- Conserver tels quels : {0} -->
+  <MapExpander_InSeparator>{0} (dans les rangées de séparation entre les étages)</MapExpander_InSeparator>
 
-  <!-- EN: AASB2: {0} floors, each {1} × {2}. Optional largest side per floor: {3}. -->
+  <!-- EN: Stacked floors: {0} floors, each {1} × {2}. Optional largest side per floor: {3}. -->
   <!-- Conserver tels quels : {0} {1} {2} {3} -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: AASB2: {0} floors, each {1} × {2}. Optional largest side per floor: {3}. -->
   <MapExpander_AasbCurrent>AASB2 : {0} étages, chacun de {1} × {2}. Côté le plus long facultatif par étage : {3}.</MapExpander_AasbCurrent>
 
-  <!-- EN: All existing floors resize together. The preview shows one floor; buildings, stairs, areas and terrain on every floor move together. Silver covers playable land across all floors; empty separator space is free. Sky and underground additions use AASB2's generation. -->
+  <!-- EN: All existing floors resize together. The preview shows one floor; buildings, stairs, areas and terrain on every floor move together. Silver covers playable land across all floors; empty separator space is free. Natural or loose objects in the separator rows are listed and deleted after confirmation. New land on the other floors follows the floor mod: As above, So below II generates it; True Levels gets unexplored rock below and open air above (without new ore deposits). -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: All existing floors resize together. The preview shows one floor; buildings, stairs, areas and terrain on every floor move together. Silver covers playable land across all floors; empty separator space is free. Sky and underground additions use AASB2's generation. -->
   <MapExpander_AasbNotes>Tous les étages existants sont redimensionnés ensemble. L'aperçu montre un étage ; bâtiments, escaliers, zones et terrain de chaque étage bougent ensemble. L'argent couvre le terrain jouable de tous les étages ; l'espace de séparation vide est gratuit. Les ajouts dans le ciel et sous terre utilisent la génération d'AASB2.</MapExpander_AasbNotes>
 
-  <!-- EN: This resizes all {0} AASB2 floors together and preserves the existing number of floors. The displayed dimensions are per floor. The backup preserves the entire original colony. -->
+  <!-- EN: This resizes all {0} floors together and preserves the existing number of floors. The displayed dimensions are per floor. The backup preserves the entire original colony. -->
   <!-- Contexte: Dialogue de confirmation -->
   <!-- Conserver tels quels : {0} -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: This resizes all {0} AASB2 floors together and preserves the existing number of floors. The displayed dimensions are per floor. The backup preserves the entire original colony. -->
   <MapExpander_AasbConfirm>Cela redimensionne ensemble les {0} étages d'AASB2 et garde le nombre d'étages existant. Les dimensions affichées sont par étage. La sauvegarde de secours conserve toute la colonie d'origine.</MapExpander_AasbConfirm>
+
+  <!-- EN: This True Levels floor layout cannot be read by this version of Map Expander. No resize has started. -->
+  <MapExpander_LevelsUnsupported>Cette disposition d'étages de True Levels ne peut pas être lue par cette version de Map Expander. Aucun redimensionnement n'a été lancé.</MapExpander_LevelsUnsupported>
+
+  <!-- EN: All floors together would be {0} rows tall; True Levels allows at most {1}. Choose smaller floors. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <MapExpander_LevelsTooTall>Tous les étages réunis feraient {0} rangées de haut ; True Levels en autorise {1} au maximum. Choisissez des étages plus petits.</MapExpander_LevelsTooTall>
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <MapExpander_AasbGutterOccupied>L'espace de séparation d'AASB2 contient des objets. Retirez-les avant de redimensionner les étages.</MapExpander_AasbGutterOccupied> EN: AASB2's separator space contains objects. Clear those objects before resizing the floors. -->
 
 </LanguageData>

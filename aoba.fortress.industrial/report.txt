@@ -1,6 +1,7 @@
 ﻿Mod : Fortifications - Industrial [aoba.fortress.industrial]  — version jeu 1.6
 Entrées defs : 449, Keyed : 18
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Furniture Expanded - Security, XML Extensions, Fortification Industrial -Nuclear Dawn, Vanilla Furniture Expanded - Architect, Power Poles, Fortification Industrial - Citadel, Vehicle Framework, Vanilla Expanded Framework, Biomes! Core, Vanilla Factions Expanded - Classical, Vanilla Quests Expanded - Ancients, Vanilla Weapons Expanded
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
 Note : Defs du mod : 499 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 3
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 202 entrées en plus du mod seul
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
@@ -23,12 +24,6 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
      1  JoyKindDef
      1  ThingCategoryDef
 
-== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
-  Fortifications - Industrial/XMLEPatch.xml: XmlExtensions.OptionalPatch
-  Fortification Industrial -Nuclear Dawn/XMLEPatch.xml: XmlExtensions.OptionalPatch
-  Vehicle Framework/Paratroopers.xml: Vehicles.PatchOperationFeature
-  Vehicle Framework/VehicleTraderStock.xml: Vehicles.PatchOperationFeature
-
 == Types de def introuvables (DLL absente ?) ==
   CombatExtended.AmmoSetDef (mod aoba.fortress.industrial) : type introuvable, repli sur les champs usuels
   CombatExtended.AmmoDef (mod aoba.fortress.industrial) : type introuvable, repli sur les champs usuels
@@ -42,17 +37,18 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   AchievementsExpanded.Reward_RandomQuestItem (mod vanillaexpanded.vwe) : type introuvable, repli sur les champs usuels
 
 == Champs texte non marqués ignorés (top 40) ==
-      12  CompProperties_RandomBuildingGraphic.randomGraphics
-       8  CostListForDifficulty.difficultyVar
-       4  SettingContainer.key
-       4  KeyedSettingContainer.defaultValue
-       2  CompProperties_IncidentMaker.iconPathActive
-       2  CompProperties_IncidentMaker.iconPathDeactive
-       2  TerrainExtension_CustomBridgeProps.loopPath
-       2  TerrainExtension_CustomBridgeProps.rightPath
-       1  SettingsMenuDef.modId
-       1  TerrainDef_Bridge.loopTexPath
-       1  TerrainDef_Bridge.rightTexPath
+      24  CompProperties_RandomBuildingGraphic.randomGraphics
+      18  SubSoundDef.name
+      16  CostListForDifficulty.difficultyVar
+       8  SettingContainer.key
+       8  KeyedSettingContainer.defaultValue
+       4  TerrainExtension_CustomBridgeProps.loopPath
+       4  TerrainExtension_CustomBridgeProps.rightPath
+       3  CompProperties_IncidentMaker.iconPathActive
+       3  CompProperties_IncidentMaker.iconPathDeactive
+       2  SettingsMenuDef.modId
+       2  TerrainDef_Bridge.loopTexPath
+       2  TerrainDef_Bridge.rightTexPath
 
 == Avertissements ==
   ParentName introuvable : BaseExplosiveBullet (def ThingDef/BaseFT105mmHowitzerShell)

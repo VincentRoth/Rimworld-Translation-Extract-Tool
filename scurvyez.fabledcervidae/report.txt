@@ -15,19 +15,14 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
      1  JobDef
 
 == Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
-  Alpha Biomes/DesignatorsPatch.xml: AlphaBiomes.PatchOperationModOption
-  ReGrowth 2/General-Patches.xml: ModSettingsFramework.PatchOperationModOption
   ReGrowth 2/General-Patches.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/JoyGiverDef[defName="RG_BatheJoyGiver"]/baseChance
-  ReGrowth 2/Retexture-Patches.xml: ModSettingsFramework.PatchOperationModOption
+  ReGrowth 2/General-Patches.xml: ModSettingsFramework.PatchOperationModOption
   ReGrowth 2/Special-Patches.xml: ReGrowthCore.ReGrowthCore_SmartFarming
   ReGrowth 2/Special-Patches.xml: ReGrowthCore.ReGrowthCore_PerspectiveOres
   ReGrowth 2/Special-Patches.xml: ReGrowthCore.ReGrowthCore_MakeCamp
   ReGrowth 2/Special-Patches.xml: ReGrowthCore.ReGrowthCore_WeatherStates
-  ReGrowth 2/Special-Patches.xml: ReGrowthCore.ReGrowthCore_ScatteredFlames
-  ReGrowth 2/VisualEffects-Patches.xml: ModSettingsFramework.PatchOperationModOption
   ReGrowth 2/VisualEffects-Patches.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/ThingDef[@Name="RG_BaseFilthLeaves"]/statBases/Beauty
   ReGrowth 2/VisualEffects-Patches.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/ThingDef[@Name="RG_BaseFilthLeaves"]/statBases/BeautyOutdoors
-  ReGrowth 2/VisualEffects-Patches.xml: ReGrowthCore.ReGrowthCore_SimpleFX
   ReGrowth 2/VisualEffects-Patches.xml: ReGrowthCore.ReGrowthCore_SnowOnWalls
   ReGrowth 2/VisualEffects-Patches.xml: ReGrowthCore.ReGrowthCore_Puddles
 
@@ -38,8 +33,3 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
        8  GeneDef.exclusionTags
        2  CompProperties_GlowingEyes.eyeGraphicMale
        2  CompProperties_GlowingEyes.eyeGraphicFemale
-
-== Avertissements ==
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ThingDef\Patches_Plants_Wild_Aspen.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_Intro_Wimp.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_PawnLend.xml

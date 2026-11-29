@@ -1,8 +1,8 @@
 ﻿Mod : Vanilla Races Expanded - Archon [vanillaracesexpanded.archon]  — version jeu 1.6
-Entrées defs : 417, Keyed : 5
+Entrées defs : 421, Keyed : 5
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Psycasts Expanded, Vanilla Races Expanded - Genie
-Note : Defs du mod : 417 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
-Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 12 entrées en plus du mod seul
+Note : Defs du mod : 421 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 16 entrées en plus du mod seul
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
@@ -10,8 +10,8 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
     59  GeneDef
     16  HediffDef
     12  ThingDef
+    12  VEF.Abilities.AbilityDef
     11  HairDef
-     8  VEF.Abilities.AbilityDef
      7  FactionDef
      6  PawnKindDef
      5  IncidentDef
@@ -35,11 +35,13 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
      120  TextureVariant.texture
       34  GeneDef.exclusionTags
       18  HeadTypeDef.graphicPath
+      12  SubSoundDef.name
       12  GraphicPart.name
        4  AbilityDef.iconPath
        2  CultureDef.iconPath
        2  BackstoryCategoryFilter.categories
        2  TagFilter.tags
+       2  CompProperties_ShieldField.toggleIconPath
        1  PsycasterPathDef.background
        1  PsycasterPathDef.altBackground
        1  PsycasterPathDef.tab

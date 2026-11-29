@@ -19,6 +19,21 @@
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
   <DMSE_Apparel_RangerHelmet.description>Un casque intégral étanche au vide utilisé par les Rangers orbitaux. Avec sa protection complète et l'assistance d'un système électronique intégré, c'est l'équipement standard des fusiliers marins de la flotte coloniale et des Dragoons orbitaux opérant en microgravité.</DMSE_Apparel_RangerHelmet.description>
 
+  <!-- EN: offering additional {0} on covered body parts, will lose durability after taking damage.\n{1} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <DMSE_Apparel_HeavyPowerSkeleton.comps.CompBulletproofPlate.durabilityDescKey>offrant {0} supplémentaire sur les parties du corps couvertes ; perd en durabilité lorsqu'elle subit des dégâts.\n{1}</DMSE_Apparel_HeavyPowerSkeleton.comps.CompBulletproofPlate.durabilityDescKey>
+
+  <!-- EN: durability can be replenished using {0}, restoring {1} points per material. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <DMSE_Apparel_HeavyPowerSkeleton.comps.CompBulletproofPlate.refillDescKey>la durabilité peut être rétablie avec {0_label}, à raison de {1} points par unité de matériau.</DMSE_Apparel_HeavyPowerSkeleton.comps.CompBulletproofPlate.refillDescKey>
+
+  <!-- EN: replenished plates {0} ({1}x {2}) -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <DMSE_Apparel_HeavyPowerSkeleton.comps.CompBulletproofPlate.refillVerbKey>Rétablir les plaques de {0} ({1} × {2_label})</DMSE_Apparel_HeavyPowerSkeleton.comps.CompBulletproofPlate.refillVerbKey>
+
   <!-- EN: heavy exoskeletal unit -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->

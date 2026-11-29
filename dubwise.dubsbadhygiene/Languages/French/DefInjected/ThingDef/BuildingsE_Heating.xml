@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
   <!-- EN: thermostat -->
@@ -19,6 +19,10 @@
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
   <LogBoiler.description>Produit 2 000 unités de chauffage pour les radiateurs et ballons d'eau chaude raccordés. Chauffe la pièce et les baignoires voisines. Consomme du bois.</LogBoiler.description>
 
+  <!-- EN: Power Mode -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <LogBoiler.comps.CompBoiler.GizmoLabel>Mode puissance</LogBoiler.comps.CompBoiler.GizmoLabel>
+
   <!-- EN: gas boiler -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
@@ -27,6 +31,10 @@
   <!-- EN: Produces 2000 heating units for radiators and hot water tanks. Requires chemfuel for fuel. Can be controlled by thermostats. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
   <GasBoiler.description>Produit 2 000 unités de chauffage pour les radiateurs et ballons d'eau chaude. Consomme du chemfuel. Peut être commandée par des thermostats.</GasBoiler.description>
+
+  <!-- EN: Power Mode -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <GasBoiler.comps.CompBoiler.GizmoLabel>Mode puissance</GasBoiler.comps.CompBoiler.GizmoLabel>
 
   <!-- EN: electric boiler -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -37,6 +45,10 @@
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
   <ElectricBoiler.description>Produit une quantité variable d'unités de chauffage pour les radiateurs et ballons d'eau chaude. Puissance réglée à la main. Peut être commandée par des thermostats.</ElectricBoiler.description>
 
+  <!-- EN: Power Mode -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <ElectricBoiler.comps.CompBoiler.GizmoLabel>Mode puissance</ElectricBoiler.comps.CompBoiler.GizmoLabel>
+
   <!-- EN: solar heater -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
@@ -46,6 +58,10 @@
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
   <SolarHeater.description>Chauffe les ballons d'eau chaude et les radiateurs grâce au soleil. De 0 à 2 000 unités de chauffage selon la lumière et la température ambiante.</SolarHeater.description>
 
+  <!-- EN: Power Mode -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <SolarHeater.comps.CompBoilerSolar.GizmoLabel>Mode puissance</SolarHeater.comps.CompBoilerSolar.GizmoLabel>
+
   <!-- EN: Geothermal heater -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
@@ -54,6 +70,10 @@
   <!-- EN: Uses geothermal heat to heat hot water tanks and radiators. 3700 units of heating. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
   <GeothermHeater.description>Chauffe les ballons d'eau chaude et les radiateurs grâce à la chaleur géothermique. 3 700 unités de chauffage.</GeothermHeater.description>
+
+  <!-- EN: Power Mode -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <GeothermHeater.comps.CompGeoBoiler.GizmoLabel>Mode puissance</GeothermHeater.comps.CompGeoBoiler.GizmoLabel>
 
   <!-- EN: hot water tank -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->

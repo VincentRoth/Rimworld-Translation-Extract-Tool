@@ -11,11 +11,6 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
      6  HediffDef
      2  Vehicles.PatternDef
 
-== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
-  Vehicle Framework/Paratroopers.xml: Vehicles.PatchOperationFeature
-  Vehicle Framework/VehicleTraderStock.xml: Vehicles.PatchOperationFeature
-  Alpha Biomes/DesignatorsPatch.xml: AlphaBiomes.PatchOperationModOption
-
 == Types de def introuvables (DLL absente ?) ==
   FactionColonies.BiomeResourceDef (mod sarg.alphabiomes) : type introuvable, repli sur les champs usuels
 
@@ -25,12 +20,10 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
       24  StatExtension.statToAdd
       24  StatExtension.statValues
       24  StatExtension.statDescriptions
+      16  SubSoundDef.name
       14  HediffToRoles.role
        4  PatternDef.path
        4  FireMode.texPath
        4  VehicleRole.turretIds
        4  VehicleTurret.key
-
-== Avertissements ==
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_Intro_Wimp.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_PawnLend.xml
+       2  CompProperties_VehicleLauncher.shadow

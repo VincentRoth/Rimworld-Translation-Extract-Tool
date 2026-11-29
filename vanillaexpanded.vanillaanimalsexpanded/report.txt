@@ -14,18 +14,12 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
      3  BodyPartDef
      3  ToolCapacityDef
 
-== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
-  Alpha Biomes/DesignatorsPatch.xml: AlphaBiomes.PatchOperationModOption
-
 == Types de def introuvables (DLL absente ?) ==
   FactionColonies.BiomeResourceDef (mod sarg.alphabiomes) : type introuvable, repli sur les champs usuels
 
 == Champs texte non marqués ignorés (top 40) ==
+     140  SubSoundDef.name
        3  GenericToggleableAnimalDef.toggleablePawns
        2  CompProperties_BuildPeriodically.defOfBuilding
        2  CompProperties_BuildPeriodically.acceptedTerrains
        1  CompProperties_DigWhenHungry.customThingToDig
-
-== Avertissements ==
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_Intro_Wimp.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_PawnLend.xml

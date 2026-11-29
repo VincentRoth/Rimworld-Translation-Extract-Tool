@@ -1,6 +1,7 @@
 ﻿Mod : De-generalize Work [alias.degeneralizework]  — version jeu 1.6
 Entrées defs : 6, Keyed : 15
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Skills Expanded
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
 Note : Defs du mod : 6 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
@@ -8,15 +9,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
 == Entrées par type de def ==
      6  StatDef
 
-== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
-  De-generalize Work/Recipes_Patch.xml: DegeneralizeWork.PatchOperationModSequence
-  De-generalize Work/VE_Skills_HediffDef_Patch.xml: DegeneralizeWork.PatchOperationModSequence
-  De-generalize Work/NonLight_Recipes_Patch.xml: DegeneralizeWork.PatchOperationModSequence
-  De-generalize Work/VE_Skills_Patch.xml: DegeneralizeWork.PatchOperationModSequence
-
 == Avertissements ==
   ParentName introuvable : GeneralLaborSpeed (def StatDef/SculptingSpeed)
   ParentName introuvable : GeneralLaborSpeed (def StatDef/TailoringSpeed)
   ParentName introuvable : GeneralLaborSpeed (def StatDef/SmithingSpeed)
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_Intro_Wimp.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_PawnLend.xml

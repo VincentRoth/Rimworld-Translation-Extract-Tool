@@ -1,12 +1,12 @@
 ﻿Mod : Dubs Bad Hygiene [dubwise.dubsbadhygiene]  — version jeu 1.6
-Entrées defs : 500, Keyed : 234
-Note : Defs du mod : 500 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Entrées defs : 505, Keyed : 234
+Note : Defs du mod : 505 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
-Note : ATTENTION traduction déjà fournie par le mod. Le mod embarque déjà une traduction (French) : 450 clés defs + 163 Keyed. Couverture des textes extraits : 473/734 (64 %) ; défs probablement couvertes par d'anciennes clés indexées : 25 ; manquantes : 236.
+Note : ATTENTION traduction déjà fournie par le mod. Le mod embarque déjà une traduction (French) : 450 clés defs + 163 Keyed. Couverture des textes extraits : 477/739 (65 %) ; défs probablement couvertes par d'anciennes clés indexées : 25 ; manquantes : 237.
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
-   150  ThingDef
+   155  ThingDef
     63  WorkGiverDef
     56  ThoughtDef
     52  DubsBadHygiene.DubsModOptions
@@ -26,9 +26,9 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
      1  DesignatorDropdownGroupDef
 
 == Traduction déjà fournie par le mod ==
-  Le mod embarque déjà une traduction (French) : 450 clés defs + 163 Keyed. Couverture des textes extraits : 473/734 (64 %) ; défs probablement couvertes par d'anciennes clés indexées : 25 ; manquantes : 236.
+  Le mod embarque déjà une traduction (French) : 450 clés defs + 163 Keyed. Couverture des textes extraits : 477/739 (65 %) ; défs probablement couvertes par d'anciennes clés indexées : 25 ; manquantes : 237.
   Anciennes clés indexées dans la traduction du mod : 86 (le jeu les accepte, mais elles ne suivent pas les noms de handle actuels).
-  Clés du mod ne correspondant à aucune entrée extraite (obsolètes ou noms différents) : 56
+  Clés du mod ne correspondant à aucune entrée extraite (obsolètes ou noms différents) : 52
     ~ Architect_Hygiene.description
     ~ Architect_Hygiene.label
     ~ BiosolidFertilizer.description
@@ -43,12 +43,10 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
     ~ ColdWater.stages.Cold_Water.label
     ~ DrankUrine.stages.Drank_Urine.description
     ~ DrankUrine.stages.Drank_Urine.label
-    ~ ElectricBoiler.comps.CompBoiler.GizmoLabel
     ~ emptyLatrine.gerund
     ~ emptyLatrine.label
     ~ emptyLatrine.verb
     ~ FilthFaeces.description
-    ~ GasBoiler.comps.CompBoiler.GizmoLabel
     ~ HotBath.stages.Hot_Bath.description
     ~ HotBath.stages.Hot_Bath.label
     ~ HotShower.stages.Hot_Shower.description
@@ -58,9 +56,11 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
     ~ HygieneRate.label
     ~ HygieneRate.tip
     ~ LoadFridge.reportString
-    ~ LogBoiler.comps.CompBoiler.GizmoLabel
-  Entrées extraites sans traduction dans le mod : 155 defs, 81 Keyed
-       34  ThingDef  ex: BionicBladder.label
+    ~ Mote_Irrigation.label
+    ~ Mote_Sewage.label
+    ~ Mote_WashSteam.label
+  Entrées extraites sans traduction dans le mod : 156 defs, 81 Keyed
+       35  ThingDef  ex: BionicBladder.label
        24  DubsBadHygiene.DubsModOptions  ex: HygieneRateD.label
        24  WorkGiverDef  ex: PlaceFertilizer.label
        18  ThoughtDef  ex: DrankUrine.stages.drank_urine.label
@@ -120,6 +120,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
 == Champs texte non marqués ignorés (top 40) ==
      266  DubsModOption.label
       28  DubsModOptions.AddonPack
+      22  SubSoundDef.name
       14  PollutionType.defName
        6  Exemptions.BodyDefs
        4  Exemptions.Hediffs

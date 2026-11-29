@@ -1,9 +1,10 @@
 ﻿Mod : Ultimate Concrete Patcher [daniangione.ultimatepatcher.concrete]  — version jeu 1.6
 Entrées defs : 284, Keyed : 0
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Furniture Expanded - Architect, ReBuild: Doors and Corners, Dubs Bad Hygiene, LWM's Adaptive Deep Storage, Vanilla Factions Expanded - Classical, Fortification Industrial - Citadel, Industrial concrete - VFE-Factory Patch, Industrial concrete - Extension Patch, Industrial concrete, Fortifications - Industrial, Industrial Hardleather, Concrete and Cheese, ReplaceLib, Vanilla Factions Expanded - Pirates, Vanilla Furniture Expanded, Vanilla Furniture Expanded - Power, Vanilla Furniture Expanded - Security, Vanilla Furniture Expanded - Factory, Vanilla Factions Expanded - Deserters, Vanilla Genetics Expanded, Vanilla Chemfuel Expanded, Vanilla Helixien Gas Expanded, No Factory Floor Requirement
-Note : Defs du mod : 175 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 43
-Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 190 entrées en plus du mod seul
-Note : Textes pris dans la traduction anglaise du mod (absents du XML des defs) : 66
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
+Note : Defs du mod : 175 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 42
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 189 entrées en plus du mod seul
+Note : Textes pris dans la traduction anglaise du mod (absents du XML des defs) : 67
 Note : Aucun dossier Languages/English/Keyed dans le mod.
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
@@ -17,21 +18,13 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
 == Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
   ReBuild: Doors and Corners/Options_Patches_Doors.xml: ModSettingsFramework.PatchOperationModOption
   ReBuild: Doors and Corners/Options_Patches_Floor.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/TerrainDef[@Name="RB_TileGrateMetalBase" or defName="RB_SterileGrateTile"]/pathCost
-  ReBuild: Doors and Corners/Options_Patches_General.xml: ModSettingsFramework.PatchOperationModOption
   ReBuild: Doors and Corners/Options_Patches_Walls.xml: ModSettingsFramework.PatchOperationRadioButtons
   ReBuild: Doors and Corners/Options_Patches_Walls.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/ThingDef[defName="RB_OverwallArmor"]/statBases/MaxHitPoints
-  ReBuild: Doors and Corners/Options_Patches_Walls.xml: ModSettingsFramework.PatchOperationModOption
   ReBuild: Doors and Corners/Options_Patches_Walls.xml: ReBuildDoorsAndCorners.ReBuild_DiagonalWallToggles
   ReBuild: Doors and Corners/Anomaly-Toggleable-Patches.xml: ModSettingsFramework.PatchOperationModOption
-  ReBuild: Doors and Corners/Toggleable-Patches_DubsSkylights.xml: ModSettingsFramework.PatchOperationModOption
-  ReBuild: Doors and Corners/Toggleable-Patches_RaiseTheRoof.xml: ModSettingsFramework.PatchOperationModOption
   Dubs Bad Hygiene/HygienePatches.xml: DubsBadHygiene.PatchOperationAddDesignator  xpath=*/DesignationCategoryDef[defName = "Temperature"]/specialDesignatorClasses
   Adaptive Storage Framework/AdjustStoredWeaponRotation.xml: PostInheritanceOperation.Patch
   Adaptive Storage Framework/EnhanceFixedStorageSettings.xml: PostInheritanceOperation.Patch
-  Fortifications - Industrial/XMLEPatch.xml: XmlExtensions.OptionalPatch
-  Industrial Hardleather, Concrete and Cheese/patches.xml: VEF.PatchOperationToggableSequence
-  Industrial Hardleather, Concrete and Cheese/cheese_processes.xml: XmlExtensions.Conditional  xpath=/Defs/ThingDef[defName="VCE_CheesePress"]
-  Ultimate Concrete Patcher/em_masonry_patch.xml: VEF.PatchOperationToggableSequence
 
 == Types de def introuvables (DLL absente ?) ==
   PipeSystem.ProcessDef (mod daniangione.ultimatepatcher.concrete) : type introuvable, repli sur les champs usuels
@@ -45,8 +38,15 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   AchievementsExpanded.AchievementTabDef (mod vanillaexpanded.vgeneticse) : type introuvable, repli sur les champs usuels
 
 == Champs texte non marqués ignorés (top 40) ==
-       7  ReplaceData.replace
-       7  ReplaceData.with
+      78  ProcessDef.noProperTempDestroyed
+      78  ProcessDef.noPowerDestroysMessage
+      78  ProcessDef.noPowerDestroysInitialWarning
+      78  ProcessDef.messageIfOutsideLightRangesWarning
+      78  ProcessDef.messageIfOutsideLightRanges
+      78  ProcessDef.messageIfRainingWarning
+      78  ProcessDef.messageIfRaining
+      14  ReplaceData.replace
+      14  ReplaceData.with
 
 == Avertissements ==
   ParentName introuvable : BaseExplosiveBullet (def ThingDef/BaseFT105mmHowitzerShell)
@@ -130,13 +130,5 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : LTS_RoughTileBase_H (def TerrainDef/LTS_RoughTileBaseHConcrete)
   ParentName introuvable : LTS_RoughTileBase_V (def TerrainDef/LTS_RoughTileBaseVConcrete)
   ParentName introuvable : BiomesCore_FloatingGarden (def TerrainDef/FloatinggardenConcrete)
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_Intro_Wimp.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_PawnLend.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ThingDef\Patches_FT_Security_AutoTurrets_CE.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ThingDef\Patches_FT_Security_Deployable_CE.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ThingDef\Patches_FT_Security_Heavy_CE.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ThingDef\Patches_FT_Security_Light_CE.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ThingDef\Patches_FT_Security_Medium_CE.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ThingDef\Patches_FTC_Bunker_CE.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ThingDef\Patches_FTC_Gun.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ThingDef\Patches_FTC_Turret_CE.xml
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\PipeSystem.ProcessDef\Patches_concrete_processes.xml
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\ThingDef\Patches_concrete_buildings.xml

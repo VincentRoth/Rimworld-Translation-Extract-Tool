@@ -1,6 +1,7 @@
 ﻿Mod : Celsius Patches [albinogod.celsiuspatchs]  — version jeu 1.6
 Entrées defs : 0, Keyed : 0
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Alpha Biomes, Alpha Memes, Ancient urban ruins, Biomes! Core, Biomes! Fossils, Erin's Japanese Furniture, Fortification Industrial - Citadel, Fortification Industrial -Nuclear Dawn, Fortifications - Industrial, Fortifications - Medieval, Gerrymon's Hotspring Expanded, Jewelry, More Archotech Garbage (Continued), ReBuild: Doors and Corners, The Dead Man's Switch, Vanilla Factions Expanded - Classical, Vanilla Factions Expanded - Insectoids 2, Vanilla Factions Expanded - Medieval 2, Vanilla Furniture Expanded - Art, Vanilla Furniture Expanded - Power, Vanilla Recycling Expanded, Vanilla Temperature Expanded, [MUS]哥特式吸血鬼家具 Gothicstyle Vampire Furniture, [RH2] Uncle Boris' - Used Furniture
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
 Note : Defs du mod : 0 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
 Note : Aucun dossier Languages/English/Keyed dans le mod.
@@ -9,49 +10,16 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
 == Entrées par type de def ==
 
 == Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
-  Celsius/Ignition.xml: XmlExtensions.PatchOperationSafeAdd  xpath=Defs/ThingDef[defName="WoodLog"]
-  Celsius/Ignition.xml: XmlExtensions.PatchOperationSafeAdd  xpath=Defs/ThingDef[defName="Cloth"]
-  Celsius/Ignition.xml: XmlExtensions.PatchOperationSafeAdd  xpath=Defs/ThingDef[defName="Synthread"]
-  Celsius/Ignition.xml: XmlExtensions.PatchOperationSafeAdd  xpath=Defs/ThingDef[@Name="WoolBase"]
-  Celsius/Ignition.xml: XmlExtensions.PatchOperationSafeAdd  xpath=Defs/ThingDef[@Name="LeatherBase"]
-  Celsius/AlphaAnimals.xml: XmlExtensions.PatchOperationSafeAdd  xpath=Defs/ThingDef[defName="AA_BlueGelBattery"]
-  Celsius/AlphaAnimals.xml: XmlExtensions.PatchOperationSafeAdd  xpath=Defs/ThingDef[defName="AA_HexaGelBattery"]
-  Celsius/AlphaAnimals.xml: XmlExtensions.PatchOperationSafeAdd  xpath=Defs/ThingDef[defName="GU_RedWood"]
-  Celsius/AlphaAnimals.xml: XmlExtensions.PatchOperationSafeAdd  xpath=Defs/ThingDef[defName="AA_BlueGel"]
-  Celsius/AlphaAnimals.xml: XmlExtensions.PatchOperationSafeAdd  xpath=Defs/ThingDef[defName="AA_Hexagel"]
-  Celsius/AlphaAnimals.xml: XmlExtensions.PatchOperationSafeAdd  xpath=Defs/ThingDef[defName="AA_HexagelCore"]
-  Celsius/Insulation.xml: XmlExtensions.PatchOperationSafeAdd  xpath=Defs/ThingDef[defName="INSSlab_Biomass"]
-  Celsius/Insulation.xml: XmlExtensions.PatchOperationSafeAdd  xpath=Defs/ThingDef[defName="INSSlab_Fibre"]
-  Celsius/Insulation.xml: XmlExtensions.PatchOperationSafeAdd  xpath=Defs/ThingDef[defName="INSSlab_Polymer"]
   Celsius/Layered Wall Destruction.xml: XmlExtensions.PatchOperationSafeReplace  xpath=Defs/ThingDef[defName="VFEArch_LogWall_Destr_Shootable"]/modExtensions/li[@Class="Celsius.ThingThermalProperties"]
-  Celsius/Primitive Workbenches.xml: XmlExtensions.PatchOperationSafeAdd  xpath=Defs/ThingDef[defName="VBY_HayDoor"]
-  Celsius/Primitive Workbenches.xml: XmlExtensions.PatchOperationSafeAdd  xpath=Defs/ThingDef[defName="VBY_Hay_Wall"]
-  Celsius/Primitive Workbenches.xml: XmlExtensions.PatchOperationSafeAdd  xpath=Defs/ThingDef[defName="VBY_Haycloth"]
-  Celsius/VFE Architect.xml: XmlExtensions.PatchOperationSafeAdd  xpath=Defs/ThingDef[defName="VFEArch_LogWall"]
-  Celsius/VFE Architect.xml: XmlExtensions.PatchOperationSafeAdd  xpath=Defs/ThingDef[defName="VFEArch_HedgeWall"]
-  Celsius/VFE Architect.xml: XmlExtensions.PatchOperationSafeAdd  xpath=Defs/ThingDef[defName="FakeWoodBase"]
-  Celsius/VFE Security.xml: XmlExtensions.PatchOperationSafeAdd  xpath=Defs/ThingDef[defName="VFES_ChemfuelBarrel"]
-  Celsius/VFE Security.xml: XmlExtensions.PatchOperationSafeAdd  xpath=Defs/ThingDef[defName="VFES_Landmine"]
-  Celsius/VFE Security.xml: XmlExtensions.PatchOperationSafeAdd  xpath=Defs/ThingDef[defName="VFES_AmmoCrate"]
-  Celsius/VFE Security.xml: XmlExtensions.PatchOperationSafeAdd  xpath=Defs/ThingDef[defName="VFES_CavalrySpikes"]
-  Celsius Patches/Doors Expanded.xml: XmlExtensions.FindMod
-  Celsius Patches/More Archotech Garbage (Continued).xml: XmlExtensions.FindMod
-  Alpha Biomes/DesignatorsPatch.xml: AlphaBiomes.PatchOperationModOption
   Ancient urban ruins/InventoryStockGroup.xml: AncientMarket_Libraray.PatchOperationConditionModSetting
   Ancient urban ruins/PatchesReplace.xml: AncientMarket_Libraray.PatchOperationConditionModSetting
   Ancient urban ruins/Weapons_Guns.xml: CombatExtended.PatchOperationMakeGunCECompatible
-  Fortifications - Industrial/XMLEPatch.xml: XmlExtensions.OptionalPatch
-  Fortification Industrial -Nuclear Dawn/XMLEPatch.xml: XmlExtensions.OptionalPatch
   ReBuild: Doors and Corners/Options_Patches_Doors.xml: ModSettingsFramework.PatchOperationModOption
   ReBuild: Doors and Corners/Options_Patches_Floor.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/TerrainDef[@Name="RB_TileGrateMetalBase" or defName="RB_SterileGrateTile"]/pathCost
-  ReBuild: Doors and Corners/Options_Patches_General.xml: ModSettingsFramework.PatchOperationModOption
   ReBuild: Doors and Corners/Options_Patches_Walls.xml: ModSettingsFramework.PatchOperationRadioButtons
   ReBuild: Doors and Corners/Options_Patches_Walls.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/ThingDef[defName="RB_OverwallArmor"]/statBases/MaxHitPoints
-  ReBuild: Doors and Corners/Options_Patches_Walls.xml: ModSettingsFramework.PatchOperationModOption
   ReBuild: Doors and Corners/Options_Patches_Walls.xml: ReBuildDoorsAndCorners.ReBuild_DiagonalWallToggles
   ReBuild: Doors and Corners/Anomaly-Toggleable-Patches.xml: ModSettingsFramework.PatchOperationModOption
-  ReBuild: Doors and Corners/Toggleable-Patches_DubsSkylights.xml: ModSettingsFramework.PatchOperationModOption
-  ReBuild: Doors and Corners/Toggleable-Patches_RaiseTheRoof.xml: ModSettingsFramework.PatchOperationModOption
   The Dead Man's Switch/Security_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   The Dead Man's Switch/CiviGuns_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   The Dead Man's Switch/MiliGunsGatling_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
@@ -59,15 +27,6 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   The Dead Man's Switch/MiliGunsLight_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   The Dead Man's Switch/MiliGunsMounted_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   The Dead Man's Switch/MiliGuns_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
-  Celsius Patches/Alpha Biomes.xml: XmlExtensions.FindMod
-  Celsius Patches/Biomes! Core.xml: XmlExtensions.FindMod
-  Celsius Patches/Expanded Materials - Metals.xml: XmlExtensions.PatchOperationSafeAdd  xpath=Defs/ThingDef[defName="EM_Coal"]
-  Celsius Patches/Expanded Materials - Metals.xml: XmlExtensions.PatchOperationSafeAdd  xpath=Defs/ThingDef[defName="EM_Charcoal"]
-  Celsius Patches/Fortification Industrial - Citadel.xml: XmlExtensions.OptionalPatch
-  Celsius Patches/Fortifications - Medieval.xml: XmlExtensions.OptionalPatch
-  Celsius Patches/Vivi Race.xml: XmlExtensions.OptionalPatch
-  Celsius Patches/WVC - Ultra Expansion II.xml: XmlExtensions.OptionalPatch
-  Celsius Patches/[RF] Concrete (Continued).xml: XmlExtensions.OptionalPatch
 
 == Types de def introuvables (DLL absente ?) ==
   CombatExtended.AmmoCategoryDef (mod xmb.ancienturbanruins.mo) : type introuvable, repli sur les champs usuels
@@ -169,15 +128,3 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_Dozer_KordMG)
   ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/DMS_SyntheticSkin)
   ParentName introuvable : VBE_DrugToolBase (def ThingDef/MAG_ArchotechSoda)
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_Intro_Wimp.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_PawnLend.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\BodyPartGroupDef\Patches_BodyPartGroups.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ThingDef\Patches_Buildings_IdeoFurniture.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ThingDef\Patches_FT_Security_AutoTurrets_CE.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ThingDef\Patches_FT_Security_Deployable_CE.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ThingDef\Patches_FT_Security_Heavy_CE.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ThingDef\Patches_FT_Security_Light_CE.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ThingDef\Patches_FT_Security_Medium_CE.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ThingDef\Patches_FTC_Bunker_CE.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ThingDef\Patches_FTC_Gun.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ThingDef\Patches_FTC_Turret_CE.xml

@@ -1,6 +1,7 @@
 ﻿Mod : Controlled Rituals - Anomaly [nuanki.controlledrituals]  — version jeu 1.6
 Entrées defs : 4, Keyed : 0
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Thaumaphagy Ritual, Dark Psychic Rituals: The Following, Anomalies Expected, Dlc collaboration - Void universe, Ritual Children
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
 Note : Defs du mod : 4 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
 Note : Aucun dossier Languages/English/Keyed dans le mod.
@@ -10,14 +11,10 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
      4  XmlExtensions.SettingsMenuDef
 
 == Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
-  Controlled Rituals - Anomaly/Modded.xml: XmlExtensions.FindMod
   Controlled Rituals - Anomaly/Vanilla.xml: XmlExtensions.ApplyPatch
+  Controlled Rituals - Anomaly/Modded.xml: XmlExtensions.ApplyPatch
 
 == Champs texte non marqués ignorés (top 40) ==
-       8  Container.tag
-       2  SettingsMenuDef.modId
-       2  Text.text
-
-== Avertissements ==
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_Intro_Wimp.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\QuestScriptDef\Patches_Script_PawnLend.xml
+      12  Container.tag
+       3  SettingsMenuDef.modId
+       3  Text.text

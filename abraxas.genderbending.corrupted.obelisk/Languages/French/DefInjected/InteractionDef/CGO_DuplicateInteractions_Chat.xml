@@ -18,14 +18,14 @@
    -->
   <!-- Conserver tels quels : [INITIATOR_nameDef] [RECIPIENT_nameDef] [duplicateSubject] [INITIATOR_pronoun] -->
   <GCO_DuplicateChat.logRulesInitiator.rulesStrings>
-    <li>r_logentry->[INITIATOR_nameDef] a comparé ses souvenirs avec [RECIPIENT_nameDef] au sujet de [duplicateSubject].</li>
-    <li>r_logentry->[INITIATOR_nameDef] a songé avec [RECIPIENT_nameDef] à [duplicateSubject].</li>
-    <li>r_logentry->[INITIATOR_nameDef] et [RECIPIENT_nameDef] n'arrêtaient pas de finir les phrases l'un de l'autre.</li>
-    <li>r_logentry->[INITIATOR_nameDef] a interrogé [RECIPIENT_nameDef] sur [duplicateSubject].</li>
-    <li>r_logentry(INITIATOR_gender==Male,RECIPIENT_gender==Male)->[INITIATOR_nameDef] a fait remarquer que parler avec [RECIPIENT_nameDef], c'est comme se disputer avec un miroir.</li>
-    <li>r_logentry(INITIATOR_gender==Female,RECIPIENT_gender==Female)->[INITIATOR_nameDef] a fait remarquer que parler avec [RECIPIENT_nameDef], c'est comme se disputer avec un miroir.</li>
-    <li>r_logentry(INITIATOR_gender==Male,RECIPIENT_gender==Female)->[INITIATOR_nameDef] a confié à [RECIPIENT_nameDef] ses rêveries sur la personne qu'il aurait pu être.</li>
-    <li>r_logentry(INITIATOR_gender==Female,RECIPIENT_gender==Male)->[INITIATOR_nameDef] a confié à [RECIPIENT_nameDef] ses rêveries sur la personne qu'elle aurait pu être.</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] a comparé ses souvenirs avec [RECIPIENT_nameDef] au sujet de [duplicateSubject].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] a songé avec [RECIPIENT_nameDef] à [duplicateSubject].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] et [RECIPIENT_nameDef] n'arrêtaient pas de finir les phrases l'un de l'autre.</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] a interrogé [RECIPIENT_nameDef] sur [duplicateSubject].</li>
+    <li>r_logentry(INITIATOR_gender==Male,RECIPIENT_gender==Male)-&gt;[INITIATOR_nameDef] a fait remarquer que parler avec [RECIPIENT_nameDef], c'est comme se disputer avec un miroir.</li>
+    <li>r_logentry(INITIATOR_gender==Female,RECIPIENT_gender==Female)-&gt;[INITIATOR_nameDef] a fait remarquer que parler avec [RECIPIENT_nameDef], c'est comme se disputer avec un miroir.</li>
+    <li>r_logentry(INITIATOR_gender==Male,RECIPIENT_gender==Female)-&gt;[INITIATOR_nameDef] a confié à [RECIPIENT_nameDef] ses rêveries sur la personne qu'il aurait pu être.</li>
+    <li>r_logentry(INITIATOR_gender==Female,RECIPIENT_gender==Male)-&gt;[INITIATOR_nameDef] a confié à [RECIPIENT_nameDef] ses rêveries sur la personne qu'elle aurait pu être.</li>
   </GCO_DuplicateChat.logRulesInitiator.rulesStrings>
 
   <!-- EN: duplicate bonding -->
@@ -41,10 +41,10 @@
    -->
   <!-- Conserver tels quels : [INITIATOR_nameDef] [RECIPIENT_nameDef] [duplicateSubject] -->
   <GCO_DuplicateChatWarm.logRulesInitiator.rulesStrings>
-    <li>r_logentry->[INITIATOR_nameDef] a évoqué des souvenirs avec [RECIPIENT_nameDef] au sujet de [duplicateSubject].</li>
-    <li>r_logentry->[INITIATOR_nameDef] a plaisanté avec [RECIPIENT_nameDef] au sujet de [duplicateSubject].</li>
-    <li>r_logentry->[INITIATOR_nameDef] a dit à [RECIPIENT_nameDef] combien il est bon de parler à quelqu'un qui comprend vraiment.</li>
-    <li>r_logentry->[INITIATOR_nameDef] et [RECIPIENT_nameDef] ont ri au même moment sans dire un mot.</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] a évoqué des souvenirs avec [RECIPIENT_nameDef] au sujet de [duplicateSubject].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] a plaisanté avec [RECIPIENT_nameDef] au sujet de [duplicateSubject].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] a dit à [RECIPIENT_nameDef] combien il est bon de parler à quelqu'un qui comprend vraiment.</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] et [RECIPIENT_nameDef] ont ri au même moment sans dire un mot.</li>
   </GCO_DuplicateChatWarm.logRulesInitiator.rulesStrings>
 
   <!-- EN: duplicate friction -->
@@ -63,13 +63,13 @@
    -->
   <!-- Conserver tels quels : [INITIATOR_nameDef] [RECIPIENT_nameDef] [duplicateSubject] [INITIATOR_possessive] [INITIATOR_objective] -->
   <GCO_DuplicateChatHostile.logRulesInitiator.rulesStrings>
-    <li>r_logentry->[INITIATOR_nameDef] a lancé une pique à [RECIPIENT_nameDef] au sujet de [duplicateSubject].</li>
-    <li>r_logentry->[INITIATOR_nameDef] a affirmé que la copie, c'était [RECIPIENT_nameDef].</li>
-    <li>r_logentry->[INITIATOR_nameDef] a marmonné à [RECIPIENT_nameDef] qu'il ne peut en rester qu'un.</li>
-    <li>r_logentry(INITIATOR_gender==Male,RECIPIENT_gender==Male)->[INITIATOR_nameDef] a accusé [RECIPIENT_nameDef] de lui avoir volé son visage.</li>
-    <li>r_logentry(INITIATOR_gender==Female,RECIPIENT_gender==Female)->[INITIATOR_nameDef] a accusé [RECIPIENT_nameDef] de lui avoir volé son visage.</li>
-    <li>r_logentry(INITIATOR_gender==Male,RECIPIENT_gender==Female)->[INITIATOR_nameDef] a ricané que l'obélisque ne l'avait même pas copié correctement.</li>
-    <li>r_logentry(INITIATOR_gender==Female,RECIPIENT_gender==Male)->[INITIATOR_nameDef] a ricané que l'obélisque ne l'avait même pas copiée correctement.</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] a lancé une pique à [RECIPIENT_nameDef] au sujet de [duplicateSubject].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] a affirmé que la copie, c'était [RECIPIENT_nameDef].</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] a marmonné à [RECIPIENT_nameDef] qu'il ne peut en rester qu'un.</li>
+    <li>r_logentry(INITIATOR_gender==Male,RECIPIENT_gender==Male)-&gt;[INITIATOR_nameDef] a accusé [RECIPIENT_nameDef] de lui avoir volé son visage.</li>
+    <li>r_logentry(INITIATOR_gender==Female,RECIPIENT_gender==Female)-&gt;[INITIATOR_nameDef] a accusé [RECIPIENT_nameDef] de lui avoir volé son visage.</li>
+    <li>r_logentry(INITIATOR_gender==Male,RECIPIENT_gender==Female)-&gt;[INITIATOR_nameDef] a ricané que l'obélisque ne l'avait même pas copié correctement.</li>
+    <li>r_logentry(INITIATOR_gender==Female,RECIPIENT_gender==Male)-&gt;[INITIATOR_nameDef] a ricané que l'obélisque ne l'avait même pas copiée correctement.</li>
   </GCO_DuplicateChatHostile.logRulesInitiator.rulesStrings>
 
   <!-- EN: duplicate romance -->
@@ -86,11 +86,11 @@
    -->
   <!-- Conserver tels quels : [INITIATOR_nameDef] [RECIPIENT_nameDef] [INITIATOR_objective] [INITIATOR_pronoun] -->
   <GCO_DuplicateChatLover.logRulesInitiator.rulesStrings>
-    <li>r_logentry->[INITIATOR_nameDef] a dit à [RECIPIENT_nameDef] qu'aimer son clone est la forme la plus pure d'amour de soi.</li>
-    <li>r_logentry->[INITIATOR_nameDef] a murmuré à [RECIPIENT_nameDef] que personne d'autre ne pourrait jamais [INITIATOR_objective] connaître aussi parfaitement.</li>
-    <li>r_logentry->[INITIATOR_nameDef] et [RECIPIENT_nameDef] ont plaisanté sur le fait de ne jamais avoir à se justifier l'un auprès de l'autre.</li>
-    <li>r_logentry->[INITIATOR_nameDef] s'est demandé{INITIATOR_gender ? : e} avec [RECIPIENT_nameDef] si être amoureux de son clone relevait de la vanité.</li>
-    <li>r_logentry->[INITIATOR_nameDef] a dit à [RECIPIENT_nameDef] avoir enfin compris ce que signifie trouver sa moitié.</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] a dit à [RECIPIENT_nameDef] qu'aimer son clone est la forme la plus pure d'amour de soi.</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] a murmuré à [RECIPIENT_nameDef] que personne d'autre ne pourrait jamais [INITIATOR_objective] connaître aussi parfaitement.</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] et [RECIPIENT_nameDef] ont plaisanté sur le fait de ne jamais avoir à se justifier l'un auprès de l'autre.</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] s'est demandé{INITIATOR_gender ? : e} avec [RECIPIENT_nameDef] si être amoureux de son clone relevait de la vanité.</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] a dit à [RECIPIENT_nameDef] avoir enfin compris ce que signifie trouver sa moitié.</li>
   </GCO_DuplicateChatLover.logRulesInitiator.rulesStrings>
 
 </LanguageData>
