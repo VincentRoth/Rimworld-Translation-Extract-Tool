@@ -174,7 +174,7 @@
 
   <!-- EN: Cooldown -->
   <!-- Auto (mémoire de traduction, autre mod : bodlosh.weaponstats) : à relire -->
-  <CT_Shuttle_Main_Cooldown>Récupération</CT_Shuttle_Main_Cooldown>
+  <CT_Shuttle_Main_Cooldown>Temps de recharge</CT_Shuttle_Main_Cooldown>
 
   <!-- EN: Range -->
   <!-- Auto (mémoire de traduction, autre mod : bodlosh.weaponstats) : à relire -->
@@ -794,7 +794,7 @@
 
   <!-- EN: Cooldown -->
   <!-- Auto (mémoire de traduction, autre mod : bodlosh.weaponstats) : à relire -->
-  <CT_Shuttle_Defense_Cooldown>Récupération</CT_Shuttle_Defense_Cooldown>
+  <CT_Shuttle_Defense_Cooldown>Temps de recharge</CT_Shuttle_Defense_Cooldown>
 
   <!-- EN: Fire rate -->
   <!-- Auto (mémoire de traduction, autre mod : andromeda.nicebilltab) : à relire -->
@@ -1396,7 +1396,7 @@
   <!-- EN: cooldown -->
   <!-- Contexte: Statistique affichée avec une valeur - court -->
   <!-- Limite: ~13 car. (EN: 8) max=13 -->
-  <CT_Shuttle_ShieldStatusCooldown>récupération</CT_Shuttle_ShieldStatusCooldown>
+  <CT_Shuttle_ShieldStatusCooldown>temps de recharge</CT_Shuttle_ShieldStatusCooldown>
 
   <!-- EN: disabled -->
   <!-- Contexte: Statistique affichée avec une valeur - court -->
@@ -1423,7 +1423,7 @@
 
   <!-- EN: Charge: {0} | Cooldown: {1} -->
   <!-- Conserver tels quels : {0} {1} -->
-  <CT_Shuttle_ShieldTimingLine>Charge : {0} | Récupération : {1}</CT_Shuttle_ShieldTimingLine>
+  <CT_Shuttle_ShieldTimingLine>Charge : {0} | Temps de recharge : {1}</CT_Shuttle_ShieldTimingLine>
 
   <!-- EN: Adverse launch condition -->
   <CT_Shuttle_AdverseLaunchCondition>Condition de décollage défavorable</CT_Shuttle_AdverseLaunchCondition>
@@ -1641,7 +1641,7 @@
   <!-- Contexte: Statistique affichée avec une valeur - court -->
   <!-- Conserver tels quels : {0} {1} {2} {3} {4} {5} -->
   <!-- Limite: ~126 car. (EN: 95) max=126 -->
-  <CT_Shuttle_UI_ProfileStatus>Mise à jour requise : {0} | Cockpit : {1} | {2} | Capacité de cargaison : {3} | Portée : {4} cases | Récupération : {5}</CT_Shuttle_UI_ProfileStatus>
+  <CT_Shuttle_UI_ProfileStatus>Mise à jour requise : {0} | Cockpit : {1} | {2} | Capacité de cargaison : {3} | Portée : {4} cases | Temps de recharge : {5}</CT_Shuttle_UI_ProfileStatus>
 
   <!-- EN: Flight energy: {0} Wd/tile + {1} Wd/kg/tile -->
   <!-- Conserver tels quels : {0} {1} -->
@@ -2791,7 +2791,7 @@
   <CT_Shuttle_Command_ComplexityExceeded>Le segment {0} ({1}) n'a pas assez de complexité de module : installer {2} utiliserait {3}/{4} de complexité (actuelle {5}, coût {6}).</CT_Shuttle_Command_ComplexityExceeded>
 
   <!-- EN: Auto worktable module -->
-  <CT_Shuttle_Module_AutoWorkTable_Name>Module de table de travail automatique</CT_Shuttle_Module_AutoWorkTable_Name>
+  <CT_Shuttle_Module_AutoWorkTable_Name>Module d'établi automatique</CT_Shuttle_Module_AutoWorkTable_Name>
 
   <!-- EN: Automates connected workbench production using ingredients from loaded cargo and cargo logistics. -->
   <!-- Contexte: Description / infobulle -->
@@ -3234,7 +3234,7 @@
   <!-- EN: This auto-worktable command is not supported. -->
   <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
   <!-- Limite: ~61 car. (EN: 45) max=61 -->
-  <CT_Shuttle_Command_UnsupportedAutoWorkTable>Cette commande de table de travail automatique n'est pas prise en charge.</CT_Shuttle_Command_UnsupportedAutoWorkTable>
+  <CT_Shuttle_Command_UnsupportedAutoWorkTable>Cette commande d'établi automatique n'est pas prise en charge.</CT_Shuttle_Command_UnsupportedAutoWorkTable>
 
   <!-- EN: Module status system is unavailable. -->
   <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
@@ -3244,17 +3244,17 @@
   <!-- EN: Auto-worktable recipe selected. Production mode reset to produce once. -->
   <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
   <!-- Limite: ~93 car. (EN: 70) max=93 -->
-  <CT_Shuttle_Command_AutoWorkTableRecipeSelected>Recette de la table de travail automatique choisie. Mode de production réinitialisé à « fabriquer une fois ».</CT_Shuttle_Command_AutoWorkTableRecipeSelected>
+  <CT_Shuttle_Command_AutoWorkTableRecipeSelected>Recette de l'établi automatique choisie. Mode de production réinitialisé à « fabriquer une fois ».</CT_Shuttle_Command_AutoWorkTableRecipeSelected>
 
   <!-- EN: Auto-worktable recipe cleared. -->
   <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
   <!-- Limite: ~41 car. (EN: 30) max=41 -->
-  <CT_Shuttle_Command_AutoWorkTableRecipeCleared>Recette de la table de travail automatique effacée.</CT_Shuttle_Command_AutoWorkTableRecipeCleared>
+  <CT_Shuttle_Command_AutoWorkTableRecipeCleared>Recette de l'établi automatique effacée.</CT_Shuttle_Command_AutoWorkTableRecipeCleared>
 
   <!-- EN: Auto-worktable production policy updated. -->
   <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
   <!-- Limite: ~56 car. (EN: 41) max=56 -->
-  <CT_Shuttle_Command_AutoWorkTablePolicyUpdated>Politique de production de la table de travail automatique mise à jour.</CT_Shuttle_Command_AutoWorkTablePolicyUpdated>
+  <CT_Shuttle_Command_AutoWorkTablePolicyUpdated>Politique de production de l'établi automatique mise à jour.</CT_Shuttle_Command_AutoWorkTablePolicyUpdated>
 
   <!-- EN: Auto-worktable paused. -->
   <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
@@ -3794,7 +3794,7 @@
 
   <!-- EN: Launch cooldown remaining: {0}. -->
   <!-- Conserver tels quels : {0} -->
-  <CT_Shuttle_Launch_Failed_CooldownRemaining>Récupération du décollage restante : {0}.</CT_Shuttle_Launch_Failed_CooldownRemaining>
+  <CT_Shuttle_Launch_Failed_CooldownRemaining>Temps de recharge du décollage restant : {0}.</CT_Shuttle_Launch_Failed_CooldownRemaining>
 
   <!-- EN: Flight energy quote is not available. -->
   <CT_Shuttle_Launch_Failed_QuoteUnavailable>Estimation de l'énergie de vol indisponible.</CT_Shuttle_Launch_Failed_QuoteUnavailable>
@@ -4195,7 +4195,7 @@
   <CT_Shuttle_LogisticsDependency_RefrigeratedAutoTransfer>« Privilégier le réfrigéré au chargement » exige un noyau logistique de cargaison installé et activé.</CT_Shuttle_LogisticsDependency_RefrigeratedAutoTransfer>
 
   <!-- EN: Auto-worktable ingredient withdrawal from cargo cannot run because it requires an installed and enabled cargo logistics core. -->
-  <CT_Shuttle_LogisticsDependency_AutoWorkTableProduction>Le prélèvement d'ingrédients de la table de travail automatique dans la cargaison ne peut pas s'exécuter : il exige un noyau logistique de cargaison installé et activé.</CT_Shuttle_LogisticsDependency_AutoWorkTableProduction>
+  <CT_Shuttle_LogisticsDependency_AutoWorkTableProduction>Le prélèvement d'ingrédients de l'établi automatique dans la cargaison ne peut pas s'exécuter : il exige un noyau logistique de cargaison installé et activé.</CT_Shuttle_LogisticsDependency_AutoWorkTableProduction>
 
   <!-- EN: Rest in shuttle habitat -->
   <CT_Shuttle_ReportHabitatRest>se repose dans l'habitat de la navette</CT_Shuttle_ReportHabitatRest>
@@ -8771,7 +8771,7 @@
   <CT_Shuttle_CombatTuning_EnableAdvancedTooltip>Une fois désactivé, tous les réglages de combat reviennent à l'équilibrage par défaut.</CT_Shuttle_CombatTuning_EnableAdvancedTooltip>
 
   <!-- EN: Shield HP, recharge, interval, energy cost, radius, and cooldown apply to connected shield systems. Damage-taken multipliers apply to Surface Shield; basic interceptor shields do not currently support safe damage multiplier changes. -->
-  <CT_Shuttle_CombatTuning_Help_Shield>Les PV du bouclier, la recharge, l'intervalle, le coût en énergie, le rayon et la récupération s'appliquent aux systèmes de bouclier connectés. Les multiplicateurs de dégâts subis s'appliquent au bouclier de surface ; les boucliers intercepteurs de base ne gèrent pas encore de façon sûre les changements de multiplicateur de dégâts.</CT_Shuttle_CombatTuning_Help_Shield>
+  <CT_Shuttle_CombatTuning_Help_Shield>Les PV du bouclier, la recharge, l'intervalle, le coût en énergie, le rayon et le temps de recharge s'appliquent aux systèmes de bouclier connectés. Les multiplicateurs de dégâts subis s'appliquent au bouclier de surface ; les boucliers intercepteurs de base ne gèrent pas encore de façon sûre les changements de multiplicateur de dégâts.</CT_Shuttle_CombatTuning_Help_Shield>
 
   <!-- EN: Some advanced shield parameters mainly affect Surface Shield; basic interceptor shields currently support only settings such as capacity. -->
   <CT_Shuttle_CombatTuning_Help_ShieldSurfaceScope>Certains paramètres de bouclier avancés affectent principalement le bouclier de surface ; les boucliers intercepteurs de base ne gèrent actuellement que des réglages comme la capacité.</CT_Shuttle_CombatTuning_Help_ShieldSurfaceScope>
@@ -8808,18 +8808,18 @@
   <CT_Shuttle_CombatTuning_SandboxWarning>Réglages d'équilibrage en bac à sable. Les modifications ne s'appliquent qu'aux systèmes des navettes CeleTech.</CT_Shuttle_CombatTuning_SandboxWarning>
 
   <!-- EN: Weapon cooldown multiplier -->
-  <CT_Shuttle_CombatTuning_WeaponCooldown>Multiplicateur de récupération des armes</CT_Shuttle_CombatTuning_WeaponCooldown>
+  <CT_Shuttle_CombatTuning_WeaponCooldown>Multiplicateur du temps de recharge des armes</CT_Shuttle_CombatTuning_WeaponCooldown>
 
   <!-- EN: Adjusts the cooldown multiplier for shuttle weapons. Higher values mean longer cooldowns; lower values make weapons fire faster. -->
   <!-- Contexte: Infobulle -->
-  <CT_Shuttle_CombatTuning_WeaponCooldownTooltip>Ajuste le multiplicateur de récupération des armes de la navette. Des valeurs plus élevées allongent la récupération ; des valeurs plus basses font tirer les armes plus vite.</CT_Shuttle_CombatTuning_WeaponCooldownTooltip>
+  <CT_Shuttle_CombatTuning_WeaponCooldownTooltip>Ajuste le multiplicateur du temps de recharge des armes de la navette. Des valeurs plus élevées allongent le temps de recharge ; des valeurs plus basses font tirer les armes plus vite.</CT_Shuttle_CombatTuning_WeaponCooldownTooltip>
 
   <!-- EN: Weapon RPM -->
   <CT_Shuttle_CombatTuning_WeaponRpm>Coups/min des armes</CT_Shuttle_CombatTuning_WeaponRpm>
 
   <!-- EN: Global fire-rate multiplier. Higher values make weapons fire faster; absolute RPM still depends on each weapon's base cooldown. -->
   <!-- Contexte: Infobulle -->
-  <CT_Shuttle_CombatTuning_WeaponRpmTooltip>Multiplicateur global de cadence de tir. Des valeurs plus élevées font tirer les armes plus vite ; les coups/min absolus dépendent toujours de la récupération de base de chaque arme.</CT_Shuttle_CombatTuning_WeaponRpmTooltip>
+  <CT_Shuttle_CombatTuning_WeaponRpmTooltip>Multiplicateur global de cadence de tir. Des valeurs plus élevées font tirer les armes plus vite ; les coups/min absolus dépendent toujours du temps de recharge de base de chaque arme.</CT_Shuttle_CombatTuning_WeaponRpmTooltip>
 
   <!-- EN: Weapon warmup -->
   <CT_Shuttle_CombatTuning_WeaponWarmup>Échauffement des armes</CT_Shuttle_CombatTuning_WeaponWarmup>
@@ -10108,10 +10108,10 @@
   <!-- EN: Launch cooldown active -->
   <!-- Contexte: Titre de fenêtre ou d'en-tête -->
   <!-- Limite: ~31 car. (EN: 22) max=31 -->
-  <CT_Shuttle_Issue_LaunchCooldown_Title>Récupération de décollage</CT_Shuttle_Issue_LaunchCooldown_Title>
+  <CT_Shuttle_Issue_LaunchCooldown_Title>Temps de recharge du décollage</CT_Shuttle_Issue_LaunchCooldown_Title>
 
   <!-- EN: The shuttle is still on launch cooldown. -->
-  <CT_Shuttle_Issue_LaunchCooldown_Detail>La navette est encore en récupération après un décollage.</CT_Shuttle_Issue_LaunchCooldown_Detail>
+  <CT_Shuttle_Issue_LaunchCooldown_Detail>La navette est encore en recharge après un décollage.</CT_Shuttle_Issue_LaunchCooldown_Detail>
 
   <!-- EN: At least one colonist must be loaded into the cockpit before launch. -->
   <CT_Shuttle_Issue_CockpitColonistRequired_Detail>Au moins un colon doit être chargé dans le cockpit avant le décollage.</CT_Shuttle_Issue_CockpitColonistRequired_Detail>
