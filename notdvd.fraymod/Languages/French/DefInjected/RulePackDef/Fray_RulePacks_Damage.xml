@@ -18,19 +18,19 @@
    -->
   <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
   <dvd_Damage_BlastFray.rulePack.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>damaged_past(p=2)->soufflé</li>
+    <li>damaged_past(p=2)->fouetté</li>
+    <li>damaged_past(p=2)->fendu</li>
+    <li>damaged_past->blessé</li>
+    <li>damaged_past->endommagé</li>
+    <li>damaged_past->touché</li>
+    <li>damaged_past->marqué au fer</li>
+    <li>damaged_past->meurtri</li>
+    <li>destroyed_past->ruiné</li>
+    <li>destroyed_past->oblitéré</li>
+    <li>destroyed_past->anéanti</li>
+    <li>destroyed_past->incinéré</li>
+    <li>destroyed_past->détruit</li>
   </dvd_Damage_BlastFray.rulePack.rulesStrings>
 
   <!-- EN: 
@@ -55,23 +55,23 @@
   <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
   <!-- Conserver tels quels : [INITIATOR_definite] [SUBJECT_definite] [SUBJECT_possessive] [INITIATOR_possessive] [SUBJECT_objective] -->
   <dvd_Event_BiteConsumePrey.rulePack.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>r_logentry(SUBJECT_flesh!=Mechanoid)->[INITIATOR_definite] a dévoré les restes encore frais de [SUBJECT_definite].</li>
+    <li>r_logentry(SUBJECT_flesh!=Mechanoid)->[INITIATOR_definite] s'est repu, avec une rapidité effrayante, du cadavre encore chaud de [SUBJECT_definite].</li>
+    <li>r_logentry(SUBJECT_flesh!=Mechanoid)->[INITIATOR_definite] a saisi [SUBJECT_definite] et avalé son cadavre d'un seul mouvement.</li>
+    <li>r_logentry(SUBJECT_flesh!=Mechanoid)->[INITIATOR_definite] a ingéré les morceaux de [SUBJECT_definite].</li>
+    <li>r_logentry(SUBJECT_flesh!=Mechanoid)->[INITIATOR_definite] a réclamé la chair de [SUBJECT_definite], qui n'est plus de ce monde.</li>
+    <li>r_logentry(SUBJECT_flesh==Mechanoid)->[INITIATOR_definite] a englouti les restes de ferraille de [SUBJECT_definite].</li>
+    <li>r_logentry(SUBJECT_flesh==Mechanoid)->[INITIATOR_definite] a apaisé une faim inhumaine sur les morceaux restants de [SUBJECT_definite].</li>
+    <li>r_logentry(SUBJECT_flesh==Mechanoid)->[INITIATOR_definite] a dévoré ce qu'il restait de [SUBJECT_definite].</li>
+    <li>r_logentry(SUBJECT_flesh==Mechanoid)->[INITIATOR_definite] a enfourné des débris de [SUBJECT_definite] dans sa gueule.</li>
+    <li>r_logentry(SUBJECT_flesh==Mechanoid)->[INITIATOR_definite] a pioché un repas dans le tas qui fut jadis [SUBJECT_definite].</li>
+    <li>r_logentry(p=0.40)->[INITIATOR_definite] a assimilé dans une frénésie les restes de [SUBJECT_definite].</li>
+    <li>r_logentry(p=0.40)->[INITIATOR_definite] a peiné à se nourrir des dernières miettes de [SUBJECT_definite].</li>
+    <li>r_logentry(p=0.40)->Après avoir écrasé [SUBJECT_definite] entre ses mâchoires, [INITIATOR_definite] a continué à [SUBJECT_objective] déchiqueter jusqu'à ce qu'il ne reste plus rien.</li>
+    <li>r_logentry(p=0.40)->Ne se contentant pas de tuer [SUBJECT_definite], [INITIATOR_definite] a dévoré son corps.</li>
+    <li>r_logentry(p=0.04)->[INITIATOR_definite] a englouti bruyamment la carcasse de [SUBJECT_definite] dans un spectacle dérangeant.</li>
+    <li>r_logentry(p=0.01)->[INITIATOR_definite] a savouré quelques bouchées de [SUBJECT_definite] avant de souffrir d'un affreux mal de ventre.</li>
+    <li>r_logentry(p=0.01)->[INITIATOR_definite] a eu besoin d'un archoantiacide après avoir mangé [SUBJECT_definite].</li>
   </dvd_Event_BiteConsumePrey.rulePack.rulesStrings>
 
 </LanguageData>
