@@ -3,24 +3,24 @@
 
   <!-- EN: Smart Mode -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <W85XWJ.comps.CompSecondaryVerb_Rework.mainWeaponLabel>TODO</W85XWJ.comps.CompSecondaryVerb_Rework.mainWeaponLabel>
+  <W85XWJ.comps.CompSecondaryVerb_Rework.mainWeaponLabel>Mode intelligent</W85XWJ.comps.CompSecondaryVerb_Rework.mainWeaponLabel>
 
   <!-- EN: Burst Mode -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <W85XWJ.comps.CompSecondaryVerb_Rework.secondaryWeaponLabel>TODO</W85XWJ.comps.CompSecondaryVerb_Rework.secondaryWeaponLabel>
+  <W85XWJ.comps.CompSecondaryVerb_Rework.secondaryWeaponLabel>Mode rafale</W85XWJ.comps.CompSecondaryVerb_Rework.secondaryWeaponLabel>
 
   <!-- EN: Mode switch -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <W85XWJ.comps.CompSecondaryVerb_Rework.description>TODO</W85XWJ.comps.CompSecondaryVerb_Rework.description>
+  <W85XWJ.comps.CompSecondaryVerb_Rework.description>Changement de mode</W85XWJ.comps.CompSecondaryVerb_Rework.description>
 
   <!-- EN: QBB-302 LMG -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
-  <W85XWJ.label>TODO</W85XWJ.label>
+  <W85XWJ.label>QBB-302 LMG</W85XWJ.label>
 
   <!-- EN: A smart LMG fires guide bullets, it can also switch mode to fire normal bullets under emergency situations, an implanted target-switvhing system can track its targets' health state and automatically choose a new target if the current target is down.\n\nMode Switch:Firing guided bullets that track targets(Halved penetration and reduced damage)/normal bullets at higher rate.\n\nThis weapon's accuracy at smart mode is based on users's intellectual skill. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <W85XWJ.description>TODO</W85XWJ.description>
+  <W85XWJ.description>Une mitrailleuse légère intelligente qui tire des balles guidées ; elle peut aussi passer en mode normal pour tirer des balles ordinaires en situation d'urgence. Un système de changement de cible implanté suit l'état de santé des cibles et en choisit automatiquement une nouvelle quand la cible actuelle est à terre.\n\nChangement de mode : tir de balles guidées qui suivent les cibles (pénétration réduite de moitié et dégâts diminués) / balles normales à cadence plus élevée.\n\nLa précision de cette arme en mode intelligent dépend de la compétence intellectuelle de l'utilisateur.</W85XWJ.description>
 
   <!-- EN: stock -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
@@ -37,17 +37,17 @@
   <!-- EN: QBB-302 LMG -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~17 car. (EN: 11) max=17 -->
-  <W85XWJ.verbs.Verb_ShootSwitchFire.label>TODO</W85XWJ.verbs.Verb_ShootSwitchFire.label>
+  <W85XWJ.verbs.Verb_ShootSwitchFire.label>QBB-302 LMG</W85XWJ.verbs.Verb_ShootSwitchFire.label>
 
   <!-- EN: <color=#5BC4E2><i>QBB-302T:Zheng the thunderer</i></color> -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Conserver tels quels : <color=#5BC4E2> <i> </i> </color> -->
   <!-- Limite souple (nom d'objet, indicative) : ~78 car. (EN: 58) max=78 soft -->
-  <W85X_Thunderer.label>TODO</W85X_Thunderer.label>
+  <W85X_Thunderer.label>&lt;color=#5BC4E2&gt;&lt;i&gt;QBB-302T : Zheng the thunderer&lt;/i&gt;&lt;/color&gt;</W85X_Thunderer.label>
 
   <!-- EN: QBB-302Z smart minigun channels the power of primordial thunder. Its positive charge rounds may trigger EMP bursts to cripple machines, with a chance to summon ancient lightning storms. The five-tailed feeding system sustains relentless firepower across all combat scenarios. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <W85X_Thunderer.description>TODO</W85X_Thunderer.description>
+  <W85X_Thunderer.description>Le minigun intelligent QBB-302Z canalise la puissance de la foudre primordiale. Ses balles à charge positive peuvent déclencher des impulsions électromagnétiques qui paralysent les machines, avec une chance d'invoquer d'anciennes tempêtes de foudre. Son système d'alimentation à cinq queues soutient un feu implacable dans toutes les situations de combat.</W85X_Thunderer.description>
 
   <!-- EN: stock -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
@@ -65,11 +65,11 @@
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Conserver tels quels : <color=#5BC4E2> <i> </i> </color> -->
   <!-- Limite: ~78 car. (EN: 58) max=78 -->
-  <W85X_Thunderer.verbs.Verb_ShootSwitchFire.label>TODO</W85X_Thunderer.verbs.Verb_ShootSwitchFire.label>
+  <W85X_Thunderer.verbs.Verb_ShootSwitchFire.label>&lt;color=#5BC4E2&gt;&lt;i&gt;QBB-302T : Zheng the thunderer&lt;/i&gt;&lt;/color&gt;</W85X_Thunderer.verbs.Verb_ShootSwitchFire.label>
 
   <!-- EN: Smart -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <QBZS85XWJ.comps.CompSecondaryVerb_Rework.mainWeaponLabel>TODO</QBZS85XWJ.comps.CompSecondaryVerb_Rework.mainWeaponLabel>
+  <QBZS85XWJ.comps.CompSecondaryVerb_Rework.mainWeaponLabel>Intelligent</QBZS85XWJ.comps.CompSecondaryVerb_Rework.mainWeaponLabel>
 
   <!-- EN: Burst -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
@@ -78,16 +78,16 @@
 
   <!-- EN: mode switch -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <QBZS85XWJ.comps.CompSecondaryVerb_Rework.description>TODO</QBZS85XWJ.comps.CompSecondaryVerb_Rework.description>
+  <QBZS85XWJ.comps.CompSecondaryVerb_Rework.description>changement de mode</QBZS85XWJ.comps.CompSecondaryVerb_Rework.description>
 
   <!-- EN: QSZ-302S SMG -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
-  <QBZS85XWJ.label>TODO</QBZS85XWJ.label>
+  <QBZS85XWJ.label>QSZ-302S SMG</QBZS85XWJ.label>
 
   <!-- EN: A smart SMG designed for close-range combat, equipped with the latest fire control system and micro guided bullets. However, guided bullet has lower penetration due to loss of kinetic energy during its flight. \n\nMode Switch:Firing guided bullets that track targets/ high-penetration charged bullets at high rate.\n\nThis weapon's accuracy at smart mode is based on users's intellectual skill ONLY. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <QBZS85XWJ.description>TODO</QBZS85XWJ.description>
+  <QBZS85XWJ.description>Un pistolet-mitrailleur intelligent conçu pour le combat rapproché, équipé du dernier système de conduite de tir et de microbalistiques guidées. Cependant, la balle guidée pénètre moins bien, car elle perd de l'énergie cinétique en vol.\n\nChangement de mode : tir de balles guidées qui suivent les cibles / balles chargées à forte pénétration à cadence élevée.\n\nLa précision de cette arme en mode intelligent dépend UNIQUEMENT de la compétence intellectuelle de l'utilisateur.</QBZS85XWJ.description>
 
   <!-- EN: stock -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
@@ -104,16 +104,16 @@
   <!-- EN: QSZ-302S SMG -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~18 car. (EN: 12) max=18 -->
-  <QBZS85XWJ.verbs.Verb_ShootSwitchFire.label>TODO</QBZS85XWJ.verbs.Verb_ShootSwitchFire.label>
+  <QBZS85XWJ.verbs.Verb_ShootSwitchFire.label>QSZ-302S SMG</QBZS85XWJ.verbs.Verb_ShootSwitchFire.label>
 
   <!-- EN: MP-302N SMGΔ -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
-  <QSZ85_M.label>TODO</QSZ85_M.label>
+  <QSZ85_M.label>MP-302N SMGΔ</QSZ85_M.label>
 
   <!-- EN: A smart submachine gun issued to military police, internal security forces, and psychic assault units. It fires fast-neutron penetrator rounds that release a collimated neutron burst on impact, bypassing shields and power armor entirely to deal full damage to the target's body.\n\nThe ballistic computer has been stripped down to save weight, limiting effective range — but within that range, the rounds suffer no perceptible damage or penetration falloff. An experimental prototype weapon-mind is integrated into the frame; it bonds with its bearer and provides unique enhancements, but the tightly integrated system leaves no room for external attachments. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <QSZ85_M.description>TODO</QSZ85_M.description>
+  <QSZ85_M.description>Un pistolet-mitrailleur intelligent distribué à la police militaire, aux forces de sécurité intérieure et aux unités d'assaut psychique. Il tire des projectiles pénétrants à neutrons rapides qui libèrent à l'impact une salve de neutrons collimatée, contournant intégralement boucliers et armures assistées pour infliger tous leurs dégâts au corps de la cible.\n\nLe calculateur balistique a été simplifié pour gagner du poids, ce qui limite la portée efficace ; dans cette portée, en revanche, les projectiles ne subissent aucune perte perceptible de dégâts ni de pénétration. Un prototype expérimental d'esprit d'arme est intégré à la structure ; il se lie à son porteur et lui offre des améliorations uniques, mais ce système étroitement intégré ne laisse aucune place aux accessoires externes.</QSZ85_M.description>
 
   <!-- EN: stock -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
@@ -130,7 +130,7 @@
   <!-- EN: MP-302N SMGΔ -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~18 car. (EN: 12) max=18 -->
-  <QSZ85_M.verbs.Verb_ShootSwitchFire.label>TODO</QSZ85_M.verbs.Verb_ShootSwitchFire.label>
+  <QSZ85_M.verbs.Verb_ShootSwitchFire.label>MP-302N SMGΔ</QSZ85_M.verbs.Verb_ShootSwitchFire.label>
 
   <!-- EN: Sniper -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
@@ -139,20 +139,20 @@
 
   <!-- EN: Suppression -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <QBZ_eightfiveAR.comps.CompSecondaryVerb_Rework.secondaryWeaponLabel>TODO</QBZ_eightfiveAR.comps.CompSecondaryVerb_Rework.secondaryWeaponLabel>
+  <QBZ_eightfiveAR.comps.CompSecondaryVerb_Rework.secondaryWeaponLabel>Suppression</QBZ_eightfiveAR.comps.CompSecondaryVerb_Rework.secondaryWeaponLabel>
 
   <!-- EN: mode switch -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <QBZ_eightfiveAR.comps.CompSecondaryVerb_Rework.description>TODO</QBZ_eightfiveAR.comps.CompSecondaryVerb_Rework.description>
+  <QBZ_eightfiveAR.comps.CompSecondaryVerb_Rework.description>changement de mode</QBZ_eightfiveAR.comps.CompSecondaryVerb_Rework.description>
 
   <!-- EN: QBZ-301S AR -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
-  <QBZ_eightfiveAR.label>TODO</QBZ_eightfiveAR.label>
+  <QBZ_eightfiveAR.label>QBZ-301S AR</QBZ_eightfiveAR.label>
 
   <!-- EN: As the successor to QBZ-59 series, this weapon integrates dual-band fire-control radar array, enabling seamless transition between L-band long-range precision guidance and K-band CQB situational awareness. Functions as a semi-auto sniper platform in extended mode, while activating auto mode for close quarters..\n\nThis weapon's accuracy at smart mode is based on users's intellectual skill ONLY. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <QBZ_eightfiveAR.description>TODO</QBZ_eightfiveAR.description>
+  <QBZ_eightfiveAR.description>Successeur de la série QBZ-59, cette arme intègre un réseau radar de conduite de tir à double bande, qui permet de passer sans rupture du guidage de précision à longue portée en bande L à la conscience de la situation en combat rapproché en bande K. Elle fait office de plateforme de tir de précision semi-automatique en mode étendu, et active le mode automatique en combat rapproché.\n\nLa précision de cette arme en mode intelligent dépend UNIQUEMENT de la compétence intellectuelle de l'utilisateur.</QBZ_eightfiveAR.description>
 
   <!-- EN: stock -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
@@ -169,32 +169,32 @@
   <!-- EN: QBZ-301S AR -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~17 car. (EN: 11) max=17 -->
-  <QBZ_eightfiveAR.verbs.Verb_ShootMag.label>TODO</QBZ_eightfiveAR.verbs.Verb_ShootMag.label>
+  <QBZ_eightfiveAR.verbs.Verb_ShootMag.label>QBZ-301S AR</QBZ_eightfiveAR.verbs.Verb_ShootMag.label>
 
   <!-- EN: QBB-302 LMG -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~17 car. (EN: 11) max=17 -->
-  <W85XWJ.verbs.Verb_Shoot.label>TODO</W85XWJ.verbs.Verb_Shoot.label>
+  <W85XWJ.verbs.Verb_Shoot.label>QBB-302 LMG</W85XWJ.verbs.Verb_Shoot.label>
 
   <!-- EN: <color=#5BC4E2><i>QBB-302T:Zheng the thunderer</i></color> -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Conserver tels quels : <color=#5BC4E2> <i> </i> </color> -->
   <!-- Limite: ~78 car. (EN: 58) max=78 -->
-  <W85X_Thunderer.verbs.Verb_Shoot.label>TODO</W85X_Thunderer.verbs.Verb_Shoot.label>
+  <W85X_Thunderer.verbs.Verb_Shoot.label>&lt;color=#5BC4E2&gt;&lt;i&gt;QBB-302T : Zheng the thunderer&lt;/i&gt;&lt;/color&gt;</W85X_Thunderer.verbs.Verb_Shoot.label>
 
   <!-- EN: QSZ-302S SMG -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~18 car. (EN: 12) max=18 -->
-  <QBZS85XWJ.verbs.Verb_Shoot.label>TODO</QBZS85XWJ.verbs.Verb_Shoot.label>
+  <QBZS85XWJ.verbs.Verb_Shoot.label>QSZ-302S SMG</QBZS85XWJ.verbs.Verb_Shoot.label>
 
   <!-- EN: MP-302N SMGΔ -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~18 car. (EN: 12) max=18 -->
-  <QSZ85_M.verbs.Verb_Shoot.label>TODO</QSZ85_M.verbs.Verb_Shoot.label>
+  <QSZ85_M.verbs.Verb_Shoot.label>MP-302N SMGΔ</QSZ85_M.verbs.Verb_Shoot.label>
 
   <!-- EN: QBZ-301S AR -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~17 car. (EN: 11) max=17 -->
-  <QBZ_eightfiveAR.verbs.Verb_Shoot.label>TODO</QBZ_eightfiveAR.verbs.Verb_Shoot.label>
+  <QBZ_eightfiveAR.verbs.Verb_Shoot.label>QBZ-301S AR</QBZ_eightfiveAR.verbs.Verb_Shoot.label>
 
 </LanguageData>

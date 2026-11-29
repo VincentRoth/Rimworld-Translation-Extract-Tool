@@ -4,11 +4,11 @@
   <!-- EN: QLU-X pulse plasma cannon -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
-  <QLUX_Pulse_Projector_Persona.label>TODO</QLUX_Pulse_Projector_Persona.label>
+  <QLUX_Pulse_Projector_Persona.label>canon à plasma à impulsions QLU-X</QLUX_Pulse_Projector_Persona.label>
 
   <!-- EN: A highly precise and lethal direct-fire energy weapon designed for anti-tank and anti-fortification roles, bearing the name of the God of Fire, Zhurong.\n\nBack-mounted Smart Weapon System:\n- The wielder can equip an additional conventional weapon while this is carried on their back - the cannon hangs silently across the back while idle, leaving both hands free.\n- Requires several seconds of warm-up before aiming. After firing, the weapon must cool down (either on-hand or on-back). Other weapons can be used during this period.\n- Smart switching: after the cooldown finishes, the cannon stays holstered by default. It is only drawn automatically when - the current target is beyond the effective range of the weapon in hand, or - a heavily armored target is detected (anti-armor mode engages automatically).\n- Manual switching is always available, and smart switching can be disabled to always auto-swap back. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <QLUX_Pulse_Projector_Persona.description>TODO</QLUX_Pulse_Projector_Persona.description>
+  <QLUX_Pulse_Projector_Persona.description>Une arme à énergie à tir direct, très précise et mortelle, conçue pour le rôle antichar et anti-fortifications, qui porte le nom du dieu du feu, Zhurong.\n\nSystème d'armes intelligent porté dans le dos :\n- Le porteur peut équiper une arme conventionnelle supplémentaire pendant que celle-ci est portée dans le dos : au repos, le canon pend silencieusement en travers du dos, laissant les deux mains libres.\n- Nécessite plusieurs secondes de préchauffage avant de viser. Après un tir, l'arme doit refroidir (en main ou dans le dos). D'autres armes peuvent être utilisées pendant ce temps.\n- Changement intelligent : une fois le refroidissement terminé, le canon reste rangé par défaut. Il n'est dégainé automatiquement que lorsque la cible actuelle dépasse la portée efficace de l'arme en main, ou lorsqu'une cible lourdement blindée est détectée (le mode antiblindage s'enclenche automatiquement).\n- Le changement manuel est toujours possible, et le changement intelligent peut être désactivé pour toujours repasser automatiquement à l'arme précédente.</QLUX_Pulse_Projector_Persona.description>
 
   <!-- EN: barrel -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
@@ -19,11 +19,11 @@
   <!-- EN: QLU-X pulse plasma cannon -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~35 car. (EN: 25) max=35 -->
-  <QLUX_Pulse_Projector_Persona.verbs.Verb_ShootWithAppWeaTransferAmmo.label>TODO</QLUX_Pulse_Projector_Persona.verbs.Verb_ShootWithAppWeaTransferAmmo.label>
+  <QLUX_Pulse_Projector_Persona.verbs.Verb_ShootWithAppWeaTransferAmmo.label>canon à plasma à impulsions QLU-X</QLUX_Pulse_Projector_Persona.verbs.Verb_ShootWithAppWeaTransferAmmo.label>
 
   <!-- EN: Ammo -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <QLUX_Pulse_Projector_Persona_Apparel.comps.CompBackpackAmmo.chargeNoun>TODO</QLUX_Pulse_Projector_Persona_Apparel.comps.CompBackpackAmmo.chargeNoun>
+  <QLUX_Pulse_Projector_Persona_Apparel.comps.CompBackpackAmmo.chargeNoun>Munitions</QLUX_Pulse_Projector_Persona_Apparel.comps.CompBackpackAmmo.chargeNoun>
 
   <!-- EN: on cooldown -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
@@ -34,20 +34,20 @@
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Conserver tels quels : <color=#FFAA00> <i> </i> </color> -->
   <!-- Limite souple (nom d'objet, indicative) : ~71 car. (EN: 53) max=71 soft -->
-  <QLUX_Pulse_Projector_Persona_Apparel.label>TODO</QLUX_Pulse_Projector_Persona_Apparel.label>
+  <QLUX_Pulse_Projector_Persona_Apparel.label>&lt;color=#FFAA00&gt;&lt;i&gt;canon à impulsions QLU-X-ZHII&lt;/i&gt;&lt;/color&gt;</QLUX_Pulse_Projector_Persona_Apparel.label>
 
   <!-- EN: A highly precise and lethal direct-fire energy weapon designed for anti-tank and anti-fortification roles, bearing the name of the God of Fire, Zhurong.\n\nBack-mounted Smart Weapon System:\n- Carried as a backpack module on the wielder's back, the cannon leaves both hands free for a conventional weapon.\n- After firing, the cannon must cool down (either on-hand or on-back). The cooldown does not interfere with the other weapon in use.\n- Smart switching: the cannon stays holstered by default after the cooldown. It is only drawn automatically when the current target is beyond the effective range of the weapon in hand, or when a heavily armored target is detected - ready for anti-armor engagement at any moment.\n- It can be drawn or holstered manually from the loadout screen, and the auto-swap strategy can be adjusted. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <QLUX_Pulse_Projector_Persona_Apparel.description>TODO</QLUX_Pulse_Projector_Persona_Apparel.description>
+  <QLUX_Pulse_Projector_Persona_Apparel.description>Une arme à énergie à tir direct, très précise et mortelle, conçue pour le rôle antichar et anti-fortifications, qui porte le nom du dieu du feu, Zhurong.\n\nSystème d'armes intelligent porté dans le dos :\n- Porté en module dorsal, le canon laisse les deux mains libres pour une arme conventionnelle.\n- Après un tir, le canon doit refroidir (en main ou dans le dos). Le refroidissement ne gêne pas l'autre arme utilisée.\n- Changement intelligent : le canon reste rangé par défaut après le refroidissement. Il n'est dégainé automatiquement que lorsque la cible actuelle dépasse la portée efficace de l'arme en main, ou lorsqu'une cible lourdement blindée est détectée, pour être prêt à tout moment à engager un blindage.\n- Il peut être dégainé ou rangé manuellement depuis l'écran d'équipement, et la stratégie de permutation automatique est réglable.</QLUX_Pulse_Projector_Persona_Apparel.description>
 
   <!-- EN: 定向EMS发射器 -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Texte source en chinois : pas de limite de longueur calculée -->
-  <EMS_DirectedEmitter.label>TODO</EMS_DirectedEmitter.label>
+  <EMS_DirectedEmitter.label>émetteur EMS directionnel</EMS_DirectedEmitter.label>
 
   <!-- EN: A highly precise and lethal direct-fire energy weapon designed for anti-tank and anti-fortification roles. A non-persona production model derived from the QLU-X Zhurong pulse cannon, mass-produced for line infantry.\n\nBack-mounted Smart Weapon System:\n- The wielder can equip an additional conventional weapon while this is carried on their back - the emitter hangs silently across the back while idle, leaving both hands free.\n- Requires several seconds of warm-up before aiming. After firing, the weapon must cool down for 20 seconds (either on-hand or on-back). Other weapons can be used during this period.\n- Smart switching: after the cooldown finishes, the emitter stays holstered by default. It is only drawn automatically when - the current target is beyond the effective range of the weapon in hand, or - a heavily armored target is detected (anti-armor mode engages automatically).\n- Manual switching is always available, and smart switching can be disabled to always auto-swap back. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <EMS_DirectedEmitter.description>TODO</EMS_DirectedEmitter.description>
+  <EMS_DirectedEmitter.description>Une arme à énergie à tir direct, très précise et mortelle, conçue pour le rôle antichar et anti-fortifications. Modèle de production sans persona dérivé du canon à impulsions QLU-X Zhurong, fabriqué en série pour l'infanterie de ligne.\n\nSystème d'armes intelligent porté dans le dos :\n- Le porteur peut équiper une arme conventionnelle supplémentaire pendant que celle-ci est portée dans le dos : au repos, l'émetteur pend silencieusement en travers du dos, laissant les deux mains libres.\n- Nécessite plusieurs secondes de préchauffage avant de viser. Après un tir, l'arme doit refroidir pendant 20 secondes (en main ou dans le dos). D'autres armes peuvent être utilisées pendant ce temps.\n- Changement intelligent : une fois le refroidissement terminé, l'émetteur reste rangé par défaut. Il n'est dégainé automatiquement que lorsque la cible actuelle dépasse la portée efficace de l'arme en main, ou lorsqu'une cible lourdement blindée est détectée (le mode antiblindage s'enclenche automatiquement).\n- Le changement manuel est toujours possible, et le changement intelligent peut être désactivé pour toujours repasser automatiquement à l'arme précédente.</EMS_DirectedEmitter.description>
 
   <!-- EN: barrel -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
@@ -58,11 +58,11 @@
   <!-- EN: 定向EMS发射器 -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Texte source en chinois : pas de limite de longueur calculée -->
-  <EMS_DirectedEmitter.verbs.Verb_ShootWithAppWeaTransferAmmo.label>TODO</EMS_DirectedEmitter.verbs.Verb_ShootWithAppWeaTransferAmmo.label>
+  <EMS_DirectedEmitter.verbs.Verb_ShootWithAppWeaTransferAmmo.label>émetteur EMS directionnel</EMS_DirectedEmitter.verbs.Verb_ShootWithAppWeaTransferAmmo.label>
 
   <!-- EN: Ammo -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <EMS_DirectedEmitter_Apparel.comps.CompBackpackAmmo.chargeNoun>TODO</EMS_DirectedEmitter_Apparel.comps.CompBackpackAmmo.chargeNoun>
+  <EMS_DirectedEmitter_Apparel.comps.CompBackpackAmmo.chargeNoun>Munitions</EMS_DirectedEmitter_Apparel.comps.CompBackpackAmmo.chargeNoun>
 
   <!-- EN: on cooldown -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
@@ -72,10 +72,10 @@
   <!-- EN: 定向EMS发射器 -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Texte source en chinois : pas de limite de longueur calculée -->
-  <EMS_DirectedEmitter_Apparel.label>TODO</EMS_DirectedEmitter_Apparel.label>
+  <EMS_DirectedEmitter_Apparel.label>émetteur EMS directionnel</EMS_DirectedEmitter_Apparel.label>
 
   <!-- EN: A highly precise and lethal direct-fire energy weapon designed for anti-tank and anti-fortification roles. A non-persona production model derived from the QLU-X Zhurong pulse cannon, mass-produced for line infantry.\n\nBack-mounted Smart Weapon System:\n- Carried as a backpack module on the wielder's back, the emitter leaves both hands free for a conventional weapon.\n- After firing, the emitter must cool down for 20 seconds (either on-hand or on-back). The cooldown does not interfere with the other weapon in use.\n- Smart switching: the emitter stays holstered by default after the cooldown. It is only drawn automatically when the current target is beyond the effective range of the weapon in hand, or when a heavily armored target is detected - ready for anti-armor engagement at any moment.\n- It can be drawn or holstered manually from the loadout screen, and the auto-swap strategy can be adjusted. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <EMS_DirectedEmitter_Apparel.description>TODO</EMS_DirectedEmitter_Apparel.description>
+  <EMS_DirectedEmitter_Apparel.description>Une arme à énergie à tir direct, très précise et mortelle, conçue pour le rôle antichar et anti-fortifications. Modèle de production sans persona dérivé du canon à impulsions QLU-X Zhurong, fabriqué en série pour l'infanterie de ligne.\n\nSystème d'armes intelligent porté dans le dos :\n- Porté en module dorsal, l'émetteur laisse les deux mains libres pour une arme conventionnelle.\n- Après un tir, l'émetteur doit refroidir pendant 20 secondes (en main ou dans le dos). Le refroidissement ne gêne pas l'autre arme utilisée.\n- Changement intelligent : l'émetteur reste rangé par défaut après le refroidissement. Il n'est dégainé automatiquement que lorsque la cible actuelle dépasse la portée efficace de l'arme en main, ou lorsqu'une cible lourdement blindée est détectée, pour être prêt à tout moment à engager un blindage.\n- Il peut être dégainé ou rangé manuellement depuis l'écran d'équipement, et la stratégie de permutation automatique est réglable.</EMS_DirectedEmitter_Apparel.description>
 
 </LanguageData>
