@@ -1,8 +1,8 @@
-﻿Mod : Pick Up And Haul [mehni.pickupandhaul]  — version jeu 1.6
-Entrées defs : 5, Keyed : 8
+﻿Mod : Pick Up and Haul - Continued [mehni.pickupandhaul]  — version jeu 1.6
+Entrées defs : 5, Keyed : 14
 Note : Defs du mod : 5 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
-Note : ATTENTION traduction déjà fournie par le mod. Le mod embarque déjà une traduction (French) : 5 clés defs + 0 Keyed. Couverture des textes extraits : 5/13 (38 %) ; défs probablement couvertes par d'anciennes clés indexées : 0 ; manquantes : 8.
+Note : ATTENTION traduction déjà fournie par le mod. Le mod embarque déjà une traduction (French) : 5 clés defs + 0 Keyed. Couverture des textes extraits : 5/19 (26 %) ; défs probablement couvertes par d'anciennes clés indexées : 0 ; manquantes : 14.
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
@@ -10,15 +10,21 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
      2  JobDef
 
 == Traduction déjà fournie par le mod ==
-  Le mod embarque déjà une traduction (French) : 5 clés defs + 0 Keyed. Couverture des textes extraits : 5/13 (38 %) ; défs probablement couvertes par d'anciennes clés indexées : 0 ; manquantes : 8.
+  Le mod embarque déjà une traduction (French) : 5 clés defs + 0 Keyed. Couverture des textes extraits : 5/19 (26 %) ; défs probablement couvertes par d'anciennes clés indexées : 0 ; manquantes : 14.
   Anciennes clés indexées dans la traduction du mod : 0 (le jeu les accepte, mais elles ne suivent pas les noms de handle actuels).
   Clés du mod ne correspondant à aucune entrée extraite (obsolètes ou noms différents) : 0
-  Entrées extraites sans traduction dans le mod : 0 defs, 8 Keyed
+  Entrées extraites sans traduction dans le mod : 0 defs, 14 Keyed
     Keyed : PUAH.allowCorpses
     Keyed : PUAH.allowCorpsesTooltip
     Keyed : PUAH.allowAnimals
     Keyed : PUAH.allowAnimalsTooltip
     Keyed : PUAH.allowMechanoids
     Keyed : PUAH.allowMechanoidsTooltip
+    Keyed : PUAH.haulCarryLimit
+    Keyed : PUAH.haulCarryLimitTooltip
+    Keyed : PUAH.dropHauledWhenDrafted
+    Keyed : PUAH.dropHauledWhenDraftedTooltip
+    Keyed : PUAH.loadSeveralStacks
+    Keyed : PUAH.loadSeveralStacksTooltip
     Keyed : PUAH.minimumFreeInventorySpace
     Keyed : PUAH.minimumFreeInventorySpaceTooltip

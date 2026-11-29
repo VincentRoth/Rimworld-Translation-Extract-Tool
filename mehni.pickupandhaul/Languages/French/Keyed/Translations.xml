@@ -11,9 +11,9 @@
   <!-- EN: Allow tamed pack animals using their inventory for hauling -->
   <PUAH.allowAnimals>Les animaux de bât apprivoisés transportent avec leur inventaire</PUAH.allowAnimals>
 
-  <!-- EN: Default On. Works best with mods that give backpacks to more animals, like VFME Caravan Packs -->
+  <!-- EN: Default On. Only pack animals can carry things in their inventory. Other animals keep hauling one stack at a time. Works best with mods that give backpacks to more animals, like VFME Caravan Packs -->
   <!-- Contexte: Infobulle -->
-  <PUAH.allowAnimalsTooltip>Activé par défaut. Fonctionne mieux avec des mods qui donnent des sacs à plus d'animaux, comme VFME Caravan Packs</PUAH.allowAnimalsTooltip>
+  <PUAH.allowAnimalsTooltip>Activé par défaut. Seuls les animaux de bât peuvent porter des objets dans leur inventaire ; les autres animaux continuent de transporter une pile à la fois. Fonctionne mieux avec des mods qui donnent des sacs à plus d'animaux, comme VFME Caravan Packs</PUAH.allowAnimalsTooltip>
 
   <!-- EN: Allow hacked mechanoids using their inventory for hauling -->
   <PUAH.allowMechanoids>Les mécanoïdes piratés transportent avec leur inventaire</PUAH.allowMechanoids>
@@ -21,6 +21,27 @@
   <!-- EN: Requires What The Hack or similar mods. Default On. -->
   <!-- Contexte: Infobulle -->
   <PUAH.allowMechanoidsTooltip>Nécessite What The Hack ou un mod similaire. Activé par défaut.</PUAH.allowMechanoidsTooltip>
+
+  <!-- EN: Carry limit for hauling -->
+  <PUAH.haulCarryLimit>Limite de charge pour le transport</PUAH.haulCarryLimit>
+
+  <!-- EN: How much colonists may carry for a hauling trip, as a share of their normal carry limit. Above 100% they walk slower until they unload. Default 130%. -->
+  <!-- Contexte: Infobulle -->
+  <PUAH.haulCarryLimitTooltip>Quantité que les colons peuvent porter lors d'un trajet de transport, en proportion de leur capacité de charge normale. Au-dessus de 100 %, ils marchent plus lentement jusqu'à ce qu'ils déposent leur charge. 130 % par défaut.</PUAH.haulCarryLimitTooltip>
+
+  <!-- EN: Drop hauled items when drafted -->
+  <PUAH.dropHauledWhenDrafted>Déposer les objets transportés à la mobilisation</PUAH.dropHauledWhenDrafted>
+
+  <!-- EN: Drafted colonists drop what they were hauling so they don't go into a fight overloaded. Their own gear stays with them. Default On. -->
+  <!-- Contexte: Infobulle -->
+  <PUAH.dropHauledWhenDraftedTooltip>Les colons mobilisés déposent ce qu'ils transportaient pour ne pas partir au combat surchargés. Leur propre équipement reste sur eux. Activé par défaut.</PUAH.dropHauledWhenDraftedTooltip>
+
+  <!-- EN: Several stacks per trip when loading shuttles and pods -->
+  <PUAH.loadSeveralStacks>Plusieurs piles par trajet pour charger les navettes et les capsules</PUAH.loadSeveralStacks>
+
+  <!-- EN: Colonists carry several stacks of the same item in one trip when loading a shuttle or transport pod, instead of one stack per trip. Mixed items still take one trip each. No effect on shuttles while Bulk Load For Transporters handles their loading. Default On. -->
+  <!-- Contexte: Infobulle -->
+  <PUAH.loadSeveralStacksTooltip>Les colons portent plusieurs piles du même objet en un seul trajet pour charger une navette ou une capsule de transport, au lieu d'une pile par trajet. Les objets différents demandent toujours un trajet chacun. Sans effet sur les navettes tant que Bulk Load For Transporters gère leur chargement. Activé par défaut.</PUAH.loadSeveralStacksTooltip>
 
   <!-- EN: Minimum free inventory space to consider hauling to inventory -->
   <PUAH.minimumFreeInventorySpace>Espace d'inventaire libre minimum pour transporter dans l'inventaire</PUAH.minimumFreeInventorySpace>
