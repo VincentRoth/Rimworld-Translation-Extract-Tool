@@ -9,10 +9,10 @@
    -->
   <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
   <AB_NamerLandmark_TarLakes.rulePack.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>terrain_word(p=4)->lacs de goudron</li>
+    <li>terrain_word->fosses d'asphalte</li>
+    <li>terrain_word->mares de bitume</li>
+    <li>terrain_word->étangs de poix</li>
   </AB_NamerLandmark_TarLakes.rulePack.rulesStrings>
 
   <!-- EN: 
@@ -23,10 +23,10 @@
    -->
   <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
   <AB_NamerLandmark_PropaneLakes.rulePack.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>terrain_word(p=4)->lacs de propane</li>
+    <li>terrain_word->étangs de propane</li>
+    <li>terrain_word->mares de propane</li>
+    <li>terrain_word->bassins de propane</li>
   </AB_NamerLandmark_PropaneLakes.rulePack.rulesStrings>
 
   <!-- EN: 
@@ -37,10 +37,10 @@
    -->
   <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
   <AB_NamerLandmark_MagmaticQuagmire.rulePack.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>terrain_word(p=4)->bourbier magmatique</li>
+    <li>terrain_word->gouffres de magma</li>
+    <li>terrain_word->pyromarais</li>
+    <li>terrain_word->fondrière de lave</li>
   </AB_NamerLandmark_MagmaticQuagmire.rulePack.rulesStrings>
 
   <!-- EN: 
@@ -50,11 +50,12 @@
     <li>terrain_word->unstable ground</li>
    -->
   <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vexploratione) : à relire -->
   <AB_NamerLandmark_QuicksandPits.rulePack.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>terrain_word(p=4)->fosses de sables mouvants</li>
+    <li>terrain_word->sables engloutissants</li>
+    <li>terrain_word->poches de terre meuble</li>
+    <li>terrain_word->sol instable</li>
   </AB_NamerLandmark_QuicksandPits.rulePack.rulesStrings>
 
   <!-- EN: 
@@ -66,10 +67,10 @@
   <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
   <!-- Conserver tels quels : [NamePerson] -->
   <AB_NamerLandmark_MutagenicSprings.rulePack.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>r_name(p=0.2)->sources nocives de [NamePerson]</li>
+    <li>terrain_word(p=2)->source mutagène</li>
+    <li>terrain_word(p=2)->sources oculaires</li>
+    <li>terrain_word->source oculaire</li>
   </AB_NamerLandmark_MutagenicSprings.rulePack.rulesStrings>
 
   <!-- EN: 
@@ -80,9 +81,9 @@
   <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
   <!-- Conserver tels quels : [NamePerson] -->
   <AB_NamerLandmark_HealingSprings.rulePack.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>r_name(p=0.2)->fontaines curatives de [NamePerson]</li>
+    <li>terrain_word(p=2)->source curative</li>
+    <li>terrain_word(p=2)->sources curatives</li>
   </AB_NamerLandmark_HealingSprings.rulePack.rulesStrings>
 
   <!-- EN: 
@@ -94,11 +95,11 @@
    -->
   <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
   <AB_NamerLandmark_SweetForest.rulePack.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>terrain_word(p=2)->forêt sucrée</li>
+    <li>terrain_word->prairies de crème</li>
+    <li>terrain_word->plaines de fraises</li>
+    <li>terrain_word->champs de chocolat</li>
+    <li>terrain_word->vergers de bonbons</li>
   </AB_NamerLandmark_SweetForest.rulePack.rulesStrings>
 
   <!-- EN: 
@@ -109,9 +110,9 @@
   <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
   <!-- Conserver tels quels : [NamePerson] [terrain_word] -->
   <AB_NamerLandmark_AnimaDesert.rulePack.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>r_name(p=0.2)->[terrain_word] de [NamePerson]</li>
+    <li>terrain_word(p=3)->désert d'anima</li>
+    <li>terrain_word(p=2)->sables d'anima</li>
   </AB_NamerLandmark_AnimaDesert.rulePack.rulesStrings>
 
   <!-- EN: 
@@ -122,9 +123,9 @@
   <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
   <!-- Conserver tels quels : [NamePerson] [terrain_word] -->
   <AB_NamerLandmark_OcularDesert.rulePack.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>r_name(p=0.2)->[terrain_word] de [NamePerson]</li>
+    <li>terrain_word(p=3)->désert oculaire</li>
+    <li>terrain_word(p=2)->sables oculaires</li>
   </AB_NamerLandmark_OcularDesert.rulePack.rulesStrings>
 
   <!-- EN: 
@@ -133,7 +134,7 @@
   <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
   <!-- Conserver tels quels : [NamePerson] -->
   <AB_NamerLandmark_DryMeadows.rulePack.rulesStrings>
-    <li>TODO</li>
+    <li>r_name->prairies sèches de [NamePerson]</li>
   </AB_NamerLandmark_DryMeadows.rulePack.rulesStrings>
 
   <!-- EN: 
@@ -142,7 +143,7 @@
   <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
   <!-- Conserver tels quels : [NamePerson] -->
   <AB_NamerLandmark_ToxicMeadows.rulePack.rulesStrings>
-    <li>TODO</li>
+    <li>r_name->prairies toxiques de [NamePerson]</li>
   </AB_NamerLandmark_ToxicMeadows.rulePack.rulesStrings>
 
   <!-- EN: 
@@ -153,10 +154,10 @@
    -->
   <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
   <AB_NamerLandmark_WillowForest.rulePack.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>terrain_word(p=4)->forêt de saules</li>
+    <li>terrain_word->bois pleureurs</li>
+    <li>terrain_word->saulaies</li>
+    <li>terrain_word->bois de chatons</li>
   </AB_NamerLandmark_WillowForest.rulePack.rulesStrings>
 
   <!-- EN: 
@@ -167,10 +168,10 @@
    -->
   <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
   <AB_NamerLandmark_CloverForest.rulePack.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>terrain_word(p=4)->forêt de trèfles</li>
+    <li>terrain_word->bois de trèfles</li>
+    <li>terrain_word->bosquet de trèfles</li>
+    <li>terrain_word->fourré de feuilles vertes</li>
   </AB_NamerLandmark_CloverForest.rulePack.rulesStrings>
 
   <!-- EN: 
@@ -181,10 +182,10 @@
    -->
   <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
   <AB_NamerLandmark_GinkgoForest.rulePack.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>terrain_word(p=4)->forêt de ginkgos</li>
+    <li>terrain_word->bois de ginkgos</li>
+    <li>terrain_word->bosquet d'arbres aux quarante écus</li>
+    <li>terrain_word->ginkgos dorés</li>
   </AB_NamerLandmark_GinkgoForest.rulePack.rulesStrings>
 
   <!-- EN: 
@@ -195,10 +196,10 @@
    -->
   <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
   <AB_NamerLandmark_MauvebloomFields.rulePack.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>terrain_word(p=4)->champs de mauvebloom</li>
+    <li>terrain_word->prairies pourpres</li>
+    <li>terrain_word->plaines mauves</li>
+    <li>terrain_word->terres fleuries violettes</li>
   </AB_NamerLandmark_MauvebloomFields.rulePack.rulesStrings>
 
   <!-- EN: 
@@ -206,7 +207,7 @@
    -->
   <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
   <AB_NamerLandmark_GauranlenGrove.rulePack.rulesStrings>
-    <li>TODO</li>
+    <li>terrain_word->bosquet Gauranlen</li>
   </AB_NamerLandmark_GauranlenGrove.rulePack.rulesStrings>
 
   <!-- EN: 
@@ -218,11 +219,11 @@
    -->
   <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
   <AB_NamerLandmark_WarpedStoneForest.rulePack.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>terrain_word->bosquet de pierre déformée</li>
+    <li>terrain_word->étendue déformée parsemée de piliers</li>
+    <li>terrain_word->champ rocheux déformé</li>
+    <li>terrain_word->monolithes brisés déformés</li>
+    <li>terrain_word->fourré de pierre déformée</li>
   </AB_NamerLandmark_WarpedStoneForest.rulePack.rulesStrings>
 
   <!-- EN: 
@@ -230,7 +231,7 @@
    -->
   <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
   <VEE_NamerLandmark_ObsidianExpanse.rulePack.rulesStrings>
-    <li>TODO</li>
+    <li>terrain_word->étendue d'obsidienne</li>
   </VEE_NamerLandmark_ObsidianExpanse.rulePack.rulesStrings>
 
   <!-- EN: 
@@ -238,7 +239,7 @@
    -->
   <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
   <VEE_NamerLandmark_CalcifiedRemnants.rulePack.rulesStrings>
-    <li>TODO</li>
+    <li>terrain_word->vestiges calcifiés</li>
   </VEE_NamerLandmark_CalcifiedRemnants.rulePack.rulesStrings>
 
   <!-- EN: 
@@ -252,13 +253,13 @@
    -->
   <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
   <AB_NamerLandmark_LivingCrystalBed.rulePack.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>terrain_word->jardin de cristaux vivants</li>
+    <li>terrain_word->champ de cristaux palpitants</li>
+    <li>terrain_word->lit de cristaux d'alcyonite</li>
+    <li>terrain_word->bosquet de cristaux qui respirent</li>
+    <li>terrain_word->étendue de cristaux vivants</li>
+    <li>terrain_word->excroissance cristalline</li>
+    <li>terrain_word->jardin d'alcyonite</li>
   </AB_NamerLandmark_LivingCrystalBed.rulePack.rulesStrings>
 
   <!-- EN: 
@@ -269,10 +270,10 @@
    -->
   <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
   <AB_NamerLandmark_FleshMorass.rulePack.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>terrain_word->marais de chair</li>
+    <li>terrain_word->tourbière charnue</li>
+    <li>terrain_word->bourbier de viande</li>
+    <li>terrain_word->fondrière de chair</li>
   </AB_NamerLandmark_FleshMorass.rulePack.rulesStrings>
 
   <!-- EN: 
@@ -280,7 +281,7 @@
    -->
   <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
   <AB_NamerLandmark_CorruptedIntrusion.rulePack.rulesStrings>
-    <li>TODO</li>
+    <li>terrain_word->intrusion corrompue</li>
   </AB_NamerLandmark_CorruptedIntrusion.rulePack.rulesStrings>
 
   <!-- EN: 
@@ -288,7 +289,7 @@
    -->
   <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
   <AB_NamerLandmark_GnawingSands.rulePack.rulesStrings>
-    <li>TODO</li>
+    <li>terrain_word->sables rongeurs</li>
   </AB_NamerLandmark_GnawingSands.rulePack.rulesStrings>
 
 </LanguageData>

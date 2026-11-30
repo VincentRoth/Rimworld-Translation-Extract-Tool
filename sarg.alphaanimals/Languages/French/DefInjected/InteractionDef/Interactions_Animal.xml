@@ -4,7 +4,7 @@
   <!-- EN: psionic nuzzle -->
   <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
   <!-- Limite: ~21 car. (EN: 14) max=21 -->
-  <AA_PsionicNuzzleInteraction.label>TODO</AA_PsionicNuzzleInteraction.label>
+  <AA_PsionicNuzzleInteraction.label>câlin psionique</AA_PsionicNuzzleInteraction.label>
 
   <!-- EN: 
     <li>r_logentry(p=2)->[INITIATOR_nameDef] [nuzzleadverb] [nuzzled] [RECIPIENT_nameDef].</li>
@@ -34,30 +34,30 @@
    -->
   <!-- Conserver tels quels : [INITIATOR_nameDef] [nuzzleadverb] [nuzzled] [RECIPIENT_nameDef] [INITIATOR_possessive] [rubbedpart] -->
   <AA_PsionicNuzzleInteraction.logRulesInitiator.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>r_logentry(p=2)->[INITIATOR_nameDef] a [nuzzleadverb] [nuzzled] [RECIPIENT_nameDef].</li>
+    <li>r_logentry->[INITIATOR_nameDef] a [nuzzleadverb] frotté son nez contre [rubbedpart] de [RECIPIENT_nameDef].</li>
+    <li>nuzzled(p=2)->câliné psioniquement</li>
+    <li>nuzzled->cajolé psioniquement</li>
+    <li>nuzzleadverb(p=4)-></li>
+    <li>nuzzleadverb->doucement</li>
+    <li>nuzzleadverb->de façon encourageante</li>
+    <li>nuzzleadverb->joyeusement</li>
+    <li>nuzzleadverb->tendrement</li>
+    <li>nuzzleadverb->avec bienveillance</li>
+    <li>nuzzleadverb->légèrement</li>
+    <li>nuzzleadverb->chaleureusement</li>
+    <li>nuzzleadverb->plaintivement</li>
+    <li>nuzzleadverb->amoureusement</li>
+    <li>nuzzleadverb->affectueusement</li>
+    <li>rubbedpart->la jambe</li>
+    <li>rubbedpart->le genou</li>
+    <li>rubbedpart->le pied</li>
+    <li>rubbedpart->le coude</li>
+    <li>rubbedpart->la hanche</li>
+    <li>rubbedpart->l'épaule</li>
+    <li>rubbedpart->la main</li>
+    <li>rubbedpart->le flanc</li>
+    <li>rubbedpart->le bras</li>
   </AA_PsionicNuzzleInteraction.logRulesInitiator.rulesStrings>
 
 </LanguageData>
