@@ -1,0 +1,904 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Explosive Shock -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <WisadelBasicAttackSTNL.label>choc explosif</WisadelBasicAttackSTNL.label>
+
+  <!-- EN: Immediatly shoot an explosive projectile at the target. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <WisadelBasicAttackSTNL.description>Tire immédiatement un projectile explosif sur la cible.</WisadelBasicAttackSTNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <WisadelBasicAttackSTNL.jobReportString>Utilise la capacité : {0}</WisadelBasicAttackSTNL.jobReportString>
+
+  <!-- EN: Revenant Shadow -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <VPE_RevenantTurretSTNL.label>ombre de revenant</VPE_RevenantTurretSTNL.label>
+
+  <!-- EN: Summon a revenant shadow, the caster will become invisible for 5 hours, the shadow lasting for that duration. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VPE_RevenantTurretSTNL.description>Invoque une ombre de revenant ; le lanceur devient invisible pendant 5 heures, durée de vie de l'ombre.</VPE_RevenantTurretSTNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <VPE_RevenantTurretSTNL.jobReportString>Utilise la capacité : {0}</VPE_RevenantTurretSTNL.jobReportString>
+
+  <!-- EN: Talent 1: Souvenir -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 18) max=22 -->
+  <VPE_WalterE1STNL.label>Talent 1 : souvenir</VPE_WalterE1STNL.label>
+
+  <!-- EN: Attacks will deal 25% more damage to the target and will inflict them with a stack of afterimage. Afterimage has a 15% chance to detonate upon receiving damage, which will deal 75% of the damage to enemies within the blast and stun them for 1 second. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VPE_WalterE1STNL.description>Les attaques infligent 25 % de dégâts en plus à la cible et lui appliquent une charge d'image rémanente. L'image rémanente a 15 % de chances d'exploser quand la cible subit des dégâts : elle inflige 75 % de ces dégâts aux ennemis pris dans l'explosion et les étourdit 1 seconde.</VPE_WalterE1STNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <VPE_WalterE1STNL.jobReportString>Utilise la capacité : {0}</VPE_WalterE1STNL.jobReportString>
+
+  <!-- EN: Explosive Dawn -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 14) max=22 -->
+  <VPE_ExplosiveDawnSTNL.label>aube explosive</VPE_ExplosiveDawnSTNL.label>
+
+  <!-- EN: Immediatly shoot an explosive projectile at the target. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VPE_ExplosiveDawnSTNL.description>Tire immédiatement un projectile explosif sur la cible.</VPE_ExplosiveDawnSTNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <VPE_ExplosiveDawnSTNL.jobReportString>Utilise la capacité : {0}</VPE_ExplosiveDawnSTNL.jobReportString>
+
+  <!-- EN: Talent 2: Revenant's Echo -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 25) max=22 -->
+  <VPE_WalterE2STNL.label>Talent 2 : écho du revenant</VPE_WalterE2STNL.label>
+
+  <!-- EN: If an enemy is within a 15 cells radius within line of sight around this person, spawns a revenant shadow at the nearest standable cell.\n\nStanding near a revenant shadow will cause this person to turn invisible.\n\nRevenant shadow spawn cooldown: 104s -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VPE_WalterE2STNL.description>Si un ennemi est en vue dans un rayon de 15 cases, fait apparaître une ombre de revenant sur la case libre la plus proche.\n\nSe tenir près d'une ombre de revenant rend ce personnage invisible.\n\nTemps de recharge de l'ombre : 104 s</VPE_WalterE2STNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <VPE_WalterE2STNL.jobReportString>Utilise la capacité : {0}</VPE_WalterE2STNL.jobReportString>
+
+  <!-- EN: King of hearts -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 14) max=22 -->
+  <VPE_KingofheartsSTNL.label>roi de cœur</VPE_KingofheartsSTNL.label>
+
+  <!-- EN: Immediatly launch a grenade dealing 50 points of damage and ignoring 50% of the target's armor. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VPE_KingofheartsSTNL.description>Lance immédiatement une grenade qui inflige 50 points de dégâts et ignore 50 % de l'armure de la cible.</VPE_KingofheartsSTNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <VPE_KingofheartsSTNL.jobReportString>Utilise la capacité : {0}</VPE_KingofheartsSTNL.jobReportString>
+
+  <!-- EN: Jack in the box -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <VPE_WMineSpawnSTNL.label>diable en boîte</VPE_WMineSpawnSTNL.label>
+
+  <!-- EN: Buries a mine (lasts forever) in a walkable tile within 8 tiles of the user the mine will detonate when an enemy steps over it. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VPE_WMineSpawnSTNL.description>Enfouit une mine (permanente) sur une case praticable à 8 cases au plus du lanceur ; la mine explose quand un ennemi marche dessus.</VPE_WMineSpawnSTNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <VPE_WMineSpawnSTNL.jobReportString>Utilise la capacité : {0}</VPE_WMineSpawnSTNL.jobReportString>
+
+  <!-- EN: Talent 1: Ambush -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 16) max=22 -->
+  <VPE_WE1STNL.label>Talent 1 : embuscade</VPE_WE1STNL.label>
+
+  <!-- EN: Become invisible and gain 50% ATK speed after standing still for 10 seconds.\n\nEffect stops when this person moves. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VPE_WE1STNL.description>Devient invisible et attaque 50 % plus vite après 10 secondes d'immobilité.\n\nL'effet cesse quand ce personnage se déplace.</VPE_WE1STNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <VPE_WE1STNL.jobReportString>Utilise la capacité : {0}</VPE_WE1STNL.jobReportString>
+
+  <!-- EN: D12 -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 3) max=22 -->
+  <VPE_WD12STNL.label>D12</VPE_WD12STNL.label>
+
+  <!-- EN: Places bombs on enemies within AOE range of this psycast, the bombs will detonate instantly. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VPE_WD12STNL.description>Pose des bombes sur les ennemis dans la zone d'effet de ce pouvoir ; elles explosent aussitôt.</VPE_WD12STNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <VPE_WD12STNL.jobReportString>Utilise la capacité : {0}</VPE_WD12STNL.jobReportString>
+
+  <!-- EN: Talent 2: Insult to Injury -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 26) max=22 -->
+  <VPE_WE2STNL.label>Talent 2 : l'insulte et l'injure</VPE_WE2STNL.label>
+
+  <!-- EN: Stunned enemies within a 4 cells radius will suffer from 18% more damage from any source. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VPE_WE2STNL.description>Les ennemis étourdis dans un rayon de 4 cases subissent 18 % de dégâts en plus, quelle qu'en soit la source.</VPE_WE2STNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <VPE_WE2STNL.jobReportString>Utilise la capacité : {0}</VPE_WE2STNL.jobReportString>
+
+  <!-- EN: The Past Lingering -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 18) max=22 -->
+  <VPE_PastLingeringSTNL.label>le passé persistant</VPE_PastLingeringSTNL.label>
+
+  <!-- EN: Grants additional defensive capabilities to nearby allies, excluding self. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VPE_PastLingeringSTNL.description>Renforce les défenses des alliés proches, sauf le lanceur.</VPE_PastLingeringSTNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <VPE_PastLingeringSTNL.jobReportString>Utilise la capacité : {0}</VPE_PastLingeringSTNL.jobReportString>
+
+  <!-- EN: The Future Elusive -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 18) max=22 -->
+  <VPE_FutureelusiveSTNL.label>l'avenir insaisissable</VPE_FutureelusiveSTNL.label>
+
+  <!-- EN: All allies in range will obtain the Inspiration hediff granting bonus damage to their attacks (Excluding the caster). Enemies in range will obtain the Discouragement hediff weakening their attacks. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VPE_FutureelusiveSTNL.description>Tous les alliés à portée (sauf le lanceur) reçoivent l'état inspiration, qui augmente les dégâts de leurs attaques. Les ennemis à portée reçoivent l'état découragement, qui affaiblit leurs attaques.</VPE_FutureelusiveSTNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <VPE_FutureelusiveSTNL.jobReportString>Utilise la capacité : {0}</VPE_FutureelusiveSTNL.jobReportString>
+
+  <!-- EN: Talent 1: Dust of the Past -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 26) max=22 -->
+  <VPE_CiviElite1STNL.label>Talent 1 : poussière du passé</VPE_CiviElite1STNL.label>
+
+  <!-- EN: Will build up to 3 stacks on allies within a 3 cells radius over a duration of 9s to increase their injury healing speed, stacks will decay over time. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VPE_CiviElite1STNL.description>Accumule jusqu'à 3 charges sur les alliés dans un rayon de 3 cases en 9 s, ce qui accélère la guérison de leurs blessures ; les charges diminuent avec le temps.</VPE_CiviElite1STNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <VPE_CiviElite1STNL.jobReportString>Utilise la capacité : {0}</VPE_CiviElite1STNL.jobReportString>
+
+  <!-- EN: The Present Reconstructed -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 25) max=22 -->
+  <VPE_PresentreconstructedSTNL.label>le présent reconstruit</VPE_PresentreconstructedSTNL.label>
+
+  <!-- EN: All allies in range will obtain the Regeneration hediff granting them increased healing (Caster Included). Enemies in range will obtain the Stagnation hediff, nullifying their ability to heal from wounds. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VPE_PresentreconstructedSTNL.description>Tous les alliés à portée (lanceur compris) reçoivent l'état régénération, qui accélère leurs soins. Les ennemis à portée reçoivent l'état stagnation, qui les empêche de guérir de leurs blessures.</VPE_PresentreconstructedSTNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <VPE_PresentreconstructedSTNL.jobReportString>Utilise la capacité : {0}</VPE_PresentreconstructedSTNL.jobReportString>
+
+  <!-- EN: Talent 2: The Echo of Kings -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 27) max=22 -->
+  <VPE_CiviElite2STNL.label>Talent 2 : l'écho des rois</VPE_CiviElite2STNL.label>
+
+  <!-- EN: Other creatures of the same faction as this person that are present on the same map will receive 10% less incoming damage from any source. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VPE_CiviElite2STNL.description>Les autres créatures de la même faction que ce personnage présentes sur la même carte subissent 10 % de dégâts en moins, quelle qu'en soit la source.</VPE_CiviElite2STNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <VPE_CiviElite2STNL.jobReportString>Utilise la capacité : {0}</VPE_CiviElite2STNL.jobReportString>
+
+  <!-- EN: Ying Xiao - Fleeting Night -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 26) max=22 -->
+  <VPE_YingASTNL.label>Ying Xiao : nuit fugace</VPE_YingASTNL.label>
+
+  <!-- EN: ATK +50%, -10% Incoming damage, ATK speed x2. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VPE_YingASTNL.description>ATQ +50 %, dégâts subis -10 %, VIT. ATQ ×2.</VPE_YingASTNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <VPE_YingASTNL.jobReportString>Utilise la capacité : {0}</VPE_YingASTNL.jobReportString>
+
+  <!-- EN: Ying Xiao - Shadowless -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 22) max=22 -->
+  <VPE_YingBSTNL.label>Ying Xiao : sans ombre</VPE_YingBSTNL.label>
+
+  <!-- EN: Immediately attacks the target in front of the caster 10 times for 30 damage per slash. Afterwards, this pawn will deal double melee damage for 6 hours. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VPE_YingBSTNL.description>Attaque aussitôt 10 fois la cible devant le lanceur, pour 30 dégâts par coup. Ensuite, ce personnage inflige le double de dégâts au corps à corps pendant 6 heures.</VPE_YingBSTNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <VPE_YingBSTNL.jobReportString>Utilise la capacité : {0}</VPE_YingBSTNL.jobReportString>
+
+  <!-- EN: Wrathful Cerulean Flame -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 23) max=22 -->
+  <VPE_WrathfulceruleanflameSTNL.label>flamme céruléenne courroucée</VPE_WrathfulceruleanflameSTNL.label>
+
+  <!-- EN: All allied units on the battlefield gain +14% ATK and will take -14% incoming damage. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VPE_WrathfulceruleanflameSTNL.description>Toutes les unités alliées sur le champ de bataille gagnent +14 % d'ATQ et subissent 14 % de dégâts en moins.</VPE_WrathfulceruleanflameSTNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <VPE_WrathfulceruleanflameSTNL.jobReportString>Utilise la capacité : {0}</VPE_WrathfulceruleanflameSTNL.jobReportString>
+
+  <!-- EN: Shadow Raid -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 11) max=22 -->
+  <VPE_ShadowRaidSTNL.label>raid d'ombre</VPE_ShadowRaidSTNL.label>
+
+  <!-- EN: This attack deals Arts DOT to the target for a short time. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VPE_ShadowRaidSTNL.description>Cette attaque inflige des dégâts d'Arts continus à la cible pendant un court moment.</VPE_ShadowRaidSTNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <VPE_ShadowRaidSTNL.jobReportString>Utilise la capacité : {0}</VPE_ShadowRaidSTNL.jobReportString>
+
+  <!-- EN: Murky Night -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 11) max=22 -->
+  <VPE_MurkyNightSTNL.label>nuit trouble</VPE_MurkyNightSTNL.label>
+
+  <!-- EN: +50% ATK SPD, gain invisiblity for an hour. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VPE_MurkyNightSTNL.description>VIT. ATQ +50 %, invisibilité pendant une heure.</VPE_MurkyNightSTNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <VPE_MurkyNightSTNL.jobReportString>Utilise la capacité : {0}</VPE_MurkyNightSTNL.jobReportString>
+
+  <!-- EN: Talent 1: Shadow Weaver -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 23) max=22 -->
+  <VPE_InesElite1STNL.label>Talent 1 : tisseuse d'ombres</VPE_InesElite1STNL.label>
+
+  <!-- EN: The first hit on each enemy will stun them for 5 seconds, 5 hours cooldown per target. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VPE_InesElite1STNL.description>Le premier coup porté à chaque ennemi l'étourdit pendant 5 secondes, avec un temps de recharge de 5 heures par cible.</VPE_InesElite1STNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <VPE_InesElite1STNL.jobReportString>Utilise la capacité : {0}</VPE_InesElite1STNL.jobReportString>
+
+  <!-- EN: Solitary Return -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <VPE_SolitaryReturnSTNL.label>retour solitaire</VPE_SolitaryReturnSTNL.label>
+
+  <!-- EN: Deploy a Shadow Sentry to a location of your choosing, the sentry will slow down anyone passing nearby and will last for 2 hours. Additionally obtain 110% ATK bonus for a duration of 1 hour. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VPE_SolitaryReturnSTNL.description>Déploie une sentinelle d'ombre à l'endroit choisi ; elle ralentit tous ceux qui passent à proximité et dure 2 heures. Donne aussi un bonus d'ATQ de 110 % pendant 1 heure.</VPE_SolitaryReturnSTNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <VPE_SolitaryReturnSTNL.jobReportString>Utilise la capacité : {0}</VPE_SolitaryReturnSTNL.jobReportString>
+
+  <!-- EN: Talent 2: Shadow Sentry -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 23) max=22 -->
+  <VPE_InesElite2STNL.label>Talent 2 : sentinelle d'ombre</VPE_InesElite2STNL.label>
+
+  <!-- EN: Enemies within 3 cells will lose invisibility and have -30% movement speed. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VPE_InesElite2STNL.description>Les ennemis à 3 cases ou moins perdent leur invisibilité et leur vitesse de déplacement baisse de 30 %.</VPE_InesElite2STNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <VPE_InesElite2STNL.jobReportString>Utilise la capacité : {0}</VPE_InesElite2STNL.jobReportString>
+
+  <!-- EN: DEF Up -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 6) max=22 -->
+  <VPE_DefupmudrockSTNL.label>DÉF augmentée</VPE_DefupmudrockSTNL.label>
+
+  <!-- EN: x0.40% incoming damage for an hour. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VPE_DefupmudrockSTNL.description>Dégâts subis ×0,40 pendant une heure.</VPE_DefupmudrockSTNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <VPE_DefupmudrockSTNL.jobReportString>Utilise la capacité : {0}</VPE_DefupmudrockSTNL.jobReportString>
+
+  <!-- EN: Crag Splitter -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 13) max=22 -->
+  <VPE_CragSplitterSTNL.label>fendeur de rocs</VPE_CragSplitterSTNL.label>
+
+  <!-- EN: The next attack will temporarily grant regeneration to the caster and deal 50 damage to the target. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VPE_CragSplitterSTNL.description>La prochaine attaque donne temporairement une régénération au lanceur et inflige 50 dégâts à la cible.</VPE_CragSplitterSTNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <VPE_CragSplitterSTNL.jobReportString>Utilise la capacité : {0}</VPE_CragSplitterSTNL.jobReportString>
+
+  <!-- EN: Talent 1: Ward of the Fertile Soil -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 34) max=22 -->
+  <VPE_MudrockE1STNL.label>Talent 1 : garde de la terre fertile</VPE_MudrockE1STNL.label>
+
+  <!-- EN: This condition will gain a stack every 9 seconds, a stack will be consumed upon taking damage to instantly heal 4 non permanent wounds. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VPE_MudrockE1STNL.description>Cet état gagne une charge toutes les 9 secondes ; une charge est consommée quand ce personnage subit des dégâts, pour soigner instantanément 4 blessures non permanentes.</VPE_MudrockE1STNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <VPE_MudrockE1STNL.jobReportString>Utilise la capacité : {0}</VPE_MudrockE1STNL.jobReportString>
+
+  <!-- EN: Bloodline of Desecrated Earth -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 29) max=22 -->
+  <VPE_BloodlineSTNL.label>lignée de la terre profanée</VPE_BloodlineSTNL.label>
+
+  <!-- EN: Upon skill activation, this pawn does not take damage for 30 seconds and caps the movement speed of surrounding enemies to 20% for that duration. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VPE_BloodlineSTNL.description>À l'activation, ce personnage ne subit aucun dégât pendant 30 secondes et plafonne à 20 % la vitesse de déplacement des ennemis alentour pendant ce temps.</VPE_BloodlineSTNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <VPE_BloodlineSTNL.jobReportString>Utilise la capacité : {0}</VPE_BloodlineSTNL.jobReportString>
+
+  <!-- EN: Talent 2: Unshakable Solidarity -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 31) max=22 -->
+  <VPE_MudrockE2STNL.label>Talent 2 : solidarité inébranlable</VPE_MudrockE2STNL.label>
+
+  <!-- EN: This person will take 30% less damage from any source. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VPE_MudrockE2STNL.description>Ce personnage subit 30 % de dégâts en moins, quelle qu'en soit la source.</VPE_MudrockE2STNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <VPE_MudrockE2STNL.jobReportString>Utilise la capacité : {0}</VPE_MudrockE2STNL.jobReportString>
+
+  <!-- EN: Passive (Self): Booster Injection -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 33) max=22 -->
+  <VPE_SilencePassiveSTNL.label>Passif (soi) : injection de stimulant</VPE_SilencePassiveSTNL.label>
+
+  <!-- EN: Obtain faster immunity gain and healing speed. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VPE_SilencePassiveSTNL.description>Immunisation et guérison plus rapides.</VPE_SilencePassiveSTNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <VPE_SilencePassiveSTNL.jobReportString>Utilise la capacité : {0}</VPE_SilencePassiveSTNL.jobReportString>
+
+  <!-- EN: Healing Up -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 10) max=22 -->
+  <VPE_SilenceMedUpSTNL.label>soins renforcés</VPE_SilenceMedUpSTNL.label>
+
+  <!-- EN: Grant increased healing factor to the target for 12 Hours. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VPE_SilenceMedUpSTNL.description>Augmente le facteur de guérison de la cible pendant 12 heures.</VPE_SilenceMedUpSTNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <VPE_SilenceMedUpSTNL.jobReportString>Utilise la capacité : {0}</VPE_SilenceMedUpSTNL.jobReportString>
+
+  <!-- EN: Medical Drone -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 13) max=22 -->
+  <VPE_MedicalDroneSTNL.label>drone médical</VPE_MedicalDroneSTNL.label>
+
+  <!-- EN: Deploy a Medical Drone to a location of your choosing, the drone will heal anyone nearby and will last for a duration of 6 hours. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VPE_MedicalDroneSTNL.description>Déploie un drone médical à l'endroit choisi ; il soigne tous ceux qui sont à proximité et dure 6 heures.</VPE_MedicalDroneSTNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <VPE_MedicalDroneSTNL.jobReportString>Utilise la capacité : {0}</VPE_MedicalDroneSTNL.jobReportString>
+
+  <!-- EN: Creed -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 5) max=22 -->
+  <VPE_ShiningCreedSTNL.label>credo</VPE_ShiningCreedSTNL.label>
+
+  <!-- EN: ATK +67%; ATK SPD +20% to self. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VPE_ShiningCreedSTNL.description>ATQ +67 % ; VIT. ATQ +20 % pour soi.</VPE_ShiningCreedSTNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <VPE_ShiningCreedSTNL.jobReportString>Utilise la capacité : {0}</VPE_ShiningCreedSTNL.jobReportString>
+
+  <!-- EN: Auto Protect -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 12) max=22 -->
+  <VPE_ShiningAutoprotectSTNL.label>protection automatique</VPE_ShiningAutoprotectSTNL.label>
+
+  <!-- EN: This ability will slowly heal the target and grant them a barrier that lasts for 3 hours, the barrier will reduce incoming damage by 35%. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VPE_ShiningAutoprotectSTNL.description>Soigne lentement la cible et lui donne une barrière qui dure 3 heures et réduit de 35 % les dégâts subis.</VPE_ShiningAutoprotectSTNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <VPE_ShiningAutoprotectSTNL.jobReportString>Utilise la capacité : {0}</VPE_ShiningAutoprotectSTNL.jobReportString>
+
+  <!-- EN: Talent 1: Black Fiend's Protection -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 34) max=22 -->
+  <VPE_ShiningElite1STNL.label>Talent 1 : protection du démon noir</VPE_ShiningElite1STNL.label>
+
+  <!-- EN: All allies within a 3 cells radius of this pawn will receive 10% less damage from any source. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VPE_ShiningElite1STNL.description>Tous les alliés dans un rayon de 3 cases autour de ce personnage subissent 10 % de dégâts en moins, quelle qu'en soit la source.</VPE_ShiningElite1STNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <VPE_ShiningElite1STNL.jobReportString>Utilise la capacité : {0}</VPE_ShiningElite1STNL.jobReportString>
+
+  <!-- EN: Creed Field -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 11) max=22 -->
+  <VPE_ShiningCreedFieldSTNL.label>champ du credo</VPE_ShiningCreedFieldSTNL.label>
+
+  <!-- EN: Caster: ATK +40%. Allies: DEF +30%. Duration: 3 Hours. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VPE_ShiningCreedFieldSTNL.description>Lanceur : ATQ +40 %. Alliés : DÉF +30 %. Durée : 3 heures.</VPE_ShiningCreedFieldSTNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <VPE_ShiningCreedFieldSTNL.jobReportString>Utilise la capacité : {0}</VPE_ShiningCreedFieldSTNL.jobReportString>
+
+  <!-- EN: Talent 2: Code of Law -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 21) max=22 -->
+  <VPE_ShiningElite2STNL.label>Talent 2 : code de la loi</VPE_ShiningElite2STNL.label>
+
+  <!-- EN: Increases self's ATK SPD by 10%. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VPE_ShiningElite2STNL.description>Augmente de 10 % sa propre VIT. ATQ.</VPE_ShiningElite2STNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <VPE_ShiningElite2STNL.jobReportString>Utilise la capacité : {0}</VPE_ShiningElite2STNL.jobReportString>
+
+  <!-- EN: Focus Support -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 13) max=22 -->
+  <VPE_FocusSupportSTNL.label>soutien de concentration</VPE_FocusSupportSTNL.label>
+
+  <!-- EN: Restores the target's psyfocus for 2 hours. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VPE_FocusSupportSTNL.description>Rétablit la concentration psychique de la cible pendant 2 heures.</VPE_FocusSupportSTNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <VPE_FocusSupportSTNL.jobReportString>Utilise la capacité : {0}</VPE_FocusSupportSTNL.jobReportString>
+
+  <!-- EN: Inheritance of Faith -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 20) max=22 -->
+  <VPE_BannerSupportSTNL.label>héritage de la foi</VPE_BannerSupportSTNL.label>
+
+  <!-- EN: Allow targets in the area of effect to regenerate psyfocus and heal slightly for 2 hours. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VPE_BannerSupportSTNL.description>Les cibles dans la zone d'effet régénèrent leur concentration psychique et sont légèrement soignées pendant 2 heures.</VPE_BannerSupportSTNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <VPE_BannerSupportSTNL.jobReportString>Utilise la capacité : {0}</VPE_BannerSupportSTNL.jobReportString>
+
+  <!-- EN: Talent 1: Unwavering Banner -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 27) max=22 -->
+  <VPE_SaileachE1STNL.label>Talent 1 : bannière inébranlable</VPE_SaileachE1STNL.label>
+
+  <!-- EN: Allies standing within 2 cells of this person's location will have increased attack speed, reverse effect for enemies in range.\n\nAttack speed alteration: 10% -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VPE_SaileachE1STNL.description>Les alliés à 2 cases ou moins de ce personnage attaquent plus vite ; effet inverse pour les ennemis à portée.\n\nModification de la vitesse d'attaque : 10 %</VPE_SaileachE1STNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <VPE_SaileachE1STNL.jobReportString>Utilise la capacité : {0}</VPE_SaileachE1STNL.jobReportString>
+
+  <!-- EN: Glorious Banner -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <VPE_BannerSlowSTNL.label>bannière glorieuse</VPE_BannerSlowSTNL.label>
+
+  <!-- EN: Inflict enemies within the area of effect with a movement speed debuff which caps their SPD to 70%, additionally x2 stagger duration for 3 hours. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VPE_BannerSlowSTNL.description>Inflige aux ennemis dans la zone d'effet un ralentissement qui plafonne leur vitesse à 70 %, et double leur durée de vacillement pendant 3 heures.</VPE_BannerSlowSTNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <VPE_BannerSlowSTNL.jobReportString>Utilise la capacité : {0}</VPE_BannerSlowSTNL.jobReportString>
+
+  <!-- EN: Talent 2: Spiritual Influence -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 29) max=22 -->
+  <VPE_SaileachE2STNL.label>Talent 2 : influence spirituelle</VPE_SaileachE2STNL.label>
+
+  <!-- EN: Allies within 2 cells of this person's position will use 15% less psyfocus when casting psycasts. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VPE_SaileachE2STNL.description>Les alliés à 2 cases ou moins de ce personnage consomment 15 % de concentration psychique en moins en lançant des pouvoirs psychiques.</VPE_SaileachE2STNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <VPE_SaileachE2STNL.jobReportString>Utilise la capacité : {0}</VPE_SaileachE2STNL.jobReportString>
+
+  <!-- EN: Summon: Mon3tr -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 14) max=22 -->
+  <VPE_Mon3trSMNSTNL.label>Invocation : Mon3tr</VPE_Mon3trSMNSTNL.label>
+
+  <!-- EN: Summon Mon3tr. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VPE_Mon3trSMNSTNL.description>Invoque Mon3tr.</VPE_Mon3trSMNSTNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <VPE_Mon3trSMNSTNL.jobReportString>Utilise la capacité : {0}</VPE_Mon3trSMNSTNL.jobReportString>
+
+  <!-- EN: Command: Structural Fortification -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 33) max=22 -->
+  <VPE_KalFortificationSTNL.label>ordre : fortification structurelle</VPE_KalFortificationSTNL.label>
+
+  <!-- EN: Self: +50% DEF. Mon3tr: +30% DEF. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VPE_KalFortificationSTNL.description>Soi : DÉF +50 %. Mon3tr : DÉF +30 %.</VPE_KalFortificationSTNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <VPE_KalFortificationSTNL.jobReportString>Utilise la capacité : {0}</VPE_KalFortificationSTNL.jobReportString>
+
+  <!-- EN: Command: Tactical Coordination -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 30) max=22 -->
+  <VPE_KalCoordinationSTNL.label>ordre : coordination tactique</VPE_KalCoordinationSTNL.label>
+
+  <!-- EN: Self: +60% ATK SPD, Mon3tr: +25% ATK. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VPE_KalCoordinationSTNL.description>Soi : VIT. ATQ +60 %, Mon3tr : ATQ +25 %.</VPE_KalCoordinationSTNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <VPE_KalCoordinationSTNL.jobReportString>Utilise la capacité : {0}</VPE_KalCoordinationSTNL.jobReportString>
+
+  <!-- EN: Command: Meltdown -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 17) max=22 -->
+  <VPE_KalMeltdownSTNL.label>ordre : fusion</VPE_KalMeltdownSTNL.label>
+
+  <!-- EN: Mon3tr: ATK x2, DEF +60%, HP Regen over time. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VPE_KalMeltdownSTNL.description>Mon3tr : ATQ ×2, DÉF +60 %, régénération de PV dans le temps.</VPE_KalMeltdownSTNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <VPE_KalMeltdownSTNL.jobReportString>Utilise la capacité : {0}</VPE_KalMeltdownSTNL.jobReportString>
+
+  <!-- EN: Talent: Non-Damaging Restructuring -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 34) max=22 -->
+  <VPE_KaltsitE2STNL.label>Talent : restructuration non destructrice</VPE_KaltsitE2STNL.label>
+
+  <!-- EN: When Mon3tr dies, all nearby enemies in a 1 cell radius around it will receive 50 damage and be stunned for 3 seconds.\n\nMon3tr will now die on down. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VPE_KaltsitE2STNL.description>Quand Mon3tr meurt, tous les ennemis dans un rayon de 1 case autour de lui subissent 50 dégâts et sont étourdis pendant 3 secondes.\n\nMon3tr meurt désormais quand il est à terre.</VPE_KaltsitE2STNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <VPE_KaltsitE2STNL.jobReportString>Utilise la capacité : {0}</VPE_KaltsitE2STNL.jobReportString>
+
+  <!-- EN: Smoke and Mirrors -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 17) max=22 -->
+  <VPE_SmokeCrownSTNL.label>écran de fumée</VPE_SmokeCrownSTNL.label>
+
+  <!-- EN: ATK +50%, 40% Melee dodge chance increase. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VPE_SmokeCrownSTNL.description>ATQ +50 %, chances d'esquive au corps à corps +40 %.</VPE_SmokeCrownSTNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <VPE_SmokeCrownSTNL.jobReportString>Utilise la capacité : {0}</VPE_SmokeCrownSTNL.jobReportString>
+
+  <!-- EN: Smokebomb Blast -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <VPE_bombCrownSTNL.label>explosion fumigène</VPE_bombCrownSTNL.label>
+
+  <!-- EN: Render any nearby ally invisible, including yourself for two hours. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VPE_bombCrownSTNL.description>Rend invisibles pendant deux heures tous les alliés proches, vous compris.</VPE_bombCrownSTNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <VPE_bombCrownSTNL.jobReportString>Utilise la capacité : {0}</VPE_bombCrownSTNL.jobReportString>
+
+  <!-- EN: Talent 1: Swallow Your Suffering -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 32) max=22 -->
+  <VPE_CrownslayerE1STNL.label>Talent 1 : ravale ta souffrance</VPE_CrownslayerE1STNL.label>
+
+  <!-- EN: Using psycasts will trigger a detonation that will shroud this person in smoke, nearby enemies will have their attack speed reduced by 20%. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VPE_CrownslayerE1STNL.description>Lancer des pouvoirs psychiques déclenche une détonation qui enveloppe ce personnage de fumée ; la vitesse d'attaque des ennemis proches baisse de 20 %.</VPE_CrownslayerE1STNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <VPE_CrownslayerE1STNL.jobReportString>Utilise la capacité : {0}</VPE_CrownslayerE1STNL.jobReportString>
+
+  <!-- EN: Smokescreen Execution -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 21) max=22 -->
+  <VPE_ExeCrownSTNL.label>exécution sous écran de fumée</VPE_ExeCrownSTNL.label>
+
+  <!-- EN: Melee ATK +500%, SPD +25% and invisible until an attack is used or the duration runs out. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VPE_ExeCrownSTNL.description>ATQ au corps à corps +500 %, vitesse +25 % et invisibilité jusqu'à la prochaine attaque ou la fin de l'effet.</VPE_ExeCrownSTNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <VPE_ExeCrownSTNL.jobReportString>Utilise la capacité : {0}</VPE_ExeCrownSTNL.jobReportString>
+
+  <!-- EN: Talent 2: Crownslayer's Glory -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 29) max=22 -->
+  <VPE_CrownslayerE2STNL.label>Talent 2 : gloire de Crownslayer</VPE_CrownslayerE2STNL.label>
+
+  <!-- EN: Upon unlocking, this person will deal 20% more damage to creatures that did not hit them yet. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VPE_CrownslayerE2STNL.description>Une fois débloqué, ce personnage inflige 20 % de dégâts en plus aux créatures qui ne l'ont pas encore touché.</VPE_CrownslayerE2STNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <VPE_CrownslayerE2STNL.jobReportString>Utilise la capacité : {0}</VPE_CrownslayerE2STNL.jobReportString>
+
+  <!-- EN: Marksman's proficiency -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 22) max=22 -->
+  <VPE_MeteorMarksmanSTNL.label>maîtrise du tireur d'élite</VPE_MeteorMarksmanSTNL.label>
+
+  <!-- EN: Ranged ATK SPD +70%. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VPE_MeteorMarksmanSTNL.description>VIT. ATQ à distance +70 %.</VPE_MeteorMarksmanSTNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <VPE_MeteorMarksmanSTNL.jobReportString>Utilise la capacité : {0}</VPE_MeteorMarksmanSTNL.jobReportString>
+
+  <!-- EN: Armor Breaker -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 13) max=22 -->
+  <VPE_ArmorbreakerSTNL.label>brise-armure</VPE_ArmorbreakerSTNL.label>
+
+  <!-- EN: Target: +30% Incoming DMG. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VPE_ArmorbreakerSTNL.description>Cible : dégâts subis +30 %.</VPE_ArmorbreakerSTNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <VPE_ArmorbreakerSTNL.jobReportString>Utilise la capacité : {0}</VPE_ArmorbreakerSTNL.jobReportString>
+
+  <!-- EN: Talent 1: Anti-Air Specialist -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 29) max=22 -->
+  <VPE_MeteorE1STNL.label>Talent 1 : spécialiste antiaérien</VPE_MeteorE1STNL.label>
+
+  <!-- EN: This person will inflict 2 times more damage to flying creatures. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VPE_MeteorE1STNL.description>Ce personnage inflige deux fois plus de dégâts aux créatures volantes.</VPE_MeteorE1STNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <VPE_MeteorE1STNL.jobReportString>Utilise la capacité : {0}</VPE_MeteorE1STNL.jobReportString>
+
+  <!-- EN: Armor Breaker - Spread -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 22) max=22 -->
+  <VPE_ArmorbreakerBSTNL.label>brise-armure : propagation</VPE_ArmorbreakerBSTNL.label>
+
+  <!-- EN: Target: +35% Incoming DMG. Stacks with the previous skill. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VPE_ArmorbreakerBSTNL.description>Cible : dégâts subis +35 %. Se cumule avec la compétence précédente.</VPE_ArmorbreakerBSTNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <VPE_ArmorbreakerBSTNL.jobReportString>Utilise la capacité : {0}</VPE_ArmorbreakerBSTNL.jobReportString>
+
+  <!-- EN: Pursuit -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 7) max=22 -->
+  <VPE_AscalonPursuitSTNL.label>poursuite</VPE_AscalonPursuitSTNL.label>
+
+  <!-- EN: Enemies in range will suffer from 70% max movement speed and damage over time. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VPE_AscalonPursuitSTNL.description>Les ennemis à portée voient leur vitesse de déplacement plafonnée à 70 % et subissent des dégâts continus.</VPE_AscalonPursuitSTNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <VPE_AscalonPursuitSTNL.jobReportString>Utilise la capacité : {0}</VPE_AscalonPursuitSTNL.jobReportString>
+
+  <!-- EN: Endowment -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 9) max=22 -->
+  <VPE_AscalonEndowmentSTNL.label>dotation</VPE_AscalonEndowmentSTNL.label>
+
+  <!-- EN: Self: ATK +60%. Enemies: Movement SPD capped to 60% + Damage over time. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VPE_AscalonEndowmentSTNL.description>Soi : ATQ +60 %. Ennemis : vitesse de déplacement plafonnée à 60 % et dégâts continus.</VPE_AscalonEndowmentSTNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <VPE_AscalonEndowmentSTNL.jobReportString>Utilise la capacité : {0}</VPE_AscalonEndowmentSTNL.jobReportString>
+
+  <!-- EN: Talent 1: Mortal Interrogation -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 30) max=22 -->
+  <VPE_AscalonElite1STNL.label>Talent 1 : interrogatoire mortel</VPE_AscalonElite1STNL.label>
+
+  <!-- EN: Attacks on a target will inflict a damage over time effect that will reduce their movement speed by 18% per stack, stacks up to 3 times. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VPE_AscalonElite1STNL.description>Les attaques infligent à la cible des dégâts continus qui réduisent sa vitesse de déplacement de 18 % par charge, cumulables jusqu'à 3 fois.</VPE_AscalonElite1STNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <VPE_AscalonElite1STNL.jobReportString>Utilise la capacité : {0}</VPE_AscalonElite1STNL.jobReportString>
+
+  <!-- EN: Descent -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 7) max=22 -->
+  <VPE_AscalonDescentSTNL.label>descente</VPE_AscalonDescentSTNL.label>
+
+  <!-- EN: Self: ATK +20%, ATK SPD +50%, +30% Melee dodge chance, slow HP regeneration. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VPE_AscalonDescentSTNL.description>Soi : ATQ +20 %, VIT. ATQ +50 %, chances d'esquive au corps à corps +30 %, lente régénération de PV.</VPE_AscalonDescentSTNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <VPE_AscalonDescentSTNL.jobReportString>Utilise la capacité : {0}</VPE_AscalonDescentSTNL.jobReportString>
+
+  <!-- EN: Talent 2: Penumbral Image -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 25) max=22 -->
+  <VPE_AscalonElite2STNL.label>Talent 2 : image pénombrale</VPE_AscalonElite2STNL.label>
+
+  <!-- EN: Attack speed will increase by 8%, and will gain an additional 6% when hostile pawns are within a 3 cells radius around this pawn. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VPE_AscalonElite2STNL.description>La vitesse d'attaque augmente de 8 %, et de 6 % de plus quand des personnages hostiles sont dans un rayon de 3 cases.</VPE_AscalonElite2STNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <VPE_AscalonElite2STNL.jobReportString>Utilise la capacité : {0}</VPE_AscalonElite2STNL.jobReportString>
+
+</LanguageData>

@@ -1,0 +1,227 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Loot -->
+  <VVEJunkLoot_TabLoot>Butin</VVEJunkLoot_TabLoot>
+
+  <!-- EN: Structures ({COUNT} enabled) -->
+  <!-- Conserver tels quels : {COUNT} -->
+  <VVEJunkLoot_TabStructures>Structures ({COUNT} activées)</VVEJunkLoot_TabStructures>
+
+  <!-- EN: Loot editor ({COUNT} custom) -->
+  <!-- Conserver tels quels : {COUNT} -->
+  <VVEJunkLoot_TabEditor>Éditeur de butin ({COUNT} perso.)</VVEJunkLoot_TabEditor>
+
+  <!-- EN: Search: -->
+  <VVEJunkLoot_Search>Rechercher :</VVEJunkLoot_Search>
+
+  <!-- EN: Unknown mod -->
+  <!-- Auto (mémoire de traduction, autre mod : scorpio.resourcedictionary) : à relire -->
+  <VVEJunkLoot_UnknownMod>Mod inconnu</VVEJunkLoot_UnknownMod>
+
+  <!-- EN: {LABEL} ({DEFNAME})\nFrom: {MOD} -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {LABEL} {DEFNAME} {MOD} -->
+  <VVEJunkLoot_DefTooltip>{LABEL} ({DEFNAME})\nSource : {MOD}</VVEJunkLoot_DefTooltip>
+
+  <!-- EN: {COUNT} x {ITEM} -->
+  <!-- Conserver tels quels : {COUNT} {ITEM} -->
+  <VVEJunkLoot_LootLine>{COUNT} × {ITEM}</VVEJunkLoot_LootLine>
+
+  <!-- EN: ({CHANCE} chance) -->
+  <!-- Conserver tels quels : {CHANCE} -->
+  <VVEJunkLoot_LootChance>({CHANCE} de chances)</VVEJunkLoot_LootChance>
+
+  <!-- EN: Changes apply immediately. Percentages are of the parts listed for each wreck, before the game's own deconstruct return (50% in vanilla). At 50% here, a part listed once drops about 1 time in 4. -->
+  <VVEJunkLoot_LootIntro>Les changements s'appliquent immédiatement. Les pourcentages portent sur les pièces listées pour chaque épave, avant le retour de déconstruction du jeu (50 % en vanilla). À 50 % ici, une pièce listée une fois tombe environ 1 fois sur 4.</VVEJunkLoot_LootIntro>
+
+  <!-- EN: Global loot amount: {PCT} -->
+  <!-- Conserver tels quels : {PCT} -->
+  <VVEJunkLoot_GlobalAmount>Quantité de butin globale : {PCT}</VVEJunkLoot_GlobalAmount>
+
+  <!-- EN: Applies to every item that does not have its own override below. -->
+  <!-- Contexte: Infobulle -->
+  <VVEJunkLoot_GlobalAmountTip>S'applique à chaque objet qui n'a pas son propre réglage ci-dessous.</VVEJunkLoot_GlobalAmountTip>
+
+  <!-- EN: Amount variation: ±{PCT} -->
+  <!-- Conserver tels quels : {PCT} -->
+  <VVEJunkLoot_Variation>Variation de quantité : ±{PCT}</VVEJunkLoot_Variation>
+
+  <!-- EN: How much each item's amount can swing up or down, so big stacks aren't the same every time. At 50% loot and ±30%, a wreck listing 100 steel gives about 35-65 (before the game's own deconstruct return). Averages stay the same, and you never get more than the full listed amount. 0% = only the leftover fraction is random. -->
+  <!-- Contexte: Infobulle -->
+  <VVEJunkLoot_VariationTip>De combien la quantité de chaque objet peut varier à la hausse ou à la baisse, pour que les grosses piles ne soient pas toujours identiques. À 50 % de butin et ±30 %, une épave qui liste 100 acier en donne environ 35 à 65 (avant le retour de déconstruction du jeu). Les moyennes restent les mêmes, et vous n'obtenez jamais plus que la quantité listée complète. 0 % = seule la fraction restante est aléatoire.</VVEJunkLoot_VariationTip>
+
+  <!-- EN: Also apply when junk is destroyed (not just deconstructed) -->
+  <VVEJunkLoot_AffectDestroyed>Appliquer aussi quand l'épave est détruite (pas seulement déconstruite)</VVEJunkLoot_AffectDestroyed>
+
+  <!-- EN: Without this, shooting or burning wrecks would bypass the reduction. -->
+  <!-- Contexte: Infobulle -->
+  <VVEJunkLoot_AffectDestroyedTip>Sans cette option, tirer sur les épaves ou les brûler contournerait la réduction.</VVEJunkLoot_AffectDestroyedTip>
+
+  <!-- EN: Always get at least 1 vehicle part per wreck -->
+  <VVEJunkLoot_GuaranteePart>Toujours au moins 1 pièce de véhicule par épave</VVEJunkLoot_GuaranteePart>
+
+  <!-- EN: If the random rolls leave a wreck with no vehicle parts, one of the parts it lists is picked at random and dropped anyway. Parts set to 0% below are never picked. -->
+  <!-- Contexte: Infobulle -->
+  <VVEJunkLoot_GuaranteePartTip>Si les tirages au hasard ne laissent aucune pièce de véhicule dans une épave, l'une des pièces qu'elle liste est choisie au hasard et tombe quand même. Les pièces réglées à 0 % ci-dessous ne sont jamais choisies.</VVEJunkLoot_GuaranteePartTip>
+
+  <!-- EN: Deconstructing ruins with only destroyed loot gives that loot -->
+  <VVEJunkLoot_RuinsFallback>Déconstruire les ruines au seul butin de destruction donne ce butin</VVEJunkLoot_RuinsFallback>
+
+  <!-- EN: Some ruins from other mods (e.g. Medieval Overhaul's siege tower) only drop loot when destroyed, but Deconstructable Vehicles Junk makes them deconstructible, so deconstructing gave nothing. With this on, deconstructing them gives their destroyed loot instead (scaled by your settings if the structure is ticked). -->
+  <!-- Contexte: Infobulle -->
+  <VVEJunkLoot_RuinsFallbackTip>Certaines ruines d'autres mods (ex. la tour de siège de Medieval Overhaul) ne donnent du butin qu'une fois détruites, mais Deconstructable Vehicles Junk les rend déconstructibles : les déconstruire ne donnait donc rien. Avec cette option, les déconstruire donne leur butin de destruction (ajusté par vos réglages si la structure est cochée).</VVEJunkLoot_RuinsFallbackTip>
+
+  <!-- EN: Give the same amount as destroying them -->
+  <VVEJunkLoot_RuinsSameAmount>Donner la même quantité qu'en les détruisant</VVEJunkLoot_RuinsSameAmount>
+
+  <!-- EN: On: deconstructing these ruins gives the same amount as destroying them.\nOff: the normal deconstruct return applies on top (50% in vanilla, or your Configurable Deconstruct Percentage setting), so deconstructing gives less than destroying. -->
+  <!-- Contexte: Infobulle -->
+  <VVEJunkLoot_RuinsSameAmountTip>Activé : déconstruire ces ruines donne la même quantité que les détruire.\nDésactivé : le retour de déconstruction normal s'applique en plus (50 % en vanilla, ou votre réglage de Configurable Deconstruct Percentage), donc déconstruire rapporte moins que détruire.</VVEJunkLoot_RuinsSameAmountTip>
+
+  <!-- EN: Clear all item overrides -->
+  <VVEJunkLoot_ClearOverrides>Effacer tous les réglages par objet</VVEJunkLoot_ClearOverrides>
+
+  <!-- EN: Reset loot settings to defaults -->
+  <VVEJunkLoot_ResetLoot>Réinitialiser les réglages de butin</VVEJunkLoot_ResetLoot>
+
+  <!-- EN: Per-item overrides. Tick an item to give it its own amount; set it to 0% to stop that item dropping at all. -->
+  <VVEJunkLoot_ItemListIntro>Réglages par objet. Cochez un objet pour lui donner sa propre quantité ; réglez-le à 0 % pour qu'il ne tombe plus du tout.</VVEJunkLoot_ItemListIntro>
+
+  <!-- EN: Exempt -->
+  <VVEJunkLoot_Exempt>Exempté</VVEJunkLoot_Exempt>
+
+  <!-- EN: Exempt items are left completely alone by this mod: no % and no variation. You get the base mod's amounts with the game's normal deconstruct return (50% in vanilla, or your Configurable Deconstruct Percentage setting). -->
+  <!-- Contexte: Infobulle -->
+  <VVEJunkLoot_ExemptTip>Les objets exemptés ne sont pas touchés par ce mod : ni pourcentage ni variation. Vous obtenez les quantités du mod de base avec le retour de déconstruction normal du jeu (50 % en vanilla, ou votre réglage de Configurable Deconstruct Percentage).</VVEJunkLoot_ExemptTip>
+
+  <!-- EN: Exempt: unchanged by this mod -->
+  <VVEJunkLoot_ExemptRow>Exempté : non modifié par ce mod</VVEJunkLoot_ExemptRow>
+
+  <!-- EN: Using global ({PCT}) -->
+  <!-- Conserver tels quels : {PCT} -->
+  <VVEJunkLoot_UsingGlobal>Valeur globale ({PCT})</VVEJunkLoot_UsingGlobal>
+
+  <!-- EN: Choose which structures have their loot scaled. The list shows every structure you can't build yourself (wrecks, ruins, ancient junk) that drops something, from any mod. Ticked by default: everything from the supported junk mods. -->
+  <VVEJunkLoot_StructuresIntro>Choisissez les structures dont le butin est ajusté. La liste montre toutes les structures que vous ne pouvez pas construire vous-même (épaves, ruines, débris anciens) et qui donnent quelque chose, quel que soit le mod. Cochées par défaut : tout ce qui vient des mods d'épaves pris en charge.</VVEJunkLoot_StructuresIntro>
+
+  <!-- EN: Only show enabled -->
+  <VVEJunkLoot_OnlyEnabled>Seulement les activées</VVEJunkLoot_OnlyEnabled>
+
+  <!-- EN: Reset structure list -->
+  <VVEJunkLoot_ResetStructures>Réinitialiser la liste des structures</VVEJunkLoot_ResetStructures>
+
+  <!-- EN: Mod: -->
+  <VVEJunkLoot_Mod>Mod :</VVEJunkLoot_Mod>
+
+  <!-- EN: All mods -->
+  <VVEJunkLoot_AllMods>Tous les mods</VVEJunkLoot_AllMods>
+
+  <!-- EN: All mods ({COUNT}) -->
+  <!-- Conserver tels quels : {COUNT} -->
+  <VVEJunkLoot_AllModsCount>Tous les mods ({COUNT})</VVEJunkLoot_AllModsCount>
+
+  <!-- EN: {MOD} ({ON}/{TOTAL} enabled) -->
+  <!-- Conserver tels quels : {MOD} {ON} {TOTAL} -->
+  <VVEJunkLoot_ModEnabledCount>{MOD} ({ON}/{TOTAL} activées)</VVEJunkLoot_ModEnabledCount>
+
+  <!-- EN: Enable all shown ({COUNT}) -->
+  <!-- Conserver tels quels : {COUNT} -->
+  <VVEJunkLoot_EnableShown>Tout activer ({COUNT})</VVEJunkLoot_EnableShown>
+
+  <!-- EN: Disable all shown ({COUNT}) -->
+  <!-- Conserver tels quels : {COUNT} -->
+  <VVEJunkLoot_DisableShown>Tout désactiver ({COUNT})</VVEJunkLoot_DisableShown>
+
+  <!-- EN: Turns on every structure in the list below (after the search, mod and enabled filters). -->
+  <!-- Contexte: Infobulle -->
+  <VVEJunkLoot_EnableShownTip>Active toutes les structures de la liste ci-dessous (après les filtres de recherche, de mod et d'activation).</VVEJunkLoot_EnableShownTip>
+
+  <!-- EN: Turns off every structure in the list below (after the search, mod and enabled filters). -->
+  <!-- Contexte: Infobulle -->
+  <VVEJunkLoot_DisableShownTip>Désactive toutes les structures de la liste ci-dessous (après les filtres de recherche, de mod et d'activation).</VVEJunkLoot_DisableShownTip>
+
+  <!-- EN: {LABEL} ({COUNT} versions) -->
+  <!-- Conserver tels quels : {LABEL} {COUNT} -->
+  <VVEJunkLoot_Versions>{LABEL} ({COUNT} versions)</VVEJunkLoot_Versions>
+
+  <!-- EN: (partly on) -->
+  <VVEJunkLoot_PartlyOn>(en partie activée)</VVEJunkLoot_PartlyOn>
+
+  <!-- EN: (removed by you) -->
+  <VVEJunkLoot_RemovedByYou>(retiré par vous)</VVEJunkLoot_RemovedByYou>
+
+  <!-- EN: (added by you) -->
+  <VVEJunkLoot_AddedByYou>(ajouté par vous)</VVEJunkLoot_AddedByYou>
+
+  <!-- EN: Deconstruct loot: -->
+  <VVEJunkLoot_DeconstructLoot>Butin de déconstruction :</VVEJunkLoot_DeconstructLoot>
+
+  <!-- EN: Destroyed loot: -->
+  <VVEJunkLoot_DestroyedLoot>Butin de destruction :</VVEJunkLoot_DestroyedLoot>
+
+  <!-- EN: Only show structures with custom loot -->
+  <VVEJunkLoot_OnlyCustom>Seulement les structures au butin personnalisé</VVEJunkLoot_OnlyCustom>
+
+  <!-- EN: (custom) -->
+  <VVEJunkLoot_CustomTag>(personnalisé)</VVEJunkLoot_CustomTag>
+
+  <!-- EN: Pick a structure on the left to give it custom loot.\n\nCustom loot replaces what the structure drops when deconstructed (and optionally when destroyed), and makes it deconstructible. You get exactly the amounts you set. Tick it in the Structures tab if you also want your loot settings to scale it.\n\nOnly structures you can't build yourself are listed, so build costs are never changed. -->
+  <VVEJunkLoot_EditorIntro>Choisissez une structure à gauche pour lui donner un butin personnalisé.\n\nLe butin personnalisé remplace ce que la structure donne une fois déconstruite (et, au choix, une fois détruite), et la rend déconstructible. Vous obtenez exactement les quantités réglées. Cochez-la dans l'onglet Structures si vous voulez aussi que vos réglages de butin l'ajustent.\n\nSeules les structures que vous ne pouvez pas construire vous-même sont listées : les coûts de construction ne changent jamais.</VVEJunkLoot_EditorIntro>
+
+  <!-- EN: {DEFNAME} - {MOD} -->
+  <!-- Conserver tels quels : {DEFNAME} {MOD} -->
+  <VVEJunkLoot_DefNameAndMod>{DEFNAME} - {MOD}</VVEJunkLoot_DefNameAndMod>
+
+  <!-- EN: Original deconstruct loot: {DECONSTRUCT}\nOriginal destroyed loot: {DESTROYED} -->
+  <!-- Conserver tels quels : {DECONSTRUCT} {DESTROYED} -->
+  <VVEJunkLoot_OriginalLoot>Butin de déconstruction d'origine : {DECONSTRUCT}\nButin de destruction d'origine : {DESTROYED}</VVEJunkLoot_OriginalLoot>
+
+  <!-- EN: nothing -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <VVEJunkLoot_Nothing>rien</VVEJunkLoot_Nothing>
+
+  <!-- EN: Create custom loot -->
+  <VVEJunkLoot_CreateCustom>Créer un butin personnalisé</VVEJunkLoot_CreateCustom>
+
+  <!-- EN: Custom loot: -->
+  <VVEJunkLoot_CustomLoot>Butin personnalisé :</VVEJunkLoot_CustomLoot>
+
+  <!-- EN: {ITEM} (missing) -->
+  <!-- Conserver tels quels : {ITEM} -->
+  <VVEJunkLoot_MissingItem>{ITEM} (introuvable)</VVEJunkLoot_MissingItem>
+
+  <!-- EN: No items - this structure will drop nothing. -->
+  <VVEJunkLoot_NoItems>Aucun objet : cette structure ne donnera rien.</VVEJunkLoot_NoItems>
+
+  <!-- EN: Add item... -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <VVEJunkLoot_AddItemButton>Ajouter un objet...</VVEJunkLoot_AddItemButton>
+
+  <!-- EN: Reset to original loot -->
+  <VVEJunkLoot_ResetToOriginal>Rétablir le butin d'origine</VVEJunkLoot_ResetToOriginal>
+
+  <!-- EN: Remove custom loot -->
+  <VVEJunkLoot_RemoveCustom>Retirer le butin personnalisé</VVEJunkLoot_RemoveCustom>
+
+  <!-- EN: Also use this loot when destroyed -->
+  <VVEJunkLoot_UseWhenDestroyed>Utiliser aussi ce butin à la destruction</VVEJunkLoot_UseWhenDestroyed>
+
+  <!-- EN: On: destroying it drops this loot instead of its normal destroyed loot.\nOff: destroying it behaves as it normally would. -->
+  <!-- Contexte: Infobulle -->
+  <VVEJunkLoot_UseWhenDestroyedTip>Activé : la détruire donne ce butin au lieu de son butin de destruction normal.\nDésactivé : la détruire se passe normalement.</VVEJunkLoot_UseWhenDestroyedTip>
+
+  <!-- EN: Ticked in the Structures tab: your loot settings scale these amounts. -->
+  <VVEJunkLoot_TickedScaled>Cochée dans l'onglet Structures : vos réglages de butin ajustent ces quantités.</VVEJunkLoot_TickedScaled>
+
+  <!-- EN: Not ticked in the Structures tab: you get exactly these amounts. -->
+  <VVEJunkLoot_NotTickedExact>Non cochée dans l'onglet Structures : vous obtenez exactement ces quantités.</VVEJunkLoot_NotTickedExact>
+
+  <!-- EN: Add item -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : segaswolf.pawneditor.fork) : à relire -->
+  <VVEJunkLoot_AddItemTitle>Ajouter un objet</VVEJunkLoot_AddItemTitle>
+
+</LanguageData>
