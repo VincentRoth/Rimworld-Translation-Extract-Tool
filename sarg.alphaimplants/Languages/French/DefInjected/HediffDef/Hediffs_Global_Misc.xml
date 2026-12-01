@@ -3,12 +3,12 @@
 
   <!-- EN: This creature is being grabbed and can't move properly. -->
   <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
-  <AI_Grabbed.description>TODO</AI_Grabbed.description>
+  <AI_Grabbed.description>Cette créature est agrippée et ne peut pas bouger correctement.</AI_Grabbed.description>
 
   <!-- EN: grabbed -->
   <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
   <!-- Limite: ~12 car. (EN: 7) max=12 -->
-  <AI_Grabbed.label>TODO</AI_Grabbed.label>
+  <AI_Grabbed.label>agrippé</AI_Grabbed.label>
 
   <!-- EN: initial -->
   <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
@@ -19,40 +19,41 @@
   <!-- EN: partially immobilized -->
   <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
   <!-- Limite: ~30 car. (EN: 21) max=30 -->
-  <AI_Grabbed.stages.partially_immobilized.label>TODO</AI_Grabbed.stages.partially_immobilized.label>
+  <AI_Grabbed.stages.partially_immobilized.label>partiellement immobilisé</AI_Grabbed.stages.partially_immobilized.label>
 
   <!-- EN: grabbed -->
   <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
   <!-- Limite: ~12 car. (EN: 7) max=12 -->
-  <AI_Grabbed.stages.grabbed.label>TODO</AI_Grabbed.stages.grabbed.label>
+  <AI_Grabbed.stages.grabbed.label>agrippé</AI_Grabbed.stages.grabbed.label>
 
   <!-- EN: grabbed tight -->
   <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
   <!-- Limite: ~19 car. (EN: 13) max=19 -->
-  <AI_Grabbed.stages.grabbed_tight.label>TODO</AI_Grabbed.stages.grabbed_tight.label>
+  <AI_Grabbed.stages.grabbed_tight.label>solidement agrippé</AI_Grabbed.stages.grabbed_tight.label>
 
   <!-- EN: grabbed -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
   <!-- Limite: ~12 car. (EN: 7) max=12 -->
-  <AI_Grabbed.labelNoun>TODO</AI_Grabbed.labelNoun>
+  <AI_Grabbed.labelNoun>agrippé</AI_Grabbed.labelNoun>
 
   <!-- EN: stealthskin invisibility -->
   <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
   <!-- Limite: ~34 car. (EN: 24) max=34 -->
-  <AI_Invisibility.label>TODO</AI_Invisibility.label>
+  <AI_Invisibility.label>invisibilité de la peau furtive</AI_Invisibility.label>
 
   <!-- EN: This animal has shifted their skin tones to camouflage in almost any surroundings. -->
   <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
-  <AI_Invisibility.description>TODO</AI_Invisibility.description>
+  <AI_Invisibility.description>Cet animal a modifié la teinte de sa peau pour se camoufler dans presque n'importe quel environnement.</AI_Invisibility.description>
 
   <!-- EN: stealthskin invisibility -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
   <!-- Limite: ~34 car. (EN: 24) max=34 -->
-  <AI_Invisibility.labelNoun>TODO</AI_Invisibility.labelNoun>
+  <AI_Invisibility.labelNoun>invisibilité de la peau furtive</AI_Invisibility.labelNoun>
 
   <!-- EN: Toxins in the bloodstream. This can come from various sources, including environmental toxins, venomous bites, or poisoned weapons.\n\nAt high doses, toxic buildup is lethal. Even at low doses, it can generate cancers.\n\nContrary to base game toxic buildup, creatures who die with this toxic damage can be eaten. -->
   <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
-  <AI_ToxicBuildup.description>TODO</AI_ToxicBuildup.description>
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaanimals) : à relire -->
+  <AI_ToxicBuildup.description>Des toxines dans le sang. Elles peuvent avoir diverses origines : toxines de l'environnement, morsures venimeuses, armes empoisonnées.\n\nÀ forte dose, l'accumulation de toxines est mortelle. Même à faible dose, elle peut provoquer des cancers.\n\nContrairement à l'accumulation de toxines du jeu de base, les créatures mortes de ces dégâts toxiques peuvent être mangées.</AI_ToxicBuildup.description>
 
   <!-- EN: toxic buildup -->
   <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
@@ -99,16 +100,19 @@
   <!-- EN: toxic buildup -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
   <!-- Limite: ~19 car. (EN: 13) max=19 -->
-  <AI_ToxicBuildup.labelNoun>TODO</AI_ToxicBuildup.labelNoun>
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaanimals) : à relire -->
+  <AI_ToxicBuildup.labelNoun>accumulation de toxines</AI_ToxicBuildup.labelNoun>
 
   <!-- EN: A dangerous electric shock. It might damage the heart, and higher intensities increase the possibility of a heart attack. -->
   <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
-  <AI_Electric.description>TODO</AI_Electric.description>
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaanimals) : à relire -->
+  <AI_Electric.description>Une décharge électrique dangereuse. Elle peut endommager le cœur, et une intensité plus forte augmente le risque de crise cardiaque.</AI_Electric.description>
 
   <!-- EN: electric shock -->
   <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
   <!-- Limite: ~21 car. (EN: 14) max=21 -->
-  <AI_Electric.label>TODO</AI_Electric.label>
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaanimals) : à relire -->
+  <AI_Electric.label>décharge électrique</AI_Electric.label>
 
   <!-- EN: initial -->
   <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
@@ -119,31 +123,35 @@
   <!-- EN: shocked -->
   <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
   <!-- Limite: ~12 car. (EN: 7) max=12 -->
-  <AI_Electric.stages.shocked.label>TODO</AI_Electric.stages.shocked.label>
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaanimals) : à relire -->
+  <AI_Electric.stages.shocked.label>électrisé</AI_Electric.stages.shocked.label>
 
   <!-- EN: very shocked -->
   <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
   <!-- Limite: ~18 car. (EN: 12) max=18 -->
-  <AI_Electric.stages.very_shocked.label>TODO</AI_Electric.stages.very_shocked.label>
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaanimals) : à relire -->
+  <AI_Electric.stages.very_shocked.label>très électrisé</AI_Electric.stages.very_shocked.label>
 
   <!-- EN: paralysed -->
   <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
   <!-- Limite: ~14 car. (EN: 9) max=14 -->
-  <AI_Electric.stages.paralysed.label>TODO</AI_Electric.stages.paralysed.label>
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaanimals) : à relire -->
+  <AI_Electric.stages.paralysed.label>paralysé</AI_Electric.stages.paralysed.label>
 
   <!-- EN: electric shock -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
   <!-- Limite: ~21 car. (EN: 14) max=21 -->
-  <AI_Electric.labelNoun>TODO</AI_Electric.labelNoun>
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaanimals) : à relire -->
+  <AI_Electric.labelNoun>décharge électrique</AI_Electric.labelNoun>
 
   <!-- EN: The victim's skin is hardening and turning into brittle stone. This condition is reversible and will naturally dissipate after a few hours, but if it reaches a severity of 1 it will kill its victim. -->
   <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
-  <AI_Petrification.description>TODO</AI_Petrification.description>
+  <AI_Petrification.description>La peau de la victime durcit et se change en pierre cassante. Cet état est réversible et se dissipe naturellement en quelques heures, mais s'il atteint une gravité de 1, il tue la victime.</AI_Petrification.description>
 
   <!-- EN: petrification -->
   <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
   <!-- Limite: ~19 car. (EN: 13) max=19 -->
-  <AI_Petrification.label>TODO</AI_Petrification.label>
+  <AI_Petrification.label>pétrification</AI_Petrification.label>
 
   <!-- EN: initial -->
   <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
@@ -154,26 +162,26 @@
   <!-- EN: stiff joints -->
   <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
   <!-- Limite: ~18 car. (EN: 12) max=18 -->
-  <AI_Petrification.stages.stiff_joints.label>TODO</AI_Petrification.stages.stiff_joints.label>
+  <AI_Petrification.stages.stiff_joints.label>articulations raides</AI_Petrification.stages.stiff_joints.label>
 
   <!-- EN: rocky skin -->
   <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
   <!-- Limite: ~15 car. (EN: 10) max=15 -->
-  <AI_Petrification.stages.rocky_skin.label>TODO</AI_Petrification.stages.rocky_skin.label>
+  <AI_Petrification.stages.rocky_skin.label>peau rocheuse</AI_Petrification.stages.rocky_skin.label>
 
   <!-- EN: brittle bones -->
   <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
   <!-- Limite: ~19 car. (EN: 13) max=19 -->
-  <AI_Petrification.stages.brittle_bones.label>TODO</AI_Petrification.stages.brittle_bones.label>
+  <AI_Petrification.stages.brittle_bones.label>os cassants</AI_Petrification.stages.brittle_bones.label>
 
   <!-- EN: turned to stone -->
   <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
   <!-- Limite: ~22 car. (EN: 15) max=22 -->
-  <AI_Petrification.stages.turned_to_stone.label>TODO</AI_Petrification.stages.turned_to_stone.label>
+  <AI_Petrification.stages.turned_to_stone.label>changé en pierre</AI_Petrification.stages.turned_to_stone.label>
 
   <!-- EN: petrification -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
   <!-- Limite: ~19 car. (EN: 13) max=19 -->
-  <AI_Petrification.labelNoun>TODO</AI_Petrification.labelNoun>
+  <AI_Petrification.labelNoun>pétrification</AI_Petrification.labelNoun>
 
 </LanguageData>

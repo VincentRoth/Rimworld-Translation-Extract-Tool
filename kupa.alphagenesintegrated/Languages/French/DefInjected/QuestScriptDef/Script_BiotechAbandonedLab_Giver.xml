@@ -22,22 +22,22 @@
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [complexAdj] [complex] [finalWord] -->
   <AGI_OpportunitySite_AbandonedBiotechLab_Giver.questNameRules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>questName-&gt;[complex] [complexAdj] [finalWord]</li>
+    <li>questName-&gt;[complex] [complexAdj]</li>
+    <li>questName-&gt;[complex] [finalWord]</li>
+    <li>complexAdj-&gt;abandonné</li>
+    <li>complexAdj-&gt;perdu</li>
+    <li>complexAdj-&gt;ancien</li>
+    <li>complexAdj-&gt;oublié</li>
+    <li>complexAdj-&gt;caché</li>
+    <li>complex-&gt;Laboratoire Biotech</li>
+    <li>complex-&gt;Laboratoire de génétique</li>
+    <li>complex-&gt;Laboratoire de xénogénétique</li>
+    <li>finalWord-&gt;: le trésor</li>
+    <li>finalWord-&gt;: le magot</li>
+    <li>finalWord-&gt;: la cache</li>
+    <li>finalWord-&gt;: le butin</li>
+    <li>finalWord-&gt;: le pillage</li>
   </AGI_OpportunitySite_AbandonedBiotechLab_Giver.questNameRules.rulesStrings>
 
   <!-- EN: 
@@ -46,7 +46,7 @@
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [discoveryMethod] [map_definite] -->
   <AGI_OpportunitySite_AbandonedBiotechLab_Giver.questDescriptionRules.rulesStrings>
-    <li>TODO</li>
+    <li>questDescription-&gt;[discoveryMethod] un ancien laboratoire Biotech près de [map_definite]. Le site contient peut-être de la technologie génétique récupérable, dont des outils génétiques rares : il pourrait être utile d'aller voir.\n\nMieux vaut bien se préparer, car votre activité au laboratoire pourrait attirer une attention indésirable.</li>
   </AGI_OpportunitySite_AbandonedBiotechLab_Giver.questDescriptionRules.rulesStrings>
 
   <!-- EN: 
@@ -61,14 +61,14 @@
    -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <AGI_OpportunitySite_AbandonedBiotechLab_Giver.questSubjectRules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>subject-&gt;laboratoires abandonnés</li>
+    <li>subject-&gt;génétique ancienne</li>
+    <li>subject-&gt;laboratoires de xénogénétique</li>
+    <li>questMapFeature-&gt;dessin d'un ancien laboratoire</li>
+    <li>questMapFeature-&gt;croquis d'un genre d'équipement scientifique</li>
+    <li>questMapText-&gt;un genre de laboratoire</li>
+    <li>questMapText-&gt;d'anciennes fournitures de bio-ingénierie</li>
+    <li>questMapText-&gt;des recherches génétiques</li>
   </AGI_OpportunitySite_AbandonedBiotechLab_Giver.questSubjectRules.rulesStrings>
 
   <!-- EN: Quest expired: [resolvedQuestName] -->
@@ -79,6 +79,6 @@
   <!-- EN: Intercepted communications indicate the abandoned biotech lab has been scavenged by others. The quest [resolvedQuestName] has expired. -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [resolvedQuestName] -->
-  <AGI_OpportunitySite_AbandonedBiotechLab_Giver.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>TODO</AGI_OpportunitySite_AbandonedBiotechLab_Giver.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
+  <AGI_OpportunitySite_AbandonedBiotechLab_Giver.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>Des communications interceptées indiquent que d'autres ont pillé le laboratoire Biotech abandonné. La quête « [resolvedQuestName] » a expiré.</AGI_OpportunitySite_AbandonedBiotechLab_Giver.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
 
 </LanguageData>

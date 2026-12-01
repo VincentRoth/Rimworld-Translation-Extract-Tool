@@ -18,18 +18,18 @@
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [biotechlab] [discovered] -->
   <AG_OpportunitySite_AbandonedBiotechLab.questNameRules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>questName(priority=1)-&gt;[biotechlab] [discovered]</li>
+    <li>biotechlab-&gt;Laboratoire Biotech</li>
+    <li>biotechlab-&gt;Laboratoire génétique Biotech</li>
+    <li>biotechlab-&gt;Laboratoire d'expérimentation Biotech</li>
+    <li>biotechlab-&gt;Laboratoire de xénotypes Biotech</li>
+    <li>biotechlab-&gt;Laboratoire de génétique humaine Biotech</li>
+    <li>discovered-&gt;découvert</li>
+    <li>discovered-&gt;trouvé</li>
+    <li>discovered-&gt;localisé</li>
+    <li>discovered-&gt;mis au jour</li>
+    <li>discovered-&gt;retrouvé</li>
+    <li>discovered-&gt;déterré</li>
   </AG_OpportunitySite_AbandonedBiotechLab.questNameRules.rulesStrings>
 
   <!-- EN: 
@@ -38,7 +38,7 @@
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [map_definite] -->
   <AG_OpportunitySite_AbandonedBiotechLab.questDescriptionRules.rulesStrings>
-    <li>TODO</li>
+    <li>questDescription(askerIsNull==true)-&gt;Une balise radio abandonnée semble émettre de faibles signaux radio avec un traceur de position. En les décryptant, nous avons découvert qu'ils semblent mener à un ancien laboratoire Biotech non loin de [map_definite]. Le site contient peut-être de la technologie génétique récupérable : il pourrait être utile d'aller voir.\n\nMieux vaut bien se préparer, car la balise radio risque d'attirer une présence hostile vers le laboratoire.</li>
   </AG_OpportunitySite_AbandonedBiotechLab.questDescriptionRules.rulesStrings>
 
   <!-- EN: Quest expired: [resolvedQuestName] -->
@@ -49,6 +49,6 @@
   <!-- EN: Intercepted communications indicate the abandoned biotech lab has been scavenged by others. The quest [resolvedQuestName] has expired. -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [resolvedQuestName] -->
-  <AG_OpportunitySite_AbandonedBiotechLab.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>TODO</AG_OpportunitySite_AbandonedBiotechLab.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
+  <AG_OpportunitySite_AbandonedBiotechLab.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>Des communications interceptées indiquent que d'autres ont pillé le laboratoire Biotech abandonné. La quête « [resolvedQuestName] » a expiré.</AG_OpportunitySite_AbandonedBiotechLab.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
 
 </LanguageData>
