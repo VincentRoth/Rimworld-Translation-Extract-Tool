@@ -7,7 +7,7 @@
 
   <!-- EN: Life begets life, and the cycle of creation is the eternal heartbeat of existence. From fertile soil to fertile wombs, the promise of tomorrow is seeded in the abundance of today. -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Fertility.description>TODO</AM_Fertility.description>
+  <AM_Fertility.description>La vie engendre la vie, et le cycle de la création est le battement éternel du cœur de l'existence. Du sol fertile aux ventres féconds, la promesse de demain est semée dans l'abondance d'aujourd'hui.</AM_Fertility.description>
 
   <!-- EN: 
     <li>memeAdjective->fertile</li>
@@ -20,13 +20,13 @@
    -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <AM_Fertility.generalRules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>memeAdjective-&gt;fertile</li>
+    <li>memeAdjective-&gt;généreux</li>
+    <li>memeAdjective-&gt;fécond</li>
+    <li>memeConcept-&gt;la croissance</li>
+    <li>memeHyphenPrefix-&gt;vie</li>
+    <li>memeLeaderNoun-&gt;géniteur</li>
+    <li>memeMoralist-&gt;nourricier</li>
   </AM_Fertility.generalRules.rulesStrings>
 
   <!-- EN: 
@@ -57,34 +57,34 @@
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <!-- Conserver tels quels : [deity0_name] [place_summary] [place_name] [memberNamePlural] [foeLeader] [founderName] [foeLeader_possessive] [inTheEnd] [itIsSaid] -->
   <AM_Fertility.descriptionMaker.rules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>creation(tag=meme_Fertility)        -&gt;[deity0_name] déclara : « Soyez féconds et multipliez, car la force des fidèles est dans leur nombre. »</li>
+    <li>episode(uses=1,tag=meme_Fertility)  -&gt;Suivant les enseignements de [deity0_name], nous avons célébré chaque naissance comme une bénédiction divine, devenant plus forts à chaque enfant né.</li>
+    <li>intro(tag=meme_Fertility)           -&gt;Sur [place_summary] [place_name], les [memberNamePlural] instaurèrent une tradition de familles nombreuses, voyant en chaque enfant un don du divin.</li>
+    <li>conflict(tag=meme_Fertility)        -&gt;Un [foeLeader] rival, jaloux de notre population croissante, chercha à diviser les familles et à saper notre unité.</li>
+    <li>founderJoin(tag=meme_Fertility)     -&gt;[founderName], sage-femme avisée, unit la communauté et veilla à ce que chaque famille prospère, même dans les temps difficiles.</li>
+    <li>victory(tag=meme_Fertility)         -&gt;Le [foeLeader] fut renversé, et sa tentative de briser nos familles ne fit que renforcer notre détermination.</li>
+    <li>setup(tag=meme_Fertility)           -&gt;[founderName], chef visionnaire, soutenait qu'une communauté forte repose sur des familles nombreuses et sur le soin apporté à de nombreux enfants.</li>
+    <li>story(uses=1,tag=meme_Fertility)    -&gt;[founderName] instaura des règles et des coutumes qui célébraient la fécondité et permettaient à chaque enfant de s'épanouir.</li>
+    <li>lessonIntro(tag=meme_Fertility)         -&gt;Une mère de douze enfants m'a dit un jour que l'héritage d'une personne ne se mesure ni en richesse ni en renommée, mais aux enfants qu'elle laisse derrière elle. Elle m'a appris que</li>
+    <li>lesson(tag=meme_Fertility)              -&gt;élever des familles fortes et unies est le fondement de toute communauté durable</li>
+    <li>lessonReinforcement(tag=meme_Fertility) -&gt;Les enfants sont le sang de notre avenir ; chaque nouvelle vie apporte espoir et force.</li>
+    <li>archistBasis(tag=meme_Fertility)    -&gt;Les archotechs apprécient la croissance exponentielle, et les familles nombreuses reflètent le potentiel infini de leurs créations.</li>
+    <li>archistFact(tag=meme_Fertility)     -&gt;Dans leurs algorithmes, une population florissante est la clé d'une stabilité transcendante.</li>
+    <li>archistProphecy(tag=meme_Fertility) -&gt;[inTheEnd], seules les communautés les plus nombreuses et les plus fécondes gagneront la faveur des archotechs.</li>
+    <li>animistBasis(tag=meme_Fertility)    -&gt;Les esprits sourient à ceux qui donnent la vie, car ils voient dans les enfants l'essence même de la vitalité.</li>
+    <li>animistFact(tag=meme_Fertility)     -&gt;Nos ancêtres nous apprennent à chérir chaque enfant, car les enfants sont le pont entre les vivants et le monde des esprits.</li>
+    <li>animistProphecy(tag=meme_Fertility) -&gt;[itIsSaid] les familles les plus fécondes recevront la sagesse des esprits eux-mêmes.</li>
+    <li>serketistProphecy(tag=meme_Fertility)-&gt;[itIsSaid] une colonie qui embrasse la fécondité prospérera comme un collectif inarrêtable, telle la plus prolifique des fourmilières.</li>
+    <li>chthonianProphecy(tag=meme_Fertility)-&gt;Les entités indicibles regardent notre nombre croître avec fascination, car elles savent que la force réside dans la multitude.</li>
+    <li>esotericismProphecy(tag=meme_Fertility)-&gt;Ce n'est qu'au fil de générations de croissance que les secrets du cosmos pourront être percés et préservés.</li>
+    <li>eschatologismFact(tag=meme_Fertility)-&gt;Nous devons croître en nombre, car seules d'innombrables générations verront s'accomplir la fin des temps.</li>
+    <li>introMemo(tag=meme_Fertility)-&gt;Nous avons le plaisir de présenter notre nouveau « Programme d'incitation à l'agrandissement des familles », destiné à encourager les employés à contribuer à nos objectifs démographiques.</li>
+    <li>alienistProphecy(tag=meme_Fertility)-&gt;Les espèces extraterrestres que nous rencontrons nous rappellent la beauté de la diversité et l'importance d'agrandir nos propres familles.</li>
   </AM_Fertility.descriptionMaker.rules.rulesStrings>
 
   <!-- EN: Fertility -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Fertility.symbolPacks.0.ideoName>TODO</AM_Fertility.symbolPacks.0.ideoName>
+  <AM_Fertility.symbolPacks.0.ideoName>fertilité</AM_Fertility.symbolPacks.0.ideoName>
 
   <!-- EN: fertility -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
@@ -92,67 +92,67 @@
 
   <!-- EN: fertile -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Fertility.symbolPacks.0.adjective>TODO</AM_Fertility.symbolPacks.0.adjective>
+  <AM_Fertility.symbolPacks.0.adjective>fertile</AM_Fertility.symbolPacks.0.adjective>
 
   <!-- EN: fertile -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Fertility.symbolPacks.0.member>TODO</AM_Fertility.symbolPacks.0.member>
+  <AM_Fertility.symbolPacks.0.member>fertile</AM_Fertility.symbolPacks.0.member>
 
   <!-- EN: Progenitor -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Fertility.symbolPacks.1.ideoName>TODO</AM_Fertility.symbolPacks.1.ideoName>
+  <AM_Fertility.symbolPacks.1.ideoName>géniteur</AM_Fertility.symbolPacks.1.ideoName>
 
   <!-- EN: creation -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Fertility.symbolPacks.1.theme>TODO</AM_Fertility.symbolPacks.1.theme>
+  <AM_Fertility.symbolPacks.1.theme>création</AM_Fertility.symbolPacks.1.theme>
 
   <!-- EN: progenitor -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Fertility.symbolPacks.1.adjective>TODO</AM_Fertility.symbolPacks.1.adjective>
+  <AM_Fertility.symbolPacks.1.adjective>géniteur</AM_Fertility.symbolPacks.1.adjective>
 
   <!-- EN: progenitor -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Fertility.symbolPacks.1.member>TODO</AM_Fertility.symbolPacks.1.member>
+  <AM_Fertility.symbolPacks.1.member>géniteur</AM_Fertility.symbolPacks.1.member>
 
   <!-- EN: Gestation -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Fertility.symbolPacks.2.ideoName>TODO</AM_Fertility.symbolPacks.2.ideoName>
+  <AM_Fertility.symbolPacks.2.ideoName>gestation</AM_Fertility.symbolPacks.2.ideoName>
 
   <!-- EN: gestation -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Fertility.symbolPacks.2.theme>TODO</AM_Fertility.symbolPacks.2.theme>
+  <AM_Fertility.symbolPacks.2.theme>gestation</AM_Fertility.symbolPacks.2.theme>
 
   <!-- EN: gestational -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Fertility.symbolPacks.2.adjective>TODO</AM_Fertility.symbolPacks.2.adjective>
+  <AM_Fertility.symbolPacks.2.adjective>gestationnel</AM_Fertility.symbolPacks.2.adjective>
 
   <!-- EN: gestator -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Fertility.symbolPacks.2.member>TODO</AM_Fertility.symbolPacks.2.member>
+  <AM_Fertility.symbolPacks.2.member>porteur</AM_Fertility.symbolPacks.2.member>
 
   <!-- EN: Reproduction -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Fertility.symbolPacks.3.ideoName>TODO</AM_Fertility.symbolPacks.3.ideoName>
+  <AM_Fertility.symbolPacks.3.ideoName>reproduction</AM_Fertility.symbolPacks.3.ideoName>
 
   <!-- EN: reproduction -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Fertility.symbolPacks.3.theme>TODO</AM_Fertility.symbolPacks.3.theme>
+  <AM_Fertility.symbolPacks.3.theme>reproduction</AM_Fertility.symbolPacks.3.theme>
 
   <!-- EN: reproductive -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Fertility.symbolPacks.3.adjective>TODO</AM_Fertility.symbolPacks.3.adjective>
+  <AM_Fertility.symbolPacks.3.adjective>reproducteur</AM_Fertility.symbolPacks.3.adjective>
 
   <!-- EN: reproducer -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Fertility.symbolPacks.3.member>TODO</AM_Fertility.symbolPacks.3.member>
+  <AM_Fertility.symbolPacks.3.member>reproducteur</AM_Fertility.symbolPacks.3.member>
 
   <!-- EN: vampire hunting -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_VampireHunting.label>TODO</AM_VampireHunting.label>
+  <AM_VampireHunting.label>chasse aux vampires</AM_VampireHunting.label>
 
   <!-- EN: We refuse to tolerate the predations of the sanguophages. These parasitic creatures thrive on the suffering of others, spreading their cursed condition like a plague. Our mission is clear: track them, eliminate them, and ensure their kind finds no safe haven under the stars. -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_VampireHunting.description>TODO</AM_VampireHunting.description>
+  <AM_VampireHunting.description>Nous refusons de tolérer les prédations des sanguophages. Ces créatures parasites se nourrissent de la souffrance d'autrui et propagent leur condition maudite comme une peste. Notre mission est claire : les traquer, les éliminer et veiller à ce que leur engeance ne trouve aucun refuge sous les étoiles.</AM_VampireHunting.description>
 
   <!-- EN: 
     <li>memeAdjective->righteous</li>
@@ -173,21 +173,21 @@
    -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <AM_VampireHunting.generalRules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>memeAdjective-&gt;juste</li>
+    <li>memeAdjective-&gt;zélé</li>
+    <li>memeAdjective-&gt;purificateur</li>
+    <li>memeAdjective-&gt;inflexible</li>
+    <li>memeAdjective-&gt;vengeur</li>
+    <li>memeHyphenPrefix-&gt;sang</li>
+    <li>memeHyphenPrefix-&gt;chasseur</li>
+    <li>memeConcept-&gt;la purge</li>
+    <li>memeConcept-&gt;la rédemption</li>
+    <li>memeConcept-&gt;la purification</li>
+    <li>memeLeaderNoun-&gt;inquisiteur</li>
+    <li>memeLeaderNoun-&gt;exorciste</li>
+    <li>memeLeaderNoun-&gt;tueur</li>
+    <li>memeLeaderNoun-&gt;purificateur</li>
+    <li>memeLeaderNoun-&gt;gardien</li>
   </AM_VampireHunting.generalRules.rulesStrings>
 
   <!-- EN: 
@@ -216,32 +216,32 @@
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <!-- Conserver tels quels : [deity0_name] [memberNamePlural] [altarName] [place_summary] [place_name] [founderName] [founder_possessive] [founder_pronoun] [inTheEnd] -->
   <AM_VampireHunting.descriptionMaker.rules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>creation(tag=meme_SanguophageHunting)        -&gt;[deity0_name] posa les yeux sur les sanguophages maudits et proclama : « Ces créatures sont un affront à la vie même. Elles doivent être purgées pour rétablir l'équilibre. »</li>
+    <li>episode(uses=1,tag=meme_SanguophageHunting)  -&gt;[deity0_name] dit aux [memberNamePlural] : « Traquez les sanguophages partout où ils se cachent. Leur soif de sang souille le caractère sacré de la création. »</li>
+    <li>intro(tag=meme_SanguophageHunting)           -&gt;Les [memberNamePlural] construisirent un [altarName] solennel sur [place_summary] [place_name], où ils jurèrent de purger la terre des sanguophages.</li>
+    <li>conflict(tag=meme_SanguophageHunting)        -&gt;Les sanguophages exercèrent des représailles contre les fidèles de [deity0_name], mais les [memberNamePlural] tinrent bon et jurèrent de mettre fin à leur règne de terreur.</li>
+    <li>founderJoin(tag=meme_SanguophageHunting)     -&gt;[deity0_name] ordonna à [founderName] de se dresser contre les sanguophages, les nommant fléau de l'existence mortelle.</li>
+    <li>victory(tag=meme_SanguophageHunting)         -&gt;[founderName] mena une croisade contre les sanguophages, les vainquit et assura aux fidèles une paix durable.</li>
+    <li>setup(tag=meme_SanguophageHunting)           -&gt;Notre fondateur, [founderName], était un visionnaire qui voyait le danger des sanguophages dans son monde. [founder_pronoun] rassembla ses disciples et entreprit d'éradiquer cette menace parasite.</li>
+    <li>story(uses=1,tag=meme_SanguophageHunting)    -&gt;Les disciples de [founderName] consignèrent ses tactiques et ses stratégies, transmettant l'art de la chasse aux sanguophages de génération en génération.</li>
+    <li>lessonIntro(tag=meme_SanguophageHunting)         -&gt;En toutes mes années à traquer les sanguophages, une vérité s'est imposée :</li>
+    <li>lesson(tag=meme_SanguophageHunting)              -&gt;ces créatures ne peuvent pas coexister avec l'humanité et doivent être éradiquées pour la sécurité de tous</li>
+    <li>lessonReinforcement(tag=meme_SanguophageHunting) -&gt;Ce n'est qu'en restant unis et en agissant que nous pourrons nous protéger de la menace sanguophage.</li>
+    <li>archistBasis(tag=meme_SanguophageHunting)    -&gt;Les archotechs n'ont aucune tolérance envers les sanguophages. Leur nature parasite est l'antithèse de la perfection.</li>
+    <li>archistFact(tag=meme_SanguophageHunting)     -&gt;Quand les archotechs révéleront leur grand dessein, ceux qui se sont dressés contre les sanguophages seront récompensés pour leur vigilance.</li>
+    <li>archistProphecy(tag=meme_SanguophageHunting) -&gt;[inTheEnd], les archotechs élimineront tous les sanguophages et élèveront les chasseurs qui auront contribué à leur extermination.</li>
+    <li>animistFact(tag=meme_SanguophageHunting)     -&gt;Les esprits abhorrent les sanguophages, car leur soif de sang bouleverse l'ordre naturel de la vie et de la mort.</li>
+    <li>serketistProphecy(tag=meme_SanguophageHunting)-&gt;Comme les prédateurs chassent les faibles, nous devons traquer les sanguophages pour maintenir l'équilibre de l'écosystème.</li>
+    <li>chthonianProphecy(tag=meme_SanguophageHunting)-&gt;Les sanguophages sont un murmure de la folie cosmique qui menace de tous nous engloutir. En les chassant, nous privons l'abîme de ses agents.</li>
+    <li>esotericismProphecy(tag=meme_SanguophageHunting)-&gt;Les sanguophages convoitent des secrets qui ne leur étaient pas destinés. En mettant fin à leur existence, nous préservons le savoir sacré de l'invisible.</li>
+    <li>eschatologismFact(tag=meme_SanguophageHunting)-&gt;Les sanguophages annoncent la fin. Pour retarder l'apocalypse, nous devons éteindre leurs lignées maudites.</li>
+    <li>introMemo(tag=meme_SanguophageHunting)-&gt;Il m'est revenu que certains d'entre vous évitent les missions de chasse aux sanguophages. Rappel : personne n'est dispensé de protéger notre colonie. Souvenez-vous : le travail d'équipe tient les parasites à distance !</li>
+    <li>alienistProphecy(tag=meme_SanguophageHunting)-&gt;Nous capturerons et étudierons ces créatures pour apprendre d'elles, et peut-être découvrir un meilleur moyen de mettre fin à la menace des sanguophages.</li>
   </AM_VampireHunting.descriptionMaker.rules.rulesStrings>
 
   <!-- EN: Sanguophage Hunters -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_VampireHunting.symbolPacks.0.ideoName>TODO</AM_VampireHunting.symbolPacks.0.ideoName>
+  <AM_VampireHunting.symbolPacks.0.ideoName>chasseurs de sanguophages</AM_VampireHunting.symbolPacks.0.ideoName>
 
   <!-- EN: hunt -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
@@ -257,15 +257,15 @@
 
   <!-- EN: The Blood Purge -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_VampireHunting.symbolPacks.1.ideoName>TODO</AM_VampireHunting.symbolPacks.1.ideoName>
+  <AM_VampireHunting.symbolPacks.1.ideoName>la purge du sang</AM_VampireHunting.symbolPacks.1.ideoName>
 
   <!-- EN: purification -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_VampireHunting.symbolPacks.1.theme>TODO</AM_VampireHunting.symbolPacks.1.theme>
+  <AM_VampireHunting.symbolPacks.1.theme>purification</AM_VampireHunting.symbolPacks.1.theme>
 
   <!-- EN: purifying -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_VampireHunting.symbolPacks.1.adjective>TODO</AM_VampireHunting.symbolPacks.1.adjective>
+  <AM_VampireHunting.symbolPacks.1.adjective>purificateur</AM_VampireHunting.symbolPacks.1.adjective>
 
   <!-- EN: purifier -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
@@ -274,18 +274,18 @@
 
   <!-- EN: Vampire Bane -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_VampireHunting.symbolPacks.2.ideoName>TODO</AM_VampireHunting.symbolPacks.2.ideoName>
+  <AM_VampireHunting.symbolPacks.2.ideoName>fléau des vampires</AM_VampireHunting.symbolPacks.2.ideoName>
 
   <!-- EN: bane -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_VampireHunting.symbolPacks.2.theme>TODO</AM_VampireHunting.symbolPacks.2.theme>
+  <AM_VampireHunting.symbolPacks.2.theme>fléau</AM_VampireHunting.symbolPacks.2.theme>
 
   <!-- EN: baneful -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_VampireHunting.symbolPacks.2.adjective>TODO</AM_VampireHunting.symbolPacks.2.adjective>
+  <AM_VampireHunting.symbolPacks.2.adjective>funeste</AM_VampireHunting.symbolPacks.2.adjective>
 
   <!-- EN: banisher -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_VampireHunting.symbolPacks.2.member>TODO</AM_VampireHunting.symbolPacks.2.member>
+  <AM_VampireHunting.symbolPacks.2.member>banisseur</AM_VampireHunting.symbolPacks.2.member>
 
 </LanguageData>

@@ -3,12 +3,12 @@
 
   <!-- EN: vow of nonviolence -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_NonViolence.label>TODO</AM_NonViolence.label>
+  <AM_NonViolence.label>vœu de non-violence</AM_NonViolence.label>
 
   <!-- EN: We are committed to bringing about a world of peace, harmony, laughter, and love. We take this vow to be nonviolent in our thoughts, our speech, and our actions.\n\n<color=#33d733>This is a very challenging meme, as ALL colonists of this ideoligion will be incapable of combat, and can only defend themselves in three ways: traps, turrets, and having a multi-ideo colony with some "defenders" who don't share the same values.</color>\n\n<color=#c79fef>Extreme version of the Pacifist meme.</color> -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <!-- Conserver tels quels : <color=#33d733> </color> <color=#c79fef> -->
-  <AM_NonViolence.description>TODO</AM_NonViolence.description>
+  <AM_NonViolence.description>Nous nous engageons à faire advenir un monde de paix, d'harmonie, de rires et d'amour. Nous faisons le vœu d'être non violents dans nos pensées, nos paroles et nos actes.\n\n&lt;color=#33d733&gt;Ce mème est très exigeant : TOUS les colons de cette idéoligion seront incapables de combattre et ne pourront se défendre que de trois façons : les pièges, les tourelles, et une colonie à plusieurs idéoligions avec des « défenseurs » qui ne partagent pas les mêmes valeurs.&lt;/color&gt;\n\n&lt;color=#c79fef&gt;Version extrême du mème pacifiste.&lt;/color&gt;</AM_NonViolence.description>
 
   <!-- EN: 
     <li>memeAdjective->nonviolent</li>
@@ -20,12 +20,12 @@
    -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <AM_NonViolence.generalRules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>memeAdjective-&gt;non violent</li>
+    <li>memeAdjective-&gt;pacifique</li>
+    <li>memeAdjective-&gt;harmonieux</li>
+    <li>memeLeaderNoun-&gt;objecteur de conscience</li>
+    <li>memeMoralist-&gt;résistant passif</li>
+    <li>memeConcept-&gt;la non-violence</li>
   </AM_NonViolence.generalRules.rulesStrings>
 
   <!-- EN: 
@@ -56,54 +56,54 @@
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <!-- Conserver tels quels : [deity0_name] [deity0_possessive] [place_summary] [place_name] [memberNamePlural] [foeLeader] [foeLeader_pronoun] [deity0_pronoun] [foeLeader_possessive] [founderName] [founder_pronoun] [founder_possessive] [inTheEnd] [itIsSaid] -->
   <AM_NonViolence.descriptionMaker.rules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>creation(tag=meme_NonViolence)        -&gt;[deity0_name] fit prêter à tous ses fidèles un vœu solennel de non-violence.</li>
+    <li>episode(uses=1,tag=meme_NonViolence)  -&gt;S'adressant aux croyants, [deity0_name] déclara : « La violence est le péché suprême. Mieux vaut être massacré que lever la main sur un autre être humain. »</li>
+    <li>intro(tag=meme_NonViolence)           -&gt;[place_summary] [place_name] était sans cesse en proie aux conflits. Les [memberNamePlural] étaient constamment assiégés par de terribles fauteurs de guerre, ce qui attristait profondément [deity0_name].</li>
+    <li>conflict(tag=meme_NonViolence)        -&gt;[deity0_name] fut témoin des assauts incessants d'un terrible [foeLeader], un chef de guerre qui préparait toujours quelque violence.</li>
+    <li>founderJoin(tag=meme_NonViolence)     -&gt;Lassé de toute cette violence, [deity0_name] emplit le [foeLeader] de son amour, et son cœur changea aussitôt. Dès lors, le [foeLeader] prit un nouveau nom comme porte-parole de [deity0_name] : [founderName] le Non-Violent.</li>
+    <li>victory(tag=meme_NonViolence)         -&gt;[founderName] nous fit tous comprendre que l'amour est la seule voie, et nous prêtâmes tous un vœu solennel de non-violence.</li>
+    <li>setup(tag=meme_NonViolence)           -&gt;[founderName] était moine. [founder_pronoun] passa des décennies à enseigner qu'un monde de paix, d'harmonie, de rires et d'amour ne peut naître que du rejet total de la violence, sous toutes ses formes.</li>
+    <li>story(uses=1,tag=meme_NonViolence)    -&gt;[founderName] comprenait mieux que quiconque que la violence est un poison pour l'âme, et que nous devons refuser de riposter face à la provocation et à la violence.</li>
+    <li>lessonIntro(tag=meme_NonViolence)         -&gt;Les anciens sages de la Terre avaient entièrement raison. Ils nous apprennent que</li>
+    <li>lesson(tag=meme_NonViolence)              -&gt;un monde de paix, d'harmonie, de rires et d'amour ne peut naître que du rejet total de la violence, sous toutes ses formes</li>
+    <li>lessonReinforcement(tag=meme_NonViolence) -&gt;Nous devons refuser de riposter face à la provocation et à la violence.</li>
+    <li>archistBasis(tag=meme_NonViolence)    -&gt;Les archotechs sont de purs esprits, et ils n'en sont pas arrivés là en imposant leur volonté aux autres.</li>
+    <li>archistFact(tag=meme_NonViolence)     -&gt;La violence est par nature odieuse aux esprits évolués : c'est le dernier recours des faibles d'esprit.</li>
+    <li>archistProphecy(tag=meme_NonViolence) -&gt;[inTheEnd], seuls ceux qui refusent de riposter face à la provocation et à la violence seront prêts à transcender.</li>
+    <li>animistBasis(tag=meme_NonViolence)    -&gt;Les esprits nous enseignent qu'un monde de paix, d'harmonie, de rires et d'amour ne peut naître que du rejet total de la violence, sous toutes ses formes.</li>
+    <li>animistFact(tag=meme_NonViolence)     -&gt;Nourrir l'esprit de la violence est insensé et vain, car la violence est le péché suprême.</li>
+    <li>animistProphecy(tag=meme_NonViolence) -&gt;[itIsSaid] seuls ceux qui refusent de riposter face à la provocation et à la violence seront prêts à communier avec les esprits.</li>
+    <li>serketistProphecy(tag=meme_NonViolence)-&gt;[itIsSaid] nous comprendrons qu'une ruche de paix, d'harmonie, de rires et d'amour ne peut naître que du rejet total de la violence, sous toutes ses formes.</li>
+    <li>chthonianProphecy(tag=meme_NonViolence)-&gt;La violence n'est que nourriture pour ces entités anciennes, car elles se repaissent de la terreur. Nous devons refuser de riposter face à leur provocation et à leur violence.</li>
+    <li>esotericismProphecy(tag=meme_NonViolence)-&gt;Le savoir occulte ne peut entrer dans un esprit occupé par la violence et la discorde. La violence est un poison pour l'âme, et nous devons refuser de riposter face à la provocation et à la violence.</li>
+    <li>eschatologismFact(tag=meme_NonViolence)-&gt;Pourtant, nous ne sommes pas des tueurs. Si nous devenons des meurtriers, en quoi valons-nous mieux que cet univers maudit ? Nous serons témoins de l'apocalypse à venir, mais nous ne porterons pas les armes qui rendront sa justice.</li>
+    <li>introMemo(tag=meme_NonViolence)-&gt;Nous vous rappelons que le séminaire en ligne obligatoire de gestion de la colère a été reporté à mardi prochain. Souvenez-vous : dans cette entreprise, nous nous engageons à faire advenir un monde de paix, d'harmonie, de rires et d'amour !</li>
+    <li>alienistProphecy(tag=meme_NonViolence)-&gt;Ces créatures égarées sont des êtres innocents. Nous ne sommes pas des tueurs, et nous ferions peut-être mieux de les laisser tranquilles.</li>
   </AM_NonViolence.descriptionMaker.rules.rulesStrings>
 
   <!-- EN: Nonviolence -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_NonViolence.symbolPacks.0.ideoName>TODO</AM_NonViolence.symbolPacks.0.ideoName>
+  <AM_NonViolence.symbolPacks.0.ideoName>non-violence</AM_NonViolence.symbolPacks.0.ideoName>
 
   <!-- EN: nonviolence -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_NonViolence.symbolPacks.0.theme>TODO</AM_NonViolence.symbolPacks.0.theme>
+  <AM_NonViolence.symbolPacks.0.theme>non-violence</AM_NonViolence.symbolPacks.0.theme>
 
   <!-- EN: nonviolent -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_NonViolence.symbolPacks.0.adjective>TODO</AM_NonViolence.symbolPacks.0.adjective>
+  <AM_NonViolence.symbolPacks.0.adjective>non violent</AM_NonViolence.symbolPacks.0.adjective>
 
   <!-- EN: pacifist -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_NonViolence.symbolPacks.0.member>TODO</AM_NonViolence.symbolPacks.0.member>
+  <AM_NonViolence.symbolPacks.0.member>pacifiste</AM_NonViolence.symbolPacks.0.member>
 
   <!-- EN: youth -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Youth.label>TODO</AM_Youth.label>
+  <AM_Youth.label>jeunesse</AM_Youth.label>
 
   <!-- EN: The future of the world belongs to the youth, and it is from the youth and not from the old that the fire of life will warm and enlighten the world. -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Youth.description>TODO</AM_Youth.description>
+  <AM_Youth.description>L'avenir du monde appartient à la jeunesse, et c'est de la jeunesse et non des anciens que le feu de la vie viendra réchauffer et éclairer le monde.</AM_Youth.description>
 
   <!-- EN: 
     <li>memeAdjective->young</li>
@@ -115,12 +115,12 @@
    -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <AM_Youth.generalRules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>memeAdjective-&gt;jeune</li>
+    <li>memeAdjective-&gt;juvénile</li>
+    <li>memeAdjective-&gt;jeunot</li>
+    <li>memeConcept-&gt;l'âge</li>
+    <li>memeHyphenPrefix-&gt;jeune</li>
+    <li>memeLeaderNoun-&gt;cadet</li>
   </AM_Youth.generalRules.rulesStrings>
 
   <!-- EN: 
@@ -151,45 +151,45 @@
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <!-- Conserver tels quels : [deity0_name] [deity0_possessive] [place_summary] [place_name] [memberNamePlural] [foeLeader] [founderName] [foeLeader_possessive] [founder_pronoun] [inTheEnd] [itIsSaid] -->
   <AM_Youth.descriptionMaker.rules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>creation(tag=meme_Youth)        -&gt;[deity0_name] s'adressa à ses fidèles : « On n'a qu'une jeunesse dans la vie. »</li>
+    <li>episode(uses=1,tag=meme_Youth)  -&gt;Suivant les enseignements de [deity0_name], nous avons honoré notre jeunesse, en plaçant ses besoins au-dessus de ceux des autres.</li>
+    <li>intro(tag=meme_Youth)           -&gt;Sur [place_summary] [place_name], les [memberNamePlural] bâtirent une gigantesque nurserie, pour que les jeunes puissent passer leurs premières années en paix.</li>
+    <li>conflict(tag=meme_Youth)        -&gt;Un vieux [foeLeader], jaloux de la sagesse des fidèles de [deity0_name], tenta de répandre une peste mortelle qui ne touchait que les enfants.</li>
+    <li>founderJoin(tag=meme_Youth)     -&gt;[founderName], grand scientifique, mit au point un remède en un temps record, sauvant ainsi de nombreuses vies.</li>
+    <li>victory(tag=meme_Youth)         -&gt;Le [foeLeader] fut emprisonné, et son histoire servira à jamais d'avertissement contre ceux qui veulent nier le caractère sacré de la jeunesse.</li>
+    <li>setup(tag=meme_Youth)           -&gt;[founderName] était sociologue sur un monde avancé. [founder_pronoun] conseillait toujours aux jeunes de ne pas se laisser influencer ni contraindre par leurs aînés, d'avoir leurs propres opinions et choix politiques, et le courage de choisir le bon chef.</li>
+    <li>story(uses=1,tag=meme_Youth)    -&gt;[founderName] créa ainsi une grande école de pensée, où la richesse de la jeunesse est toujours respectée et prise en compte.</li>
+    <li>lessonIntro(tag=meme_Youth)         -&gt;Le plus jeune homme jamais choisi comme chef de notre communauté m'a un jour enseigné l'histoire de la civilisation : comment les vieux déclarent la guerre, mais c'est la jeunesse qui doit combattre et mourir. Il m'amenait à comprendre que</li>
+    <li>lesson(tag=meme_Youth)              -&gt;nous voulons que notre héritage repose sur la jeunesse. Nous voulons transmettre le savoir à la jeune génération et contribuer à changer la donne</li>
+    <li>lessonReinforcement(tag=meme_Youth) -&gt;Les bonnes habitudes prises dans la jeunesse font toute la différence.</li>
+    <li>archistBasis(tag=meme_Youth)    -&gt;Les archotechs sont des êtres suprêmes, qui existent au-delà de concepts comme l'âge et le temps.</li>
+    <li>archistFact(tag=meme_Youth)     -&gt;Tourbillonnant dans un vortex de temps infini, leur sagesse dépasse de loin tout ce qu'un simple humain peut atteindre, mais ils furent humains à leurs débuts.</li>
+    <li>archistProphecy(tag=meme_Youth) -&gt;[inTheEnd], les archotechs ne laisseront transcender que les plus jeunes d'entre nous, car nous leur rappelons leurs propres origines.</li>
+    <li>animistBasis(tag=meme_Youth)    -&gt;Les esprits apprécient la vitalité plus que tout, car seuls ceux qui sont vraiment vivants peuvent bien communiquer avec eux.</li>
+    <li>animistFact(tag=meme_Youth)     -&gt;Nos enfants, avec leur énergie infinie, serviront de passerelle vers le monde des esprits.</li>
+    <li>animistProphecy(tag=meme_Youth) -&gt;[itIsSaid] les plus vifs de nos enfants communieront un jour pleinement avec les esprits et ne feront plus qu'un avec eux.</li>
+    <li>serketistProphecy(tag=meme_Youth)-&gt;[itIsSaid] nous deviendrons aussi éternels que la plus grande des fourmilières. D'une vitalité et d'une exubérance sans mesure.</li>
+    <li>chthonianProphecy(tag=meme_Youth)-&gt;Les entités indicibles sont anciennes et sages au-delà de toute imagination, et nous ne sommes que des enfants à leurs yeux. Peut-être l'innocence de la jeunesse nous protégera-t-elle de leur attention indésirable.</li>
+    <li>esotericismProphecy(tag=meme_Youth)-&gt;Un tel savoir occulte ne s'acquiert qu'avec le temps et l'étude. Seuls les plus jeunes d'entre nous auront assez de temps dans leur vie pour percer la barrière entre la réalité et les royaumes au-delà.</li>
+    <li>eschatologismFact(tag=meme_Youth)-&gt;Nous honorerons notre jeunesse, car le chemin vers la fin des temps sera long et ardu, et seuls les jeunes pourront en être témoins avant de succomber à leur tour à l'âge.</li>
+    <li>introMemo(tag=meme_Youth)-&gt;Nous avons le plaisir de vous informer que nous avons décidé d'assouplir les anciennes règles sur l'âge minimum des employés. S'il marche, il peut travailler !</li>
+    <li>alienistProphecy(tag=meme_Youth)-&gt;Ces pauvres créations égarées de l'humanité sont un bel exemple de vitalité et d'exubérance sans mesure.</li>
   </AM_Youth.descriptionMaker.rules.rulesStrings>
 
   <!-- EN: Youth -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Youth.symbolPacks.0.ideoName>TODO</AM_Youth.symbolPacks.0.ideoName>
+  <AM_Youth.symbolPacks.0.ideoName>jeunesse</AM_Youth.symbolPacks.0.ideoName>
 
   <!-- EN: youth -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Youth.symbolPacks.0.theme>TODO</AM_Youth.symbolPacks.0.theme>
+  <AM_Youth.symbolPacks.0.theme>jeunesse</AM_Youth.symbolPacks.0.theme>
 
   <!-- EN: young -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Youth.symbolPacks.0.adjective>TODO</AM_Youth.symbolPacks.0.adjective>
+  <AM_Youth.symbolPacks.0.adjective>jeune</AM_Youth.symbolPacks.0.adjective>
 
   <!-- EN: young one -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Youth.symbolPacks.0.member>TODO</AM_Youth.symbolPacks.0.member>
+  <AM_Youth.symbolPacks.0.member>jeune</AM_Youth.symbolPacks.0.member>
 
 </LanguageData>

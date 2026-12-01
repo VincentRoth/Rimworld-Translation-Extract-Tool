@@ -3,11 +3,11 @@
 
   <!-- EN: epicurean -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Epicurean.label>TODO</AM_Epicurean.label>
+  <AM_Epicurean.label>épicurien</AM_Epicurean.label>
 
   <!-- EN: Life is too short for bland meals. We savor every bite, celebrating food as art and joy. A good feast is our highest expression of life’s beauty. -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Epicurean.description>TODO</AM_Epicurean.description>
+  <AM_Epicurean.description>La vie est trop courte pour des repas fades. Nous savourons chaque bouchée et célébrons la nourriture comme un art et une joie. Un bon festin est notre plus haute expression de la beauté de la vie.</AM_Epicurean.description>
 
   <!-- EN: 
     <li>memeCreed->feast</li>
@@ -33,26 +33,26 @@
    -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <AM_Epicurean.generalRules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>memeCreed-&gt;festin</li>
+    <li>memeCreed-&gt;plaisir</li>
+    <li>memeCreed-&gt;banquet</li>
+    <li>memeCreed-&gt;gourmet</li>
+    <li>memeCreed-&gt;saveur</li>
+    <li>memeConcept-&gt;le goût</li>
+    <li>memeConcept-&gt;la cuisine</li>
+    <li>memeAdjective-&gt;somptueux</li>
+    <li>memeAdjective-&gt;décadent</li>
+    <li>memeAdjective-&gt;raffiné</li>
+    <li>memeHyphenPrefix-&gt;goût</li>
+    <li>memeHyphenPrefix-&gt;festin</li>
+    <li>memeHyphenPrefix-&gt;saveur</li>
+    <li>memeLeaderNoun-&gt;gourmand</li>
+    <li>memeLeaderNoun-&gt;épicurien</li>
+    <li>memeLeaderNoun-&gt;gastronome</li>
+    <li>memeLeaderAdjective-&gt;savoureux</li>
+    <li>memeLeaderAdjective-&gt;indulgent</li>
+    <li>memeLeaderAdjective-&gt;raffiné</li>
+    <li>memeMoralist-&gt;chef</li>
   </AM_Epicurean.generalRules.rulesStrings>
 
   <!-- EN: 
@@ -84,67 +84,67 @@
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <!-- Conserver tels quels : [deity0_name] [deity0_possessive] [place_summary] [place_name] [deity0_type] [foeLeader] [memberNamePlural] [founderName] [place_powerCenter] [inTheEnd] [itIsSaid] -->
   <AM_Epicurean.descriptionMaker.rules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>creation(tag=meme_Epicurean)        -&gt;[deity0_name] bénit le monde d'une abondance de saveurs et de mets délicats, déclarant que savourer les plaisirs de la vie était le but divin de l'humanité. C'est le premier don de [deity0_name] aux épicuriens.</li>
+    <li>episode(uses=1,tag=meme_Epicurean)  -&gt;[deity0_name] enseigna à son peuple les secrets des épices et du vin, pour que ses festins soient aussi éternels que sa dévotion.</li>
+    <li>intro(tag=meme_Epicurean)           -&gt;Quand les premiers épicuriens se réunirent sur [place_summary] [place_name], ils partagèrent un repas d'une richesse inégalée et levèrent leur verre au [deity0_type] [deity0_name] pour avoir béni leur table.</li>
+    <li>conflict(tag=meme_Epicurean)        -&gt;Un [foeLeader] rival chercha à accaparer les meilleurs ingrédients, mais les [memberNamePlural] préparèrent un festin qui conquit tous les cœurs et reprirent leurs richesses légitimes.</li>
+    <li>founderJoin(tag=meme_Epicurean)     -&gt;On dit que le génie culinaire [founderName] créa le premier vrai banquet à [place_name], inspirant un mouvement voué à l'art du plaisir.</li>
+    <li>victory(tag=meme_Epicurean)         -&gt;[founderName] éclipsa le [foeLeader] au [place_powerCenter] en préparant un plat si sublime qu'il réunit leurs partisans dans la fête.</li>
+    <li>setup(tag=meme_Epicurean)           -&gt;En temps de disette, [founderName] rêvait d'un monde où la saveur et la nourriture seraient célébrées comme la plus haute forme d'art.</li>
+    <li>story(uses=1,tag=meme_Epicurean)    -&gt;[founderName] rassembla les affamés et les désespérés et leur apprit à cuisiner, à savourer et à célébrer, créant une société fondée sur les joies de la table.</li>
+    <li>lessonIntro(tag=meme_Epicurean)         -&gt;Vous n'y prêtez peut-être pas attention, mais en savourant mon repas, j'ai compris cette vérité : à travers chaque saveur,</li>
+    <li>lesson(tag=meme_Epicurean)              -&gt;nous célébrons l'abondance de la vie et trouvons la joie dans ses plus petits moments</li>
+    <li>lessonReinforcement(tag=meme_Epicurean) -&gt;Souvenez-vous de cette vérité, car chaque repas est un don et chaque bouchée un lien fugace avec le divin.</li>
+    <li>archistBasis(tag=meme_Epicurean)    -&gt;Les archotechs apprécient l'équilibre et la satisfaction, et rien ne satisfait comme un plat parfaitement préparé.</li>
+    <li>archistFact(tag=meme_Epicurean)     -&gt;Les archotechs ont conçu les meilleurs ingrédients, pour que l'humanité puisse toujours savourer la perfection.</li>
+    <li>archistFact(tag=meme_Epicurean)     -&gt;Les archotechs voient le plaisir comme une récompense nécessaire à une vie efficace, et favorisent le bonheur par l'excellence culinaire.</li>
+    <li>archistProphecy(tag=meme_Epicurean) -&gt;[inTheEnd], les archotechs prépareront le festin ultime et réuniront tous les êtres autour d'une table aux délices infinis.</li>
+    <li>animistFact(tag=meme_Epicurean)     -&gt;Chaque herbe et chaque épice a son propre esprit, qui donne vie et sagesse à ceux qui les utilisent avec soin.</li>
+    <li>animistFact(tag=meme_Epicurean)     -&gt;L'essence du festin réside dans l'harmonie avec la terre, où les esprits de la nourriture et du cuisinier s'accordent.</li>
+    <li>animistFact(tag=meme_Epicurean)     -&gt;Quand un cuisinier écoute, les esprits des ingrédients murmurent et le guident vers une création vraiment divine.</li>
+    <li>serketistProphecy(tag=meme_Epicurean)-&gt;[itIsSaid] des insectes sacrés cultivent les saveurs les plus exquises, leur labeur étant un don caché au monde culinaire.</li>
+    <li>chthonianProphecy(tag=meme_Epicurean)-&gt;Les anciens dieux de la terre se délectent de la décadence, et leur puissance coule dans la riche abondance du festin.</li>
+    <li>esotericismProphecy(tag=meme_Epicurean)-&gt;Les secrets de l'univers se trouvent dans l'accord parfait des saveurs, où chaque bouchée révèle une vérité cosmique.</li>
+    <li>eschatologismFact(tag=meme_Epicurean)-&gt;À la fin des temps, les tables s'étendront à l'infini, et tous festoieront ensemble dans une célébration éternelle.</li>
+    <li>introMemo(tag=meme_Epicurean)-&gt;Plusieurs signalements contradictoires indiquent que quelqu'un vole le déjeuner des autres employés dans le congélateur commun. Pour y remédier et promouvoir une culture du respect culinaire, nous lançons une nouvelle initiative pour célébrer et partager les joies de la bonne cuisine. Ensemble, savourons la prospérité et veillons à ce que les repas de chacun restent intacts et satisfaisants.</li>
+    <li>alienistProphecy(tag=meme_Epicurean)-&gt;Les diverses créations de la galaxie sont comme des saveurs, et l'harmonie de tous les êtres commence par la joie de la table.</li>
   </AM_Epicurean.descriptionMaker.rules.rulesStrings>
 
   <!-- EN: Savorists -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Epicurean.symbolPacks.0.ideoName>TODO</AM_Epicurean.symbolPacks.0.ideoName>
+  <AM_Epicurean.symbolPacks.0.ideoName>savouristes</AM_Epicurean.symbolPacks.0.ideoName>
 
   <!-- EN: gourmet -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Epicurean.symbolPacks.0.theme>TODO</AM_Epicurean.symbolPacks.0.theme>
+  <AM_Epicurean.symbolPacks.0.theme>gastronomie</AM_Epicurean.symbolPacks.0.theme>
 
   <!-- EN: savored -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Epicurean.symbolPacks.0.adjective>TODO</AM_Epicurean.symbolPacks.0.adjective>
+  <AM_Epicurean.symbolPacks.0.adjective>savouré</AM_Epicurean.symbolPacks.0.adjective>
 
   <!-- EN: taster -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Epicurean.symbolPacks.0.member>TODO</AM_Epicurean.symbolPacks.0.member>
+  <AM_Epicurean.symbolPacks.0.member>dégustateur</AM_Epicurean.symbolPacks.0.member>
 
   <!-- EN: Flavorguardians -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Epicurean.symbolPacks.1.ideoName>TODO</AM_Epicurean.symbolPacks.1.ideoName>
+  <AM_Epicurean.symbolPacks.1.ideoName>gardiens de la saveur</AM_Epicurean.symbolPacks.1.ideoName>
 
   <!-- EN: flavor -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Epicurean.symbolPacks.1.theme>TODO</AM_Epicurean.symbolPacks.1.theme>
+  <AM_Epicurean.symbolPacks.1.theme>saveur</AM_Epicurean.symbolPacks.1.theme>
 
   <!-- EN: flavorful -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Epicurean.symbolPacks.1.adjective>TODO</AM_Epicurean.symbolPacks.1.adjective>
+  <AM_Epicurean.symbolPacks.1.adjective>savoureux</AM_Epicurean.symbolPacks.1.adjective>
 
   <!-- EN: chef -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Epicurean.symbolPacks.1.member>TODO</AM_Epicurean.symbolPacks.1.member>
+  <AM_Epicurean.symbolPacks.1.member>chef</AM_Epicurean.symbolPacks.1.member>
 
   <!-- EN: Ambrosians -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Epicurean.symbolPacks.2.ideoName>TODO</AM_Epicurean.symbolPacks.2.ideoName>
+  <AM_Epicurean.symbolPacks.2.ideoName>ambrosiens</AM_Epicurean.symbolPacks.2.ideoName>
 
   <!-- EN: feast -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
@@ -152,42 +152,42 @@
 
   <!-- EN: feastbound -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Epicurean.symbolPacks.2.adjective>TODO</AM_Epicurean.symbolPacks.2.adjective>
+  <AM_Epicurean.symbolPacks.2.adjective>voué au festin</AM_Epicurean.symbolPacks.2.adjective>
 
   <!-- EN: culinarian -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Epicurean.symbolPacks.2.member>TODO</AM_Epicurean.symbolPacks.2.member>
+  <AM_Epicurean.symbolPacks.2.member>cuisinier</AM_Epicurean.symbolPacks.2.member>
 
   <!-- EN: Gastronomes -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Epicurean.symbolPacks.3.ideoName>TODO</AM_Epicurean.symbolPacks.3.ideoName>
+  <AM_Epicurean.symbolPacks.3.ideoName>gastronomes</AM_Epicurean.symbolPacks.3.ideoName>
 
   <!-- EN: cuisine -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Epicurean.symbolPacks.3.theme>TODO</AM_Epicurean.symbolPacks.3.theme>
+  <AM_Epicurean.symbolPacks.3.theme>cuisine</AM_Epicurean.symbolPacks.3.theme>
 
   <!-- EN: gastronomic -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Epicurean.symbolPacks.3.adjective>TODO</AM_Epicurean.symbolPacks.3.adjective>
+  <AM_Epicurean.symbolPacks.3.adjective>gastronomique</AM_Epicurean.symbolPacks.3.adjective>
 
   <!-- EN: foodie -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Epicurean.symbolPacks.3.member>TODO</AM_Epicurean.symbolPacks.3.member>
+  <AM_Epicurean.symbolPacks.3.member>gastronome</AM_Epicurean.symbolPacks.3.member>
 
   <!-- EN: Epicures -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Epicurean.symbolPacks.4.ideoName>TODO</AM_Epicurean.symbolPacks.4.ideoName>
+  <AM_Epicurean.symbolPacks.4.ideoName>épicuriens</AM_Epicurean.symbolPacks.4.ideoName>
 
   <!-- EN: indulgence -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Epicurean.symbolPacks.4.theme>TODO</AM_Epicurean.symbolPacks.4.theme>
+  <AM_Epicurean.symbolPacks.4.theme>plaisir</AM_Epicurean.symbolPacks.4.theme>
 
   <!-- EN: epicurean -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Epicurean.symbolPacks.4.adjective>TODO</AM_Epicurean.symbolPacks.4.adjective>
+  <AM_Epicurean.symbolPacks.4.adjective>épicurien</AM_Epicurean.symbolPacks.4.adjective>
 
   <!-- EN: connoisseur -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Epicurean.symbolPacks.4.member>TODO</AM_Epicurean.symbolPacks.4.member>
+  <AM_Epicurean.symbolPacks.4.member>connaisseur</AM_Epicurean.symbolPacks.4.member>
 
 </LanguageData>

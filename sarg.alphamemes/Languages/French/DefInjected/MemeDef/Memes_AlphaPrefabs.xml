@@ -3,11 +3,11 @@
 
   <!-- EN: prefab preference -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_PrefabPreference.label>TODO</AM_PrefabPreference.label>
+  <AM_PrefabPreference.label>culte du préfabriqué</AM_PrefabPreference.label>
 
   <!-- EN: Opting for precision in urban development, we favor the swift integration of prefabricated structures for our city. Rather than traditional construction, we choose ready-made buildings for homes, workshops, and leisure spots. This approach enables us to expedite the city-building process, providing accessible and inclusive spaces for everyone's needs. -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_PrefabPreference.description>TODO</AM_PrefabPreference.description>
+  <AM_PrefabPreference.description>Par souci de précision dans l'urbanisme, nous privilégions l'intégration rapide de structures préfabriquées dans notre cité. Plutôt que la construction traditionnelle, nous choisissons des bâtiments clés en main pour nos maisons, nos ateliers et nos lieux de loisir. Cette approche nous permet d'accélérer la construction de la cité et d'offrir à chacun des espaces accessibles et adaptés à ses besoins.</AM_PrefabPreference.description>
 
   <!-- EN: 
     <li>memeAdjective->practical</li>
@@ -19,12 +19,12 @@
    -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <AM_PrefabPreference.generalRules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>memeAdjective-&gt;pratique</li>
+    <li>memeAdjective-&gt;pragmatique</li>
+    <li>memeAdjective-&gt;fonctionnel</li>
+    <li>memeLeaderNoun-&gt;organisateur</li>
+    <li>memeMoralist-&gt;planificateur</li>
+    <li>memeConcept-&gt;le sens pratique</li>
   </AM_PrefabPreference.generalRules.rulesStrings>
 
   <!-- EN: 
@@ -54,44 +54,44 @@
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <!-- Conserver tels quels : [deity0_name] [deity0_possessive] [place_summary] [place_name] [memberNamePlural] [foeLeader] [foeLeader_possessive] [foeSoldiers] [place_personalWeapon] [place_job] [founderName] [founder_pronoun] [founder_possessive] [inTheEnd] [itIsSaid] -->
   <AM_PrefabPreference.descriptionMaker.rules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>creation(tag=meme_PrefabPreference)        -&gt;[deity0_name] apprit à tous ses fidèles à être pratiques et à ne pas perdre de temps en tâches inutiles.</li>
+    <li>episode(uses=1,tag=meme_PrefabPreference)  -&gt;S'adressant aux croyants, [deity0_name] déclara : « Tu honoreras l'efficacité de l'assemblage rapide. Au royaume des préfabriqués, le temps est sacré ; bâtis donc avec rapidité et précision. »</li>
+    <li>intro(tag=meme_PrefabPreference)           -&gt;Sur [place_summary] [place_name], les [memberNamePlural] entendirent les paroles de [deity0_name] leur murmurer à travers un bâtiment bien conçu.</li>
+    <li>conflict(tag=meme_PrefabPreference)        -&gt;Un contremaître, [foeLeader], jalousait les procédés de construction automatisés des [memberNamePlural], et ses [foeSoldiers] détruisirent leurs ateliers à coups de [place_personalWeapon].</li>
+    <li>founderJoin(tag=meme_PrefabPreference)     -&gt;Un [place_job] astucieux nommé [founderName] créa un extraordinaire poste défensif préfabriqué pour avertir les [memberNamePlural] de l'approche des [foeSoldiers].</li>
+    <li>victory(tag=meme_PrefabPreference)         -&gt;[founderName] reçut de [deity0_name] un savoir technologique divin et s'en servit pour reproduire le poste défensif préfabriqué, ce qui permit de vaincre les [foeSoldiers].</li>
+    <li>setup(tag=meme_PrefabPreference)           -&gt;[founderName] était ingénieur. [founder_pronoun] passa des décennies à apprendre aux autres à embrasser la diversité de la conception : qu'aucune structure n'exclue personne, et que chaque préfabriqué porte la marque de l'inclusion et accueille chacun entre ses murs préétablis.</li>
+    <li>story(uses=1,tag=meme_PrefabPreference)    -&gt;[founderName] comprenait mieux que quiconque qu'il faut renoncer à la tentation de la personnalisation inutile, car la force et l'harmonie des créations préfabriquées résident dans la simplicité.</li>
+    <li>lessonIntro(tag=meme_PrefabPreference)         -&gt;Les anciens bâtisseurs de la Terre avaient entièrement raison. Ils nous apprennent que</li>
+    <li>lesson(tag=meme_PrefabPreference)              -&gt;il faut utiliser les matériaux avec sagesse, car au royaume des préfabriqués, la durabilité est la pierre angulaire d'une construction efficace</li>
+    <li>lessonReinforcement(tag=meme_PrefabPreference) -&gt;Nous devons rechercher l'élégance fonctionnelle plutôt que les ornements inutiles.</li>
+    <li>archistBasis(tag=meme_PrefabPreference)    -&gt;Les archotechs nous montrent que chaque édifice doit s'adapter aux divers schémas de données de ses habitants, dans un mélange harmonieux de fonctionnalité et d'adaptabilité.</li>
+    <li>archistFact(tag=meme_PrefabPreference)     -&gt;La fusion de l'esthétique et de la fonction est essentielle.</li>
+    <li>archistProphecy(tag=meme_PrefabPreference) -&gt;[inTheEnd], seuls ceux qui auront doté leurs structures de mécanismes d'auto-apprentissage, capables de s'adapter et d'évoluer en permanence selon les besoins changeants des êtres conscients du nexus urbain, seront prêts à transcender.</li>
+    <li>animistBasis(tag=meme_PrefabPreference)    -&gt;Invoquez les esprits rapides pour bâtir nos demeures. Que le rythme de l'invisible guide nos mains pour bâtir vite des abris qui résonnent avec les battements du cœur de la terre.</li>
+    <li>animistFact(tag=meme_PrefabPreference)     -&gt;Concevez des structures qui accueillent chacun, pour que les énergies positives circulent dans chaque recoin.</li>
+    <li>animistProphecy(tag=meme_PrefabPreference) -&gt;[itIsSaid] seuls ceux qui auront orné nos structures de symboles résonnant avec les énergies anciennes, tissant une tapisserie de sens au cœur de notre existence tribale, seront prêts à communier avec les esprits.</li>
+    <li>serketistProphecy(tag=meme_PrefabPreference)-&gt;[itIsSaid] nous comprendrons qu'il faut bâtir des abris mêlés aux exosquelettes des insectes sacrés, pour nouer un lien symbiotique qui résonne avec les battements du cœur collectif de la ruche.</li>
+    <li>chthonianProphecy(tag=meme_PrefabPreference)-&gt;Nous adopterons une esthétique indicible dans nos constructions et invoquerons les énergies cosmiques pour imprégner nos structures de l'autre monde et créer des merveilles d'architecture.</li>
+    <li>esotericismProphecy(tag=meme_PrefabPreference)-&gt;Nous imprégnerons de sagesse occulte les fondations mêmes de nos demeures. Nous graverons des symboles ésotériques et des runes mystiques dans leur architecture, pour forger des structures qui résonnent avec les énergies arcaniques des royaumes invisibles.</li>
+    <li>eschatologismFact(tag=meme_PrefabPreference)-&gt;Nous préparerons chaque demeure à la fin inévitable. Bâtissons des abris comme des sanctuaires contre le cataclysme à venir, où les échos du destin résonnent dans chaque pierre, à la fois témoignage et refuge face à l'apocalypse imminente.</li>
+    <li>introMemo(tag=meme_PrefabPreference)-&gt;Notez-le dans vos agendas : la nouvelle gamme de préfabriqués de l'entreprise est désormais disponible à l'achat pour tous les services. Merci d'adresser une demande au bureau d'approvisionnement le plus proche, sans oublier le formulaire A12-B pour accélérer la procédure.</li>
   </AM_PrefabPreference.descriptionMaker.rules.rulesStrings>
 
   <!-- EN: Prefabrication -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_PrefabPreference.symbolPacks.0.ideoName>TODO</AM_PrefabPreference.symbolPacks.0.ideoName>
+  <AM_PrefabPreference.symbolPacks.0.ideoName>préfabrication</AM_PrefabPreference.symbolPacks.0.ideoName>
 
   <!-- EN: prefabrication -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_PrefabPreference.symbolPacks.0.theme>TODO</AM_PrefabPreference.symbolPacks.0.theme>
+  <AM_PrefabPreference.symbolPacks.0.theme>préfabrication</AM_PrefabPreference.symbolPacks.0.theme>
 
   <!-- EN: prefabricated -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_PrefabPreference.symbolPacks.0.adjective>TODO</AM_PrefabPreference.symbolPacks.0.adjective>
+  <AM_PrefabPreference.symbolPacks.0.adjective>préfabriqué</AM_PrefabPreference.symbolPacks.0.adjective>
 
   <!-- EN: builder -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_PrefabPreference.symbolPacks.0.member>TODO</AM_PrefabPreference.symbolPacks.0.member>
+  <AM_PrefabPreference.symbolPacks.0.member>bâtisseur</AM_PrefabPreference.symbolPacks.0.member>
 
 </LanguageData>

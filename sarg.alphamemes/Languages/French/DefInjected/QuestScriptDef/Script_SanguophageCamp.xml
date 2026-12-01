@@ -17,17 +17,17 @@
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [camp] [discovered] -->
   <AM_OpportunitySite_SanguophageCamp.questNameRules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>questName(priority=1)-&gt;[camp] [discovered]</li>
+    <li>camp-&gt;Camp de sanguophages</li>
+    <li>camp-&gt;Antre de sanguophages</li>
+    <li>camp-&gt;Repaire de sanguophages</li>
+    <li>camp-&gt;Mausolée de sanguophages</li>
+    <li>discovered-&gt;découvert</li>
+    <li>discovered-&gt;trouvé</li>
+    <li>discovered-&gt;localisé</li>
+    <li>discovered-&gt;mis au jour</li>
+    <li>discovered-&gt;débusqué</li>
+    <li>discovered-&gt;déterré</li>
   </AM_OpportunitySite_SanguophageCamp.questNameRules.rulesStrings>
 
   <!-- EN: 
@@ -36,7 +36,7 @@
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [map_definite] -->
   <AM_OpportunitySite_SanguophageCamp.questDescriptionRules.rulesStrings>
-    <li>TODO</li>
+    <li>questDescription(askerIsNull==true)-&gt;Nos pisteurs ont découvert des empreintes qui semblent mener à un camp de sanguophages niché près de [map_definite]. La zone présente des signes d'activité récente, et le camp semble construit autour d'une vieille crypte. Ces créatures sont un danger pour tous, et leur repaire pourrait renfermer des reliques ou une technologie précieuses à récupérer. Attendez-vous à de la résistance : les sanguophages ne céderont pas leur bastion sans se battre.</li>
   </AM_OpportunitySite_SanguophageCamp.questDescriptionRules.rulesStrings>
 
   <!-- EN: Quest expired: [resolvedQuestName] -->
@@ -47,6 +47,6 @@
   <!-- EN: Intercepted communications indicate the sanguophage camp has seemingly vanished without a trace. The quest [resolvedQuestName] has expired. -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [resolvedQuestName] -->
-  <AM_OpportunitySite_SanguophageCamp.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>TODO</AM_OpportunitySite_SanguophageCamp.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
+  <AM_OpportunitySite_SanguophageCamp.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>Des communications interceptées indiquent que le camp de sanguophages a apparemment disparu sans laisser de trace. La quête « [resolvedQuestName] » a expiré.</AM_OpportunitySite_SanguophageCamp.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
 
 </LanguageData>

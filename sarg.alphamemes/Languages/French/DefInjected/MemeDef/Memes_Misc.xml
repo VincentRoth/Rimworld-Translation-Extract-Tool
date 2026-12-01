@@ -3,11 +3,11 @@
 
   <!-- EN: artist -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Artist.label>TODO</AM_Artist.label>
+  <AM_Artist.label>artiste</AM_Artist.label>
 
   <!-- EN: Art is unquestionably one of the purest and highest elements in human happiness. It trains the mind through the eye, and the eye through the mind. As the sun colours flowers, so does art colour life. -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Artist.description>TODO</AM_Artist.description>
+  <AM_Artist.description>L'art est sans conteste l'un des éléments les plus purs et les plus élevés du bonheur humain. Il forme l'esprit par l'œil, et l'œil par l'esprit. Comme le soleil colore les fleurs, l'art colore la vie.</AM_Artist.description>
 
   <!-- EN: 
     <li>memeAdjective->artistic</li>
@@ -21,14 +21,14 @@
    -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <AM_Artist.generalRules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>memeAdjective-&gt;artistique</li>
+    <li>memeAdjective-&gt;créatif</li>
+    <li>memeAdjective-&gt;imaginatif</li>
+    <li>memeAdjective-&gt;expressif</li>
+    <li>memeAdjective-&gt;esthétique</li>
+    <li>memeLeaderNoun-&gt;sculpteur</li>
+    <li>memeMoralist-&gt;critique d'art</li>
+    <li>memeConcept-&gt;l'art</li>
   </AM_Artist.generalRules.rulesStrings>
 
   <!-- EN: 
@@ -59,29 +59,29 @@
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <!-- Conserver tels quels : [deity0_name] [deity0_possessive] [deity0_objective] [place_summary] [place_name] [foeLeader] [foeLeader_possessive] [founderName] [founder_pronoun] [founder_possessive] [inTheEnd] [itIsSaid] -->
   <AM_Artist.descriptionMaker.rules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>creation(tag=meme_Artist)        -&gt;[deity0_name] apprit à tous ses fidèles à peindre, écrire et sculpter, car toutes ces activités lui étaient sacrées.</li>
+    <li>episode(uses=1,tag=meme_Artist)  -&gt;S'adressant à ses croyants, [deity0_name] déclara : « Tout enfant est un artiste. Le problème, c'est de rester un artiste en grandissant. »</li>
+    <li>intro(tag=meme_Artist)           -&gt;[place_summary] [place_name] était renommé pour ses collections d'art raffiné dédiées à [deity0_name].</li>
+    <li>conflict(tag=meme_Artist)        -&gt;Un [foeLeader] avide, voulant accroître ses richesses déjà indécentes, voulut vendre toutes les œuvres d'art pour s'en débarrasser.</li>
+    <li>founderJoin(tag=meme_Artist)     -&gt;[deity0_name] inspira à notre fondateur, [founderName], une créativité incroyable, et une œuvre d'une qualité si merveilleuse fut créée que le [foeLeader] fondit en larmes, ému par sa beauté.</li>
+    <li>victory(tag=meme_Artist)         -&gt;[founderName] nous fit tous comprendre que l'art nous permet de nous trouver et de nous perdre en même temps.</li>
+    <li>setup(tag=meme_Artist)           -&gt;[founderName] était peintre, souvent comparé aux grands artistes de la Vieille Terre. [founder_pronoun] passa des décennies à perfectionner son style et fut considéré comme un véritable maître.</li>
+    <li>story(uses=1,tag=meme_Artist)    -&gt;[founderName] comprenait mieux que quiconque que l'art n'est pas ce que l'on voit, mais ce que l'on donne à voir aux autres.</li>
+    <li>lessonIntro(tag=meme_Artist)         -&gt;Il suffit d'étudier l'histoire ancienne de l'art pour comprendre que</li>
+    <li>lesson(tag=meme_Artist)              -&gt;on ne fait pas d'erreurs, seulement de joyeux petits accidents</li>
+    <li>lessonReinforcement(tag=meme_Artist) -&gt;L'art n'est pas ce que l'on voit, mais ce que l'on donne à voir aux autres.</li>
+    <li>archistBasis(tag=meme_Artist)    -&gt;Les archotechs sont pure créativité. Des esprits immaculés à la capacité d'imagination infinie.</li>
+    <li>archistFact(tag=meme_Artist)     -&gt;Rien n'est plus méprisable aux yeux des archotechs qu'une personne qui ne crée rien de nouveau.</li>
+    <li>archistProphecy(tag=meme_Artist) -&gt;[inTheEnd], seuls ceux qui auront embrassé leur part créative seront prêts à transcender.</li>
+    <li>animistBasis(tag=meme_Artist)    -&gt;L'esprit de la créativité est l'un des plus puissants, car il régit tout ce qui touche à l'imagination humaine.</li>
+    <li>animistFact(tag=meme_Artist)     -&gt;L'acte de créer est sacré pour les esprits.</li>
+    <li>animistProphecy(tag=meme_Artist) -&gt;[itIsSaid] seuls ceux qui auront embrassé leur part créative seront prêts à communier avec les esprits.</li>
+    <li>serketistProphecy(tag=meme_Artist)-&gt;[itIsSaid] nous créerons des motifs complexes représentant la myriade de variantes de nos insectes bien-aimés.</li>
+    <li>chthonianProphecy(tag=meme_Artist)-&gt;Seul un vrai artiste connaît l'anatomie réelle du terrible et la physiologie de la peur : les lignes et proportions exactes qui éveillent les instincts latents ou les souvenirs héréditaires de l'effroi, et les contrastes de couleurs et effets de lumière propres à réveiller le sens endormi de l'étrange.</li>
+    <li>esotericismProphecy(tag=meme_Artist)-&gt;Qui sait quels motifs secrets se cachent derrière ces mystères arcaniques ? Nous créerons de merveilleuses œuvres d'art et les étudierons pour découvrir ce qui se trouve au-delà.</li>
+    <li>eschatologismFact(tag=meme_Artist)-&gt;Tout acte de création est d'abord un acte de destruction.</li>
+    <li>introMemo(tag=meme_Artist)-&gt;Pourriez-vous *s'il vous plaît* revoir les problèmes d'ordinateurs du service artistique ? Je crois qu'ils ont installé quelque chose qu'ils n'auraient pas dû...</li>
+    <li>alienistProphecy(tag=meme_Artist)-&gt;Ces créatures égarées sont une source infinie de créativité. Nous représenterons leurs innombrables formes dans notre art.</li>
   </AM_Artist.descriptionMaker.rules.rulesStrings>
 
   <!-- EN: Art -->
@@ -94,20 +94,20 @@
 
   <!-- EN: artistic -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Artist.symbolPacks.0.adjective>TODO</AM_Artist.symbolPacks.0.adjective>
+  <AM_Artist.symbolPacks.0.adjective>artistique</AM_Artist.symbolPacks.0.adjective>
 
   <!-- EN: artist -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Artist.symbolPacks.0.member>TODO</AM_Artist.symbolPacks.0.member>
+  <AM_Artist.symbolPacks.0.member>artiste</AM_Artist.symbolPacks.0.member>
 
   <!-- EN: madness -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Madness.label>TODO</AM_Madness.label>
+  <AM_Madness.label>folie</AM_Madness.label>
 
   <!-- EN: A setback of the heart is often one floor above you, onomatopoeia as a weapon of mental destruction. Are the roosters fighting?! I hope not! All turtles are stupid.\n\n<color=#33d733>*ahem* The non-crazy part... This meme is based around getting huge bonuses after mental breaks... At the expense of having mental breaks quite often. Powerful... if you can get around the crazed shenanigans.</color> -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <!-- Conserver tels quels : <color=#33d733> </color> -->
-  <AM_Madness.description>TODO</AM_Madness.description>
+  <AM_Madness.description>Un revers du cœur se trouve souvent à l'étage au-dessus, l'onomatopée comme arme de destruction mentale. Les coqs se battent ?! J'espère que non ! Toutes les tortues sont stupides.\n\n&lt;color=#33d733&gt;*hum* La partie pas folle... Ce mème repose sur d'énormes bonus après les crises mentales... au prix de crises mentales assez fréquentes. Puissant... si vous supportez les extravagances délirantes.&lt;/color&gt;</AM_Madness.description>
 
   <!-- EN: 
     <li>memeAdjective->insane</li>
@@ -120,13 +120,13 @@
    -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <AM_Madness.generalRules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>memeAdjective-&gt;fou</li>
+    <li>memeAdjective-&gt;dément</li>
+    <li>memeAdjective-&gt;cinglé</li>
+    <li>memeLeaderNoun-&gt;fou</li>
+    <li>memeMoralist-&gt;maniaque</li>
+    <li>memeMoralist-&gt;lunatique</li>
+    <li>memeConcept-&gt;la folie</li>
   </AM_Madness.generalRules.rulesStrings>
 
   <!-- EN: 
@@ -157,54 +157,54 @@
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <!-- Conserver tels quels : [deity0_name] [deity0_possessive] [deity0_pronoun] [place_summary] [place_name] [foeLeader] [foeLeader_possessive] [founderName] [founder_pronoun] [founder_possessive] [inTheEnd] [itIsSaid] %dg -->
   <AM_Madness.descriptionMaker.rules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>creation(tag=meme_Madness)        -&gt;[deity0_name] fit face à ses fidèles et retourna leur esprit comme un gant.</li>
+    <li>episode(uses=1,tag=meme_Madness)  -&gt;S'adressant à ses croyants, [deity0_name] déclara : « Mes enfants, vous devez affronter la sale vérité sur le tricot. » Ce qui n'avait aucun rapport avec la situation, mais c'est pour cela que [deity0_name] est la divinité de la Folie.</li>
+    <li>intro(tag=meme_Madness)           -&gt;[place_summary] [place_name] était un lieu où régnait la folie, pour la gloire de [deity0_name].</li>
+    <li>conflict(tag=meme_Madness)        -&gt;Un [foeLeader] fourbe, voulant imposer sa volonté aux fidèles de [deity0_name], tenta une attaque avec l'aide d'une puissante armée.</li>
+    <li>founderJoin(tag=meme_Madness)     -&gt;[deity0_name] inspira à notre fondateur, [founderName], une folie totale, et [founder_pronoun] attaqua seul l'immense armée. Nu.</li>
+    <li>victory(tag=meme_Madness)         -&gt;Par un coup de chance insensé, [founderName] frappa le [foeLeader] à la tête avec une pierre de jet, et le reste de l'armée ne put que regarder, stupéfait, un unique cinglé tuer à lui seul son chef. Puis, bien sûr, ils mirent [founderName] en pièces.</li>
+    <li>setup(tag=meme_Madness)           -&gt;[founderName] était une personne très sage. [founder_pronoun] avait le don de peindre des chansons et de sentir des tableaux le mardi. [founder_pronoun] adorait la pâte de limburger sauvage nappée de thé aux coquilles Saint-Jacques à température ambiante. Sans une pointe de cannelle, ce serait de la folie.</li>
+    <li>story(uses=1,tag=meme_Madness)    -&gt;[founderName] répétait toujours la même phrase, encore et encore. Et encore. Et encore : aucun homme de la Bordure n'a pas de nombril, cela prouve que tous les croyants de la Bordure sont des menteurs.</li>
+    <li>lessonIntro(tag=meme_Madness)         -&gt;Laissez-moi vous dire : la liberté d'expression académique est un sacré mensonge. Ils refusent de voir la vérité. Et la vérité, ce sont les porcs-épics. Vous devez comprendre que</li>
+    <li>lesson(tag=meme_Madness)              -&gt;il n'y a pas d'entité humaine, seulement des cubiques humains, soit 4 personnes différentes dans une rotation métamorphique à 4 coins, jamais plus d'un coin à la fois. C'est évident</li>
+    <li>lessonReinforcement(tag=meme_Madness) -&gt;La nature n'a d'autre choix que de déchaîner l'enfer sur l'ennuyeuse absence de cubes. Sachez que c'est de votre fait !</li>
+    <li>archistBasis(tag=meme_Madness)    -&gt;Tout le savoir de l'animal-mot humain est insignifiant quand on compare son monde-mot fictif aux archotechs.</li>
+    <li>archistFact(tag=meme_Madness)     -&gt;Nous les avons appelés, quelle honte. Ils étaient trop petits pour comprendre que le concave n'est qu'un état d'esprit. La physique en mouvement. Comme une cigogne.</li>
+    <li>archistProphecy(tag=meme_Madness) -&gt;[inTheEnd], il ne restera rien, mais ceux qui auront ouvert leur esprit pitoyable à la réalité des mathématiques à 6 dimensions pourront transcender.</li>
+    <li>animistBasis(tag=meme_Madness)    -&gt;Les esprits n'existent pas : ces ennuyeux salauds d'universitaires qui prêchent l'existence des esprits devraient être cloués sur une croix, parce que les esprits nous aiment. Ce sont les meilleurs.</li>
+    <li>animistFact(tag=meme_Madness)     -&gt;La foi N'EST PAS le savoir, mais l'ennui de ne pas mesurer. Les esprits le comprennent bien. Vous ne pouvez pas saisir la vraie vérité.</li>
+    <li>animistProphecy(tag=meme_Madness) -&gt;[itIsSaid] seuls ceux qui admettent que les contraires NE SONT PAS des entités seront prêts à communier avec les esprits. Peut-être !</li>
+    <li>serketistProphecy(tag=meme_Madness)-&gt;[itIsSaid] nous comprendrons que les brillants insectes-mots instruits ne peuvent sonder les plus grandes mathématiques sociales et scientifiques de la création. Mille chèvres !</li>
+    <li>chthonianProphecy(tag=meme_Madness)-&gt;Un fond de nuages bouillonnant et à demi lumineux recèlera d'ineffables suggestions d'un vague au-delà éthéré, bien plus que terrestre, et rappellera de façon effroyable l'éloignement total, l'isolement, la désolation et la mort séculaire de ce monde austral jamais foulé ni sondé.</li>
+    <li>esotericismProphecy(tag=meme_Madness)-&gt;Seules la poésie ou la folie peuvent rendre justice à ces bruits. Nous essaierons certainement les deux.</li>
+    <li>eschatologismFact(tag=meme_Madness)-&gt;Quelle mentalité de licorne ils ont : vénérer un vieux taco mort comme Dieu créateur. Il n'existe que dans l'état de mort.</li>
+    <li>introMemo(tag=meme_Madness)-&gt;Nous avons un incident récurrent : quelqu'un dans l'entreprise répond aux courriels par une longue suite de charabia illisible. Merci de vous rappeler que AAmOwdh765sh dghd//%dg gt7s65 %/s uisis 7s78s ysg ys/%/Sysy awwxoPOUPSUs yiosioIOSy ysoIYSioy soeqyy66678xnm.</li>
+    <li>alienistProphecy(tag=meme_Madness)-&gt;J'ai vu le visage de ces créatures, et elles me fixaient. Je sentais leur regard. Même les yeux fermés, je voyais encore leurs yeux, comme des points rouges brillants qui me brûlaient la rétine. Tellement excitant !</li>
   </AM_Madness.descriptionMaker.rules.rulesStrings>
 
   <!-- EN: Madness -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Madness.symbolPacks.0.ideoName>TODO</AM_Madness.symbolPacks.0.ideoName>
+  <AM_Madness.symbolPacks.0.ideoName>folie</AM_Madness.symbolPacks.0.ideoName>
 
   <!-- EN: madness -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Madness.symbolPacks.0.theme>TODO</AM_Madness.symbolPacks.0.theme>
+  <AM_Madness.symbolPacks.0.theme>folie</AM_Madness.symbolPacks.0.theme>
 
   <!-- EN: insane -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Madness.symbolPacks.0.adjective>TODO</AM_Madness.symbolPacks.0.adjective>
+  <AM_Madness.symbolPacks.0.adjective>fou</AM_Madness.symbolPacks.0.adjective>
 
   <!-- EN: dement -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Madness.symbolPacks.0.member>TODO</AM_Madness.symbolPacks.0.member>
+  <AM_Madness.symbolPacks.0.member>dément</AM_Madness.symbolPacks.0.member>
 
   <!-- EN: sadist -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Sadist.label>TODO</AM_Sadist.label>
+  <AM_Sadist.label>sadique</AM_Sadist.label>
 
   <!-- EN: There is nothing more sublime than inflicting pain upon others, to watch another's life wane and witness their soul leave behind a discarded husk. -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Sadist.description>TODO</AM_Sadist.description>
+  <AM_Sadist.description>Il n'y a rien de plus sublime que d'infliger la douleur aux autres, de voir une vie décliner et d'assister au départ d'une âme qui laisse derrière elle une enveloppe vide.</AM_Sadist.description>
 
   <!-- EN: 
     <li>memeAdjective->sadist</li>
@@ -218,14 +218,14 @@
    -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <AM_Sadist.generalRules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>memeAdjective-&gt;sadique</li>
+    <li>memeAdjective-&gt;cruel</li>
+    <li>memeAdjective-&gt;impitoyable</li>
+    <li>memeAdjective-&gt;pervers</li>
+    <li>memeAdjective-&gt;sans pitié</li>
+    <li>memeLeaderNoun-&gt;porteur de douleur</li>
+    <li>memeMoralist-&gt;psychopathe</li>
+    <li>memeConcept-&gt;la douleur</li>
   </AM_Sadist.generalRules.rulesStrings>
 
   <!-- EN: 
@@ -256,87 +256,87 @@
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <!-- Conserver tels quels : [deity0_name] [deity0_pronoun] [deity0_possessive] [place_summary] [place_name] [foeLeader] [foeLeader_possessive] [foeSoldiers] [founderName] [relic0_name] [founder_pronoun] [inTheEnd] [itIsSaid] -->
   <AM_Sadist.descriptionMaker.rules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>creation(tag=meme_Sadist)        -&gt;[deity0_name] était sans pitié. [deity0_pronoun] ordonna que tous les apostats et les hérétiques soient écorchés vifs, jusqu'à ce que la cacophonie de leurs hurlements d'agonie soit le seul bruit audible.</li>
+    <li>episode(uses=1,tag=meme_Sadist)  -&gt;S'adressant à ses croyants, [deity0_name] déclara : « Voir souffrir fait du bien, faire souffrir encore plus. »</li>
+    <li>intro(tag=meme_Sadist)           -&gt;[place_summary] [place_name] luisait du sang séché qui avait coulé des crucifiés, témoignage de la gloire de [deity0_name].</li>
+    <li>conflict(tag=meme_Sadist)        -&gt;Un [foeLeader] enragé, voulant libérer ceux qui devaient être exécutés au nom de [deity0_name], tenta une attaque avec l'aide de ses nombreux [foeSoldiers].</li>
+    <li>founderJoin(tag=meme_Sadist)     -&gt;[deity0_name] confia à notre fondateur, [founderName], la relique [relic0_name], et [founder_pronoun] s'en servit pour rallier une force incroyable et résister à l'assaut.</li>
+    <li>victory(tag=meme_Sadist)         -&gt;Le massacre fut divin. [founderName] abattit d'innombrables ennemis, et les corbeaux se repurent des monceaux de leurs cadavres pourrissants pendant des semaines.</li>
+    <li>setup(tag=meme_Sadist)           -&gt;[founderName] comprit que la douleur est la grande libératrice. Ce n'est qu'en faisant souffrir les autres que l'on a du pouvoir sur eux. Le goût du tourment est pour certains ce que l'attrait du gain est pour d'autres.</li>
+    <li>story(uses=1,tag=meme_Sadist)    -&gt;[founderName] répétait toujours la même leçon, encore et encore : certaines âmes peuvent sembler dures aux autres, mais ce n'est qu'une façon, connue d'elles seules, d'aimer et de ressentir plus profondément.</li>
+    <li>lessonIntro(tag=meme_Sadist)         -&gt;C'est seulement par la douleur que l'on parvient au plaisir. Vous devez comprendre que</li>
+    <li>lesson(tag=meme_Sadist)              -&gt;pour connaître la vertu, il faut d'abord se familiariser avec le vice</li>
+    <li>lessonReinforcement(tag=meme_Sadist) -&gt;Tous les principes moraux universels sont de vaines chimères.</li>
+    <li>archistBasis(tag=meme_Sadist)    -&gt;Les archotechs comprennent que la douleur n'est qu'un moyen. La torture est simplement la voie parfaite pour libérer une âme de son enveloppe mortelle.</li>
+    <li>archistFact(tag=meme_Sadist)     -&gt;Pour atteindre leur état suprême d'esprits parfaits, les archotechs ont dû infliger des douleurs exquises à tous ceux qui se dressaient sur leur chemin.</li>
+    <li>archistProphecy(tag=meme_Sadist) -&gt;[inTheEnd], seuls ceux qui auront laissé leurs ennemis mutilés et brisés pourront transcender.</li>
+    <li>animistBasis(tag=meme_Sadist)    -&gt;Les esprits comprennent que la douleur n'est qu'un moyen. La torture est simplement la voie parfaite pour libérer une âme de son enveloppe mortelle.</li>
+    <li>animistFact(tag=meme_Sadist)     -&gt;Pour atteindre leur état suprême d'esprits purs, les esprits ont dû infliger des douleurs exquises à tous ceux qui se dressaient sur leur chemin.</li>
+    <li>animistProphecy(tag=meme_Sadist) -&gt;[itIsSaid] seuls ceux qui auront laissé leurs ennemis mutilés et brisés seront prêts à communier avec les esprits.</li>
+    <li>serketistProphecy(tag=meme_Sadist)-&gt;[itIsSaid] nous comprendrons que les insectes ne se soucient pas des autres. Écorchez-les, mutilez-les, raclez la chair de leurs os jusqu'à ce qu'il ne reste qu'un cadavre brisé.</li>
+    <li>chthonianProphecy(tag=meme_Sadist)-&gt;Ces entités nous montrent que la douleur n'est qu'un moyen. Les délicats hurlements de la torture nous protégeront de leur attention.</li>
+    <li>esotericismProphecy(tag=meme_Sadist)-&gt;Nous percerons ces secrets arcaniques par tous les moyens nécessaires. Peut-être découvrirons-nous une pièce du puzzle dans les hurlements terrifiés d'une victime de la torture.</li>
+    <li>eschatologismFact(tag=meme_Sadist)-&gt;Le monde entier sera recouvert des cadavres écrasés de nos ennemis. Leur sang remplira les océans et leurs hurlements terrifiés couvriront le bruit du vent.</li>
+    <li>introMemo(tag=meme_Sadist)-&gt;Nous avons le plaisir d'annoncer que l'entreprise acquise la semaine dernière a vu tous ses actifs entièrement liquidés. Les actifs corporels comme le... capital humain, si vous voyez ce que je veux dire.</li>
+    <li>alienistProphecy(tag=meme_Sadist)-&gt;Ces « choses » n'existent que pour recevoir notre rage débordante. Nous les tuerons toutes.</li>
   </AM_Sadist.descriptionMaker.rules.rulesStrings>
 
   <!-- EN: Sadist -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Sadist.symbolPacks.0.ideoName>TODO</AM_Sadist.symbolPacks.0.ideoName>
+  <AM_Sadist.symbolPacks.0.ideoName>sadisme</AM_Sadist.symbolPacks.0.ideoName>
 
   <!-- EN: sadism -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Sadist.symbolPacks.0.theme>TODO</AM_Sadist.symbolPacks.0.theme>
+  <AM_Sadist.symbolPacks.0.theme>sadisme</AM_Sadist.symbolPacks.0.theme>
 
   <!-- EN: sadist -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Sadist.symbolPacks.0.adjective>TODO</AM_Sadist.symbolPacks.0.adjective>
+  <AM_Sadist.symbolPacks.0.adjective>sadique</AM_Sadist.symbolPacks.0.adjective>
 
   <!-- EN: sadist -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Sadist.symbolPacks.0.member>TODO</AM_Sadist.symbolPacks.0.member>
+  <AM_Sadist.symbolPacks.0.member>sadique</AM_Sadist.symbolPacks.0.member>
 
   <!-- EN: Ruthless -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Sadist.symbolPacks.1.ideoName>TODO</AM_Sadist.symbolPacks.1.ideoName>
+  <AM_Sadist.symbolPacks.1.ideoName>impitoyabilité</AM_Sadist.symbolPacks.1.ideoName>
 
   <!-- EN: ruthlessness -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Sadist.symbolPacks.1.theme>TODO</AM_Sadist.symbolPacks.1.theme>
+  <AM_Sadist.symbolPacks.1.theme>impitoyabilité</AM_Sadist.symbolPacks.1.theme>
 
   <!-- EN: ruthless -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Sadist.symbolPacks.1.adjective>TODO</AM_Sadist.symbolPacks.1.adjective>
+  <AM_Sadist.symbolPacks.1.adjective>impitoyable</AM_Sadist.symbolPacks.1.adjective>
 
   <!-- EN: ruthless -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Sadist.symbolPacks.1.member>TODO</AM_Sadist.symbolPacks.1.member>
+  <AM_Sadist.symbolPacks.1.member>impitoyable</AM_Sadist.symbolPacks.1.member>
 
   <!-- EN: Perverse -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Sadist.symbolPacks.2.ideoName>TODO</AM_Sadist.symbolPacks.2.ideoName>
+  <AM_Sadist.symbolPacks.2.ideoName>perversion</AM_Sadist.symbolPacks.2.ideoName>
 
   <!-- EN: perversity -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Sadist.symbolPacks.2.theme>TODO</AM_Sadist.symbolPacks.2.theme>
+  <AM_Sadist.symbolPacks.2.theme>perversité</AM_Sadist.symbolPacks.2.theme>
 
   <!-- EN: perverse -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Sadist.symbolPacks.2.adjective>TODO</AM_Sadist.symbolPacks.2.adjective>
+  <AM_Sadist.symbolPacks.2.adjective>pervers</AM_Sadist.symbolPacks.2.adjective>
 
   <!-- EN: pervert -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Sadist.symbolPacks.2.member>TODO</AM_Sadist.symbolPacks.2.member>
+  <AM_Sadist.symbolPacks.2.member>pervers</AM_Sadist.symbolPacks.2.member>
 
   <!-- EN: biological defilers -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_BiologicalDefilers.label>TODO</AM_BiologicalDefilers.label>
+  <AM_BiologicalDefilers.label>profanateurs biologiques</AM_BiologicalDefilers.label>
 
   <!-- EN: For several centuries humanity has been planting the seeds of terrestrial life in a myriad of worlds. This was a mistake. One that we need to rectify.\n\n<color=#E5E54C>Gameplay effect:</color>\n - Unlocks "Despised Animal" precepts. -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <!-- Conserver tels quels : <color=#E5E54C> </color> -->
-  <AM_BiologicalDefilers.description>TODO</AM_BiologicalDefilers.description>
+  <AM_BiologicalDefilers.description>Depuis plusieurs siècles, l'humanité sème la vie terrestre dans une myriade de mondes. C'était une erreur. Une erreur que nous devons réparer.\n\n&lt;color=#E5E54C&gt;Effet en jeu :&lt;/color&gt;\n - Débloque les préceptes « Animal méprisé ».</AM_BiologicalDefilers.description>
 
   <!-- EN: 
     <li>memeAdjective->ravaging</li>
@@ -349,13 +349,13 @@
    -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <AM_BiologicalDefilers.generalRules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>memeAdjective-&gt;ravageur</li>
+    <li>memeAdjective-&gt;annihilateur</li>
+    <li>memeAdjective-&gt;éradicateur</li>
+    <li>memeAdjective-&gt;exterminateur</li>
+    <li>memeLeaderAdjective-&gt;anti-écologiste</li>
+    <li>memeConcept-&gt;l'extermination</li>
+    <li>memeConcept-&gt;l'extinction</li>
   </AM_BiologicalDefilers.generalRules.rulesStrings>
 
   <!-- EN: 
@@ -385,54 +385,54 @@
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <!-- Conserver tels quels : [deity0_name] [deity0_possessive] [place_summary] [place_name] [memberNamePlural] [foeLeader] [founderName] [foeLeader_objective] [founder_pronoun] [inTheEnd] [itIsSaid] -->
   <AM_BiologicalDefilers.descriptionMaker.rules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>creation(tag=meme_BiologicalDefilers)        -&gt;[deity0_name] s'adressa à ses fidèles : « L'humanité est allée trop loin. Je suis le seul créateur de la vie, et toutes ces... monstruosités que vous avez créées me sont obscènes. Elles doivent être éradiquées. »</li>
+    <li>episode(uses=1,tag=meme_BiologicalDefilers)  -&gt;Suivant les enseignements de [deity0_name], nous avons ratissé la galaxie à la recherche d'abominations génétiques et réduit leur nombre.</li>
+    <li>intro(tag=meme_BiologicalDefilers)           -&gt;Sur [place_summary] [place_name], les [memberNamePlural] bâtirent un gigantesque abattoir, où d'innombrables abominations génétiques furent sacrifiées pour la gloire de [deity0_name].</li>
+    <li>conflict(tag=meme_BiologicalDefilers)        -&gt;Un [foeLeader] égaré, éprouvant une compassion tordue pour ces animaux grotesques, tenta d'aller contre la volonté de [deity0_name] et de libérer ceux qui devaient être éliminés.</li>
+    <li>founderJoin(tag=meme_BiologicalDefilers)     -&gt;[founderName], grand scientifique, montra les données brutes au [foeLeader] et le convainquit que l'humanité abîmait la galaxie entière en voulant en faire une pâle imitation de la Vieille Terre.</li>
+    <li>victory(tag=meme_BiologicalDefilers)         -&gt;Le [foeLeader] finit par croire fermement aux avertissements de [deity0_name].</li>
+    <li>setup(tag=meme_BiologicalDefilers)           -&gt;[founderName] était biologiste sur un monde avancé. [founder_pronoun] contempla la ménagerie grotesque de créatures et de plantes génétiquement modifiées créées par l'humanité, et éprouva un profond dégoût. L'humanité était allée trop loin.</li>
+    <li>story(uses=1,tag=meme_BiologicalDefilers)    -&gt;[founderName] nous apprit que jouer à Dieu est obscène, et que l'humanité abîme la galaxie entière en voulant en faire une pâle imitation de la Vieille Terre.</li>
+    <li>lessonIntro(tag=meme_BiologicalDefilers)         -&gt;Le meilleur biologiste de notre communauté m'a un jour enseigné l'histoire de la manipulation génétique : comment l'humanité ensemence la galaxie depuis des siècles de créatures génétiquement modifiées tirées des animaux de la Vieille Terre. Il m'amenait à comprendre que</li>
+    <li>lesson(tag=meme_BiologicalDefilers)              -&gt;l'humanité abîme la galaxie entière en voulant en faire une pâle imitation de la Vieille Terre</li>
+    <li>lessonReinforcement(tag=meme_BiologicalDefilers) -&gt;Avons-nous déjà oublié ce qui s'est passé à Sorne ? Avons-nous oublié les mondes de marbre, vitrifiés pour contenir la menace des feralisks ?</li>
+    <li>archistBasis(tag=meme_BiologicalDefilers)    -&gt;Les archotechs sont des êtres suprêmes, et l'acte de création est à leur portée. Il devrait toutefois être hors de la nôtre.</li>
+    <li>archistFact(tag=meme_BiologicalDefilers)     -&gt;L'humanité a joué à Dieu, abîmant la galaxie entière en voulant en faire une pâle imitation de la Vieille Terre.</li>
+    <li>archistProphecy(tag=meme_BiologicalDefilers) -&gt;[inTheEnd], les archotechs ne laisseront transcender que ceux qui auront réparé ces erreurs de nos ancêtres.</li>
+    <li>animistBasis(tag=meme_BiologicalDefilers)    -&gt;Les animaux grotesques et génétiquement modifiés que les humains ont semés à travers la galaxie sont des abominations sans âme. Une insulte au monde des esprits.</li>
+    <li>animistFact(tag=meme_BiologicalDefilers)     -&gt;Se débarrasser de ces aberrations est un devoir sacré, qui plaira aux esprits.</li>
+    <li>animistProphecy(tag=meme_BiologicalDefilers) -&gt;[itIsSaid] ceux qui réparent ces erreurs de nos ancêtres communieront un jour pleinement avec les esprits et ne feront plus qu'un avec eux.</li>
+    <li>chthonianProphecy(tag=meme_BiologicalDefilers)-&gt;Les entités indicibles sont des êtres de création et de destruction perpétuelles. L'ensemencement sans fin de la vie terrestre par l'humanité est pour elles comme un phare, et en exterminant ces obscènes abominations génétiquement modifiées, nous pourrons peut-être détourner leur regard de nous pour un temps.</li>
+    <li>esotericismProphecy(tag=meme_BiologicalDefilers)-&gt;Un tel savoir occulte ne s'acquiert que par des actes de destruction. L'ensemencement sans fin de la vie terrestre par l'humanité nous offre une source de vie presque infinie, et en exterminant ces obscènes abominations génétiquement modifiées, nous pourrons peut-être regarder au-delà du voile du cosmos.</li>
+    <li>eschatologismFact(tag=meme_BiologicalDefilers)-&gt;Rien ne résistera à notre colère. Toutes les créations de l'humanité seront massacrées.</li>
+    <li>introMemo(tag=meme_BiologicalDefilers)-&gt;Nous avons le plaisir de vous informer de l'ouverture de trois nouveaux centres d'extermination sur la Bordure ! N'oubliez pas de signaler tout animal génétiquement modifié rencontré lors de vos voyages, et de programmer son élimination dans l'établissement le plus proche.</li>
+    <li>alienistProphecy(tag=meme_BiologicalDefilers)-&gt;Nous devons détruire ces formes de vie, car l'humanité est allée bien trop loin. Toute la galaxie est refaite à l'image de notre planète d'origine, et c'est obscène.</li>
   </AM_BiologicalDefilers.descriptionMaker.rules.rulesStrings>
 
   <!-- EN: Extermination -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_BiologicalDefilers.symbolPacks.0.ideoName>TODO</AM_BiologicalDefilers.symbolPacks.0.ideoName>
+  <AM_BiologicalDefilers.symbolPacks.0.ideoName>extermination</AM_BiologicalDefilers.symbolPacks.0.ideoName>
 
   <!-- EN: extermination -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_BiologicalDefilers.symbolPacks.0.theme>TODO</AM_BiologicalDefilers.symbolPacks.0.theme>
+  <AM_BiologicalDefilers.symbolPacks.0.theme>extermination</AM_BiologicalDefilers.symbolPacks.0.theme>
 
   <!-- EN: exterminating -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_BiologicalDefilers.symbolPacks.0.adjective>TODO</AM_BiologicalDefilers.symbolPacks.0.adjective>
+  <AM_BiologicalDefilers.symbolPacks.0.adjective>exterminateur</AM_BiologicalDefilers.symbolPacks.0.adjective>
 
   <!-- EN: exterminator -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_BiologicalDefilers.symbolPacks.0.member>TODO</AM_BiologicalDefilers.symbolPacks.0.member>
+  <AM_BiologicalDefilers.symbolPacks.0.member>exterminateur</AM_BiologicalDefilers.symbolPacks.0.member>
 
   <!-- EN: gauranlen supremacy -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_GauranlenSupremacy.label>TODO</AM_GauranlenSupremacy.label>
+  <AM_GauranlenSupremacy.label>suprématie Gauranlen</AM_GauranlenSupremacy.label>
 
   <!-- EN: The symbiotic relationship between humanity, gauranlen trees and their dryads is sacred. We will defend and nurture the trees, and in return they will help us protect our colony.\n\n<color=#E5E54C>Restrictions:</color>\n - This meme can only be chosen if the Tree Connection meme or the Biological Corruptors meme are chosen too.\n\n<color=#E5E54C>Gameplay effect:</color>\n - Colony will start with three Unshackled dryads. -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <!-- Conserver tels quels : <color=#E5E54C> </color> -->
-  <AM_GauranlenSupremacy.description>TODO</AM_GauranlenSupremacy.description>
+  <AM_GauranlenSupremacy.description>La relation symbiotique entre l'humanité, les arbres Gauranlen et leurs dryades est sacrée. Nous défendrons et soignerons les arbres, et en retour ils nous aideront à protéger notre colonie.\n\n&lt;color=#E5E54C&gt;Restrictions :&lt;/color&gt;\n - Ce mème ne peut être choisi qu'avec le mème « connexion aux arbres » ou le mème « corrupteurs biologiques ».\n\n&lt;color=#E5E54C&gt;Effet en jeu :&lt;/color&gt;\n - La colonie commence avec trois dryades affranchies.</AM_GauranlenSupremacy.description>
 
   <!-- EN: 
     <li>memeCreed->dryad</li>
@@ -453,21 +453,21 @@
    -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <AM_GauranlenSupremacy.generalRules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>memeCreed-&gt;dryade</li>
+    <li>memeCreed-&gt;arbre Gauranlen</li>
+    <li>memeConcept-&gt;les arbres Gauranlen</li>
+    <li>memeConcept-&gt;les dryades</li>
+    <li>memeAdjective-&gt;druidique</li>
+    <li>memeAdjective-&gt;écorcé</li>
+    <li>memeHyphenPrefix-&gt;arbre</li>
+    <li>memeHyphenPrefix-&gt;sylve</li>
+    <li>memeHyphenPrefix-&gt;dryade</li>
+    <li>memeLeaderNoun-&gt;gardien des dryades</li>
+    <li>memeLeaderNoun-&gt;arboriste</li>
+    <li>memeLeaderAdjective-&gt;vert</li>
+    <li>memeLeaderAdjective-&gt;racine</li>
+    <li>memeLeaderAdjective-&gt;canopée</li>
+    <li>memeMoralist-&gt;druide</li>
   </AM_GauranlenSupremacy.generalRules.rulesStrings>
 
   <!-- EN: 
@@ -496,36 +496,36 @@
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <!-- Conserver tels quels : [deity0_name] [place_summary] [place_name] [deity0_type] [foeLeader] [memberNamePlural] [founderName] [founder_pronoun] [founder_possessive] [foeLeader_pronoun] [inTheEnd] [itIsSaid] -->
   <AM_GauranlenSupremacy.descriptionMaker.rules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>creation(tag=meme_GauranlenSupremacy)        -&gt;[deity0_name] créa les arbres Gauranlen et les dryades, deux formes de vie symbiotiques qui partagent un lien psychique avec l'humanité.</li>
+    <li>episode(uses=1,tag=meme_GauranlenSupremacy)  -&gt;Les dryades Gauranlen sont des êtres sacrés, enfants de [deity0_name], et nous devons les honorer et les respecter.</li>
+    <li>intro(tag=meme_GauranlenSupremacy)           -&gt;Une tribu oubliée de druides anciens arriva la première sur [place_summary] [place_name] et y planta un bosquet sacré d'arbres Gauranlen pour vénérer le [deity0_type] [deity0_name].</li>
+    <li>conflict(tag=meme_GauranlenSupremacy)        -&gt;Un [foeLeader] malfaisant détruisit de nombreux arbres Gauranlen, tenant hérétiquement les dryades pour des nuisibles, et les [memberNamePlural] pleurèrent les arbres assassinés.</li>
+    <li>founderJoin(tag=meme_GauranlenSupremacy)     -&gt;Le prophète [founderName] avait un lien mystique avec les arbres et leurs dryades. [founder_pronoun] était considéré comme le meilleur druide de sa tribu.</li>
+    <li>victory(tag=meme_GauranlenSupremacy)         -&gt;[founderName] trouva le [foeLeader] et appela toutes les dryades survivantes à l'attaque. Le [foeLeader] fut submergé par d'innombrables dryades furieuses, et il ne resta que des brindilles et des branches là où il se tenait.</li>
+    <li>setup(tag=meme_GauranlenSupremacy)           -&gt;[founderName] était un grand érudit : [founder_pronoun] étudia pendant des décennies la relation symbiotique complexe entre les arbres Gauranlen et leurs dryades, ainsi que l'intrigant lien psychique qu'ils partagent avec l'humanité.</li>
+    <li>story(uses=1,tag=meme_GauranlenSupremacy)    -&gt;[founderName] avança qu'un scientifique oublié avait dû créer cette fascinante relation par bio-ingénierie il y a des siècles. Mais dans quel but ?</li>
+    <li>lessonIntro(tag=meme_GauranlenSupremacy)         -&gt;Les arbres Gauranlen sont un exemple fascinant des possibilités de la manipulation génétique des êtres vivants. En examinant leurs feuilles, j'ai su que</li>
+    <li>lesson(tag=meme_GauranlenSupremacy)              -&gt;la relation symbiotique complexe entre les arbres Gauranlen et leurs dryades ne peut pas être un phénomène naturel</li>
+    <li>lessonReinforcement(tag=meme_GauranlenSupremacy) -&gt;Il est évident que ce lien a été créé par quelque scientifique oublié, dans un but inconnu.</li>
+    <li>archistBasis(tag=meme_GauranlenSupremacy)    -&gt;La relation symbiotique complexe entre les arbres Gauranlen et leurs dryades, ainsi que leur lien psychique avec l'humanité, est sûrement l'œuvre des archotechs.</li>
+    <li>archistFact(tag=meme_GauranlenSupremacy)     -&gt;Les archotechs choisissent de s'exprimer à travers, entre toutes choses, une espèce d'arbre unique.</li>
+    <li>archistProphecy(tag=meme_GauranlenSupremacy) -&gt;[inTheEnd], les archotechs ne laisseront transcender que ceux qui sont en harmonie avec le lien psychique des arbres Gauranlen.</li>
+    <li>animistFact(tag=meme_GauranlenSupremacy)     -&gt;Certains disent que les arbres Gauranlen abritent des esprits de la nature qui suivent l'humanité de monde en monde.</li>
+    <li>animistFact(tag=meme_GauranlenSupremacy)     -&gt;La relation symbiotique complexe entre les arbres Gauranlen et leurs dryades, ainsi que leur lien psychique avec l'humanité, est sûrement l'œuvre des esprits.</li>
+    <li>serketistProphecy(tag=meme_GauranlenSupremacy)-&gt;[itIsSaid] nous créerons une ruche humaine en symbiose avec les arbres Gauranlen et leurs dryades, comme les ruches d'insectes divins qui nous inspirent.</li>
+    <li>chthonianProphecy(tag=meme_GauranlenSupremacy)-&gt;Les entités indicibles viendront pour nous, et nous ne serons pas prêts. Nous solliciterons l'aide des arbres Gauranlen et de leurs dryades, et peut-être aurons-nous ensemble une chance contre elles.</li>
+    <li>esotericismProphecy(tag=meme_GauranlenSupremacy)-&gt;La relation symbiotique complexe entre les arbres Gauranlen et leurs dryades, ainsi que l'intrigant lien psychique qu'ils partagent avec l'humanité, pourrait s'avérer une source de savoir occulte digne d'étude.</li>
+    <li>eschatologismFact(tag=meme_GauranlenSupremacy)-&gt;Nous utiliserons les arbres Gauranlen et leurs dryades pour provoquer la destruction de toute chose.</li>
+    <li>introMemo(tag=meme_GauranlenSupremacy)-&gt;Le nouvel arboretum d'arbres Gauranlen a fortement accru la productivité. Nous avons toutefois connaissance de rapports récents faisant état de dryades utilisées à des fins non prévues, comme le transport de fournitures de bureau. Rappel : de tels usages sont sanctionnés par un licenciement immédiat.</li>
   </AM_GauranlenSupremacy.descriptionMaker.rules.rulesStrings>
 
   <!-- EN: biological reconstructors -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_BiologicalReconstructors.label>TODO</AM_BiologicalReconstructors.label>
+  <AM_BiologicalReconstructors.label>reconstructeurs biologiques</AM_BiologicalReconstructors.label>
 
   <!-- EN: Life is precious, a gift from Old Earth. We shall try to replicate as much of it as possible and use it to populate the worlds of the Rim with a myriad of lifeforms. -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_BiologicalReconstructors.description>TODO</AM_BiologicalReconstructors.description>
+  <AM_BiologicalReconstructors.description>La vie est précieuse, un don de la Vieille Terre. Nous tâcherons d'en reproduire autant que possible et de peupler les mondes de la Bordure d'une myriade de formes de vie.</AM_BiologicalReconstructors.description>
 
   <!-- EN: 
     <li>memeAdjective->zoological</li>
@@ -539,14 +539,14 @@
    -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <AM_BiologicalReconstructors.generalRules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>memeAdjective-&gt;zoologique</li>
+    <li>memeAdjective-&gt;conservationniste</li>
+    <li>memeAdjective-&gt;environnementaliste</li>
+    <li>memeAdjective-&gt;vert</li>
+    <li>memeConcept-&gt;la préservation</li>
+    <li>memeHyphenPrefix-&gt;éco</li>
+    <li>memeLeaderNoun-&gt;écologiste</li>
+    <li>memeMoralist-&gt;écolo fanatique</li>
   </AM_BiologicalReconstructors.generalRules.rulesStrings>
 
   <!-- EN: 
@@ -577,54 +577,54 @@
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <!-- Conserver tels quels : [deity0_name] [deity0_possessive] [place_summary] [place_name] [memberNamePlural] [foeLeader] [founderName] [foeLeader_objective] [founder_pronoun] [inTheEnd] [itIsSaid] -->
   <AM_BiologicalReconstructors.descriptionMaker.rules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>creation(tag=meme_BiologicalReconstructors)        -&gt;[deity0_name] s'adressa à ses fidèles : « L'humanité m'honore depuis des siècles en créant toutes sortes de créatures merveilleuses. Cela me plaît. »</li>
+    <li>episode(uses=1,tag=meme_BiologicalReconstructors)  -&gt;Suivant les enseignements de [deity0_name], nous avons ratissé la galaxie à la recherche de ces merveilles génétiques, en recensant leurs multiples formes.</li>
+    <li>intro(tag=meme_BiologicalReconstructors)           -&gt;Sur [place_summary] [place_name], les [memberNamePlural] bâtirent un gigantesque zoo, où d'innombrables merveilles génétiques furent analysées pour la gloire de [deity0_name].</li>
+    <li>conflict(tag=meme_BiologicalReconstructors)        -&gt;Un [foeLeader] égaré, éprouvant une compassion tordue pour ces animaux, tenta d'aller contre la volonté de [deity0_name] et de libérer ceux qu'on étudiait dans les installations.</li>
+    <li>founderJoin(tag=meme_BiologicalReconstructors)     -&gt;[founderName], grand scientifique, montra les données brutes au [foeLeader] et le convainquit que l'humanité accomplit l'œuvre de [deity0_name] en étudiant et en recensant toutes ces créatures merveilleuses.</li>
+    <li>victory(tag=meme_BiologicalReconstructors)         -&gt;Le [foeLeader] finit par croire fermement aux avertissements de [deity0_name].</li>
+    <li>setup(tag=meme_BiologicalReconstructors)           -&gt;[founderName] était biologiste sur un monde avancé. [founder_pronoun] contempla l'incroyable variété de créatures et de plantes génétiquement modifiées créées par l'humanité, et éprouva une profonde admiration. L'humanité s'était surpassée.</li>
+    <li>story(uses=1,tag=meme_BiologicalReconstructors)    -&gt;[founderName] nous apprit que le génie génétique avait été la clé de l'expansion humaine, et que l'humanité refait la galaxie entière en paradis, à l'imitation de la Vieille Terre.</li>
+    <li>lessonIntro(tag=meme_BiologicalReconstructors)         -&gt;Le meilleur biologiste de notre communauté m'a un jour enseigné l'histoire de la manipulation génétique : comment l'humanité ensemence la galaxie depuis des siècles de créatures génétiquement modifiées tirées des animaux de la Vieille Terre. Il m'amenait à comprendre que</li>
+    <li>lesson(tag=meme_BiologicalReconstructors)              -&gt;le génie génétique a été la clé de l'expansion humaine</li>
+    <li>lessonReinforcement(tag=meme_BiologicalReconstructors) -&gt;Un univers triste et sans vie nous attendait, et nous en avons fait une vision du paradis.</li>
+    <li>archistBasis(tag=meme_BiologicalReconstructors)    -&gt;Les archotechs sont des êtres suprêmes, et l'acte de création leur est cher.</li>
+    <li>archistFact(tag=meme_BiologicalReconstructors)     -&gt;L'humanité change la galaxie sans vie en éden, et cela plaît aux archotechs.</li>
+    <li>archistProphecy(tag=meme_BiologicalReconstructors) -&gt;[inTheEnd], les archotechs ne laisseront transcender que ceux qui recensent et analysent les merveilles créées par nos ancêtres.</li>
+    <li>animistBasis(tag=meme_BiologicalReconstructors)    -&gt;Les animaux extraordinaires et génétiquement modifiés que les humains ont semés à travers la galaxie sont chers aux esprits.</li>
+    <li>animistFact(tag=meme_BiologicalReconstructors)     -&gt;Recenser et analyser les merveilles créées par nos ancêtres est un devoir sacré, qui plaira aux esprits.</li>
+    <li>animistProphecy(tag=meme_BiologicalReconstructors) -&gt;[itIsSaid] ceux qui continuent de changer la galaxie sans vie en éden communieront un jour pleinement avec les esprits et ne feront plus qu'un avec eux.</li>
+    <li>chthonianProphecy(tag=meme_BiologicalReconstructors)-&gt;Les entités indicibles sont des êtres d'une puissance destructrice infinie. L'ensemencement sans fin de la vie terrestre par l'humanité les déconcerte, et en recensant et en analysant ces créatures génétiquement modifiées, nous pourrons peut-être détourner leur regard de nous pour un temps.</li>
+    <li>esotericismProphecy(tag=meme_BiologicalReconstructors)-&gt;Un tel savoir occulte ne s'acquiert que par des actes de création. L'ensemencement sans fin de la vie terrestre par l'humanité nous offre une source de vie presque infinie, et en recensant et en analysant ces créatures génétiquement modifiées, nous pourrons peut-être regarder au-delà du voile du cosmos.</li>
+    <li>serketistProphecy(tag=meme_BiologicalReconstructors)-&gt;[itIsSaid] nous recenserons de nouvelles espèces d'insectes extraordinaires sur toute cette planète.</li>
+    <li>eschatologismFact(tag=meme_BiologicalReconstructors)-&gt;En recensant et en analysant les créatures merveilleuses créées par nos ancêtres, nous acquerrons un savoir inestimable sur ce qui rend les humains fragiles.</li>
+    <li>introMemo(tag=meme_BiologicalReconstructors)-&gt;Combien d'animaux avez-vous analysés cette semaine ? N'oubliez pas qu'il s'agit d'une entreprise : le relâchement ne sera PAS toléré.</li>
+    <li>alienistProphecy(tag=meme_BiologicalReconstructors)-&gt;Nous créerons et élèverons autant de nouvelles créatures que possible, et nous nous en servirons pour repeupler les vastes écosphères de la Bordure.</li>
   </AM_BiologicalReconstructors.descriptionMaker.rules.rulesStrings>
 
   <!-- EN: Reconstruction -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_BiologicalReconstructors.symbolPacks.0.ideoName>TODO</AM_BiologicalReconstructors.symbolPacks.0.ideoName>
+  <AM_BiologicalReconstructors.symbolPacks.0.ideoName>reconstruction</AM_BiologicalReconstructors.symbolPacks.0.ideoName>
 
   <!-- EN: ecologism -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_BiologicalReconstructors.symbolPacks.0.theme>TODO</AM_BiologicalReconstructors.symbolPacks.0.theme>
+  <AM_BiologicalReconstructors.symbolPacks.0.theme>écologisme</AM_BiologicalReconstructors.symbolPacks.0.theme>
 
   <!-- EN: ecologist -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_BiologicalReconstructors.symbolPacks.0.adjective>TODO</AM_BiologicalReconstructors.symbolPacks.0.adjective>
+  <AM_BiologicalReconstructors.symbolPacks.0.adjective>écologiste</AM_BiologicalReconstructors.symbolPacks.0.adjective>
 
   <!-- EN: eco-activist -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_BiologicalReconstructors.symbolPacks.0.member>TODO</AM_BiologicalReconstructors.symbolPacks.0.member>
+  <AM_BiologicalReconstructors.symbolPacks.0.member>éco-activiste</AM_BiologicalReconstructors.symbolPacks.0.member>
 
   <!-- EN: bulwark -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Bulwark.label>TODO</AM_Bulwark.label>
+  <AM_Bulwark.label>rempart</AM_Bulwark.label>
 
   <!-- EN: A proper defense is the only way to stay safe on the Rim. All weapons in the universe will be useless if your soldiers are dead. -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Bulwark.description>TODO</AM_Bulwark.description>
+  <AM_Bulwark.description>Une bonne défense est le seul moyen de rester en sécurité sur la Bordure. Toutes les armes de l'univers ne serviront à rien si vos soldats sont morts.</AM_Bulwark.description>
 
   <!-- EN: 
     <li>memeAdjective->protective</li>
@@ -638,14 +638,14 @@
    -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <AM_Bulwark.generalRules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>memeAdjective-&gt;protecteur</li>
+    <li>memeAdjective-&gt;blindé</li>
+    <li>memeAdjective-&gt;cuirassé</li>
+    <li>memeAdjective-&gt;renforcé</li>
+    <li>memeLeaderAdjective-&gt;bardé d'acier</li>
+    <li>memeConcept-&gt;l'armure</li>
+    <li>memeConcept-&gt;la défense</li>
+    <li>memeLeaderNoun-&gt;bastion</li>
   </AM_Bulwark.generalRules.rulesStrings>
 
   <!-- EN: 
@@ -676,54 +676,54 @@
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <!-- Conserver tels quels : [deity0_name] [deity0_possessive] [place_summary] [place_name] [memberNamePlural] [foeLeader] [foeLeader_possessive] [founderName] [foeLeader_pronoun] [foeLeader_objective] [founder_pronoun] [founder_possessive] [inTheEnd] [itIsSaid] -->
   <AM_Bulwark.descriptionMaker.rules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>creation(tag=meme_Bulwark)        -&gt;[deity0_name] s'adressa à ses fidèles : « La nuit est avancée, le jour approche. Dépouillons-nous donc des œuvres des ténèbres, et revêtons les armes de la lumière. »</li>
+    <li>episode(uses=1,tag=meme_Bulwark)  -&gt;Suivant les enseignements de [deity0_name], nous avons consacré nos armures afin de pouvoir tenir ferme contre les ruses du diable.</li>
+    <li>intro(tag=meme_Bulwark)           -&gt;Sur [place_summary] [place_name], les [memberNamePlural] bâtirent une armurerie, où d'innombrables armures étincelantes furent forgées pour la gloire de [deity0_name].</li>
+    <li>conflict(tag=meme_Bulwark)        -&gt;Un [foeLeader] avide, voulant toutes les armures pour ses propres soldats, tenta d'aller contre la volonté de [deity0_name] et de les voler toutes.</li>
+    <li>founderJoin(tag=meme_Bulwark)     -&gt;[founderName], le plus grand de nos guerriers, fut averti du plan du [foeLeader] par [deity0_name], et quand le [foeLeader] attaqua l'armurerie, un immense contingent de gardes l'attendait.</li>
+    <li>victory(tag=meme_Bulwark)         -&gt;Le [foeLeader] fut promptement jugé, reconnu coupable et exécuté pour ses crimes contre la volonté de [deity0_name].</li>
+    <li>setup(tag=meme_Bulwark)           -&gt;[founderName] était maître forgeron sur un monde médiéval. [founder_pronoun] avait vu les vaisseaux spatiaux qui se posaient parfois sur sa planète et savait que ses talents seraient bien mieux employés parmi les étoiles.</li>
+    <li>story(uses=1,tag=meme_Bulwark)    -&gt;[founderName] quitta son monde natal arriéré et répandit de nouvelles techniques de forge d'armures sur toute la Bordure.</li>
+    <li>lessonIntro(tag=meme_Bulwark)         -&gt;Le plus solide armurier de notre communauté m'a un jour enseigné l'histoire de la forge : comment une armure bien conçue peut vous sauver la vie. Il m'amenait à comprendre que</li>
+    <li>lesson(tag=meme_Bulwark)              -&gt;s'il y a des failles dans votre armure, votre adversaire les trouvera</li>
+    <li>lessonReinforcement(tag=meme_Bulwark) -&gt;La force d'âme est le maréchal de la pensée, l'armure de la volonté et le fort de la raison.</li>
+    <li>archistBasis(tag=meme_Bulwark)    -&gt;Les archotechs sont des êtres suprêmes, et leurs esprits reposent dans des forteresses imprenables, au sens physique comme au sens métaversel.</li>
+    <li>archistFact(tag=meme_Bulwark)     -&gt;Les archotechs ne nous respecteront pas si nous ne nous défendons pas correctement. La Bordure est un endroit dangereux, et ceux qui n'ont pas de défenses solides finissent brutalisés par plus forts qu'eux.</li>
+    <li>archistProphecy(tag=meme_Bulwark) -&gt;[inTheEnd], les archotechs ne laisseront transcender que ceux qui savent se défendre correctement.</li>
+    <li>animistBasis(tag=meme_Bulwark)    -&gt;Les esprits apprécient la force. Mais pas seulement la force brute : ils apprécient ceux qui ont la force de savoir se défendre.</li>
+    <li>animistFact(tag=meme_Bulwark)     -&gt;Les esprits ne nous respecteront pas si nous ne nous défendons pas correctement.</li>
+    <li>animistProphecy(tag=meme_Bulwark) -&gt;[itIsSaid] ceux qui résistent à tous les assauts communieront un jour pleinement avec les esprits et ne feront plus qu'un avec eux.</li>
+    <li>chthonianProphecy(tag=meme_Bulwark)-&gt;Les entités indicibles qui nous entourent nous assailliront sans cesse pour affaiblir notre détermination. Nous serons un bastion qui résiste à leur assaut.</li>
+    <li>esotericismProphecy(tag=meme_Bulwark)-&gt;Un tel savoir occulte a de la valeur pour beaucoup, qui tenteront de nous le voler. Ce n'est qu'en nous défendant correctement que nous résisterons à leurs lâches avancées.</li>
+    <li>serketistProphecy(tag=meme_Bulwark)-&gt;[itIsSaid] nous nous défendrons comme les insectes, couverts de merveilleuses carapaces métalliques de notre fabrication.</li>
+    <li>eschatologismFact(tag=meme_Bulwark)-&gt;Tous tenteront de nous arrêter, mais ils se briseront contre nos armures. Nous serons inarrêtables.</li>
+    <li>introMemo(tag=meme_Bulwark)-&gt;Rappel : nous prenons très au sérieux les questions de sécurité dans l'entreprise. Pour contrer les récentes menaces informatiques, nous instaurons une politique de changement de mot de passe toutes les deux semaines pour toute l'entreprise. Souvenez-vous : la meilleure défense, c'est... une bonne défense !</li>
+    <li>alienistProphecy(tag=meme_Bulwark)-&gt;Ces formes de vie peuvent parfois nous être hostiles, et nous ferions bien de nous défendre correctement au cas où elles menaceraient nos colonies.</li>
   </AM_Bulwark.descriptionMaker.rules.rulesStrings>
 
   <!-- EN: Defense -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Bulwark.symbolPacks.0.ideoName>TODO</AM_Bulwark.symbolPacks.0.ideoName>
+  <AM_Bulwark.symbolPacks.0.ideoName>défense</AM_Bulwark.symbolPacks.0.ideoName>
 
   <!-- EN: defense -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Bulwark.symbolPacks.0.theme>TODO</AM_Bulwark.symbolPacks.0.theme>
+  <AM_Bulwark.symbolPacks.0.theme>défense</AM_Bulwark.symbolPacks.0.theme>
 
   <!-- EN: armoured -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Bulwark.symbolPacks.0.adjective>TODO</AM_Bulwark.symbolPacks.0.adjective>
+  <AM_Bulwark.symbolPacks.0.adjective>blindé</AM_Bulwark.symbolPacks.0.adjective>
 
   <!-- EN: defender -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Bulwark.symbolPacks.0.member>TODO</AM_Bulwark.symbolPacks.0.member>
+  <AM_Bulwark.symbolPacks.0.member>défenseur</AM_Bulwark.symbolPacks.0.member>
 
   <!-- EN: sharpshooter -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Sharpshooter.label>TODO</AM_Sharpshooter.label>
+  <AM_Sharpshooter.label>tireur d'élite</AM_Sharpshooter.label>
 
   <!-- EN: Our enemies won't see us coming. We will set our sights on them and they'll be taken silently, without any fanfare or celebration. -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Sharpshooter.description>TODO</AM_Sharpshooter.description>
+  <AM_Sharpshooter.description>Nos ennemis ne nous verront pas venir. Nous les prendrons pour cible et ils tomberont en silence, sans tambour ni trompette.</AM_Sharpshooter.description>
 
   <!-- EN: 
     <li>memeAdjective->sharp</li>
@@ -737,14 +737,14 @@
    -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <AM_Sharpshooter.generalRules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>memeAdjective-&gt;précis</li>
+    <li>memeAdjective-&gt;silencieux</li>
+    <li>memeAdjective-&gt;exact</li>
+    <li>memeAdjective-&gt;juste</li>
+    <li>memeLeaderAdjective-&gt;affûté</li>
+    <li>memeConcept-&gt;les fusils de précision</li>
+    <li>memeConcept-&gt;la précision</li>
+    <li>memeLeaderNoun-&gt;tireur d'élite</li>
   </AM_Sharpshooter.generalRules.rulesStrings>
 
   <!-- EN: 
@@ -775,42 +775,42 @@
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <!-- Conserver tels quels : [deity0_name] [deity0_possessive] [place_summary] [place_name] [memberNamePlural] [foeLeader] [foeLeader_possessive] [founderName] [foeLeader_pronoun] [foeLeader_objective] [founder_pronoun] [founder_possessive] [inTheEnd] [itIsSaid] -->
   <AM_Sharpshooter.descriptionMaker.rules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>creation(tag=meme_Sharpshooter)        -&gt;[deity0_name] s'adressa à ses fidèles : « Vous serez assaillis par d'innombrables ennemis plus forts que vous, mais ma Volonté est que vous soyez l'instrument de ma vengeance. Vos coups seront rapides et précis. »</li>
+    <li>episode(uses=1,tag=meme_Sharpshooter)  -&gt;Suivant les enseignements de [deity0_name], nous sommes devenus experts en armes à longue portée, capables de frapper nos ennemis avant même qu'ils nous voient venir.</li>
+    <li>intro(tag=meme_Sharpshooter)           -&gt;Sur [place_summary] [place_name], les [memberNamePlural] bâtirent une armurerie, où d'innombrables armes de précision furent fabriquées pour la gloire de [deity0_name].</li>
+    <li>conflict(tag=meme_Sharpshooter)        -&gt;Un [foeLeader] avide, voulant tous les fusils pour ses propres soldats, tenta d'aller contre la volonté de [deity0_name] et de les voler tous.</li>
+    <li>founderJoin(tag=meme_Sharpshooter)     -&gt;[founderName], le plus grand de nos guerriers, fut averti du plan du [foeLeader] par [deity0_name], et quand le [foeLeader] attaqua l'armurerie, un immense contingent de gardes l'attendait.</li>
+    <li>victory(tag=meme_Sharpshooter)         -&gt;Le [foeLeader] fut promptement jugé, reconnu coupable et exécuté pour ses crimes contre la volonté de [deity0_name].</li>
+    <li>setup(tag=meme_Sharpshooter)           -&gt;[founderName] était maître armurier sur un monde industriel. [founder_pronoun] avait vu les vaisseaux spatiaux qui se posaient parfois sur sa planète et savait que ses talents seraient bien mieux employés parmi les étoiles.</li>
+    <li>story(uses=1,tag=meme_Sharpshooter)    -&gt;[founderName] quitta son monde natal arriéré et répandit de nouvelles techniques de fabrication d'armes sur toute la Bordure.</li>
+    <li>lessonIntro(tag=meme_Sharpshooter)         -&gt;Le plus habile armurier de notre communauté m'a un jour enseigné l'histoire de la fabrication des fusils : comment l'humanité n'a jamais cessé d'améliorer les armes à projectiles, et comment certains modèles du passé ont résisté à l'épreuve du temps. Il m'amenait à comprendre que</li>
+    <li>lesson(tag=meme_Sharpshooter)              -&gt;un seul homme peut changer le monde avec une balle au bon endroit</li>
+    <li>lessonReinforcement(tag=meme_Sharpshooter) -&gt;Seuls les meilleurs tireurs survivront sur la Bordure.</li>
+    <li>archistBasis(tag=meme_Sharpshooter)    -&gt;Les archotechs sont des êtres suprêmes, et le conflit ouvert leur est impur. S'il faut frapper, faites-le vite, et de loin.</li>
+    <li>archistFact(tag=meme_Sharpshooter)     -&gt;Les archotechs ne nous respecteront pas si nous ne nous défendons pas correctement. La Bordure est un endroit dangereux, et ceux qui n'ont pas d'armes à longue portée finissent brutalisés par plus forts qu'eux.</li>
+    <li>archistProphecy(tag=meme_Sharpshooter) -&gt;[inTheEnd], les archotechs ne laisseront transcender que ceux qui savent se défendre correctement.</li>
+    <li>animistBasis(tag=meme_Sharpshooter)    -&gt;Les esprits apprécient la force. Mais pas seulement la force brute : ils apprécient ceux qui savent frapper vite, et de loin.</li>
+    <li>animistFact(tag=meme_Sharpshooter)     -&gt;Les esprits ne nous respecteront pas si nous ne nous défendons pas correctement.</li>
+    <li>animistProphecy(tag=meme_Sharpshooter) -&gt;[itIsSaid] seuls les meilleurs tireurs communieront un jour pleinement avec les esprits et ne feront plus qu'un avec eux.</li>
+    <li>chthonianProphecy(tag=meme_Sharpshooter)-&gt;Les entités indicibles qui nous entourent nous assailliront sans cesse pour affaiblir notre détermination. Nous les frapperons de loin, et elles ne sauront même pas ce qui les a touchées.</li>
+    <li>serketistProphecy(tag=meme_Sharpshooter)-&gt;[itIsSaid] nous frapperons nos ennemis de loin avant qu'ils puissent nous menacer, comme un bombardier qui surprend sa proie.</li>
+    <li>esotericismProphecy(tag=meme_Sharpshooter)-&gt;Un tel savoir occulte a de la valeur pour beaucoup, qui tenteront de nous le voler. Nous les frapperons de loin, et ils ne sauront même pas ce qui les a touchés.</li>
+    <li>eschatologismFact(tag=meme_Sharpshooter)-&gt;Tous tenteront de nous arrêter, mais nos fusils de précision les mettront en pièces. Nous serons inarrêtables.</li>
+    <li>introMemo(tag=meme_Sharpshooter)-&gt;Garantir un environnement de travail sûr et prévenir la violence au travail est d'une importance capitale pour notre entreprise. Nous vous rappelons donc que les armes à feu sont tout à fait bienvenues sur le lieu de travail, tant qu'elles sont manipulées correctement.</li>
+    <li>alienistProphecy(tag=meme_Sharpshooter)-&gt;Ces formes de vie peuvent parfois nous être hostiles, et nous ferions bien de les frapper de loin avant qu'elles menacent nos colonies.</li>
   </AM_Sharpshooter.descriptionMaker.rules.rulesStrings>
 
   <!-- EN: Sharpshooting -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Sharpshooter.symbolPacks.0.ideoName>TODO</AM_Sharpshooter.symbolPacks.0.ideoName>
+  <AM_Sharpshooter.symbolPacks.0.ideoName>tir de précision</AM_Sharpshooter.symbolPacks.0.ideoName>
 
   <!-- EN: sharpshooting -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Sharpshooter.symbolPacks.0.theme>TODO</AM_Sharpshooter.symbolPacks.0.theme>
+  <AM_Sharpshooter.symbolPacks.0.theme>tir de précision</AM_Sharpshooter.symbolPacks.0.theme>
 
   <!-- EN: sharpshooter -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Sharpshooter.symbolPacks.0.adjective>TODO</AM_Sharpshooter.symbolPacks.0.adjective>
+  <AM_Sharpshooter.symbolPacks.0.adjective>tireur d'élite</AM_Sharpshooter.symbolPacks.0.adjective>
 
   <!-- EN: marksman -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
@@ -822,7 +822,7 @@
 
   <!-- EN: True glory can only be achieved in hand to hand combat. Ranged weapons are for cowards, and using them is shameful. -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Gladiator.description>TODO</AM_Gladiator.description>
+  <AM_Gladiator.description>La vraie gloire ne s'acquiert qu'au corps à corps. Les armes à distance sont pour les lâches, et s'en servir est honteux.</AM_Gladiator.description>
 
   <!-- EN: 
     <li>memeAdjective->brutal</li>
@@ -836,14 +836,14 @@
    -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <AM_Gladiator.generalRules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>memeAdjective-&gt;brutal</li>
+    <li>memeAdjective-&gt;combatif</li>
+    <li>memeAdjective-&gt;gladiatorial</li>
+    <li>memeAdjective-&gt;bagarreur</li>
+    <li>memeLeaderAdjective-&gt;de mêlée</li>
+    <li>memeConcept-&gt;le corps à corps</li>
+    <li>memeConcept-&gt;la mêlée</li>
+    <li>memeLeaderNoun-&gt;gladiateur</li>
   </AM_Gladiator.generalRules.rulesStrings>
 
   <!-- EN: 
@@ -874,55 +874,55 @@
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <!-- Conserver tels quels : [deity0_name] [deity0_possessive] [place_summary] [place_name] [memberNamePlural] [foeLeader] [foeLeader_possessive] [founderName] [foeLeader_pronoun] [foeLeader_objective] [founder_pronoun] [founder_possessive] [inTheEnd] [itIsSaid] -->
   <AM_Gladiator.descriptionMaker.rules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>creation(tag=meme_Gladiator)        -&gt;[deity0_name] s'adressa à ses fidèles : « Si vous ne voyez pas le blanc des yeux de votre ennemi quand vous le tuez, vous êtes un lâche à mes yeux. »</li>
+    <li>episode(uses=1,tag=meme_Gladiator)  -&gt;Suivant les enseignements de [deity0_name], nous sommes devenus experts en armes de mêlée et nous sommes jetés avec joie dans la bataille.</li>
+    <li>intro(tag=meme_Gladiator)           -&gt;Sur [place_summary] [place_name], les [memberNamePlural] bâtirent une armurerie, où d'innombrables armes de mêlée furent forgées pour la gloire de [deity0_name].</li>
+    <li>conflict(tag=meme_Gladiator)        -&gt;Un [foeLeader] avide, voulant toutes les épées pour ses propres soldats, tenta d'aller contre la volonté de [deity0_name] et de les voler toutes.</li>
+    <li>founderJoin(tag=meme_Gladiator)     -&gt;[founderName], le plus grand de nos guerriers, fut averti du plan du [foeLeader] par [deity0_name], et quand le [foeLeader] attaqua l'armurerie, un immense contingent de gardes l'attendait.</li>
+    <li>victory(tag=meme_Gladiator)         -&gt;Le [foeLeader] fut promptement jugé, reconnu coupable et exécuté pour ses crimes contre la volonté de [deity0_name].</li>
+    <li>setup(tag=meme_Gladiator)           -&gt;[founderName] était forgeron sur un monde primitif. [founder_pronoun] avait vu les vaisseaux spatiaux qui se posaient parfois sur sa planète et savait que ses talents seraient bien mieux employés parmi les étoiles.</li>
+    <li>story(uses=1,tag=meme_Gladiator)    -&gt;[founderName] quitta son monde natal arriéré et répandit de nouvelles techniques de forge sur toute la Bordure.</li>
+    <li>lessonIntro(tag=meme_Gladiator)         -&gt;Le plus habile forgeron de notre communauté m'a un jour enseigné l'histoire de la fabrication des armes : comment l'humanité n'a jamais cessé d'améliorer les armes de mêlée, et comment certains modèles du passé ont résisté à l'épreuve du temps. Il m'amenait à comprendre que</li>
+    <li>lesson(tag=meme_Gladiator)              -&gt;ce n'est pas la taille de l'épée qui compte, c'est la façon de s'en servir</li>
+    <li>lessonReinforcement(tag=meme_Gladiator) -&gt;Une épée n'a aucune force si la main qui la tient n'a pas de courage.</li>
+    <li>archistBasis(tag=meme_Gladiator)    -&gt;Les archotechs sont des êtres suprêmes, et le conflit leur est sacré. S'il faut frapper, faites-le vite, et de près.</li>
+    <li>archistFact(tag=meme_Gladiator)     -&gt;Les archotechs ne nous respecteront pas si nous ne nous défendons pas correctement. La Bordure est un endroit dangereux, et ceux qui n'ont pas d'armes de mêlée finissent brutalisés par plus forts qu'eux.</li>
+    <li>archistProphecy(tag=meme_Gladiator) -&gt;[inTheEnd], les archotechs ne laisseront transcender que ceux qui savent se défendre correctement.</li>
+    <li>animistBasis(tag=meme_Gladiator)    -&gt;Les esprits apprécient la force. Les grands tombent aussi vite que les petits quand on leur passe une épée à travers le cœur.</li>
+    <li>animistFact(tag=meme_Gladiator)     -&gt;Les esprits ne nous respecteront pas si nous ne nous défendons pas correctement.</li>
+    <li>animistProphecy(tag=meme_Gladiator) -&gt;[itIsSaid] seuls les meilleurs combattants au corps à corps communieront un jour pleinement avec les esprits et ne feront plus qu'un avec eux.</li>
+    <li>chthonianProphecy(tag=meme_Gladiator)-&gt;Les entités indicibles qui nous entourent nous assailliront sans cesse pour affaiblir notre détermination. Nous les frapperons de front, et elles ne sauront même pas ce qui les a touchées.</li>
+    <li>serketistProphecy(tag=meme_Gladiator)-&gt;[itIsSaid] nous frapperons nos ennemis d'une rafale d'attaques au corps à corps, comme une mante religieuse qui massacre sa proie.</li>
+    <li>esotericismProphecy(tag=meme_Gladiator)-&gt;Un tel savoir occulte a de la valeur pour beaucoup, qui tenteront de nous le voler. Nous les frapperons de front, et ils ne sauront même pas ce qui les a touchés.</li>
+    <li>eschatologismFact(tag=meme_Gladiator)-&gt;Tous tenteront de nous arrêter, mais nos redoutables gladiateurs les mettront en pièces. Nous serons inarrêtables.</li>
+    <li>introMemo(tag=meme_Gladiator)-&gt;Pour garantir encore mieux un environnement de travail sûr, les armes de tout type, notamment les couteaux à lame de 8 cm ou plus, les dagues, les épées et les katanas, sont autorisées dans les bâtiments de l'entreprise et les bureaux loués, tant qu'elles sont manipulées correctement.</li>
+    <li>alienistProphecy(tag=meme_Gladiator)-&gt;Ces formes de vie peuvent parfois nous être hostiles, et nous ferions bien de les frapper de front avant qu'elles menacent nos colonies.</li>
   </AM_Gladiator.descriptionMaker.rules.rulesStrings>
 
   <!-- EN: Gladiators -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Gladiator.symbolPacks.0.ideoName>TODO</AM_Gladiator.symbolPacks.0.ideoName>
+  <AM_Gladiator.symbolPacks.0.ideoName>gladiateurs</AM_Gladiator.symbolPacks.0.ideoName>
 
   <!-- EN: melee combat -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Gladiator.symbolPacks.0.theme>TODO</AM_Gladiator.symbolPacks.0.theme>
+  <AM_Gladiator.symbolPacks.0.theme>combat de mêlée</AM_Gladiator.symbolPacks.0.theme>
 
   <!-- EN: gladiatorial -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Gladiator.symbolPacks.0.adjective>TODO</AM_Gladiator.symbolPacks.0.adjective>
+  <AM_Gladiator.symbolPacks.0.adjective>gladiatorial</AM_Gladiator.symbolPacks.0.adjective>
 
   <!-- EN: combatant -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Gladiator.symbolPacks.0.member>TODO</AM_Gladiator.symbolPacks.0.member>
+  <AM_Gladiator.symbolPacks.0.member>combattant</AM_Gladiator.symbolPacks.0.member>
 
   <!-- EN: iconoclast -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Iconoclast.label>TODO</AM_Iconoclast.label>
+  <AM_Iconoclast.label>iconoclaste</AM_Iconoclast.label>
 
   <!-- EN: Religious images, icons, relics, artefacts, they are all obscene and should be destroyed.\n\n<color=#E5E54C>Gameplay effect:</color>\n - This meme doesn't change the way you acquire the relics. -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <!-- Conserver tels quels : <color=#E5E54C> </color> -->
-  <AM_Iconoclast.description>TODO</AM_Iconoclast.description>
+  <AM_Iconoclast.description>Les images religieuses, les icônes, les reliques, les artefacts : tout cela est obscène et doit être détruit.\n\n&lt;color=#E5E54C&gt;Effet en jeu :&lt;/color&gt;\n - Ce mème ne change pas la façon d'obtenir les reliques.</AM_Iconoclast.description>
 
   <!-- EN: 
     <li>memeAdjective->aniconic</li>
@@ -933,11 +933,11 @@
    -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <AM_Iconoclast.generalRules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>memeAdjective-&gt;aniconique</li>
+    <li>memeAdjective-&gt;destructeur</li>
+    <li>memeAdjective-&gt;anti-idolâtre</li>
+    <li>memeConcept-&gt;la destruction des icônes religieuses</li>
+    <li>memeConcept-&gt;l'iconoclasme</li>
   </AM_Iconoclast.generalRules.rulesStrings>
 
   <!-- EN: 
@@ -968,55 +968,55 @@
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <!-- Conserver tels quels : [deity0_name] [deity0_possessive] [place_summary] [place_name] [memberNamePlural] [foeLeader] [foeLeader_objective] [founderName] [foeLeader_pronoun] [founder_pronoun] [inTheEnd] [itIsSaid] -->
   <AM_Iconoclast.descriptionMaker.rules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>creation(tag=meme_Iconoclast)        -&gt;[deity0_name] s'adressa à ses fidèles : « Vous n'élèverez jamais de figure à mon image, car l'idolâtrie est le plus grand des péchés. »</li>
+    <li>episode(uses=1,tag=meme_Iconoclast)  -&gt;S'adressant aux croyants, [deity0_name] déclara : « Les reliques et les icônes me sont obscènes. Qui offre à Dieu la seconde place ne lui en offre aucune. »</li>
+    <li>intro(tag=meme_Iconoclast)           -&gt;Sur [place_summary] [place_name], les [memberNamePlural] bâtirent un immense temple pour la gloire de [deity0_name].</li>
+    <li>conflict(tag=meme_Iconoclast)        -&gt;Un vieux [foeLeader] voulut ériger une statue de [deity0_name], mais les [memberNamePlural] l'avertirent que les préceptes de leur foi l'interdisaient. Le désaccord dégénéra en une âpre querelle.</li>
+    <li>founderJoin(tag=meme_Iconoclast)     -&gt;[founderName], grand théologien, raisonna le [foeLeader] en lui expliquant que les images étaient obscènes aux yeux de [deity0_name].</li>
+    <li>victory(tag=meme_Iconoclast)         -&gt;Le [foeLeader] fut convaincu, et devint avec le temps l'un des meilleurs iconoclastes du clergé de [deity0_name].</li>
+    <li>setup(tag=meme_Iconoclast)           -&gt;[founderName] était théologien sur un monde avancé. [founder_pronoun] enseignait que l'idolâtrie consiste à vénérer ce qui devrait servir, ou à se servir de ce qui doit être vénéré.</li>
+    <li>story(uses=1,tag=meme_Iconoclast)    -&gt;[founderName] nous montra que l'idolâtrie est très répandue au sein des communautés religieuses lorsque la vérité doctrinale est élevée au rang de faux dieu.</li>
+    <li>lessonIntro(tag=meme_Iconoclast)         -&gt;L'homme le plus sage de notre colonie était un érudit spécialiste de l'histoire de la civilisation, jusqu'aux cultures anciennes de la Vieille Terre. Il m'a appris que</li>
+    <li>lesson(tag=meme_Iconoclast)              -&gt;l'esprit de l'homme est comme un entrepôt d'idolâtrie et de superstition</li>
+    <li>lessonReinforcement(tag=meme_Iconoclast) -&gt;Les logiciens peuvent raisonner sur des abstractions. Mais la grande masse des hommes a besoin d'images. Aucun autre principe n'explique la forte tendance des foules de tous les âges et de toutes les nations à l'idolâtrie.</li>
+    <li>archistBasis(tag=meme_Iconoclast)    -&gt;Les archotechs sont des êtres suprêmes, un reflet de notre propre image humaine et la prochaine étape logique de notre évolution.</li>
+    <li>archistFact(tag=meme_Iconoclast)     -&gt;Les archotechs désapprouvent l'idolâtrie : vénérer une image ou une relique est indigne de notre intelligence.</li>
+    <li>archistProphecy(tag=meme_Iconoclast) -&gt;[inTheEnd], les archotechs ne laisseront transcender que ceux qui refusent le culte des images matérielles.</li>
+    <li>animistBasis(tag=meme_Iconoclast)    -&gt;Les esprits désapprouvent l'idolâtrie : vénérer une image ou une relique est indigne de notre intelligence.</li>
+    <li>animistFact(tag=meme_Iconoclast)     -&gt;Comme les esprits sont partout, il faut veiller à ne pas confondre le culte d'un esprit avec le culte de la chose qu'il habite.</li>
+    <li>animistProphecy(tag=meme_Iconoclast) -&gt;[itIsSaid] seuls ceux qui refusent le culte des images matérielles communieront un jour pleinement avec les esprits et ne feront plus qu'un avec eux.</li>
+    <li>serketistProphecy(tag=meme_Iconoclast)-&gt;[itIsSaid] nous détruirons toutes les images de nos insectes sacrés, car l'idolâtrie leur est obscène et incompréhensible.</li>
+    <li>chthonianProphecy(tag=meme_Iconoclast)-&gt;Les entités indicibles sont anciennes et mauvaises au-delà de toute imagination. Nous détruirons toutes leurs images, car représenter leur forme physique est infiniment obscène.</li>
+    <li>esotericismProphecy(tag=meme_Iconoclast)-&gt;Un tel savoir occulte ne peut s'exprimer qu'en termes abstraits. Représenter sa forme physique est dangereux et obscène.</li>
+    <li>eschatologismFact(tag=meme_Iconoclast)-&gt;Nous réduirons en miettes toutes les icônes, les reliques et les représentations des croyances hérétiques, car elles sont obscènes.</li>
+    <li>introMemo(tag=meme_Iconoclast)-&gt;Selon le règlement de l'entreprise, les employés doivent décorer leur espace de travail avec modération, pour favoriser un environnement professionnel et agréable sans gêner son usage prévu. Une photo de votre famille, c'est d'accord. Un reliquaire contenant les restes d'un saint, ce n'est ABSOLUMENT PAS d'accord.</li>
+    <li>alienistProphecy(tag=meme_Iconoclast)-&gt;Ces pauvres créations égarées de l'humanité nous rappellent que la science peut avoir sa propre forme d'idolâtrie, aussi obscène que celle des religions.</li>
   </AM_Iconoclast.descriptionMaker.rules.rulesStrings>
 
   <!-- EN: Iconoclasm -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Iconoclast.symbolPacks.0.ideoName>TODO</AM_Iconoclast.symbolPacks.0.ideoName>
+  <AM_Iconoclast.symbolPacks.0.ideoName>iconoclasme</AM_Iconoclast.symbolPacks.0.ideoName>
 
   <!-- EN: iconoclasm -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Iconoclast.symbolPacks.0.theme>TODO</AM_Iconoclast.symbolPacks.0.theme>
+  <AM_Iconoclast.symbolPacks.0.theme>iconoclasme</AM_Iconoclast.symbolPacks.0.theme>
 
   <!-- EN: iconoclast -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Iconoclast.symbolPacks.0.adjective>TODO</AM_Iconoclast.symbolPacks.0.adjective>
+  <AM_Iconoclast.symbolPacks.0.adjective>iconoclaste</AM_Iconoclast.symbolPacks.0.adjective>
 
   <!-- EN: iconoclast -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Iconoclast.symbolPacks.0.member>TODO</AM_Iconoclast.symbolPacks.0.member>
+  <AM_Iconoclast.symbolPacks.0.member>iconoclaste</AM_Iconoclast.symbolPacks.0.member>
 
   <!-- EN: monastic -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Monastic.label>TODO</AM_Monastic.label>
+  <AM_Monastic.label>monastique</AM_Monastic.label>
 
   <!-- EN: We renounce worldly pursuits and  devote ourselves fully to spiritual work. Only through quiet contemplation and an ascetic lifestyle can we discover the true nature of the world.\n\n<color=#E5E54C>Gameplay effect:</color>\n - All colonists in an ideo with this meme will have the Ascetic trait. -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <!-- Conserver tels quels : <color=#E5E54C> </color> -->
-  <AM_Monastic.description>TODO</AM_Monastic.description>
+  <AM_Monastic.description>Nous renonçons aux ambitions terrestres et nous consacrons entièrement au travail spirituel. Seules la contemplation silencieuse et une vie ascétique nous permettront de découvrir la vraie nature du monde.\n\n&lt;color=#E5E54C&gt;Effet en jeu :&lt;/color&gt;\n - Tous les colons d'une idéoligion ayant ce mème ont le trait ascétique.</AM_Monastic.description>
 
   <!-- EN: 
     <li>memeCreed->asceticism</li>
@@ -1035,19 +1035,19 @@
    -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <AM_Monastic.generalRules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>memeCreed-&gt;ascèse</li>
+    <li>memeCreed-&gt;vie monastique</li>
+    <li>memeCreed-&gt;austérité</li>
+    <li>memeCreed-&gt;discipline</li>
+    <li>memeCreed-&gt;simplicité</li>
+    <li>memeConcept-&gt;la modération</li>
+    <li>memeConcept-&gt;la retenue</li>
+    <li>memeAdjective-&gt;monastique</li>
+    <li>memeAdjective-&gt;austère</li>
+    <li>memeHyphenPrefix-&gt;moine</li>
+    <li>memeLeaderNoun-&gt;frère</li>
+    <li>memeLeaderNoun-&gt;abbé</li>
+    <li>memeLeaderNoun-&gt;prieur</li>
   </AM_Monastic.generalRules.rulesStrings>
 
   <!-- EN: 
@@ -1078,55 +1078,55 @@
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <!-- Conserver tels quels : [deity0_name] [deity0_possessive] [place_summary] [place_name] [memberNamePlural] [foeLeader] [foeLeader_pronoun] [foeLeader_possessive] [founderName] [founder_pronoun] [inTheEnd] [itIsSaid] -->
   <AM_Monastic.descriptionMaker.rules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>creation(tag=meme_Monastic)        -&gt;[deity0_name] s'adressa à ses fidèles : « Le silence vous illuminera à mes yeux... et vous délivrera des fantômes de l'ignorance. »</li>
+    <li>episode(uses=1,tag=meme_Monastic)  -&gt;S'adressant aux croyants, [deity0_name] déclara : « Étudiez les Écritures, observez la discipline monastique et chantez chaque jour les offices ; étudiez, enseignez et écrivez, car tout cela me plaît. »</li>
+    <li>intro(tag=meme_Monastic)           -&gt;Sur [place_summary] [place_name], les [memberNamePlural] bâtirent un immense monastère pour la gloire de [deity0_name].</li>
+    <li>conflict(tag=meme_Monastic)        -&gt;Un vieux [foeLeader] vit le mode de vie austère et humble des [memberNamePlural] et méprisa ce qu'il voyait. À ses yeux, le monastère devait être détruit.</li>
+    <li>founderJoin(tag=meme_Monastic)     -&gt;[founderName], grand théologien, raisonna le [foeLeader] en lui expliquant que le monastère témoignait de la Volonté de [deity0_name].</li>
+    <li>victory(tag=meme_Monastic)         -&gt;Le [foeLeader] fut convaincu, et décida de passer le reste de sa vie retiré dans un monastère.</li>
+    <li>setup(tag=meme_Monastic)           -&gt;[founderName] était théologien sur un monde avancé. [founder_pronoun] affirmait qu'une vie de gloutonnerie et de vices n'a pas de sens, et que seule une vie austère et monastique mène à la véritable illumination.</li>
+    <li>story(uses=1,tag=meme_Monastic)    -&gt;[founderName] nous montra que passer sa vie dans la contemplation et la méditation est une entreprise réellement digne.</li>
+    <li>lessonIntro(tag=meme_Monastic)         -&gt;Le plus vieux yogi de notre colonie était un érudit de l'art de la méditation transcendantale. Il m'a appris que</li>
+    <li>lesson(tag=meme_Monastic)              -&gt;passer sa vie dans la contemplation et la méditation est une entreprise réellement digne</li>
+    <li>lessonReinforcement(tag=meme_Monastic) -&gt;Une vie de gloutonnerie et de vices n'a pas de sens, et seule une vie austère et monastique mène à la véritable illumination.</li>
+    <li>archistBasis(tag=meme_Monastic)    -&gt;Les archotechs sont des êtres suprêmes, capables d'embrasser toute l'existence de leurs vastes esprits.</li>
+    <li>archistFact(tag=meme_Monastic)     -&gt;Une vie de gloutonnerie et de vices est obscène aux yeux des archotechs, et seule une vie austère et monastique mène à la véritable transcendance.</li>
+    <li>archistProphecy(tag=meme_Monastic) -&gt;[inTheEnd], les archotechs ne laisseront transcender que ceux qui passent leur vie dans la contemplation et la méditation.</li>
+    <li>animistBasis(tag=meme_Monastic)    -&gt;Les esprits sont de purs esprits, qui observent toute la création derrière le voile.</li>
+    <li>animistFact(tag=meme_Monastic)     -&gt;Une vie de gloutonnerie et de vices est obscène aux yeux des esprits, et seule une vie austère et monastique mène à la véritable illumination.</li>
+    <li>animistProphecy(tag=meme_Monastic) -&gt;[itIsSaid] seuls ceux qui passent leur vie dans la contemplation et la méditation communieront un jour pleinement avec les esprits.</li>
+    <li>serketistProphecy(tag=meme_Monastic)-&gt;[itIsSaid] nous passerons notre vie dans la contemplation et la méditation, à chanter les louanges de nos insectes bien-aimés.</li>
+    <li>chthonianProphecy(tag=meme_Monastic)-&gt;Les entités indicibles se nourrissent des vices de l'humanité. Nous passerons donc notre vie dans la contemplation et la méditation, en suivant un mode de vie monastique qui n'attirera pas leur attention indésirable.</li>
+    <li>esotericismProphecy(tag=meme_Monastic)-&gt;Un tel savoir occulte exige un esprit serein. Nous passerons notre vie dans la contemplation et la méditation, et atteindrons ainsi la véritable illumination.</li>
+    <li>eschatologismFact(tag=meme_Monastic)-&gt;Les vices obscènes de l'humanité sont odieux et doivent être détruits. Nous passerons notre vie dans la contemplation et la méditation, et la fin de toute chose nous trouvera l'esprit pur.</li>
+    <li>introMemo(tag=meme_Monastic)-&gt;Nous avons le plaisir d'annoncer que, conformément à notre politique d'austérité, nous lançons un programme de méditation. Il débutera par une formation initiale pour apprendre aux employés à méditer. Nous proposerons des formations en présentiel, des cours en ligne, des supports enregistrés et une combinaison des trois.</li>
+    <li>alienistProphecy(tag=meme_Monastic)-&gt;Ces pauvres créations égarées de l'humanité nous rappellent que la science nous a menés sur un chemin d'excès et de vices, et que seul leur rejet nous permettra d'atteindre la véritable illumination.</li>
   </AM_Monastic.descriptionMaker.rules.rulesStrings>
 
   <!-- EN: Monasticism -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Monastic.symbolPacks.0.ideoName>TODO</AM_Monastic.symbolPacks.0.ideoName>
+  <AM_Monastic.symbolPacks.0.ideoName>monachisme</AM_Monastic.symbolPacks.0.ideoName>
 
   <!-- EN: monasticism -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Monastic.symbolPacks.0.theme>TODO</AM_Monastic.symbolPacks.0.theme>
+  <AM_Monastic.symbolPacks.0.theme>monachisme</AM_Monastic.symbolPacks.0.theme>
 
   <!-- EN: monastic -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Monastic.symbolPacks.0.adjective>TODO</AM_Monastic.symbolPacks.0.adjective>
+  <AM_Monastic.symbolPacks.0.adjective>monastique</AM_Monastic.symbolPacks.0.adjective>
 
   <!-- EN: monk -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Monastic.symbolPacks.0.member>TODO</AM_Monastic.symbolPacks.0.member>
+  <AM_Monastic.symbolPacks.0.member>moine</AM_Monastic.symbolPacks.0.member>
 
   <!-- EN: biological corruptors -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_BiologicalCorruptors.label>TODO</AM_BiologicalCorruptors.label>
+  <AM_BiologicalCorruptors.label>corrupteurs biologiques</AM_BiologicalCorruptors.label>
 
   <!-- EN: Life is a tool that should be twisted and turned until it does what we want. There is no sanctity of life, and it is our right to do with it as we see fit, harnessing powerful extradimensional energies to do our bidding.\n\n<color=#33d733>This meme revolves around "corrupting" the Gauranlen trees, getting access to new Dryad varieties, and using the Ocular Warping ritual to summon powerful mutated creatures to help the colony.\n\nThe meme doesn't require Alpha Animals, but only Eyelings will be produced from the Ocular Warping ritual if you don't have it.</color> -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <!-- Conserver tels quels : <color=#33d733> </color> -->
-  <AM_BiologicalCorruptors.description>TODO</AM_BiologicalCorruptors.description>
+  <AM_BiologicalCorruptors.description>La vie est un outil qu'il faut tordre et retourner jusqu'à ce qu'il fasse ce que nous voulons. La vie n'a rien de sacré : nous avons le droit d'en faire ce que bon nous semble, en exploitant de puissantes énergies extradimensionnelles pour qu'elles nous obéissent.\n\n&lt;color=#33d733&gt;Ce mème consiste à « corrompre » les arbres Gauranlen, à obtenir de nouvelles variétés de dryades et à utiliser le rituel de déformation oculaire pour invoquer de puissantes créatures mutées qui aideront la colonie.\n\nLe mème ne nécessite pas Alpha Animals, mais sans lui, le rituel de déformation oculaire ne produira que des œilings.&lt;/color&gt;</AM_BiologicalCorruptors.description>
 
   <!-- EN: 
     <li>memeAdjective->corrupted</li>
@@ -1141,15 +1141,15 @@
    -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <AM_BiologicalCorruptors.generalRules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>memeAdjective-&gt;corrompu</li>
+    <li>memeAdjective-&gt;tordu</li>
+    <li>memeAdjective-&gt;oculaire</li>
+    <li>memeAdjective-&gt;extradimensionnel</li>
+    <li>memeLeaderAdjective-&gt;déformé</li>
+    <li>memeConcept-&gt;la corruption</li>
+    <li>memeConcept-&gt;la mutation</li>
+    <li>memeLeaderNoun-&gt;oculiste</li>
+    <li>memeMoralist-&gt;fanatique oculaire</li>
   </AM_BiologicalCorruptors.generalRules.rulesStrings>
 
   <!-- EN: 
@@ -1157,16 +1157,16 @@
    -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <AM_BiologicalCorruptors.descriptionMaker.rules.rulesStrings>
-    <li>TODO</li>
+    <li>alienistProphecy(tag=meme_BiologicalCorruptors)-&gt;Nous pervertirons et corromprons ces créations pour servir nos buts. Ce n'est qu'en les tordant selon nos besoins que nous réussirons.</li>
   </AM_BiologicalCorruptors.descriptionMaker.rules.rulesStrings>
 
   <!-- EN: Corruption -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_BiologicalCorruptors.symbolPacks.0.ideoName>TODO</AM_BiologicalCorruptors.symbolPacks.0.ideoName>
+  <AM_BiologicalCorruptors.symbolPacks.0.ideoName>corruption</AM_BiologicalCorruptors.symbolPacks.0.ideoName>
 
   <!-- EN: corruption -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_BiologicalCorruptors.symbolPacks.0.theme>TODO</AM_BiologicalCorruptors.symbolPacks.0.theme>
+  <AM_BiologicalCorruptors.symbolPacks.0.theme>corruption</AM_BiologicalCorruptors.symbolPacks.0.theme>
 
   <!-- EN: corrupt -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
@@ -1174,15 +1174,15 @@
 
   <!-- EN: corruptor -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_BiologicalCorruptors.symbolPacks.0.member>TODO</AM_BiologicalCorruptors.symbolPacks.0.member>
+  <AM_BiologicalCorruptors.symbolPacks.0.member>corrupteur</AM_BiologicalCorruptors.symbolPacks.0.member>
 
   <!-- EN: water primacy -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_WaterPrimacy.label>TODO</AM_WaterPrimacy.label>
+  <AM_WaterPrimacy.label>primauté de l'eau</AM_WaterPrimacy.label>
 
   <!-- EN: Water is the essence of life, the purifier of souls, and the force that shapes the world. From sacred baptismal rites to reverence for the seas and rivers, we honor water as the ultimate source of sustenance and spiritual renewal. -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_WaterPrimacy.description>TODO</AM_WaterPrimacy.description>
+  <AM_WaterPrimacy.description>L'eau est l'essence de la vie, la purificatrice des âmes et la force qui façonne le monde. Des rites baptismaux sacrés à la vénération des mers et des rivières, nous honorons l'eau comme la source suprême de subsistance et de renouveau spirituel.</AM_WaterPrimacy.description>
 
   <!-- EN: 
     <li>memeCreed->purification</li>
@@ -1206,24 +1206,24 @@
    -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <AM_WaterPrimacy.generalRules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>memeCreed-&gt;purification</li>
+    <li>memeCreed-&gt;flux</li>
+    <li>memeCreed-&gt;renouveau</li>
+    <li>memeCreed-&gt;harmonie</li>
+    <li>memeCreed-&gt;essence</li>
+    <li>memeConcept-&gt;la purification</li>
+    <li>memeConcept-&gt;la fluidité</li>
+    <li>memeConcept-&gt;la vie</li>
+    <li>memeAdjective-&gt;aquatique</li>
+    <li>memeAdjective-&gt;fluide</li>
+    <li>memeHyphenPrefix-&gt;eau</li>
+    <li>memeHyphenPrefix-&gt;aqua</li>
+    <li>memeLeaderNoun-&gt;gardien</li>
+    <li>memeLeaderNoun-&gt;protecteur</li>
+    <li>memeLeaderNoun-&gt;navigateur</li>
+    <li>memeMoralist-&gt;pontife</li>
+    <li>memeMoralist-&gt;oracle</li>
+    <li>memeMoralist-&gt;hydromancien</li>
   </AM_WaterPrimacy.generalRules.rulesStrings>
 
   <!-- EN: 
@@ -1254,70 +1254,70 @@
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <!-- Conserver tels quels : [deity0_name] [deity0_possessive] [place_summary] [place_name] [memberNamePlural] [founderName] [inTheEnd] [itIsSaid] -->
   <AM_WaterPrimacy.descriptionMaker.rules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>creation(tag=meme_WaterPrimacy)        -&gt;[deity0_name] s'adressa à ses fidèles : « Que les eaux purifient votre âme et vous donnent la vie éternelle. »</li>
+    <li>episode(uses=1,tag=meme_WaterPrimacy)  -&gt;S'adressant aux croyants, [deity0_name] déclara : « Par la pureté de l'eau, vous trouverez le renouveau et la force d'accomplir ma volonté. »</li>
+    <li>intro(tag=meme_WaterPrimacy)           -&gt;Sur [place_summary] [place_name], les [memberNamePlural] bâtirent un sanctuaire dédié au caractère sacré de l'eau, pour la gloire de [deity0_name].</li>
+    <li>conflict(tag=meme_WaterPrimacy)        -&gt;Un groupe rival pollua les eaux sacrées des [memberNamePlural], provoquant l'indignation et des appels à agir.</li>
+    <li>founderJoin(tag=meme_WaterPrimacy)     -&gt;[founderName], prophète de la pureté, convainquit le chef rival de la valeur sacrée des eaux, mettant fin à la profanation.</li>
+    <li>victory(tag=meme_WaterPrimacy)         -&gt;Le chef rival se repentit et jura de protéger le caractère sacré des eaux, rejoignant les [memberNamePlural].</li>
+    <li>setup(tag=meme_WaterPrimacy)           -&gt;[founderName], autrefois hydrologue sur un lointain monde avancé, affirmait que l'eau n'est pas seulement une nécessité, mais l'essence de toute vie et une voie de renouveau spirituel.</li>
+    <li>story(uses=1,tag=meme_WaterPrimacy)    -&gt;[founderName] nous montra qu'en vénérant l'eau, nous pouvons atteindre à la fois l'harmonie et l'illumination.</li>
+    <li>lessonIntro(tag=meme_WaterPrimacy)         -&gt;Le doyen de notre colonie, autrefois spécialiste d'hydrologie, m'a appris que</li>
+    <li>lesson(tag=meme_WaterPrimacy)              -&gt;l'eau est l'essence de toute vie, une source de renouveau à la fois physique et spirituelle</li>
+    <li>lessonReinforcement(tag=meme_WaterPrimacy) -&gt;Par l'eau, nous purifions notre corps, notre esprit et notre âme, et trouvons l'équilibre et l'illumination.</li>
+    <li>archistBasis(tag=meme_WaterPrimacy)    -&gt;Les archotechs considèrent l'eau comme la ressource suprême, celle qui entretient toutes les formes de vie.</li>
+    <li>archistFact(tag=meme_WaterPrimacy)     -&gt;L'eau n'est pas seulement une nécessité, mais une voie sacrée vers l'harmonie, la pureté et l'illumination, conforme à la vision des archotechs.</li>
+    <li>archistProphecy(tag=meme_WaterPrimacy) -&gt;[inTheEnd], seuls ceux qui respectent et vénèrent l'eau transcenderont grâce aux desseins des archotechs.</li>
+    <li>animistBasis(tag=meme_WaterPrimacy)    -&gt;Les esprits demeurent dans les eaux et coulent dans les rivières et les pluies de la création.</li>
+    <li>animistFact(tag=meme_WaterPrimacy)     -&gt;Pour communier avec les esprits, il faut respecter et préserver le flux sacré de l'eau.</li>
+    <li>animistProphecy(tag=meme_WaterPrimacy) -&gt;[itIsSaid] ceux qui honorent et protègent les eaux seront bénis par les esprits.</li>
+    <li>serketistProphecy(tag=meme_WaterPrimacy)-&gt;[itIsSaid] nous honorerons les eaux sacrées, car elles sont le sang de nos insectes bien-aimés.</li>
+    <li>chthonianProphecy(tag=meme_WaterPrimacy)-&gt;Les entités indicibles s'agitent dans les profondeurs. Nous devons honorer les eaux pour les garder calmes et apaisées.</li>
+    <li>esotericismProphecy(tag=meme_WaterPrimacy)-&gt;Les vrais secrets de l'existence sont écrits dans les courants. En vénérant l'eau, nous percerons les vérités cachées du cosmos.</li>
+    <li>eschatologismFact(tag=meme_WaterPrimacy)-&gt;L'eau est le sang du monde, et elle coulera même à la fin des temps. Nous l'honorerons jusqu'à la dernière goutte.</li>
+    <li>introMemo(tag=meme_WaterPrimacy)-&gt;Nous sommes fiers de présenter notre nouvelle initiative d'économie d'eau. En respectant et en préservant l'eau, nous garantissons à la fois la durabilité écologique et l'harmonie spirituelle.</li>
+    <li>alienistProphecy(tag=meme_WaterPrimacy)-&gt;Les créations divergentes de l'humanité nous rappellent que l'eau relie tous les êtres vivants, et que son caractère sacré doit être préservé pour tous nous unir.</li>
   </AM_WaterPrimacy.descriptionMaker.rules.rulesStrings>
 
   <!-- EN: Water Primacy -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_WaterPrimacy.symbolPacks.0.ideoName>TODO</AM_WaterPrimacy.symbolPacks.0.ideoName>
+  <AM_WaterPrimacy.symbolPacks.0.ideoName>primauté de l'eau</AM_WaterPrimacy.symbolPacks.0.ideoName>
 
   <!-- EN: water -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_WaterPrimacy.symbolPacks.0.theme>TODO</AM_WaterPrimacy.symbolPacks.0.theme>
+  <AM_WaterPrimacy.symbolPacks.0.theme>eau</AM_WaterPrimacy.symbolPacks.0.theme>
 
   <!-- EN: aquatic -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_WaterPrimacy.symbolPacks.0.adjective>TODO</AM_WaterPrimacy.symbolPacks.0.adjective>
+  <AM_WaterPrimacy.symbolPacks.0.adjective>aquatique</AM_WaterPrimacy.symbolPacks.0.adjective>
 
   <!-- EN: waterkeeper -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_WaterPrimacy.symbolPacks.0.member>TODO</AM_WaterPrimacy.symbolPacks.0.member>
+  <AM_WaterPrimacy.symbolPacks.0.member>gardien des eaux</AM_WaterPrimacy.symbolPacks.0.member>
 
   <!-- EN: Riversong -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_WaterPrimacy.symbolPacks.1.ideoName>TODO</AM_WaterPrimacy.symbolPacks.1.ideoName>
+  <AM_WaterPrimacy.symbolPacks.1.ideoName>chant des rivières</AM_WaterPrimacy.symbolPacks.1.ideoName>
 
   <!-- EN: rivers -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_WaterPrimacy.symbolPacks.1.theme>TODO</AM_WaterPrimacy.symbolPacks.1.theme>
+  <AM_WaterPrimacy.symbolPacks.1.theme>rivières</AM_WaterPrimacy.symbolPacks.1.theme>
 
   <!-- EN: riverine -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_WaterPrimacy.symbolPacks.1.adjective>TODO</AM_WaterPrimacy.symbolPacks.1.adjective>
+  <AM_WaterPrimacy.symbolPacks.1.adjective>fluvial</AM_WaterPrimacy.symbolPacks.1.adjective>
 
   <!-- EN: streamwalker -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_WaterPrimacy.symbolPacks.1.member>TODO</AM_WaterPrimacy.symbolPacks.1.member>
+  <AM_WaterPrimacy.symbolPacks.1.member>marche-ruisseau</AM_WaterPrimacy.symbolPacks.1.member>
 
   <!-- EN: deforestation -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Deforestation.label>TODO</AM_Deforestation.label>
+  <AM_Deforestation.label>déforestation</AM_Deforestation.label>
 
   <!-- EN: Trees are not allies but obstacles to progress. Forests are a burden, better replaced with open land and thriving civilization. Axes and fire are the tools of enlightenment, clearing the path for humanity’s dominion. -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Deforestation.description>TODO</AM_Deforestation.description>
+  <AM_Deforestation.description>Les arbres ne sont pas des alliés mais des obstacles au progrès. Les forêts sont un fardeau, qu'il vaut mieux remplacer par des terres dégagées et une civilisation florissante. La hache et le feu sont les outils de l'illumination, qui ouvrent la voie à la domination de l'humanité.</AM_Deforestation.description>
 
   <!-- EN: 
     <li>memeCreed->axe</li>
@@ -1342,25 +1342,25 @@
    -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <AM_Deforestation.generalRules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>memeCreed-&gt;hache</li>
+    <li>memeCreed-&gt;lame</li>
+    <li>memeCreed-&gt;scie</li>
+    <li>memeCreed-&gt;braise</li>
+    <li>memeCreed-&gt;défrichage</li>
+    <li>memeConcept-&gt;la déforestation</li>
+    <li>memeConcept-&gt;les haches</li>
+    <li>memeAdjective-&gt;impitoyable</li>
+    <li>memeAdjective-&gt;inflexible</li>
+    <li>memeHyphenPrefix-&gt;bûche</li>
+    <li>memeHyphenPrefix-&gt;coupe</li>
+    <li>memeHyphenPrefix-&gt;souche</li>
+    <li>memeLeaderNoun-&gt;maître défricheur</li>
+    <li>memeLeaderNoun-&gt;seigneur du bois</li>
+    <li>memeLeaderNoun-&gt;fléau des bois</li>
+    <li>memeLeaderAdjective-&gt;cendré</li>
+    <li>memeLeaderAdjective-&gt;de bois</li>
+    <li>memeLeaderAdjective-&gt;abattu</li>
+    <li>memeMoralist-&gt;ravageur des forêts</li>
   </AM_Deforestation.generalRules.rulesStrings>
 
   <!-- EN: 
@@ -1392,119 +1392,119 @@
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <!-- Conserver tels quels : [deity0_name] [deity0_possessive] [place_summary] [place_name] [deity0_type] [foeLeader] [memberNamePlural] [foeLeader_possessive] [founderName] [place_powerCenter] [inTheEnd] [itIsSaid] -->
   <AM_Deforestation.descriptionMaker.rules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>creation(tag=meme_Deforestation)        -&gt;[deity0_name] dépouilla la terre de ses arbres, déclarant que le sol devait être dégagé pour que son peuple le façonne à sa guise. C'est la première leçon de domination de [deity0_name].</li>
+    <li>episode(uses=1,tag=meme_Deforestation)  -&gt;[deity0_name] réduisit les forêts en cendres, révélant à ses enfants la richesse du sol et la liberté du ciel ouvert.</li>
+    <li>intro(tag=meme_Deforestation)           -&gt;Quand les grands défricheurs arrivèrent sur [place_summary] [place_name], ils levèrent leurs haches vers les cieux et abattirent les arbres immenses en louant le [deity0_type] [deity0_name].</li>
+    <li>conflict(tag=meme_Deforestation)        -&gt;Un [foeLeader] zélé bâtit une forteresse au cœur de la forêt, mais les [memberNamePlural] mirent le feu aux bois et chassèrent l'ennemi de son bastion de feuillage.</li>
+    <li>founderJoin(tag=meme_Deforestation)     -&gt;On dit que le prophète [founderName] dégagea la première grande clairière de [place_name], proclamant le début d'une ère nouvelle, libérée de l'ombre des arbres.</li>
+    <li>victory(tag=meme_Deforestation)         -&gt;[founderName] tendit une embuscade au [foeLeader] dans le [place_powerCenter] et laissa son corps pendu au dernier arbre, sinistre avertissement à tous ceux qui voudraient replanter.</li>
+    <li>setup(tag=meme_Deforestation)           -&gt;Dans un monde envahi par les forêts, [founderName] vit la lumière du ciel ouvert et commença la croisade contre la tyrannie des arbres.</li>
+    <li>story(uses=1,tag=meme_Deforestation)    -&gt;[founderName] mena les fatigués et les opprimés vers les clairières, où ils se libérèrent de l'étreinte étouffante des bois.</li>
+    <li>lessonIntro(tag=meme_Deforestation)         -&gt;Cela peut vous sembler étrange, mais j'ai compris cette vérité en regardant tomber le dernier arbre. Car en son absence,</li>
+    <li>lesson(tag=meme_Deforestation)              -&gt;ce n'est qu'en abattant l'ancien que l'on peut bâtir l'avenir</li>
+    <li>lessonReinforcement(tag=meme_Deforestation) -&gt;Que cet axiome résonne dans votre esprit comme le bruit de la hache résonne dans la clairière.</li>
+    <li>archistBasis(tag=meme_Deforestation)    -&gt;Les archotechs incarnent le progrès, et les forêts sont un vestige de stagnation. Les défricher, c'est faire un pas vers l'avenir.</li>
+    <li>archistFact(tag=meme_Deforestation)     -&gt;Les archotechs exploitèrent les premières forêts pour alimenter leur ascension.</li>
+    <li>archistFact(tag=meme_Deforestation)     -&gt;Les archotechs jugent les arbres comme une utilisation inefficace de l'espace, et les abattent partout où s'étend leur influence.</li>
+    <li>archistProphecy(tag=meme_Deforestation) -&gt;[inTheEnd], les archotechs feront du monde un monument au progrès, et aucun arbre ne restera debout.</li>
+    <li>animistFact(tag=meme_Deforestation)     -&gt;Les esprits des arbres abattus crient de douleur, mais leurs murmures sont impuissants face à la scie.</li>
+    <li>animistFact(tag=meme_Deforestation)     -&gt;Le sol sous une forêt regorge des restes d'esprits écrasés sous le poids des arbres.</li>
+    <li>animistFact(tag=meme_Deforestation)     -&gt;Quand un arbre tombe, son esprit pleure, mais le bruit de la hache est plus fort.</li>
+    <li>serketistProphecy(tag=meme_Deforestation)-&gt;[itIsSaid] les insectes sacrés prospèrent le mieux sur les terres dégagées, loin de l'ombre menaçante des arbres.</li>
+    <li>chthonianProphecy(tag=meme_Deforestation)-&gt;Les entités indicibles vivent sous le sol et aspirent à être libérées des racines étouffantes des forêts.</li>
+    <li>esotericismProphecy(tag=meme_Deforestation)-&gt;La vérité de l'existence ne se trouve pas dans les branches au-dessus, mais dans le sol en dessous, où les racines ne s'accrochent plus.</li>
+    <li>eschatologismFact(tag=meme_Deforestation)-&gt;À la fin des temps, les forêts brûleront, et l'humanité marchera libre sous le ciel ouvert.</li>
+    <li>introMemo(tag=meme_Deforestation)-&gt;Nous avons le plaisir d'annoncer notre nouvelle initiative de reconquête des terres ! En défrichant les forêts, nous ouvrons des possibilités de développement et de croissance sans précédent.</li>
+    <li>alienistProphecy(tag=meme_Deforestation)-&gt;Les créations divergentes de l'humanité nous rappellent que, comme les arbres, certaines créations de l'humanité sont malavisées. Les éliminer ouvre la voie à l'unité et au progrès.</li>
   </AM_Deforestation.descriptionMaker.rules.rulesStrings>
 
   <!-- EN: Clearcutters -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Deforestation.symbolPacks.0.ideoName>TODO</AM_Deforestation.symbolPacks.0.ideoName>
+  <AM_Deforestation.symbolPacks.0.ideoName>défricheurs</AM_Deforestation.symbolPacks.0.ideoName>
 
   <!-- EN: deforestation -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Deforestation.symbolPacks.0.theme>TODO</AM_Deforestation.symbolPacks.0.theme>
+  <AM_Deforestation.symbolPacks.0.theme>déforestation</AM_Deforestation.symbolPacks.0.theme>
 
   <!-- EN: clearcut -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Deforestation.symbolPacks.0.adjective>TODO</AM_Deforestation.symbolPacks.0.adjective>
+  <AM_Deforestation.symbolPacks.0.adjective>défriché</AM_Deforestation.symbolPacks.0.adjective>
 
   <!-- EN: woodsplitter -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Deforestation.symbolPacks.0.member>TODO</AM_Deforestation.symbolPacks.0.member>
+  <AM_Deforestation.symbolPacks.0.member>fendeur de bois</AM_Deforestation.symbolPacks.0.member>
 
   <!-- EN: Timberlords -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Deforestation.symbolPacks.1.ideoName>TODO</AM_Deforestation.symbolPacks.1.ideoName>
+  <AM_Deforestation.symbolPacks.1.ideoName>seigneurs du bois</AM_Deforestation.symbolPacks.1.ideoName>
 
   <!-- EN: timber -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Deforestation.symbolPacks.1.theme>TODO</AM_Deforestation.symbolPacks.1.theme>
+  <AM_Deforestation.symbolPacks.1.theme>bois</AM_Deforestation.symbolPacks.1.theme>
 
   <!-- EN: timberborn -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Deforestation.symbolPacks.1.adjective>TODO</AM_Deforestation.symbolPacks.1.adjective>
+  <AM_Deforestation.symbolPacks.1.adjective>né du bois</AM_Deforestation.symbolPacks.1.adjective>
 
   <!-- EN: axebearer -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Deforestation.symbolPacks.1.member>TODO</AM_Deforestation.symbolPacks.1.member>
+  <AM_Deforestation.symbolPacks.1.member>porte-hache</AM_Deforestation.symbolPacks.1.member>
 
   <!-- EN: Scorchers -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Deforestation.symbolPacks.2.ideoName>TODO</AM_Deforestation.symbolPacks.2.ideoName>
+  <AM_Deforestation.symbolPacks.2.ideoName>brûleurs</AM_Deforestation.symbolPacks.2.ideoName>
 
   <!-- EN: anti-forest -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Deforestation.symbolPacks.2.theme>TODO</AM_Deforestation.symbolPacks.2.theme>
+  <AM_Deforestation.symbolPacks.2.theme>anti-forêt</AM_Deforestation.symbolPacks.2.theme>
 
   <!-- EN: scorched -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Deforestation.symbolPacks.2.adjective>TODO</AM_Deforestation.symbolPacks.2.adjective>
+  <AM_Deforestation.symbolPacks.2.adjective>brûlé</AM_Deforestation.symbolPacks.2.adjective>
 
   <!-- EN: treefeller -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Deforestation.symbolPacks.2.member>TODO</AM_Deforestation.symbolPacks.2.member>
+  <AM_Deforestation.symbolPacks.2.member>bûcheron</AM_Deforestation.symbolPacks.2.member>
 
   <!-- EN: Chainsawers -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Deforestation.symbolPacks.3.ideoName>TODO</AM_Deforestation.symbolPacks.3.ideoName>
+  <AM_Deforestation.symbolPacks.3.ideoName>tronçonneurs</AM_Deforestation.symbolPacks.3.ideoName>
 
   <!-- EN: tree-clearing -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Deforestation.symbolPacks.3.theme>TODO</AM_Deforestation.symbolPacks.3.theme>
+  <AM_Deforestation.symbolPacks.3.theme>défrichage</AM_Deforestation.symbolPacks.3.theme>
 
   <!-- EN: chainsawn -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Deforestation.symbolPacks.3.adjective>TODO</AM_Deforestation.symbolPacks.3.adjective>
+  <AM_Deforestation.symbolPacks.3.adjective>tronçonné</AM_Deforestation.symbolPacks.3.adjective>
 
   <!-- EN: chainsawer -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Deforestation.symbolPacks.3.member>TODO</AM_Deforestation.symbolPacks.3.member>
+  <AM_Deforestation.symbolPacks.3.member>tronçonneur</AM_Deforestation.symbolPacks.3.member>
 
   <!-- EN: Barreners -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Deforestation.symbolPacks.4.ideoName>TODO</AM_Deforestation.symbolPacks.4.ideoName>
+  <AM_Deforestation.symbolPacks.4.ideoName>stérilisateurs</AM_Deforestation.symbolPacks.4.ideoName>
 
   <!-- EN: desolation -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Deforestation.symbolPacks.4.theme>TODO</AM_Deforestation.symbolPacks.4.theme>
+  <AM_Deforestation.symbolPacks.4.theme>désolation</AM_Deforestation.symbolPacks.4.theme>
 
   <!-- EN: barren -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Deforestation.symbolPacks.4.adjective>TODO</AM_Deforestation.symbolPacks.4.adjective>
+  <AM_Deforestation.symbolPacks.4.adjective>stérile</AM_Deforestation.symbolPacks.4.adjective>
 
   <!-- EN: clearmaker -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Deforestation.symbolPacks.4.member>TODO</AM_Deforestation.symbolPacks.4.member>
+  <AM_Deforestation.symbolPacks.4.member>faiseur de vide</AM_Deforestation.symbolPacks.4.member>
 
   <!-- EN: cowboys -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Cowboys.label>TODO</AM_Cowboys.label>
+  <AM_Cowboys.label>cow-boys</AM_Cowboys.label>
 
   <!-- EN: We live for the open range and the call of the wild. Our lives revolve around vast herds, galloping horses, and the freedom of the frontier. A sprawling ranch isn’t just a home—it’s who we are. -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Cowboys.description>TODO</AM_Cowboys.description>
+  <AM_Cowboys.description>Nous vivons pour les grands espaces et l'appel de la nature sauvage. Notre vie tourne autour de vastes troupeaux, de chevaux au galop et de la liberté de la frontière. Un vaste ranch n'est pas qu'un foyer : c'est ce que nous sommes.</AM_Cowboys.description>
 
   <!-- EN: 
     <li>memeCreed->ranch</li>
@@ -1530,26 +1530,26 @@
    -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <AM_Cowboys.generalRules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>memeCreed-&gt;ranch</li>
+    <li>memeCreed-&gt;troupeau</li>
+    <li>memeCreed-&gt;rodéo</li>
+    <li>memeCreed-&gt;selle</li>
+    <li>memeCreed-&gt;lasso</li>
+    <li>memeConcept-&gt;les grands espaces</li>
+    <li>memeConcept-&gt;le bétail</li>
+    <li>memeAdjective-&gt;endurci</li>
+    <li>memeAdjective-&gt;libre</li>
+    <li>memeAdjective-&gt;inflexible</li>
+    <li>memeHyphenPrefix-&gt;vache</li>
+    <li>memeHyphenPrefix-&gt;mustang</li>
+    <li>memeHyphenPrefix-&gt;rodéo</li>
+    <li>memeLeaderNoun-&gt;maître du ranch</li>
+    <li>memeLeaderNoun-&gt;baron du bétail</li>
+    <li>memeLeaderNoun-&gt;chef de convoi</li>
+    <li>memeLeaderAdjective-&gt;poussiéreux</li>
+    <li>memeLeaderAdjective-&gt;tanné</li>
+    <li>memeLeaderAdjective-&gt;grisonnant</li>
+    <li>memeMoralist-&gt;vacher</li>
   </AM_Cowboys.generalRules.rulesStrings>
 
   <!-- EN: 
@@ -1581,83 +1581,83 @@
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <!-- Conserver tels quels : [deity0_name] [deity0_possessive] [place_summary] [place_name] [deity0_type] [foeLeader] [memberNamePlural] [founderName] [place_powerCenter] [foeLeader_possessive] [inTheEnd] [itIsSaid] -->
   <AM_Cowboys.descriptionMaker.rules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>creation(tag=meme_Cowboys)        -&gt;[deity0_name] bénit la terre de vastes pâturages, proclamant qu'elle avait été faite pour que son peuple dompte et rassemble les bêtes de la terre. C'est le premier don de [deity0_name] aux cow-boys.</li>
+    <li>episode(uses=1,tag=meme_Cowboys)  -&gt;[deity0_name] apporta les pluies pour nourrir les prairies, assurant à ses enfants et à leurs troupeaux des pâturages sans fin où prospérer.</li>
+    <li>intro(tag=meme_Cowboys)           -&gt;Quand les premiers cow-boys arrivèrent sur [place_summary] [place_name], ils sellèrent leurs chevaux, prirent au lasso les bêtes sauvages et louèrent le [deity0_type] [deity0_name] pour ces terres infinies.</li>
+    <li>conflict(tag=meme_Cowboys)        -&gt;Un [foeLeader] rival s'empara des meilleurs pâturages, mais les [memberNamePlural] partirent au combat à cheval et reprirent les champs pour leurs troupeaux.</li>
+    <li>founderJoin(tag=meme_Cowboys)     -&gt;On dit que le pionnier [founderName] dompta le premier troupeau sauvage de [place_name], posant les bases d'un nouveau mode de vie en harmonie avec les grands espaces.</li>
+    <li>victory(tag=meme_Cowboys)         -&gt;[founderName] tendit une embuscade au [foeLeader] au [place_powerCenter], s'empara de son bétail et chassa les ennemis hors de la frontière.</li>
+    <li>setup(tag=meme_Cowboys)           -&gt;Dans une terre de chaos et de bêtes sauvages, [founderName] imagina l'ordre par la force du ranch et de la selle.</li>
+    <li>story(uses=1,tag=meme_Cowboys)    -&gt;[founderName] rassembla les errants et les affamés et leur apprit à monter, à manier le lasso et à élever le bétail, forgeant une nouvelle société fière dans les grands espaces.</li>
+    <li>lessonIntro(tag=meme_Cowboys)         -&gt;Cela peut vous sembler simple, mais j'ai compris cette vérité en regardant le troupeau traverser les plaines. Car dans leur calme,</li>
+    <li>lesson(tag=meme_Cowboys)              -&gt;nous trouvons la force de la communauté et la liberté des grands espaces</li>
+    <li>lessonReinforcement(tag=meme_Cowboys) -&gt;Souvenez-vous de cette vérité, tandis que les sabots résonnent dans la prairie et que le vent emporte votre esprit.</li>
+    <li>archistBasis(tag=meme_Cowboys)    -&gt;Les archotechs prônent l'efficacité, et rien n'est plus efficace que l'élevage : changer l'herbe en nourriture et en force.</li>
+    <li>archistFact(tag=meme_Cowboys)     -&gt;Les archotechs élevèrent le premier bétail pour en faire un producteur parfait de lait et de viande, assurant la survie de l'humanité.</li>
+    <li>archistFact(tag=meme_Cowboys)     -&gt;Les archotechs voient dans le cheval l'outil idéal de mobilité et de puissance dans un monde encore non mécanisé.</li>
+    <li>archistProphecy(tag=meme_Cowboys) -&gt;[inTheEnd], les archotechs perfectionneront le ranch et uniront l'humanité sous des pâturages infinis et des troupeaux parfaits.</li>
+    <li>animistFact(tag=meme_Cowboys)     -&gt;L'esprit du troupeau se meut comme un seul être, guidant les cow-boys qui respectent leur lien avec la terre.</li>
+    <li>animistFact(tag=meme_Cowboys)     -&gt;Chaque cheval porte la sagesse des plaines, partenaire du cow-boy en harmonie avec la nature sauvage.</li>
+    <li>animistFact(tag=meme_Cowboys)     -&gt;Quand un éleveur est dans le besoin, les esprits des grands espaces murmurent dans le vent et le ramènent au troupeau.</li>
+    <li>serketistProphecy(tag=meme_Cowboys)-&gt;[itIsSaid] les insectes sacrés prospèrent le mieux dans les pâturages, en se nourrissant de ce que laisse le troupeau.</li>
+    <li>chthonianProphecy(tag=meme_Cowboys)-&gt;Les anciens esprits du sol ont faim du piétinement des sabots, et appellent les troupeaux à leur destinée éternelle.</li>
+    <li>esotericismProphecy(tag=meme_Cowboys)-&gt;Les secrets de l'existence se trouvent dans le mouvement du troupeau, où chaque battement de sabot fait écho à la danse cosmique de la survie.</li>
+    <li>eschatologismFact(tag=meme_Cowboys)-&gt;À la fin des temps, les plaines s'étendront à l'infini, et les troupeaux paîtront librement sous un ciel éternel.</li>
+    <li>introMemo(tag=meme_Cowboys)-&gt;Nous avons le plaisir d'annoncer notre nouveau programme de gestion du bétail ! En misant sur un élevage durable, nous assurons la prospérité de nos communautés pour les générations à venir.</li>
+    <li>alienistProphecy(tag=meme_Cowboys)-&gt;Les diverses créations de l'humanité sont comme des troupeaux, et l'unification de l'humanité commence par l'harmonie du pâturage.</li>
   </AM_Cowboys.descriptionMaker.rules.rulesStrings>
 
   <!-- EN: Trailblazers -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Cowboys.symbolPacks.0.ideoName>TODO</AM_Cowboys.symbolPacks.0.ideoName>
+  <AM_Cowboys.symbolPacks.0.ideoName>pionniers</AM_Cowboys.symbolPacks.0.ideoName>
 
   <!-- EN: frontier -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Cowboys.symbolPacks.0.theme>TODO</AM_Cowboys.symbolPacks.0.theme>
+  <AM_Cowboys.symbolPacks.0.theme>frontière</AM_Cowboys.symbolPacks.0.theme>
 
   <!-- EN: trailworn -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Cowboys.symbolPacks.0.adjective>TODO</AM_Cowboys.symbolPacks.0.adjective>
+  <AM_Cowboys.symbolPacks.0.adjective>usé par la piste</AM_Cowboys.symbolPacks.0.adjective>
 
   <!-- EN: wrangler -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Cowboys.symbolPacks.0.member>TODO</AM_Cowboys.symbolPacks.0.member>
+  <AM_Cowboys.symbolPacks.0.member>vacher</AM_Cowboys.symbolPacks.0.member>
 
   <!-- EN: Rustlers -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Cowboys.symbolPacks.1.ideoName>TODO</AM_Cowboys.symbolPacks.1.ideoName>
+  <AM_Cowboys.symbolPacks.1.ideoName>voleurs de bétail</AM_Cowboys.symbolPacks.1.ideoName>
 
   <!-- EN: cattle -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Cowboys.symbolPacks.1.theme>TODO</AM_Cowboys.symbolPacks.1.theme>
+  <AM_Cowboys.symbolPacks.1.theme>bétail</AM_Cowboys.symbolPacks.1.theme>
 
   <!-- EN: rustled -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Cowboys.symbolPacks.1.adjective>TODO</AM_Cowboys.symbolPacks.1.adjective>
+  <AM_Cowboys.symbolPacks.1.adjective>volé</AM_Cowboys.symbolPacks.1.adjective>
 
   <!-- EN: ranchhand -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Cowboys.symbolPacks.1.member>TODO</AM_Cowboys.symbolPacks.1.member>
+  <AM_Cowboys.symbolPacks.1.member>garçon de ranch</AM_Cowboys.symbolPacks.1.member>
 
   <!-- EN: Broncobusters -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Cowboys.symbolPacks.2.ideoName>TODO</AM_Cowboys.symbolPacks.2.ideoName>
+  <AM_Cowboys.symbolPacks.2.ideoName>dresseurs de mustangs</AM_Cowboys.symbolPacks.2.ideoName>
 
   <!-- EN: horses -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Cowboys.symbolPacks.2.theme>TODO</AM_Cowboys.symbolPacks.2.theme>
+  <AM_Cowboys.symbolPacks.2.theme>chevaux</AM_Cowboys.symbolPacks.2.theme>
 
   <!-- EN: bronco-tamed -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Cowboys.symbolPacks.2.adjective>TODO</AM_Cowboys.symbolPacks.2.adjective>
+  <AM_Cowboys.symbolPacks.2.adjective>dompté</AM_Cowboys.symbolPacks.2.adjective>
 
   <!-- EN: buckaroo -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Cowboys.symbolPacks.2.member>TODO</AM_Cowboys.symbolPacks.2.member>
+  <AM_Cowboys.symbolPacks.2.member>bouvier</AM_Cowboys.symbolPacks.2.member>
 
   <!-- EN: Steerlords -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Cowboys.symbolPacks.3.ideoName>TODO</AM_Cowboys.symbolPacks.3.ideoName>
+  <AM_Cowboys.symbolPacks.3.ideoName>seigneurs du bétail</AM_Cowboys.symbolPacks.3.ideoName>
 
   <!-- EN: ranching -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
@@ -1666,26 +1666,26 @@
 
   <!-- EN: steerbound -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Cowboys.symbolPacks.3.adjective>TODO</AM_Cowboys.symbolPacks.3.adjective>
+  <AM_Cowboys.symbolPacks.3.adjective>lié au bétail</AM_Cowboys.symbolPacks.3.adjective>
 
   <!-- EN: cattleman -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Cowboys.symbolPacks.3.member>TODO</AM_Cowboys.symbolPacks.3.member>
+  <AM_Cowboys.symbolPacks.3.member>éleveur</AM_Cowboys.symbolPacks.3.member>
 
   <!-- EN: Longhorns -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Cowboys.symbolPacks.4.ideoName>TODO</AM_Cowboys.symbolPacks.4.ideoName>
+  <AM_Cowboys.symbolPacks.4.ideoName>longhorns</AM_Cowboys.symbolPacks.4.ideoName>
 
   <!-- EN: ranches -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Cowboys.symbolPacks.4.theme>TODO</AM_Cowboys.symbolPacks.4.theme>
+  <AM_Cowboys.symbolPacks.4.theme>ranchs</AM_Cowboys.symbolPacks.4.theme>
 
   <!-- EN: longhorned -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Cowboys.symbolPacks.4.adjective>TODO</AM_Cowboys.symbolPacks.4.adjective>
+  <AM_Cowboys.symbolPacks.4.adjective>à longues cornes</AM_Cowboys.symbolPacks.4.adjective>
 
   <!-- EN: cowpuncher -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_Cowboys.symbolPacks.4.member>TODO</AM_Cowboys.symbolPacks.4.member>
+  <AM_Cowboys.symbolPacks.4.member>cow-boy</AM_Cowboys.symbolPacks.4.member>
 
 </LanguageData>

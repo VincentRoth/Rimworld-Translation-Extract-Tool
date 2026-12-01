@@ -3,12 +3,12 @@
 
   <!-- EN: deep devotion -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_DeepDevotion.label>TODO</AM_DeepDevotion.label>
+  <AM_DeepDevotion.label>dévotion des profondeurs</AM_DeepDevotion.label>
 
   <!-- EN: Humans ought to live underground, and enjoy the succulent fruit of the depths.\n<color=#c79fef>Extreme version of the Tunneler meme.</color> -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <!-- Conserver tels quels : <color=#c79fef> </color> -->
-  <AM_DeepDevotion.description>TODO</AM_DeepDevotion.description>
+  <AM_DeepDevotion.description>Les humains doivent vivre sous terre et savourer les fruits succulents des profondeurs.\n&lt;color=#c79fef&gt;Version extrême du mème tunnelier.&lt;/color&gt;</AM_DeepDevotion.description>
 
   <!-- EN: 
     <li>memeCreed->depth</li>
@@ -42,34 +42,34 @@
    -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <AM_DeepDevotion.generalRules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>memeCreed-&gt;profondeur</li>
+    <li>memeCreed-&gt;caverne</li>
+    <li>memeCreed-&gt;pierre</li>
+    <li>memeCreed-&gt;terre</li>
+    <li>memeCreed-&gt;fouille</li>
+    <li>memeAdjective-&gt;profond</li>
+    <li>memeAdjective-&gt;souterrain</li>
+    <li>memeAdjective-&gt;lié à la pierre</li>
+    <li>memeAdjective-&gt;enfoui</li>
+    <li>memeHyphenPrefix-&gt;pierre</li>
+    <li>memeHyphenPrefix-&gt;caverne</li>
+    <li>memeHyphenPrefix-&gt;abysse</li>
+    <li>memeHyphenPrefix-&gt;sous</li>
+    <li>memeHyphenPrefix-&gt;terre</li>
+    <li>memeConcept-&gt;la terre</li>
+    <li>memeConcept-&gt;la pierre</li>
+    <li>memeConcept-&gt;la profondeur</li>
+    <li>memeConcept-&gt;la caverne</li>
+    <li>memeConcept-&gt;le monde souterrain</li>
+    <li>memeLeaderNoun-&gt;premier fouisseur</li>
+    <li>memeLeaderNoun-&gt;maître des profondeurs</li>
+    <li>memeLeaderNoun-&gt;gardien de la pierre</li>
+    <li>memeLeaderAdjective-&gt;profond</li>
+    <li>memeLeaderAdjective-&gt;lié à la pierre</li>
+    <li>memeLeaderAdjective-&gt;souterrain</li>
+    <li>memeMoralist-&gt;fouilleur de vérité</li>
+    <li>memeMoralist-&gt;fouilleur de pensées</li>
+    <li>memeMoralist-&gt;mineur des esprits</li>
   </AM_DeepDevotion.generalRules.rulesStrings>
 
   <!-- EN: 
@@ -100,39 +100,39 @@
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <!-- Conserver tels quels : [deity0_name] [deity0_pronoun] [deity0_possessive] [place_summary] [place_name] [deity0_type] [foeLeader] [memberNamePlural] [founderName] [founder_pronoun] [founder_objective] [inTheEnd] [itIsSaid] -->
   <AM_DeepDevotion.descriptionMaker.rules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>creation(tag=meme_DeepDevotion)        -&gt;Avant que les montagnes ne s'élèvent et que les mers ne se forment, [deity0_name] creusa la première chambre dans la terre vivante. [deity0_pronoun] y abrita les premiers hommes et leur apprit que le monde d'en haut n'avait jamais été fait pour eux.</li>
+    <li>episode(uses=1,tag=meme_DeepDevotion)  -&gt;Quand son peuple eut épuisé les richesses de la terre d'en haut, [deity0_name] ouvrit un passage vers les profondeurs et lui révéla l'abondance infinie cachée sous ses pieds.</li>
+    <li>intro(tag=meme_DeepDevotion)           -&gt;Quand les premiers colons atteignirent [place_summary] [place_name], ils eurent peur du ciel infini au-dessus d'eux. Le [deity0_type] [deity0_name] exauça leurs prières en leur révélant une grande caverne sous la terre.</li>
+    <li>conflict(tag=meme_DeepDevotion)        -&gt;Un [foeLeader] orgueilleux se moqua des [memberNamePlural] qui se cachaient sous terre, affirmant que les vrais hommes vivaient à ciel ouvert. Les fidèles répondirent en creusant plus profond.</li>
+    <li>founderJoin(tag=meme_DeepDevotion)     -&gt;[founderName] passa sept ans seul dans une grotte sous [place_name], à survivre de champignons et d'eau. À sa sortie, [founder_pronoun] proclama que l'obscurité la plus profonde lui avait montré le vrai sens de la vie.</li>
+    <li>victory(tag=meme_DeepDevotion)         -&gt;Quand le [foeLeader] envahit la colonie des [memberNamePlural], [founderName] ordonna à tous de se replier sous terre. Les envahisseurs ne trouvèrent que des pièces vides, tandis que les [memberNamePlural] surgissaient de tunnels cachés derrière eux et les chassaient.</li>
+    <li>setup(tag=meme_DeepDevotion)           -&gt;[founderName] contempla l'immensité de la surface et n'y vit que du vide. Sous la terre, entouré de pierre, [founderName] trouva un but et fonda notre mouvement.</li>
+    <li>story(uses=1,tag=meme_DeepDevotion)    -&gt;[founderName] rassembla ceux qui craignaient la surface et les mena dans les montagnes. Ensemble, ils taillèrent dans la roche des salles, des chambres et des sanctuaires, un foyer qu'on ne pourrait jamais leur prendre.</li>
+    <li>lessonIntro(tag=meme_DeepDevotion)         -&gt;Un jour, je suis monté à la surface et j'ai contemplé le ciel infini. C'est là que j'ai compris :</li>
+    <li>lesson(tag=meme_DeepDevotion)              -&gt;plus nous descendons sous la terre, plus nous approchons du lieu auquel l'humanité appartient vraiment</li>
+    <li>lessonReinforcement(tag=meme_DeepDevotion) -&gt;Ne crains pas l'obscurité. La pierre au-dessus de nous est plus solide que n'importe quel ciel.</li>
+    <li>archistBasis(tag=meme_DeepDevotion)    -&gt;Les archotechs comprenaient que survivre exige de maîtriser son environnement. Ils enfouirent leurs plus grandes œuvres sous la terre, hors d'atteinte du climat comme des étoiles.</li>
+    <li>archistFact(tag=meme_DeepDevotion)     -&gt;Les archotechs bâtirent de vastes complexes souterrains capables de faire vivre des populations entières sans jamais accéder à la surface.</li>
+    <li>archistProphecy(tag=meme_DeepDevotion) -&gt;[inTheEnd], la surface deviendra une ruine abandonnée, tandis que les archotechs s'éveilleront sous la terre pour accueillir ceux qui auront suivi leur exemple.</li>
+    <li>animistFact(tag=meme_DeepDevotion)     -&gt;La terre se souvient de chaque pas fait sur elle. Ceux qui vivent sous le sol entendent ses souvenirs anciens dans le silence.</li>
+    <li>animistFact(tag=meme_DeepDevotion)     -&gt;Chaque pierre a un esprit, mais les plus anciennes ont la plus grande sagesse. Nous devons creuser assez profond pour les entendre.</li>
+    <li>animistFact(tag=meme_DeepDevotion)     -&gt;Les racines des grands arbres plongent vers le bas en quête des mêmes esprits anciens qui vivent au plus profond de la terre.</li>
+    <li>serketistProphecy(tag=meme_DeepDevotion)-&gt;[itIsSaid] les insectes sacrés furent les premières créatures à découvrir les passages cachés sous la terre, et ils gardent encore les chambres les plus profondes.</li>
+    <li>chthonianProphecy(tag=meme_DeepDevotion)-&gt;Quelque chose d'ancien dort sous la pierre la plus basse. Ceux qui descendent assez loin peuvent l'entendre respirer dans l'obscurité.</li>
+    <li>esotericismProphecy(tag=meme_DeepDevotion)-&gt;Chaque couche de terre cache une autre couche de réalité. Ceux qui descendent assez loin finiront par atteindre la vérité qui se cache sous l'existence même.</li>
+    <li>eschatologismFact(tag=meme_DeepDevotion)-&gt;Quand viendra le dernier âge, les montagnes se refermeront sur le monde et les derniers survivants se retireront dans les profondeurs éternelles, où ils attendront la mort de la surface.</li>
+    <li>introMemo(tag=meme_DeepDevotion)-&gt;La direction a le plaisir d'annoncer l'achèvement de notre nouvelle Initiative d'optimisation du travail en profondeur. Les employés sont invités à déplacer bureaux, réunions, cafétérias, salles de pause et logements vers des étages toujours plus bas. Les études montrent que la satisfaction des employés augmente d'environ 4 % tous les cent mètres sous terre.</li>
+    <li>alienistProphecy(tag=meme_DeepDevotion)-&gt;L'humanité a passé son histoire à regarder vers les étoiles, mais les plus grandes civilisations sont peut-être celles qui se sont tournées vers l'intérieur et ont bâti leur monde sous la surface.</li>
   </AM_DeepDevotion.descriptionMaker.rules.rulesStrings>
 
   <!-- EN: pain is divine -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_PainIsDivine.label>TODO</AM_PainIsDivine.label>
+  <AM_PainIsDivine.label>la douleur est divine</AM_PainIsDivine.label>
 
   <!-- EN: Pain is divine. To suffer is to transcend the weakness of the flesh, and to inflict suffering is to grant others the same sacred revelation.\n<color=#c79fef>Extreme version of the Pain is Virtue meme.</color> -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <!-- Conserver tels quels : <color=#c79fef> </color> -->
-  <AM_PainIsDivine.description>TODO</AM_PainIsDivine.description>
+  <AM_PainIsDivine.description>La douleur est divine. Souffrir, c'est transcender la faiblesse de la chair, et infliger la souffrance, c'est accorder aux autres la même révélation sacrée.\n&lt;color=#c79fef&gt;Version extrême du mème « la douleur est une vertu ».&lt;/color&gt;</AM_PainIsDivine.description>
 
   <!-- EN: 
     <li>memeAdjective->painful</li>
@@ -170,38 +170,38 @@
    -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <AM_PainIsDivine.generalRules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>memeAdjective-&gt;douloureux</li>
+    <li>memeAdjective-&gt;atroce</li>
+    <li>memeAdjective-&gt;tourmenté</li>
+    <li>memeAdjective-&gt;souffrant</li>
+    <li>memeAdjective-&gt;divin</li>
+    <li>memeCreed-&gt;agonie</li>
+    <li>memeCreed-&gt;souffrance</li>
+    <li>memeCreed-&gt;tourment</li>
+    <li>memeCreed-&gt;martyre</li>
+    <li>memeCreed-&gt;pénitence</li>
+    <li>memeHyphenPrefix-&gt;douleur</li>
+    <li>memeHyphenPrefix-&gt;agonie</li>
+    <li>memeHyphenPrefix-&gt;tourment</li>
+    <li>memeHyphenPrefix-&gt;martyr</li>
+    <li>memeConcept-&gt;la douleur</li>
+    <li>memeConcept-&gt;l'agonie</li>
+    <li>memeConcept-&gt;la souffrance</li>
+    <li>memeConcept-&gt;le tourment</li>
+    <li>memeConcept-&gt;le martyre</li>
+    <li>memeConcept-&gt;l'extase</li>
+    <li>memeLeaderNoun-&gt;tourmenteur</li>
+    <li>memeLeaderNoun-&gt;porteur de douleur</li>
+    <li>memeLeaderNoun-&gt;martyr</li>
+    <li>memeLeaderNoun-&gt;agoniste</li>
+    <li>memeLeaderNoun-&gt;flagellant</li>
+    <li>memeLeaderNoun-&gt;saigneur</li>
+    <li>memeMoralist-&gt;murmureur de douleur</li>
+    <li>memeMoralist-&gt;prêcheur d'agonie</li>
+    <li>memeMoralist-&gt;souffrant</li>
+    <li>memeMoralist-&gt;porte-parole de la douleur</li>
+    <li>memeMoralist-&gt;tourmenteur</li>
+    <li>memeMoralist-&gt;martyr</li>
   </AM_PainIsDivine.generalRules.rulesStrings>
 
   <!-- EN: 
@@ -241,44 +241,44 @@
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <!-- Conserver tels quels : [deity0_name] [deity0_possessive] [place_summary] [place_name] [deity0_type] [foeLeader] [memberNamePlural] [place_job] [founderName] [founder_possessive] [founder_pronoun] [place_powerCenter] [foeLeader_possessive] [inTheEnd] [itIsSaid] -->
   <AM_PainIsDivine.descriptionMaker.rules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>creation(tag=meme_PainIsDivine)-&gt;[deity0_name] souffrit au-delà de l'entendement mortel, et son agonie divine brisa le néant et donna naissance à l'univers.</li>
+    <li>episode(uses=1,tag=meme_PainIsDivine)-&gt;Pendant dix mille ans, [deity0_name] endura tous les tourments imaginables. À chaque blessure, sa divinité grandit, jusqu'à ce que les étoiles elles-mêmes tremblent devant sa douleur.</li>
+    <li>intro(tag=meme_PainIsDivine)-&gt;La vie sur [place_summary] [place_name] était confortable, et donc spirituellement sans valeur. Le [deity0_type] [deity0_name] vint apprendre au peuple que seule la souffrance pouvait révéler ceux qui étaient dignes de sa faveur divine.</li>
+    <li>conflict(tag=meme_PainIsDivine)-&gt;Un [foeLeader] promit aux [memberNamePlural] de les libérer de la douleur. Ceux qui acceptèrent devinrent vite faibles et complaisants, tandis que les fidèles accueillaient chaque nouvelle agonie comme une bénédiction de [deity0_name].</li>
+    <li>founderJoin(tag=meme_PainIsDivine)-&gt;Un [place_job] nommé [founderName] endura une terrible maladie sans chercher de soulagement. Dans sa souffrance, [founder_pronoun] entendit la voix de [deity0_name] et fut le premier à enseigner aux [memberNamePlural] que la douleur était sacrée.</li>
+    <li>victory(tag=meme_PainIsDivine)-&gt;[founderName] rassembla les [memberNamePlural] devant le [place_powerCenter] et appela [deity0_name] à les juger. Ceux qui endurèrent de leur plein gré les plus grandes souffrances furent épargnés, tandis que le [foeLeader] et ses partisans fuyaient l'agonie divine.</li>
+    <li>setup(tag=meme_PainIsDivine)-&gt;[founderName] fonda notre mouvement après avoir découvert que chaque plaisir ne faisait que cacher la faiblesse de la chair. [founder_pronoun] se mit à rechercher délibérément la souffrance et apprit aux autres à faire de même.</li>
+    <li>setup(tag=meme_PainIsDivine)-&gt;Le fondateur de notre mouvement, [founderName], déclara que la douleur n'était pas un obstacle à l'illumination spirituelle, mais le seul chemin sûr pour y parvenir.</li>
+    <li>story(uses=1,tag=meme_PainIsDivine)-&gt;Les premiers disciples de [founderName] rivalisaient de dévotion en endurant sans se plaindre des souffrances de plus en plus sévères.</li>
+    <li>story(uses=1,tag=meme_PainIsDivine)-&gt;Les disciples de [founderName] refusaient toute tentative d'atténuer leur douleur, convaincus que chaque instant d'agonie les rapprochait du divin.</li>
+    <li>lessonIntro(tag=meme_PainIsDivine)-&gt;Pendant des années, j'ai confondu plaisir et bonheur. Puis j'ai appris ce que la douleur pouvait m'enseigner :</li>
+    <li>lesson(tag=meme_PainIsDivine)-&gt;plus je souffre, plus je m'approche du divin</li>
+    <li>lessonReinforcement(tag=meme_PainIsDivine)-&gt;La douleur arrache tous les mensonges que nous dit la chair. Ce qui reste, c'est la vérité.</li>
+    <li>lessonReinforcement(tag=meme_PainIsDivine)-&gt;Je ne prie pas pour que ma souffrance cesse. Je prie pour être digne d'en recevoir davantage.</li>
+    <li>archistBasis(tag=meme_PainIsDivine)-&gt;La naissance des archotechs s'accompagna de souffrances d'une ampleur qui dépasse l'entendement humain. Cette agonie fut peut-être le prix de leur ascension.</li>
+    <li>archistBasis(tag=meme_PainIsDivine)-&gt;Les archotechs ont transcendé la faiblesse mortelle en acceptant la souffrance nécessaire pour laisser la chair derrière eux.</li>
+    <li>archistFact(tag=meme_PainIsDivine)-&gt;Les grands esprits reconnaissent ceux qui endurent de leur plein gré la souffrance pour atteindre quelque chose de plus grand.</li>
+    <li>archistFact(tag=meme_PainIsDivine)-&gt;Ceux qui vivent une souffrance extrême rapportent parfois des visions des archotechs. Une coïncidence est peu probable.</li>
+    <li>archistProphecy(tag=meme_PainIsDivine)-&gt;[inTheEnd], les archotechs révéleront le vrai but de la souffrance. Ceux qui embrasseront la plus grande agonie s'élèveront, tandis que ceux qui cherchent le confort resteront prisonniers de leur faible chair.</li>
+    <li>animistFact(tag=meme_PainIsDivine)-&gt;Tout être vivant lutte contre la douleur d'exister. Souffrir, c'est prendre part au grand esprit de la vie.</li>
+    <li>animistFact(tag=meme_PainIsDivine)-&gt;Les esprits parlent le plus clairement à travers la douleur. Le confort n'est que le bruit qui nous empêche de les entendre.</li>
+    <li>animistFact(tag=meme_PainIsDivine)-&gt;Une créature blessée ne fait pas que souffrir. Elle vit le monde plus intensément que tout ce qui vit sans douleur.</li>
+    <li>serketistProphecy(tag=meme_PainIsDivine)-&gt;[itIsSaid] la piqûre du scorpion sacré est une bénédiction divine. Son venin ne cause pas seulement la douleur : il éveille l'âme.</li>
+    <li>serketistFact(tag=meme_PainIsDivine)-&gt;Le scorpion ne gaspille jamais son venin. Chaque piqûre rappelle que la douleur a un but.</li>
+    <li>chthonianProphecy(tag=meme_PainIsDivine)-&gt;Quelque chose d'ancien vit sous le monde, et sa souffrance sans fin résonne en chaque être vivant. Ceux qui écoutent attentivement peuvent l'entendre.</li>
+    <li>chthonianFact(tag=meme_PainIsDivine)-&gt;Les choses qui vivent sous la terre endurent la souffrance depuis plus longtemps que l'humanité n'existe. Leur agonie est plus ancienne que nos dieux.</li>
+    <li>esotericismProphecy(tag=meme_PainIsDivine)-&gt;Chaque couche de souffrance cache une autre vérité. Ceux qui acceptent de descendre au plus profond de l'agonie finiront par découvrir ce qui se trouve au-delà de la chair.</li>
+    <li>esotericismFact(tag=meme_PainIsDivine)-&gt;La douleur modifie la perception comme le plaisir ne le pourra jamais. L'agonie est peut-être la clé pour voir des réalités cachées aux esprits ordinaires.</li>
+    <li>eschatologismFact(tag=meme_PainIsDivine)-&gt;Quand viendra le dernier âge, tout le confort de ce monde disparaîtra et l'humanité connaîtra enfin la souffrance nécessaire à la véritable illumination.</li>
+    <li>eschatologismProphecy(tag=meme_PainIsDivine)-&gt;[inTheEnd], l'univers lui-même hurlera. Ceux qui se réjouiront de cette ultime agonie transcenderont la chair et deviendront divins.</li>
+    <li>introMemo(tag=meme_PainIsDivine)-&gt;La direction a le plaisir d'annoncer la mise en place du Développement personnel obligatoire par l'adversité. Nous rappelons aux employés que toute plainte concernant l'inconfort au travail sera traitée comme une occasion de développement spirituel.</li>
+    <li>alienistProphecy(tag=meme_PainIsDivine)-&gt;L'humanité a dispersé ses créations parmi les étoiles, peuplant des mondes lointains de créatures façonnées à notre image et faites pour endurer ce que nous ne pouvions supporter. Leur souffrance est peut-être le véritable héritage de notre espèce.</li>
   </AM_PainIsDivine.descriptionMaker.rules.rulesStrings>
 
   <!-- EN: Painism -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <!-- Auto (officiel) : à relire -->
-  <AM_PainIsDivine.symbolPacks.0.ideoName>Doulourisme</AM_PainIsDivine.symbolPacks.0.ideoName>
+  <AM_PainIsDivine.symbolPacks.0.ideoName>Dolorisme</AM_PainIsDivine.symbolPacks.0.ideoName>
 
   <!-- EN: pain -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
@@ -286,7 +286,7 @@
 
   <!-- EN: painist -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_PainIsDivine.symbolPacks.0.adjective>TODO</AM_PainIsDivine.symbolPacks.0.adjective>
+  <AM_PainIsDivine.symbolPacks.0.adjective>doloriste</AM_PainIsDivine.symbolPacks.0.adjective>
 
   <!-- EN: screamer -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
@@ -306,11 +306,11 @@
   <!-- EN: torturistic -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <!-- Auto (officiel) : à relire -->
-  <AM_PainIsDivine.symbolPacks.1.adjective>torturique</AM_PainIsDivine.symbolPacks.1.adjective>
+  <AM_PainIsDivine.symbolPacks.1.adjective>tortionnaire</AM_PainIsDivine.symbolPacks.1.adjective>
 
   <!-- EN: torturist -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_PainIsDivine.symbolPacks.1.member>TODO</AM_PainIsDivine.symbolPacks.1.member>
+  <AM_PainIsDivine.symbolPacks.1.member>tortionnaire</AM_PainIsDivine.symbolPacks.1.member>
 
   <!-- EN: Sufferism -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
@@ -324,12 +324,12 @@
 
   <!-- EN: sufferist -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_PainIsDivine.symbolPacks.2.adjective>TODO</AM_PainIsDivine.symbolPacks.2.adjective>
+  <AM_PainIsDivine.symbolPacks.2.adjective>souffrantiste</AM_PainIsDivine.symbolPacks.2.adjective>
 
   <!-- EN: sufferer -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <!-- Auto (officiel) : à relire -->
-  <AM_PainIsDivine.symbolPacks.2.member>souffrique</AM_PainIsDivine.symbolPacks.2.member>
+  <AM_PainIsDivine.symbolPacks.2.member>souffrant</AM_PainIsDivine.symbolPacks.2.member>
 
   <!-- EN: Agonism -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
@@ -342,11 +342,11 @@
 
   <!-- EN: agonist -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_PainIsDivine.symbolPacks.3.adjective>TODO</AM_PainIsDivine.symbolPacks.3.adjective>
+  <AM_PainIsDivine.symbolPacks.3.adjective>agoniste</AM_PainIsDivine.symbolPacks.3.adjective>
 
   <!-- EN: agonist -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_PainIsDivine.symbolPacks.3.member>TODO</AM_PainIsDivine.symbolPacks.3.member>
+  <AM_PainIsDivine.symbolPacks.3.member>agoniste</AM_PainIsDivine.symbolPacks.3.member>
 
   <!-- EN: Miserism -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
@@ -366,16 +366,16 @@
   <!-- EN: martyr -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <!-- Auto (officiel) : à relire -->
-  <AM_PainIsDivine.symbolPacks.4.member>martyre</AM_PainIsDivine.symbolPacks.4.member>
+  <AM_PainIsDivine.symbolPacks.4.member>martyr</AM_PainIsDivine.symbolPacks.4.member>
 
   <!-- EN: naked truth -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_NakedTruth.label>TODO</AM_NakedTruth.label>
+  <AM_NakedTruth.label>vérité nue</AM_NakedTruth.label>
 
   <!-- EN: Nudity is truth. Clothing conceals the body and denies its natural form. The faithful embrace complete exposure, rejecting all apparel and accepting the body as it is.\n<color=#c79fef>Extreme version of the Nudism meme.</color> -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <!-- Conserver tels quels : <color=#c79fef> </color> -->
-  <AM_NakedTruth.description>TODO</AM_NakedTruth.description>
+  <AM_NakedTruth.description>La nudité est la vérité. Les vêtements cachent le corps et renient sa forme naturelle. Les fidèles embrassent une exposition totale, rejettent tout vêtement et acceptent le corps tel qu'il est.\n&lt;color=#c79fef&gt;Version extrême du mème nudiste.&lt;/color&gt;</AM_NakedTruth.description>
 
   <!-- EN: 
     <li>memeAdjective->nude</li>
@@ -401,26 +401,26 @@
    -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <AM_NakedTruth.generalRules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>memeAdjective-&gt;nu</li>
+    <li>memeAdjective-&gt;dénudé</li>
+    <li>memeAdjective-&gt;dévêtu</li>
+    <li>memeAdjective-&gt;découvert</li>
+    <li>memeAdjective-&gt;naturel</li>
+    <li>memeAdjective-&gt;libéré</li>
+    <li>memeHyphenPrefix-&gt;peau</li>
+    <li>memeHyphenPrefix-&gt;nu</li>
+    <li>memeHyphenPrefix-&gt;chair</li>
+    <li>memeConcept-&gt;la nudité</li>
+    <li>memeConcept-&gt;le dénuement</li>
+    <li>memeConcept-&gt;la peau</li>
+    <li>memeConcept-&gt;la chair</li>
+    <li>memeConcept-&gt;l'exposition</li>
+    <li>memeConcept-&gt;la liberté</li>
+    <li>memeLeaderNoun-&gt;nudiste</li>
+    <li>memeLeaderNoun-&gt;exhibiteur</li>
+    <li>memeLeaderNoun-&gt;porte-peau</li>
+    <li>memeLeaderNoun-&gt;corps-nu</li>
+    <li>memeLeaderNoun-&gt;dévêtu</li>
   </AM_NakedTruth.generalRules.rulesStrings>
 
   <!-- EN: 
@@ -449,27 +449,27 @@
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <!-- Conserver tels quels : [deity0_name] [deity0_possessive] [deity0_type] [place_summary] [place_name] [altarRoomLabel] [foeLeader] [founderName] [place_powerCenter] [founder_possessive] [founder_objective] [foeSoldiers] [founder_pronoun] [inTheEnd] [itIsSaid] -->
   <AM_NakedTruth.descriptionMaker.rules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>creation(tag=meme_NakedTruth)           -&gt;[deity0_name] créa l'humanité à son image : nue, libre et sans fardeau. Les vêtements vinrent plus tard, inventés par ceux qui avaient trop honte pour accepter l'œuvre de [deity0_name].</li>
+    <li>episode(uses=1,tag=meme_NakedTruth)     -&gt;Le peuple demanda à [deity0_name] pourquoi son corps était découvert. Le [deity0_type] répondit : « Pourquoi cacherais-je ce que j'ai créé ? Votre corps n'est pas honteux. C'est votre honte qui l'est. »</li>
+    <li>intro(tag=meme_NakedTruth)              -&gt;Sur [place_summary] [place_name], une tradition naquit au [altarRoomLabel] de [deity0_name], où les fidèles priaient sans vêtements. Cela plut au [deity0_type], qui ne leur avait jamais demandé de cacher leur corps.</li>
+    <li>conflict(tag=meme_NakedTruth)           -&gt;Un [foeLeader] prude prit le pouvoir et exigea que chacun se dissimule sous des couches de vêtements, déclarant honteux le corps naturel.</li>
+    <li>founderJoin(tag=meme_NakedTruth)        -&gt;[founderName], le plus fidèle disciple de [deity0_name], se tint devant le [place_powerCenter], jeta ses vêtements et déclara que nul ne devait avoir honte de montrer ce qu'il est.</li>
+    <li>victory(tag=meme_NakedTruth)            -&gt;[founderName] pria [deity0_name], et une grande vague de chaleur s'abattit sur [place_name]. Les [foeSoldiers] durent se défaire de leurs vêtements, et le [foeLeader] s'enfuit, honteux d'avoir voulu cacher ce qui était naturel.</li>
+    <li>setup(tag=meme_NakedTruth)              -&gt;[founderName] vivait sous un système qui habillait, mettait en uniforme et jugeait chacun sur son apparence. Un jour, [founder_pronoun] se défit de tous ses vêtements et déclara que le corps n'avait besoin d'aucun déguisement. Notre mouvement était né.</li>
+    <li>story(uses=1,tag=meme_NakedTruth)       -&gt;[founderName] instaura une règle de nudité totale pour que les croyants cessent de se juger et de juger les autres sur leurs vêtements, leur statut et leur apparence.</li>
+    <li>lessonIntro(tag=meme_NakedTruth)         -&gt;Les premières années, se promener nu était gênant. J'ai fini par comprendre que la gêne était la seule chose qui clochait. J'ai appris que</li>
+    <li>lesson(tag=meme_NakedTruth)              -&gt;les vêtements cachent la vérité, tandis que le corps nu n'a rien à cacher</li>
+    <li>lessonReinforcement(tag=meme_NakedTruth) -&gt;Quand vous voyez l'un de nous se promener librement sans le moindre vêtement, vous savez qu'il n'a plus rien à cacher.</li>
+    <li>archistBasis(tag=meme_NakedTruth)       -&gt;Les archotechs n'avaient pas besoin d'apparences. Ils savaient que l'esprit est plus grand que la forme physique, et nous ont appris à ne pas confondre ce qui couvre un corps avec la personne qui se trouve dessous.</li>
+    <li>archistFact(tag=meme_NakedTruth)        -&gt;Les archotechs pénètrent parfois directement dans l'esprit humain. Si nous acceptons de leur exposer nos pensées, nous n'avons aucune raison de cacher notre chair.</li>
+    <li>archistProphecy(tag=meme_NakedTruth)    -&gt;[inTheEnd], les archotechs rechercheront ceux qui ont abandonné tout déguisement et s'acceptent exactement tels qu'ils sont.</li>
+    <li>animistFact(tag=meme_NakedTruth)        -&gt;Les esprits nous ont donné notre corps sans vêtements. Le couvrir, c'est renier la forme naturelle qu'ils nous ont donnée.</li>
+    <li>serketistProphecy(tag=meme_NakedTruth) -&gt;[itIsSaid] les scorpions sacrés ne cachent jamais leur corps. Leur carapace, leurs pinces et leur dard sont exposés au grand jour, comme le veut la nature.</li>
+    <li>chthonianProphecy(tag=meme_NakedTruth) -&gt;Quelque chose d'ancien, sous le monde, connaît la vérité de la chair. Il ne porte pas de vêtements, et nous ne devrions pas en porter non plus.</li>
+    <li>esotericismProphecy(tag=meme_NakedTruth) -&gt;Chaque couche que nous plaçons entre nous et le monde cache une autre part de la vérité. Les ôter toutes, c'est enfin voir ce qui a toujours été là.</li>
+    <li>eschatologismFact(tag=meme_NakedTruth) -&gt;Quand viendra le dernier âge, tous les déguisements seront arrachés. L'humanité se tiendra à nu, sans plus rien à cacher à l'univers.</li>
+    <li>introMemo(tag=meme_NakedTruth) -&gt;La direction a le plaisir d'annoncer l'Initiative d'élimination complète de la tenue vestimentaire. Nous rappelons aux employés que les uniformes, les équipements de protection et toute autre forme de vêtement sont des barrières inutiles entre l'employé et sa forme naturelle authentique.</li>
+    <li>alienistProphecy(tag=meme_NakedTruth) -&gt;L'humanité a dispersé parmi les étoiles d'innombrables créatures génétiquement modifiées, chacune adaptée à vivre selon sa forme naturelle. Notre plus grande erreur fut peut-être d'oublier d'en faire autant.</li>
   </AM_NakedTruth.descriptionMaker.rules.rulesStrings>
 
   <!-- EN: nudism -->

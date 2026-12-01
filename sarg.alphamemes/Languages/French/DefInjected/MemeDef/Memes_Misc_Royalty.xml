@@ -3,11 +3,11 @@
 
   <!-- EN: psychic vampirism -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_PsychicVampirism.label>TODO</AM_PsychicVampirism.label>
+  <AM_PsychicVampirism.label>vampirisme psychique</AM_PsychicVampirism.label>
 
   <!-- EN: Meditation is useless and a waste of time. If we want to master the powers of the mind we will have to rip the psychic energy from the still pulsating brains of our enemies. -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_PsychicVampirism.description>TODO</AM_PsychicVampirism.description>
+  <AM_PsychicVampirism.description>La méditation est inutile, une perte de temps. Si nous voulons maîtriser les pouvoirs de l'esprit, nous devrons arracher l'énergie psychique du cerveau encore palpitant de nos ennemis.</AM_PsychicVampirism.description>
 
   <!-- EN: 
     <li>memeAdjective->draining</li>
@@ -20,13 +20,13 @@
    -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <AM_PsychicVampirism.generalRules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>memeAdjective-&gt;drainant</li>
+    <li>memeAdjective-&gt;psychique</li>
+    <li>memeHyphenPrefix-&gt;esprit</li>
+    <li>memeConcept-&gt;le drain psychique</li>
+    <li>memeLeaderNoun-&gt;thaumaturge</li>
+    <li>memeMoralist-&gt;sorcier</li>
+    <li>memeMoralist-&gt;mage noir</li>
   </AM_PsychicVampirism.generalRules.rulesStrings>
 
   <!-- EN: 
@@ -54,35 +54,35 @@
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <!-- Conserver tels quels : [deity0_name] [deity0_possessive] [memberNamePlural] [altarName] [place_summary] [place_name] [foeLeader] [foeLeader_possessive] [foeSoldiers] [place_job] [founderName] [founder_pronoun] [foeLeader_objective] [inTheEnd] [itIsSaid] -->
   <AM_PsychicVampirism.descriptionMaker.rules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>creation(tag=meme_PsychicVampirism)        -&gt;[deity0_name] fit don à l'humanité de pouvoirs psychiques pour qu'elle suive sa volonté.</li>
+    <li>episode(uses=1,tag=meme_PsychicVampirism)  -&gt;[deity0_name] dit à tous les [memberNamePlural] : « Le pouvoir de l'esprit est sans limites. Drainez l'esprit de vos ennemis et vous serez inarrêtables. »</li>
+    <li>intro(tag=meme_PsychicVampirism)           -&gt;Les [memberNamePlural] bâtirent un grand [altarName] sur [place_summary] [place_name], lieu d'étude et école où aiguiser ses pouvoirs psychiques pour exalter la volonté de [deity0_name].</li>
+    <li>conflict(tag=meme_PsychicVampirism)        -&gt;Un [foeLeader] lâche, cherchant à nier la volonté de [deity0_name], ordonna à ses [foeSoldiers] d'attaquer les fidèles de [deity0_name] avec de déments pouvoirs psychiques.</li>
+    <li>founderJoin(tag=meme_PsychicVampirism)     -&gt;[deity0_name] bénit un [place_job] nommé [founderName] de son étrange puissance mentale, et [founder_pronoun] draina l'énergie mentale des assaillants, les laissant impuissants.</li>
+    <li>victory(tag=meme_PsychicVampirism)         -&gt;[founderName] s'approcha du [foeLeader] agenouillé et le massacra pour la gloire de [deity0_name].</li>
+    <li>setup(tag=meme_PsychicVampirism)           -&gt;Notre fondateur, [founderName], était un guerrier psychique qui vivait dans les ruines d'un monde avancé déchu. [founder_pronoun] avait une discipline mentale incroyable, qui se manifestait par des pouvoirs psychiques sauvages.</li>
+    <li>story(uses=1,tag=meme_PsychicVampirism)    -&gt;[founder_pronoun] comprit que l'esprit doit être aiguisé pour servir d'arme, et que le pouvoir psychique doit s'acquérir par la force. Aucune technique de méditation insensée ne fera de vous un bastion de pouvoirs psychiques.</li>
+    <li>lessonIntro(tag=meme_PsychicVampirism)         -&gt;En toutes mes années à enseigner la discipline du combat mental, j'ai appris une leçon plus importante que tout le reste :</li>
+    <li>lesson(tag=meme_PsychicVampirism)              -&gt;les pouvoirs psychiques doivent s'acquérir par la force, arrachés à l'esprit encore palpitant d'un ennemi tombé</li>
+    <li>lessonReinforcement(tag=meme_PsychicVampirism) -&gt;D'autres tenteront de vous convaincre que les anciennes techniques de méditation sont plus utiles que de mettre à nu l'esprit de vos ennemis pour leur arracher leur pouvoir psychique. Ce sont des imbéciles.</li>
+    <li>archistBasis(tag=meme_PsychicVampirism)    -&gt;Les archotechs sont de purs esprits, des intelligences immaculées tellement au-delà de tout le reste qu'elles sont comme des dieux. Elles n'en sont pas arrivées là en étant gentilles.</li>
+    <li>archistFact(tag=meme_PsychicVampirism)     -&gt;Les pouvoirs psychiques sont un don des archotechs. Mais c'est un don qu'il nous faudra arracher à l'esprit encore palpitant de nos ennemis tombés.</li>
+    <li>archistProphecy(tag=meme_PsychicVampirism) -&gt;[inTheEnd], les archotechs choisiront ceux qui ont les plus grands pouvoirs psychiques, et eux seuls pourront transcender.</li>
+    <li>animistFact(tag=meme_PsychicVampirism)     -&gt;Les esprits sont les intelligences suprêmes, et en arrachant le pouvoir psychique à l'esprit encore palpitant de nos ennemis tombés, nous pouvons communier avec eux.</li>
+    <li>serketistProphecy(tag=meme_PsychicVampirism)-&gt;[itIsSaid] nous arracherons le pouvoir psychique à l'esprit encore palpitant de nos ennemis tombés, et utiliserons ces nouveaux pouvoirs pour vénérer nos insectes bien-aimés.</li>
+    <li>chthonianProphecy(tag=meme_PsychicVampirism)-&gt;Ces entités indicibles sont les intelligences suprêmes, aussi vastes et profondes que des nébuleuses entières, leur folie engloutissant mille étoiles. Ce n'est qu'en arrachant le pouvoir psychique à l'esprit encore palpitant de nos ennemis tombés que nous pourrons espérer leur tenir tête.</li>
+    <li>esotericismProphecy(tag=meme_PsychicVampirism)-&gt;Nous arracherons le pouvoir psychique à l'esprit encore palpitant de nos ennemis tombés pour percer tous ces secrets et les révéler au grand jour.</li>
+    <li>eschatologismFact(tag=meme_PsychicVampirism)-&gt;Nous arracherons le pouvoir psychique à l'esprit encore palpitant de nos ennemis tombés et utiliserons nos pouvoirs destructeurs pour massacrer tous ceux qui se dresseront sur notre chemin.</li>
+    <li>introMemo(tag=meme_PsychicVampirism)-&gt;Des rumeurs circulent : une entreprise concurrente utiliserait des médiums psychiques pour tenter de percer certains de nos secrets d'entreprise. C'est intolérable : si vous avez la moindre information pouvant mener à l'arrestation de ces répugnants espions industriels, contactez-nous au plus vite.</li>
   </AM_PsychicVampirism.descriptionMaker.rules.rulesStrings>
 
   <!-- EN: Psychics -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_PsychicVampirism.symbolPacks.0.ideoName>TODO</AM_PsychicVampirism.symbolPacks.0.ideoName>
+  <AM_PsychicVampirism.symbolPacks.0.ideoName>psychiques</AM_PsychicVampirism.symbolPacks.0.ideoName>
 
   <!-- EN: pshychic powers -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_PsychicVampirism.symbolPacks.0.theme>TODO</AM_PsychicVampirism.symbolPacks.0.theme>
+  <AM_PsychicVampirism.symbolPacks.0.theme>pouvoirs psychiques</AM_PsychicVampirism.symbolPacks.0.theme>
 
   <!-- EN: psychic -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
@@ -94,34 +94,34 @@
 
   <!-- EN: Mentalism -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_PsychicVampirism.symbolPacks.1.ideoName>TODO</AM_PsychicVampirism.symbolPacks.1.ideoName>
+  <AM_PsychicVampirism.symbolPacks.1.ideoName>mentalisme</AM_PsychicVampirism.symbolPacks.1.ideoName>
 
   <!-- EN: mentalism -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_PsychicVampirism.symbolPacks.1.theme>TODO</AM_PsychicVampirism.symbolPacks.1.theme>
+  <AM_PsychicVampirism.symbolPacks.1.theme>mentalisme</AM_PsychicVampirism.symbolPacks.1.theme>
 
   <!-- EN: mentalist -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_PsychicVampirism.symbolPacks.1.adjective>TODO</AM_PsychicVampirism.symbolPacks.1.adjective>
+  <AM_PsychicVampirism.symbolPacks.1.adjective>mentaliste</AM_PsychicVampirism.symbolPacks.1.adjective>
 
   <!-- EN: mentalist -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_PsychicVampirism.symbolPacks.1.member>TODO</AM_PsychicVampirism.symbolPacks.1.member>
+  <AM_PsychicVampirism.symbolPacks.1.member>mentaliste</AM_PsychicVampirism.symbolPacks.1.member>
 
   <!-- EN: Psionics -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_PsychicVampirism.symbolPacks.2.ideoName>TODO</AM_PsychicVampirism.symbolPacks.2.ideoName>
+  <AM_PsychicVampirism.symbolPacks.2.ideoName>psionique</AM_PsychicVampirism.symbolPacks.2.ideoName>
 
   <!-- EN: psionics -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_PsychicVampirism.symbolPacks.2.theme>TODO</AM_PsychicVampirism.symbolPacks.2.theme>
+  <AM_PsychicVampirism.symbolPacks.2.theme>psionique</AM_PsychicVampirism.symbolPacks.2.theme>
 
   <!-- EN: psionic -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_PsychicVampirism.symbolPacks.2.adjective>TODO</AM_PsychicVampirism.symbolPacks.2.adjective>
+  <AM_PsychicVampirism.symbolPacks.2.adjective>psionique</AM_PsychicVampirism.symbolPacks.2.adjective>
 
   <!-- EN: psion -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <AM_PsychicVampirism.symbolPacks.2.member>TODO</AM_PsychicVampirism.symbolPacks.2.member>
+  <AM_PsychicVampirism.symbolPacks.2.member>psion</AM_PsychicVampirism.symbolPacks.2.member>
 
 </LanguageData>
