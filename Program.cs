@@ -198,6 +198,9 @@ Options :
         // Une passe = un jeu de conditions. Par défaut deux passes : conditions respectées (mod seul), puis tout supposé actif
         // (variantes IfModActive/MayRequire/FindMod, CE...) ; l'union est extraite, la première passe l'emportant en cas de conflit
         // (des variantes exclusives peuvent se remplacer l'une l'autre : on garde alors les deux jeux de clés).
+        // defName chargés (tous mods de l'ordre de chargement, toutes conditions) : une clé de l'English DefInjected
+        // du mod dont la def n'existe plus nulle part est une clé périmée (def retirée par l'auteur), refusée par le jeu
+        var loadedDefs = new HashSet<string>(StringComparer.Ordinal);
         List<Entry> Collect(bool assumeAll, bool note)
         {
             GameEnv.AssumeAll = assumeAll;
@@ -216,6 +219,14 @@ Options :
 
             // run B : tous les patchs
             var docB = pipe.Build(true);
+            foreach (var n in docB.DocumentElement!.ChildNodes.OfType<System.Xml.XmlElement>())
+            {
+                var dn = n["defName"]?.InnerText.Trim();
+                if (string.IsNullOrEmpty(dn)) continue;
+                loadedDefs.Add(dn);
+                // recette générée par le jeu depuis recipeMaker (RecipeDefGenerator) : Make_<defName>
+                if (n["recipeMaker"] != null) loadedDefs.Add("Make_" + dn);
+            }
             if (dumpDef != null) foreach (var n in docB.SelectNodes("//*[defName='" + dumpDef + "']")!.OfType<System.Xml.XmlElement>()) Console.WriteLine(n.OuterXml);
             var entriesB = ext.ExtractDefs(docB, o => true);
             // textes que seules les options du mod ajoutent (patchs OptionalPatch, PatchOperationModOption…) : clés nouvelles
@@ -263,7 +274,7 @@ Options :
         else entries = Collect(wantAll, true);
 
         if (calibrate != null) return Calibrate(env, mod, entries, rep);
-        if (!mod.Official) entries.AddRange(EnglishDefInjected(mod, entries, rep));
+        if (!mod.Official) entries.AddRange(EnglishDefInjected(mod, entries, rep, loadedDefs));
 
         // Keyed
         Dictionary<string, List<string>> usages = new();
@@ -327,14 +338,19 @@ Options :
 
     /// <summary>Textes que le mod ne met que dans sa traduction anglaise (Languages/English*/DefInjected), absents du XML
     /// de ses defs (ex. Simple Improve : labels de WorkTypeDef) : le jeu les affiche, ils doivent être traduits.</summary>
-    static List<Entry> EnglishDefInjected(ModMeta mod, List<Entry> entries, Report rep)
+    static List<Entry> EnglishDefInjected(ModMeta mod, List<Entry> entries, Report rep, HashSet<string> loadedDefs)
     {
+        var stale = new SortedSet<string>(StringComparer.Ordinal);
         var have = entries.Select(e => e.Folder + "/" + e.Key).ToHashSet();
         // dossier d'une sous-classe -> type à base de données, comme nos extractions
         var folderMap = entries.Where(e => e.LegacyFolder != "" && e.LegacyFolder != e.Folder).GroupBy(e => e.LegacyFolder).ToDictionary(g => g.Key, g => g.First().Folder);
         // champs déjà extraits (def + dernier segment) : une clé anglaise indexée (stages.0.label) en serait un doublon
         var leaves = entries.Select(e => e.Folder + "/" + e.DefName + "/" + e.Leaf).ToHashSet();
         var indexed = new System.Text.RegularExpressions.Regex(@"\.\d+(\.|$)");
+        // chemins extraits par def : une clé anglaise qui s'en écarte sur un élément de liste nommé avant le dernier
+        // champ (handle disparu : partie du corps renommée, handle à la casse différente) est périmée
+        var paths = entries.GroupBy(e => e.Folder + "/" + e.DefName).ToDictionary(g => g.Key, g => g.Select(e => e.Path.Split('.')).ToList());
+        var staleHandles = 0;
         var res = new List<Entry>();
         foreach (var f in mod.Folders)
         {
@@ -357,6 +373,8 @@ Options :
                             var key = el.Name; var dot = key.IndexOf('.');
                             if (dot <= 0 || have.Contains(folder + "/" + key)) continue;
                             if (indexed.IsMatch(key) && leaves.Contains(folder + "/" + key[..dot] + "/" + key[(key.LastIndexOf('.') + 1)..])) continue;
+                            if (loadedDefs.Count > 0 && !loadedDefs.Contains(key[..dot])) { stale.Add(folder + "/" + key[..dot]); continue; }
+                            if (paths.TryGetValue(folder + "/" + key[..dot], out var known) && StaleHandle(key[(dot + 1)..].Split('.'), known)) { staleHandles++; continue; }
                             have.Add(folder + "/" + key);
                             var lis = el.ChildNodes.OfType<System.Xml.XmlElement>().Where(x => x.Name == "li").Select(x => x.InnerText).ToList();
                             if (lis.Count == 0 && string.IsNullOrWhiteSpace(el.InnerText)) continue;
@@ -374,7 +392,31 @@ Options :
             }
         }
         if (res.Count > 0) rep.Notes.Add($"Textes pris dans la traduction anglaise du mod (absents du XML des defs) : {res.Count}");
+        if (stale.Count > 0) rep.Notes.Add($"Defs de la traduction anglaise du mod introuvables (retirées du mod, clés ignorées) : {stale.Count} : {string.Join(", ", stale)}");
+        if (staleHandles > 0) rep.Notes.Add($"Clés de la traduction anglaise du mod dont l'élément de liste n'existe plus dans la def (clés ignorées) : {staleHandles}");
         return res;
+    }
+
+    /// <summary>Le chemin anglais s'écarte des chemins extraits de la même def sur un segment qui n'est ni le dernier
+    /// (champ), ni un index : élément de liste nommé introuvable. Exige au moins un champ commun (la def a été lue à cet endroit).</summary>
+    static bool StaleHandle(string[] segs, List<string[]> known)
+    {
+        int best = 0;
+        foreach (var k in known)
+        {
+            int i = 0;
+            while (i < segs.Length && i < k.Length && string.Equals(segs[i], k[i], StringComparison.Ordinal)) i++;
+            if (i > best) best = i;
+        }
+        if (best == 0 || best >= segs.Length - 1) return false;
+        var seg = segs[best];
+        if (seg.All(char.IsDigit)) return false;
+        // verbes et outils : remaniés par les variantes conditionnelles (Combat Extended : Verb_ShootCE, outils CE),
+        // traduites pour les joueurs qui les ont ; on ne juge pas ces handles
+        if (segs[best - 1] is "verbs" or "tools") return false;
+        // le segment doit être un élément de liste : d'autres chemins extraits ont, au même rang, un autre élément suivi de champs
+        var prefix = segs.Take(best).ToArray();
+        return known.Any(k => k.Length > best + 1 && k.Take(best).SequenceEqual(prefix) && !k[best].All(char.IsDigit));
     }
 
     /// <summary>Mods installés (hors officiels et cible) visés par les conditions du mod : IfModActive* de LoadFolders,
