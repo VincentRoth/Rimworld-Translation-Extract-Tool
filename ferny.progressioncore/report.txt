@@ -1,6 +1,7 @@
 ﻿Mod : Progression: Core [ferny.progressioncore]  — version jeu 1.6
 Entrées defs : 51, Keyed : 12
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Dragons Descent, Dryads & Gauranlen Trees Reworked, Vanilla Factions Expanded - Classical, Vanilla Furniture Expanded - Architect, ReBuild: Doors and Corners, Vanilla Factions Expanded - Medieval 2, Vanilla Furniture Expanded, Adaptive Primitive Storage, Alpha Biomes, Alpha Vehicles - Neolithic, Ancient mining industry, Vanilla Factions Expanded - Tribals, More animal beds, Biomes! Caverns, Biomes! Core, Biomes! Islands, Camping Tent, Dark Ages : Crypts and Tombs, Dark Ages : Medieval Tools, Dubs Bad Hygiene, Epochs - Incense, Erin's Cottage Collection, Erin's Japanese Furniture, Flooring Floors, Fortifications - Neolithic, Generally More Research, Igloo, Ivory and Jade Carving (Continued), Yaoma Storytellers - Jianghu Jin, Progression: Agriculture, Progression: Warrants, Epochs - Pyrinth, River's Tribal Shoes, River's Tribal Mittens, Stuffed Floors, Tribal Crib, Vanilla Furniture Expanded - Art, Progression: Furniture, Vanilla Furniture Expanded - Farming, Vanilla Factions Expanded - Insectoids 2, War Crimes Expanded 2 Core (Updated), Vanilla Weapons Expanded - Tribal
+Note : Fichier ignoré, remplacé par celui d'un dossier prioritaire (même chemin relatif, le jeu n'en lit qu'un) : Mods and Shit\Medieval Overhaul\NoMOPatches\Patches\mo patch okay.xml
 Note : Defs du mod : 0 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 51
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 36 entrées en plus du mod seul
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
@@ -23,6 +24,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   Ancient mining industry/Buildings_Security.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Biomes! Caverns/MOPatchesForCompat.xml: MedievalOverhaul.PatchOperation_ToggleSettings
   Dubs Bad Hygiene/HygienePatches.xml: DubsBadHygiene.PatchOperationAddDesignator  xpath=*/DesignationCategoryDef[defName = "Temperature"]/specialDesignatorClasses
+  Progression: Agriculture/regrowth medieval overhaul patch.xml: MedievalOverhaul.PatchOperation_ToggleSettings
 
 == Types de def introuvables (DLL absente ?) ==
   VanillaPlantsExpandedMorePlants.AquaticGrowZoneTerrainsDef (mod biomesteam.biomescore) : type introuvable, repli sur les champs usuels

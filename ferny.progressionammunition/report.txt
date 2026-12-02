@@ -1,25 +1,29 @@
 ﻿Mod : Progression: Ammunition [ferny.progressionammunition]  — version jeu 1.6
-Entrées defs : 49, Keyed : 39
-Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Furniture Expanded - Factory, Vanilla Furniture Expanded - Security, Vanilla Psycasts Expanded, Vanilla Skills Expanded, Vanilla Weapons Expanded, Vanilla Weapons Expanded - Heavy Weapons, Vanilla Factions Expanded - Tribals, Vanilla Ideology Expanded - Memes and Structures, Vanilla Factions Expanded - Medieval 2, Vanilla Weapons Expanded - Tribal, Vanilla Factions Expanded - Settlers, Vanilla Factions Expanded - Pirates, Vanilla Weapons Expanded - Non-Lethal, Ushankas Biological Warfare
-Note : Defs du mod : 49 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
-Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 6 entrées en plus du mod seul
+Entrées defs : 51, Keyed : 43
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Eventide Warcasket, Forsaken Faction For Alpha Genes, Reel's Turret Pipeline, Trauma Team Missions, Trauma Team Complete, Vanilla Factions Expanded - Classical, Vanilla Factions Expanded - Medieval 2, Vanilla Furniture Expanded - Factory, Vanilla Factions Expanded - Pirates, Vanilla Furniture Expanded - Security, Vanilla Psycasts Expanded, Vanilla Skills Expanded, Vanilla Weapons Expanded, Vanilla Weapons Expanded - Heavy Weapons, Vehicle Framework, Vanilla Factions Expanded - Tribals, Vanilla Ideology Expanded - Memes and Structures, Vanilla Factions Expanded - Settlers, Vanilla Weapons Expanded - Non-Lethal, Vanilla Weapons Expanded - Tribal, Vanilla Weapons Expanded - Frontier, Vanilla Weapons Expanded - Laser, Ushankas Biological Warfare
+Note : Fichier ignoré, remplacé par celui d'un dossier prioritaire (même chemin relatif, le jeu n'en lit qu'un) : 1.6\Patches\GrenadeAmmo.xml
+Note : Defs du mod : 50 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 1
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 7 entrées en plus du mod seul
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
     21  ThingDef
      6  RoyalTitlePermitDef
+     5  PipeSystem.ProcessDef
      4  StatDef
      4  PreceptDef
-     4  PipeSystem.ProcessDef
      3  GeneDef
+     2  JobDef
      2  VSE.Expertise.ExpertiseDef
      1  OrderedTakeGroupDef
-     1  JobDef
-     1  PawnColumnDef
      1  ThingCategoryDef
+     1  PawnColumnDef
      1  IssueDef
 
 == Types de def introuvables (DLL absente ?) ==
+  VREAndroids.AndroidConvertableGenesDef (mod sarg.alphagenes) : type introuvable, repli sur les champs usuels
+  VREAndroids.AndroidGeneDef (mod sarg.alphagenes) : type introuvable, repli sur les champs usuels
+  VanillaRacesExpandedInsector.GenelineGeneDef (mod sarg.alphagenes) : type introuvable, repli sur les champs usuels
   AchievementsExpanded.AchievementDef (mod vanillaexpanded.vwe) : type introuvable, repli sur les champs usuels
   AchievementsExpanded.AchievementTabDef (mod vanillaexpanded.vwe) : type introuvable, repli sur les champs usuels
   AchievementsExpanded.Reward_EnemyRaid (mod vanillaexpanded.vwe) : type introuvable, repli sur les champs usuels
@@ -39,5 +43,29 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
        2  ProcessDef.messageIfRaining
 
 == Avertissements ==
-  ParentName introuvable : VWEL_Bullet_LaserGeneric (def ThingDef/VWEP_Bullet_WarcasketSalvagedLaserEradicator)
-  ParentName introuvable : VWEL_Bullet_LaserGeneric (def ThingDef/VWEL_Bullet_LaserRifle)
+  ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AG_WorkerDroidHead)
+  ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AG_ServantDroidHead)
+  ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AG_KillerDroidHead)
+  ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AG_HalfSyntheticHead)
+  ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AG_RoboticBodyPlastic)
+  ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AG_RoboticBodySkeletal)
+  ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AG_LEDBase)
+  ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AG_MechAntenna)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_MothAntennae)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_InsectoidAntennae)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_BeeAntennae)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_WaspAntennae)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_FormicAntennae)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_LowerAntennae)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_YellowEyes)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_Proboscis)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_PincerMandibles)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_BeetleMandibles)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_BeeMandibles)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_InsectMandibles)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_CompoundEyes)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_MothWings)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_BumbledroneWings)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_WaspWings)
+  ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_DrainerWings)
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\ThingCategoryDef\ThingCategories.xml

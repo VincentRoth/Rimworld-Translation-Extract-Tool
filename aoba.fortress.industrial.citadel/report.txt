@@ -1,8 +1,9 @@
 ﻿Mod : Fortification Industrial - Citadel [aoba.fortress.industrial.citadel]  — version jeu 1.6
 Entrées defs : 238, Keyed : 1
-Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Alpha Animals, Vanilla Genetics Expanded, Vanilla Events Expanded, [SR]Raid Extension (fork), Vanilla Cooking Expanded, Vanilla Expanded Framework, Vanilla Furniture Expanded - Security, Fortification Industrial -Nuclear Dawn
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Alpha Animals, Vanilla Genetics Expanded, Vanilla Events Expanded, [SR]Raid Extension (fork), Vanilla Factions Expanded - Vikings, Vanilla Cooking Expanded, Vanilla Expanded Framework, Vanilla Furniture Expanded - Security, Fortification Industrial -Nuclear Dawn
 Note : Defs du mod : 284 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 48 entrées en plus du mod seul
+Note : Clés hors listes au texte différent selon une condition (le texte « mod seul » est gardé) : 43
 Note : Textes pris dans la traduction anglaise du mod (absents du XML des defs) : 2
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
@@ -31,6 +32,9 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   VSEWW.RewardDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
   RimBees.BeeCombinationDef (mod vanillaexpanded.vgeneticse) : type introuvable, repli sur les champs usuels
   RimBees.BeeListDef (mod vanillaexpanded.vgeneticse) : type introuvable, repli sur les champs usuels
+  VFEV.Facepaint.ColourPresetDef (mod oskarpotocki.vfe.vikings) : type introuvable, repli sur les champs usuels
+  ItemProcessor.ItemAcceptedDef (mod oskarpotocki.vfe.vikings) : type introuvable, repli sur les champs usuels
+  ItemProcessor.CombinationDef (mod oskarpotocki.vfe.vikings) : type introuvable, repli sur les champs usuels
   VSE.Expertise.ExpertiseDef (mod vanillaexpanded.vcooke) : type introuvable, repli sur les champs usuels
   VanillaRacesExpandedInsector.GenelineGeneDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
 

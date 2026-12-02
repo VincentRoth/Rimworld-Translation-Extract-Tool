@@ -1,18 +1,18 @@
 ﻿Mod : Better Traders Guild [shunter.bettertradersguild]  — version jeu 1.6
-Entrées defs : 111, Keyed : 80
+Entrées defs : 104, Keyed : 80
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Unique Melee Weapons, Vanilla Gravship Expanded - Chapter 1, Vanilla Gravship Expanded - Chapter 2, Vanilla Armour Expanded, Vanilla Nutrient Paste Expanded, Vanilla Furniture Expanded - Medical Module, Vanilla Furniture Expanded - Production, Vanilla Chemfuel Expanded, Vanilla Furniture Expanded - Spacer Module, Vanilla Races Expanded - Android, Vanilla Expanded Framework
 Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
 Note : Defs du mod : 99 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 5
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 25 entrées en plus du mod seul
-Note : Textes pris dans la traduction anglaise du mod (absents du XML des defs) : 7
-Note : ATTENTION traduction déjà fournie par le mod. Le mod embarque déjà une traduction (French, French, French, French) : 91 clés defs + 80 Keyed. Couverture des textes extraits : 173/191 (91 %) ; défs probablement couvertes par d'anciennes clés indexées : 0 ; manquantes : 18.
+Note : Clés de la traduction anglaise du mod placées sous un champ texte (chemin impossible, clés ignorées) : 7
+Note : ATTENTION traduction déjà fournie par le mod. Le mod embarque déjà une traduction (French, French, French, French) : 91 clés defs + 80 Keyed. Couverture des textes extraits : 173/184 (94 %) ; défs probablement couvertes par d'anciennes clés indexées : 0 ; manquantes : 11.
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
     24  ThingDef
-    17  QuestScriptDef
     15  WeaponTraitDef
     13  JobDef
+    10  QuestScriptDef
     10  ScenarioDef
      7  FactionDef
      6  PawnKindDef
@@ -24,11 +24,10 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
      1  WorldObjectDef
 
 == Traduction déjà fournie par le mod ==
-  Le mod embarque déjà une traduction (French, French, French, French) : 91 clés defs + 80 Keyed. Couverture des textes extraits : 173/191 (91 %) ; défs probablement couvertes par d'anciennes clés indexées : 0 ; manquantes : 18.
+  Le mod embarque déjà une traduction (French, French, French, French) : 91 clés defs + 80 Keyed. Couverture des textes extraits : 173/184 (94 %) ; défs probablement couvertes par d'anciennes clés indexées : 0 ; manquantes : 11.
   Anciennes clés indexées dans la traduction du mod : 10 (le jeu les accepte, mais elles ne suivent pas les noms de handle actuels).
   Clés du mod ne correspondant à aucune entrée extraite (obsolètes ou noms différents) : 0
-  Entrées extraites sans traduction dans le mod : 18 defs, 0 Keyed
-        7  QuestScriptDef  ex: BTG_TradeRequest.questNameRules.rulesStrings.0
+  Entrées extraites sans traduction dans le mod : 11 defs, 0 Keyed
         5  PawnKindDef  ex: BTG_IndependentTrader.labelPlural
         4  ThingDef  ex: VGE2_LockedShuttle.comps.CompHackable.notHackedInspectString
         1  FactionDef  ex: BTG_IndependentTraders.leaderTitleFemale
@@ -68,5 +67,6 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : VFEI2_TurretBase (def ThingDef/VFEI2_Siegeworm)
   ParentName introuvable : VFEI2_ThumperBase (def ThingDef/VFEI2_Thumper_Nullipede)
   ParentName introuvable : VFEI2_PherocoreBase (def ThingDef/VFEI2_PherocoreExo)
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\QuestScriptDef\QuestScripts.xml
   Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\ThingDef\GuildShuttle_VanillaGravshipExpanded2.xml
   Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\ThingDef\SalvagerDropship_VanillaGravshipExpanded2.xml

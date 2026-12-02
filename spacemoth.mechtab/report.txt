@@ -1,18 +1,19 @@
 ﻿Mod : Mech Work Tab [spacemoth.mechtab]  — version jeu 1.6
-Entrées defs : 6, Keyed : 6
+Entrées defs : 4, Keyed : 6
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Textures Expanded
 Note : Defs du mod : 4 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
-Note : Textes pris dans la traduction anglaise du mod (absents du XML des defs) : 2
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
      2  MainButtonDef
      2  PawnColumnDef
-     2  MainButtonDefs
 
 == Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
   Vanilla Textures Expanded/Special-Patches.xml: VanillaTexturesExpanded.VanillaTexturesExpandedSettings
 
 == Champs texte non marqués ignorés (top 40) ==
        1  MainButtonDef.iconPath
+
+== Avertissements ==
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\MainButtonDefs\MechButton.xml

@@ -1,9 +1,12 @@
 ﻿Mod : Ascension Megacorp [aoba.usac.core]  — version jeu 1.6
-Entrées defs : 1067, Keyed : 392
+Entrées defs : 1030, Keyed : 392
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : The Dead Man's Switch, Fortifications - Industrial, Fortification Industrial - Citadel, Vanilla Weapons Expanded - Heavy Weapons, Hospitality (Continued), Ancient urban ruins, Fortification Industrial -Nuclear Dawn
 Note : Defs du mod : 994 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 36 entrées en plus du mod seul
-Note : Textes pris dans la traduction anglaise du mod (absents du XML des defs) : 72
+Note : Textes pris dans la traduction anglaise du mod (absents du XML des defs) : 35
+Note : Defs de la traduction anglaise du mod introuvables (retirées du mod, clés ignorées) : 5 : RecipeDef/USAC_MakeAmmo_20x102mmNATO_DU, RecipeDef/USAC_MakeAmmo_277Fury_DU, RecipeDef/USAC_MakeAmmo_338Lapua_DU, RecipeDef/USAC_MakeAmmo_35x228mmNATO_DU, RecipeDef/USAC_MakeAmmo_762x51mmNATO_DU
+Note : Clés de la traduction anglaise du mod placées sous un champ texte (chemin impossible, clés ignorées) : 17
+Note : Clés de la traduction anglaise du mod dont l'élément de liste n'existe plus dans la def (clés ignorées) : 5
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
@@ -13,16 +16,16 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
    120  BodyDef
     78  USAC.USACProductDef
     40  HediffDef
-    36  RecipeDef
-    25  QuestScriptDef
-    24  RulePackDef
+    21  RecipeDef
     20  SitePartDef
+    20  QuestScriptDef
     20  TipSetDef
     20  RoyalTitlePermitDef
     18  RoyalTitleDef
     15  FactionDef
     12  PawnRenderTreeDef
      8  AbilityDef
+     7  RulePackDef
      6  IncidentDef
      6  ConceptDef
      6  BodyPartDef
@@ -180,3 +183,4 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeUSAC_Ammo_35x228mmNATO_DU)
   ParentName introuvable : ApparelCarryGearBase (def ThingDef/USAC_Apparel_Backpack)
   ParentName introuvable : BiomesCore_FloatingGarden (def TerrainDef/FloatinggardenConcrete)
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\RecipeDef\Ammo_DU.xml

@@ -86,6 +86,13 @@
   <!-- EN: Source -->
   <BRM_BrowseSource>Source</BRM_BrowseSource>
 
+  <!-- EN: Reveals research -->
+  <BRM_RevealsResearch>Recherches révélées</BRM_RevealsResearch>
+
+  <!-- EN: Gathering research spilled over into the queue: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <BRM_GatheringOverflow>Le surplus de recherche du rassemblement est passé à la file d'attente : {0}</BRM_GatheringOverflow>
+
   <!-- EN: Any -->
   <BRM_BrowseSourceAny>Toutes</BRM_BrowseSourceAny>
 
@@ -119,6 +126,20 @@
 
   <!-- EN: Nothing matches these filters. -->
   <BRM_BrowseNoResults>Rien ne correspond à ces filtres.</BRM_BrowseNoResults>
+
+  <!-- EN: Foundations always visible -->
+  <BRM_FoundationsAlwaysVisible>Fondations toujours visibles</BRM_FoundationsAlwaysVisible>
+
+  <!-- EN: Off by default. Keeps foundation projects on the graph even when "Restrict viewing future projects" would hide them for having unfinished prerequisites. They are still hidden by the tech level restriction. -->
+  <!-- Contexte: Description / infobulle -->
+  <BRM_FoundationsAlwaysVisibleDesc>Désactivé par défaut. Garde les projets de fondation sur le graphe même quand « Masquer les futurs projets de recherche » les masquerait parce que leurs prérequis ne sont pas terminés. Ils restent masqués par la limite de niveau technologique.</BRM_FoundationsAlwaysVisibleDesc>
+
+  <!-- EN: Nodes list their future children -->
+  <BRM_ListHiddenUnlocks>Les nœuds listent leurs futurs projets</BRM_ListHiddenUnlocks>
+
+  <!-- EN: Off by default. Adds a "Reveals research" section to the info panel naming the projects that finishing this one would bring into view. -->
+  <!-- Contexte: Description / infobulle -->
+  <BRM_ListHiddenUnlocksDesc>Désactivé par défaut. Ajoute au panneau d'information une section « Recherches révélées » qui nomme les projets que terminer celui-ci rendrait visibles.</BRM_ListHiddenUnlocksDesc>
 
   <!-- EN: Only list projects that come from one mod or DLC. The source is whichever mod actually defines the project, which may not be the mod that later changes its cost or prerequisites. -->
   <!-- Contexte: Description / infobulle -->

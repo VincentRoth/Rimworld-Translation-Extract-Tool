@@ -1,9 +1,10 @@
 ﻿Mod : The Dead Man's Switch - Control Spine [riko.controlspine]  — version jeu 1.6
-Entrées defs : 365, Keyed : 113
+Entrées defs : 343, Keyed : 113
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : [NL] Facial Animation - WIP, The Dead Man's Switch
 Note : Defs du mod : 343 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 214 entrées en plus du mod seul
-Note : Textes pris dans la traduction anglaise du mod (absents du XML des defs) : 21
+Note : Textes du XML remplacés par ceux de la traduction anglaise du mod (le jeu affiche ces derniers en anglais) : 16
+Note : Clés de la traduction anglaise du mod placées sous un champ texte (chemin impossible, clés ignorées) : 2
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
@@ -11,13 +12,10 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
     28  HediffDef
     26  ThingDef
     22  RecipeDef
-    15  HediffDefs
      8  FactionDef
      6  ThoughtDef
-     6  RecipeDefs
      4  ResearchProjectDef
      2  AbilityDef
-     1  FacialAnimation.EyeballTypeDef
      1  FacialAnimation.FaceTypeDef
 
 == Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
@@ -30,7 +28,6 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   The Dead Man's Switch/MiliGuns_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
 
 == Types de def introuvables (DLL absente ?) ==
-  FacialAnimation.EyeballTypeDef (mod riko.controlspine) : type introuvable, repli sur les champs usuels
   VEF.Planet.HireableFactionDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
   CombatExtended.AmmoSetDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
   CombatExtended.AmmoDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
@@ -71,4 +68,10 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : PolarisblocApparelMakeableBase (def ThingDef/Polarisbloc_NibelungTacticalGoggles)
   ParentName introuvable : Milira_OnSkinBase (def ThingDef/RKCS_PandoraArmor)
   ParentName introuvable : Milira_OverheadBase (def ThingDef/RKCS_PandoraMask)
-  Dossier DefInjected corrigé : FacialAnimation.EyeballTypeDef -> FacialAnimation.FaceTypeDef (RKCS_MiliraEyes.xml, traductions reprises)
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\HediffDefs\ControlSpine.xml
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\HediffDefs\RKCS_PandoraArmRestraint.xml
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\HediffDefs\RKCS_PandoraCatEar.xml
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\HediffDefs\RKCS_PandoraChem.xml
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\HediffDefs\RKCS_PandoraFist.xml
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\HediffDefs\RKCS_PandoraLegRestraint.xml
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\RecipeDefs\ControlSpine.xml

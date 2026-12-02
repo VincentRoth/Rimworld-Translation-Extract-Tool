@@ -4,6 +4,7 @@ Note : Mods visés par les conditions, chargés pour la passe « toutes conditio
 Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
 Note : Defs du mod : 1786 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 4
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 205 entrées en plus du mod seul
+Note : Clés hors listes au texte différent selon une condition (le texte « mod seul » est gardé) : 1
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
@@ -69,20 +70,6 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   The Dead Man's Switch - AncientCorps/Guns_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
 
 == Types de def introuvables (DLL absente ?) ==
-  FacialAnimation.FaceAnimationDef (mod breadmo.cinders) : type introuvable, repli sur les champs usuels
-  FacialAnimation.EmotionShapeDef (mod breadmo.cinders) : type introuvable, repli sur les champs usuels
-  FacialAnimation.HeadShapeDef (mod breadmo.cinders) : type introuvable, repli sur les champs usuels
-  FacialAnimation.LidOptionShapeDef (mod breadmo.cinders) : type introuvable, repli sur les champs usuels
-  FacialAnimation.LidShapeDef (mod breadmo.cinders) : type introuvable, repli sur les champs usuels
-  FacialAnimation.MouthShapeDef (mod breadmo.cinders) : type introuvable, repli sur les champs usuels
-  FacialAnimation.BrowTypeDef (mod breadmo.cinders) : type introuvable, repli sur les champs usuels
-  FacialAnimation.EmotionTypeDef (mod breadmo.cinders) : type introuvable, repli sur les champs usuels
-  FacialAnimation.EyeballTypeDef (mod breadmo.cinders) : type introuvable, repli sur les champs usuels
-  FacialAnimation.HeadTypeDef (mod breadmo.cinders) : type introuvable, repli sur les champs usuels
-  FacialAnimation.LidOptionTypeDef (mod breadmo.cinders) : type introuvable, repli sur les champs usuels
-  FacialAnimation.LidTypeDef (mod breadmo.cinders) : type introuvable, repli sur les champs usuels
-  FacialAnimation.MouthTypeDef (mod breadmo.cinders) : type introuvable, repli sur les champs usuels
-  FacialAnimation.SkinTypeDef (mod breadmo.cinders) : type introuvable, repli sur les champs usuels
   VREAndroids.AndroidGeneDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
   FactionLanguages.DialectDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
   AlienRace.RaceSettings (mod breadmo.cinders) : type introuvable, repli sur les champs usuels

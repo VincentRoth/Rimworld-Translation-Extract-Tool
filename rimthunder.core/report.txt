@@ -1,16 +1,18 @@
 ﻿Mod : RimThunder - Core [rimthunder.core]  — version jeu 1.6
-Entrées defs : 173, Keyed : 11
+Entrées defs : 166, Keyed : 11
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Expanded Framework, Fortifications - Medieval, Fortification Industrial - Citadel, Save Our Ship 2
 Note : Defs du mod : 160 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 59 entrées en plus du mod seul
-Note : Textes pris dans la traduction anglaise du mod (absents du XML des defs) : 13
+Note : Textes pris dans la traduction anglaise du mod (absents du XML des defs) : 6
+Note : Defs de la traduction anglaise du mod introuvables (retirées du mod, clés ignorées) : 2 : ThingDef/ComponentWheelWooden, ThingDef/EngineSteam
+Note : Clés de la traduction anglaise du mod sur un champ absent de la classe de la def (clés ignorées) : 3
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
     63  RecipeDef
-    62  ThingDef
+    58  ThingDef
     12  CombatExtended.AmmoDef
-    11  ResearchProjectDef
+     8  ResearchProjectDef
      7  ThingCategoryDef
      7  CombatExtended.AmmoSetDef
      4  Vehicles.VehicleTurretDef

@@ -1,17 +1,21 @@
 ﻿Mod : Expanded Prosthetics and Organ Engineering - Forked [vat.epoeforked]  — version jeu 1.6
-Entrées defs : 1142, Keyed : 0
+Entrées defs : 1078, Keyed : 0
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : XML Extensions, Elite Bionics Framework, Vanilla Furniture Expanded - Production, A Dog Said... Animal Prosthetics 2, Medical System Expansion 2
+Note : Fichier ignoré, remplacé par celui d'un dossier prioritaire (même chemin relatif, le jeu n'en lit qu'un) : 1.6\Defs\HediffDefs\HediffDefs_Glitterworld_AnomalyAffected.xml
+Note : Fichier ignoré, remplacé par celui d'un dossier prioritaire (même chemin relatif, le jeu n'en lit qu'un) : 1.6\Defs\HediffDefs\HediffDefs_RoyaltyAffected.xml
+Note : Fichier ignoré, remplacé par celui d'un dossier prioritaire (même chemin relatif, le jeu n'en lit qu'un) : 1.6\Patches\ThingSetMakers_AncientComplex.xml
 Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 9
 Note : Defs du mod : 1182 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
-Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 49 entrées en plus du mod seul
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 55 entrées en plus du mod seul
+Note : Clés hors listes au texte différent selon une condition (le texte « mod seul » est gardé) : 40
 Note : Aucun dossier Languages/English/Keyed dans le mod.
-Note : ATTENTION traduction déjà fournie par le mod. Le mod embarque déjà une traduction (French) : 849 clés defs + 31 Keyed. Couverture des textes extraits : 899/1142 (79 %) ; défs probablement couvertes par d'anciennes clés indexées : 70 ; manquantes : 173.
+Note : ATTENTION traduction déjà fournie par le mod. Le mod embarque déjà une traduction (French) : 849 clés defs + 31 Keyed. Couverture des textes extraits : 852/1078 (79 %) ; défs probablement couvertes par d'anciennes clés indexées : 64 ; manquantes : 162.
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
-   497  RecipeDef
-   344  HediffDef
-   161  ThingDef
+   479  RecipeDef
+   302  HediffDef
+   157  ThingDef
     34  ResearchProjectDef
     31  XmlExtensions.SettingsMenuDef
     20  ThoughtDef
@@ -26,7 +30,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
      2  TraderKindDef
 
 == Traduction déjà fournie par le mod ==
-  Le mod embarque déjà une traduction (French) : 849 clés defs + 31 Keyed. Couverture des textes extraits : 899/1142 (79 %) ; défs probablement couvertes par d'anciennes clés indexées : 70 ; manquantes : 173.
+  Le mod embarque déjà une traduction (French) : 849 clés defs + 31 Keyed. Couverture des textes extraits : 852/1078 (79 %) ; défs probablement couvertes par d'anciennes clés indexées : 64 ; manquantes : 162.
   Anciennes clés indexées dans la traduction du mod : 66 (le jeu les accepte, mais elles ne suivent pas les noms de handle actuels).
   Clés du mod ne correspondant à aucune entrée extraite (obsolètes ou noms différents) : 33
     ~ AdvancedBionicFinger.description
@@ -59,8 +63,8 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
     ~ InstallBionicJaw.label
     ~ InstallReplacementRadius.description
     ~ InstallReplacementRadius.jobString
-  Entrées extraites sans traduction dans le mod : 173 defs, 0 Keyed
-       85  HediffDef  ex: EPIA_ProtectiveExoskeleton.labelNoun
+  Entrées extraites sans traduction dans le mod : 162 defs, 0 Keyed
+       74  HediffDef  ex: EPIA_ProtectiveExoskeleton.labelNoun
        31  XmlExtensions.SettingsMenuDef  ex: EPOE_Forked_Menu.label
        17  TipSetDef  ex: EPOEForkedTips.tips.0
        12  ThingDef  ex: EPIA_AuxiliaryAI_Worker.label
@@ -71,7 +75,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
         2  ResearchTabDef  ex: EPOE.generalTitle
         1  MentalStateDef  ex: BerserkCore.beginLetterLabel
         1  ThingCategoryDef  ex: EPIA_BodyRestoration.label
-  Entrées dont la clé exacte manque mais que d'anciennes clés indexées couvrent peut-être : 70
+  Entrées dont la clé exacte manque mais que d'anciennes clés indexées couvrent peut-être : 64
     ? AdvancedBionicArm.comps.HediffComp_VerbGiver.tools.fist.label
     ? AdvancedBionicHand.comps.HediffComp_VerbGiver.tools.fist.label
     ? AdvancedBionicJaw.comps.HediffComp_VerbGiver.tools.teeth.label
@@ -80,10 +84,6 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
     ? BionicHand.comps.HediffComp_VerbGiver.tools.fist.label
     ? BionicJaw.comps.HediffComp_VerbGiver.tools.teeth.label
     ? SilentJaw.comps.HediffComp_VerbGiver.tools.teeth.label
-    ? AIPersonaCore.stages.Unmaintained-0.label
-    ? AIPersonaCore.stages.Unmaintained-1.label
-    ? AIPersonaCore.stages.Maintenance_critical.label
-    ? AIPersonaCore.stages.Maintenance_required.label
     ? EPOE_OrganicOptimized.stages.Fresh.label
     ? EPOE_OrganicOptimized.stages.Adapting.label
     ? EPOE_OrganicOptimized.stages.Optimizing.label
@@ -92,6 +92,10 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
     ? EPOE_InstinctOptimizedEyes.stages.Optimizing.label
     ? EPOE_InstinctOptimizedHand.stages.Fresh.label
     ? EPOE_InstinctOptimizedHand.stages.Adapting.label
+    ? EPOE_InstinctOptimizedHand.stages.Optimizing.label
+    ? EPOE_InstinctOptimizedFoot.stages.Fresh.label
+    ? EPOE_InstinctOptimizedFoot.stages.Adapting.label
+    ? EPOE_InstinctOptimizedFoot.stages.Optimizing.label
 
 == Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
   Medical System Expansion 2/Bionics.xml: PatchOperationAddOrMergeCopy  xpath=/Defs/RecipeDef[@ParentName="SurgeryFleshAnimal"][defName="InstallBionicPawAnimal" or defName="InstallBionicHoofAnimal"]
@@ -169,7 +173,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   BionicIconsTextureDef (mod sambucher.adogsaidanimalprosthetics2) : type introuvable, repli sur les champs usuels
 
 == Champs texte non marqués ignorés (top 40) ==
-      91  HediffDef.tags
+      82  HediffDef.tags
       64  RecipeDef.incompatibleWithHediffTags
       30  SettingContainer.tKey
       21  StockGenerator_BuyTradeTag.tag

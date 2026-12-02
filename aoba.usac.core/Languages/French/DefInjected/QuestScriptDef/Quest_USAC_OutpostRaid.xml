@@ -123,29 +123,18 @@
   <!-- Conserver tels quels : [asker_faction_name] -->
   <USAC_OpportunitySite_OutpostRaid.root.nodes.allKilledSignal.node.nodes.GiveRewards.customLetterText.slateRef>Vous avez éliminé l'avant-poste visé !\n\nL'USAC a envoyé la rétribution convenue de la part de [asker_faction_name].</USAC_OpportunitySite_OutpostRaid.root.nodes.allKilledSignal.node.nodes.GiveRewards.customLetterText.slateRef>
 
-  <!-- EN: siteFaction -->
-  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
-  <USAC_OpportunitySite_OutpostRaid.root.nodes.USAC_GetEnemyFaction.storeFactionAs.slateRef>siteFaction</USAC_OpportunitySite_OutpostRaid.root.nodes.USAC_GetEnemyFaction.storeFactionAs.slateRef>
+  <!-- OBSOLETE (clé disparue de l'extraction) : <USAC_OpportunitySite_OutpostRaid.root.nodes.USAC_GetEnemyFaction.storeFactionAs.slateRef>siteFaction</USAC_OpportunitySite_OutpostRaid.root.nodes.USAC_GetEnemyFaction.storeFactionAs.slateRef> EN: siteFaction -->
 
-  <!-- EN: targetRelation -->
-  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
-  <USAC_OpportunitySite_OutpostRaid.root.nodes.USAC_GetEnemyFaction.storeRelationAs.slateRef>targetRelation</USAC_OpportunitySite_OutpostRaid.root.nodes.USAC_GetEnemyFaction.storeRelationAs.slateRef>
+  <!-- OBSOLETE (clé disparue de l'extraction) : <USAC_OpportunitySite_OutpostRaid.root.nodes.USAC_GetEnemyFaction.storeRelationAs.slateRef>targetRelation</USAC_OpportunitySite_OutpostRaid.root.nodes.USAC_GetEnemyFaction.storeRelationAs.slateRef> EN: targetRelation -->
 
-  <!-- EN: sitePartDefs -->
-  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
-  <USAC_OpportunitySite_OutpostRaid.root.nodes.USAC_GetEnemyFaction.storeSitePartsAs.slateRef>sitePartDefs</USAC_OpportunitySite_OutpostRaid.root.nodes.USAC_GetEnemyFaction.storeSitePartsAs.slateRef>
+  <!-- OBSOLETE (clé disparue de l'extraction) : <USAC_OpportunitySite_OutpostRaid.root.nodes.USAC_GetEnemyFaction.storeSitePartsAs.slateRef>sitePartDefs</USAC_OpportunitySite_OutpostRaid.root.nodes.USAC_GetEnemyFaction.storeSitePartsAs.slateRef> EN: sitePartDefs -->
 
-  <!-- EN: <rulesStrings><li TKey="USAC_SitePart_NeutralOutpost">root(priority=1,sitePart==USAC_NeutralOutpost)-&gt;there's an outpost at the site guarded by (*Threat)[enemiesCount] [enemiesLabel](/Threat)</li><li TKey="USAC_SitePart_BanditCamp">root(priority=1,sitePart==BanditCamp)-&gt;there's a bandit camp at the site guarded by (*Threat)[enemiesCount] [enemiesLabel](/Threat)</li><li TKey="USAC_SitePart_Outpost">root(priority=1,sitePart==Outpost)-&gt;there's an enemy outpost at the site guarded by (*Threat)[enemiesCount] [enemiesLabel](/Threat)</li><li TKey="USAC_SitePart_Fallback">root-&gt;there's a [label]</li></rulesStrings> -->
-  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
-  <!-- Conserver tels quels : <rulesStrings> <li TKey="USAC_SitePart_NeutralOutpost"> [enemiesCount] [enemiesLabel] </li> <li TKey="USAC_SitePart_BanditCamp"> <li TKey="USAC_SitePart_Outpost"> <li TKey="USAC_SitePart_Fallback"> [label] </rulesStrings> -->
-  <USAC_OpportunitySite_OutpostRaid.root.nodes.GenerateSite.singleSitePartRules.slateRef>
-    <rulesStrings>
+  <!-- OBSOLETE (clé disparue de l'extraction) : <USAC_OpportunitySite_OutpostRaid.root.nodes.GenerateSite.singleSitePartRules.slateRef><rulesStrings>
       <li>root(priority=1,sitePart==USAC_NeutralOutpost)-&gt;il y a un avant-poste gardé par (*Threat)[enemiesCount] [enemiesLabel](/Threat) dans cette zone</li>
       <li>root(priority=1,sitePart==BanditCamp)-&gt;il y a un camp de bandits gardé par (*Threat)[enemiesCount] [enemiesLabel](/Threat) dans cette zone</li>
       <li>root(priority=1,sitePart==Outpost)-&gt;il y a un avant-poste ennemi gardé par (*Threat)[enemiesCount] [enemiesLabel](/Threat) dans cette zone</li>
       <li>root-&gt;on y trouve : [label]</li>
-    </rulesStrings>
-  </USAC_OpportunitySite_OutpostRaid.root.nodes.GenerateSite.singleSitePartRules.slateRef>
+    </rulesStrings></USAC_OpportunitySite_OutpostRaid.root.nodes.GenerateSite.singleSitePartRules.slateRef> EN: <rulesStrings><li TKey="USAC_SitePart_NeutralOutpost">root(priority=1,sitePart==USAC_NeutralOutpost)-&gt;there's an outpost at the site guarded by (*Threat)[enemiesCount] [enemiesLabel](/Threat)</li><li TKey="USAC_SitePart_BanditCamp">root(priority=1,sitePart==BanditCamp)-&gt;there's a bandit camp at the site guarded by (*Threat)[enemiesCount] [enemiesLabel](/Threat)</li><li TKey="USAC_SitePart_Outpost">root(priority=1,sitePart==Outpost)-&gt;there's an enemy outpost at the site guarded by (*Threat)[enemiesCount] [enemiesLabel](/Threat)</li><li TKey="USAC_SitePart_Fallback">root-&gt;there's a [label]</li></rulesStrings> -->
 
   <!-- OBSOLETE (clé disparue de l'extraction) : <USAC_OpportunitySite_OutpostRaid.USAC_LetterLabelOutpostExpired.slateRef>Quête expirée : [resolvedQuestName]</USAC_OpportunitySite_OutpostRaid.USAC_LetterLabelOutpostExpired.slateRef> EN: Quest expired: [resolvedQuestName] -->
 
