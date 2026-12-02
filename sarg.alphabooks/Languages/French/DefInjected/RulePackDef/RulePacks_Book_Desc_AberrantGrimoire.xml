@@ -57,57 +57,57 @@
   <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
   <!-- Conserver tels quels : [intro] [conceptExploration] [writingQualitySentence] [ending] [impactStatement] [introWithContext] [writingQualityAdjective] [greater_than] [excellentDesc] [excellentExtra] [less_than] [decentDesc] [decentExtra] [awfulDesc] [awfulExtra] -->
   <ABooks_AberrantGrimoire_Description.rulePack.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>desc-&gt;[intro] [conceptExploration]. [writingQualitySentence]. [ending]</li>
+    <li>desc-&gt;[intro] [conceptExploration] : [impactStatement]. [writingQualitySentence]. [ending]</li>
+    <li>desc-&gt;[introWithContext] [conceptExploration]. [writingQualitySentence]. [ending]</li>
+    <li>ending-&gt;\n\nCe grimoire débloque des capacités connues seulement des creepjoiners et autres serviteurs du néant, et confère à son lecteur des compétences et des savoirs interdits, mais il ne peut être lu qu'une seule fois.</li>
+    <li>intro-&gt;Ce grimoire [writingQualityAdjective] dégage une impression</li>
+    <li>intro-&gt;Un artefact [writingQualityAdjective] enveloppé</li>
+    <li>intro-&gt;Un recueil [writingQualityAdjective]</li>
+    <li>intro-&gt;Ce tome indicible et [writingQualityAdjective] murmure les secrets</li>
+    <li>intro-&gt;Lié d'ombre et de mystère, ce grimoire [writingQualityAdjective] révèle les secrets</li>
+    <li>introWithContext-&gt;Par une écriture vague et incompréhensible, ce tome [writingQualityAdjective] dévoile les secrets</li>
+    <li>introWithContext-&gt;Puisant dans une puissance d'outre-monde, cet artefact [writingQualityAdjective] détaille les secrets</li>
+    <li>introWithContext-&gt;Griffonné par une main invisible, ce grimoire [writingQualityAdjective] transmet les secrets</li>
+    <li>introWithContext-&gt;Doué d'une volonté propre, ce tome [writingQualityAdjective] dicte les secrets</li>
+    <li>conceptExploration-&gt;des arts sombres embrassés par les creepjoiners</li>
+    <li>conceptExploration-&gt;des pratiques sinistres de ceux qui servent l'inconnu</li>
+    <li>conceptExploration-&gt;des rites ésotériques murmurés aux plus dévoués des aberrants</li>
+    <li>conceptExploration-&gt;d'une sagesse contre nature faite pour troubler l'esprit des mortels</li>
+    <li>conceptExploration-&gt;du savoir profane de royaumes qu'il vaut mieux ne pas toucher</li>
+    <li>impactStatement-&gt;son influence persiste et tord l'âme de quiconque ose le comprendre</li>
+    <li>impactStatement-&gt;ceux qui le lisent sortent rarement indemnes de ses révélations</li>
+    <li>impactStatement-&gt;ses pages promettent la puissance, mais à un prix insondable</li>
+    <li>impactStatement-&gt;il débloque des capacités que peu oseraient manier, et auxquelles moins encore survivraient</li>
+    <li>impactStatement-&gt;son savoir est à la fois un don et une malédiction, qui lie à jamais le lecteur à ses secrets</li>
+    <li>writingQualityAdjective(quality==6)-&gt;sans égal et terrifiant</li>
+    <li>writingQualityAdjective(quality==5)-&gt;d'une profondeur obsédante</li>
+    <li>writingQualityAdjective(quality==4)-&gt;troublant mais cohérent</li>
+    <li>writingQualityAdjective(quality==3)-&gt;cryptique mais lisible</li>
+    <li>writingQualityAdjective(quality==2)-&gt;décousu et angoissant</li>
+    <li>writingQualityAdjective(quality==1)-&gt;fragmenté et chaotique</li>
+    <li>writingQualityAdjective(quality==0)-&gt;au fouillis à rendre fou</li>
+    <li>writingQualitySentence(quality[greater_than]3)-&gt;Sa qualité est [excellentDesc] [excellentExtra]</li>
+    <li>writingQualitySentence(quality[less_than]4,quality[greater_than]1)-&gt;Sa qualité est [decentDesc] [decentExtra]</li>
+    <li>writingQualitySentence(quality[less_than]2)-&gt;Sa qualité est [awfulDesc] [awfulExtra]</li>
+    <li>excellentDesc-&gt;sans pareille dans la transmission du savoir interdit</li>
+    <li>excellentDesc-&gt;celle d'un chef-d'œuvre d'enseignement arcanique</li>
+    <li>excellentDesc-&gt;le témoin des profondeurs d'une sagesse d'outre-monde</li>
+    <li>excellentExtra-&gt;qui laisse une marque indélébile sur son lecteur</li>
+    <li>excellentExtra-&gt;qui dépasse l'entendement des mortels</li>
+    <li>excellentExtra-&gt;qui distille l'essence du pouvoir des creepjoiners</li>
+    <li>decentDesc-&gt;correcte pour détailler son sinistre dessein</li>
+    <li>decentDesc-&gt;convenable, mais sans toute la gravité voulue</li>
+    <li>decentDesc-&gt;suffisante pour transmettre ses vérités arcaniques</li>
+    <li>decentExtra-&gt;mais elle manque de la clarté nécessaire à une pleine compréhension</li>
+    <li>decentExtra-&gt;même si elle n'inspire pas l'effroi qu'elle devrait</li>
+    <li>decentExtra-&gt;même si sa structure est loin d'être parfaite</li>
+    <li>awfulDesc-&gt;celle d'une cacophonie incohérente de symboles dénués de sens</li>
+    <li>awfulDesc-&gt;à peine compréhensible, même pour un fou</li>
+    <li>awfulDesc-&gt;plus déroutante qu'éclairante</li>
+    <li>awfulExtra-&gt;et totalement inaccessible à l'entendement des mortels</li>
+    <li>awfulExtra-&gt;et un danger pour la raison, sans aucune récompense</li>
+    <li>awfulExtra-&gt;sans autre qualité que son aura sinistre</li>
   </ABooks_AberrantGrimoire_Description.rulePack.rulesStrings>
 
 </LanguageData>

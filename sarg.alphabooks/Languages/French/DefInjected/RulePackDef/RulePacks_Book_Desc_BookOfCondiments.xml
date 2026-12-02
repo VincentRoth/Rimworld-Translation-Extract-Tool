@@ -68,68 +68,68 @@
   <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
   <!-- Conserver tels quels : [intro] [conceptExploration] [contextStatement] [writingQualitySentence] [maybe_date] [ending] [impactStatement] [writingQualityAdjective] [subject_primary] [greater_than] [excellentDesc] [excellentExtra] [less_than] [decentDesc] [decentExtra] [awfulDesc] [awfulExtra] [date_form] [date] -->
   <ABooks_BookOfCondiments_Description.rulePack.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>desc-&gt;[intro] : [conceptExploration][contextStatement]. [writingQualitySentence]. [maybe_date][ending]</li>
+    <li>desc-&gt;[intro] : [conceptExploration]. [impactStatement]. [writingQualitySentence]. [maybe_date][ending]</li>
+    <li>desc-&gt;Un ouvrage sur [conceptExploration][contextStatement]. [impactStatement]. [writingQualitySentence]. [maybe_date][ending]</li>
+    <li>intro-&gt;Ce recueil [writingQualityAdjective] explore les secrets du condiment « [subject_primary] »</li>
+    <li>intro-&gt;Un traité [writingQualityAdjective] qui révèle le potentiel caché du condiment « [subject_primary] »</li>
+    <li>intro-&gt;Un guide extraordinaire qui explore l'art et la science du condiment « [subject_primary] »</li>
+    <li>intro-&gt;Un ouvrage intemporel qui retrace le rôle du condiment « [subject_primary] » dans l'histoire culinaire</li>
+    <li>intro-&gt;Ce manuel [writingQualityAdjective] offre un regard sans égal sur la maîtrise du condiment « [subject_primary] »</li>
+    <li>conceptExploration-&gt;les origines, la préparation et les usages du condiment « [subject_primary] »</li>
+    <li>conceptExploration-&gt;l'importance culturelle et les usages culinaires du condiment « [subject_primary] »</li>
+    <li>conceptExploration-&gt;la façon dont le condiment « [subject_primary] » transforme les plats les plus simples</li>
+    <li>conceptExploration-&gt;la chimie et l'art derrière la saveur du condiment « [subject_primary] »</li>
+    <li>conceptExploration-&gt;les techniques complexes pour exploiter l'essence du condiment « [subject_primary] »</li>
+    <li>conceptExploration-&gt;les raisons qui font du condiment « [subject_primary] » un pilier de la grande cuisine</li>
+    <li>contextStatement-&gt;, à partir de siècles de tradition culinaire</li>
+    <li>contextStatement-&gt;, inspiré des écrits de chefs et d'alchimistes renommés</li>
+    <li>contextStatement-&gt;, avec des exemples tirés d'innombrables cuisines régionales</li>
+    <li>contextStatement-&gt;, qui révèle son influence sur le goût et les rituels du repas</li>
+    <li>contextStatement-&gt;, qui exhume des techniques oubliées pour l'utiliser</li>
+    <li>contextStatement-&gt;, alliant expérimentation rigoureuse et sagesse ancienne</li>
+    <li>impactStatement-&gt;Il offre des enseignements qui changeront à jamais votre regard sur le condiment « [subject_primary] »</li>
+    <li>impactStatement-&gt;Ses leçons font de n'importe quel repas un chef-d'œuvre culinaire</li>
+    <li>impactStatement-&gt;Cet ouvrage redéfinit l'importance des condiments en gastronomie</li>
+    <li>impactStatement-&gt;Les lecteurs acquerront une maîtrise sans égale du condiment « [subject_primary] »</li>
+    <li>impactStatement-&gt;Le savoir qu'il renferme est un trésor pour les passionnés de cuisine comme pour les pionniers</li>
+    <li>writingQualityAdjective(quality==6)-&gt;magistralement écrit</li>
+    <li>writingQualityAdjective(quality==5)-&gt;conçu avec talent</li>
+    <li>writingQualityAdjective(quality==4)-&gt;perspicace et prenant</li>
+    <li>writingQualityAdjective(quality==3)-&gt;fonctionnel mais quelconque</li>
+    <li>writingQualityAdjective(quality==2)-&gt;médiocre et inégal</li>
+    <li>writingQualityAdjective(quality==1)-&gt;à peine cohérent</li>
+    <li>writingQualityAdjective(quality==0)-&gt;incompréhensible</li>
+    <li>writingQualitySentence(quality[greater_than]3)-&gt;C'est [excellentDesc] [excellentExtra]</li>
+    <li>writingQualitySentence(quality[less_than]4,quality[greater_than]1)-&gt;C'est [decentDesc] [decentExtra]</li>
+    <li>writingQualitySentence(quality[less_than]2)-&gt;C'est [awfulDesc] [awfulExtra]</li>
+    <li>excellentDesc-&gt;une brillante exploration de l'alchimie culinaire</li>
+    <li>excellentDesc-&gt;un guide de référence pour la maîtrise culinaire</li>
+    <li>excellentDesc-&gt;un trésor de sagesse sur le goût et la technique</li>
+    <li>excellentDesc-&gt;un traité minutieusement documenté et magnifiquement écrit</li>
+    <li>excellentExtra-&gt;qui stimule la créativité de chaque lecteur</li>
+    <li>excellentExtra-&gt;qui libère le vrai potentiel du condiment « [subject_primary] »</li>
+    <li>decentDesc-&gt;une exploration assez utile des condiments</li>
+    <li>decentDesc-&gt;un mélange de contenu utile et superflu</li>
+    <li>decentDesc-&gt;un ouvrage convenable mais sans profondeur ni originalité</li>
+    <li>decentDesc-&gt;un ouvrage instructif mais inégal dans sa présentation</li>
+    <li>decentExtra-&gt;qui pourra aider les cuisiniers en herbe</li>
+    <li>decentExtra-&gt;mais qui ne tient pas ses ambitieuses promesses</li>
+    <li>awfulDesc-&gt;un recueil désordonné d'anecdotes culinaires</li>
+    <li>awfulDesc-&gt;un ouvrage truffé d'erreurs et de digressions fastidieuses</li>
+    <li>awfulDesc-&gt;un texte mal écrit et pratiquement inutile</li>
+    <li>awfulDesc-&gt;un texte d'un flou et d'une inutilité exaspérants</li>
+    <li>awfulExtra-&gt;et une perte de temps pour tout lecteur sérieux</li>
+    <li>awfulExtra-&gt;sans rien de valable pour le cuisinier en herbe</li>
+    <li>maybe_date-&gt;</li>
+    <li>maybe_date-&gt;Publié pour la première fois [date_form].</li>
+    <li>maybe_date-&gt;L'ouvrage a été achevé [date_form].</li>
+    <li>maybe_date-&gt;Ses origines sont difficiles à retracer, comme pour bien des traditions culinaires.</li>
+    <li>date_form-&gt;récemment</li>
+    <li>date_form-&gt;il y a des décennies</li>
+    <li>date_form-&gt;lors d'une renaissance culinaire révolue</li>
+    <li>date_form-&gt;en [date]</li>
+    <li>ending-&gt;\n\nUne fois lu, ce livre confère pour un temps la maîtrise du condiment « [subject_primary] », mais il est détruit au passage.</li>
   </ABooks_BookOfCondiments_Description.rulePack.rulesStrings>
 
 </LanguageData>

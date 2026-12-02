@@ -3,7 +3,7 @@
 
   <!-- EN: rotstink dust -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
-  <AArmoury_RotstinkDust.label>TODO</AArmoury_RotstinkDust.label>
+  <AArmoury_RotstinkDust.label>poussière pestilentielle</AArmoury_RotstinkDust.label>
 
   <!-- EN: {0} has been killed. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
@@ -19,20 +19,21 @@
   <!-- EN: {0} has been corroded to death. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Conserver tels quels : {0} -->
-  <AArmoury_AcidSpit.deathMessage>TODO</AArmoury_AcidSpit.deathMessage>
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaimplants) : à relire -->
+  <AArmoury_AcidSpit.deathMessage>{0} a succombé à la corrosion.</AArmoury_AcidSpit.deathMessage>
 
   <!-- EN: decoherence nanites -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
-  <AArmoury_Holy.label>TODO</AArmoury_Holy.label>
+  <AArmoury_Holy.label>nanites de décohérence</AArmoury_Holy.label>
 
   <!-- EN: {0} has been burned to death. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Conserver tels quels : {0} -->
-  <AArmoury_Holy.deathMessage>TODO</AArmoury_Holy.deathMessage>
+  <AArmoury_Holy.deathMessage>{0} est mort{PAWN_gender ? : e} brûlé{PAWN_gender ? : e}.</AArmoury_Holy.deathMessage>
 
   <!-- EN: thermal damage -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
-  <AArmoury_ThermalBlasts.label>TODO</AArmoury_ThermalBlasts.label>
+  <AArmoury_ThermalBlasts.label>dégâts thermiques</AArmoury_ThermalBlasts.label>
 
   <!-- EN: {0} has been shot to death. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
@@ -41,7 +42,7 @@
 
   <!-- EN: paralyzing needle -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
-  <AArmoury_NeedleProjectiles.label>TODO</AArmoury_NeedleProjectiles.label>
+  <AArmoury_NeedleProjectiles.label>aiguille paralysante</AArmoury_NeedleProjectiles.label>
 
   <!-- EN: {0} has been shot to death. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
@@ -50,7 +51,7 @@
 
   <!-- EN: net -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
-  <AArmoury_NetDamage.label>TODO</AArmoury_NetDamage.label>
+  <AArmoury_NetDamage.label>filet</AArmoury_NetDamage.label>
 
   <!-- EN: {0} has been shot to death. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
@@ -88,7 +89,7 @@
 
   <!-- EN: toxic spray -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
-  <AArmoury_MeleeTox.label>TODO</AArmoury_MeleeTox.label>
+  <AArmoury_MeleeTox.label>jet toxique</AArmoury_MeleeTox.label>
 
   <!-- EN: {0} has been shot to death. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
@@ -97,16 +98,17 @@
 
   <!-- EN: bioengineered bee venom -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
-  <AArmoury_BeeVenom.label>TODO</AArmoury_BeeVenom.label>
+  <AArmoury_BeeVenom.label>venin d'abeille génétiquement modifié</AArmoury_BeeVenom.label>
 
   <!-- EN: {0} has been stung to death. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Conserver tels quels : {0} -->
-  <AArmoury_BeeVenom.deathMessage>TODO</AArmoury_BeeVenom.deathMessage>
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaimplants) : à relire -->
+  <AArmoury_BeeVenom.deathMessage>{0} a succombé à des piqûres.</AArmoury_BeeVenom.deathMessage>
 
   <!-- EN: target locator -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
-  <AArmoury_TargetLocator.label>TODO</AArmoury_TargetLocator.label>
+  <AArmoury_TargetLocator.label>localisateur de cible</AArmoury_TargetLocator.label>
 
   <!-- EN: {0} has been shot to death. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
@@ -121,11 +123,13 @@
   <!-- EN: {0} has been corroded to death. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Conserver tels quels : {0} -->
-  <AArmoury_Corrosive.deathMessage>TODO</AArmoury_Corrosive.deathMessage>
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaimplants) : à relire -->
+  <AArmoury_Corrosive.deathMessage>{0} a succombé à la corrosion.</AArmoury_Corrosive.deathMessage>
 
   <!-- EN: electric shock -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
-  <AArmoury_Voltaic.label>TODO</AArmoury_Voltaic.label>
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaimplants) : à relire -->
+  <AArmoury_Voltaic.label>décharge électrique</AArmoury_Voltaic.label>
 
   <!-- EN: {0} has been shot to death. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
@@ -134,7 +138,7 @@
 
   <!-- EN: orgasmic -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
-  <AArmoury_Orgasmatron.label>TODO</AArmoury_Orgasmatron.label>
+  <AArmoury_Orgasmatron.label>orgasmique</AArmoury_Orgasmatron.label>
 
   <!-- EN: {0} has been shot to death. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
@@ -148,24 +152,26 @@
   <!-- EN: {0} has suffered irreparable nerve damage. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Conserver tels quels : {0} -->
-  <AArmoury_PsychicDamage.deathMessage>TODO</AArmoury_PsychicDamage.deathMessage>
+  <AArmoury_PsychicDamage.deathMessage>{0} a subi des lésions nerveuses irréparables.</AArmoury_PsychicDamage.deathMessage>
 
   <!-- EN: insectkilling acid -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
-  <AArmoury_InsectKiller.label>TODO</AArmoury_InsectKiller.label>
+  <AArmoury_InsectKiller.label>acide insecticide</AArmoury_InsectKiller.label>
 
   <!-- EN: {0} has been corroded to death. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Conserver tels quels : {0} -->
-  <AArmoury_InsectKiller.deathMessage>TODO</AArmoury_InsectKiller.deathMessage>
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaimplants) : à relire -->
+  <AArmoury_InsectKiller.deathMessage>{0} a succombé à la corrosion.</AArmoury_InsectKiller.deathMessage>
 
   <!-- EN: entitykilling acid -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
-  <AArmoury_AnomalyKiller.label>TODO</AArmoury_AnomalyKiller.label>
+  <AArmoury_AnomalyKiller.label>acide anti-entités</AArmoury_AnomalyKiller.label>
 
   <!-- EN: {0} has been corroded to death. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Conserver tels quels : {0} -->
-  <AArmoury_AnomalyKiller.deathMessage>TODO</AArmoury_AnomalyKiller.deathMessage>
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaimplants) : à relire -->
+  <AArmoury_AnomalyKiller.deathMessage>{0} a succombé à la corrosion.</AArmoury_AnomalyKiller.deathMessage>
 
 </LanguageData>

@@ -9,9 +9,9 @@
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [settlement_label] -->
   <AC_ArtisanTradeRequest.questNameRules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>questName-&gt;Commerce artisanal avec [settlement_label]</li>
+    <li>questName-&gt;Vente d'artisanat à [settlement_label]</li>
+    <li>questName-&gt;Échange de fournitures pour [settlement_label]</li>
   </AC_ArtisanTradeRequest.questNameRules.rulesStrings>
 
   <!-- EN: 
@@ -22,9 +22,9 @@
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [settlement_label] [requestedThingCount] [requestedThing_label] [qualityInfo] [requestedThingMarketValue_money] [estimatedTravelTime_duration] -->
   <AC_ArtisanTradeRequest.questDescriptionRules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>questDescription-&gt;Une colonie voisine, [settlement_label], a une demande commerciale artisanale particulière. Elle souhaite acheter :\n\n  [requestedThingCount]x [requestedThing_label] [qualityInfo] (valeur : [requestedThingMarketValue_money])\n\nSi vous voulez faire l'échange, envoyez une caravane avec les objets demandés. Le temps de trajet estimé est de [estimatedTravelTime_duration].</li>
+    <li>qualityInfo(requestedThingHasQuality==True,priority=1)-&gt;de qualité normale ou plus</li>
+    <li>qualityInfo-&gt;</li>
   </AC_ArtisanTradeRequest.questDescriptionRules.rulesStrings>
 
   <!-- EN: Quest failed: [resolvedQuestName] -->

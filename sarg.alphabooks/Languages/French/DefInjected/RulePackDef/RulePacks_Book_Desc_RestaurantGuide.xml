@@ -74,74 +74,74 @@
   <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
   <!-- Conserver tels quels : [intro] [contentOverview] [qualityStatement] [maybe_date] [ending] [quirkStatement] [contextStatement] [writingQualityAdjective] [bookType] [excellentDesc] [decentDesc] [functionalDesc] [mediocreDesc] [poorDesc] [terribleDesc] [date_form] [date_season] -->
   <ABooks_RestaurantGuide_Description.rulePack.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>desc-&gt;[intro] [contentOverview]. [qualityStatement] [maybe_date][ending]</li>
+    <li>desc-&gt;[intro] [contentOverview]. [quirkStatement]. [qualityStatement] [maybe_date][ending]</li>
+    <li>desc-&gt;[intro] [contextStatement] [contentOverview]. [qualityStatement] [maybe_date][ending]</li>
+    <li>desc-&gt;[intro] [contentOverview]. [quirkStatement]. [qualityStatement] [maybe_date][ending]</li>
+    <li>intro-&gt;Ce [bookType] [writingQualityAdjective] parcourt les étoiles pour répertorier</li>
+    <li>intro-&gt;Un guide [writingQualityAdjective] de l'excellence culinaire des confins, qui présente</li>
+    <li>intro-&gt;Un recueil [writingQualityAdjective] d'expériences gastronomiques stellaires, sur</li>
+    <li>intro-&gt;Un [bookType] [writingQualityAdjective] qui cartographie</li>
+    <li>intro-&gt;Un tour d'horizon [writingQualityAdjective] des merveilles gastronomiques, qui met en avant</li>
+    <li>contentOverview-&gt;les meilleures tables des mondes habitables</li>
+    <li>contentOverview-&gt;les pépites culinaires cachées de systèmes stellaires reculés</li>
+    <li>contentOverview-&gt;les avant-postes qui servent des repas étonnamment exquis</li>
+    <li>contentOverview-&gt;les carrefours galactiques réputés pour leur cuisine fusion</li>
+    <li>contentOverview-&gt;les ingrédients rares et les préparations innovantes</li>
+    <li>contentOverview-&gt;l'évolution des goûts des colons et des pionniers</li>
+    <li>contentOverview-&gt;les établissements qui ont survécu, et prospéré, à des cataclysmes cosmiques</li>
+    <li>quirkStatement-&gt;Comprend des critiques de plats qui défient la gravité et la logique</li>
+    <li>quirkStatement-&gt;Met en avant les spécialités étranges mais délicieuses des chefs de la Bordure</li>
+    <li>quirkStatement-&gt;Met en garde contre la toxicité possible de certains mets exotiques</li>
+    <li>quirkStatement-&gt;Propose un classement controversé des ingrédients cultivés en hydroponie</li>
+    <li>quirkStatement-&gt;Comprend une section sur l'étiquette à table chez des hôtes mécanoïdes</li>
+    <li>quirkStatement-&gt;Remarquable pour ses critiques particulièrement sévères des cantines de mines d'astéroïdes</li>
+    <li>contextStatement-&gt;(fruit de décennies d'exploration culinaire) :</li>
+    <li>contextStatement-&gt;(tiré de l'expérience d'innombrables pionniers de la gastronomie) :</li>
+    <li>contextStatement-&gt;(fondé sur des enquêtes et dégustations minutieuses à travers la Bordure) :</li>
+    <li>contextStatement-&gt;(fruit de siècles de tendances culinaires aux confins) :</li>
+    <li>contextStatement-&gt;(tiré d'artefacts d'anthropologie culinaire) :</li>
+    <li>qualityStatement(quality==6)-&gt;C'est [excellentDesc], qui lui vaut un large succès auprès des connaisseurs.</li>
+    <li>qualityStatement(quality==5)-&gt;C'est [decentDesc], au sommet de la critique culinaire.</li>
+    <li>qualityStatement(quality==4)-&gt;C'est [decentDesc], qui offre de solides conseils aux amateurs de cuisine exotique.</li>
+    <li>qualityStatement(quality==3)-&gt;C'est [functionalDesc], aux recommandations fiables mais sans inspiration.</li>
+    <li>qualityStatement(quality==2)-&gt;C'est [mediocreDesc], imparfait mais avec quelques conseils utiles.</li>
+    <li>qualityStatement(quality==1)-&gt;C'est [poorDesc], truffé d'erreurs mais encore vaguement lisible.</li>
+    <li>qualityStatement(quality==0)-&gt;C'est [terribleDesc], plus déroutant qu'utile.</li>
+    <li>writingQualityAdjective(quality==6)-&gt;magistralement écrit</li>
+    <li>writingQualityAdjective(quality==5)-&gt;conçu avec raffinement</li>
+    <li>writingQualityAdjective(quality==4)-&gt;réfléchi et prenant</li>
+    <li>writingQualityAdjective(quality==3)-&gt;correct</li>
+    <li>writingQualityAdjective(quality==2)-&gt;mal dégrossi</li>
+    <li>writingQualityAdjective(quality==1)-&gt;assemblé au hasard</li>
+    <li>writingQualityAdjective(quality==0)-&gt;composé dans le chaos</li>
+    <li>excellentDesc-&gt;un chef-d'œuvre de journalisme culinaire</li>
+    <li>excellentDesc-&gt;une ressource essentielle pour les gourmets</li>
+    <li>excellentDesc-&gt;un brillant exemple de littérature gastronomique</li>
+    <li>excellentDesc-&gt;un tour de force de recommandations culinaires</li>
+    <li>decentDesc-&gt;un effort louable de critique culinaire</li>
+    <li>decentDesc-&gt;un guide instructif, quoique inégal</li>
+    <li>decentDesc-&gt;un précieux compagnon pour les voyageurs cosmiques</li>
+    <li>decentDesc-&gt;un digne ajout à la bibliothèque de tout gastronome</li>
+    <li>functionalDesc-&gt;une référence correcte pour les voyageurs spatiaux affamés</li>
+    <li>functionalDesc-&gt;un guide basique mais pratique</li>
+    <li>functionalDesc-&gt;un manuel acceptable pour explorer la gastronomie</li>
+    <li>mediocreDesc-&gt;une tentative décevante de critique culinaire</li>
+    <li>mediocreDesc-&gt;une compilation terne d'observations banales</li>
+    <li>mediocreDesc-&gt;une revue décevante de ce que le cosmos a à offrir</li>
+    <li>poorDesc-&gt;un ouvrage confus et mal exécuté</li>
+    <li>poorDesc-&gt;un recueil de critiques d'une incomplétude exaspérante</li>
+    <li>poorDesc-&gt;une incursion oubliable dans la critique culinaire</li>
+    <li>terribleDesc-&gt;un guide désastreux et incompréhensible</li>
+    <li>terribleDesc-&gt;un document absurde et profondément défaillant</li>
+    <li>terribleDesc-&gt;un recueil d'âneries d'une inutilité déconcertante</li>
+    <li>maybe_date-&gt;</li>
+    <li>maybe_date-&gt;Publié pour la première fois [date_form].</li>
+    <li>maybe_date-&gt;On en situe l'origine [date_form].</li>
+    <li>maybe_date-&gt;Le texte est paru durant [date_season].</li>
+    <li>date_form-&gt;en l'an 5500</li>
+    <li>date_form-&gt;il y a quelques années</li>
+    <li>ending-&gt;\n\nUne fois lu, ce livre permet d'élever la catégorie des repas (de simple à raffiné, etc.), puis il est détruit.</li>
   </ABooks_RestaurantGuide_Description.rulePack.rulesStrings>
 
 </LanguageData>

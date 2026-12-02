@@ -62,62 +62,62 @@
   <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
   <!-- Conserver tels quels : [intro] [conceptExploration] [writingQualitySentence] [maybe_date] [ending] [contextStatement] [writingQualityAdjective] [subject_primary] [bookType] [greater_than] [excellentDesc] [excellentExtra] [less_than] [decentDesc] [decentExtra] [awfulDesc] [awfulExtra] [date_form] -->
   <ABooks_BotanicalCompendium_Description.rulePack.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>desc-&gt;[intro] : [conceptExploration]. [writingQualitySentence]. [maybe_date][ending]</li>
+    <li>desc-&gt;[intro]. [contextStatement] [conceptExploration]. [writingQualitySentence]. [maybe_date][ending]</li>
+    <li>intro-&gt;Ce manuel [writingQualityAdjective] explore le monde fascinant de la plante « [subject_primary] »</li>
+    <li>intro-&gt;Un [bookType] indispensable qui détaille les particularités de la plante « [subject_primary] »</li>
+    <li>intro-&gt;Un recueil [writingQualityAdjective] qui perce les mystères de la plante « [subject_primary] »</li>
+    <li>intro-&gt;Un [bookType] intemporel consacré à la compréhension de la plante « [subject_primary] »</li>
+    <li>intro-&gt;Un guide [writingQualityAdjective] du cycle de vie de la plante « [subject_primary] »</li>
+    <li>intro-&gt;Un [bookType] éclairant consacré à l'importance de la plante « [subject_primary] »</li>
+    <li>conceptExploration-&gt;ses caractéristiques biologiques et ses adaptations</li>
+    <li>conceptExploration-&gt;ses usages médicinaux et de survie</li>
+    <li>conceptExploration-&gt;son rôle énigmatique dans les écosystèmes de la Bordure</li>
+    <li>conceptExploration-&gt;son importance pour les colons et la faune</li>
+    <li>conceptExploration-&gt;le savoir entourant sa croissance et son utilité</li>
+    <li>conceptExploration-&gt;sa capacité à prospérer dans des milieux hostiles</li>
+    <li>conceptExploration-&gt;son rôle de ressource vitale sur la Bordure</li>
+    <li>contextStatement-&gt;Tiré d'observations directes, ce [bookType] éclaire</li>
+    <li>contextStatement-&gt;Compilé à partir de notes de terrain éparses, il dévoile</li>
+    <li>contextStatement-&gt;Fondé sur des expéditions aux confins de la Bordure, il révèle</li>
+    <li>contextStatement-&gt;Inspiré d'archives anciennes et de découvertes récentes, il se penche sur</li>
+    <li>contextStatement-&gt;Alliant témoignages et étude rigoureuse, il examine</li>
+    <li>writingQualityAdjective(quality==6)-&gt;magistralement écrit</li>
+    <li>writingQualityAdjective(quality==5)-&gt;minutieusement documenté</li>
+    <li>writingQualityAdjective(quality==4)-&gt;prenant et détaillé</li>
+    <li>writingQualityAdjective(quality==3)-&gt;correct mais basique</li>
+    <li>writingQualityAdjective(quality==2)-&gt;mal organisé</li>
+    <li>writingQualityAdjective(quality==1)-&gt;d'un flou exaspérant</li>
+    <li>writingQualityAdjective(quality==0)-&gt;d'un désordre à rendre fou</li>
+    <li>writingQualitySentence(quality[greater_than]3)-&gt;C'est [excellentDesc] [excellentExtra]</li>
+    <li>writingQualitySentence(quality[less_than]4,quality[greater_than]1)-&gt;C'est [decentDesc] [decentExtra]</li>
+    <li>writingQualitySentence(quality[less_than]2)-&gt;C'est [awfulDesc] [awfulExtra]</li>
+    <li>excellentDesc-&gt;une réussite remarquable en botanique</li>
+    <li>excellentDesc-&gt;un guide de référence pour comprendre la plante « [subject_primary] »</li>
+    <li>excellentDesc-&gt;une ressource inestimable pour les amateurs de plantes</li>
+    <li>excellentExtra-&gt;qui captive le lecteur par sa clairvoyance</li>
+    <li>excellentExtra-&gt;qui offre à la fois inspiration et savoir pratique</li>
+    <li>decentDesc-&gt;une étude fonctionnelle mais inégale de la plante « [subject_primary] »</li>
+    <li>decentDesc-&gt;un guide correct pour botanistes débutants</li>
+    <li>decentDesc-&gt;une ressource modeste mais utile sur la plante « [subject_primary] »</li>
+    <li>decentExtra-&gt;avec quelques lacunes dans le détail</li>
+    <li>decentExtra-&gt;qui mériterait des recherches supplémentaires</li>
+    <li>awfulDesc-&gt;une tentative incompréhensible de cataloguer la plante « [subject_primary] »</li>
+    <li>awfulDesc-&gt;une étude maladroite et inefficace de la plante « [subject_primary] »</li>
+    <li>awfulDesc-&gt;un traitement d'un flou exaspérant de la plante « [subject_primary] »</li>
+    <li>awfulExtra-&gt;qui n'apporte pas grand-chose à son lecteur</li>
+    <li>awfulExtra-&gt;avec des erreurs et des omissions flagrantes</li>
+    <li>maybe_date-&gt;L'ouvrage a été compilé [date_form].</li>
+    <li>maybe_date-&gt;Publié [date_form], il reste d'actualité.</li>
+    <li>maybe_date-&gt;On en situe l'origine [date_form].</li>
+    <li>date_form-&gt;récemment</li>
+    <li>date_form-&gt;à une époque oubliée</li>
+    <li>date_form-&gt;sur la Bordure</li>
+    <li>date_form-&gt;aux premiers temps de la colonisation</li>
+    <li>bookType(p=3)-&gt;recueil</li>
+    <li>bookType(p=2)-&gt;guide</li>
+    <li>bookType(p=1)-&gt;manuel</li>
+    <li>ending-&gt;\n\nLire ce manuel augmente la compétence agriculture pendant trois jours, puis il est consommé.</li>
   </ABooks_BotanicalCompendium_Description.rulePack.rulesStrings>
 
 </LanguageData>

@@ -77,77 +77,77 @@
   <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
   <!-- Conserver tels quels : [intro] [conceptExploration] [writingQualitySentence] [maybe_date] [ending] [impactStatement] [contextStatement] [writingQualityAdjective] [bookType] [greater_than] [excellentDesc] [excellentExtra] [less_than] [decentDesc] [decentExtra] [awfulDesc] [awfulExtra] [date_form] [date] [date_season] -->
   <ABooks_MedicalJournal_Description.rulePack.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>desc-&gt;[intro] [conceptExploration]. [writingQualitySentence]. [maybe_date][ending]</li>
+    <li>desc-&gt;Au programme, [conceptExploration] : [impactStatement]. [writingQualitySentence]. [maybe_date][ending]</li>
+    <li>desc-&gt;[intro] [contextStatement] [conceptExploration]. [writingQualitySentence]. [maybe_date][ending]</li>
+    <li>ending-&gt;\n\nUne fois lue, cette revue donne des bonus médicaux pendant trois jours, puis elle est détruite.</li>
+    <li>intro-&gt;Ce [bookType] [writingQualityAdjective] porte un regard profond sur</li>
+    <li>intro-&gt;Un guide [writingQualityAdjective] pour comprendre</li>
+    <li>intro-&gt;Un [bookType] intemporel qui retrace les progrès dans</li>
+    <li>intro-&gt;Un récit [writingQualityAdjective] des défis que posent</li>
+    <li>intro-&gt;Un [bookType] extraordinaire qui explore</li>
+    <li>intro-&gt;Une exploration d'une vivacité obsédante sur</li>
+    <li>conceptExploration-&gt;les complexités de la médecine de terrain</li>
+    <li>conceptExploration-&gt;les subtilités de l'immunisation et de la guérison</li>
+    <li>conceptExploration-&gt;l'évolution des techniques de soin sur la Bordure</li>
+    <li>conceptExploration-&gt;la façon dont les colonies adaptent leurs pratiques médicales</li>
+    <li>conceptExploration-&gt;l'importance de la débrouillardise dans les soins médicaux</li>
+    <li>conceptExploration-&gt;l'équilibre entre soins aux patients et priorités de survie</li>
+    <li>contextStatement-&gt;(à partir d'exemples de colonies de la Bordure) :</li>
+    <li>contextStatement-&gt;(à partir de décennies d'expériences médicales coloniales) :</li>
+    <li>contextStatement-&gt;(à partir des écrits de médecins naufragés) :</li>
+    <li>contextStatement-&gt;(à partir des histoires vraies de pionniers) :</li>
+    <li>contextStatement-&gt;(à partir d'anecdotes saisissantes de soins d'urgence) :</li>
+    <li>impactStatement-&gt;ses enseignements changeront votre façon de voir les soins médicaux sous la contrainte</li>
+    <li>impactStatement-&gt;il fournit un savoir essentiel à tout médecin des confins</li>
+    <li>impactStatement-&gt;il éclaire l'ingéniosité des soignants de la Bordure</li>
+    <li>impactStatement-&gt;cette revue est une ressource vitale pour ceux qui affrontent de rudes défis médicaux</li>
+    <li>impactStatement-&gt;ses leçons sont essentielles pour survivre là où les ressources manquent</li>
+    <li>writingQualityAdjective(quality==6)-&gt;magistralement conçu</li>
+    <li>writingQualityAdjective(quality==5)-&gt;brillant et perspicace</li>
+    <li>writingQualityAdjective(quality==4)-&gt;stimulant et précis</li>
+    <li>writingQualityAdjective(quality==3)-&gt;fonctionnel mais sans inspiration</li>
+    <li>writingQualityAdjective(quality==2)-&gt;médiocre</li>
+    <li>writingQualityAdjective(quality==1)-&gt;à peine compréhensible</li>
+    <li>writingQualityAdjective(quality==0)-&gt;décousu et incohérent</li>
+    <li>writingQualitySentence(quality[greater_than]3)-&gt;C'est [excellentDesc] [excellentExtra]</li>
+    <li>writingQualitySentence(quality[less_than]4,quality[greater_than]1)-&gt;C'est [decentDesc] [decentExtra]</li>
+    <li>writingQualitySentence(quality[less_than]2)-&gt;C'est [awfulDesc] [awfulExtra]</li>
+    <li>excellentDesc-&gt;un chef-d'œuvre de conseils médicaux pratiques</li>
+    <li>excellentDesc-&gt;une ressource inestimable pour comprendre les soins d'urgence</li>
+    <li>excellentDesc-&gt;un guide expertement construit pour la survie médicale</li>
+    <li>excellentDesc-&gt;une exploration très originale de la médecine de la Bordure</li>
+    <li>excellentDesc-&gt;un ouvrage riche en conseils pratiques et en études de cas saisissantes</li>
+    <li>excellentExtra-&gt;qui révèle la résilience des soignants</li>
+    <li>excellentExtra-&gt;qui inspire l'ingéniosité même dans les situations désespérées</li>
+    <li>excellentExtra-&gt;qui donne au lecteur un savoir de survie essentiel</li>
+    <li>decentDesc-&gt;un guide passable de médecine de terrain</li>
+    <li>decentDesc-&gt;un ouvrage intéressant mais mal dégrossi</li>
+    <li>decentDesc-&gt;un ouvrage utile sur certains points mais sans profondeur</li>
+    <li>decentDesc-&gt;un ouvrage centré sur quelques scénarios médicaux étroits</li>
+    <li>decentDesc-&gt;un ouvrage parfois perspicace mais inégal</li>
+    <li>decentExtra-&gt;qui pourra servir aux soignants moins expérimentés</li>
+    <li>decentExtra-&gt;, mais qui néglige la vue d'ensemble de la médecine rudimentaire de la Bordure</li>
+    <li>decentExtra-&gt;même si ses méthodes sont parfois incohérentes</li>
+    <li>awfulDesc-&gt;un recueil hasardeux de suppositions médicales</li>
+    <li>awfulDesc-&gt;un fouillis déroutant de techniques dépassées</li>
+    <li>awfulDesc-&gt;un ouvrage totalement irréaliste et mal documenté</li>
+    <li>awfulDesc-&gt;un ouvrage plein d'anecdotes hors sujet et de remplissage</li>
+    <li>awfulDesc-&gt;un fouillis chaotique de traitements contradictoires</li>
+    <li>awfulExtra-&gt;totalement inutile pour soigner des patients sur la Bordure</li>
+    <li>awfulExtra-&gt;carrément dangereux pour qui cherche de vrais conseils médicaux</li>
+    <li>maybe_date-&gt;</li>
+    <li>maybe_date-&gt;La revue a été publiée [date_form].</li>
+    <li>maybe_date-&gt;Le texte a été consigné pour la première fois [date_form].</li>
+    <li>maybe_date-&gt;Ses origines se sont perdues avec le temps, comme tant d'autres sur la Bordure.</li>
+    <li>date_form-&gt;récemment</li>
+    <li>date_form-&gt;il y a des générations</li>
+    <li>date_form-&gt;en [date]</li>
+    <li>date_form-&gt;durant [date_season]</li>
+    <li>bookType(p=4)-&gt;journal médical</li>
+    <li>bookType(p=3)-&gt;guide de terrain</li>
+    <li>bookType(p=2)-&gt;manuel de soins</li>
+    <li>bookType(p=1)-&gt;guide de survie</li>
   </ABooks_MedicalJournal_Description.rulePack.rulesStrings>
 
 </LanguageData>

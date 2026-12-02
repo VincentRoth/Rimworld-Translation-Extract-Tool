@@ -55,55 +55,55 @@
   <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
   <!-- Conserver tels quels : [intro] [conceptExploration] [writingQualitySentence] [impactStatement] [ending] [writingQualityAdjective] [bookType] [greater_than] [less_than] [excellentDesc] [excellentExtra] [decentDesc] [decentExtra] [awfulDesc] [awfulExtra] -->
   <ABooks_ArmyManual_Description.rulePack.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>desc->[intro] [conceptExploration]. [writingQualitySentence]. [impactStatement].[ending]</li>
+    <li>ending->\n\nCe manuel offre des enseignements inestimables pour préparer les forces de votre colonie, mais il est consommé après l'étude.</li>
+    <li>intro->Un [bookType] [writingQualityAdjective] consacré</li>
+    <li>intro->Ce recueil [writingQualityAdjective] est consacré</li>
+    <li>intro->Un exposé [writingQualityAdjective] consacré</li>
+    <li>intro->Un [bookType] soigneusement établi, consacré</li>
+    <li>conceptExploration->aux fondamentaux du combat organisé et de la survie</li>
+    <li>conceptExploration->aux stratégies tactiques pour déjouer et user n'importe quel ennemi</li>
+    <li>conceptExploration->aux techniques de guerre essentielles et à leurs applications pratiques</li>
+    <li>conceptExploration->à l'art complexe de la défense et de l'attaque coordonnées</li>
+    <li>conceptExploration->à la survie sur le champ de bataille et aux principes du commandement</li>
+    <li>conceptExploration->aux principes avancés de la planification tactique et opérationnelle</li>
+    <li>impactStatement(quality[greater_than]1)->Il donne aux chefs les outils pour transformer le chaos en victoire</li>
+    <li>impactStatement(quality[greater_than]1)->Ses leçons renforceront les capacités défensives et offensives de n'importe quelle colonie</li>
+    <li>impactStatement(quality[greater_than]1)->Ce manuel transforme la milice la plus désorganisée en une force stratégique</li>
+    <li>impactStatement(quality[greater_than]1)->Il fournit des conseils essentiels pour survivre et dominer sur le champ de bataille</li>
+    <li>impactStatement(quality[greater_than]1)->Avec ce savoir, les colonies seront prêtes à affronter les adversaires les plus coriaces</li>
+    <li>impactStatement(quality[less_than]2)->Ses instructions décousues risquent d'embrouiller plus que d'aider les chefs en herbe</li>
+    <li>impactStatement(quality[less_than]2)->Tentative de stratégie malavisée, ce manuel laisse beaucoup à désirer sur le champ de bataille</li>
+    <li>impactStatement(quality[less_than]2)->On y trouve quelques bons conseils, mais enfouis sous une mer de contradictions</li>
+    <li>writingQualityAdjective(quality==6)->magistralement conçu</li>
+    <li>writingQualityAdjective(quality==5)->brillant et perspicace</li>
+    <li>writingQualityAdjective(quality==4)->stimulant et précis</li>
+    <li>writingQualityAdjective(quality==3)->fonctionnel mais sans inspiration</li>
+    <li>writingQualityAdjective(quality==2)->médiocre</li>
+    <li>writingQualityAdjective(quality==1)->à peine compréhensible</li>
+    <li>writingQualityAdjective(quality==0)->en désordre complet</li>
+    <li>writingQualitySentence(quality[greater_than]3)->C'est [excellentDesc] [excellentExtra]</li>
+    <li>writingQualitySentence(quality[less_than]4,quality[greater_than]1)->C'est [decentDesc] [decentExtra]</li>
+    <li>writingQualitySentence(quality[less_than]2)->C'est [awfulDesc] [awfulExtra]</li>
+    <li>excellentDesc->un guide de référence en tactique militaire et en survie</li>
+    <li>excellentDesc->une ressource inestimable pour les colonies menacées</li>
+    <li>excellentDesc->une étude complète de la planification stratégique et tactique</li>
+    <li>excellentExtra->qui apporte clarté et conseils concrets à tout chef</li>
+    <li>excellentExtra->qui inspire confiance même dans les situations les plus désespérées</li>
+    <li>decentDesc->un guide correct des bases du champ de bataille</li>
+    <li>decentDesc->un ouvrage utile mais inégal sur la stratégie</li>
+    <li>decentDesc->une tentative moyenne d'expliquer des tactiques de combat avancées</li>
+    <li>decentExtra->qui manque de profondeur sur des points cruciaux</li>
+    <li>decentExtra->, même si ses exemples sont parfois obscurs</li>
+    <li>awfulDesc->un mélange déroutant de conseils dépassés et irréalistes</li>
+    <li>awfulDesc->une tentative mal écrite de traiter de tactique militaire</li>
+    <li>awfulDesc->un fouillis chaotique d'idées vagues et de stratégies contradictoires</li>
+    <li>awfulExtra->totalement inutile pour préparer sérieusement une bataille</li>
+    <li>awfulExtra->qui risque de faire plus de mal que de bien au combat</li>
+    <li>bookType(p=3)->traité militaire</li>
+    <li>bookType(p=3)->manuel militaire</li>
+    <li>bookType(p=2)->manuel tactique</li>
+    <li>bookType(p=1)->guide de combat</li>
   </ABooks_ArmyManual_Description.rulePack.rulesStrings>
 
 </LanguageData>

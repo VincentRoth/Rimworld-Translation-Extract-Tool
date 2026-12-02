@@ -85,85 +85,85 @@
   <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
   <!-- Conserver tels quels : [writingQualityAdjective] [bookType] [follows] [protag] [protagThey] [storyStruggles] [writingQualitySentence] [maybe_date] [greater_than] [excellentDesc] [excellentExtra] [less_than] [decentDesc] [decentExtra] [awfulDesc] [awfulExtra] [date_form] [date] [date_season] -->
   <ABooks_SelfHelp_Description.rulePack.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>desc->Ce [bookType] [writingQualityAdjective] [follows] [protag], qui [storyStruggles]. [writingQualitySentence]. [maybe_date]\n\nUne fois lu, ce livre donne au lecteur une inspiration au hasard, puis il est détruit. Il est sans effet sur les colons qui ont déjà une inspiration en cours.</li>
+    <li>follows->explore le parcours d'un</li>
+    <li>follows->se penche sur les expériences d'un</li>
+    <li>follows->éclaire la vie d'un</li>
+    <li>follows->raconte l'histoire d'un</li>
+    <li>follows->dévoile les épreuves d'un</li>
+    <li>protag->individu</li>
+    <li>protag->vagabond</li>
+    <li>protag->chercheur de sens</li>
+    <li>protag->visionnaire</li>
+    <li>protag->rêveur</li>
+    <li>protag->voyageur</li>
+    <li>protag->optimiste</li>
+    <li>protag->pionnier</li>
+    <li>protag->philosophe</li>
+    <li>protag->idéaliste</li>
+    <li>protagThey->il</li>
+    <li>protagThey->elle</li>
+    <li>storyStruggles->s'efforce de découvrir son potentiel intérieur</li>
+    <li>storyStruggles->traverse les défis de la découverte de soi</li>
+    <li>storyStruggles->apprend à accepter ses forces et ses faiblesses</li>
+    <li>storyStruggles->se lance dans une quête d'épanouissement personnel</li>
+    <li>storyStruggles->affronte ses peurs et en sort plus fort</li>
+    <li>storyStruggles->découvre la beauté de l'acceptation de soi</li>
+    <li>storyStruggles->surmonte le doute pour atteindre la grandeur</li>
+    <li>storyStruggles->trouve l'inspiration là où on ne l'attend pas</li>
+    <li>storyStruggles->cherche le chemin de l'illumination</li>
+    <li>storyStruggles->révèle ses talents cachés</li>
+    <li>writingQualityAdjective(quality==6)->remarquablement perspicace</li>
+    <li>writingQualityAdjective(quality==5)->stimulant et prenant</li>
+    <li>writingQualityAdjective(quality==4)->perspicace et encourageant</li>
+    <li>writingQualityAdjective(quality==3)->bien écrit</li>
+    <li>writingQualityAdjective(quality==2)->ordinaire</li>
+    <li>writingQualityAdjective(quality==1)->mal ficelé</li>
+    <li>writingQualityAdjective(quality==0)->presque incompréhensible</li>
+    <li>writingQualitySentence(quality[greater_than]4)->C'est [excellentDesc][excellentExtra]</li>
+    <li>writingQualitySentence(quality[less_than]5,quality[greater_than]1)->C'est [decentDesc][decentExtra]</li>
+    <li>writingQualitySentence(quality[less_than]2)->C'est [awfulDesc][awfulExtra]</li>
+    <li>excellentDesc->une œuvre profondément réfléchie</li>
+    <li>excellentDesc->un ouvrage plein d'anecdotes motivantes</li>
+    <li>excellentDesc->un ouvrage riche en pensées inspirantes</li>
+    <li>excellentDesc->une exploration captivante du potentiel personnel</li>
+    <li>excellentDesc->une lecture remarquablement édifiante</li>
+    <li>excellentExtra->. Ses mots résonnent profondément chez le lecteur</li>
+    <li>excellentExtra->. Il offre des réflexions profondes et des conseils pratiques</li>
+    <li>excellentExtra->. Il donne au lecteur l'envie d'accomplir davantage</li>
+    <li>decentDesc->un guide de motivation sans détour</li>
+    <li>decentDesc->un livre simple mais efficace</li>
+    <li>decentDesc->une lecture facile aux idées utiles</li>
+    <li>decentDesc->un recueil de pensées modestes mais utiles</li>
+    <li>decentDesc->une approche accessible de l'épanouissement personnel</li>
+    <li>decentExtra->, mais il manque de profondeur par endroits</li>
+    <li>decentExtra->, même si ses idées semblent répétitives</li>
+    <li>decentExtra->, mais il n'innove en rien</li>
+    <li>decentExtra->, même s'il peine à garder le cap</li>
+    <li>decentExtra->, mais ses conseils peuvent sembler simplistes</li>
+    <li>awfulDesc->un ouvrage confus et décousu</li>
+    <li>awfulDesc->un ouvrage plein de lieux communs affligeants</li>
+    <li>awfulDesc->un ouvrage d'un flou exaspérant et inutile</li>
+    <li>awfulDesc->un message à peine cohérent</li>
+    <li>awfulDesc->le genre de navet qu'on trouve bradé au fond du bac des soldes</li>
+    <li>awfulExtra->, et il n'apporte aucune vraie valeur</li>
+    <li>awfulExtra->, et il ressemble plus à un journal intime qu'à un guide</li>
+    <li>awfulExtra->, et il laisse le lecteur avec plus de questions que de réponses</li>
+    <li>awfulExtra->, et il est truffé de clichés</li>
+    <li>awfulExtra->, et on dirait en gros une arnaque de vente pyramidale</li>
+    <li>maybe_date-></li>
+    <li>maybe_date->Ce livre a été publié pour la première fois [date_form].</li>
+    <li>maybe_date->Le texte a été écrit [date_form].</li>
+    <li>maybe_date->Ce livre a d'abord été publié par une obscure maison d'édition connue pour son mélange excentrique de développement personnel et de théories pseudoscientifiques.</li>
+    <li>date_form->récemment</li>
+    <li>date_form->il y a de nombreuses années</li>
+    <li>date_form->en [date]</li>
+    <li>date_form->en [date_season]</li>
+    <li>bookType(p=4)->livre de développement personnel</li>
+    <li>bookType(p=2)->guide</li>
+    <li>bookType->manuel</li>
+    <li>bookType->ouvrage de référence</li>
+    <li>bookType->recueil</li>
   </ABooks_SelfHelp_Description.rulePack.rulesStrings>
 
 </LanguageData>

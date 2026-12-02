@@ -68,68 +68,68 @@
   <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
   <!-- Conserver tels quels : [titleNaked] [ANYPAWN_nameIndef] [Character] [medicalStory] [objectMedical] [linkagePlace] [place] [adjective] [ConceptMedical] [linkage] [TerrainFeature] -->
   <ABooks_MedicalJournal_Namer.rulePack.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>title(p=3)->[titleNaked]</li>
+    <li>title->[titleNaked], par [ANYPAWN_nameIndef]</li>
+    <li>title->[medicalStory], par [Character]</li>
+    <li>title->[objectMedical], par [Character]</li>
+    <li>title->[Character] [linkagePlace] [place]</li>
+    <li>title->[objectMedical] [adjective]</li>
+    <li>titleNaked->[ConceptMedical]</li>
+    <li>titleNaked->[ConceptMedical] [adjective]</li>
+    <li>titleNaked->[ConceptMedical] [linkage] [ConceptMedical]</li>
+    <li>titleNaked->[ConceptMedical] [linkagePlace] [place]</li>
+    <li>titleNaked->[objectMedical] [linkage] [ConceptMedical]</li>
+    <li>objectMedical->Chirurgie</li>
+    <li>objectMedical->Prothèses</li>
+    <li>objectMedical->Médecine</li>
+    <li>objectMedical->Guérison</li>
+    <li>objectMedical->Anatomie</li>
+    <li>objectMedical->Diagnostic</li>
+    <li>objectMedical->Thérapie</li>
+    <li>objectMedical->Vaccins</li>
+    <li>objectMedical->Pathologie</li>
+    <li>objectMedical->Pharmacologie</li>
+    <li>ConceptMedical->Santé</li>
+    <li>ConceptMedical->Infection</li>
+    <li>ConceptMedical->Rétablissement</li>
+    <li>ConceptMedical->Maladie</li>
+    <li>ConceptMedical->Traumatisme</li>
+    <li>ConceptMedical->Bien-être</li>
+    <li>ConceptMedical->Mortalité</li>
+    <li>ConceptMedical->Immunité</li>
+    <li>ConceptMedical->Soins</li>
+    <li>ConceptMedical->Vitalité</li>
+    <li>linkage->et</li>
+    <li>linkage->par</li>
+    <li>linkage->pour</li>
+    <li>linkage->sans</li>
+    <li>linkage->avec</li>
+    <li>linkagePlace->dans</li>
+    <li>linkagePlace->près de</li>
+    <li>linkagePlace->aux abords de</li>
+    <li>linkagePlace->au cœur de</li>
+    <li>adjective->indispensable</li>
+    <li>adjective->de pointe</li>
+    <li>adjective->de référence</li>
+    <li>adjective->d'avant-garde</li>
+    <li>adjective->critique</li>
+    <li>adjective->qui sauve des vies</li>
+    <li>adjective->à l'essai</li>
+    <li>adjective->pratique</li>
+    <li>adjective->énigmatique</li>
+    <li>adjective->sans précédent</li>
+    <li>place(p=25)->[TerrainFeature]</li>
+    <li>place->l'hôpital</li>
+    <li>place->la clinique</li>
+    <li>place->la salle d'opération</li>
+    <li>place->la salle de réveil</li>
+    <li>place->la salle de recherche</li>
+    <li>place->l'unité de recherche</li>
+    <li>place->la station de terrain</li>
+    <li>place->la salle des urgences</li>
+    <li>place->l'avant-poste médical</li>
+    <li>place->l'infirmerie</li>
+    <li>place->la maison de santé</li>
   </ABooks_MedicalJournal_Namer.rulePack.rulesStrings>
 
 </LanguageData>
