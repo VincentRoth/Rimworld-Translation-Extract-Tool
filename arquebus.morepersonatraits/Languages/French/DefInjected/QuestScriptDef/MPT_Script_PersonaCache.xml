@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
   <!-- EN: 
@@ -66,9 +66,9 @@
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [lootLabel] [map_definite] [asker_nameDef] [asker_faction_leaderTitle] [asker_faction_name] -->
   <MPT_OpportunitySite_Persona_Cache.questDescriptionRules.rulesStrings>
-    <li>questDescription(askerIsNull==false)-&gt;Nous avons intercepté des messages de l'arme Bladelink [lootLabel], non loin de [map_definite]. Elle explique qu'étant une arme, elle ne peut pas partir seule et qu'il faut venir la chercher.</li>
+    <li>questDescription(askerIsNull==false)-&gt;Nous avons intercepté des messages de l'arme consciente [lootLabel], non loin de [map_definite]. Elle explique qu'étant une arme, elle ne peut pas partir seule et qu'il faut venir la chercher.</li>
     <li>questDescription(askerIsNull==true)-&gt;Nous avons intercepté des messages à propos d'une arme puissante non loin de [map_definite].</li>
-    <li>questDescription(asker_factionLeader==True)-&gt;[asker_nameDef], [asker_faction_leaderTitle] de [asker_faction_name], nous a signalé une arme Bladelink non loin de nous.</li>
+    <li>questDescription(asker_factionLeader==True)-&gt;[asker_nameDef], [asker_faction_leaderTitle] de [asker_faction_name], nous a signalé une arme consciente non loin de nous.</li>
   </MPT_OpportunitySite_Persona_Cache.questDescriptionRules.rulesStrings>
 
   <!-- EN: Quest expired: [resolvedQuestName] -->
