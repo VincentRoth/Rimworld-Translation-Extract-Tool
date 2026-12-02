@@ -1,16 +1,14 @@
 ﻿Mod : Fortification Industrial - Frontier [aoba.fortress.frontier]  — version jeu 1.6
-Entrées defs : 88, Keyed : 0
+Entrées defs : 69, Keyed : 0
 Note : Defs du mod : 88 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 23 entrées en plus du mod seul
-Note : Textes pris dans la traduction anglaise du mod (absents du XML des defs) : 19
+Note : Defs de la traduction anglaise du mod introuvables (retirées du mod, clés ignorées) : 10 : AmmoSetDef/AmmoSet_FT_73mmSmoothbore, RecipeDef/MakeAmmo_FT_73mmSmoothbore_HE, RecipeDef/MakeAmmo_FT_73mmSmoothbore_HEAT, RecipeDef/MakeAmmo_FT_73mmSmoothbore_Thermobaric, ThingDef/Ammo_FT_73mmSmoothbore_HE, ThingDef/Ammo_FT_73mmSmoothbore_HEAT, ThingDef/Ammo_FT_73mmSmoothbore_Thermobaric, ThingDef/Bullet_FT_73mmSmoothbore_HE, ThingDef/Bullet_FT_73mmSmoothbore_HEAT, ThingDef/Bullet_FT_73mmSmoothbore_Thermobaric
 Note : Aucun dossier Languages/English/Keyed dans le mod.
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
-    75  ThingDef
-     9  RecipeDef
+    66  ThingDef
      3  ResearchProjectDef
-     1  AmmoSetDef
 
 == Types de def introuvables (DLL absente ?) ==
   CombatExtended.AmmoSetDef (mod aoba.fortress.industrial) : type introuvable, repli sur les champs usuels
@@ -63,3 +61,6 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_37x223mmR_AP-HE)
   ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_37x223mmR_Incendiary)
   ParentName introuvable : BiomesCore_FloatingGarden (def TerrainDef/FloatinggardenConcrete)
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\ThingDef\FT_73mmSmoothbore.xml
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\AmmoSetDef\FT_73mmSmoothbore.xml
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\RecipeDef\FT_73mmSmoothbore.xml

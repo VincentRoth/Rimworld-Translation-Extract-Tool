@@ -1,26 +1,26 @@
 ﻿Mod : Exosuit Framework [aoba.exosuit.framework]  — version jeu 1.6
-Entrées defs : 158, Keyed : 194
+Entrées defs : 151, Keyed : 194
 Note : Defs du mod : 128 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 18 entrées en plus du mod seul
-Note : Textes pris dans la traduction anglaise du mod (absents du XML des defs) : 22
+Note : Textes pris dans la traduction anglaise du mod (absents du XML des defs) : 15
+Note : Defs de la traduction anglaise du mod introuvables (retirées du mod, clés ignorées) : 5 : ApparelLayerDef/WG_WalkerGearLayer, ApparelLayerDef/WG_WalkerGearLayer_Core, ApparelLayerDef/WG_WalkerGearLayer_Utility, MVCF.ModDef/MF_MVCF, ThingDef/Apparel_Dummy
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
-    42  ThingDef
+    40  ThingDef
     24  ConceptDef
     15  JobDef
     14  Exosuit.SlotDef
     14  WalkerGear.SlotDef
     12  WorkGiverDef
     10  StatDef
-     6  ApparelLayerDef
+     3  ApparelLayerDef
      3  HediffDef
      3  RecipeDef
      3  ResearchProjectDef
      2  StatCategoryDef
      2  ThoughtDef
      2  AlienRace.ThingDef_AlienRace
-     2  MVCF.ModDef
      1  DesignatorDropdownGroupDef
      1  ToolCapacityDef
      1  ThingCategoryDef
@@ -34,3 +34,6 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
 
 == Champs texte non marqués ignorés (top 40) ==
        2  BuildingProperties.storageGroupTag
+
+== Avertissements ==
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\MVCF.ModDef\MVCF.xml

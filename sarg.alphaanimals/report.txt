@@ -1,6 +1,6 @@
 ﻿Mod : Alpha Animals [sarg.alphaanimals]  — version jeu 1.6
 Entrées defs : 5685, Keyed : 218
-Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Psycasts Expanded, Biomes! Islands, Vanilla Factions Expanded - Insectoids 2, Vanilla Achievements Expanded, Vanilla Storytellers Expanded - Winston Waves, Alpha Biomes, Vanilla Races Expanded - Insector
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Psycasts Expanded, Biomes! Islands, Vanilla Factions Expanded - Insectoids 2, Vanilla Achievements Expanded, Vanilla Storytellers Expanded - Winston Waves, Alpha Biomes, Vanilla Factions Expanded - Mechanoids, Vanilla Races Expanded - Insector
 Note : Defs du mod : 5685 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 632 entrées en plus du mod seul
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
@@ -40,7 +40,11 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
 == Types de def introuvables (DLL absente ?) ==
   VanillaPlantsExpandedMorePlants.AquaticGrowZoneTerrainsDef (mod biomesteam.biomescore) : type introuvable, repli sur les champs usuels
   BiomeVariantDef (mod biomesteam.biomesislands) : type introuvable, repli sur les champs usuels
+  ItemProcessor.CombinationDef (mod oskarpotocki.vfe.mechanoid) : type introuvable, repli sur les champs usuels
+  VanillaFurnitureExpanded.ConfigurableSpawnerDef (mod oskarpotocki.vfe.mechanoid) : type introuvable, repli sur les champs usuels
+  VFECore.ExpandableProjectileDef (mod oskarpotocki.vfe.mechanoid) : type introuvable, repli sur les champs usuels
   FactionColonies.BiomeResourceDef (mod sarg.alphabiomes) : type introuvable, repli sur les champs usuels
+  RimWar.RimWarDef (mod oskarpotocki.vfe.mechanoid) : type introuvable, repli sur les champs usuels
 
 == Mods manquants ==
   Biomes! Islands dépend de pathfinding.framework (introuvable)
@@ -94,6 +98,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : PolishedStoneFloorBase (def TerrainDef/VFEArch_PolishedStoneFloorCoral)
   ParentName introuvable : VFEC_MosaicsStoneBase (def TerrainDef/VFEC_MosaicsCoral)
   ParentName introuvable : StoneBridgeBase (def TerrainDef/SBridgeDeepCoral)
+  ParentName introuvable : LWM_DeepStorage (def ThingDef/VFE_MechanoidLiquidFreezer)
   ParentName introuvable : DankPyon_MineShaftBase (def RecipeDef/BiomesIslands_MakeStoneChunks_Coral)
   ParentName introuvable : VG_ResourceBase (def ThingDef/RB_SpunSynthreadSilk)
   ParentName introuvable : VG_ResourceBase (def ThingDef/RB_SpunHyperweaveSilk)
