@@ -7,6 +7,8 @@ Note : Listes modifiées par une variante conditionnelle avant leur fin : 3 ; à
 Note :   à risque : Vehicles.VehicleTurretDef/Chelydridae_Tank_Turret.fireModes (clés au texte différent : 1)
 Note :   à risque : Vehicles.VehicleTurretDef/Chelydridae_Tank_Turret_B.fireModes (clés au texte différent : 1)
 Note :   à risque : Vehicles.VehicleTurretDef/DMS_Chameleon_Tank_Turret.fireModes (clés au texte différent : 1)
+Note : Variante « avec ceteam.combatextended [non installé] » : 3 clés au texte différent, 0 propres à cette variante -> Variantes\ceteam.combatextended
+Note : Textes du XML remplacés par ceux de la traduction anglaise du mod (le jeu affiche ces derniers en anglais) : 106
 Note : Aucun dossier Languages/English/Keyed dans le mod.
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
@@ -34,21 +36,21 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   FactionLanguages.DialectDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
 
 == Champs texte non marqués ignorés (top 40) ==
-      40  VehicleComponentProperties.tags
-      40  FireMode.texPath
-      38  VehicleTurret.key
-      32  SubSoundDef.name
-      20  VehicleTurretDef.gizmoIconTexPath
-      16  UpgradeNode.key
-      16  UpgradeNode.icon
-      14  VehicleTurret.parentKey
-      10  VehicleRole.key
-      10  TurretUpgrade.removeTurrets
-      10  CETurretDataDefModExtension.ammoSet
-       8  UpgradeNode.disableIfUpgradeNodesEnabled
-       6  RoleUpgrade.key
-       4  UpgradeNode.label
-       4  UpgradeNode.disableIfUpgradeNodeEnabled
+     126  FireMode.texPath
+     120  VehicleComponentProperties.tags
+     114  VehicleTurret.key
+      96  SubSoundDef.name
+      60  VehicleTurretDef.gizmoIconTexPath
+      48  UpgradeNode.key
+      48  UpgradeNode.icon
+      42  VehicleTurret.parentKey
+      30  VehicleRole.key
+      30  TurretUpgrade.removeTurrets
+      24  UpgradeNode.disableIfUpgradeNodesEnabled
+      20  CETurretDataDefModExtension.ammoSet
+      18  RoleUpgrade.key
+      12  UpgradeNode.label
+      12  UpgradeNode.disableIfUpgradeNodeEnabled
 
 == Avertissements ==
   ParentName introuvable : BaseExplosiveBullet (def ThingDef/Base60mmMortarShell_DF)

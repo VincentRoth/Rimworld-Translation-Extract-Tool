@@ -4,7 +4,9 @@ Note : Mods visés par les conditions, chargés pour la passe « toutes conditio
 Note : Defs du mod : 2751 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 48
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 215 entrées en plus du mod seul
 Note : Clés hors listes au texte différent selon une condition (le texte « mod seul » est gardé) : 1
+Note : Variante « avec ceteam.combatextended [non installé] » : 1 clés au texte différent, 0 propres à cette variante -> Variantes\ceteam.combatextended
 Note : Textes pris dans la traduction anglaise du mod (absents du XML des defs) : 50
+Note : Textes du XML remplacés par ceux de la traduction anglaise du mod (le jeu affiche ces derniers en anglais) : 94
 Note : Defs de la traduction anglaise du mod introuvables (retirées du mod, clés ignorées) : 5 : AmmoSetDef/AmmoSet_SurvivalRifle_UB, StatDef/DMS_HeavyGears, StatDef/DMS_UsableWeapons, ThingDef/DMS_Fragment_Flame, ThingDef/DMS_Fragment_Prometheum
 Note : Clés de la traduction anglaise du mod sur un champ absent de la classe de la def (clés ignorées) : 26
 Note : Clés de la traduction anglaise du mod dont l'élément de liste n'existe plus dans la def (clés ignorées) : 18
@@ -110,42 +112,44 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   AlienRace.ThingDef_AlienRace (mod breadmo.cinders) : type introuvable, repli sur les champs usuels
   rjw.RaceGroupDef (mod breadmo.cinders) : type introuvable, repli sur les champs usuels
   XmlExtensions.SettingsMenuDef (mod aoba.fortress.industrial) : type introuvable, repli sur les champs usuels
+  CombatExtended.AmmoSetDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
+  CombatExtended.AmmoDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
 
 == Champs ignorés : utilisés comme identifiant par le code (comparés, clé de dictionnaire, clé Keyed...) ==
    Une traduction casserait la recherche (cas Facial Animation RightEyeLabel). Une traduction déjà saisie passe en OBSOLETE.
-       2  RimWorld.ScenPart_GameStartDialog.textKey  [nom en *Key, valeur d'un mot (clé Keyed)]  ex. scenario.parts.GameStartDialog.textKey = GameStartDialog
+      36  RimWorld.ScenPart_GameStartDialog.textKey  [nom en *Key, valeur d'un mot (clé Keyed)]  ex. scenario.parts.GameStartDialog.textKey = GameStartDialog
 
 == Champs texte non marqués ignorés (top 40) ==
-      66  StockGenerator_BuyTradeTag.tag
-      52  MechWeaponExtension.UsableWeaponTags
-      46  SubSoundDef.name
-      28  ApparelRequirement.allowedTags
-      24  RoomRequirement_ForbiddenBuildings.buildingTags
-      18  MechWeaponExtension.BypassUsableWeapons
-      12  ApparelRequirement.requiredTags
-      12  RoomRequirement_TerrainWithTags.tags
-      10  SkyfallerProperties.shadow
-       6  TurretMannableExtension.BypassMannable
-       5  VerbProperties.commandIcon
-       4  ScenPart_PlanetLayer.tag
-       4  CompProperties_AntiBlasterSmoke.interceptThings
-       4  CompProperties_AntiBlasterSmoke.ignoreThings
-       4  HeadTypeDef.graphicPath
-       2  BackstoryCategoryFilter.categories
-       2  FactionDef.royalTitleTags
-       2  ScenPart_AddStartingStructure.chooseFrom
-       2  StructureLayoutDef.roofGrid
-       2  StructureLayoutDef.terrainGrid
-       2  StructureLayoutDef.tags
-       2  StructureLayoutDef.modRequirements
-       2  TraderKindDef.category
-       2  CostListForDifficulty.difficultyVar
-       2  CultureDef.iconPath
-       1  HireableFactionDef.texPath
-       1  GeneExtension.backgroundPathXenogenes
-       1  GeneExtension.backgroundPathEndogenes
-       1  GeneDef.exclusionTags
-       1  TagFilter.tags
+    1124  StockGenerator_BuyTradeTag.tag
+     936  MechWeaponExtension.UsableWeaponTags
+     828  SubSoundDef.name
+     504  ApparelRequirement.allowedTags
+     432  RoomRequirement_ForbiddenBuildings.buildingTags
+     216  ApparelRequirement.requiredTags
+     216  RoomRequirement_TerrainWithTags.tags
+     180  SkyfallerProperties.shadow
+     106  VerbProperties.commandIcon
+     104  MechWeaponExtension.BypassUsableWeapons
+      82  TurretMannableExtension.BypassMannable
+      72  ScenPart_PlanetLayer.tag
+      72  CompProperties_AntiBlasterSmoke.interceptThings
+      72  CompProperties_AntiBlasterSmoke.ignoreThings
+      36  BackstoryCategoryFilter.categories
+      36  FactionDef.royalTitleTags
+      36  ScenPart_AddStartingStructure.chooseFrom
+      36  StructureLayoutDef.roofGrid
+      36  StructureLayoutDef.terrainGrid
+      36  StructureLayoutDef.tags
+      36  StructureLayoutDef.modRequirements
+      36  TraderKindDef.category
+      36  CostListForDifficulty.difficultyVar
+      36  CultureDef.iconPath
+       8  HeadTypeDef.graphicPath
+       7  HireableFactionDef.texPath
+       2  GeneExtension.backgroundPathXenogenes
+       2  GeneExtension.backgroundPathEndogenes
+       2  GeneDef.exclusionTags
+       2  TagFilter.tags
 
 == Avertissements ==
   ParentName introuvable : VWEL_Bullet_LaserGeneric (def ThingDef/VWEP_Bullet_WarcasketSalvagedLaserEradicator)

@@ -4,7 +4,18 @@ Note : Mods visés par les conditions, chargés pour la passe « toutes conditio
 Note : Defs du mod : 284 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 48 entrées en plus du mod seul
 Note : Clés hors listes au texte différent selon une condition (le texte « mod seul » est gardé) : 43
+Note : Clés présentes dans plusieurs variantes : 4 (ex. ThingDef/FTC_Wall_Flame.label : sarg.alphaanimals, vanillaexpanded.vgeneticse, vanillaexpanded.vee, oskarpotocki.vfe.vikings, vanillaexpanded.vcooke, oskarpotocki.vanillafactionsexpanded.core, vanillaexpanded.vfesecurity, aoba.fortress.industrial.nucleardawn)
+Note : Variante « avec ceteam.combatextended [non installé] » : 43 clés au texte différent, 0 propres à cette variante -> Variantes\ceteam.combatextended
+Note : Variante « avec Alpha Animals (sarg.alphaanimals) » : 4 clés au texte différent, 0 propres à cette variante -> Variantes\sarg.alphaanimals
+Note : Variante « avec Vanilla Genetics Expanded (vanillaexpanded.vgeneticse) » : 4 clés au texte différent, 0 propres à cette variante -> Variantes\vanillaexpanded.vgeneticse
+Note : Variante « avec Vanilla Events Expanded (vanillaexpanded.vee) » : 4 clés au texte différent, 0 propres à cette variante -> Variantes\vanillaexpanded.vee
+Note : Variante « avec Vanilla Factions Expanded - Vikings (oskarpotocki.vfe.vikings) » : 4 clés au texte différent, 0 propres à cette variante -> Variantes\oskarpotocki.vfe.vikings
+Note : Variante « avec Vanilla Cooking Expanded (vanillaexpanded.vcooke) » : 4 clés au texte différent, 0 propres à cette variante -> Variantes\vanillaexpanded.vcooke
+Note : Variante « avec Vanilla Expanded Framework (oskarpotocki.vanillafactionsexpanded.core) » : 4 clés au texte différent, 0 propres à cette variante -> Variantes\oskarpotocki.vanillafactionsexpanded.core
+Note : Variante « avec Vanilla Furniture Expanded - Security (vanillaexpanded.vfesecurity) » : 4 clés au texte différent, 0 propres à cette variante -> Variantes\vanillaexpanded.vfesecurity
+Note : Variante « avec Fortification Industrial -Nuclear Dawn (aoba.fortress.industrial.nucleardawn) » : 4 clés au texte différent, 0 propres à cette variante -> Variantes\aoba.fortress.industrial.nucleardawn
 Note : Textes pris dans la traduction anglaise du mod (absents du XML des defs) : 2
+Note : Textes du XML remplacés par ceux de la traduction anglaise du mod (le jeu affiche ces derniers en anglais) : 28
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
@@ -39,17 +50,17 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   VanillaRacesExpandedInsector.GenelineGeneDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
 
 == Champs texte non marqués ignorés (top 40) ==
-     145  SymbolDef.thing
-      38  SymbolDef.stuff
-       9  StructureLayoutDef.roofGrid
-       9  StructureLayoutDef.terrainGrid
-       9  StructureLayoutDef.modRequirements
-       7  StructureLayoutDef.tags
-       2  ThingDef.replaceTags
-       2  ScenPart_PlanetLayer.tag
-       2  SymbolDef.pawnKindDef
-       1  ExpandableGraphicData.texPath
-       1  ExpandableGraphicData.texPathFadeOut
+     689  SymbolDef.thing
+     174  SymbolDef.stuff
+      49  StructureLayoutDef.roofGrid
+      49  StructureLayoutDef.terrainGrid
+      49  StructureLayoutDef.modRequirements
+      47  StructureLayoutDef.tags
+      24  ThingDef.replaceTags
+      18  ScenPart_PlanetLayer.tag
+      10  SymbolDef.pawnKindDef
+       9  ExpandableGraphicData.texPath
+       9  ExpandableGraphicData.texPathFadeOut
 
 == Avertissements ==
   ParentName introuvable : BaseExplosiveBullet (def ThingDef/BaseFT105mmHowitzerShell)

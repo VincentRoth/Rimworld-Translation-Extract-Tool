@@ -4,6 +4,10 @@ Note : Mods visés par les conditions, chargés pour la passe « toutes conditio
 Note : Defs du mod : 168 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 41
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 161 entrées en plus du mod seul
 Note : Clés hors listes au texte différent selon une condition (le texte « mod seul » est gardé) : 4
+Note : Fichier ignoré, remplacé par celui d'un dossier prioritaire (même chemin relatif, le jeu n'en lit qu'un) : 1.6\Mods and Shit\Odyssey\Defs\odyssey defs.xml
+Note : Clés présentes dans plusieurs variantes : 2 (ex. ScenarioDef/GravshipEarth.label : vanillaexpanded.gravship, vanillaexpanded.gravship2)
+Note : Variante « avec Vanilla Gravship Expanded - Chapter 1 (vanillaexpanded.gravship) » : 2 clés au texte différent, 0 propres à cette variante -> Variantes\vanillaexpanded.gravship
+Note : Variante « avec Vanilla Gravship Expanded - Chapter 2 (vanillaexpanded.gravship2) » : 2 clés au texte différent, 0 propres à cette variante -> Variantes\vanillaexpanded.gravship2
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
@@ -41,19 +45,19 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
 
 == Champs ignorés : utilisés comme identifiant par le code (comparés, clé de dictionnaire, clé Keyed...) ==
    Une traduction casserait la recherche (cas Facial Animation RightEyeLabel). Une traduction déjà saisie passe en OBSOLETE.
-       6  RimWorld.ScenPart_GameStartDialog.textKey  [nom en *Key, valeur d'un mot (clé Keyed)]  ex. scenario.parts.GameStartDialog.textKey = GameStartDialog
+     126  RimWorld.ScenPart_GameStartDialog.textKey  [nom en *Key, valeur d'un mot (clé Keyed)]  ex. scenario.parts.GameStartDialog.textKey = GameStartDialog
 
 == Champs texte non marqués ignorés (top 40) ==
-      52  ScenPart_PlanetLayer.tag
-      26  ScenarioExtension.iconPath
-      18  SymbolDef.thing
-       6  BackstoryCategoryFilter.categories
-       3  ScenPart_ChooseStartingGravship.tag
-       2  StructureLayoutDef.roofGrid
-       2  StructureLayoutDef.terrainGrid
-       2  StructureLayoutDef.modRequirements
-       2  SymbolDef.stuff
-       1  ScenarioExtension.recommendedWithMods
+     552  ScenPart_PlanetLayer.tag
+     549  SymbolDef.thing
+     276  ScenarioExtension.iconPath
+     126  BackstoryCategoryFilter.categories
+      61  StructureLayoutDef.roofGrid
+      61  StructureLayoutDef.terrainGrid
+      61  StructureLayoutDef.modRequirements
+      61  SymbolDef.stuff
+       5  ScenPart_ChooseStartingGravship.tag
+       2  ScenarioExtension.recommendedWithMods
 
 == Avertissements ==
   ParentName introuvable : VWEL_Bullet_LaserGeneric (def ThingDef/VWEP_Bullet_WarcasketSalvagedLaserEradicator)

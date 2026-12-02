@@ -5,6 +5,8 @@ Note : Textes ajoutés par les patchs liés à une option du mod (désactivée p
 Note : Defs du mod : 1786 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 4
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 205 entrées en plus du mod seul
 Note : Clés hors listes au texte différent selon une condition (le texte « mod seul » est gardé) : 1
+Note : Fichier ignoré, remplacé par celui d'un dossier prioritaire (même chemin relatif, le jeu n'en lit qu'un) : 1.6\Patches\StatPart.xml
+Note : Variante « avec ceteam.combatextended [non installé] » : 1 clés au texte différent, 0 propres à cette variante -> Variantes\ceteam.combatextended
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
@@ -75,39 +77,42 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   AlienRace.RaceSettings (mod breadmo.cinders) : type introuvable, repli sur les champs usuels
   AlienRace.ThingDef_AlienRace (mod breadmo.cinders) : type introuvable, repli sur les champs usuels
   rjw.RaceGroupDef (mod breadmo.cinders) : type introuvable, repli sur les champs usuels
+  CombatExtended.AmmoCategoryDef (mod breadmo.cinders) : type introuvable, repli sur les champs usuels
+  CombatExtended.AmmoDef (mod breadmo.cinders) : type introuvable, repli sur les champs usuels
+  CombatExtended.AmmoSetDef (mod breadmo.cinders) : type introuvable, repli sur les champs usuels
 
 == Champs texte non marqués ignorés (top 40) ==
-     140  SpecificApparelRequirement.requiredTag
+    1024  SpecificApparelRequirement.requiredTag
+     598  WeaponTraitDef.exclusionTags
+     460  BackstoryCategoryFilter.categories
+     391  StockGenerator_BuyTradeTag.tag
+     322  StorytellerCompProperties.enableIfAnyModActive
+     253  SubSoundDef.name
+     230  GeneDef.exclusionTags
      108  FaceAnimationDef.raceName
+      92  ScenPart_PlanetLayer.tag
       82  ProjectilePropertiesCE.casingMoteDefname
       82  ProjectilePropertiesCE.casingFilthDefname
-      78  WeaponTraitDef.exclusionTags
       72  FaceAnimationDef.targetJobs
-      60  BackstoryCategoryFilter.categories
       60  FaceTypeDef.texPath
       60  FaceTypeDef.shader
       60  FaceTypeDef.raceName
-      51  StockGenerator_BuyTradeTag.tag
-      42  StorytellerCompProperties.enableIfAnyModActive
-      33  SubSoundDef.name
-      30  GeneDef.exclusionTags
+      28  HeadTypeDef.graphicPath
+      23  StorytellerCompProperties.disableIfAnyModActive
+      23  CultureDef.iconPath
+      23  TagChance.tag
+      23  TagFilter.tags
+      20  CostListForDifficulty.difficultyVar
       16  MouthShapeDef.altShapeDef
       16  FaceTypeDef.shaderColorOverride
       14  FaceTypeDef.altMaskPath
-      14  HeadTypeDef.graphicPath
-      12  ScenPart_PlanetLayer.tag
       10  SidearmOption.weaponTags
+       8  MechWeaponExtension.UsableWeaponTags
        6  FaceAnimationDef.targetThoughtDefs
        6  EmotionShapeDef.altShapeDef
-       4  MechWeaponExtension.UsableWeaponTags
        4  HeadShapeDef.altShapeDef
        4  LidOptionShapeDef.altShapeDef
-       3  StorytellerCompProperties.disableIfAnyModActive
-       3  CultureDef.iconPath
-       3  TagChance.tag
-       3  TagFilter.tags
        2  LidShapeDef.altShapeDef
-       1  CostListForDifficulty.difficultyVar
 
 == Avertissements ==
   ParentName introuvable : BaseExplosiveBullet (def ThingDef/Base60mmMortarShell_DF)

@@ -8,6 +8,28 @@ Note : Textes ajoutés par les patchs liés à une option du mod (désactivée p
 Note : Defs du mod : 1182 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 55 entrées en plus du mod seul
 Note : Clés hors listes au texte différent selon une condition (le texte « mod seul » est gardé) : 40
+Note : Fichier ignoré, remplacé par celui d'un dossier prioritaire (même chemin relatif, le jeu n'en lit qu'un) : 1.6\Patches\Items_MovedCraftingRecipe.xml
+Note : Fichier ignoré, remplacé par celui d'un dossier prioritaire (même chemin relatif, le jeu n'en lit qu'un) : 1.6\Patches\Item_Textures.xml
+Note : Fichier ignoré, remplacé par celui d'un dossier prioritaire (même chemin relatif, le jeu n'en lit qu'un) : 1.6\Patches\OtherMods\DE_Surgery.xml
+Note : Fichier ignoré, remplacé par celui d'un dossier prioritaire (même chemin relatif, le jeu n'en lit qu'un) : 1.6\Patches\RemoveTongueBeautyTag.xml
+Note : Fichier ignoré, remplacé par celui d'un dossier prioritaire (même chemin relatif, le jeu n'en lit qu'un) : 1.6\Patches\Salvaging.xml
+Note : Fichier ignoré, remplacé par celui d'un dossier prioritaire (même chemin relatif, le jeu n'en lit qu'un) : OtherMods\Ideology\Patches\ThingSetMakers_AncientComplex.xml
+Note : Fichier ignoré, remplacé par celui d'un dossier prioritaire (même chemin relatif, le jeu n'en lit qu'un) : 1.6\Defs\HediffDefs\HediffDefs_AdvancedBionics.xml
+Note : Fichier ignoré, remplacé par celui d'un dossier prioritaire (même chemin relatif, le jeu n'en lit qu'un) : 1.6\Defs\HediffDefs\HediffDefs_SimpleProsthetics.xml
+Note : Fichier ignoré, remplacé par celui d'un dossier prioritaire (même chemin relatif, le jeu n'en lit qu'un) : 1.6\Defs\HediffDefs\HediffDefs_Surrogates.xml
+Note : Fichier ignoré, remplacé par celui d'un dossier prioritaire (même chemin relatif, le jeu n'en lit qu'un) : 1.6\Defs\HediffDefs\HediffDefs_Synthetics.xml
+Note : Fichier ignoré, remplacé par celui d'un dossier prioritaire (même chemin relatif, le jeu n'en lit qu'un) : 1.6\Defs\Misc\Legacy.xml
+Note : Fichier ignoré, remplacé par celui d'un dossier prioritaire (même chemin relatif, le jeu n'en lit qu'un) : 1.6\Defs\RecipeDefs\Recipe_Disassemble.xml
+Note : Fichier ignoré, remplacé par celui d'un dossier prioritaire (même chemin relatif, le jeu n'en lit qu'un) : 1.6\Patches\HediffDefs_Basic.xml
+Note : Fichier ignoré, remplacé par celui d'un dossier prioritaire (même chemin relatif, le jeu n'en lit qu'un) : 1.6\Patches\HediffDefs_Bionics.xml
+Note : Fichier ignoré, remplacé par celui d'un dossier prioritaire (même chemin relatif, le jeu n'en lit qu'un) : 1.6\Patches\ResearchProjects_Core.xml
+Note : Fichier ignoré, remplacé par celui d'un dossier prioritaire (même chemin relatif, le jeu n'en lit qu'un) : 1.6\Patches\Surgery_UI_icons_Core.xml
+Note : Fichier ignoré, remplacé par celui d'un dossier prioritaire (même chemin relatif, le jeu n'en lit qu'un) : OtherMods\Royalty\Defs\HediffDefs\HediffDefs_RoyaltyAffected.xml
+Note : Fichier ignoré, remplacé par celui d'un dossier prioritaire (même chemin relatif, le jeu n'en lit qu'un) : OtherMods\Royalty\Patches\Surgery_UI_icons_Royalty.xml
+Note : Fichier ignoré, remplacé par celui d'un dossier prioritaire (même chemin relatif, le jeu n'en lit qu'un) : OtherMods\Biotech\Patches\Surgery_UI_icons_Biotech.xml
+Note : Fichier ignoré, remplacé par celui d'un dossier prioritaire (même chemin relatif, le jeu n'en lit qu'un) : OtherMods\Anomaly\Patches\ThingSetMakers_FleshSacks.xml
+Note : Variante « avec frozensnowfox.advancedbionicsexpansion [non installé] » : 50 clés au texte différent, 0 propres à cette variante -> Variantes\frozensnowfox.advancedbionicsexpansion
+Note : Variante « avec petetimessix.researchreinvented.steppingstones [non installé] » : 6 clés au texte différent, 0 propres à cette variante -> Variantes\petetimessix.researchreinvented.steppingstones
 Note : Aucun dossier Languages/English/Keyed dans le mod.
 Note : ATTENTION traduction déjà fournie par le mod. Le mod embarque déjà une traduction (French) : 849 clés defs + 31 Keyed. Couverture des textes extraits : 852/1078 (79 %) ; défs probablement couvertes par d'anciennes clés indexées : 64 ; manquantes : 162.
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
@@ -168,19 +190,34 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   A Dog Said... Animal Prosthetics 2/Category_Patches_EPOE.xml: PatchOperationAddOrMergeCopy  xpath=/Defs/RecipeDef[
 			defName="InstallScytherBlade"
 		]
+  A Dog Said... Animal Prosthetics 2/z_Category_Patches.xml: PatchOperationAddOrMergeCopy  xpath=/Defs/RecipeDef[
+						@Name="SurgeryInstallMedievalBodyPartAnimalBase" or
+						defName="InstallDentureAnimal"
+					]
+  A Dog Said... Animal Prosthetics 2/z_Category_Patches.xml: PatchOperationAddOrMergeCopy  xpath=/Defs/RecipeDef[
+						@Name="SurgeryInstallSimpleProstheticBodyPartAnimalBase"
+					]
+  A Dog Said... Animal Prosthetics 2/z_Category_Patches.xml: PatchOperationAddOrMergeCopy  xpath=/Defs/RecipeDef[
+						@Name="SurgeryInstallBionicBodyPartAnimalBase" or
+						@Name="SurgeryInstallMiscBodyPartAnimalBase"
+					]
+  Medical System Expansion 2/Items_BodyParts_Simple.xml: PatchOperationAddOrMerge  xpath=/Defs/HediffDef[@ParentName="AddedBodyPart_Limb_Simple"][defName="SimpleProstheticHand"]
+  Medical System Expansion 2/Items_BodyParts_Simple.xml: PatchOperationAddOrMergeCopy  xpath=/Defs/HediffDef[@ParentName="AddedBodyPart_Limb_Simple"][defName="SimpleProstheticHand"]/comps
 
 == Types de def introuvables (DLL absente ?) ==
   BionicIconsTextureDef (mod sambucher.adogsaidanimalprosthetics2) : type introuvable, repli sur les champs usuels
 
 == Champs texte non marqués ignorés (top 40) ==
-      82  HediffDef.tags
-      64  RecipeDef.incompatibleWithHediffTags
-      30  SettingContainer.tKey
-      21  StockGenerator_BuyTradeTag.tag
-      20  SettingContainer.key
-      20  KeyedSettingContainer.defaultValue
-      18  SettingContainer.tKeyTip
-       2  SettingsMenuDef.modId
+     462  HediffDef.tags
+     444  RecipeDef.incompatibleWithHediffTags
+     154  StockGenerator_BuyTradeTag.tag
+      48  SettingContainer.tKey
+      33  SettingContainer.key
+      33  KeyedSettingContainer.defaultValue
+      30  SettingContainer.tKeyTip
+       3  SettingsMenuDef.modId
+       3  RadioButton.tKey
+       3  RadioButton.value
 
 == Avertissements ==
   ParentName introuvable : EPIA_RecipeUpgradeAdvanced (def RecipeDef/CreateAdvancedBionicEye)

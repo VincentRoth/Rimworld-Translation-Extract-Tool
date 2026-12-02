@@ -1,9 +1,16 @@
 ﻿Mod : ProgressionLESS: Kitchen [cruesoe.progressionlesskitchen]  — version jeu 1.6
 Entrées defs : 52, Keyed : 0
-Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Node Research, Vanilla Factions Expanded - Tribals, Vanilla Cooking Expanded - Stews, Vanilla Cooking Expanded - Sushi, Vanilla Brewing Expanded, Vanilla Cooking Expanded, Vanilla Chemfuel Expanded, Vanilla Furniture Expanded - Production, Industrial Hardleather, Concrete and Cheese, Vanilla Factions Expanded - Classical, Vanilla Helixien Gas Expanded, Helixien Gas Production, Alpha Crafts, Vanilla Factions Expanded - Medieval 2, Vanilla Brewing Expanded - Coffees and Teas, Vanilla Cooking Expanded - Haute, Erin's Cottage Collection, Vanilla Plants Expanded - More Plants, Vanilla Plants Expanded, Progression: Furniture, ProgressionLESS: Furniture, Progression: Arsenal, ProgressionLESS: Arsenal, Generally More Research, Alpha Animals, Vanilla Genetics Expanded, Royal Thrumbos (Continued)
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Node Research, Vanilla Factions Expanded - Tribals, Vanilla Cooking Expanded - Stews, Vanilla Cooking Expanded - Sushi, Vanilla Brewing Expanded, Vanilla Cooking Expanded, Vanilla Chemfuel Expanded, Vanilla Furniture Expanded - Production, Industrial Hardleather, Concrete and Cheese, Vanilla Factions Expanded - Classical, Vanilla Helixien Gas Expanded, Helixien Gas Production, Alpha Crafts, Vanilla Cooking Expanded - Haute, Vanilla Cooking Expanded - Bakery, Erin's Cottage Collection, Vanilla Plants Expanded - More Plants, Vanilla Plants Expanded, Progression: Furniture, ProgressionLESS: Furniture, Progression: Arsenal, ProgressionLESS: Arsenal, Generally More Research, Vanilla Factions Expanded - Medieval 2, Alpha Animals, Vanilla Genetics Expanded, Royal Thrumbos (Continued)
 Note : Defs du mod : 22 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 30
-Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 31 entrées en plus du mod seul
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 41 entrées en plus du mod seul
 Note : Clés hors listes au texte différent selon une condition (le texte « mod seul » est gardé) : 4
+Note : Clés présentes dans plusieurs variantes : 3 (ex. ResearchProjectDef/Ferny_FueledStove.description : vanillaexpanded.vcookestews, vanillaexpanded.vcookesushi, vanillaexpanded.vcooke, vanillaexpanded.vcookehaute, vanillaexpanded.vcookebakery)
+Note : Variante « avec dankpyon.medieval.overhaul [non installé] » : 1 clés au texte différent, 0 propres à cette variante -> Variantes\dankpyon.medieval.overhaul
+Note : Variante « avec Vanilla Cooking Expanded - Stews (vanillaexpanded.vcookestews) » : 3 clés au texte différent, 0 propres à cette variante -> Variantes\vanillaexpanded.vcookestews
+Note : Variante « avec Vanilla Cooking Expanded - Sushi (vanillaexpanded.vcookesushi) » : 3 clés au texte différent, 0 propres à cette variante -> Variantes\vanillaexpanded.vcookesushi
+Note : Variante « avec Vanilla Cooking Expanded (vanillaexpanded.vcooke) » : 3 clés au texte différent, 0 propres à cette variante -> Variantes\vanillaexpanded.vcooke
+Note : Variante « avec Vanilla Cooking Expanded - Haute (vanillaexpanded.vcookehaute) » : 3 clés au texte différent, 0 propres à cette variante -> Variantes\vanillaexpanded.vcookehaute
+Note : Variante « avec Vanilla Cooking Expanded - Bakery (vanillaexpanded.vcookebakery) » : 3 clés au texte différent, 0 propres à cette variante -> Variantes\vanillaexpanded.vcookebakery
 Note : Aucun dossier Languages/English/Keyed dans le mod.
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
@@ -13,7 +20,6 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
      7  RecipeDef
 
 == Types de def introuvables (DLL absente ?) ==
-  ProcessorFramework.ProcessDef (mod cruesoe.progressionlesskitchen) : type introuvable, repli sur les champs usuels
   AchievementsExpanded.AchievementTabDef (mod vanillaexpanded.vcooke) : type introuvable, repli sur les champs usuels
   AchievementsExpanded.AchievementDef (mod vanillaexpanded.vcooke) : type introuvable, repli sur les champs usuels
   VSE.Expertise.ExpertiseDef (mod vanillaexpanded.vcooke) : type introuvable, repli sur les champs usuels
@@ -29,16 +35,15 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   VSEWW.RewardDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
   RimBees.BeeCombinationDef (mod vanillaexpanded.vgeneticse) : type introuvable, repli sur les champs usuels
   RimBees.BeeListDef (mod vanillaexpanded.vgeneticse) : type introuvable, repli sur les champs usuels
+  ProcessorFramework.ProcessDef (mod cruesoe.progressionlesskitchen) : type introuvable, repli sur les champs usuels
   VanillaRacesExpandedInsector.GenelineGeneDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
+  VEF.Buildings.HiddenDesignatorsDef (mod cruesoe.progressionlesskitchen) : type introuvable, repli sur les champs usuels
 
 == Champs texte non marqués ignorés (top 40) ==
-       9  ReplaceData.replace
-       9  ReplaceData.with
+       8  ReplaceData.replace
+       8  ReplaceData.with
 
 == Avertissements ==
-  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressCheeseProcess_Electric)
-  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressGoatCheeseProcess_Electric)
-  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressSheepCheeseProcess_Electric)
   ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_VenomSpit)
   ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SummonBlackScarab)
   ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SummonBlackSpelopede)
@@ -118,6 +123,9 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : RB_CombBase (def ThingDef/RB_Scaly_Honeycomb)
   ParentName introuvable : RB_HoneyBase (def ThingDef/RB_GeneticHoney)
   ParentName introuvable : RB_BeesWaxBase (def ThingDef/RB_Genewax)
+  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressCheeseProcess_Electric)
+  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressGoatCheeseProcess_Electric)
+  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressSheepCheeseProcess_Electric)
   ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressRoxwoodCheeseProcess_Electric)
   ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressGoldfortCheeseProcess_Electric)
   ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressMufftonCheeseProcess_Electric)

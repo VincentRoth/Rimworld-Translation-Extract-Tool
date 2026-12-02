@@ -4,6 +4,9 @@ Note : Mods visés par les conditions, chargés pour la passe « toutes conditio
 Note : Defs du mod : 303 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 11
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 42 entrées en plus du mod seul
 Note : Clés hors listes au texte différent selon une condition (le texte « mod seul » est gardé) : 6
+Note : Variante « avec Vanilla Gravship Expanded - Chapter 1 (vanillaexpanded.gravship) » : 3 clés au texte différent, 0 propres à cette variante -> Variantes\vanillaexpanded.gravship
+Note : Variante « avec ceteam.combatextended [non installé] » : 1 clés au texte différent, 0 propres à cette variante -> Variantes\ceteam.combatextended
+Note : Variante « avec Cerebrex Node Unleashed (cerebrexnodeunleashed.sentinel) » : 1 clés au texte différent, 0 propres à cette variante -> Variantes\cerebrexnodeunleashed.sentinel
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
@@ -33,16 +36,16 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   CombatExtended.AmmoDef (mod als.gravtech) : type introuvable, repli sur les champs usuels
 
 == Champs texte non marqués ignorés (top 40) ==
-       9  CompProperties_GravMaintainable.toggleMaintainLabelKey
-       9  CompProperties_GravMaintainable.toggleMaintainDescKey
-       6  ThingDef.replaceTags
-       4  SkyfallerProperties.shadow
-       4  SubSoundDef.name
-       2  NestedCategoryExtension.iconTexPath
-       1  ExtractOptions.texPath
-       1  ExtractOptions.labelKey
-       1  ExtractOptions.descKey
-       1  ExtractOptions.disabledReasonKey
+      30  ThingDef.replaceTags
+      20  SkyfallerProperties.shadow
+      20  SubSoundDef.name
+      18  CompProperties_GravMaintainable.toggleMaintainLabelKey
+      18  CompProperties_GravMaintainable.toggleMaintainDescKey
+       4  NestedCategoryExtension.iconTexPath
+       2  ExtractOptions.texPath
+       2  ExtractOptions.labelKey
+       2  ExtractOptions.descKey
+       2  ExtractOptions.disabledReasonKey
 
 == Avertissements ==
   ParentName introuvable : SpacerAmmoBase (def ThingDef/GravBlasterSpares)

@@ -6,6 +6,20 @@ Note : Defs du mod : 678 entrées ; textes ajoutés/modifiés par ses patchs sur
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 374 entrées en plus du mod seul
 Note : Listes modifiées par une variante conditionnelle avant leur fin : 1 ; à risque (même clé, texte différent selon la condition) : 1 listes, 10 clés ; clés propres à la variante (erreur sans effet sans la condition) : 239 ; clés absentes de la variante : 44
 Note :   à risque : XmlExtensions.SettingsMenuDef/FrozenSnowFoxTweaksSettings.settings (clés au texte différent : 10)
+Note : Clés présentes dans plusieurs variantes : 14 (ex. XmlExtensions.SettingsMenuDef/FrozenSnowFoxTweaksSettings.settings.5.settings.9.settings.123.caseTrue.10.label : sarg.alphaanimals, dankpyon.medieval.overhaul)
+Note : Variante « avec Alpha Animals (sarg.alphaanimals) » : 2 clés au texte différent, 1 propres à cette variante -> Variantes\sarg.alphaanimals
+Note : Variante « avec atk.anthrosonae [non installé] » : 4 clés au texte différent, 0 propres à cette variante -> Variantes\atk.anthrosonae
+Note : Variante « avec Vanilla Nutrient Paste Expanded (vanillaexpanded.vnutriente) » : 1 clés au texte différent, 1 propres à cette variante -> Variantes\vanillaexpanded.vnutriente
+Note : Variante « avec Alpha Genes (sarg.alphagenes) » : 8 clés au texte différent, 14 propres à cette variante -> Variantes\sarg.alphagenes
+Note : Variante « avec Vanilla Furniture Expanded - Security (vanillaexpanded.vfesecurity) » : 2 clés au texte différent, 0 propres à cette variante -> Variantes\vanillaexpanded.vfesecurity
+Note : Variante « avec Vanilla Helixien Gas Expanded (vanillaexpanded.helixiengas) » : 1 clés au texte différent, 1 propres à cette variante -> Variantes\vanillaexpanded.helixiengas
+Note : Variante « avec Vanilla Races Expanded - Android (vanillaracesexpanded.android) » : 1 clés au texte différent, 1 propres à cette variante -> Variantes\vanillaracesexpanded.android
+Note : Variante « avec Vanilla Races Expanded - Sanguophage (vanillaracesexpanded.sanguophage) » : 1 clés au texte différent, 1 propres à cette variante -> Variantes\vanillaracesexpanded.sanguophage
+Note : Variante « avec redmattis.bigsmall.core [non installé] » : 2 clés au texte différent, 2 propres à cette variante -> Variantes\redmattis.bigsmall.core
+Note : Variante « avec ushanka.necroaarchovirus [non installé] » : 6 clés au texte différent, 0 propres à cette variante -> Variantes\ushanka.necroaarchovirus
+Note : Variante « avec Vanilla Quests Expanded - Cryptoforge (vanillaquestsexpanded.cryptoforge) » : 3 clés au texte différent, 0 propres à cette variante -> Variantes\vanillaquestsexpanded.cryptoforge
+Note : Variante « avec Vanilla Quests Expanded - Deadlife (vanillaquestsexpanded.deadlife) » : 3 clés au texte différent, 0 propres à cette variante -> Variantes\vanillaquestsexpanded.deadlife
+Note : Variante « avec dankpyon.medieval.overhaul [non installé] » : 3 clés au texte différent, 1 propres à cette variante -> Variantes\dankpyon.medieval.overhaul
 Note : Aucun dossier Languages/English/Keyed dans le mod.
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
@@ -107,15 +121,18 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   SeedsPlease.SeedDef (mod biomesteam.biomescaverns) : type introuvable, repli sur les champs usuels
   REB_Code.BackstoryDef (mod oskarpotocki.vanillafactionsexpanded.medievalmodule) : type introuvable, repli sur les champs usuels
   VFECore.SiegeParameterSetDef (mod oskarpotocki.vanillafactionsexpanded.medievalmodule) : type introuvable, repli sur les champs usuels
+  ItemProcessor.CombinationDef (mod oskarpotocki.vfe.vikings) : type introuvable, repli sur les champs usuels
+  ItemProcessor.CombinationDef (mod oskarpotocki.vanillafactionsexpanded.medievalmodule) : type introuvable, repli sur les champs usuels
+  ItemProcessor.ItemAcceptedDef (mod oskarpotocki.vanillafactionsexpanded.medievalmodule) : type introuvable, repli sur les champs usuels
 
 == Champs texte non marqués ignorés (top 40) ==
-    1824  SettingContainer.tKey
-    1049  SettingContainer.key
-     912  KeyedSettingContainer.defaultValue
-     111  Container.tag
-      12  RadioButton.value
-      12  RadioButton.tKey
-       3  SettingsMenuDef.modId
+   67418  SettingContainer.tKey
+   40408  SettingContainer.key
+   34617  KeyedSettingContainer.defaultValue
+    5143  Container.tag
+     556  RadioButton.value
+     556  RadioButton.tKey
+     139  SettingsMenuDef.modId
        3  RecipeDef.incompatibleWithHediffTags
        2  CompProperties_RandomBuildingGraphic.randomGraphics
        2  GeneDef.exclusionTags
