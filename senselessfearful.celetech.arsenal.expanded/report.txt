@@ -1,8 +1,9 @@
 ﻿Mod : CeleTech Arsenal Expanded [senselessfearful.celetech.arsenal.expanded]  — version jeu 1.6
-Entrées defs : 126, Keyed : 45
+Entrées defs : 109, Keyed : 45
 Note : Defs du mod : 108 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
-Note : Textes pris dans la traduction anglaise du mod (absents du XML des defs) : 18
+Note : Textes pris dans la traduction anglaise du mod (absents du XML des defs) : 1
+Note : Defs de la traduction anglaise du mod introuvables (retirées du mod, clés ignorées) : 7 : FactionDef/CeleTech_Faction, PawnKindDef/CeleTech_Soldier_DroneHandler, PawnKindDef/CeleTech_Soldier_Heavy, PawnKindDef/CeleTech_Soldier_Officer, PawnKindDef/CeleTech_Soldier_Rifleman, PawnKindDef/CeleTech_Soldier_Sniper, PawnKindDef/CeleTech_Soldier_Vanguard
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
@@ -10,9 +11,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
     24  RecipeDef
     20  ResearchProjectDef
     16  HediffDef
-    12  PawnKindDef
      6  GeneDef
-     5  FactionDef
      4  ThingDef
      4  IncidentDef
      3  XenotypeDef
@@ -79,3 +78,5 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_8x50mmMTSmart_Regular)
   ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_8x50mmMTSmart_HE)
   ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_8x50mmMTSmart_ATB)
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\FactionDef\Factions_CeleTech.xml
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\PawnKindDef\PawnKinds_CeleTech.xml

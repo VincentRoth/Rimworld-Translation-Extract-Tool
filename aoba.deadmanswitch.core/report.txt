@@ -1,14 +1,15 @@
 ﻿Mod : The Dead Man's Switch [aoba.deadmanswitch.core]  — version jeu 1.6
-Entrées defs : 2941, Keyed : 0
+Entrées defs : 2934, Keyed : 0
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Races Expanded - Android, WVC - Work Modes, Vanilla Factions Expanded - Pirates, Ancient urban ruins, Save Our Ship 2, Cinders of the Embergarden, The Dead Man's Switch - AncientCorps, Vanilla Expanded Framework, The Dead Man's Switch - MobileDragoon, Vanilla Psycasts Expanded, Fortification Industrial - Citadel, Elite Bionics Framework, Fortification Industrial -Nuclear Dawn, Fortifications - Industrial, The Dead Man's Switch - Expedition, Vanilla Weapons Expanded - Heavy Weapons, Fortification Industrial - Frontier, Hospitality (Continued)
 Note : Defs du mod : 2751 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 48
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 215 entrées en plus du mod seul
-Note : Textes pris dans la traduction anglaise du mod (absents du XML des defs) : 101
+Note : Textes pris dans la traduction anglaise du mod (absents du XML des defs) : 94
+Note : Defs de la traduction anglaise du mod introuvables (retirées du mod, clés ignorées) : 5 : AmmoSetDef/AmmoSet_SurvivalRifle_UB, StatDef/DMS_HeavyGears, StatDef/DMS_UsableWeapons, ThingDef/DMS_Fragment_Flame, ThingDef/DMS_Fragment_Prometheum
 Note : Aucun dossier Languages/English/Keyed dans le mod.
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
-   922  ThingDef
+   920  ThingDef
    846  PawnKindDef
    314  BodyDef
    186  RecipeDef
@@ -30,10 +31,9 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
      6  ThoughtDef
      5  Fortified.AirSupportDef
      5  BodyPartGroupDef
-     5  AmmoSetDef
      4  TraderKindDef
      4  CombatExtended.AmmoSetDef
-     4  StatDef
+     4  AmmoSetDef
      3  ResearchTabDef
      3  BossgroupDef
      3  ThingCategoryDef
@@ -333,3 +333,4 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : Base762x385mmRCannonShell (def ThingDef/DMSE_Bullet_762x385mmRCannonShell_EMP_HV)
   ParentName introuvable : CannonAmmoRecipeBase (def RecipeDef/MakeDMSE_Ammo_762x385mmRCannonShell_PELE)
   ParentName introuvable : BiomesCore_FloatingGarden (def TerrainDef/FloatinggardenConcrete)
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\StatDef\Stat.xml
