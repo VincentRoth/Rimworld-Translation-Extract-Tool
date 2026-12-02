@@ -4,7 +4,7 @@
   <!-- EN: vent -->
   <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
-  <VSIE_Vent.label>TODO</VSIE_Vent.label>
+  <VSIE_Vent.label>confidence</VSIE_Vent.label>
 
   <!-- EN: 
     <li>r_logentry->[INITIATOR_nameDef] and [RECIPIENT_nameDef] [talkedabout] [TalkTopicLight].</li>
@@ -25,21 +25,21 @@
    -->
   <!-- Conserver tels quels : [INITIATOR_nameDef] [RECIPIENT_nameDef] [talkedabout] [TalkTopicLight] [commentedabout] -->
   <VSIE_Vent.logRulesInitiator.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] et [RECIPIENT_nameDef] ont [talkedabout] (sujet : [TalkTopicLight]).</li>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] a [talkedabout] avec [RECIPIENT_nameDef] (sujet : [TalkTopicLight]).</li>
+    <li>r_logentry(p=0.8)-&gt;[INITIATOR_nameDef] a [commentedabout] à [RECIPIENT_nameDef] (sujet : [TalkTopicLight]).</li>
+    <li>talkedabout(p=4)-&gt;bavardé</li>
+    <li>talkedabout-&gt;échangé quelques mots</li>
+    <li>talkedabout-&gt;discuté</li>
+    <li>talkedabout-&gt;papoté</li>
+    <li>talkedabout-&gt;parlé</li>
+    <li>talkedabout-&gt;plaisanté</li>
+    <li>talkedabout-&gt;blagué</li>
+    <li>commentedabout-&gt;dit quelque chose</li>
+    <li>commentedabout-&gt;glissé un mot</li>
+    <li>commentedabout-&gt;fait un commentaire</li>
+    <li>commentedabout-&gt;fait une remarque</li>
+    <li>commentedabout-&gt;raconté une blague</li>
   </VSIE_Vent.logRulesInitiator.rulesStrings>
 
 </LanguageData>

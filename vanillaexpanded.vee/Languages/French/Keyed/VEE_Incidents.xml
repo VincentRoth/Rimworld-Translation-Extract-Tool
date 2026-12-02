@@ -4,216 +4,216 @@
   <!-- EN: Animal pod crash -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Limite: ~23 car. (EN: 16) max=23 -->
-  <VEE_AnimalPodCrashLabel>TODO</VEE_AnimalPodCrashLabel>
+  <VEE_AnimalPodCrashLabel>Écrasement d'une capsule animale</VEE_AnimalPodCrashLabel>
 
   <!-- EN: A transport pod carrying a {PAWN_kind} called {PAWN_nameDef} is crashing nearby. If it survives the crash, it will be badly wounded.\n\nIf you tend to its wounds, it may decide to stick around. -->
   <!-- Contexte: Description / infobulle -->
   <!-- Conserver tels quels : {PAWN_kind} {PAWN_nameDef} -->
-  <VEE_AnimalPodCrashDesc>TODO</VEE_AnimalPodCrashDesc>
+  <VEE_AnimalPodCrashDesc>Une capsule de transport contenant un {PAWN_kind} nommé {PAWN_nameDef} va s'écraser non loin. S'il survit à l'impact, il sera gravement blessé.\n\nSi vous soignez ses blessures, il décidera peut-être de rester.</VEE_AnimalPodCrashDesc>
 
   <!-- EN: Rescued animal joined -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Limite: ~30 car. (EN: 21) max=30 -->
-  <VEE_AnimalPodCrashLabel_AceptedJoining>TODO</VEE_AnimalPodCrashLabel_AceptedJoining>
+  <VEE_AnimalPodCrashLabel_AceptedJoining>L'animal secouru rejoint la colonie</VEE_AnimalPodCrashLabel_AceptedJoining>
 
   <!-- EN: The animal you rescued is joining the colony. -->
   <!-- Contexte: Description / infobulle -->
-  <VEE_AnimalPodCrashDesc_AceptedJoining>TODO</VEE_AnimalPodCrashDesc_AceptedJoining>
+  <VEE_AnimalPodCrashDesc_AceptedJoining>L'animal que vous avez secouru rejoint la colonie.</VEE_AnimalPodCrashDesc_AceptedJoining>
 
   <!-- EN: Rescued animal didn't join -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Limite: ~36 car. (EN: 26) max=36 -->
-  <VEE_AnimalPodCrashLabel_RefusedJoining>TODO</VEE_AnimalPodCrashLabel_RefusedJoining>
+  <VEE_AnimalPodCrashLabel_RefusedJoining>L'animal secouru ne rejoint pas la colonie</VEE_AnimalPodCrashLabel_RefusedJoining>
 
   <!-- EN: The animal you rescued isn't joining the colony. -->
   <!-- Contexte: Description / infobulle -->
-  <VEE_AnimalPodCrashDesc_RefusedJoining>TODO</VEE_AnimalPodCrashDesc_RefusedJoining>
+  <VEE_AnimalPodCrashDesc_RefusedJoining>L'animal que vous avez secouru ne rejoint pas la colonie.</VEE_AnimalPodCrashDesc_RefusedJoining>
 
   <!-- EN: Traitor: {PAWN_nameDef} -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Conserver tels quels : {PAWN_nameDef} -->
   <!-- Limite: ~32 car. (EN: 23) max=32 -->
-  <VEE_TraitorLabel>TODO</VEE_TraitorLabel>
+  <VEE_TraitorLabel>Traître : {PAWN_nameDef}</VEE_TraitorLabel>
 
   <!-- EN: {PAWN_nameDef} has revealed {PAWN_possessive} true colors!\n\n{PAWN_pronoun} was an agent of {Hostile_FactionName} sent to infiltrate your colony. {PAWN_pronoun} has violently turned against you and is now attacking your settlement from the inside. You can subdue or kill {PAWN_objective}! -->
   <!-- Contexte: Description / infobulle -->
   <!-- Conserver tels quels : {PAWN_nameDef} {PAWN_possessive} {PAWN_pronoun} {Hostile_FactionName} {PAWN_objective} -->
-  <VEE_TraitorDesc>TODO</VEE_TraitorDesc>
+  <VEE_TraitorDesc>{PAWN_nameDef} a révélé son vrai visage !\n\n{PAWN_nameDef} était un{PAWN_gender ? : e} agent de {Hostile_FactionName}, envoyé{PAWN_gender ? : e} pour infiltrer votre colonie. {PAWN_gender ? Il : Elle} s'est violemment retourné{PAWN_gender ? : e} contre vous et attaque maintenant votre colonie de l'intérieur. Vous pouvez {PAWN_gender ? le : la} maîtriser ou {PAWN_gender ? le : la} tuer !</VEE_TraitorDesc>
 
   <!-- EN: Raid (Visitors) -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Limite: ~22 car. (EN: 15) max=22 -->
-  <VEE_TraitorGroupLabel>TODO</VEE_TraitorGroupLabel>
+  <VEE_TraitorGroupLabel>Raid (visiteurs)</VEE_TraitorGroupLabel>
 
   <!-- EN: The visitors turned out to be a deceptive raid from {0}. They are attacking immediately. -->
   <!-- Contexte: Description / infobulle -->
   <!-- Conserver tels quels : {0} -->
-  <VEE_TraitorGroupDesc>TODO</VEE_TraitorGroupDesc>
+  <VEE_TraitorGroupDesc>Les visiteurs étaient en réalité un raid déguisé de {0}. Ils attaquent immédiatement.</VEE_TraitorGroupDesc>
 
   <!-- EN: Orbital ship crash -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Limite: ~26 car. (EN: 18) max=26 -->
-  <VEE_OrbitalCrashLabel>TODO</VEE_OrbitalCrashLabel>
+  <VEE_OrbitalCrashLabel>Écrasement d'un vaisseau orbital</VEE_OrbitalCrashLabel>
 
   <!-- EN: A massive orbital ship from {0} has suffered a catastrophic structural failure in orbit directly above your region!\n\nFor the next several hours, massive chunks of hull, volatile engine components, cargo bays, and escape pods will rain down across the area.\n\nKeep your colonists under roofs or carefully dodge the falling debris. Once the shower ends, there will be a lot of resources to salvage, and likely survivors to rescue from the wreckage. -->
   <!-- Contexte: Description / infobulle -->
   <!-- Conserver tels quels : {0} -->
-  <VEE_OrbitalCrashDesc>TODO</VEE_OrbitalCrashDesc>
+  <VEE_OrbitalCrashDesc>Un immense vaisseau orbital de {0} a subi une défaillance structurelle catastrophique en orbite, juste au-dessus de votre région !\n\nPendant les prochaines heures, d'énormes morceaux de coque, des pièces de moteur instables, des soutes et des capsules de sauvetage vont pleuvoir sur la zone.\n\nGardez vos colons sous un toit ou évitez prudemment les débris qui tombent. Une fois la pluie de débris terminée, il y aura beaucoup de ressources à récupérer, et sans doute des survivants à sortir des décombres.</VEE_OrbitalCrashDesc>
 
   <!-- EN: Shuttle crash -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Limite: ~19 car. (EN: 13) max=19 -->
-  <VEE_ShuttleCrashLabel>TODO</VEE_ShuttleCrashLabel>
+  <VEE_ShuttleCrashLabel>Écrasement d'une navette</VEE_ShuttleCrashLabel>
 
   <!-- EN: A heavily damaged shuttle is plummeting from the sky and will violently crash nearby.\n\nThe impact will scatter chemfuel and ignite a dangerous fire.\n\nCargo and passengers will be found among the wreckage.\n\nYou must act quickly if you want to rescue the survivors, salvage the cargo, and stop the fire from spreading out of control. -->
   <!-- Contexte: Description / infobulle -->
-  <VEE_ShuttleCrashDesc>TODO</VEE_ShuttleCrashDesc>
+  <VEE_ShuttleCrashDesc>Une navette gravement endommagée tombe du ciel et va s'écraser violemment non loin.\n\nL'impact répandra du chemfuel et déclenchera un incendie dangereux.\n\nCargaison et passagers se trouveront dans l'épave.\n\nAgissez vite si vous voulez secourir les survivants, récupérer la cargaison et empêcher le feu de se propager hors de contrôle.</VEE_ShuttleCrashDesc>
 
   <!-- EN: Earthquake (magnitude {0}) -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Conserver tels quels : {0} -->
   <!-- Limite: ~36 car. (EN: 26) max=36 -->
-  <VEE_EarthquakeLabel>TODO</VEE_EarthquakeLabel>
+  <VEE_EarthquakeLabel>Tremblement de terre (magnitude {0})</VEE_EarthquakeLabel>
 
   <!-- EN: A magnitude {0} earthquake has struck the region!\n\nThe violent shaking has ruptured the ground and caused severe structural damage near the epicenter. Repairs may be required. -->
   <!-- Contexte: Description / infobulle -->
   <!-- Conserver tels quels : {0} -->
-  <VEE_EarthquakeDesc>TODO</VEE_EarthquakeDesc>
+  <VEE_EarthquakeDesc>Un tremblement de terre de magnitude {0} a frappé la région !\n\nLes violentes secousses ont fissuré le sol et gravement endommagé les structures proches de l'épicentre. Des réparations pourraient être nécessaires.</VEE_EarthquakeDesc>
 
   <!-- EN: Cargo pods (weapon) -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Limite: ~27 car. (EN: 19) max=27 -->
-  <VEE_WeaponCargoPodLabel>TODO</VEE_WeaponCargoPodLabel>
+  <VEE_WeaponCargoPodLabel>Capsules de cargaison (arme)</VEE_WeaponCargoPodLabel>
 
   <!-- EN: You have detected a cargo pod landing nearby!\n\nIt seems to have carried some weapon, which you can retrieve from the wreckage. -->
   <!-- Contexte: Description / infobulle -->
-  <VEE_WeaponCargoPodDesc>TODO</VEE_WeaponCargoPodDesc>
+  <VEE_WeaponCargoPodDesc>Vous avez détecté une capsule de cargaison qui atterrit non loin !\n\nElle semble transporter une arme, que vous pouvez récupérer dans l'épave.</VEE_WeaponCargoPodDesc>
 
   <!-- EN: Cargo pods (apparel) -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Limite: ~28 car. (EN: 20) max=28 -->
-  <VEE_ApparelCargoPodLabel>TODO</VEE_ApparelCargoPodLabel>
+  <VEE_ApparelCargoPodLabel>Capsules de cargaison (vêtements)</VEE_ApparelCargoPodLabel>
 
   <!-- EN: You have detected a cluster of cargo pods landing nearby!\n\nThey seem to contain random apparel, which you can retrieve from the wreckage. -->
   <!-- Contexte: Description / infobulle -->
-  <VEE_ApparelCargoPodDesc>TODO</VEE_ApparelCargoPodDesc>
+  <VEE_ApparelCargoPodDesc>Vous avez détecté plusieurs capsules de cargaison qui atterrissent non loin !\n\nElles semblent contenir des vêtements au hasard, que vous pouvez récupérer dans l'épave.</VEE_ApparelCargoPodDesc>
 
   <!-- EN: Caravan animals wander in -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Limite: ~35 car. (EN: 25) max=35 -->
-  <VEE_CaravanAnimalsWanderLabel>TODO</VEE_CaravanAnimalsWanderLabel>
+  <VEE_CaravanAnimalsWanderLabel>Arrivée d'animaux de caravane</VEE_CaravanAnimalsWanderLabel>
 
   <!-- EN: A small group of {0} has wandered into the area from the wilderness.\n\nThey appear to be the remnants of a lost or destroyed merchant caravan, as they are burdened with packs full of trading goods.\n\nYou can attempt to tame the animals to claim them and their cargo safely, or you can hunt them down to forcibly take the supplies. -->
   <!-- Contexte: Description / infobulle -->
   <!-- Conserver tels quels : {0} -->
-  <VEE_CaravanAnimalsWanderDesc>TODO</VEE_CaravanAnimalsWanderDesc>
+  <VEE_CaravanAnimalsWanderDesc>Un petit groupe de {0} est arrivé de la nature sauvage.\n\nIls semblent être les restes d'une caravane marchande perdue ou détruite, car ils portent des sacs pleins de marchandises.\n\nVous pouvez essayer de les apprivoiser pour récupérer les animaux et leur cargaison sans risque, ou les chasser pour prendre les marchandises de force.</VEE_CaravanAnimalsWanderDesc>
 
   <!-- EN: Wild {0} sprout -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Conserver tels quels : {0} -->
   <!-- Limite: ~22 car. (EN: 15) max=22 -->
-  <VEE_CropSproutLabel>TODO</VEE_CropSproutLabel>
+  <VEE_CropSproutLabel>Pousse sauvage : {0}</VEE_CropSproutLabel>
 
   <!-- EN: A grove of wild {0} has sprouted nearby!\n\nIf you wait for the plants to grow, you'll be able to harvest them. -->
   <!-- Contexte: Description / infobulle -->
   <!-- Conserver tels quels : {0} -->
-  <VEE_CropSproutDesc>TODO</VEE_CropSproutDesc>
+  <VEE_CropSproutDesc>Un bosquet de {0} sauvage a poussé non loin !\n\nSi vous attendez que les plantes poussent, vous pourrez les récolter.</VEE_CropSproutDesc>
 
   <!-- EN: Battle animals wander in -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Limite: ~34 car. (EN: 24) max=34 -->
-  <VEE_BattleAnimalsWanderLabel>TODO</VEE_BattleAnimalsWanderLabel>
+  <VEE_BattleAnimalsWanderLabel>Arrivée d'animaux de combat</VEE_BattleAnimalsWanderLabel>
 
   <!-- EN: A small pack of {0} has wandered into the area from the wilderness.\n\nThey appear to be accustomed to human presence, and have immediately bonded with the colony. \n\nGiven their natural combat capabilities, they will make excellent defensive pets if you assign a handler to train them. Alternatively, if you cannot afford to feed them, they can be slaughtered for food. -->
   <!-- Contexte: Description / infobulle -->
   <!-- Conserver tels quels : {0} -->
-  <VEE_BattleAnimalsWanderDesc>TODO</VEE_BattleAnimalsWanderDesc>
+  <VEE_BattleAnimalsWanderDesc>Une petite meute de {0} est arrivée de la nature sauvage.\n\nIls semblent habitués à la présence humaine et se sont aussitôt liés à la colonie. \n\nVu leurs aptitudes naturelles au combat, ils feront d'excellents animaux de défense si vous chargez un dresseur de les entraîner. Si vous ne pouvez pas les nourrir, vous pouvez aussi les abattre pour leur viande.</VEE_BattleAnimalsWanderDesc>
 
   <!-- EN: Wild men wander in -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Limite: ~26 car. (EN: 18) max=26 -->
-  <VEE_WildMenWanderLabel>TODO</VEE_WildMenWanderLabel>
+  <VEE_WildMenWanderLabel>Arrivée de sauvageons</VEE_WildMenWanderLabel>
 
   <!-- EN: A small tribe of humans living among wild animals has wandered into the area.\n\nThey are primitive and hungry, and will actively forage for food, which includes eating your crops or raiding unsecured food stockpiles.\n\nYou can attempt to tame them one by one to add them to your colony, arrest them, or deal with them by force if they become too much of a nuisance. -->
   <!-- Contexte: Description / infobulle -->
-  <VEE_WildMenWanderDesc>TODO</VEE_WildMenWanderDesc>
+  <VEE_WildMenWanderDesc>Une petite tribu d'humains vivant parmi les animaux sauvages est arrivée dans la zone.\n\nPrimitifs et affamés, ils vont chercher activement de la nourriture, quitte à manger vos cultures ou à piller les stocks de nourriture non protégés.\n\nVous pouvez essayer de les apprivoiser un par un pour les intégrer à votre colonie, les arrêter, ou employer la force s'ils deviennent trop gênants.</VEE_WildMenWanderDesc>
 
   <!-- EN: Hunting party -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Limite: ~19 car. (EN: 13) max=19 -->
-  <VEE_HuntingPartyLabel>TODO</VEE_HuntingPartyLabel>
+  <VEE_HuntingPartyLabel>Groupe de chasse</VEE_HuntingPartyLabel>
 
   <!-- EN: A small hunting party from {0} has entered the area.\n\nThey have come to hunt the local wildlife for meat and leather. They are peaceful and will not attack your colonists, but they may deplete the local game. Once each hunter bags an animal, they will pack up their kills and leave. -->
   <!-- Contexte: Description / infobulle -->
   <!-- Conserver tels quels : {0} -->
-  <VEE_HuntingPartyDesc>TODO</VEE_HuntingPartyDesc>
+  <VEE_HuntingPartyDesc>Un petit groupe de chasse de {0} est entré dans la zone.\n\nIls sont venus chasser la faune locale pour sa viande et son cuir. Pacifiques, ils n'attaqueront pas vos colons, mais ils risquent d'épuiser le gibier local. Une fois que chaque chasseur aura abattu un animal, ils emballeront leurs prises et repartiront.</VEE_HuntingPartyDesc>
 
   <!-- EN: Decaying due to drought. -->
-  <VEE_Decay>TODO</VEE_Decay>
+  <VEE_Decay>Dépérit à cause de la sècheresse.</VEE_Decay>
 
   <!-- EN: Adjusted fertility due to drought: {0} -->
   <!-- Conserver tels quels : {0} -->
-  <VEE_DroughtGui>TODO</VEE_DroughtGui>
+  <VEE_DroughtGui>Fertilité ajustée par la sècheresse : {0}</VEE_DroughtGui>
 
   <!-- EN: Manhunter: {0} -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Conserver tels quels : {0} -->
   <!-- Limite: ~21 car. (EN: 14) max=21 -->
-  <VEE_ManhunterSingleArrivalLabel>TODO</VEE_ManhunterSingleArrivalLabel>
+  <VEE_ManhunterSingleArrivalLabel>Chasse à l'homme : {0}</VEE_ManhunterSingleArrivalLabel>
 
   <!-- EN: A lone, scaria-infected {0} has entered the area from the wilderness.\n\nIt is entirely rabid and will aggressively attack any human it sees. Keep your colonists inside or draft them to deal with the threat.\n\nBecause of the disease, it will likely die on its own in a few days. -->
   <!-- Contexte: Description / infobulle -->
   <!-- Conserver tels quels : {0} -->
-  <VEE_ManhunterSingleArrivalDesc>TODO</VEE_ManhunterSingleArrivalDesc>
+  <VEE_ManhunterSingleArrivalDesc>Un {0} isolé, infecté par la scaria, est arrivé de la nature sauvage.\n\nComplètement enragé, il attaquera violemment tout humain qu'il verra. Gardez vos colons à l'intérieur ou mobilisez-les pour faire face à la menace.\n\nÀ cause de la maladie, il mourra sans doute de lui-même en quelques jours.</VEE_ManhunterSingleArrivalDesc>
 
   <!-- EN: Crashlanded -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Limite: ~17 car. (EN: 11) max=17 -->
-  <VEE_CrashlandedLabel>TODO</VEE_CrashlandedLabel>
+  <VEE_CrashlandedLabel>Écrasement</VEE_CrashlandedLabel>
 
   <!-- EN:  Three escape pods have slammed into the ground nearby. \n\nThree survivors have emerged from the wreckage, looking dazed and lost. They appear to have barely escaped a ship being torn apart in orbit. They will likely rest here to recover from cryptosleep sickness before moving on. -->
   <!-- Espaces à conserver : une espace au début (texte assemblé par le code) -->
   <!-- Contexte: Description / infobulle -->
-  <VEE_CrashlandedDesc>TODO</VEE_CrashlandedDesc>
+  <VEE_CrashlandedDesc> Trois capsules de sauvetage se sont écrasées au sol non loin. \n\nTrois survivants sont sortis de l'épave, hébétés et perdus. Ils semblent avoir échappé de justesse à un vaisseau mis en pièces en orbite. Ils vont sans doute se reposer ici pour se remettre du mal du caisson avant de repartir.</VEE_CrashlandedDesc>
 
   <!-- EN: Survivors offer to join -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Limite: ~32 car. (EN: 23) max=32 -->
-  <VEE_CrashlandedChoiceLabel>TODO</VEE_CrashlandedChoiceLabel>
+  <VEE_CrashlandedChoiceLabel>Les survivants proposent de vous rejoindre</VEE_CrashlandedChoiceLabel>
 
   <!-- EN: The crashlanded survivors have noticed your colony's struggling numbers. Realizing that survival on the rim is nearly impossible alone, they have offered to join your settlement, bringing their pet and supplies with them.\n\nDo you accept their offer? -->
-  <VEE_CrashlandedChoiceText>TODO</VEE_CrashlandedChoiceText>
+  <VEE_CrashlandedChoiceText>Les survivants de l'écrasement ont remarqué que votre colonie manque de bras. Conscients qu'on ne survit presque pas seul sur la Bordure, ils proposent de rejoindre votre colonie avec leur animal et leurs provisions.\n\nAcceptez-vous leur offre ?</VEE_CrashlandedChoiceText>
 
   <!-- EN: Crashlanding survivors are packing their things and leaving. -->
-  <VEE_CrashlandedLeaving>TODO</VEE_CrashlandedLeaving>
+  <VEE_CrashlandedLeaving>Les survivants de l'écrasement rassemblent leurs affaires et s'en vont.</VEE_CrashlandedLeaving>
 
   <!-- EN: Desperate refugees -->
-  <VEE_WhiteoutRefugees>TODO</VEE_WhiteoutRefugees>
+  <VEE_WhiteoutRefugees>Réfugiés désespérés</VEE_WhiteoutRefugees>
 
   <!-- EN: A small group of {0} freezing survivors has appeared at the edge of your settlement.\n\nThey are severely hypothermic and starving due to the ongoing whiteout. They are begging you to open your doors and share your warmth and food.\n\nBe warned: they have the wild look of desperate people. If you turn them away to freeze in the snow, they will likely try to take your shelter by force.\n\nWill you accept them? -->
   <!-- Conserver tels quels : {0} -->
-  <VEE_WhiteoutRefugeesText>TODO</VEE_WhiteoutRefugeesText>
+  <VEE_WhiteoutRefugeesText>Un petit groupe de {0} survivants gelés est apparu en bordure de votre colonie.\n\nIls souffrent d'une grave hypothermie et meurent de faim à cause du voile blanc. Ils vous supplient d'ouvrir vos portes et de partager votre chaleur et votre nourriture.\n\nAttention : ils ont l'air égaré des gens désespérés. Si vous les renvoyez geler dans la neige, ils tenteront sans doute de prendre votre abri par la force.\n\nLes accueillez-vous ?</VEE_WhiteoutRefugeesText>
 
   <!-- EN: The refugees are grateful for your mercy and have joined the colony to recover from their ordeal. -->
-  <VEE_WhiteoutRefugees_Accepted>TODO</VEE_WhiteoutRefugees_Accepted>
+  <VEE_WhiteoutRefugees_Accepted>Les réfugiés vous sont reconnaissants de votre clémence et ont rejoint la colonie pour se remettre de leur épreuve.</VEE_WhiteoutRefugees_Accepted>
 
   <!-- EN: The refugees have turned on you! Betrayed and desperate, they have sworn to take your shelter by force.\n\nThey are attacking immediately. -->
-  <VEE_WhiteoutRefugees_Rejected>TODO</VEE_WhiteoutRefugees_Rejected>
+  <VEE_WhiteoutRefugees_Rejected>Les réfugiés se sont retournés contre vous ! Trahis et désespérés, ils ont juré de prendre votre abri par la force.\n\nIls attaquent immédiatement.</VEE_WhiteoutRefugees_Rejected>
 
   <!-- EN: Young -->
-  <VEE_Young>TODO</VEE_Young>
+  <VEE_Young>Jeune</VEE_Young>
 
   <!-- EN: Elder -->
-  <VEE_Elder>TODO</VEE_Elder>
+  <VEE_Elder>Âgé</VEE_Elder>
 
   <!-- EN: Male -->
-  <VEE_Male>TODO</VEE_Male>
+  <VEE_Male>Homme</VEE_Male>
 
   <!-- EN: Female -->
-  <VEE_Female>TODO</VEE_Female>
+  <VEE_Female>Femme</VEE_Female>
 
   <!-- EN: Current stage: {0}. Stage has been active for {1} -->
   <!-- Conserver tels quels : {0} {1} -->
-  <VEE_CurrentStage>TODO</VEE_CurrentStage>
+  <VEE_CurrentStage>Étape actuelle : {0}. Étape active depuis {1}</VEE_CurrentStage>
 
 </LanguageData>
