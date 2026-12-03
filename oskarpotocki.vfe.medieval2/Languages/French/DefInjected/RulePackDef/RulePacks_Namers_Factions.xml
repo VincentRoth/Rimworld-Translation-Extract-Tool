@@ -11,7 +11,7 @@
   <VFEM2_NamerFactionMedieval.rulePack.rulesStrings>
     <li>r_name(p=0.35)->[PlaceOutlander]</li>
     <li>r_name->[political_union_medieval] de [PlaceOutlander]</li>
-    <li>r_name->[PlaceOutlander] [political_union_medieval]</li>
+    <li>r_name->[political_union_medieval] [PlaceOutlander]</li>
   </VFEM2_NamerFactionMedieval.rulePack.rulesStrings>
 
   <!-- EN: 
@@ -30,7 +30,7 @@
   <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
   <!-- Conserver tels quels : [PlaceOutlander] [medievalSettlementEnd] [AnimalBadass] [TerrainFeature] -->
   <VFEM2_NamerSettlementMedieval.rulePack.rulesStrings>
-    <li>r_name(p=4)->[PlaceOutlander] [medievalSettlementEnd]</li>
+    <li>r_name(p=4)->[medievalSettlementEnd] [PlaceOutlander]</li>
     <li>r_name->[medievalSettlementEnd]-de-[AnimalBadass]-sur-[TerrainFeature]</li>
     <li>r_name->[medievalSettlementEnd]-de-[AnimalBadass]-près-[TerrainFeature]</li>
   </VFEM2_NamerSettlementMedieval.rulePack.rulesStrings>
@@ -81,8 +81,10 @@
   <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
   <!-- Conserver tels quels : [AnimalNordic] [Color] [NorseNames] -->
   <VFEM2_NamerFactionViking.rulePack.rulesStrings>
-    <li>r_name->Le clan [AnimalNordic]</li>
-    <li>r_name->Le clan [AnimalNordic] [Color]</li>
+    <li>r_name(p=0.85)->Le clan [AnimalNordic]</li>
+    <li>r_name(p=0.15)->Le clan [AnimalNordic_Feminine]</li>
+    <li>r_name(p=0.85)->Le clan [AnimalNordic] [Color]</li>
+    <li>r_name(p=0.15)->Le clan [AnimalNordic_Feminine] [Color_Feminine]</li>
     <li>r_name->Le clan de [NorseNames]</li>
   </VFEM2_NamerFactionViking.rulePack.rulesStrings>
 
@@ -92,6 +94,7 @@
   <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichiers de mots (symbole->chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : les listes traduites vont dans Strings/ au même chemin. À modifier seulement pour découper une liste (féminin, élision, pluriel), comme l'officiel (GlobalUtility : BusinessType_Feminine->Words/Nouns/BusinessTypes_Feminine), en adaptant aussi rulesStrings -->
   <VFEM2_NamerFactionViking.rulePack.rulesFiles>
     <li>AnimalNordic->Words/Nouns/AnimalsNordic</li>
+    <li>AnimalNordic_Feminine->Words/Nouns/AnimalsNordic_Feminine</li>
   </VFEM2_NamerFactionViking.rulePack.rulesFiles>
 
   <!-- EN: 
