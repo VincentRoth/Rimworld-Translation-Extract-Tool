@@ -1,8 +1,11 @@
 ﻿Mod : Flush Biosculpter Tuning [cyanobot.flushbiotuning]  — version jeu 1.6
-Entrées defs : 2, Keyed : 3
+Entrées defs : 10, Keyed : 3
+Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 1
+Note :   touché : Biosculpter Pod and Neural Supercharger Variations [syrus.bpansvariations] (1 def(s), patche aussi BiosculpterPod)
 Note : Defs du mod : 0 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 2
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
+Note :   clés sur les defs de syrus.bpansvariations : 8
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
-     2  ThingDef
+    10  ThingDef
