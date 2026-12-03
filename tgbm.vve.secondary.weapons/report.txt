@@ -1,5 +1,5 @@
 ﻿Mod : VVE - Secondary Weapons [tgbm.vve.secondary.weapons]  — version jeu 1.6
-Entrées defs : 771, Keyed : 0
+Entrées defs : 769, Keyed : 0
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Expanded Framework, Vanilla Vehicles Expanded - Tier 3, Vanilla Vehicles Expanded - Upgrades, VVE: Tier 3 Upgrades
 Note : Defs du mod : 651 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 120
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 403 entrées en plus du mod seul
@@ -26,26 +26,27 @@ Note :   à risque : Vehicles.VehicleTurretDef/TGBM_WindowMinigun.fireModes (cl�
 Note :   à risque : Vehicles.VehicleTurretDef/TGBM_WisentHMG.fireModes (clés au texte différent : 1)
 Note :   à risque : Vehicles.VehicleTurretDef/TGBM_WisentMMG.fireModes (clés au texte différent : 1)
 Note : Variante « avec ceteam.combatextended [non installé] » : 21 clés au texte différent, 0 propres à cette variante -> Variantes\ceteam.combatextended
+Note : Variante « avec ceteam.combatextended [non installé] » (defs propres aux conditions, base = toutes conditions sauf ceteam.combatextended [non installé]) : 18 clés -> Variantes\ceteam.combatextended
 Note : Aucun dossier Languages/English/Keyed dans le mod.
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
-   533  Vehicles.UpgradeTreeDef
+   531  Vehicles.UpgradeTreeDef
    215  Vehicles.VehicleTurretDef
     23  ThingDef
 
 == Champs texte non marqués ignorés (top 40) ==
-     997  UpgradeNode.key
-     997  UpgradeNode.icon
-     414  FireMode.texPath
-     392  RoleUpgrade.key
-     318  VehicleTurret.key
-     256  RoleUpgrade.editKey
-     242  UpgradeNode.disableIfUpgradeNodesEnabled
-     242  RoleUpgrade.turretIds
-      76  CETurretDataDefModExtension.ammoSet
-      48  VehicleTurretDef.gizmoIconTexPath
-      43  TurretUpgrade.removeTurrets
-      31  VehicleTurret.parentKey
-      16  SubSoundDef.name
-      14  VerbProperties.commandIcon
+    1944  UpgradeNode.key
+    1944  UpgradeNode.icon
+     963  FireMode.texPath
+     797  RoleUpgrade.key
+     676  VehicleTurret.key
+     537  RoleUpgrade.editKey
+     515  RoleUpgrade.turretIds
+     513  UpgradeNode.disableIfUpgradeNodesEnabled
+     266  CETurretDataDefModExtension.ammoSet
+      84  VehicleTurretDef.gizmoIconTexPath
+      83  TurretUpgrade.removeTurrets
+      63  VehicleTurret.parentKey
+      30  VerbProperties.commandIcon
+      28  SubSoundDef.name

@@ -1,20 +1,19 @@
 ﻿Mod : Controlled Rituals - Anomaly [nuanki.controlledrituals]  — version jeu 1.6
-Entrées defs : 4, Keyed : 0
+Entrées defs : 184, Keyed : 0
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Thaumaphagy Ritual, Dark Psychic Rituals: The Following, Anomalies Expected, Dlc collaboration - Void universe, Ritual Children
 Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
-Note : Defs du mod : 4 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
-Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
+Note : Defs du mod : 184 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 138 entrées en plus du mod seul
+Note : Listes modifiées par une variante conditionnelle avant leur fin : 1 ; à risque (même clé, texte différent selon la condition) : 0 listes, 0 clés ; clés propres à la variante (erreur sans effet sans la condition) : 138 ; clés absentes de la variante : 0
 Note : Aucun dossier Languages/English/Keyed dans le mod.
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
-     4  XmlExtensions.SettingsMenuDef
-
-== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
-  Controlled Rituals - Anomaly/Vanilla.xml: XmlExtensions.ApplyPatch
-  Controlled Rituals - Anomaly/Modded.xml: XmlExtensions.ApplyPatch
+   184  XmlExtensions.SettingsMenuDef
 
 == Champs texte non marqués ignorés (top 40) ==
-      12  Container.tag
+     378  SettingContainer.key
+     378  KeyedSettingContainer.defaultValue
+      60  Container.tag
        3  SettingsMenuDef.modId
        3  Text.text

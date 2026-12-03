@@ -1,5 +1,5 @@
 ﻿Mod : Expanded Prosthetics and Organ Engineering - Forked [vat.epoeforked]  — version jeu 1.6
-Entrées defs : 1078, Keyed : 0
+Entrées defs : 1083, Keyed : 0
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : XML Extensions, Elite Bionics Framework, Vanilla Furniture Expanded - Production, A Dog Said... Animal Prosthetics 2, Medical System Expansion 2
 Note : Fichier ignoré, remplacé par celui d'un dossier prioritaire (même chemin relatif, le jeu n'en lit qu'un) : 1.6\Defs\HediffDefs\HediffDefs_Glitterworld_AnomalyAffected.xml
 Note : Fichier ignoré, remplacé par celui d'un dossier prioritaire (même chemin relatif, le jeu n'en lit qu'un) : 1.6\Defs\HediffDefs\HediffDefs_RoyaltyAffected.xml
@@ -30,16 +30,22 @@ Note : Fichier ignoré, remplacé par celui d'un dossier prioritaire (même chem
 Note : Fichier ignoré, remplacé par celui d'un dossier prioritaire (même chemin relatif, le jeu n'en lit qu'un) : OtherMods\Anomaly\Patches\ThingSetMakers_FleshSacks.xml
 Note : Variante « avec frozensnowfox.advancedbionicsexpansion [non installé] » : 50 clés au texte différent, 0 propres à cette variante -> Variantes\frozensnowfox.advancedbionicsexpansion
 Note : Variante « avec petetimessix.researchreinvented.steppingstones [non installé] » : 6 clés au texte différent, 0 propres à cette variante -> Variantes\petetimessix.researchreinvented.steppingstones
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 9
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 9
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 9
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 9
+Note : Variante « avec frozensnowfox.advancedbionicsexpansion [non installé] » (defs propres aux conditions, base = toutes conditions sauf frozensnowfox.advancedbionicsexpansion [non installé]) : 4 clés -> Variantes\frozensnowfox.advancedbionicsexpansion
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 9
 Note : Aucun dossier Languages/English/Keyed dans le mod.
-Note : ATTENTION traduction déjà fournie par le mod. Le mod embarque déjà une traduction (French) : 849 clés defs + 31 Keyed. Couverture des textes extraits : 852/1078 (79 %) ; défs probablement couvertes par d'anciennes clés indexées : 64 ; manquantes : 162.
+Note : ATTENTION traduction déjà fournie par le mod. Le mod embarque déjà une traduction (French) : 849 clés defs + 31 Keyed. Couverture des textes extraits : 852/1083 (79 %) ; défs probablement couvertes par d'anciennes clés indexées : 64 ; manquantes : 167.
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
    479  RecipeDef
    302  HediffDef
    157  ThingDef
+    36  XmlExtensions.SettingsMenuDef
     34  ResearchProjectDef
-    31  XmlExtensions.SettingsMenuDef
     20  ThoughtDef
     17  TipSetDef
     10  MentalStateDef
@@ -52,7 +58,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
      2  TraderKindDef
 
 == Traduction déjà fournie par le mod ==
-  Le mod embarque déjà une traduction (French) : 849 clés defs + 31 Keyed. Couverture des textes extraits : 852/1078 (79 %) ; défs probablement couvertes par d'anciennes clés indexées : 64 ; manquantes : 162.
+  Le mod embarque déjà une traduction (French) : 849 clés defs + 31 Keyed. Couverture des textes extraits : 852/1083 (79 %) ; défs probablement couvertes par d'anciennes clés indexées : 64 ; manquantes : 167.
   Anciennes clés indexées dans la traduction du mod : 66 (le jeu les accepte, mais elles ne suivent pas les noms de handle actuels).
   Clés du mod ne correspondant à aucune entrée extraite (obsolètes ou noms différents) : 33
     ~ AdvancedBionicFinger.description
@@ -85,9 +91,9 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
     ~ InstallBionicJaw.label
     ~ InstallReplacementRadius.description
     ~ InstallReplacementRadius.jobString
-  Entrées extraites sans traduction dans le mod : 162 defs, 0 Keyed
+  Entrées extraites sans traduction dans le mod : 167 defs, 0 Keyed
        74  HediffDef  ex: EPIA_ProtectiveExoskeleton.labelNoun
-       31  XmlExtensions.SettingsMenuDef  ex: EPOE_Forked_Menu.label
+       36  XmlExtensions.SettingsMenuDef  ex: EPOE_Forked_Menu.label
        17  TipSetDef  ex: EPOEForkedTips.tips.0
        12  ThingDef  ex: EPIA_AuxiliaryAI_Worker.label
        10  ResearchProjectDef  ex: AdvancedBionics.generalRules.rulesStrings
@@ -208,16 +214,16 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   BionicIconsTextureDef (mod sambucher.adogsaidanimalprosthetics2) : type introuvable, repli sur les champs usuels
 
 == Champs texte non marqués ignorés (top 40) ==
-     462  HediffDef.tags
-     444  RecipeDef.incompatibleWithHediffTags
-     154  StockGenerator_BuyTradeTag.tag
-      48  SettingContainer.tKey
-      33  SettingContainer.key
-      33  KeyedSettingContainer.defaultValue
-      30  SettingContainer.tKeyTip
-       3  SettingsMenuDef.modId
-       3  RadioButton.tKey
-       3  RadioButton.value
+     799  HediffDef.tags
+     682  RecipeDef.incompatibleWithHediffTags
+     231  StockGenerator_BuyTradeTag.tag
+     204  SettingContainer.tKey
+     141  SettingContainer.key
+     141  KeyedSettingContainer.defaultValue
+     126  SettingContainer.tKeyTip
+      13  SettingsMenuDef.modId
+       9  RadioButton.tKey
+       9  RadioButton.value
 
 == Avertissements ==
   ParentName introuvable : EPIA_RecipeUpgradeAdvanced (def RecipeDef/CreateAdvancedBionicEye)

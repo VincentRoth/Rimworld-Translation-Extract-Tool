@@ -13,11 +13,52 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   Un-Limited Reborn/AAADocs.xml: XmlExtensions.CreateDocument  xpath=Defs/XmlExtensions.SettingsMenuDef[defName="UnlimitedReborn"]
   Un-Limited Reborn/AAADocs.xml: XmlExtensions.CreateDocument  xpath=Defs/StatDef
   Un-Limited Reborn/AAADocs.xml: XmlExtensions.CreateDocument  xpath=Defs/ThingDef[defName="Plant_TreeGauranlen"]
-  Un-Limited Reborn/Advanced.xml: XmlExtensions.ApplyPatch
-  Un-Limited Reborn/Core.xml: XmlExtensions.ApplyPatch
-  Un-Limited Reborn/Ideology.xml: XmlExtensions.ApplyPatch
-  Un-Limited Reborn/Odyssey.xml: XmlExtensions.ApplyPatch
+  Un-Limited Reborn/Core.xml: XmlExtensions.PatchOperationSafeRemove  xpath=StatDefs/StatDef[defName = "MeleeHitChance"]/capacityOffsets//max
+  Un-Limited Reborn/Core.xml: XmlExtensions.PatchOperationSafeRemove  xpath=StatDefs/StatDef[defName = "MeleeDodgeChance"]/capacityOffsets//max
+  Un-Limited Reborn/Core.xml: XmlExtensions.PatchOperationSafeRemove  xpath=StatDefs/StatDef[defName = "ShootingAccuracyPawn"]/capacityOffsets//max
+  Un-Limited Reborn/Core.xml: XmlExtensions.PatchOperationSafeRemove  xpath=StatDefs/StatDef[defName = "MortarMissRadiusFactor"]/capacityOffsets//max
+  Un-Limited Reborn/Core.xml: XmlExtensions.PatchOperationSafeRemove  xpath=StatDefs/StatDef[defName = "ForagedNutritionPerDay"]/capacityFactors//max
+  Un-Limited Reborn/Core.xml: XmlExtensions.PatchOperationSafeRemove  xpath=StatDefs/StatDef[defName = "NegotiationAbility"]/capacityFactors//max
+  Un-Limited Reborn/Core.xml: XmlExtensions.PatchOperationSafeRemove  xpath=StatDefs/StatDef[defName = "ArrestSuccessChance"]/maxValue
+  Un-Limited Reborn/Core.xml: XmlExtensions.PatchOperationSafeRemove  xpath=StatDefs/StatDef[defName = "ArrestSuccessChance"]/capacityFactors//max
+  Un-Limited Reborn/Core.xml: XmlExtensions.PatchOperationSafeRemove  xpath=StatDefs/StatDef[defName = "TradePriceImprovement"]/capacityFactors//max
+  Un-Limited Reborn/Core.xml: XmlExtensions.PatchOperationSafeRemove  xpath=StatDefs/StatDef[defName = "SocialImpact"]/capacityFactors//max
+  Un-Limited Reborn/Core.xml: XmlExtensions.PatchOperationSafeRemove  xpath=StatDefs/StatDef[defName = "TameAnimalChance"]/capacityFactors//max
+  Un-Limited Reborn/Core.xml: XmlExtensions.PatchOperationSafeRemove  xpath=StatDefs/StatDef[defName = "TrainAnimalChance"]/capacityFactors//max
+  Un-Limited Reborn/Core.xml: XmlExtensions.PatchOperationSafeRemove  xpath=StatDefs/StatDef[defName = "MiningSpeed"]/capacityFactors//max
+  Un-Limited Reborn/Core.xml: XmlExtensions.PatchOperationSafeRemove  xpath=StatDefs/StatDef[defName = "DeepDrillingSpeed"]/capacityFactors//max
+  Un-Limited Reborn/Core.xml: XmlExtensions.PatchOperationSafeRemove  xpath=StatDefs/StatDef[defName = "MiningYield"]/maxValue
+  Un-Limited Reborn/Core.xml: XmlExtensions.PatchOperationSafeRemove  xpath=StatDefs/StatDef[defName = "MiningYield"]/capacityFactors//max
+  Un-Limited Reborn/Core.xml: XmlExtensions.PatchOperationSafeRemove  xpath=StatDefs/StatDef[defName = "SmoothingSpeed"]/capacityFactors//max
+  Un-Limited Reborn/Core.xml: XmlExtensions.PatchOperationSafeRemove  xpath=StatDefs/StatDef[@Name = "IntellectualSkillBase"]/capacityFactors//max
+  Un-Limited Reborn/Core.xml: XmlExtensions.PatchOperationSafeRemove  xpath=StatDefs/StatDef[defName = "AnimalGatherSpeed"]/capacityFactors//max
+  Un-Limited Reborn/Core.xml: XmlExtensions.PatchOperationSafeRemove  xpath=StatDefs/StatDef[defName = "AnimalGatherYield"]/maxValue
+  Un-Limited Reborn/Core.xml: XmlExtensions.PatchOperationSafeRemove  xpath=StatDefs/StatDef[defName = "AnimalGatherYield"]/capacityFactors//max
+  Un-Limited Reborn/Core.xml: XmlExtensions.PatchOperationSafeRemove  xpath=StatDefs/StatDef[defName = "PlantWorkSpeed"]/capacityFactors//max
+  Un-Limited Reborn/Core.xml: XmlExtensions.PatchOperationSafeRemove  xpath=StatDefs/StatDef[defName = "PlantHarvestYield"]/maxValue
+  Un-Limited Reborn/Core.xml: XmlExtensions.PatchOperationSafeRemove  xpath=StatDefs/StatDef[defName = "PlantHarvestYield"]/capacityFactors//max
+  Un-Limited Reborn/Core.xml: XmlExtensions.PatchOperationSafeRemove  xpath=StatDefs/StatDef[defName = "DrugHarvestYield"]/maxValue
+  Un-Limited Reborn/Core.xml: XmlExtensions.PatchOperationSafeRemove  xpath=StatDefs/StatDef[defName = "ConstructionSpeed"]/capacityFactors//max
+  Un-Limited Reborn/Core.xml: XmlExtensions.PatchOperationSafeRemove  xpath=StatDefs/StatDef[defName = "ConstructSuccessChance"]/maxValue
+  Un-Limited Reborn/Core.xml: XmlExtensions.PatchOperationSafeRemove  xpath=StatDefs/StatDef[defName = "ConstructSuccessChance"]/capacityFactors//max
+  Un-Limited Reborn/Core.xml: XmlExtensions.PatchOperationSafeRemove  xpath=StatDefs/StatDef[defName = "FixBrokenDownBuildingSuccessChance"]/maxValue
+  Un-Limited Reborn/Core.xml: XmlExtensions.PatchOperationSafeRemove  xpath=StatDefs/StatDef[defName = "FixBrokenDownBuildingSuccessChance"]/capacityFactors//max
+  Un-Limited Reborn/Core.xml: XmlExtensions.PatchOperationSafeRemove  xpath=StatDefs/StatDef[defName = "ReadingSpeed"]/capacityFactors//max
+  Un-Limited Reborn/Core.xml: XmlExtensions.PatchOperationSafeRemove  xpath=StatDefs/StatDef[defName = "MedicalTendSpeed"]/capacityFactors//max
+  Un-Limited Reborn/Core.xml: XmlExtensions.PatchOperationSafeRemove  xpath=StatDefs/StatDef[defName = "MedicalTendQuality"]/capacityFactors//max
+  Un-Limited Reborn/Core.xml: XmlExtensions.PatchOperationSafeRemove  xpath=StatDefs/StatDef[defName = "MedicalOperationSpeed"]/capacityFactors//max
+  Un-Limited Reborn/Core.xml: XmlExtensions.PatchOperationSafeRemove  xpath=StatDefs/StatDef[defName = "MedicalSurgerySuccessChance"]/capacityFactors//max
+  Un-Limited Reborn/Core.xml: XmlExtensions.PatchOperationSafeRemove  xpath=StatDefs/StatDef[defName = "SmeltingSpeed"]/capacityFactors//max
+  Un-Limited Reborn/Core.xml: XmlExtensions.PatchOperationSafeRemove  xpath=StatDefs/StatDef[defName = "GeneralLaborSpeed"]/capacityFactors//max
+  Un-Limited Reborn/Core.xml: XmlExtensions.PatchOperationSafeRemove  xpath=StatDefs/StatDef[defName = "DrugSynthesisSpeed"]/capacityFactors//max
+  Un-Limited Reborn/Core.xml: XmlExtensions.PatchOperationSafeRemove  xpath=StatDefs/StatDef[defName = "CookSpeed"]/capacityOffsets//max
+  Un-Limited Reborn/Core.xml: XmlExtensions.PatchOperationSafeRemove  xpath=StatDefs/StatDef[defName = "DrugCookingSpeed"]/capacityFactors//max
+  Un-Limited Reborn/Core.xml: XmlExtensions.PatchOperationSafeRemove  xpath=StatDefs/StatDef[@Name = "ButcherySpeedBase"]/capacityFactors//max
+  Un-Limited Reborn/Core.xml: XmlExtensions.PatchOperationSafeRemove  xpath=StatDefs/StatDef[@Name = "ButcheryEfficiencyBase"]/maxValue
+  Un-Limited Reborn/Core.xml: XmlExtensions.PatchOperationSafeRemove  xpath=StatDefs/StatDef[@Name = "ButcheryEfficiencyBase"]/capacityFactors//max
+  Un-Limited Reborn/Ideology.xml: XmlExtensions.PatchOperationSafeRemove  xpath=StatDefs/StatDef[defName = "ConversionPower"]/capacityFactors//max
   Un-Limited Reborn/ZZZDocs.xml: XmlExtensions.MergeDocument
+  Un-Limited Reborn/Core.xml: XmlExtensions.PatchOperationSafeRemove  xpath=StatDefs/StatDef[defName = "MeleeDodgeChance"]/capacityFactors//max
 
 == Champs texte non marqués ignorés (top 40) ==
       39  Container.tag

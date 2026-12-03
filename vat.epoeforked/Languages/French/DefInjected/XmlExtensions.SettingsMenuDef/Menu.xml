@@ -10,15 +10,29 @@
   <!-- Contexte: champ non marqué [MustTranslate] : probablement du texte, à vérifier -->
   <EPOE_Forked_Menu.settings.0.text>Méthodes de production :</EPOE_Forked_Menu.settings.0.text>
 
-  <!-- EN: [FSF] Advanced Bionics Expansion mod detected. "Direct crafting only" settings forcefully enabled for consistency. -->
-  <!-- Contexte: champ non marqué [MustTranslate] : probablement du texte, à vérifier -->
-  <!-- Conserver tels quels : [FSF] -->
-  <EPOE_Forked_Menu.settings.1.text>Mod [FSF] Advanced Bionics Expansion détecté. Les réglages « fabrication directe seulement » sont activés d'office, par cohérence.</EPOE_Forked_Menu.settings.1.text>
+  <!-- EN: Normal crafting method -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <EPOE_Forked_Menu.settings.1.buttons.0.label>Méthode de fabrication normale</EPOE_Forked_Menu.settings.1.buttons.0.label>
 
-  <!-- EN: [FSF] Advanced Bionics Expansion mod detected. EPOE-Forked workbenches disabled for consistency. -->
-  <!-- Contexte: champ non marqué [MustTranslate] : probablement du texte, à vérifier -->
-  <!-- Conserver tels quels : [FSF] -->
-  <EPOE_Forked_Menu.settings.2.text>Mod [FSF] Advanced Bionics Expansion détecté. Les établis d'EPOE-Forked sont désactivés, par cohérence.</EPOE_Forked_Menu.settings.2.text>
+  <!-- EN: Allow direct crafting -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <EPOE_Forked_Menu.settings.1.buttons.1.label>Autoriser la fabrication directe</EPOE_Forked_Menu.settings.1.buttons.1.label>
+
+  <!-- EN: Direct crafting only -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <EPOE_Forked_Menu.settings.1.buttons.2.label>Fabrication directe seulement</EPOE_Forked_Menu.settings.1.buttons.2.label>
+
+  <!-- EN: Remove workbench -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <EPOE_Forked_Menu.settings.2.label>Retirer les établis</EPOE_Forked_Menu.settings.2.label>
+
+  <!-- EN: Moves all recipes back to vanilla workbenches, existing workbenches of this mod will remain usable but no longer buildable. -->
+  <!-- Contexte: Infobulle -->
+  <EPOE_Forked_Menu.settings.2.tooltip>Ramène toutes les recettes sur les établis du jeu de base ; les établis déjà construits de ce mod restent utilisables, mais ne peuvent plus être construits.</EPOE_Forked_Menu.settings.2.tooltip>
 
   <!-- EN: Remove component crafting from EPOE-Forked workbenches? -->
   <!-- Contexte: Libellé (interface) -->
@@ -104,15 +118,23 @@
   <!-- Contexte: champ non marqué [MustTranslate] : probablement du texte, à vérifier -->
   <EPOE_Forked_Menu.settings.16.text>Fonctions expérimentales</EPOE_Forked_Menu.settings.16.text>
 
-  <!-- EN: [FSF] Advanced Bionics Expansion mod detected. Option to add old prosthetic workbench disabled. -->
-  <!-- Contexte: champ non marqué [MustTranslate] : probablement du texte, à vérifier -->
-  <!-- Conserver tels quels : [FSF] -->
-  <EPOE_Forked_Menu.settings.17.text>Mod [FSF] Advanced Bionics Expansion détecté. L'option d'ajout de l'ancien établi de prothèses est désactivée.</EPOE_Forked_Menu.settings.17.text>
+  <!-- EN: Add old prosthetic workbench -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~39 car. (EN: 28) max=39 -->
+  <EPOE_Forked_Menu.settings.17.label>Ajouter l'ancien établi de prothèses</EPOE_Forked_Menu.settings.17.label>
 
-  <!-- EN: [FSF] Advanced Bionics Expansion mod detected. Legacy mode option disabled. -->
-  <!-- Contexte: champ non marqué [MustTranslate] : probablement du texte, à vérifier -->
-  <!-- Conserver tels quels : [FSF] -->
-  <EPOE_Forked_Menu.settings.18.text>Mod [FSF] Advanced Bionics Expansion détecté. L'option du mode ancien est désactivée.</EPOE_Forked_Menu.settings.18.text>
+  <!-- EN: Re-adds the old prosthetic workbench and should move all prosthetic tier items to be made there. -->
+  <!-- Contexte: Infobulle -->
+  <EPOE_Forked_Menu.settings.17.tooltip>Rétablit l'ancien établi de prothèses ; tous les objets du niveau prothèse devraient s'y fabriquer.</EPOE_Forked_Menu.settings.17.tooltip>
+
+  <!-- EN: Legacy mode -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <EPOE_Forked_Menu.settings.18.label>Mode ancien</EPOE_Forked_Menu.settings.18.label>
+
+  <!-- EN: Legacy version for the production and material cost. Newer updates may make some features feel increasingly inconsistent with legacy version. -->
+  <!-- Contexte: Infobulle -->
+  <EPOE_Forked_Menu.settings.18.tooltip>Ancienne version des coûts de production et de matériaux. Les mises à jour récentes peuvent rendre certaines fonctionnalités de moins en moins cohérentes avec cette ancienne version.</EPOE_Forked_Menu.settings.18.tooltip>
 
   <!-- EN: Original EPOE migration mode -->
   <!-- Contexte: Libellé (interface) -->
@@ -140,5 +162,13 @@
   <!-- Contexte: Libellé (interface) -->
   <!-- Limite: ~21 car. (EN: 14) max=21 -->
   <EPOE_Forked_Menu.settings.24.label>Réinitialiser</EPOE_Forked_Menu.settings.24.label>
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <EPOE_Forked_Menu.settings.1.text>Mod [FSF] Advanced Bionics Expansion détecté. Les réglages « fabrication directe seulement » sont activés d'office, par cohérence.</EPOE_Forked_Menu.settings.1.text> EN: [FSF] Advanced Bionics Expansion mod detected. "Direct crafting only" settings forcefully enabled for consistency. -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <EPOE_Forked_Menu.settings.2.text>Mod [FSF] Advanced Bionics Expansion détecté. Les établis d'EPOE-Forked sont désactivés, par cohérence.</EPOE_Forked_Menu.settings.2.text> EN: [FSF] Advanced Bionics Expansion mod detected. EPOE-Forked workbenches disabled for consistency. -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <EPOE_Forked_Menu.settings.17.text>Mod [FSF] Advanced Bionics Expansion détecté. L'option d'ajout de l'ancien établi de prothèses est désactivée.</EPOE_Forked_Menu.settings.17.text> EN: [FSF] Advanced Bionics Expansion mod detected. Option to add old prosthetic workbench disabled. -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <EPOE_Forked_Menu.settings.18.text>Mod [FSF] Advanced Bionics Expansion détecté. L'option du mode ancien est désactivée.</EPOE_Forked_Menu.settings.18.text> EN: [FSF] Advanced Bionics Expansion mod detected. Legacy mode option disabled. -->
 
 </LanguageData>
