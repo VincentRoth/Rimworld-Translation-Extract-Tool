@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Généré par TranslationExtractTool (DottedDefs) : clés Keyed des menus XML Extensions dont le defName contient un point. -->
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;EPOE_Forked_Menu&quot;]/descendant-or-self::*[normalize-space(label)=&quot;EPOE-Forked&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_f73a7e_a62e0ea9b8</tKey></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;EPOE_Forked_Menu&quot;]/descendant-or-self::*[normalize-space(label)=&quot;Disable patch that removes surgery overlaps with DE Surgery&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_f73a7e_8db2deb73b</tKey></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;EPOE_Forked_Menu&quot;]/descendant-or-self::*[normalize-space(tooltip)=&quot;Warning: Disabling this will leave severe inconsistencies and overlaps that will bloat your surgery bill.&quot;][not(tKeyTip)]</xpath>
+    <value><tKeyTip>DFP_XE_f73a7e_590bb17e32</tKeyTip></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;EPOE_Forked_Menu&quot;]/descendant-or-self::*[normalize-space(text)=&apos;[FSF] Advanced Bionics Expansion mod detected. &quot;Direct crafting only&quot; settings forcefully enabled for consistency.&apos;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_f73a7e_313425e49c</tKey></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;EPOE_Forked_Menu&quot;]/descendant-or-self::*[normalize-space(text)=&quot;[FSF] Advanced Bionics Expansion mod detected. EPOE-Forked workbenches disabled for consistency.&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_f73a7e_a80c5db23c</tKey></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;EPOE_Forked_Menu&quot;]/descendant-or-self::*[normalize-space(text)=&quot;[FSF] Advanced Bionics Expansion mod detected. Option to add old prosthetic workbench disabled.&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_f73a7e_f1ea9a1dfe</tKey></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;EPOE_Forked_Menu&quot;]/descendant-or-self::*[normalize-space(text)=&quot;[FSF] Advanced Bionics Expansion mod detected. Legacy mode option disabled.&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_f73a7e_d741c3922d</tKey></value>
+  </Operation>
+</Patch>

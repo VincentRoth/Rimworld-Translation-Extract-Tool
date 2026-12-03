@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Généré par TranslationExtractTool (DottedDefs) : clés Keyed des menus XML Extensions dont le defName contient un point. -->
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;SettlementBuyMore&quot;]/descendant-or-self::*[normalize-space(label)=&quot;Settlements buy more&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_68fad7_b258c880ad</tKey></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;SettlementBuyMore&quot;]/descendant-or-self::*[normalize-space(text)=&quot;CHANGES REQUIRE RESTART&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_68fad7_d88876abd2</tKey></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;SettlementBuyMore&quot;]/descendant-or-self::*[normalize-space(text)=&quot;Settlements will buy:&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_68fad7_fd85df49aa</tKey></value>
+  </Operation>
+</Patch>

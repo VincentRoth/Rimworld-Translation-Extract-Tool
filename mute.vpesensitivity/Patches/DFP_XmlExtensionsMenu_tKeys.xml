@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Généré par TranslationExtractTool (DottedDefs) : clés Keyed des menus XML Extensions dont le defName contient un point. -->
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;mute_vpesensitivity&quot;]/descendant-or-self::*[normalize-space(tooltip)=&quot;This often controls how many times something hits (e.g. Meteor Shower) or the duration\nOnly certain abilities scale based on power&quot;][not(tKeyTip)]</xpath>
+    <value><tKeyTip>DFP_XE_fe0ffc_1ce778b175</tKeyTip></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;mute_vpesensitivity&quot;]/descendant-or-self::*[normalize-space(tooltip)=&quot;This is the distance at which you can pick a target for an ability&quot;][not(tKeyTip)]</xpath>
+    <value><tKeyTip>DFP_XE_fe0ffc_ec237fc6c7</tKeyTip></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;mute_vpesensitivity&quot;]/descendant-or-self::*[normalize-space(tooltip)=&quot;This is the area of effect of an ability&quot;][not(tKeyTip)]</xpath>
+    <value><tKeyTip>DFP_XE_fe0ffc_7093c73291</tKeyTip></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;mute_vpesensitivity&quot;]/descendant-or-self::*[normalize-space(tooltip)=&quot;Decreases cast time based on Psychic Sensitivity&quot;][not(tKeyTip)]</xpath>
+    <value><tKeyTip>DFP_XE_fe0ffc_d77888877c</tKeyTip></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;mute_vpesensitivity&quot;]/descendant-or-self::*[normalize-space(tooltip)=&quot;Decreases cooldown based on Psychic Sensitivity&quot;][not(tKeyTip)]</xpath>
+    <value><tKeyTip>DFP_XE_fe0ffc_1cd4bc0452</tKeyTip></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;mute_vpesensitivity&quot;]/descendant-or-self::*[normalize-space(tooltip)=&quot;This is the duration if the ability has a timed effect&quot;][not(tKeyTip)]</xpath>
+    <value><tKeyTip>DFP_XE_fe0ffc_ff628f60f9</tKeyTip></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;mute_vpesensitivity&quot;]/descendant-or-self::*[normalize-space(tooltip)=&quot;Increases neural heat gain based on Psychic Sensitivity\nAdditive scaling does not apply to heat gain factor&quot;][not(tKeyTip)]</xpath>
+    <value><tKeyTip>DFP_XE_fe0ffc_39b0f95e75</tKeyTip></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;mute_vpesensitivity&quot;]/descendant-or-self::*[normalize-space(tooltip)=&quot;Overrides scaling for psycasts that already scale with Psychic Sensitivity (e.g. Paralysis Pulse)&quot;][not(tKeyTip)]</xpath>
+    <value><tKeyTip>DFP_XE_fe0ffc_6a765b9057</tKeyTip></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;mute_vpesensitivity&quot;]/descendant-or-self::*[normalize-space(tooltip)=&quot;The configured amount is added instead of multiplied, this allows more gradual scaling.\n\ne.g. 300% Psychic Sensitivity, psycast with range of 30, factor setting of 0.75\n\nOff: 30 * 3 * 0.75 = 67.5\nOn: 30 + (3 * 0.75) = 32.25&quot;][not(tKeyTip)]</xpath>
+    <value><tKeyTip>DFP_XE_fe0ffc_87df95e6af</tKeyTip></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;mute_vpesensitivity&quot;]/descendant-or-self::*[normalize-space(tooltip)=&quot;Pruning speed is multiplied by Psychic Sensitivity&quot;][not(tKeyTip)]</xpath>
+    <value><tKeyTip>DFP_XE_fe0ffc_1186584cdc</tKeyTip></value>
+  </Operation>
+</Patch>

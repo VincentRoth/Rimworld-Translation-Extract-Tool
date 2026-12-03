@@ -1,0 +1,49 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Généré par TranslationExtractTool (DottedDefs) : clés Keyed des menus XML Extensions dont le defName contient un point. -->
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;EIVVEPatch&quot;]/descendant-or-self::*[normalize-space(label)=&quot;Engine Industries for VVE&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_ebd8e1_354d8c70e9</tKey></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;EIVVEPatch&quot;]/descendant-or-self::*[normalize-space(text)=&quot;Engine Industries for VVE&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_ebd8e1_354d8c70e9</tKey></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;EIVVEPatch&quot;]/descendant-or-self::*[normalize-space(text)=&quot;Game restart required for changes to take effect&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_ebd8e1_54606d78a3</tKey></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;EIVVEPatch&quot;]/descendant-or-self::*[normalize-space(label)=&quot;Remove VVE Engine and Wheels&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_ebd8e1_df2a9968b5</tKey></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;EIVVEPatch&quot;]/descendant-or-self::*[normalize-space(tooltip)=&quot;Removes VVE&apos;s engine and wheel components entirely, turn off if using other mods that need those components and aren&apos;t patched.&quot;][not(tKeyTip)]</xpath>
+    <value><tKeyTip>DFP_XE_ebd8e1_e517cae1e1</tKeyTip></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;EIVVEPatch&quot;]/descendant-or-self::*[normalize-space(label)=&quot;Broad ReplaceLib Patch (Requires ReplaceLib)&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_ebd8e1_a3dff258f4</tKey></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;EIVVEPatch&quot;]/descendant-or-self::*[normalize-space(tooltip)=&quot;Enables a patch to completely replace VVE engine and wheel defs with Engine Industries&apos; ones using Ferny&apos;s ReplaceLib, should make any mods I haven&apos;t manually patched somewhat compatible.&quot;][not(tKeyTip)]</xpath>
+    <value><tKeyTip>DFP_XE_ebd8e1_6b410fc7dc</tKeyTip></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;EIVVEPatch&quot;]/descendant-or-self::*[normalize-space(label)=&quot;Original EI Recipe Locations&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_ebd8e1_f568aaa714</tKey></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;EIVVEPatch&quot;]/descendant-or-self::*[normalize-space(tooltip)=&quot;Re-enables the original recipe locations for Engine Industries&quot;][not(tKeyTip)]</xpath>
+    <value><tKeyTip>DFP_XE_ebd8e1_1e44530ae3</tKeyTip></value>
+  </Operation>
+</Patch>

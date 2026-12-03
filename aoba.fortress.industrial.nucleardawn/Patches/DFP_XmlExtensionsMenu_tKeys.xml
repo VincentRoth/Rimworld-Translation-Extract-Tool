@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Généré par TranslationExtractTool (DottedDefs) : clés Keyed des menus XML Extensions dont le defName contient un point. -->
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;FTND_SettingMenu&quot;]/descendant-or-self::*[normalize-space(label)=&quot;Fortification - Nuclear Dawn&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_776db3_0fab04500b</tKey></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;FTND_SettingMenu&quot;]/descendant-or-self::*[normalize-space(text)=&quot;All changes needs a restart to apply!&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_776db3_8afc180dc6</tKey></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;FTND_SettingMenu&quot;]/descendant-or-self::*[normalize-space(label)=&quot;Remove nuclear launcher&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_776db3_a07272ba1a</tKey></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;FTND_SettingMenu&quot;]/descendant-or-self::*[normalize-space(label)=&quot;nuclear explosion from a peaceful world, so the impact side-effect will lesser.&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_776db3_efae121d16</tKey></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;FTND_SettingMenu&quot;]/descendant-or-self::*[normalize-space(text)=&quot;even with nuclear launcher removed, you can still using mortar nuke...and so did enemy.&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_776db3_d8832c21ad</tKey></value>
+  </Operation>
+</Patch>

@@ -1,16 +1,26 @@
 ﻿Mod : Mighty Persona Bond Forge Patch Mod [daria40k.mightypersonabondforgepatch]  — version jeu 1.6
-Entrées defs : 8300, Keyed : 0
+Entrées defs : 8067, Keyed : 82
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Persona Bond Forge, XML Extensions, Vanilla Expanded Framework
 Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
 Note : Defs du mod : 8308 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 8258 entrées en plus du mod seul
+Note : Clés hors listes au texte différent selon une condition (le texte « mod seul » est gardé) : 2
+Note : Listes modifiées par une variante conditionnelle avant leur fin : 1 ; à risque (même clé, texte différent selon la condition) : 1 listes, 1 clés ; clés propres à la variante (erreur sans effet sans la condition) : 215 ; clés absentes de la variante : 0
+Note :   à risque : XmlExtensions.SettingsMenuDef/Daria40K_MightyPersonaBondForgePatch.settings (clés au texte différent : 1)
+Note : Variante « avec Persona Bond Forge (statistno1.personabond) » : 1 clés au texte différent, 0 propres à cette variante -> Variantes\statistno1.personabond
+Note : Variante « avec obsidiaexpansion.core [non installé] » : 1 clés au texte différent, 0 propres à cette variante -> Variantes\obsidiaexpansion.core
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
+Note : Variante « avec Vanilla Expanded Framework (oskarpotocki.vanillafactionsexpanded.core) » (defs propres aux conditions, base = toutes conditions sauf Vanilla Expanded Framework (oskarpotocki.vanillafactionsexpanded.core)) : 5 clés -> Variantes\oskarpotocki.vanillafactionsexpanded.core
 Note : Aucun dossier Languages/English/Keyed dans le mod.
+Note : Menus XML Extensions (clés Keyed, sans index de liste) : 230 textes en 82 clés Keyed (DFP_XmlExtensionsMenu.xml), dont 7 sous la clé tKey déjà posée par le mod, et 75 opérations de patch (Patches\DFP_XmlExtensionsMenu_tKeys.xml)
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
   5022  RecipeDef
-  3019  ThingDef
-   228  XmlExtensions.SettingsMenuDef
+  3014  ThingDef
     12  ThingCategoryDef
      7  OgsLasers.LaserBeamDef
      4  FlangoHediffBullets.ThingDef_HediffBullet
@@ -26,6 +36,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   FlangoHediffBullets.ThingDef_HediffBullet (mod daria40k.mightypersonabondforgepatch) : type introuvable, repli sur les champs usuels
   VOV_SmokeTrail.BulletWithTrailDef (mod daria40k.mightypersonabondforgepatch) : type introuvable, repli sur les champs usuels
   VOV_Raygun.WeapRayDef (mod daria40k.mightypersonabondforgepatch) : type introuvable, repli sur les champs usuels
+  VEF.Weapons.LaserBeamDef (mod statistno1.personabond) : type introuvable, repli sur les champs usuels
 
 == Champs texte non marqués ignorés (top 40) ==
      439  SettingContainer.key
@@ -100,3 +111,118 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : VOV_Tigris_Ray (def ThingDef/VOV_Tigris_Ray_H_Bond)
   ParentName introuvable : VOV_Tapir_Ray (def ThingDef/VOV_Tapir_Ray_L_Bond)
   ParentName introuvable : VOV_Tapir_Ray (def ThingDef/VOV_Tapir_Ray_M_Bond)
+  ParentName introuvable : MPBFPM_VOV_BaseGun (def ThingDef/VOV_Gryphon_Torrent_Bolter_Bond)
+  ParentName introuvable : MPBFPM_VOV_BaseGun (def ThingDef/VOV_Gryphon_Sprinter_Bolter_Bond)
+  ParentName introuvable : MPBFPM_VOV_BaseGun (def ThingDef/VOV_Garm_Bolter_Bond)
+  ParentName introuvable : MPBFPM_VOV_BaseGun (def ThingDef/VOV_Garm_Sprinter_Bolter_Bond)
+  ParentName introuvable : MPBFPM_VOV_BaseGun (def ThingDef/VOV_Garm_Torrent_Bolter_Bond)
+  ParentName introuvable : MPBFPM_VOV_BaseGun (def ThingDef/VOV_Gargoyle_StormBolter_Bond)
+  ParentName introuvable : MPBFPM_VOV_BaseGun (def ThingDef/VOV_Barghest_BPistol_Bond)
+  ParentName introuvable : MPBFPM_VOV_BaseGun (def ThingDef/VOV_Barghest_Snapper_BPistol_Bond)
+  ParentName introuvable : MPBFPM_VOV_BaseGun (def ThingDef/VOV_Barghest_Hunter_BPistol_Bond)
+  ParentName introuvable : MPBFPM_VOV_BaseGun (def ThingDef/VOV_Bodak_BPistol_Bond)
+  ParentName introuvable : MPBFPM_VOV_BaseGun (def ThingDef/VOV_Erinyes_BCaliver_Bond)
+  ParentName introuvable : MPBFPM_VOV_BaseGun (def ThingDef/VOV_Erinyes_Sprinter_BCaliver_Bond)
+  ParentName introuvable : MPBFPM_VOV_BaseGun (def ThingDef/VOV_Erinyes_Stalker_BCaliver_Bond)
+  ParentName introuvable : MPBFPM_VOV_BaseGun (def ThingDef/VOV_Basilisk_Torrent_BPistol_Bond)
+  ParentName introuvable : MPBFPM_VOV_BaseGun (def ThingDef/VOV_Boggart_BCarbine_Bond)
+  ParentName introuvable : MPBFPM_VOV_BaseGun (def ThingDef/VOV_Boggart_Sprinter_BCarbine_Bond)
+  ParentName introuvable : MPBFPM_VOV_BaseGun (def ThingDef/VOV_Boggart_Pioneer_BCarbine_Bond)
+  ParentName introuvable : MPBFPM_VOV_BaseGun (def ThingDef/VOV_Enceladus_Sprinter_BCaliver_Bond)
+  ParentName introuvable : MPBFPM_VOV_BaseGun (def ThingDef/VOV_Enceladus_Stalker_BCaliver_Bond)
+  ParentName introuvable : MPBFPM_VOV_BaseGun (def ThingDef/VOV_Enceladus_Cerberus_BCaliver_Bond)
+  ParentName introuvable : MPBFPM_VOV_BaseGun (def ThingDef/VOV_Gorgon_Torrent_Bolter_Bond)
+  ParentName introuvable : MPBFPM_VOV_BaseGun (def ThingDef/VOV_Godwyn_Bolter_Bond)
+  ParentName introuvable : MPBFPM_VOV_BaseGun (def ThingDef/VOV_Godwyn_Snapper_Bolter_Bond)
+  ParentName introuvable : MPBFPM_VOV_BaseGun (def ThingDef/VOV_Godwyn_Sprinter_Bolter_Bond)
+  ParentName introuvable : MPBFPM_VOV_BaseGun (def ThingDef/VOV_Godwyn_Stalker_Bolter_Bond)
+  ParentName introuvable : MPBFPM_VOV_BaseGun (def ThingDef/VOV_Gereon_Bolter_Bond)
+  ParentName introuvable : MPBFPM_VOV_BaseMelee (def ThingDef/VOV_Cerastes_CAxe_Bond)
+  ParentName introuvable : MPBFPM_VOV_BaseMelee (def ThingDef/VOV_Cercopes_CAxe_Bond)
+  ParentName introuvable : MPBFPM_VOV_BaseMelee (def ThingDef/VOV_Callitrix_CGlaive_Bond)
+  ParentName introuvable : MPBFPM_VOV_BaseMelee (def ThingDef/VOV_Cleaver_Bond)
+  ParentName introuvable : MPBFPM_VOV_BaseMelee (def ThingDef/VOV_Hulder_PHammer_Bond)
+  ParentName introuvable : MPBFPM_VOV_BaseMelee (def ThingDef/VOV_Heracles_PHammer_Bond)
+  ParentName introuvable : MPBFPM_VOV_BaseMelee (def ThingDef/VOV_Vielfras_VSword_Bond)
+  ParentName introuvable : MPBFPM_VOV_BaseMelee (def ThingDef/VOV_Valravn_VSword_Bond)
+  ParentName introuvable : MPBFPM_VOV_BaseGun (def ThingDef/VOV_Typhon_LasVolleygun_Bond)
+  ParentName introuvable : MPBFPM_VOV_BaseGun (def ThingDef/VOV_Taurus_Lasgun_Bond)
+  ParentName introuvable : MPBFPM_VOV_BaseGun (def ThingDef/VOV_Triton_Lasgun_Bond)
+  ParentName introuvable : MPBFPM_VOV_BaseGun (def ThingDef/VOV_Tigris_LasJezail_Bond)
+  ParentName introuvable : MPBFPM_VOV_BaseGun (def ThingDef/VOV_Tapir_Laspistol_Bond)
+  ParentName introuvable : MPBFPM_VOV_BaseGun (def ThingDef/VOV_Thorn_Stormlas_Bond)
+  ParentName introuvable : MPBFPM_VOV_BaseGun (def ThingDef/VOV_Titanhammer_Lascannon_Bond)
+  Variante sans packageId connu, non écrite (2 clés) : addie.addiescryoarsenal [non installé]
+  Variante sans packageId connu, non écrite (2 clés) : addie.addiessanguinearsenal [non installé]
+  Variante sans packageId connu, non écrite (2 clés) : para0234.snsambitioncosmic [non installé]
+  Variante sans packageId connu, non écrite (2 clés) : sorxchi.sidearms.arsenal [non installé]
+  Variante sans packageId connu, non écrite (2 clés) : roo.antyracemod [non installé]
+  Variante sans packageId connu, non écrite (2 clés) : mlie.apexrimworldlegends [non installé]
+  Variante sans packageId connu, non écrite (2 clés) : sh.arcwep [non installé]
+  Variante sans packageId connu, non écrite (2 clés) : zal.archotechweaponry [non installé]
+  Variante sans packageId connu, non écrite (2 clés) : zal.beyondrimworldweapons [non installé]
+  Variante sans packageId connu, non écrite (2 clés) : mlie.caridionarsenal [non installé]
+  Variante sans packageId connu, non écrite (2 clés) : syila.cerbeq [non installé]
+  Variante sans packageId connu, non écrite (2 clés) : bonible.charge.lee.enfield [non installé]
+  Variante sans packageId connu, non écrite (2 clés) : issaczhuang.deadspace.equipment [non installé]
+  Variante sans packageId connu, non écrite (2 clés) : d2.exotic.weapons [non installé]
+  Variante sans packageId connu, non écrite (2 clés) : destiny2.weapon.fr [non installé]
+  Variante sans packageId connu, non écrite (2 clés) : destiny2.weapon.power [non installé]
+  Variante sans packageId connu, non écrite (2 clés) : zal.destinyleviathan [non installé]
+  Variante sans packageId connu, non écrite (2 clés) : zal.dcwp [non installé]
+  Variante sans packageId connu, non écrite (2 clés) : zal.eltexweaponry [non installé]
+  Variante sans packageId connu, non écrite (2 clés) : zal.arsenalexotic [non installé]
+  Variante sans packageId connu, non écrite (2 clés) : gerzocker.gerzockersarmory [non installé]
+  Variante sans packageId connu, non écrite (2 clés) : xavior.glittertech [non installé]
+  Variante sans packageId connu, non écrite (2 clés) : als.gravtech [non installé]
+  Variante sans packageId connu, non écrite (2 clés) : harkon.halo.unscfaction [non installé]
+  Variante sans packageId connu, non écrite (2 clés) : zal.ionweaponry [non installé]
+  Variante sans packageId connu, non écrite (2 clés) : zal.kepblast [non installé]
+  Variante sans packageId connu, non écrite (2 clés) : zal.keptoxic [non installé]
+  Variante sans packageId connu, non écrite (2 clés) : leion247109.laserhguns [non installé]
+  Variante sans packageId connu, non écrite (2 clés) : misstall.chargeweaponzzz [non installé]
+  Variante sans packageId connu, non écrite (2 clés) : mon.excaliburn [non installé]
+  Variante sans packageId connu, non écrite (2 clés) : zal.moritzlegendaryweapons [non installé]
+  Variante sans packageId connu, non écrite (1 clés) : lambda.phaser [non installé]
+  Variante sans packageId connu, non écrite (1 clés) : det.phaseweaponry [non installé]
+  Variante sans packageId connu, non écrite (1 clés) : pi.ascendantweapons [non installé]
+  Variante sans packageId connu, non écrite (1 clés) : huhu.lions.ps2nsweapons.endeavor [non installé]
+  Variante sans packageId connu, non écrite (1 clés) : zal.planetsidepew [non installé]
+  Variante sans packageId connu, non écrite (1 clés) : zal.plasmaweaponry [non installé]
+  Variante sans packageId connu, non écrite (2 clés) : zal.pichp [non installé]
+  Variante sans packageId connu, non écrite (1 clés) : zal.pilaser [non installé]
+  Variante sans packageId connu, non écrite (1 clés) : detvisor.pulseweaponry [non installé]
+  Variante sans packageId connu, non écrite (1 clés) : redmattis.madapril2025 [non installé]
+  Variante sans packageId connu, non écrite (1 clés) : rimsenal.core [non installé]
+  Variante sans packageId connu, non écrite (1 clés) : rimsenal.federation [non installé]
+  Variante sans packageId connu, non écrite (1 clés) : rimsenal.spacer [non installé]
+  Variante sans packageId connu, non écrite (1 clés) : seventh.seraph.weapons [non installé]
+  Variante sans packageId connu, non écrite (1 clés) : mossy.signalisweaponpack [non installé]
+  Variante sans packageId connu, non écrite (1 clés) : doublec.skyrimbowpack [non installé]
+  Variante sans packageId connu, non écrite (1 clés) : doublec.skyrimdaedricweaponspack [non installé]
+  Variante sans packageId connu, non écrite (1 clés) : doublec.skyrimdragonboneweaponspack [non installé]
+  Variante sans packageId connu, non écrite (1 clés) : doublec.skyrimdwarvenweaponspack [non installé]
+  Variante sans packageId connu, non écrite (1 clés) : doublec.skyrimebonyweaponspack [non installé]
+  Variante sans packageId connu, non écrite (1 clés) : doublec.skyrimelvenweaponspack [non installé]
+  Variante sans packageId connu, non écrite (1 clés) : doublec.skyrimglassweaponspack [non installé]
+  Variante sans packageId connu, non écrite (1 clés) : doublec.skyrimorcishweaponspack [non installé]
+  Variante sans packageId connu, non écrite (1 clés) : doublec.skyrimsteelweaponspack [non installé]
+  Variante sans packageId connu, non écrite (1 clés) : albion.sparklingworlds.full [non installé]
+  Variante sans packageId connu, non écrite (1 clés) : cat.stellicarsenal [non installé]
+  Variante sans packageId connu, non écrite (1 clés) : zal.vflg [non installé]
+  Variante sans packageId connu, non écrite (1 clés) : vanillaexpanded.vwebf [non installé]
+  Variante sans packageId connu, non écrite (1 clés) : vanillaexpanded.vwec [non installé]
+  Variante sans packageId connu, non écrite (1 clés) : flangopink.vanillaxcomcsweapons [non installé]
+  Variante sans packageId connu, non écrite (1 clés) : flangopink.vanillaxcomchosenweapons [non installé]
+  Variante sans packageId connu, non écrite (1 clés) : flangopink.vanillaxcomlaserweapons [non installé]
+  Variante sans packageId connu, non écrite (1 clés) : flangopink.vanillaxcommagweapons [non installé]
+  Variante sans packageId connu, non écrite (1 clés) : flangopink.vanillaxcomplasmaweapons [non installé]
+  Variante sans packageId connu, non écrite (1 clés) : flangopink.vanillaxcomweapons [non installé]
+  Variante sans packageId connu, non écrite (1 clés) : alexprotopopov.vaultsofvagar [non installé]
+  Variante sans packageId connu, non écrite (1 clés) : alexprotopopov.vaultsofvagarlb [non installé]
+  Variante sans packageId connu, non écrite (1 clés) : alexprotopopov.vaultsofvagarmb [non installé]
+  Variante sans packageId connu, non écrite (1 clés) : alexprotopopov.vaultsofvagarmelee1 [non installé]
+  Variante sans packageId connu, non écrite (1 clés) : alexprotopopov.vaultsofvagarray [non installé]
+  Menu XML Extensions Daria40K_MightyPersonaBondForgePatch : tKey Daria40K_MightyPersonaBondForgePatch_description posé sur deux textes différents, le premier est gardé (settings.3.text)
+  Menu XML Extensions Daria40K_MightyPersonaBondForgePatch : tKey Daria40K_MightyPersonaBondForgePatch_descriptionDisableAllObsidiaExpansion posé sur deux textes différents, le premier est gardé (settings.4.tabs.2.settings.0.text)
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\XmlExtensions.SettingsMenuDef\Menu.xml

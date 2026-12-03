@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Généré par TranslationExtractTool (DottedDefs) : clés Keyed des menus XML Extensions dont le defName contient un point. -->
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;FTFI_SettingMenu&quot;]/descendant-or-self::*[normalize-space(label)=&quot;Fortifications - Industrial&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_c1bb67_0d45ab8b2b</tKey></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;FTFI_SettingMenu&quot;]/descendant-or-self::*[normalize-space(text)=&quot;All changes needs a restart to apply!&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_c1bb67_8afc180dc6</tKey></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;FTFI_SettingMenu&quot;]/descendant-or-self::*[normalize-space(label)=&quot;Remove rebar concrete in-game.&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_c1bb67_065a1a9c9f</tKey></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;FTFI_SettingMenu&quot;]/descendant-or-self::*[normalize-space(label)=&quot;Remove fiber concrete plank in-game.&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_c1bb67_90c63fe547</tKey></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;FTFI_SettingMenu&quot;]/descendant-or-self::*[normalize-space(label)=&quot;Remove ENIAC as research prerequisite.&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_c1bb67_e2d03c028e</tKey></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;FTFI_SettingMenu&quot;]/descendant-or-self::*[normalize-space(label)=&quot;Remove Lathe as research prerequisite.&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_c1bb67_f56f24e9a0</tKey></value>
+  </Operation>
+</Patch>

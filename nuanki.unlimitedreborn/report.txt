@@ -1,13 +1,13 @@
 ﻿Mod : Un-Limited Reborn [nuanki.unlimitedreborn]  — version jeu 1.6
-Entrées defs : 21, Keyed : 0
+Entrées defs : 0, Keyed : 20
 Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
 Note : Defs du mod : 21 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
 Note : Aucun dossier Languages/English/Keyed dans le mod.
+Note : Menus XML Extensions (clés Keyed, sans index de liste) : 21 textes en 20 clés Keyed (DFP_XmlExtensionsMenu.xml), dont 3 sous la clé tKey déjà posée par le mod, et 17 opérations de patch (Patches\DFP_XmlExtensionsMenu_tKeys.xml)
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
-    21  XmlExtensions.SettingsMenuDef
 
 == Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
   Un-Limited Reborn/AAADocs.xml: XmlExtensions.CreateDocument  xpath=Defs/XmlExtensions.SettingsMenuDef[defName="UnlimitedReborn"]
@@ -65,3 +65,6 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
        9  SettingContainer.tKey
        3  SettingsMenuDef.modId
        3  SettingsMenuDef.tKey
+
+== Avertissements ==
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\XmlExtensions.SettingsMenuDef\SettingsMenuDefs.xml

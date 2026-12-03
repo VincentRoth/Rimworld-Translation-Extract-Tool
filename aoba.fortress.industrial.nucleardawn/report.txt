@@ -1,10 +1,13 @@
 ﻿Mod : Fortification Industrial -Nuclear Dawn [aoba.fortress.industrial.nucleardawn]  — version jeu 1.6
-Entrées defs : 94, Keyed : 0
+Entrées defs : 89, Keyed : 5
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Achievements Expanded, XML Extensions
 Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
 Note : Defs du mod : 89 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 28 entrées en plus du mod seul
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
 Note : Aucun dossier Languages/English/Keyed dans le mod.
+Note : Menus XML Extensions (clés Keyed, sans index de liste) : 5 textes en 5 clés Keyed (DFP_XmlExtensionsMenu.xml), dont 0 sous la clé tKey déjà posée par le mod, et 5 opérations de patch (Patches\DFP_XmlExtensionsMenu_tKeys.xml)
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
@@ -12,7 +15,6 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
     27  ThingDef
     18  GameConditionDef
      5  ResearchProjectDef
-     5  XmlExtensions.SettingsMenuDef
      3  WorkGiverDef
      3  CombatExtended.AmmoDef
      3  CombatExtended.AmmoCategoryDef
@@ -76,3 +78,4 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : Base105x607mmRShell (def ThingDef/Projectile_105x607mmRCannonShell_FT_Nuke)
   ParentName introuvable : BaseRPG7Grenade (def ThingDef/Projectile_Rocket_FT_Nuke)
   ParentName introuvable : BiomesCore_FloatingGarden (def TerrainDef/FloatinggardenConcrete)
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\XmlExtensions.SettingsMenuDef\SettingsMenuDef.xml

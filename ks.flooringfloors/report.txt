@@ -1,17 +1,23 @@
 ﻿Mod : Flooring Floors [ks.flooringfloors]  — version jeu 1.6
-Entrées defs : 10632, Keyed : 0
+Entrées defs : 10610, Keyed : 22
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : XML Extensions, Alpha Biomes, Epochs - Pottery, Fortifications - Industrial, Gemstones, Gulden Biome (Continued)
 Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 40
 Note : Defs du mod : 10592 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 9541 entrées en plus du mod seul
+Note : Clés hors listes au texte différent selon une condition (le texte « mod seul » est gardé) : 1
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 40
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 40
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 40
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 40
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 40
 Note : Aucun dossier Languages/English/Keyed dans le mod.
+Note : Menus XML Extensions (clés Keyed, sans index de liste) : 22 textes en 22 clés Keyed (DFP_XmlExtensionsMenu.xml), dont 20 sous la clé tKey déjà posée par le mod, et 2 opérations de patch (Patches\DFP_XmlExtensionsMenu_tKeys.xml)
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
  10454  TerrainDef
    112  DesignatorDropdownGroupDef
     40  TerrainTemplateDef
-    22  XmlExtensions.SettingsMenuDef
      4  ThingDef
 
 == Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
@@ -122,3 +128,5 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : RG_BoulderRockMediumBase (def ThingDef/RG_BoulderRockMediumAurelianStone)
   ParentName introuvable : RG_BoulderRockLargeBase (def ThingDef/RG_BoulderRockLargeAurelianStone)
   ParentName introuvable : BiomesCore_FloatingGarden (def TerrainDef/FloatinggardenConcrete)
+  Variante sans packageId connu, non écrite (275 clés) : Extended Woodworking [non installé]
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\XmlExtensions.SettingsMenuDef\SettingsMenuDef.xml

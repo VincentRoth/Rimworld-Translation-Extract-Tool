@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Généré par TranslationExtractTool (DottedDefs) : clés Keyed des menus XML Extensions dont le defName contient un point. -->
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;KSFlooringFloors&quot;]/descendant-or-self::*[normalize-space(label)=&quot;Flooring Floors&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_c5536f_724f4fc0b6</tKey></value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName=&quot;KSFlooringFloors&quot;]/descendant-or-self::*[normalize-space(label)=&quot;Group stone Grid tiles&quot;][not(tKey)]</xpath>
+    <value><tKey>DFP_XE_c5536f_e3a1e662fd</tKey></value>
+  </Operation>
+</Patch>
