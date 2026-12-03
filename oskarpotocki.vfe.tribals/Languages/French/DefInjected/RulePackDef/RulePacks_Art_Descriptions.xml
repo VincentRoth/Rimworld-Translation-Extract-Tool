@@ -18,18 +18,18 @@
   <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
   <!-- Conserver tels quels : [physical_description_root] [context_sentence] [circumstance_phrase] [desc_sentence] [style_group] [depiction] [tale_noun] [DATE] [painting] [depicts] [image] [desc_sentence_group] -->
   <ArtDescription_NeolithicFloorPaintingRoot_HasTale.rulePack.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>r_art_description->[physical_description_root] [context_sentence]</li>
+    <li>circumstance_group->[circumstance_phrase]</li>
+    <li>desc_sentence_group->[desc_sentence] [style_group]</li>
+    <li>context_sentence->Cette [depiction] fait référence à [tale_noun], le [DATE].</li>
+    <li>context_sentence->Cette [depiction] se rapporte à [tale_noun], le [DATE].</li>
+    <li>context_sentence->Cette [depiction] raconte l'histoire de [tale_noun], le [DATE].</li>
+    <li>physical_description_root->Cette [painting] [depicts] [image]. [desc_sentence_group]</li>
+    <li>physical_description_root->Cette [painting] porte une [depiction] de [image]. [desc_sentence_group]</li>
+    <li>physical_description_root->Sur cette [painting] figure une [depiction] de [image]. [desc_sentence_group]</li>
+    <li>painting->peinture</li>
+    <li>painting->œuvre</li>
+    <li>painting->pièce</li>
   </ArtDescription_NeolithicFloorPaintingRoot_HasTale.rulePack.rulesStrings>
 
   <!-- EN: 
@@ -39,8 +39,8 @@
   <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
   <!-- Conserver tels quels : [physical_description_root] [style_group] -->
   <ArtDescription_NeolithicFloorPaintingRoot_Taleless.rulePack.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>r_art_description->[physical_description_root]</li>
+    <li>desc_sentence_group->[style_group]</li>
   </ArtDescription_NeolithicFloorPaintingRoot_Taleless.rulePack.rulesStrings>
 
   <!-- EN: 
@@ -176,134 +176,131 @@
   <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
   <!-- Conserver tels quels : [artextra_clause] [style_clause] [artconjunction] [subimageplural] [activity] [subimagesingle] [side_position] [Community] [TerrainFeature] [Quantity_adjphrase] [ConceptAny] [symbolizes] [artstyle_adj] -->
   <VFE_NeolithicFloorPaintingDescriptionUtility_Global.rulePack.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>style_group->[artextra_clause]. [style_clause].</li>
+    <li>style_group->[style_clause]. [artconjunction] [artextra_clause].</li>
+    <li>style_group->[style_clause].</li>
+    <li>style_group->[artextra_clause].</li>
+    <li>style_group-></li>
+    <li>artconjunction(p=6)-></li>
+    <li>artconjunction->Curieusement,</li>
+    <li>artconjunction->Ajoutant de la profondeur à la peinture,</li>
+    <li>artconjunction->De plus,</li>
+    <li>artconjunction->De manière frappante,</li>
+    <li>artconjunction->De façon évocatrice,</li>
+    <li>artconjunction->Faisant écho aux récits anciens,</li>
+    <li>artconjunction->En lien avec les racines ancestrales,</li>
+    <li>artextra_clause->la peinture montre [subimageplural] occupés à [activity]</li>
+    <li>artextra_clause->elle représente [subimagesingle] [side_position]</li>
+    <li>artextra_clause->elle dépeint une scène vivante de [Community]</li>
+    <li>artextra_clause->un groupe de [subimageplural] est réuni près de [TerrainFeature]</li>
+    <li>artextra_clause->[Quantity_adjphrase] [subimageplural] illustrent une histoire des temps anciens</li>
+    <li>artextra_clause->un motif complexe de [subimageplural] domine le premier plan</li>
+    <li>artextra_clause->elle est centrée sur [subimagesingle] et raconte une histoire de [ConceptAny]</li>
+    <li>subimageany->[subimagesingle]</li>
+    <li>subimageany->[subimageplural]</li>
+    <li>subimagesingle(p=6)->une ancienne figure humaine</li>
+    <li>subimagesingle->une habitation primitive</li>
+    <li>subimagesingle->un arbre indigène</li>
+    <li>subimagesingle->une représentation du soleil ou de la lune</li>
+    <li>subimagesingle->un symbole mystique</li>
+    <li>subimagesingle->un corps céleste</li>
+    <li>subimagesingle->une bête préhistorique</li>
+    <li>subimagesingle->un motif d'empreintes de mains</li>
+    <li>subimageplural(p=5)->des animaux stylisés</li>
+    <li>subimageplural->des formes géométriques primitives</li>
+    <li>subimageplural->des motifs naturels</li>
+    <li>subimageplural->des empreintes de mains</li>
+    <li>subimageplural->des symboles spirituels</li>
+    <li>subimageplural->des corps célestes</li>
+    <li>side_position->au centre</li>
+    <li>side_position->dans la partie supérieure</li>
+    <li>side_position->occupant la moitié inférieure</li>
+    <li>side_position->sur la droite, formant un mouvement naturel</li>
+    <li>side_position->sur la gauche, attirant l'attention sur le thème principal</li>
+    <li>side_position->réparti uniformément sur la surface</li>
+    <li>side_position->disséminé selon un motif harmonieux</li>
+    <li>style_clause(p=4)->L'œuvre [symbolizes] [ConceptAny]</li>
+    <li>style_clause->Des traits [artstyle_adj] y dépeignent [ConceptAny]</li>
+    <li>style_clause->Elle reflète l'essence de [ConceptAny] par des motifs [artstyle_adj]</li>
+    <li>style_clause->Elle porte une riche histoire, avec sa représentation [artstyle_adj] de [ConceptAny]</li>
+    <li>style_clause->La peinture aborde [ConceptAny] de manière [artstyle_adj]</li>
+    <li>symbolizes->symbolise</li>
+    <li>symbolizes->représente</li>
+    <li>symbolizes->fait écho à</li>
+    <li>symbolizes->résonne avec</li>
+    <li>symbolizes->reflète</li>
+    <li>symbolizes->incarne</li>
+    <li>symbolizes->semble symboliser</li>
+    <li>symbolizes->semble représenter</li>
+    <li>symbolizes->semble exprimer</li>
+    <li>symbolizes->rappelle au spectateur</li>
+    <li>symbolizes->transmet les émotions de</li>
+    <li>symbolizes->fait penser à</li>
+    <li>symbolizes->évoque</li>
+    <li>artstyle_adj->terreux et organiques</li>
+    <li>artstyle_adj->primitifs</li>
+    <li>artstyle_adj->bruts et naturels</li>
+    <li>artstyle_adj->géométriques</li>
+    <li>artstyle_adj->riches en textures</li>
+    <li>artstyle_adj->simples mais profonds</li>
+    <li>artstyle_adj->complexes et détaillés</li>
+    <li>artstyle_adj->pleins de tourbillons</li>
+    <li>artstyle_adj->abstraits et symboliques</li>
+    <li>artstyle_adj->vifs et animés</li>
+    <li>artstyle_adj->subtils et sereins</li>
+    <li>artstyle_adj->rugueux et terreux</li>
+    <li>artstyle_adj->audacieux et dynamiques</li>
+    <li>artstyle_adj->harmonieux et équilibrés</li>
+    <li>artstyle_adj->texturés et tactiles</li>
+    <li>artstyle_adj->spirituellement évocateurs</li>
+    <li>ConceptAny->le cycle de la vie et de la mort</li>
+    <li>ConceptAny->la communion avec la nature</li>
+    <li>ConceptAny->le lien spirituel entre l'homme et le cosmos</li>
+    <li>ConceptAny->l'harmonie du monde naturel</li>
+    <li>ConceptAny->les rituels et cérémonies anciens</li>
+    <li>ConceptAny->les récits mythiques</li>
+    <li>ConceptAny->les complexités de l'existence humaine</li>
+    <li>ConceptAny->le mysticisme des civilisations anciennes</li>
+    <li>ConceptAny->les mystères du cosmos</li>
+    <li>ConceptAny->l'interdépendance de la vie</li>
+    <li>ConceptAny->le cycle des saisons</li>
+    <li>ConceptAny->l'art ancien du récit</li>
+    <li>ConceptAny->les merveilles de la nature</li>
+    <li>ConceptAny->la géométrie sacrée</li>
+    <li>ConceptAny->l'éveil spirituel</li>
+    <li>activity->une danse rituelle</li>
+    <li>activity->une scène de chasse</li>
+    <li>activity->un rassemblement ou une fête</li>
+    <li>activity->des travaux agricoles</li>
+    <li>activity->une cérémonie ancestrale</li>
+    <li>activity->un moment de récit</li>
+    <li>activity->une cérémonie spirituelle</li>
+    <li>activity->une scène de troc ou d'échange</li>
+    <li>activity->un moment de communion</li>
+    <li>activity->une création artistique</li>
+    <li>Community->un village néolithique</li>
+    <li>Community->un ancien lieu de rassemblement</li>
+    <li>Community->un village primitif</li>
+    <li>Community->un marché animé</li>
+    <li>Community->un site rituel sacré</li>
+    <li>Community->une terre agricole fertile</li>
+    <li>Community->un rassemblement animé de tribus</li>
+    <li>TerrainFeature->un plan d'eau</li>
+    <li>TerrainFeature->un décor de montagnes</li>
+    <li>TerrainFeature->une forêt dense</li>
+    <li>TerrainFeature->un champ de fleurs sauvages</li>
+    <li>TerrainFeature->une vaste plaine</li>
+    <li>TerrainFeature->une rive paisible</li>
+    <li>TerrainFeature->une oasis luxuriante</li>
+    <li>TerrainFeature->un bosquet sacré</li>
+    <li>Quantity_adjphrase->Une profusion de</li>
+    <li>Quantity_adjphrase->Quelques</li>
+    <li>Quantity_adjphrase->De nombreux</li>
+    <li>Quantity_adjphrase->Tout un ensemble de</li>
+    <li>Quantity_adjphrase->Un ensemble harmonieux de</li>
+    <li>Quantity_adjphrase->Une collection vivante de</li>
+    <li>Quantity_adjphrase->Une représentation détaillée de plusieurs</li>
+    <li>Quantity_adjphrase->Une représentation abstraite de nombreux</li>
   </VFE_NeolithicFloorPaintingDescriptionUtility_Global.rulePack.rulesStrings>
 
 </LanguageData>

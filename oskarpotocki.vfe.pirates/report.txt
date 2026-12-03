@@ -1,6 +1,6 @@
 ﻿Mod : Vanilla Factions Expanded - Pirates [oskarpotocki.vfe.pirates]  — version jeu 1.6
 Entrées defs : 812, Keyed : 35
-Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Weapons Expanded - Coilguns, Vanilla Weapons Expanded - Laser, Vanilla Weapons Expanded - Non-Lethal, Vanilla Weapons Expanded - Quickdraw, Vanilla Weapons Expanded - Bioferrite, Vanilla Ideology Expanded - Memes and Structures, Save Our Ship 2, Vanilla Brewing Expanded
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Factions Expanded - Vikings, Vanilla Weapons Expanded - Coilguns, Vanilla Weapons Expanded - Laser, Vanilla Weapons Expanded - Non-Lethal, Vanilla Weapons Expanded - Quickdraw, Vanilla Weapons Expanded - Bioferrite, Vanilla Ideology Expanded - Memes and Structures, Save Our Ship 2, Vanilla Brewing Expanded
 Note : Defs du mod : 812 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 54 entrées en plus du mod seul
 Note : Fichiers de mots (Strings) : 3 fichiers, 311 lignes, 0 traductions reprises
@@ -46,16 +46,21 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
      1  HistoryEventDef
 
 == Types de def introuvables (DLL absente ?) ==
+  VFEV.Facepaint.ColourPresetDef (mod oskarpotocki.vfe.vikings) : type introuvable, repli sur les champs usuels
+  ItemProcessor.ItemAcceptedDef (mod oskarpotocki.vfe.vikings) : type introuvable, repli sur les champs usuels
+  ItemProcessor.CombinationDef (mod oskarpotocki.vfe.vikings) : type introuvable, repli sur les champs usuels
   AchievementsExpanded.AchievementDef (mod vanillaexpanded.vwe) : type introuvable, repli sur les champs usuels
   AchievementsExpanded.AchievementTabDef (mod vanillaexpanded.vwe) : type introuvable, repli sur les champs usuels
   AchievementsExpanded.Reward_EnemyRaid (mod vanillaexpanded.vwe) : type introuvable, repli sur les champs usuels
   AchievementsExpanded.Reward_MapIncident (mod vanillaexpanded.vwe) : type introuvable, repli sur les champs usuels
   AchievementsExpanded.Reward_RandomEvent (mod vanillaexpanded.vwe) : type introuvable, repli sur les champs usuels
   AchievementsExpanded.Reward_RandomQuestItem (mod vanillaexpanded.vwe) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementTabDef (mod vanillaexpanded.vbrewe) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementDef (mod vanillaexpanded.vbrewe) : type introuvable, repli sur les champs usuels
 
 == Champs ignorés : utilisés comme identifiant par le code (comparés, clé de dictionnaire, clé Keyed...) ==
    Une traduction casserait la recherche (cas Facial Animation RightEyeLabel). Une traduction déjà saisie passe en OBSOLETE.
-       2  RimWorld.ScenPart_GameStartDialog.textKey  [nom en *Key, valeur d'un mot (clé Keyed)]  ex. scenario.parts.GameStartDialog.textKey = GameStartDialog
+       8  RimWorld.ScenPart_GameStartDialog.textKey  [nom en *Key, valeur d'un mot (clé Keyed)]  ex. scenario.parts.GameStartDialog.textKey = GameStartDialog
 
 == Champs texte non marqués ignorés (top 40) ==
       37  SubSoundDef.name

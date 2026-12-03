@@ -13,13 +13,13 @@
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [asker_nameDef] [lodgerIndef] -->
   <VFEE_NobleVisit.questNameRules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>questName(sameQuestsCount==0)-&gt;Visite de [asker_nameDef]</li>
+    <li>questName-&gt;Recevoir [lodgerIndef]</li>
+    <li>questName-&gt;Visite [lodgerIndef]</li>
+    <li>lodgerIndef(nobleCount==1)-&gt;royale</li>
+    <li>lodgerIndef(nobleCount==1)-&gt;noble</li>
+    <li>lodgerIndef(nobleCount&gt;=2)-&gt;royale</li>
+    <li>lodgerIndef(nobleCount&gt;=2)-&gt;de nobles</li>
   </VFEE_NobleVisit.questNameRules.rulesStrings>
 
   <!-- EN: 
@@ -46,25 +46,25 @@
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [lodgers0_nameDef] [lodgersLabelPlural] [lodgersDef] [specialNeedsExplanation] [lodgers0_possessive] [lodgers0_pronoun] [asker_nameFull] [asker_royalTitleInCurrentFaction] [asker_faction_name] [asker_objective] [asker_possessive] [shuttleDelayTicks_duration] [lodgersMoodThreshold_percent] [map_definite] [nobleCountLessOne] [noblesDetailList] -->
   <VFEE_NobleVisit.questDescriptionAndNameRules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>lodgersLabel-&gt;noble</li>
+    <li>lodgersLabelPlural-&gt;nobles</li>
+    <li>lodgersDef(nobleCount==1)-&gt;[lodgers0_nameDef]</li>
+    <li>lodgersDef(nobleCount&gt;=2)-&gt;les [lodgersLabelPlural]</li>
+    <li>joinerEnding-&gt;Vous pourrez diriger [lodgersDef] comme vos propres colons.[specialNeedsExplanation]</li>
+    <li>specialNeedsExplanation(asker_royalInCurrentFaction==True,priority=1)-&gt; Vous devrez satisfaire les besoins royaux particuliers que les [lodgersLabelPlural] pourraient avoir.</li>
+    <li>specialNeedsExplanation-&gt;</li>
+    <li>theirHisHer(nobleCount==1)-&gt;son</li>
+    <li>theirHisHer(nobleCount&gt;=2)-&gt;leur</li>
+    <li>lodgersPronoun(nobleCount==1)-&gt;[lodgers0_pronoun]</li>
+    <li>lodgersPronoun(nobleCount&gt;=2)-&gt;ils</li>
+    <li>lodgersWasWere(nobleCount==1)-&gt;était</li>
+    <li>lodgersWasWere(nobleCount&gt;=2)-&gt;étaient</li>
+    <li>appreciateAppreciates(nobleCount==1)-&gt;apprécie</li>
+    <li>appreciateAppreciates(nobleCount&gt;=2)-&gt;apprécient</li>
+    <li>questDescription(nobleCount==1)-&gt;[asker_nameFull], [asker_royalTitleInCurrentFaction] de [asker_faction_name], aimerait faire une visite de courtoisie. Invitez [asker_objective], satisfaites ses besoins royaux pendant [shuttleDelayTicks_duration], et vous gagnerez beaucoup d'honneur. Pendant la visite, vous devrez maintenir son humeur au-dessus de [lodgersMoodThreshold_percent], ce qui suppose de fournir des privilèges royaux comme une chambre somptueuse.\n\n[asker_nameDef] amènera deux de ses gardes personnels, placés sous votre commandement. Vous devrez loger ces gardes, mais [asker_nameDef] ne se plaindra pas s'ils sont tués ou malheureux.\n\nVous devez garder les visiteurs à [map_definite] et ne les envoyer nulle part ailleurs. Si vous échouez à cette quête ou si vous déménagez, vos relations avec [asker_nameFull] se dégraderont et vous perdrez de l'honneur.</li>
+    <li>questDescription(nobleCount&gt;=2)-&gt;[asker_nameFull], [asker_royalTitleInCurrentFaction] de [asker_faction_name], aimerait faire une visite de courtoisie. Invitez [asker_objective] et sa cour royale de [nobleCountLessOne] nobles, satisfaites leurs besoins royaux pendant [shuttleDelayTicks_duration], et vous gagnerez beaucoup d'honneur.\n\n[asker_nameFull] vous a transmis la liste des nobles qui voyagent avec [asker_objective] :\n\n[noblesDetailList]\n\nPendant la visite, vous devrez maintenir leur humeur au-dessus de [lodgersMoodThreshold_percent], ce qui suppose de fournir des privilèges royaux comme une chambre somptueuse.\n\n[asker_nameDef] amènera deux de ses gardes personnels, placés sous votre commandement. Vous devrez loger ces gardes, mais [asker_nameDef] ne se plaindra pas s'ils sont tués ou malheureux.\n\nVous devez garder les visiteurs à [map_definite] et ne les envoyer nulle part ailleurs. Si vous échouez à cette quête ou si vous déménagez, vos relations avec [asker_nameFull] se dégraderont et vous perdrez de l'honneur.</li>
+    <li>allyAllies(lodgersCountMinusOne==1)-&gt;allié</li>
+    <li>allyAllies(lodgersCountMinusOne&gt;=2)-&gt;alliés</li>
   </VFEE_NobleVisit.questDescriptionAndNameRules.rulesStrings>
 
   <!-- EN: 
@@ -110,44 +110,44 @@
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [lodgersLabel] [lodgersLabelPlural] [othersWillNotAccept] {PAWNSALIVECOUNT_multiple ? have : has } {PAWNSALIVECOUNT_multiple ? others are : last [lodgersLabel] is} [resolvedQuestName] {SUBJECT_definite} [oneOfThe] [letterIntroArrested] [decidedToLeave] [letterIntroDeath] [letterIntroViolated] [letterIntroKidnapped] [letterIntroBanished] [letterIntroPsychicRitualTarget] [ShuttleDestroyedIntro] [lodgersMoodThreshold] [letterIntroBadMood] [asker_nameFull] [lodgersLabelSingularOrPlural] [map_definite] [questDurationTicks_duration] -->
   <VFEE_NobleVisit.questContentRules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>lastOrNot(nobleCount==1)-&gt;</li>
+    <li>lastOrNot(nobleCount&gt;=2)-&gt;dernier</li>
+    <li>lodgersLabelSingularOrPlural(nobleCount==1)-&gt;[lodgersLabel]</li>
+    <li>lodgersLabelSingularOrPlural(nobleCount&gt;=2)-&gt;[lodgersLabelPlural]</li>
+    <li>decidedToLeave-&gt;[othersWillNotAccept], et {PAWNSALIVECOUNT_multiple ? ont : a } décidé de partir.</li>
+    <li>othersWillNotAccept-&gt;{PAWNSALIVECOUNT_multiple ? Les autres n'acceptent : Le dernier [lodgersLabel] n'accepte} pas cela</li>
+    <li>oneOfThe-&gt;l'un des nobles que vous avez invités à séjourner chez vous</li>
+    <li>questOver-&gt;La quête « [resolvedQuestName] » est terminée.</li>
+    <li>letterIntroArrested-&gt;Vous avez arrêté {SUBJECT_definite}, [oneOfThe].</li>
+    <li>lodgerArrestedLeaveMapLetterLabel-&gt;[lodgersLabel] arrêté : départ</li>
+    <li>lodgerArrestedLeaveMapLetterText-&gt;[letterIntroArrested]\n\n[decidedToLeave]</li>
+    <li>letterIntroDeath-&gt;{SUBJECT_definite}, [oneOfThe], est mort.</li>
+    <li>lodgerDiedLeaveMapLetterLabel-&gt;[lodgersLabel] mort : départ</li>
+    <li>lodgerDiedLeaveMapLetterText-&gt;[letterIntroDeath]\n\n[decidedToLeave]</li>
+    <li>letterIntroViolated-&gt;{SUBJECT_definite}, [oneOfThe], a subi une chirurgie forcée.</li>
+    <li>lodgerSurgeryVioLeaveMapLetterLabel-&gt;[lodgersLabel] chirurgie : départ</li>
+    <li>lodgerSurgeryVioLeaveMapLetterText-&gt;[letterIntroViolated]\n\n[decidedToLeave]</li>
+    <li>letterIntroKidnapped-&gt;{SUBJECT_definite}, [oneOfThe], a été enlevé{SUBJECT_gender ? : e}.</li>
+    <li>lodgerKidnappedLeaveMapLetterLabel-&gt;[lodgersLabel] enlevé : départ</li>
+    <li>lodgerKidnappedLeaveMapLetterText-&gt;[letterIntroKidnapped]\n\n[decidedToLeave]</li>
+    <li>letterIntroBanished-&gt;{SUBJECT_definite}, [oneOfThe], a été banni{SUBJECT_gender ? : e}.</li>
+    <li>lodgerBanishedLeaveMapLetterLabel-&gt;[lodgersLabel] banni : départ</li>
+    <li>lodgerBanishedLeaveMapLetterText-&gt;[letterIntroBanished]\n\n[decidedToLeave]</li>
+    <li>letterIntroPsychicRitualTarget-&gt;{SUBJECT_definite}, [oneOfThe], a été la cible d'un rituel psychique.</li>
+    <li>lodgerPsychicRitualTargetLabel-&gt;[lodgersLabel] rituel psychique : départ</li>
+    <li>lodgerPsychicRitualTargetText-&gt;[letterIntroPsychicRitualTarget]\n\n[decidedToLeave]</li>
+    <li>ShuttleDestroyedIntro-&gt;{SUBJECT_definite} a été détruite</li>
+    <li>ShuttleDestroyedLabel-&gt;[lodgersLabel] navette détruite : départ</li>
+    <li>ShuttleDestroyedText-&gt;[ShuttleDestroyedIntro]\n\n[decidedToLeave]</li>
+    <li>letterIntroBadMood-&gt;{SUBJECT_definite}, [oneOfThe], que vous deviez protéger et rendre heureu{SUBJECT_gender ? x : se}, est resté{SUBJECT_gender ? : e} trop longtemps sous l'humeur minimale de [lodgersMoodThreshold].</li>
+    <li>nobleUnhappyLetterLabel-&gt;[lodgersLabel] mécontent</li>
+    <li>nobleUnhappyLetterText-&gt;[letterIntroBadMood]\n\n[decidedToLeave]</li>
+    <li>lodgerLeftNotAllHealthyLetterLabel-&gt;[lodgersLabel] : non soigné</li>
+    <li>lodgerLeftNotAllHealthyLetterText-&gt;[lodgersLabel] a quitté la carte blessé et ne gardera pas un bon souvenir de sa visite</li>
+    <li>LetterLabelShuttleArrived-&gt;Arrivée de la navette</li>
+    <li>LetterTextShuttleArrived-&gt;La navette est arrivée pour chercher [asker_nameFull] et sa cour</li>
+    <li>lodgersLeavingLetterLabel-&gt;[lodgersLabelSingularOrPlural] reparti en bonne santé</li>
+    <li>lodgersLeavingLetterText-&gt;[asker_nameFull] vous remercie de l'avoir reçu à [map_definite] pendant ces [questDurationTicks_duration].</li>
   </VFEE_NobleVisit.questContentRules.rulesStrings>
 
 </LanguageData>

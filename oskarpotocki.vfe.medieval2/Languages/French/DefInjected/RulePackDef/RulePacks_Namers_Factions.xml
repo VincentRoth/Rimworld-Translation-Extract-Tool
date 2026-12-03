@@ -9,9 +9,9 @@
   <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
   <!-- Conserver tels quels : [PlaceOutlander] [political_union_medieval] -->
   <VFEM2_NamerFactionMedieval.rulePack.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>r_name(p=0.35)->[PlaceOutlander]</li>
+    <li>r_name->[political_union_medieval] de [PlaceOutlander]</li>
+    <li>r_name->[PlaceOutlander] [political_union_medieval]</li>
   </VFEM2_NamerFactionMedieval.rulePack.rulesStrings>
 
   <!-- EN: 
@@ -30,9 +30,9 @@
   <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
   <!-- Conserver tels quels : [PlaceOutlander] [medievalSettlementEnd] [AnimalBadass] [TerrainFeature] -->
   <VFEM2_NamerSettlementMedieval.rulePack.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>r_name(p=4)->[PlaceOutlander] [medievalSettlementEnd]</li>
+    <li>r_name->[medievalSettlementEnd]-de-[AnimalBadass]-sur-[TerrainFeature]</li>
+    <li>r_name->[medievalSettlementEnd]-de-[AnimalBadass]-près-[TerrainFeature]</li>
   </VFEM2_NamerSettlementMedieval.rulePack.rulesStrings>
 
   <!-- EN: 
@@ -61,7 +61,7 @@
   <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
   <!-- Conserver tels quels : [Medieval_First_Male] [Medieval_Last] -->
   <VFEM2_NamerPersonMedieval.rulePack.rulesStrings>
-    <li>TODO</li>
+    <li>r_name(p=2)->[Medieval_First_Male] [Medieval_Last]</li>
   </VFEM2_NamerPersonMedieval.rulePack.rulesStrings>
 
   <!-- EN: 
@@ -70,7 +70,7 @@
   <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
   <!-- Conserver tels quels : [Medieval_First_Female] [Medieval_Last] -->
   <VFEM2_NamerPersonMedievalFemale.rulePack.rulesStrings>
-    <li>TODO</li>
+    <li>r_name(p=2)->[Medieval_First_Female] [Medieval_Last]</li>
   </VFEM2_NamerPersonMedievalFemale.rulePack.rulesStrings>
 
   <!-- EN: 
@@ -81,9 +81,9 @@
   <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
   <!-- Conserver tels quels : [AnimalNordic] [Color] [NorseNames] -->
   <VFEM2_NamerFactionViking.rulePack.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>r_name->Le clan [AnimalNordic]</li>
+    <li>r_name->Le clan [AnimalNordic] [Color]</li>
+    <li>r_name->Le clan de [NorseNames]</li>
   </VFEM2_NamerFactionViking.rulePack.rulesStrings>
 
   <!-- EN: 
@@ -125,32 +125,32 @@
   <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
   <!-- Conserver tels quels : [townname_wordgen] [SylE] [townendevil] -->
   <VFEM2_NamerSettlementViking.rulePack.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>r_name->[townname_wordgen]</li>
+    <li>townname_wordgen(p=2)->[SylE][SylE]</li>
+    <li>townname_wordgen(p=2)->[SylE][SylE][SylE]</li>
+    <li>townname_wordgen(p=2)->[SylE][townendevil]</li>
+    <li>townname_wordgen(p=2)->[SylE][SylE][townendevil]</li>
+    <li>townendevil->vast</li>
+    <li>townendevil->varg</li>
+    <li>townendevil->vix</li>
+    <li>townendevil->tor</li>
+    <li>townendevil->tear</li>
+    <li>townendevil->cut</li>
+    <li>townendevil->lop</li>
+    <li>townendevil->oze</li>
+    <li>townendevil->ozzle</li>
+    <li>townendevil->latch</li>
+    <li>townendevil->lock</li>
+    <li>townendevil->burn</li>
+    <li>townendevil->sear</li>
+    <li>townendevil->shank</li>
+    <li>townendevil->hurt</li>
+    <li>townendevil->vash</li>
+    <li>townendevil->warg</li>
+    <li>townendevil->wug</li>
+    <li>townendevil->thot</li>
+    <li>townendevil->thard</li>
+    <li>townendevil->thad</li>
   </VFEM2_NamerSettlementViking.rulePack.rulesStrings>
 
   <!-- EN: 
@@ -174,12 +174,12 @@
   <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
   <!-- Conserver tels quels : [NorseNames] [AnimalBadass] [Color] [Animal] -->
   <VFEM2_NamerPersonViking.rulePack.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>r_name(p=2)->[NorseNames] [NorseNames]son</li>
+    <li>r_name->[NorseNames] [NorseNames]berg</li>
+    <li>r_name->[NorseNames] 'Tueur-de-[AnimalBadass]' [NorseNames]son</li>
+    <li>r_name->[NorseNames] '[Animal] [Color]' [NorseNames]son</li>
+    <li>r_name->[NorseNames] [NorseNames]-son</li>
+    <li>r_name->[NorseNames] '[NorseNames]son' du clan [Animal]</li>
   </VFEM2_NamerPersonViking.rulePack.rulesStrings>
 
   <!-- EN: 
@@ -190,9 +190,9 @@
   <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
   <!-- Conserver tels quels : [cultureLeaderNoun] -->
   <VFEM2_LeaderTitleMaker_Kingdom.rulePack.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>cultureLeaderTitle->[cultureLeaderNoun]</li>
+    <li>r_leaderTitle(p=1)->[cultureLeaderNoun]</li>
+    <li>cultureLeaderNoun->roi</li>
   </VFEM2_LeaderTitleMaker_Kingdom.rulePack.rulesStrings>
 
   <!-- EN: 
@@ -203,9 +203,9 @@
   <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
   <!-- Conserver tels quels : [cultureLeaderNoun] -->
   <VFEM2_LeaderTitleMaker_Clan.rulePack.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>cultureLeaderTitle->[cultureLeaderNoun]</li>
+    <li>r_leaderTitle(p=1)->[cultureLeaderNoun]</li>
+    <li>cultureLeaderNoun->jarl</li>
   </VFEM2_LeaderTitleMaker_Clan.rulePack.rulesStrings>
 
   <!-- EN: 
@@ -216,9 +216,9 @@
   <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
   <!-- Conserver tels quels : [cultureLeaderNoun] -->
   <VFEM2_LeaderTitleMaker_MerchantGuild.rulePack.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>cultureLeaderTitle->[cultureLeaderNoun]</li>
+    <li>r_leaderTitle(p=1)->[cultureLeaderNoun]</li>
+    <li>cultureLeaderNoun->maître de guilde</li>
   </VFEM2_LeaderTitleMaker_MerchantGuild.rulePack.rulesStrings>
 
 </LanguageData>

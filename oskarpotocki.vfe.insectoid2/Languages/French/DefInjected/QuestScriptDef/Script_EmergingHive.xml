@@ -18,18 +18,18 @@
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [insectoid] [hive] [asker_nameDef] -->
   <VFEI2_OpportunitySite_InsectoidHive.questNameRules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>questName-&gt;[hive] [insectoid]</li>
+    <li>questName-&gt;[hive] [insectoid]</li>
+    <li>questName-&gt;[asker_nameDef] et [hive]</li>
+    <li>hive-&gt;La ruche</li>
+    <li>hive-&gt;Le nid</li>
+    <li>hive-&gt;La colonie</li>
+    <li>hive-&gt;L'essaim</li>
+    <li>insectoid-&gt;insectoïde</li>
+    <li>insectoid-&gt;rampant</li>
+    <li>insectoid-&gt;chitineux</li>
+    <li>insectoid-&gt;sauvage</li>
+    <li>insectoid-&gt;vorace</li>
   </VFEI2_OpportunitySite_InsectoidHive.questNameRules.rulesStrings>
 
   <!-- EN: 
@@ -38,7 +38,7 @@
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [asker_nameFull] [asker_faction_leaderTitle] [asker_faction_name] [siteFaction_name] [asker_nameDef] [asker_label] [sitePart0_description] -->
   <VFEI2_OpportunitySite_InsectoidHive.questDescriptionRules.rulesStrings>
-    <li>TODO</li>
+    <li>questDescription-&gt;[asker_nameFull], [asker_faction_leaderTitle] de [asker_faction_name], nous a envoyé un message. Une nouvelle ruche insectoïde est apparue dans les environs. Si elle n'est pas détruite, elle formera bientôt une nouvelle colonie et répandra l'infestation dans la région. La ruche est contrôlée par [siteFaction_name].\n\n[asker_nameDef] nous demande de détruire la ruche, c'est-à-dire d'éliminer tous les insectoïdes et tous les nids. [asker_label] précise que [sitePart0_description].</li>
   </VFEI2_OpportunitySite_InsectoidHive.questDescriptionRules.rulesStrings>
 
   <!-- EN: Quest expired: [resolvedQuestName] -->
@@ -49,7 +49,7 @@
   <!-- EN: The insectoid hive has established a new colony. The quest [resolvedQuestName] has expired. -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [resolvedQuestName] -->
-  <VFEI2_OpportunitySite_InsectoidHive.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>TODO</VFEI2_OpportunitySite_InsectoidHive.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
+  <VFEI2_OpportunitySite_InsectoidHive.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>La ruche insectoïde a fondé une nouvelle colonie. La quête [resolvedQuestName] a expiré.</VFEI2_OpportunitySite_InsectoidHive.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
 
   <!-- EN: Payment arrived -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
@@ -59,7 +59,7 @@
   <!-- EN: You have destroyed the insectoid hive!\n\nThe payment from [asker_faction_name] has arrived. -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [asker_faction_name] -->
-  <VFEI2_OpportunitySite_InsectoidHive.root.nodes.siteAllHivesAreDestroyed.node.nodes.GiveRewards.customLetterText.slateRef>TODO</VFEI2_OpportunitySite_InsectoidHive.root.nodes.siteAllHivesAreDestroyed.node.nodes.GiveRewards.customLetterText.slateRef>
+  <VFEI2_OpportunitySite_InsectoidHive.root.nodes.siteAllHivesAreDestroyed.node.nodes.GiveRewards.customLetterText.slateRef>Vous avez détruit la ruche insectoïde !\n\nLe paiement de [asker_faction_name] est arrivé.</VFEI2_OpportunitySite_InsectoidHive.root.nodes.siteAllHivesAreDestroyed.node.nodes.GiveRewards.customLetterText.slateRef>
 
   <!-- EN: [asker_faction_royalFavorLabel] -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
@@ -70,6 +70,6 @@
   <!-- EN: These colonists participated in the victory for the quest [resolvedQuestName]. [asker_definite] wants to know who should receive the [royalFavorReward_amount] [asker_faction_royalFavorLabel] for this service. -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [resolvedQuestName] [asker_definite] [royalFavorReward_amount] [asker_faction_royalFavorLabel] -->
-  <VFEI2_OpportunitySite_InsectoidHive.root.nodes.siteAllHivesAreDestroyed.node.nodes.GiveRewards.nodeIfChosenPawnSignalUsed.text.slateRef>TODO</VFEI2_OpportunitySite_InsectoidHive.root.nodes.siteAllHivesAreDestroyed.node.nodes.GiveRewards.nodeIfChosenPawnSignalUsed.text.slateRef>
+  <VFEI2_OpportunitySite_InsectoidHive.root.nodes.siteAllHivesAreDestroyed.node.nodes.GiveRewards.nodeIfChosenPawnSignalUsed.text.slateRef>Ces colons ont participé à la victoire de la quête [resolvedQuestName]. [asker_definite] veut savoir qui doit recevoir [royalFavorReward_amount] [asker_faction_royalFavorLabel] pour ce service.</VFEI2_OpportunitySite_InsectoidHive.root.nodes.siteAllHivesAreDestroyed.node.nodes.GiveRewards.nodeIfChosenPawnSignalUsed.text.slateRef>
 
 </LanguageData>

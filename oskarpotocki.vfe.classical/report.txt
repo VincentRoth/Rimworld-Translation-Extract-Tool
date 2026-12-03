@@ -1,7 +1,17 @@
 ﻿Mod : Vanilla Factions Expanded - Classical [oskarpotocki.vfe.classical]  — version jeu 1.6
 Entrées defs : 401, Keyed : 56
+Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 8
+Note :   touché : Conservationist and Polluter - Mort's Ideologies: Memes and Precepts [mortstrudel.mortideologyenv] (1 def(s), xpath : MI_IdeoRole_CleanupSpecialist)
+Note :   touché : Cooking Specialist [sierraonline.advcannibal] (1 def(s), xpath : SO_IdeoRole_ButcherSpecialist)
+Note :   touché : Ideology Scavenger Role [amegakull.scvrole] (1 def(s), xpath : IdeoRole_AmeScavenger)
+Note :   touché : Penitent Specialist [sierraonline.knightpenitent] (1 def(s), xpath : SO_IdeoRole_PenitentSpecialist)
+Note :   touché : Podcaster Specialist [sierraonline.podcasterspecialist] (1 def(s), xpath : SO_IdeoRole_PodcasterSpecialist)
+Note :   touché : Void Specialist [sierraonline.voidspecialist] (1 def(s), xpath : SO_IdeoRole_VoidSpecialist)
+Note :   touché : Zealot Specialist  [sierraonline.zealot] (1 def(s), xpath : SO_IdeoRole_Inquisitor)
+Note :   touché : Unique Melee Weapons [shunter.uniquemeleeweapons] (1 def(s), patche aussi MeleeWeapon_Gladius)
 Note : Defs du mod : 401 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
+Note :   aucune clé modifiée sur les defs des mods touchés
 Note : Fichiers de mots (Strings) : 4 fichiers, 392 lignes, 0 traductions reprises
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
@@ -64,3 +74,8 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
        2  StorytellerCompProperties.disableIfAnyModActive
        2  CompProperties_Shield.shieldTags
        2  TraderKindDef.category
+
+== Avertissements ==
+  ParentName introuvable : FufuBase (def ThingDef/AmeRhodefufu)
+  ParentName introuvable : VFEP_WarcasketMeleeWeapon_Broadsword (def ThingDef/UMW_WarcasketBroadsword_Unique)
+  ParentName introuvable : VFEP_WarcasketMeleeWeapon_GravityHammer (def ThingDef/UMW_WarcasketGravityHammer_Unique)

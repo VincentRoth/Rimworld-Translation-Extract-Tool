@@ -6,7 +6,7 @@
    -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <VFED_DeadDrop.questNameRules.rulesStrings>
-    <li>TODO</li>
+    <li>questName-&gt;Boîte aux lettres morte des déserteurs</li>
   </VFED_DeadDrop.questNameRules.rulesStrings>
 
   <!-- EN: 
@@ -15,7 +15,7 @@
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [map_definite] [itemStashContents] [empire_name] -->
   <VFED_DeadDrop.questDescriptionRules.rulesStrings>
-    <li>TODO</li>
+    <li>questDescription-&gt;Notre informateur déserteur nous a fait savoir que notre commande est prête à être récupérée non loin de [map_definite]. Nous y trouverons :\n\n[itemStashContents]\n\nVu la valeur de ces objets, et puisque [empire_name] les cherchera forcément en découvrant leur disparition, nous devrions rejoindre la boîte aux lettres morte au plus vite.\n\nAssurons-nous d'avoir assez de capacité de transport pour tout rapporter.</li>
   </VFED_DeadDrop.questDescriptionRules.rulesStrings>
 
   <!-- EN: Quest expired: [resolvedQuestName] -->
@@ -26,6 +26,6 @@
   <!-- EN: Intercepted communications indicate the dead drop has been located by [empire_name]. The quest [resolvedQuestName] has expired. -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [empire_name] [resolvedQuestName] -->
-  <VFED_DeadDrop.root.nodes.HiddenDelay.node.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>TODO</VFED_DeadDrop.root.nodes.HiddenDelay.node.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
+  <VFED_DeadDrop.root.nodes.HiddenDelay.node.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>D'après des communications interceptées, [empire_name] a localisé la boîte aux lettres morte. La quête [resolvedQuestName] a expiré.</VFED_DeadDrop.root.nodes.HiddenDelay.node.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
 
 </LanguageData>

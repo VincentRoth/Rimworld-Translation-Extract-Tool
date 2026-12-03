@@ -9,7 +9,7 @@
 
   <!-- EN: A manned gun that launches all kinds of shells. A variation of the mortar with all the benefits and drawbacks, however it has a 45 degree cone of direct-fire in exchange for having an effective firing rate that is twice as fast. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <VFEP_Turret_FieldGun.description>TODO</VFEP_Turret_FieldGun.description>
+  <VFEP_Turret_FieldGun.description>Une arme à servant qui tire toutes sortes d'obus. Une variante du mortier, avec tous ses avantages et ses inconvénients, mais avec un cône de tir direct de 45 degrés en échange d'une cadence de tir effective deux fois plus rapide.</VFEP_Turret_FieldGun.description>
 
   <!-- EN: field gun -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -19,7 +19,7 @@
 
   <!-- EN: A manned gun that launches all kinds of shells. A variation of the mortar with all the benefits and drawbacks, however it has a 90 degree cone of direct-fire in exchange for having an effective firing rate that is twice as fast. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <VFEP_Artillery_FieldGun.description>TODO</VFEP_Artillery_FieldGun.description>
+  <VFEP_Artillery_FieldGun.description>Une arme à servant qui tire toutes sortes d'obus. Une variante du mortier, avec tous ses avantages et ses inconvénients, mais avec un cône de tir direct de 90 degrés en échange d'une cadence de tir effective deux fois plus rapide.</VFEP_Artillery_FieldGun.description>
 
   <!-- EN: field gun -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
@@ -30,16 +30,16 @@
   <!-- EN: Cannonball -->
   <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
   <!-- Limite: ~15 car. (EN: 10) max=15 -->
-  <VFEP_Turret_Cannon.comps.CompRefuelable.fuelLabel>TODO</VFEP_Turret_Cannon.comps.CompRefuelable.fuelLabel>
+  <VFEP_Turret_Cannon.comps.CompRefuelable.fuelLabel>Boulet de canon</VFEP_Turret_Cannon.comps.CompRefuelable.fuelLabel>
 
   <!-- EN: Cannonball -->
   <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
   <!-- Limite: ~15 car. (EN: 10) max=15 -->
-  <VFEP_Turret_Cannon.comps.CompRefuelable.fuelGizmoLabel>TODO</VFEP_Turret_Cannon.comps.CompRefuelable.fuelGizmoLabel>
+  <VFEP_Turret_Cannon.comps.CompRefuelable.fuelGizmoLabel>Boulet de canon</VFEP_Turret_Cannon.comps.CompRefuelable.fuelGizmoLabel>
 
   <!-- EN: Cannot shoot: Needs a cannonball -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <VFEP_Turret_Cannon.comps.CompRefuelable.outOfFuelMessage>TODO</VFEP_Turret_Cannon.comps.CompRefuelable.outOfFuelMessage>
+  <VFEP_Turret_Cannon.comps.CompRefuelable.outOfFuelMessage>Tir impossible : boulet de canon requis</VFEP_Turret_Cannon.comps.CompRefuelable.outOfFuelMessage>
 
   <!-- EN: cannon -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -49,7 +49,7 @@
 
   <!-- EN: A portable medieval cannon mounted on a 180 degree swivel that launches roughly-rounded balls of steel at a considerable range. The accuracy is rather lacking, but it is a vast improvement compared to catapults while also having a considerably faster fire rate. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <VFEP_Turret_Cannon.description>TODO</VFEP_Turret_Cannon.description>
+  <VFEP_Turret_Cannon.description>Un canon médiéval portatif, monté sur un pivot de 180 degrés, qui lance à une distance considérable des boules d'acier grossièrement arrondies. Sa précision laisse à désirer, mais c'est un net progrès par rapport aux catapultes, avec en plus une cadence de tir bien plus rapide.</VFEP_Turret_Cannon.description>
 
   <!-- EN: cannon -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -59,7 +59,7 @@
 
   <!-- EN: A manned gun that launches all kinds of shells. A variation of the mortar with all the benefits and drawbacks, however it has a 90 degree cone of direct-fire in exchange for having an effective firing rate that is twice as fast. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <VFEP_Artillery_Cannon.description>TODO</VFEP_Artillery_Cannon.description>
+  <VFEP_Artillery_Cannon.description>Une arme à servant qui tire toutes sortes d'obus. Une variante du mortier, avec tous ses avantages et ses inconvénients, mais avec un cône de tir direct de 90 degrés en échange d'une cadence de tir effective deux fois plus rapide.</VFEP_Artillery_Cannon.description>
 
   <!-- EN: cannon -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
@@ -70,6 +70,6 @@
   <!-- EN: cannonball -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
-  <VFEP_Bullet_Cannonball.label>TODO</VFEP_Bullet_Cannonball.label>
+  <VFEP_Bullet_Cannonball.label>boulet de canon</VFEP_Bullet_Cannonball.label>
 
 </LanguageData>

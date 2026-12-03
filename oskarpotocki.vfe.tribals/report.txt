@@ -1,8 +1,12 @@
 ﻿Mod : Vanilla Factions Expanded - Tribals [oskarpotocki.vfe.tribals]  — version jeu 1.6
 Entrées defs : 338, Keyed : 43
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Furniture Expanded, Vanilla Factions Expanded - Medieval 2, Alpha Biomes, Vanilla Apparel Expanded, Vanilla Apparel Expanded — Accessories, Vanilla Armour Expanded, Vanilla Brewing Expanded, Vanilla Christmas Expanded, Vanilla Cooking Expanded, Vanilla Factions Expanded - Settlers, Vanilla Fishing Expanded, Vanilla Furniture Expanded - Architect, Vanilla Furniture Expanded - Farming, Vanilla Furniture Expanded - Security, Vanilla Hair Expanded, Vanilla Ideology Expanded - Hats and Rags, Vanilla Plants Expanded - Mushrooms, Vanilla Plants Expanded, Vanilla Plants Expanded - More Plants, Vanilla Cooking Expanded - Sushi, Vanilla Weapons Expanded, Vanilla Weapons Expanded - Tribal
+Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 2
+Note :   touché : Polyamory Beds (Vanilla Edition) [meltup.polyamorybeds.vanilla] (1 def(s), patche aussi BedrollDouble)
+Note :   touché : Unique Melee Weapons [shunter.uniquemeleeweapons] (1 def(s), patche aussi MeleeWeapon_Knife)
 Note : Defs du mod : 331 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 7
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
+Note :   aucune clé modifiée sur les defs des mods touchés
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
@@ -52,3 +56,15 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
        2  AbilityGroupDef.ritualRoleIds
        2  JobGiver_GotoTravelDestination.ritualTagOnArrival
        2  StorytellerCompProperties.disableIfAnyModActive
+
+== Avertissements ==
+  ParentName introuvable : VFEP_WarcasketMeleeWeapon_Broadsword (def ThingDef/UMW_WarcasketBroadsword_Unique)
+  ParentName introuvable : VFEP_WarcasketMeleeWeapon_GravityHammer (def ThingDef/UMW_WarcasketGravityHammer_Unique)
+  ParentName introuvable : BeddingBase (def ThingDef/TripleBedding)
+  ParentName introuvable : BeddingBase (def ThingDef/QuadBedding)
+  ParentName introuvable : BeddingBase (def ThingDef/PentaBedding)
+  ParentName introuvable : BlanketBase (def ThingDef/TripleBlanket)
+  ParentName introuvable : BlanketBase (def ThingDef/QuadBlanket)
+  ParentName introuvable : BlanketBase (def ThingDef/TripleRoyalBlanket)
+  ParentName introuvable : BlanketBase (def ThingDef/QuadRoyalBlanket)
+  ParentName introuvable : BlanketBase (def ThingDef/PentaRoyalBlanket)

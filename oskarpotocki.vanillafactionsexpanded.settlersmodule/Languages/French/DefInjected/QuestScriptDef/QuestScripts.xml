@@ -10,10 +10,10 @@
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [nameFull] [nickname] [asker_nameFull] [asker_faction_leaderTitle] [asker_faction_name] [criminal_nameFull] [siteFaction_name] [asker_nameDef] [bounty] [allRewardsDescriptions] -->
   <VFES_Wanted.questDescriptionAndNameRules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>questName-&gt;Prime : [nameFull] [nickname]</li>
+    <li>questName-&gt;Recherché mort ou vif : [nickname]</li>
+    <li>questName-&gt;Les brigands de [nickname]</li>
+    <li>questDescription-&gt;[asker_nameFull], [asker_faction_leaderTitle] de [asker_faction_name], nous contacte. Il semble que le tristement célèbre [criminal_nameFull], de [siteFaction_name], se cache dans les environs.\n\n[asker_nameDef] nous demande de livrer [nickname] à l'une de ses colonies, contre la coquette somme de [bounty] d'argent, le double s'il est vivant. Il se cache dans un refuge, sans doute gardé.\n\nSi nous nettoyons son camp, [allRewardsDescriptions]</li>
   </VFES_Wanted.questDescriptionAndNameRules.rulesStrings>
 
   <!-- EN: Quest expired: [resolvedQuestName] -->
@@ -24,7 +24,7 @@
   <!-- EN: [criminal_nameFull] heard about their compromised position thus have decided to leave the area. The quest [resolvedQuestName] has expired. -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [criminal_nameFull] [resolvedQuestName] -->
-  <VFES_Wanted.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>TODO</VFES_Wanted.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
+  <VFES_Wanted.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>[criminal_nameFull] a appris que sa position était compromise et a décidé de quitter la région. La quête [resolvedQuestName] a expiré.</VFES_Wanted.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
 
   <!-- EN: Quest failed: [resolvedQuestName] -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
@@ -34,7 +34,7 @@
 
   <!-- EN: The brigands has packed up and moved on. -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
-  <VFES_Wanted.root.nodes.siteDestroyed.node.nodes.Letter.text.slateRef>TODO</VFES_Wanted.root.nodes.siteDestroyed.node.nodes.Letter.text.slateRef>
+  <VFES_Wanted.root.nodes.siteDestroyed.node.nodes.Letter.text.slateRef>Les brigands ont plié bagage et sont partis.</VFES_Wanted.root.nodes.siteDestroyed.node.nodes.Letter.text.slateRef>
 
   <!-- EN: Payment arrived -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
@@ -44,7 +44,7 @@
   <!-- EN: You have defeated [criminal_nameFull] and eliminated the camp!\n\nThe bonus reward from [asker_faction_name] has arrived. -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [criminal_nameFull] [asker_faction_name] -->
-  <VFES_Wanted.root.nodes.siteAllEnemiesDefeated.node.customLetterText.slateRef>TODO</VFES_Wanted.root.nodes.siteAllEnemiesDefeated.node.customLetterText.slateRef>
+  <VFES_Wanted.root.nodes.siteAllEnemiesDefeated.node.customLetterText.slateRef>Vous avez vaincu [criminal_nameFull] et éliminé le camp !\n\nLa récompense supplémentaire de [asker_faction_name] est arrivée.</VFES_Wanted.root.nodes.siteAllEnemiesDefeated.node.customLetterText.slateRef>
 
   <!-- EN: 
     <li>questName->Caravan [raid]</li>
@@ -56,11 +56,11 @@
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [raid] [asker_nameDef] -->
   <VFES_CaravanRaid.questNameRules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>questName-&gt;[raid] de caravane</li>
+    <li>questName-&gt;[asker_nameDef] et le [raid] de caravane</li>
+    <li>raid-&gt;Raid</li>
+    <li>raid-&gt;Assaut</li>
+    <li>raid-&gt;Guet-apens</li>
   </VFES_CaravanRaid.questNameRules.rulesStrings>
 
   <!-- EN: 
@@ -69,7 +69,7 @@
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [asker_nameFull] [asker_faction_leaderTitle] [asker_faction_name] [siteFaction_pawnsPlural] [asker_nameDef] -->
   <VFES_CaravanRaid.questDescriptionRules.rulesStrings>
-    <li>TODO</li>
+    <li>questDescription-&gt;[asker_nameFull], [asker_faction_leaderTitle] de [asker_faction_name], nous a envoyé un message. Il semble que des [siteFaction_pawnsPlural] se reposent avec leurs bêtes avant de poursuivre leur route.\n\n[asker_nameDef] nous a donné leur position ; si nous le voulons, nous pouvons aller les attaquer.</li>
   </VFES_CaravanRaid.questDescriptionRules.rulesStrings>
 
   <!-- EN: Quest expired: [resolvedQuestName] -->
@@ -80,7 +80,7 @@
   <!-- EN: The [siteFaction_pawnsPlural] packed up their stuff and moved on. The quest [resolvedQuestName] has expired. -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [siteFaction_pawnsPlural] [resolvedQuestName] -->
-  <VFES_CaravanRaid.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>TODO</VFES_CaravanRaid.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
+  <VFES_CaravanRaid.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>Les [siteFaction_pawnsPlural] ont plié bagage et sont partis. La quête [resolvedQuestName] a expiré.</VFES_CaravanRaid.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
 
   <!-- EN: Quest failed: [resolvedQuestName] -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
@@ -91,6 +91,6 @@
   <!-- EN: After being discovered, the [siteFaction_pawnsPlural] left. The quest [resolvedQuestName] has ended. -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [siteFaction_pawnsPlural] [resolvedQuestName] -->
-  <VFES_CaravanRaid.root.nodes.siteDestroyed.node.nodes.Letter.text.slateRef>TODO</VFES_CaravanRaid.root.nodes.siteDestroyed.node.nodes.Letter.text.slateRef>
+  <VFES_CaravanRaid.root.nodes.siteDestroyed.node.nodes.Letter.text.slateRef>Après avoir été découverts, les [siteFaction_pawnsPlural] sont partis. La quête [resolvedQuestName] est terminée.</VFES_CaravanRaid.root.nodes.siteDestroyed.node.nodes.Letter.text.slateRef>
 
 </LanguageData>

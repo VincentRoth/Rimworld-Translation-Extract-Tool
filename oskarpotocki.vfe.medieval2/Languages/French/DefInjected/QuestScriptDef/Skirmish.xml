@@ -20,20 +20,19 @@
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [askerFaction_name] [skirmish] [enemy_faction_name] -->
   <VFEM2_OpportunitySite_Skirmish.questNameRules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>questName-&gt;[askerFaction_name] demande de l'aide</li>
+    <li>questName-&gt;[skirmish] de [askerFaction_name]</li>
+    <li>questName-&gt;Aider [askerFaction_name] au combat</li>
+    <li>questName-&gt;[askerFaction_name] affronte [enemy_faction_name]</li>
+    <li>questName-&gt;Le combat de [askerFaction_name]</li>
+    <li>questName-&gt;Bataille pour [askerFaction_name]</li>
+    <li>questName-&gt;L'appel aux armes de [askerFaction_name]</li>
+    <li>questName-&gt;Défendre [askerFaction_name]</li>
+    <li>questName-&gt;Soutenir [askerFaction_name]</li>
+    <li>questName-&gt;L'escarmouche de [askerFaction_name]</li>
+    <li>skirmish-&gt;Escarmouche</li>
+    <li>skirmish-&gt;Bataille</li>
+    <li>skirmish-&gt;Affrontement</li>
   </VFEM2_OpportunitySite_Skirmish.questNameRules.rulesStrings>
 
   <!-- EN: 
@@ -42,7 +41,7 @@
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [asker_nameFull] [asker_faction_leaderTitle] [asker_faction_name] [siteFaction_name] [askerFaction_name] [siteFaction_pawnsPlural] [FriendlyUnitList] [EnemyUnitList] -->
   <VFEM2_OpportunitySite_Skirmish.questDescriptionRules.rulesStrings>
-    <li>TODO</li>
+    <li>questDescription-&gt;[asker_nameFull], [asker_faction_leaderTitle] de [asker_faction_name], nous demande de l'aide dans une escarmouche contre [siteFaction_name].\n\nUne petite troupe de [askerFaction_name] affronte un groupe plus nombreux de [siteFaction_pawnsPlural]. Les alliés attaqueront dès leur arrivée, mais leurs chances de victoire sans notre aide sont minces.\n\nC'est l'occasion de resserrer nos liens avec [askerFaction_name]. Les forces ennemies sont cependant importantes, et cette bataille ne sera pas sans risque.\n\n\nForces alliées :\n[FriendlyUnitList]\n\n\nEnnemis de [siteFaction_name] :\n[EnemyUnitList]</li>
   </VFEM2_OpportunitySite_Skirmish.questDescriptionRules.rulesStrings>
 
   <!-- EN: Quest expired: [resolvedQuestName] -->
@@ -53,7 +52,7 @@
   <!-- EN: The allied faction was defeated in the skirmish. The quest [resolvedQuestName] has expired. -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [resolvedQuestName] -->
-  <VFEM2_OpportunitySite_Skirmish.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>TODO</VFEM2_OpportunitySite_Skirmish.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
+  <VFEM2_OpportunitySite_Skirmish.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>La faction alliée a été vaincue lors de l'escarmouche. La quête [resolvedQuestName] a expiré.</VFEM2_OpportunitySite_Skirmish.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
 
   <!-- EN: Quest failed: [resolvedQuestName] -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
@@ -64,7 +63,7 @@
   <!-- EN: After leaving the site, the battle resolved itself without your help. The quest [resolvedQuestName] has ended. -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [resolvedQuestName] -->
-  <VFEM2_OpportunitySite_Skirmish.root.nodes.siteDestroyed.node.nodes.Letter.text.slateRef>TODO</VFEM2_OpportunitySite_Skirmish.root.nodes.siteDestroyed.node.nodes.Letter.text.slateRef>
+  <VFEM2_OpportunitySite_Skirmish.root.nodes.siteDestroyed.node.nodes.Letter.text.slateRef>Après votre départ, la bataille s'est réglée sans vous. La quête [resolvedQuestName] est terminée.</VFEM2_OpportunitySite_Skirmish.root.nodes.siteDestroyed.node.nodes.Letter.text.slateRef>
 
   <!-- EN: Payment arrived -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
@@ -74,7 +73,7 @@
   <!-- EN: You have defeated the enemy forces!\n\nThe payment from [asker_faction_name] has arrived. -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [asker_faction_name] -->
-  <VFEM2_OpportunitySite_Skirmish.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.customLetterText.slateRef>TODO</VFEM2_OpportunitySite_Skirmish.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.customLetterText.slateRef>
+  <VFEM2_OpportunitySite_Skirmish.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.customLetterText.slateRef>Vous avez vaincu les forces ennemies !\n\nLe paiement de [asker_faction_name] est arrivé.</VFEM2_OpportunitySite_Skirmish.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.customLetterText.slateRef>
 
   <!-- EN: [asker_faction_royalFavorLabel] -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
@@ -85,6 +84,6 @@
   <!-- EN: These colonists participated in the victory for the quest [resolvedQuestName]. [asker_definite] wants to know who should receive the [royalFavorReward_amount] [asker_faction_royalFavorLabel] for this service. -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [resolvedQuestName] [asker_definite] [royalFavorReward_amount] [asker_faction_royalFavorLabel] -->
-  <VFEM2_OpportunitySite_Skirmish.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.nodeIfChosenPawnSignalUsed.text.slateRef>TODO</VFEM2_OpportunitySite_Skirmish.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.nodeIfChosenPawnSignalUsed.text.slateRef>
+  <VFEM2_OpportunitySite_Skirmish.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.nodeIfChosenPawnSignalUsed.text.slateRef>Ces colons ont participé à la victoire de la quête [resolvedQuestName]. [asker_definite] veut savoir qui doit recevoir [royalFavorReward_amount] [asker_faction_royalFavorLabel] pour ce service.</VFEM2_OpportunitySite_Skirmish.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.nodeIfChosenPawnSignalUsed.text.slateRef>
 
 </LanguageData>

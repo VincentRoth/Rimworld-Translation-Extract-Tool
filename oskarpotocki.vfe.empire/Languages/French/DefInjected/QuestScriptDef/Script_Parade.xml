@@ -6,7 +6,7 @@
    -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <VFEE_Parade.questNameRules.rulesStrings>
-    <li>TODO</li>
+    <li>questName-&gt;Ascension du haut gouverneur stellaire</li>
   </VFEE_Parade.questNameRules.rulesStrings>
 
   <!-- EN: 
@@ -27,19 +27,19 @@
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [lodgers0_nameDef] [lodgersLabelPlural] [lodgers0_possessive] [lodgers0_pronoun] [stellarch_nameFull] [stellarch_pronoun] [emperor_nameFull] [stellarch_nameDef] -->
   <VFEE_Parade.questDescriptionAndNameRules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>lodgersLabel-&gt;noble</li>
+    <li>lodgersLabelPlural-&gt;nobles</li>
+    <li>lodgersDef(nobleCount==1)-&gt;[lodgers0_nameDef]</li>
+    <li>lodgersDef(nobleCount&gt;=2)-&gt;les [lodgersLabelPlural]</li>
+    <li>theirHisHer(nobleCount==1)-&gt;son</li>
+    <li>theirHisHer(nobleCount&gt;=2)-&gt;leur</li>
+    <li>lodgersPronoun(nobleCount==1)-&gt;[lodgers0_pronoun]</li>
+    <li>lodgersPronoun(nobleCount&gt;=2)-&gt;ils</li>
+    <li>lodgersWasWere(nobleCount==1)-&gt;était</li>
+    <li>lodgersWasWere(nobleCount&gt;=2)-&gt;étaient</li>
+    <li>appreciateAppreciates(nobleCount==1)-&gt;apprécie</li>
+    <li>appreciateAppreciates(nobleCount&gt;=2)-&gt;apprécient</li>
+    <li>questDescription-&gt;[stellarch_nameFull] a atteint le sommet de ce qu'[stellarch_pronoun] peut accomplir depuis la surface d'une planète de la bordure. Pour progresser dans la Grande Hiérarchie et devenir le bras droit de l'Empereur [emperor_nameFull], [stellarch_nameDef] doit prendre part à une parade d'ascension traditionnelle, après laquelle [stellarch_pronoun] partira en navette rejoindre l'Empereur.\n\nUne parade d'une telle ampleur attirera forcément l'attention des déserteurs.\n\nUne fois cette quête acceptée, vous aurez 5 jours pour préparer la parade. Pensez à renforcer vos défenses et à prévoir des plans de secours, car il est difficile de savoir quel chemin prendra la parade. Vous devrez la protéger de tout danger à chaque instant.\n\nSurveillez les rivaux et les ennemis de [stellarch_nameDef] : ils pourraient juger le moment opportun pour agir et s'emparer du pouvoir.\n\nLa navette amènera les plus hauts nobles à la parade. Vous serez responsable de la sécurité de l'événement. Une fois lancée, la parade avancera lentement à travers la carte pendant 12 heures, après quoi tout le monde, [stellarch_nameDef] compris, embarquera dans la navette et partira.</li>
   </VFEE_Parade.questDescriptionAndNameRules.rulesStrings>
 
   <!-- EN: 
@@ -91,50 +91,50 @@
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [lodgersLabel] [lodgersLabelPlural] [resolvedQuestName] [asker_nameFull] [asker_pronoun] [asker_possessive] [stellarch_nameDef] [asker_nameDef] {SUBJECT_definite} [oneOfThe] [letterIntroArrested] [decidedToLeave] [letterIntroDeath] [letterIntroViolated] [letterIntroKidnapped] [letterIntroBanished] [letterIntroPsychicRitualTarget] [ShuttleDestroyedIntro] -->
   <VFEE_Parade.questContentRules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>lastOrNot(nobleCount==1)-&gt;</li>
+    <li>lastOrNot(nobleCount&gt;=2)-&gt;dernier</li>
+    <li>lodgersLabelSingularOrPlural(nobleCount==1)-&gt;[lodgersLabel]</li>
+    <li>lodgersLabelSingularOrPlural(nobleCount&gt;=2)-&gt;[lodgersLabelPlural]</li>
+    <li>decidedToLeave-&gt;Vos invités partent immédiatement, et ne garderont pas un bon souvenir de cet événement !</li>
+    <li>oneOfThe-&gt;l'un des nobles venus pour la parade</li>
+    <li>questOver-&gt;La quête « [resolvedQuestName] » est terminée.</li>
+    <li>CeremonyFailedLetterLabel-&gt;Échec de la parade</li>
+    <li>CeremonyFailedLetterText-&gt;[asker_nameFull] est déçu par votre incapacité à offrir une parade agréable. [asker_pronoun] repart avec ses invités.</li>
+    <li>CeremonyTimeoutLetterLabel-&gt;Échec de la parade</li>
+    <li>CeremonyTimeoutLetterText-&gt;[asker_nameFull] s'est lassé d'attendre que vous commenciez la parade. [asker_pronoun] repart avec ses invités.</li>
+    <li>NoblesArriveLetterLabel-&gt;Arrivée des nobles de la parade</li>
+    <li>NoblesArriveLetterText-&gt;[asker_nameFull] et les nobles venus pour la parade d'ascension de [stellarch_nameDef] atterrissent. Une fois qu'ils seront rassemblés, sélectionnez [asker_nameDef] pour lancer la parade. Ils n'attendront pas longtemps.</li>
+    <li>CountdownHostileLetterLabel-&gt;Parade annulée</li>
+    <li>CountdownHostileLetterText-&gt;L'Empire n'enverra pas ses nobles dans une colonie avec laquelle il est en guerre. La parade d'ascension de [stellarch_nameDef] est annulée.</li>
+    <li>CountdownAwayLetterLabel-&gt;Parade annulée</li>
+    <li>CountdownAwayLetterText-&gt;[asker_nameFull] a attendu une journée que [stellarch_nameDef] soit à la colonie pour recevoir les nobles. La parade d'ascension est annulée.</li>
+    <li>CountdownThreatLetterLabel-&gt;Parade annulée</li>
+    <li>CountdownThreatLetterText-&gt;[asker_nameFull] a attendu une journée que le danger soit écarté de la colonie, et n'y fera pas atterrir les nobles. La parade d'ascension de [stellarch_nameDef] est annulée.</li>
+    <li>letterIntroArrested-&gt;Vous avez arrêté {SUBJECT_definite}, [oneOfThe].</li>
+    <li>lodgerArrestedLeaveMapLetterLabel-&gt;[lodgersLabel] arrêté : départ</li>
+    <li>lodgerArrestedLeaveMapLetterText-&gt;[letterIntroArrested]\n\n[decidedToLeave]</li>
+    <li>letterIntroDeath-&gt;{SUBJECT_definite}, [oneOfThe], est mort.</li>
+    <li>lodgerDiedLeaveMapLetterLabel-&gt;[lodgersLabel] mort : départ</li>
+    <li>lodgerDiedLeaveMapLetterText-&gt;[letterIntroDeath]\n\n[decidedToLeave]</li>
+    <li>letterIntroViolated-&gt;{SUBJECT_definite}, [oneOfThe], a subi une chirurgie forcée.</li>
+    <li>lodgerSurgeryVioLeaveMapLetterLabel-&gt;[lodgersLabel] violé : départ</li>
+    <li>lodgerSurgeryVioLeaveMapLetterText-&gt;[letterIntroViolated]\n\n[decidedToLeave]</li>
+    <li>letterIntroKidnapped-&gt;{SUBJECT_definite}, [oneOfThe], a été enlevé{SUBJECT_gender ? : e}.</li>
+    <li>lodgerKidnappedLeaveMapLetterLabel-&gt;[lodgersLabel] enlevé : départ</li>
+    <li>lodgerKidnappedLeaveMapLetterText-&gt;[letterIntroKidnapped]\n\n[decidedToLeave]</li>
+    <li>letterIntroBanished-&gt;{SUBJECT_definite}, [oneOfThe], a été banni{SUBJECT_gender ? : e}.</li>
+    <li>lodgerBanishedLeaveMapLetterLabel-&gt;[lodgersLabel] banni : départ</li>
+    <li>lodgerBanishedLeaveMapLetterText-&gt;[letterIntroBanished]\n\n[decidedToLeave]</li>
+    <li>letterIntroPsychicRitualTarget-&gt;{SUBJECT_definite}, [oneOfThe], a été la cible d'un rituel psychique.</li>
+    <li>lodgerPsychicRitualTargetLabel-&gt;[lodgersLabel] violé : départ</li>
+    <li>lodgerPsychicRitualTargetText-&gt;[letterIntroPsychicRitualTarget]\n\n[decidedToLeave]</li>
+    <li>ShuttleDestroyedIntro-&gt;La navette a été détruite.</li>
+    <li>ShuttleDestroyedLabel-&gt;Navette détruite : échec de la parade</li>
+    <li>ShuttleDestroyedText-&gt;[ShuttleDestroyedIntro]\n\n[decidedToLeave]</li>
+    <li>raidArrivedLetterLabel-&gt;Tentative d'assassinat des déserteurs</li>
+    <li>raidArrivedLetterText-&gt;Un groupe de déserteurs est arrivé pour tenter de perturber la parade et d'assassiner [stellarch_nameDef].\n\nLa parade ne doit être interrompue sous aucun prétexte !</li>
+    <li>ParadeSuccessLetterLetterLabel-&gt;Parade réussie</li>
+    <li>ParadeSuccessLetterText-&gt;La navette est prête à partir avec tous ceux qui accompagnent [stellarch_nameDef] dans son ascension. Elle partira sur votre ordre !</li>
   </VFEE_Parade.questContentRules.rulesStrings>
 
 </LanguageData>

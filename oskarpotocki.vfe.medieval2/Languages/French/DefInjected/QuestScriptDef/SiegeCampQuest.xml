@@ -7,7 +7,7 @@
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [siteFaction_name] -->
   <VFEM2_OpportunitySite_SiegeCamp.questNameRules.rulesStrings>
-    <li>TODO</li>
+    <li>questName-&gt;Camp de siège de [siteFaction_name]</li>
   </VFEM2_OpportunitySite_SiegeCamp.questNameRules.rulesStrings>
 
   <!-- EN: 
@@ -17,8 +17,8 @@
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [asker_nameFull] [asker_faction_leaderTitle] [asker_faction_name] [siteFaction_name] [map_definite] [ListOfEnemies] [ListOfPotentialEnemies] -->
   <VFEM2_OpportunitySite_SiegeCamp.questDescriptionRules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>questDescription(asker_factionLeader==True)-&gt;[asker_nameFull], [asker_faction_leaderTitle] de [asker_faction_name], nous a informés que [siteFaction_name] a installé un camp de siège près de chez vous. Ses forces semblent se rassembler et attaqueront très bientôt votre colonie de [map_definite].\nSi vous choisissez d'attaquer les premiers, vous n'aurez à affronter que :\n[ListOfEnemies]\n\nSi vous attendez, leurs effectifs vont forcément grossir et ils finiront par vous attaquer avec une force bien plus importante :\n[ListOfPotentialEnemies]</li>
+    <li>questDescription(askerIsNull==true)-&gt;Vous avez découvert que [siteFaction_name] a installé un camp de siège près de chez vous. Ses forces semblent se rassembler et attaqueront très bientôt votre colonie de [map_definite].\nSi vous choisissez d'attaquer les premiers, vous n'aurez à affronter que :\n[ListOfEnemies]\n\nSi vous attendez, leurs effectifs vont forcément grossir et ils finiront par vous attaquer avec une force bien plus importante :\n[ListOfPotentialEnemies]</li>
   </VFEM2_OpportunitySite_SiegeCamp.questDescriptionRules.rulesStrings>
 
   <!-- EN: Quest expired: [resolvedQuestName] -->
@@ -29,14 +29,14 @@
   <!-- EN: The siege camp was not defeated in time. The quest [resolvedQuestName] has expired, and the enemy forces are now raiding your colony. -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [resolvedQuestName] -->
-  <VFEM2_OpportunitySite_SiegeCamp.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>TODO</VFEM2_OpportunitySite_SiegeCamp.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
+  <VFEM2_OpportunitySite_SiegeCamp.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>Le camp de siège n'a pas été vaincu à temps. La quête [resolvedQuestName] a expiré, et les forces ennemies attaquent maintenant votre colonie.</VFEM2_OpportunitySite_SiegeCamp.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
 
   <!-- EN: Camp defeated -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
-  <VFEM2_OpportunitySite_SiegeCamp.root.nodes.siteAllEnemiesDefeated-1.node.nodes.Letter.label.slateRef>TODO</VFEM2_OpportunitySite_SiegeCamp.root.nodes.siteAllEnemiesDefeated-1.node.nodes.Letter.label.slateRef>
+  <VFEM2_OpportunitySite_SiegeCamp.root.nodes.siteAllEnemiesDefeated-1.node.nodes.Letter.label.slateRef>Camp vaincu</VFEM2_OpportunitySite_SiegeCamp.root.nodes.siteAllEnemiesDefeated-1.node.nodes.Letter.label.slateRef>
 
   <!-- EN: You have successfully defeated the siege camp and the enemy forces! -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
-  <VFEM2_OpportunitySite_SiegeCamp.root.nodes.siteAllEnemiesDefeated-1.node.nodes.Letter.text.slateRef>TODO</VFEM2_OpportunitySite_SiegeCamp.root.nodes.siteAllEnemiesDefeated-1.node.nodes.Letter.text.slateRef>
+  <VFEM2_OpportunitySite_SiegeCamp.root.nodes.siteAllEnemiesDefeated-1.node.nodes.Letter.text.slateRef>Vous avez vaincu le camp de siège et les forces ennemies !</VFEM2_OpportunitySite_SiegeCamp.root.nodes.siteAllEnemiesDefeated-1.node.nodes.Letter.text.slateRef>
 
 </LanguageData>

@@ -4,7 +4,7 @@
   <!-- EN: sharing ideas -->
   <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
   <!-- Limite: ~19 car. (EN: 13) max=19 -->
-  <VFET_TribalGatheringInteraction.label>TODO</VFET_TribalGatheringInteraction.label>
+  <VFET_TribalGatheringInteraction.label>partage d'idées</VFET_TribalGatheringInteraction.label>
 
   <!-- EN: 
     <li>r_logentry->[INITIATOR_nameDef] [talkedabout] [TalkTopicLight].</li>
@@ -24,20 +24,20 @@
    -->
   <!-- Conserver tels quels : [INITIATOR_nameDef] [talkedabout] [TalkTopicLight] [commentedabout] -->
   <VFET_TribalGatheringInteraction.logRulesInitiator.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>r_logentry->[INITIATOR_nameDef] [talkedabout] [TalkTopicLight].</li>
+    <li>r_logentry(p=0.8)->[INITIATOR_nameDef] [commentedabout] [TalkTopicLight].</li>
+    <li>talkedabout(p=4)->a bavardé au sujet de</li>
+    <li>talkedabout->a échangé quelques mots au sujet de</li>
+    <li>talkedabout->a parlé de</li>
+    <li>talkedabout->a jacassé au sujet de</li>
+    <li>talkedabout->a discuté de</li>
+    <li>talkedabout->a plaisanté au sujet de</li>
+    <li>talkedabout->a lancé une boutade au sujet de</li>
+    <li>commentedabout->a dit quelque chose au sujet de</li>
+    <li>commentedabout->a glissé un mot au sujet de</li>
+    <li>commentedabout->a fait un commentaire au sujet de</li>
+    <li>commentedabout->a commenté au sujet de</li>
+    <li>commentedabout->a raconté une blague au sujet de</li>
   </VFET_TribalGatheringInteraction.logRulesInitiator.rulesStrings>
 
 </LanguageData>

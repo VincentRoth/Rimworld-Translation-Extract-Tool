@@ -3,11 +3,11 @@
 
   <!-- EN: pirate -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <VFEP_PirateMeme.label>TODO</VFEP_PirateMeme.label>
+  <VFEP_PirateMeme.label>pirate</VFEP_PirateMeme.label>
 
   <!-- EN: Strong should take from the weak, for that is our right, but camaraderie and code should be elevated above all. -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <VFEP_PirateMeme.description>TODO</VFEP_PirateMeme.description>
+  <VFEP_PirateMeme.description>Le fort doit prendre au faible, car c'est notre droit, mais la camaraderie et le code doivent passer avant tout.</VFEP_PirateMeme.description>
 
   <!-- EN: 
     <li>memeAdjective->buccaneering</li>
@@ -33,26 +33,26 @@
    -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <VFEP_PirateMeme.generalRules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>memeAdjective-&gt;flibustier</li>
+    <li>memeAdjective-&gt;criminel</li>
+    <li>memeAdjective-&gt;pillard</li>
+    <li>memeAdjective-&gt;maraudeur</li>
+    <li>memeAdjective-&gt;mutin</li>
+    <li>memeAdjective-&gt;pirate</li>
+    <li>memeConcept-&gt;camaraderie</li>
+    <li>memeConcept-&gt;piraterie</li>
+    <li>memeLeaderNoun-&gt;patron</li>
+    <li>memeLeaderNoun-&gt;commandant</li>
+    <li>memeLeaderNoun-&gt;chef</li>
+    <li>memeLeaderAdjective-&gt;vaillant</li>
+    <li>memeLeaderAdjective-&gt;draconien</li>
+    <li>memeLeaderAdjective-&gt;impitoyable</li>
+    <li>memeLeaderAdjective-&gt;brave</li>
+    <li>memeLeaderAdjective-&gt;implacable</li>
+    <li>memeLeaderAdjective-&gt;audacieux</li>
+    <li>memeMoralist-&gt;aumônier</li>
+    <li>memeMoralist-&gt;second</li>
+    <li>memeMoralist-&gt;officier en second</li>
   </VFEP_PirateMeme.generalRules.rulesStrings>
 
   <!-- EN: 
@@ -83,45 +83,45 @@
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <!-- Conserver tels quels : [deity0_name] [memberNamePlural] [deity0_possessive] [place_summary] [place_name] [foeLeader] [foeLeader_pronoun] [foeLeader_objective] [founderName] [founder_possessive] [itIsSaid] -->
   <VFEP_PirateMeme.descriptionMaker.rules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>creation(tag=meme_Pirate)        -&gt;[deity0_name] nous a montré que les [memberNamePlural] doivent rester unis en équipage pour imposer sa volonté aux plus faibles.</li>
+    <li>episode(uses=1,tag=meme_Pirate)  -&gt;[deity0_name] cria à tous les [memberNamePlural] : « Au service honnête, maigre pitance, bas salaires et dur labeur ; dans la piraterie, abondance et satiété, plaisir et aisance, liberté et pouvoir. Saisissez-les. »</li>
+    <li>intro(tag=meme_Pirate)           -&gt;Sur [place_summary] [place_name], les [memberNamePlural] avaient créé un refuge sûr, où leur butin pouvait être compté pour la gloire de [deity0_name].</li>
+    <li>conflict(tag=meme_Pirate)           -&gt;Un lâche, [foeLeader], voyait cela avec mépris, car il voulait toutes les richesses pour lui seul.</li>
+    <li>founderJoin(tag=meme_Pirate)        -&gt;Le plus fidèle disciple de [deity0_name], le capitaine [founderName], captura [foeLeader] lors d'un raid audacieux.</li>
+    <li>victory(tag=meme_Pirate)            -&gt;L'équipage de [founderName] emprisonna [foeLeader], qui fut exécuté quelques jours plus tard pour la gloire de [deity0_name].</li>
+    <li>setup(tag=meme_Pirate)           -&gt;[founderName] était le plus grand des capitaines, un vrai chef. Des milliers de pirates s'unirent sous sa terrifiante bannière.</li>
+    <li>story(uses=1,tag=meme_Pirate)    -&gt;[founderName] nous a fait comprendre que les épreuves, la souffrance et les sacrifices doivent être affrontés ensemble, en équipage. Nous avons appris à apprécier la fraternité et la camaraderie, et à nous respecter les uns les autres.</li>
+    <li>lessonIntro(tag=meme_Pirate)         -&gt;J'ai parlé au plus grand pirate qui ait jamais vécu, une légende parmi les hommes. Il m'a montré que</li>
+    <li>lesson(tag=meme_Pirate)              -&gt;les épreuves, la souffrance et les sacrifices doivent être affrontés ensemble, en équipage</li>
+    <li>lessonReinforcement(tag=meme_Pirate) -&gt;Il m'a appris à apprécier la fraternité et la camaraderie, et les mérites du respect mutuel.</li>
+    <li>archistBasis(tag=meme_Pirate)    -&gt;Les archotechs ne respectent pas ceux qui ne savent pas se défendre : nous affronterons les plus faibles que nous en équipage.</li>
+    <li>archistFact(tag=meme_Pirate)     -&gt;Nous prouverons aux archotechs que la fraternité et la camaraderie sont les valeurs qui nous rendent forts.</li>
+    <li>archistProphecy(tag=meme_Pirate) -&gt;Ce n'est qu'en restant fiers et unis que nous deviendrons dignes de la transcendance.</li>
+    <li>animistBasis(tag=meme_Pirate)    -&gt;Les esprits ne respectent pas ceux qui ne savent pas se défendre : nous affronterons les plus faibles que nous en équipage.</li>
+    <li>animistFact(tag=meme_Pirate)     -&gt;Nous prouverons aux esprits que la fraternité et la camaraderie sont les valeurs qui nous rendent forts.</li>
+    <li>animistProphecy(tag=meme_Pirate) -&gt;[itIsSaid] ce n'est qu'en restant fiers et unis que nous pourrons vraiment nous faire entendre des esprits.</li>
+    <li>serketistProphecy(tag=meme_Pirate)-&gt;[itIsSaid] nous prouverons que la fraternité et la camaraderie sont les valeurs qui nous rendent forts.</li>
+    <li>chthonianProphecy(tag=meme_Pirate)-&gt;Ces entités indicibles chercheraient à nous détruire, mais nous resterons unis contre elles. Rien ne peut ébranler notre camaraderie, pas même elles.</li>
+    <li>esotericismProphecy(tag=meme_Pirate)-&gt;Un tel savoir occulte exige une volonté unie. Nous resterons unis en équipage, et notre camaraderie nous permettra d'embrasser sans peine ces secrets arcaniques.</li>
+    <li>eschatologismFact(tag=meme_Pirate)-&gt;Nous pillerons et dépouillerons les plus faibles que nous, car le monde qu'ils ont créé doit être détruit, et seul notre équipage mérite leurs réussites.</li>
+    <li>introMemo(tag=meme_Pirate)-&gt;En tant que membre de notre Bureau de récupération et de reprise de possession, nous vous rappelons que toute ressource trouvée sur cette planète appartient à la Compagnie ; toute faction hostile qui tenterait de s'emparer de nos biens doit donc être éliminée avec une EXTRÊME fermeté. Nous ne laisserons personne prendre ce qui nous revient de droit.</li>
+    <li>alienistProphecy(tag=meme_Pirate)-&gt;Ces créatures égarées sont à nous, nous en ferons ce que bon nous semble.</li>
   </VFEP_PirateMeme.descriptionMaker.rules.rulesStrings>
 
   <!-- EN: Piracy -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <VFEP_PirateMeme.symbolPacks.0.ideoName>TODO</VFEP_PirateMeme.symbolPacks.0.ideoName>
+  <VFEP_PirateMeme.symbolPacks.0.ideoName>Piraterie</VFEP_PirateMeme.symbolPacks.0.ideoName>
 
   <!-- EN: piracy -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <VFEP_PirateMeme.symbolPacks.0.theme>TODO</VFEP_PirateMeme.symbolPacks.0.theme>
+  <VFEP_PirateMeme.symbolPacks.0.theme>piraterie</VFEP_PirateMeme.symbolPacks.0.theme>
 
   <!-- EN: pirate -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <VFEP_PirateMeme.symbolPacks.0.adjective>TODO</VFEP_PirateMeme.symbolPacks.0.adjective>
+  <VFEP_PirateMeme.symbolPacks.0.adjective>pirate</VFEP_PirateMeme.symbolPacks.0.adjective>
 
   <!-- EN: crewmember -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <VFEP_PirateMeme.symbolPacks.0.member>TODO</VFEP_PirateMeme.symbolPacks.0.member>
+  <VFEP_PirateMeme.symbolPacks.0.member>membre d'équipage</VFEP_PirateMeme.symbolPacks.0.member>
 
 </LanguageData>
