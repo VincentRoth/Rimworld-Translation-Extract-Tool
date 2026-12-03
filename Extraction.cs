@@ -10,6 +10,10 @@ public sealed class Entry
     public string LegacyFolder = "";  // ancien nom de dossier (classe exacte), pour reprendre les traductions déjà saisies
     public string? LegacyPath;        // ancienne forme de la clé (TKey inconnu du jeu), pour reprendre les traductions déjà saisies
     public string? TKeyField;         // menu XML Extensions : champ tKey* qui permet de traduire ce texte par Keyed
+    public string? OwnTKey;           // menu XML Extensions : clé Keyed déjà posée par le mod (tKey, tKeyTip, tKeyMessage) sur ce texte
+    public string? PatchSel;          // élément de liste sans handle ajouté par un patch à la def d'un autre mod : XPath de cette def (TextPatches.cs)
+    public bool PatchNested;          // texte plus profond dans un tel élément (index instable, non converti)
+    public string? PatchList;         // ligne d'une liste de textes simples dans ce cas : nom de la liste (élément <li> remplacé entier)
     public string File = "";
     public string DefName = "";
     public string Path = "";
@@ -159,6 +163,11 @@ public sealed class Extraction
         public List<string> Chain = new();
 
         public string? TKeyField;
+        public string? OwnTKey;
+        public XmlElement? IdxLi;          // élément ajouté par un patch, visé par index (voir PatchEngine.Tag)
+        public string? PatchSel;
+        public bool PatchNested;
+        public string? PatchList;
 
         public void AddString(string path, string raw, bool marked, string ftype, string? note = null, string? legacyPath = null, string? prefill = null)
         {
@@ -167,7 +176,7 @@ public sealed class Extraction
             {
                 Folder = Folder, LegacyFolder = LegacyFolder, File = File, DefName = DefName, Path = path, Value = v,
                 DefTypeName = TypeName, TypeChain = Chain, Origin = Origin, Marked = marked, FieldType = ftype, Note = note,
-                Raw = raw, LegacyPath = legacyPath, Prefill = prefill, TKeyField = TKeyField,
+                Raw = raw, LegacyPath = legacyPath, Prefill = prefill, TKeyField = TKeyField, OwnTKey = OwnTKey, PatchSel = PatchSel, PatchNested = PatchNested, PatchList = PatchList,
             });
         }
         public void AddList(string path, List<string> items, bool marked, string? prefill = null)
@@ -230,6 +239,16 @@ public sealed class Extraction
         return tk != null && types.Field(type, tk) != null && el[tk] == null ? tk : null;
     }
 
+    /// <summary>XML Extensions settings element: the Keyed key the mod already put on this text (FrozenSnowFox Tweaks sets
+    /// tKey without shipping the English Keyed file), null when none.</summary>
+    static string? OwnTKeyOf(XmlElement el, Type type, string field)
+    {
+        if (!(type.Namespace ?? "").StartsWith("XmlExtensions")) return null;
+        var tk = field switch { "label" or "text" => "tKey", "tooltip" => "tKeyTip", "message" => "tKeyMessage", _ => null };
+        var v = tk == null ? null : el[tk]?.InnerText.Trim();
+        return string.IsNullOrEmpty(v) ? null : v;
+    }
+
     static bool IsString(Type t) => t.FullName == "System.String";
     static bool IsSlateRefString(Type t)
     {
@@ -268,7 +287,7 @@ public sealed class Extraction
         return false;
     }
 
-    static readonly Regex TextyName = new(@"^(label|description|desc|text|title|gerund|verb|message|tooltip|tip|noun|adjective|letter|header)|(Label|Description|Desc|Text|Title|Gerund|Verb|Message|Tooltip|Tip|Noun|Adjective|Letter|Header|Msg)(_[A-Za-z0-9]+)?$", RegexOptions.Compiled);
+    static readonly Regex TextyName = new(@"^(label|description|desc|text|title|gerund|verb|message|tooltip|tip|noun|adjective|letter|header|heading|hint)|(Label|Description|Desc|Text|Title|Gerund|Verb|Message|Tooltip|Tip|Noun|Adjective|Letter|Header|Heading|Hint|Msg)(_[A-Za-z0-9]+)?$", RegexOptions.Compiled);
     static bool LooksLikeText(string v, string field = "")
     {
         v = v.Trim();
@@ -277,7 +296,8 @@ public sealed class Extraction
         if (v.EndsWith(".png") || v.EndsWith(".dll")) return false;
         // un chemin (Things/Item/X) n'a pas d'espace ; "price / kg" dans un champ nommé comme un texte en est un.
         // Les sauts de ligne écrits "\n" ne sont pas des séparateurs de chemin (Research Reinvented : shortDesc_Direct).
-        var vp = v.Replace("\\n", " ");
+        // Rich-text tags (<color=#FF6B6B>Bug fixes</color>, Mech Resonance) are not path separators either.
+        var vp = Regex.Replace(v.Replace("\\n", " "), @"</?[a-zA-Z]+(=[^>]*)?>", "");
         if ((vp.Contains('/') || vp.Contains('\\')) && !(field != "" && TextyName.IsMatch(field) && v.Contains(' '))) return false;
         if (Regex.IsMatch(v, @"^[\w\-\.]+$"))                      // un seul mot
             return field != "" && TextyName.IsMatch(field) && !v.Contains('_') && !v.Contains('.');
@@ -372,8 +392,13 @@ public sealed class Extraction
                     continue;
                 }
                 ctx.TKeyField = TKeyFor(el, type, f.Field.Name);
+                ctx.OwnTKey = OwnTKeyOf(el, type, f.Field.Name);
+                ctx.PatchSel = ctx.IdxLi != null && ctx.IdxLi == el ? el.GetAttribute("__pdef") : null;
+                ctx.PatchNested = ctx.IdxLi != null && ctx.IdxLi != el;
                 if (Accept(f, c.InnerText, p)) ctx.AddString(p, c.InnerText, f.MustTranslate, "string");
+                ctx.PatchSel = null; ctx.PatchNested = false;
                 ctx.TKeyField = null;
+                ctx.OwnTKey = null;
             }
             else if (IsListType(ft, out var et))
             {
@@ -399,7 +424,13 @@ public sealed class Extraction
                         // The game accepts a whole <li> list only on [TranslationCanChangeCount] fields; elsewhere
                         // (GeneDef.customEffectDescriptions, TipSetDef.tips…) it rejects it: one key per index, as in the official French.
                         if (f.CanChangeCount) ctx.AddList(p, items, f.MustTranslate);
-                        else for (int i = 0; i < items.Count; i++) ctx.AddString(p + "." + i, lis[i].InnerText, f.MustTranslate, "string");
+                        else for (int i = 0; i < items.Count; i++)
+                        {
+                            // line added by another mod's patch, or after a conditional line: found by its English text (TextPatches.cs)
+                            ctx.PatchSel = Unstable(lis[i], ctx); ctx.PatchList = ctx.PatchSel != null ? c.Name : null;
+                            ctx.AddString(p + "." + i, lis[i].InnerText, f.MustTranslate, "string");
+                            ctx.PatchSel = null; ctx.PatchList = null;
+                        }
                     }
                     else if (items.Count > 0 && !f.NoTranslate)
                     {
@@ -410,7 +441,13 @@ public sealed class Extraction
                 else if (CanRecurse(et))
                 {
                     foreach (var (li, itemType, h) in ItemHandles(lis, et))
+                    {
+                        // added by another mod's patch and found only by index: the index depends on the other mods
+                        var prev = ctx.IdxLi;
+                        if (h.All(char.IsDigit) && Unstable(li, ctx) != null) ctx.IdxLi = li;
                         WalkClass(li, itemType, p + "." + h, ctx, depth + 1);
+                        ctx.IdxLi = prev;
+                    }
                 }
             }
             else if (CanRecurse(ft))
@@ -422,6 +459,17 @@ public sealed class Extraction
             }
         }
         AddCodeDefaults(type, path, present, ctx);
+    }
+
+    /// <summary>XPath of the def holding a list element whose index depends on the player's mods: added by another mod's
+    /// patch (__pmod), or after a conditional element (__cond, MayRequire). Null otherwise.</summary>
+    static string? Unstable(XmlElement li, Ctx ctx)
+    {
+        var sel = li.GetAttribute("__pdef");
+        if (sel == "") return null;
+        if (li.HasAttribute("__cond")) return sel;
+        var pm = li.GetAttribute("__pmod");
+        return pm != "" && !pm.Equals(ctx.Origin, StringComparison.OrdinalIgnoreCase) ? sel : null;
     }
 
     /// <summary>Éléments d'une liste d'objets avec leur handle de traduction (suffixé -N si plusieurs identiques).</summary>

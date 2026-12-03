@@ -12,6 +12,7 @@ public sealed class ModMeta
     public List<string> Deps = new();
     public List<string> LoadAfter = new();
     public List<string> Folders = new();  // dossiers de chargement calculés
+    public HashSet<string> ConditionalFolders = new(StringComparer.OrdinalIgnoreCase);  // dossiers chargés sous condition (IfModActive…)
     public List<string> SupportedVersions = new();  // <supportedVersions> de About.xml
 
     public override string ToString() => $"{Name} [{PackageId}]";
@@ -114,6 +115,8 @@ public sealed class GameEnv
                 {
                     var id = deps ? (string?)li.Element("packageId") : li.Value;
                     if (!string.IsNullOrWhiteSpace(id)) into.Add(NormId(id));
+                    var dn = deps ? (string?)li.Element("displayName") : null;
+                    if (!string.IsNullOrWhiteSpace(id) && !string.IsNullOrWhiteSpace(dn)) lock (DependencyNames) DependencyNames.TryAdd(dn.Trim(), NormId(id));
                 }
             }
             AddIds(r.Element("modDependencies"), m.Deps, true);
@@ -126,6 +129,10 @@ public sealed class GameEnv
         }
         catch { return null; }
     }
+
+    /// <summary>Nom affiché -> packageId, lu dans les modDependencies (displayName) de tous les mods installés : relie un mod
+    /// cité par son nom (FindMod) mais non installé à son packageId (Combat Extended -> ceteam.combatextended).</summary>
+    public readonly Dictionary<string, string> DependencyNames = new(StringComparer.OrdinalIgnoreCase);
 
     public ModMeta? FindByPackageId(string id)
     {
@@ -244,17 +251,26 @@ public sealed class GameEnv
     /// <summary>Mode par défaut : toutes les conditions (IfModActive, MayRequire, FindMod...) sont supposées remplies, pour extraire tous les textes du mod.</summary>
     public static bool AssumeAll = true;
 
+    /// <summary>Relevé des variantes (--variants) : packageId et noms (minuscules) supposés actifs en plus de l'ordre de
+    /// chargement, même non installés (Combat Extended). Vide par défaut : aucun effet sur l'extraction normale.</summary>
+    public static readonly HashSet<string> Assumed = new(StringComparer.OrdinalIgnoreCase);
+
+    /// <summary>Passe « toutes conditions sauf Y » : packageId (normalisés) et noms (minuscules) de Y, tenus pour inactifs malgré
+    /// AssumeAll (IfModActive, MayRequire, FindMod). Vide par défaut.</summary>
+    public static readonly HashSet<string> Excluded = new(StringComparer.OrdinalIgnoreCase);
+    public static bool ExcludedName(string n) => Excluded.Contains(n) || Excluded.Contains(NormId(n));
+
     public static bool IsActive(string expr, HashSet<string> activeIds, bool any)
     {
-        if (AssumeAll) return true;
         var ids = expr.Split(',', StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries).Select(NormId).ToList();
         if (ids.Count == 0) return true;
+        if (AssumeAll) return any ? ids.Any(i => !Excluded.Contains(i)) : ids.All(i => !Excluded.Contains(i));
         return any ? ids.Any(activeIds.Contains) : ids.All(activeIds.Contains);
     }
 
     public void ComputeFolders(ModMeta m, HashSet<string> activeIds)
     {
-        m.Folders.Clear();
+        m.Folders.Clear(); m.ConditionalFolders.Clear();
         var lf = Path.Combine(m.Root, "LoadFolders.xml");
         if (File.Exists(lf))
         {
@@ -276,14 +292,17 @@ public sealed class GameEnv
                         var ifa = (string?)li.Attribute("IfModActive");
                         var ifn = (string?)li.Attribute("IfModNotActive");
                         var ifany = (string?)li.Attribute("IfModActiveAny");
-                        if (!AssumeAll) {
-                        if (ifa != null && !IsActive(ifa, activeIds, false)) continue;
+                        // comme LoadFolder.ShouldLoad : IfModActive = un des mods, IfModActiveAll = tous
+                        var ifall = (string?)li.Attribute("IfModActiveAll");
+                        if (!AssumeAll || Excluded.Count > 0) {
+                        if (ifa != null && !IsActive(ifa, activeIds, true)) continue;
+                        if (ifall != null && !IsActive(ifall, activeIds, false)) continue;
                         if (ifany != null && !IsActive(ifany, activeIds, true)) continue;
-                        if (ifn != null && IsActive(ifn, activeIds, true)) continue;
+                        if (ifn != null && !AssumeAll && IsActive(ifn, activeIds, true)) continue;
                         }
                         var p = li.Value.Trim();
                         var full = (p == "" || p == "/" || p == ".") ? m.Root : Path.GetFullPath(Path.Combine(m.Root, p));
-                        if (Directory.Exists(full) && !m.Folders.Contains(full)) m.Folders.Add(full);
+                        if (Directory.Exists(full) && !m.Folders.Contains(full)) { m.Folders.Add(full); if (ifa != null || ifn != null || ifany != null || ifall != null) m.ConditionalFolders.Add(full); }
                     }
                     return;
                 }

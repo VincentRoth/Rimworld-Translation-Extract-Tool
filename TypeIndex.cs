@@ -19,6 +19,7 @@ public sealed class TypeIndex : IDisposable
     readonly MetadataLoadContext mlc;
     readonly Dictionary<string, List<Type>> bySimple = new();
     readonly Dictionary<string, Type> byFull = new();
+    Dictionary<string, Type>? byFullCi;
     readonly Dictionary<Type, Dictionary<string, FieldInfoEx>> fieldCache = new();
     readonly Dictionary<Type, List<FieldInfoEx>> handleCache = new();
     readonly Report rep;
@@ -77,6 +78,13 @@ public sealed class TypeIndex : IDisposable
     public Type? Resolve(string name)
     {
         if (byFull.TryGetValue(name, out var t)) return t;
+        // the game ignores case (GenTypes: Assembly.GetType(name, false, ignoreCase: true)): Controlled Rituals Ideology
+        // writes Class="XMLExtensions.Setting.Text"
+        if (name.Contains('.'))
+        {
+            if (byFullCi == null) { byFullCi = new(StringComparer.OrdinalIgnoreCase); foreach (var kv in byFull) byFullCi.TryAdd(kv.Key, kv.Value); }
+            if (byFullCi.TryGetValue(name, out var ci)) return ci;
+        }
         if (!bySimple.TryGetValue(name, out var l))
         {
             var k = bySimple.Keys.FirstOrDefault(x => x.Equals(name, StringComparison.OrdinalIgnoreCase));
@@ -255,6 +263,46 @@ public sealed class TypeIndex : IDisposable
             catch { }
         }
         return null;
+    }
+
+    /// <summary>The parameterless constructor creates an object in this field ("newobj; stfld &lt;fieldName&gt;"), read in the IL.
+    /// Null when the IL cannot be read (caller must then assume it may exist).</summary>
+    public bool? CtorCreates(Type t, string fieldName)
+    {
+        bool readAny = false;
+        for (var b = t; b != null; b = SafeBase(b))
+        {
+            try
+            {
+                var loc = b.Assembly.Location;
+                if (string.IsNullOrEmpty(loc)) continue;
+                var p = Pe(loc);
+                if (p == null || b.FullName == null || !p.Value.types.TryGetValue(b.FullName, out var th)) continue;
+                var (pe, md, _) = p.Value;
+                foreach (var mh in md.GetTypeDefinition(th).GetMethods())
+                {
+                    var m = md.GetMethodDefinition(mh);
+                    if (md.GetString(m.Name) != ".ctor" || m.RelativeVirtualAddress == 0 || m.GetParameters().Count != 0) continue;
+                    var il = pe.GetMethodBody(m.RelativeVirtualAddress).GetILBytes();
+                    if (il == null) continue;
+                    readAny = true;
+                    for (int i = 0; i + 10 <= il.Length; i++)
+                    {
+                        if (il[i] != 0x73 || il[i + 5] != 0x7D) continue;
+                        var fh = MetadataTokens.EntityHandle(BitConverter.ToInt32(il, i + 6));
+                        string? fname = fh.Kind switch
+                        {
+                            HandleKind.FieldDefinition => md.GetString(md.GetFieldDefinition((FieldDefinitionHandle)fh).Name),
+                            HandleKind.MemberReference => md.GetString(md.GetMemberReference((MemberReferenceHandle)fh).Name),
+                            _ => null
+                        };
+                        if (fname == fieldName) return true;
+                    }
+                }
+            }
+            catch { return null; }
+        }
+        return readAny ? false : null;
     }
 
     HashSet<string>? gameTKeys;

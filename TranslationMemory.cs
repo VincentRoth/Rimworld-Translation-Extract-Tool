@@ -135,8 +135,24 @@ public sealed class LangFile
         if (!Directory.Exists(dir) && Directory.Exists(System.IO.Path.Combine(outRoot, target))) dir = System.IO.Path.Combine(outRoot, target);
         if (!Directory.Exists(dir)) throw new Exception("Dossier introuvable : " + target);
         var langDir = System.IO.Path.Combine(dir, "Languages", lang);
-        if (Directory.Exists(langDir)) dir = langDir;
+        if (Directory.Exists(langDir))
+            return LangDirs(dir, lang).SelectMany(d => Directory.EnumerateFiles(d, "*.xml", SearchOption.AllDirectories).OrderBy(x => x, StringComparer.OrdinalIgnoreCase)).ToList();
         return Directory.EnumerateFiles(dir, "*.xml", SearchOption.AllDirectories).OrderBy(x => x, StringComparer.OrdinalIgnoreCase).ToList();
+    }
+
+    /// <summary>Language folders of a mod under out\: the base (Languages\French), then each conditional variant
+    /// (Variantes\&lt;targeted packageId&gt;\Languages\French: the mod's texts when that mod is active).</summary>
+    public static IEnumerable<string> LangDirs(string modDir, string lang)
+    {
+        var b = System.IO.Path.Combine(modDir, "Languages", lang);
+        if (Directory.Exists(b)) yield return b;
+        var v = System.IO.Path.Combine(modDir, "Variantes");
+        if (!Directory.Exists(v)) yield break;
+        foreach (var d in Directory.GetDirectories(v).OrderBy(x => x, StringComparer.OrdinalIgnoreCase))
+        {
+            var l = System.IO.Path.Combine(d, "Languages", lang);
+            if (Directory.Exists(l)) yield return l;
+        }
     }
 
     /// <summary>Output folder of a target (out\packageId), used for the label tables.</summary>
@@ -169,7 +185,7 @@ public static class TranslationMemory
         if (global)
         {
             var others = Directory.EnumerateDirectories(outRoot)
-                .SelectMany(d => { var l = System.IO.Path.Combine(d, "Languages", lang); return Directory.Exists(l) ? Directory.EnumerateFiles(l, "*.xml", SearchOption.AllDirectories) : Enumerable.Empty<string>(); })
+                .SelectMany(d => LangFile.LangDirs(d, lang).SelectMany(l => Directory.EnumerateFiles(l, "*.xml", SearchOption.AllDirectories)))
                 .Where(p => !targetPaths.Contains(System.IO.Path.GetFullPath(p)))
                 .Select(p => LangFile.Load(p, placeholder)).ToList();
             other = BuildMemory(others);
@@ -224,7 +240,7 @@ public static class TranslationMemory
         var byMod = Directory.EnumerateDirectories(outRoot).OrderBy(d => d, StringComparer.OrdinalIgnoreCase)
             .Select(d => (mod: System.IO.Path.GetFileName(d), dir: System.IO.Path.Combine(d, "Languages", lang)))
             .Where(x => Directory.Exists(x.dir))
-            .Select(x => (x.mod, files: Directory.EnumerateFiles(x.dir, "*.xml", SearchOption.AllDirectories).OrderBy(p => p, StringComparer.OrdinalIgnoreCase).Select(p => LangFile.Load(p, placeholder)).ToList()))
+            .Select(x => (x.mod, files: LangFile.LangDirs(System.IO.Path.Combine(outRoot, x.mod), lang).SelectMany(l => Directory.EnumerateFiles(l, "*.xml", SearchOption.AllDirectories).OrderBy(p => p, StringComparer.OrdinalIgnoreCase)).Select(p => LangFile.Load(p, placeholder)).ToList()))
             .ToList();
         var global = BuildMemory(byMod.SelectMany(m => m.files).ToList());
 
@@ -368,6 +384,8 @@ public static class TranslationMemory
         // ...\out\<packageId>\Languages\...
         var parts = path.Replace('/', '\\').Split('\\');
         var i = Array.IndexOf(parts, "Languages");
+        // variant: ...\out\<packageId>\Variantes\<targeted mod>\Languages\...
+        if (i >= 3 && parts[i - 2] == "Variantes") return parts[i - 3];
         return i > 0 ? parts[i - 1] : "";
     }
 }

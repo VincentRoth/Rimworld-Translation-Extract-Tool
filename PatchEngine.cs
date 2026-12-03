@@ -35,6 +35,21 @@ public sealed class PatchEngine
 
     /// <summary>Run every branch of the patches that depend on a mod option, not only the default one.</summary>
     public bool Options;
+    readonly List<(List<XmlElement> ops, ModMeta mod, string file, bool log, bool options)> deferred = new();
+
+    /// <summary>Operations queued by PostInheritanceOperation.Patch, run once inheritance is resolved.</summary>
+    public void RunDeferred()
+    {
+        var list = deferred.ToList(); deferred.Clear();
+        foreach (var d in list)
+        {
+            curMod = d.mod; curFile = d.file; log = d.log; Options = d.options;
+            try { RunAll(d.ops); }
+            catch (Exception ex) { rep.Warn($"Patch {d.mod.Name}/{d.file} (après héritage) : {ex.Message}"); }
+            TagNewDefs();
+        }
+    }
+    int applyDepth;
 
     // child elements holding the operations of a custom conditional patch (ModSettingsFramework, TooManyMods, Vehicles, VEF…)
     static readonly string[] Containers = { "operations", "patch", "patches", "match", "apply", "caseTrue" };
@@ -65,9 +80,44 @@ public sealed class PatchEngine
     void SafeAdd(XmlNode parent, XmlNode add, int depth, int max)
     {
         var found = parent.ChildNodes.Cast<XmlNode>().FirstOrDefault(c => c.Name == add.Name);
-        if (found == null || depth >= max) { parent.AppendChild(doc.ImportNode(add, true)); return; }
+        if (found == null || depth >= max) { Tag(parent.AppendChild(doc.ImportNode(add, true)), parent); return; }
         if (add.FirstChild == null || !add.FirstChild.HasChildNodes) return;
         foreach (XmlNode c in add.ChildNodes) SafeAdd(found, c, depth + 1, max);
+    }
+
+    /// <summary>
+    /// Marks the list elements a patch puts into an existing def (__pmod = patching mod, __pdef = XPath of that def):
+    /// with no translation handle, the game finds them only by index, and the index depends on every other mod that adds
+    /// to the same list (TextPatches.cs translates them by their English text instead).
+    /// </summary>
+    void Tag(XmlNode imp, XmlNode at)
+    {
+        if (imp is not XmlElement ie) return;
+        var sel = DefSelector(at, doc);   // null: a new def, not an addition to an existing one
+        if (sel == null) return;
+        void Mark(XmlElement e)
+        {
+            if (e.Name == "li")
+            {
+                if (!e.HasAttribute("__pmod")) { e.SetAttribute("__pmod", curMod.PackageId); e.SetAttribute("__pdef", sel); }
+                return;   // elements inside: indexed in a list that came whole with this one
+            }
+            foreach (var c in e.ChildNodes.OfType<XmlElement>()) Mark(c);
+        }
+        Mark(ie);
+    }
+
+    /// <summary>XPath of the def (child of the root) holding a node: by defName, else by Name (abstract).</summary>
+    public static string? DefSelector(XmlNode at, XmlDocument doc)
+    {
+        XmlNode? d = at;
+        while (d != null && d.ParentNode != doc.DocumentElement) d = d.ParentNode;
+        if (d is not XmlElement de) return null;
+        var dn = de["defName"]?.InnerText.Trim();
+        var nm = de.GetAttribute("Name");
+        var id = !string.IsNullOrEmpty(dn) ? dn : nm;
+        if (string.IsNullOrEmpty(id) || id.Contains('"')) return null;
+        return !string.IsNullOrEmpty(dn) ? $"Defs/{de.Name}[defName=\"{dn}\"]" : $"Defs/{de.Name}[@Name=\"{nm}\"]";
     }
 
     static string Cls(XmlElement op)
@@ -138,7 +188,7 @@ public sealed class PatchEngine
             case "PatchOperationFindMod":
             {
                 var mods = op["mods"]?.ChildNodes.OfType<XmlElement>().Select(x => x.InnerText.Trim().ToLowerInvariant()) ?? Enumerable.Empty<string>();
-                bool found = GameEnv.AssumeAll || mods.Any(activeNames.Contains);
+                bool found = GameEnv.AssumeAll ? mods.Any(n => !GameEnv.ExcludedName(n)) : mods.Any(activeNames.Contains);
                 var branch = found ? op["match"] : op["nomatch"];
                 return branch == null || Apply(branch);
             }
@@ -155,6 +205,7 @@ public sealed class PatchEngine
                     {
                         var imp = doc.ImportNode(v, true);
                         if (prepend && n.FirstChild != null) n.InsertBefore(imp, n.FirstChild); else n.AppendChild(imp);
+                        Tag(imp, n);
                     }
                 return nodes.Count > 0;
             }
@@ -171,6 +222,7 @@ public sealed class PatchEngine
                         var imp = doc.ImportNode(v, true);
                         if (append) { parent.InsertAfter(imp, anchor); anchor = imp; }
                         else parent.InsertBefore(imp, n);
+                        Tag(imp, parent);
                     }
                 }
                 return nodes.Count > 0;
@@ -187,7 +239,7 @@ public sealed class PatchEngine
                 foreach (var n in nodes)
                 {
                     var parent = n.ParentNode; if (parent == null) continue;
-                    foreach (var v in ValueNodes(op)) parent.InsertBefore(doc.ImportNode(v, true), n);
+                    foreach (var v in ValueNodes(op)) { var imp = parent.InsertBefore(doc.ImportNode(v, true), n); Tag(imp, parent); }
                     parent.RemoveChild(n);
                 }
                 return nodes.Count > 0;
@@ -228,7 +280,7 @@ public sealed class PatchEngine
                 {
                     var ext = n["modExtensions"];
                     if (ext == null) { ext = doc.CreateElement("modExtensions"); n.AppendChild(ext); }
-                    foreach (var v in ValueNodes(op)) ext.AppendChild(doc.ImportNode(v, true));
+                    foreach (var v in ValueNodes(op)) Tag(ext.AppendChild(doc.ImportNode(v, true)), ext);
                 }
                 return nodes.Count > 0;
             }
@@ -237,7 +289,7 @@ public sealed class PatchEngine
                 var names = op["mods"]?.ChildNodes.OfType<XmlElement>().Select(x => x.InnerText.Trim().ToLowerInvariant()).ToList() ?? new();
                 var set = True(Txt(op, "packageId")) ? activeIds : activeNames;
                 bool and = Txt(op, "logic").Trim().Equals("and", StringComparison.OrdinalIgnoreCase);
-                bool found = GameEnv.AssumeAll || (and ? names.All(set.Contains) : names.Any(set.Contains));
+                bool found = GameEnv.AssumeAll ? (and ? names.All(n => !GameEnv.ExcludedName(n)) : names.Any(n => !GameEnv.ExcludedName(n))) : (and ? names.All(set.Contains) : names.Any(set.Contains));
                 return RunAll(Nested(op, found ? "caseTrue" : "caseFalse"));
             }
             case "OptionalPatch":   // XmlExtensions.OptionalPatch: branch of the option's default value
@@ -258,6 +310,71 @@ public sealed class PatchEngine
                 d.LoadXml(apply.OuterXml.Replace(br[0] + Txt(op, "key") + br[1], System.Security.SecurityElement.Escape(Txt(op, "defaultValue"))));
                 return RunAll(d.DocumentElement!.ChildNodes.OfType<XmlElement>().Where(e => e.HasAttribute("Class")).ToList());
             }
+            case "Patch" when op.GetAttribute("Class").StartsWith("PostInheritanceOperation."):
+            {
+                // PostInheritanceOperation: the wrapped operation is queued and run right after XmlInheritance.Resolve
+                // (VacBarrier Enabler: every powered door, whatever the parent it inherits its comps from)
+                var inner = Nested(op, "operation");
+                if (inner.Count > 0) deferred.Add((inner, curMod, curFile, log, Options));
+                return true;
+            }
+            case "ApplyPatch":   // XmlExtensions.ApplyPatch: run a PatchDef template, {parameter} replaced by the argument
+            {
+                var name = Txt(op, "patchName").Trim();
+                var pd = doc.DocumentElement!.ChildNodes.OfType<XmlElement>().FirstOrDefault(e => e.Name.EndsWith("PatchDef")
+                    && (e.GetAttribute("Name") == name || e["defName"]?.InnerText.Trim() == name));
+                var apply = pd?["apply"];
+                if (apply == null) { if (log) rep.UnsupportedPatches.Add($"{curMod.Name}/{curFile}: ApplyPatch, PatchDef introuvable : {name}"); return true; }
+                if (++applyDepth > 20) { applyDepth--; rep.Warn($"Patch {curMod.Name}/{curFile}: ApplyPatch {name} trop imbriqué"); return true; }
+                try
+                {
+                    var pars = pd!["parameters"]?.ChildNodes.OfType<XmlElement>().Select(x => x.InnerText.Trim()).ToList() ?? new();
+                    var args = op["arguments"]?.ChildNodes.OfType<XmlElement>().Select(x => x.InnerXml).ToList() ?? new();
+                    var br = Txt(pd, "brackets"); if (br.Length != 2) br = "{}";
+                    var xml = apply.OuterXml;
+                    for (int i = 0; i < pars.Count && i < args.Count; i++) xml = xml.Replace(br[0] + pars[i] + br[1], args[i]);
+                    var d = new XmlDocument();
+                    d.LoadXml(xml);
+                    return RunAll(d.DocumentElement!.ChildNodes.OfType<XmlElement>().Where(e => e.HasAttribute("Class")).ToList());
+                }
+                finally { applyDepth--; }
+            }
+            // JPatchOperation.dll (shipped by MSE2, A Dog Said 2): copy nodes from fromxpath, or merge by element name
+            case "PatchOperationAddCopy":
+            case "PatchOperationAddOrMergeCopy":
+            case "PatchOperationAddOrMerge":
+            {
+                bool prepend = Txt(op, "order").Equals("Prepend", StringComparison.OrdinalIgnoreCase);
+                bool merge = cls != "PatchOperationAddCopy";
+                List<XmlNode> sources;
+                if (cls == "PatchOperationAddOrMerge") sources = ValueNodes(op).ToList();
+                else
+                {
+                    sources = new();
+                    var fx = Txt(op, "fromxpath");
+                    try { foreach (XmlNode s in doc.SelectNodes(fx)!) sources.Add(s.Clone()); }
+                    catch (Exception ex) { rep.Warn($"XPath invalide '{fx}' ({curMod.Name}/{curFile}): {ex.Message}"); }
+                }
+                var targets = Select(op);
+                bool any = false;
+                foreach (var t in targets)
+                    foreach (var v in sources)
+                    {
+                        any = true;
+                        var into = merge ? t.ChildNodes.Cast<XmlNode>().FirstOrDefault(x => x.Name == v.Name) : null;
+                        if (into == null)
+                        {
+                            var imp = doc.ImportNode(v, true);
+                            if (prepend && t.FirstChild != null) t.InsertBefore(imp, t.FirstChild); else t.AppendChild(imp);
+                            Tag(imp, t);
+                            continue;
+                        }
+                        var kids = v.ChildNodes.Cast<XmlNode>().ToList();
+                        if (prepend) { kids.Reverse(); foreach (var k in kids) { var imp = doc.ImportNode(k, true); if (into.FirstChild != null) into.InsertBefore(imp, into.FirstChild); else into.AppendChild(imp); Tag(imp, into); } }
+                        else foreach (var k in kids) Tag(into.AppendChild(doc.ImportNode(k, true)), into);
+                    }
+                return any;
+            }
             case "PatchOperationSafeAdd":   // XML Extensions
             {
                 var nodes = Select(op);
@@ -269,6 +386,9 @@ public sealed class PatchEngine
             default:
                 // other custom class wrapping operations (mod option, feature toggle): run by default when its default
                 // value is true, else only with the options
+                // plain wrapper (a single <operation>, nothing else to set): run it like a vanilla sequence
+                var wrapped = Nested(op, "operation");
+                if (wrapped.Count > 0 && op.ChildNodes.OfType<XmlElement>().All(k => k.Name is "operation" or "debug" or "success")) return RunAll(wrapped);
                 var nested = Containers.SelectMany(n => Nested(op, n)).ToList();
                 if (nested.Count > 0)
                 {

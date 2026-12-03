@@ -21,25 +21,60 @@ public static class DottedDefs
     public static void Convert(List<Entry> entries, List<KeyedEntry> keyed, LanguageWriter writer, string outDir, Report rep)
     {
         var patchPath = Path.Combine(outDir, "Patches", PatchFile);
+        static bool IsMenuText(Entry e) => e.Folder == MenuType && (e.TKeyField != null || e.OwnTKey != null) && e.Items == null && e.Raw.Trim() != "";
         var dotted = entries.Where(e => LangXml.Unreachable(e.DefName)).ToList();
-        if (dotted.Count == 0) { Remove(patchPath); return; }
+        // every XML Extensions menu (03/12/2026): a DefInjected key holds the list index of the setting, and options marked
+        // MayRequire (or added by conditional patches) shift the index of the next ones depending on the player's mods.
+        // A tKey is found by the English text instead: right for any combination of mods.
+        var menuAll = entries.Where(e => !LangXml.Unreachable(e.DefName) && IsMenuText(e)).ToList();
+        if (dotted.Count == 0 && menuAll.Count == 0) { Remove(patchPath); return; }
         entries.RemoveAll(e => LangXml.Unreachable(e.DefName));
+        var moved = menuAll.ToHashSet();
+        entries.RemoveAll(moved.Contains);
 
-        var menu = dotted.Where(e => e.Folder == MenuType && e.TKeyField != null && e.Items == null && e.Raw.Trim() != "").ToList();
-        foreach (var g in dotted.Except(menu).GroupBy(e => e.Folder))
+        var menu = dotted.Where(IsMenuText).Concat(menuAll).ToList();
+        foreach (var g in dotted.Where(e => !IsMenuText(e)).GroupBy(e => e.Folder))
             rep.Notes.Add($"defName contenant un point, texte impossible à traduire par DefInjected, non extrait : {g.Count()} {g.Key} (ex. {g.First().Key})");
         if (menu.Count == 0) { Remove(patchPath); return; }
 
+        // translations already typed: earlier DefInjected menu files (base and variants), found by their English text
         var carry = new Dictionary<string, string>();
-        foreach (var f in menu.Select(e => e.File).Distinct())
-            foreach (var kv in writer.ByEnglish(Path.Combine("DefInjected", MenuType, f))) carry.TryAdd(kv.Key, kv.Value);
+        var langDir = writer.OutDir;
+        var olds = new List<string>();
+        var baseDir = Path.Combine(langDir, "DefInjected", MenuType);
+        if (Directory.Exists(baseDir)) olds.AddRange(Directory.EnumerateFiles(baseDir, "*.xml"));
+        var varRoot = Path.Combine(outDir, "Variantes");
+        if (Directory.Exists(varRoot))
+            foreach (var v in Directory.EnumerateDirectories(varRoot))
+            {
+                var d = Path.Combine(v, "Languages", Path.GetFileName(langDir), "DefInjected", MenuType);
+                if (Directory.Exists(d)) olds.AddRange(Directory.EnumerateFiles(d, "*.xml"));
+            }
+        foreach (var f in olds)
+            foreach (var kv in writer.ByEnglish(Path.GetRelativePath(langDir, f))) carry.TryAdd(kv.Key, kv.Value);
 
         var sb = new StringBuilder("<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<Patch>\n");
         sb.Append("  <!-- Généré par TranslationExtractTool (DottedDefs) : clés Keyed des menus XML Extensions dont le defName contient un point. -->\n");
         var ops = new HashSet<string>();
         var byKey = new Dictionary<string, KeyedEntry>();
+        var shippedKeys = keyed.Select(k => k.Key).ToHashSet();
+        int own = 0;
         foreach (var e in menu)
         {
+            if (e.OwnTKey != null)
+            {
+                // key already set by the mod: a Keyed entry under it, no patch (the mod's own English Keyed wins if it has one)
+                if (shippedKeys.Contains(e.OwnTKey)) continue;
+                if (byKey.TryGetValue(e.OwnTKey, out var ok))
+                {
+                    if (ok.Value != e.Value) rep.Warn($"Menu XML Extensions {e.DefName} : tKey {e.OwnTKey} posé sur deux textes différents, le premier est gardé ({e.Path})");
+                    continue;
+                }
+                ok = byKey[e.OwnTKey] = new KeyedEntry { File = KeyedFile, Key = e.OwnTKey, Value = e.Value, Note = $"menu XML Extensions {e.DefName} ({e.Leaf}, ex. {e.Path}), clé posée par le mod" };
+                if (carry.TryGetValue(LanguageWriter.EnKey(e.Value), out var oc)) ok.Carry = oc;
+                keyed.Add(ok); own++;
+                continue;
+            }
             var key = "DFP_XE_" + Hash(e.DefName, 6) + "_" + Hash(e.Value, 10);
             if (!byKey.TryGetValue(key, out var k))
             {
@@ -53,10 +88,14 @@ public static class DottedDefs
               .Append("</xpath>\n    <value><").Append(e.TKeyField).Append('>').Append(key).Append("</").Append(e.TKeyField).Append("></value>\n  </Operation>\n");
         }
         sb.Append("</Patch>\n");
-        Directory.CreateDirectory(Path.GetDirectoryName(patchPath)!);
-        File.WriteAllText(patchPath, sb.ToString(), new UTF8Encoding(true));
-        rep.Notes.Add($"Menus XML Extensions au defName à point : {menu.Count} textes en {byKey.Count} clés Keyed ({KeyedFile}) et {ops.Count} opérations de patch (Patches\\{PatchFile})");
-        Console.WriteLine($"Menus XML Extensions au defName à point : {byKey.Count} clés Keyed, {ops.Count} opérations de patch.");
+        if (ops.Count > 0)
+        {
+            Directory.CreateDirectory(Path.GetDirectoryName(patchPath)!);
+            File.WriteAllText(patchPath, sb.ToString(), new UTF8Encoding(true));
+        }
+        else Remove(patchPath);
+        rep.Notes.Add($"Menus XML Extensions (clés Keyed, sans index de liste) : {menu.Count} textes en {byKey.Count} clés Keyed ({KeyedFile}), dont {own} sous la clé tKey déjà posée par le mod, et {ops.Count} opérations de patch (Patches\\{PatchFile})");
+        Console.WriteLine($"Menus XML Extensions : {byKey.Count} clés Keyed ({own} posées par le mod), {ops.Count} opérations de patch.");
     }
 
     static void Remove(string path)

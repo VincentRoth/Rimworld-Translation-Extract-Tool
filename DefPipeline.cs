@@ -21,6 +21,8 @@ public sealed class Pipeline
         Env = env; Order = order; Target = target; Rep = rep;
         ActiveIds = order.Select(o => o.PackageId).ToHashSet();
         ActiveNames = order.Select(o => o.Name.ToLowerInvariant()).ToHashSet();
+        // relevé des variantes : mod X supposé actif (conditions IfModActive/MayRequire/FindMod qui le citent)
+        foreach (var a in GameEnv.Assumed) { ActiveIds.Add(GameEnv.NormId(a)); ActiveNames.Add(a.ToLowerInvariant()); }
         foreach (var m in order) env.ComputeFolders(m, ActiveIds);
     }
 
@@ -30,18 +32,59 @@ public sealed class Pipeline
         BaseDoc.AppendChild(BaseDoc.CreateElement("Defs"));
         foreach (var mod in Order)
         {
+            var winner = WinningFiles(mod);
             foreach (var folder in mod.Folders)
             {
                 var defs = Path.Combine(folder, "Defs");
                 if (Directory.Exists(defs))
                     foreach (var f in Directory.EnumerateFiles(defs, "*.xml", SearchOption.AllDirectories).OrderBy(x => x, StringComparer.OrdinalIgnoreCase))
-                        LoadDefsFile(mod, f);
+                        if (Wins(winner, folder, f, mod)) LoadDefsFile(mod, f);
                 var pat = Path.Combine(folder, "Patches");
                 if (Directory.Exists(pat))
                     foreach (var f in Directory.EnumerateFiles(pat, "*.xml", SearchOption.AllDirectories).OrderBy(x => x, StringComparer.OrdinalIgnoreCase))
-                        LoadPatchFile(mod, f);
+                        if (Wins(winner, folder, f, mod)) LoadPatchFile(mod, f);
             }
         }
+    }
+
+    /// <summary>
+    /// Like DirectXmlLoader.XmlAssetsInModFolder: a mod reads one file per relative path (Defs\x.xml, Patches\x.xml),
+    /// the one of the highest-priority folder (last in mod.Folders: version folder over root, later LoadFolders entries first).
+    /// </summary>
+    static Dictionary<string, string> WinningFiles(ModMeta mod)
+    {
+        var win = new Dictionary<string, string>(StringComparer.Ordinal);
+        for (int i = mod.Folders.Count - 1; i >= 0; i--)
+        {
+            var folder = mod.Folders[i];
+            foreach (var sub in new[] { "Defs", "Patches" })
+            {
+                var dir = Path.Combine(folder, sub);
+                if (!Directory.Exists(dir)) continue;
+                foreach (var f in Directory.EnumerateFiles(dir, "*.xml", SearchOption.AllDirectories))
+                {
+                    if (Path.GetFileName(f).StartsWith('.')) continue;
+                    win.TryAdd(f[(folder.TrimEnd('\\', '/').Length + 1)..], folder);
+                }
+            }
+        }
+        return win;
+    }
+
+    bool Wins(Dictionary<string, string> win, string folder, string file, ModMeta mod)
+    {
+        if (Path.GetFileName(file).StartsWith('.')) return false;
+        var rel = file[(folder.TrimEnd('\\', '/').Length + 1)..];
+        if (!win.TryGetValue(rel, out var w) || w == folder) return true;
+        // passe « toutes conditions » : un dossier prioritaire conditionnel (IfModActive…) ne remplace le fichier que si
+        // sa condition est remplie ; sinon le jeu lit l'autre. On garde les deux variantes (MMMM : sols VFEC / Alpha Animals).
+        if (GameEnv.AssumeAll && mod.ConditionalFolders.Contains(w)) return true;
+        if (mod == Target)
+        {
+            var note = $"Fichier ignoré, remplacé par celui d'un dossier prioritaire (même chemin relatif, le jeu n'en lit qu'un) : {Path.GetRelativePath(mod.Root, file)}";
+            if (!Rep.Notes.Contains(note)) Rep.Notes.Add(note);
+        }
+        return false;
     }
 
     void LoadDefsFile(ModMeta mod, string file)
@@ -94,6 +137,7 @@ public sealed class Pipeline
         }
         PruneMayRequire(doc);
         ResolveInheritance(doc);
+        engine.RunDeferred();   // PostInheritanceOperation.Patch
         return doc;
     }
 
@@ -101,6 +145,19 @@ public sealed class Pipeline
     {
         var nodes = doc.SelectNodes("//*[@MayRequire or @MayRequireAnyOf]");
         if (nodes == null) return;
+        // list elements after a conditional one: their index depends on the player's mods (TextPatches.cs), whether the
+        // condition holds here or not
+        foreach (var n in nodes.Cast<XmlElement>().Where(x => x.Name == "li"))
+        {
+            var sel = PatchEngine.DefSelector(n, doc);
+            if (sel == null) continue;
+            for (var s = n.NextSibling; s != null; s = s.NextSibling)
+                if (s is XmlElement se && se.Name == "li" && !se.HasAttribute("__cond"))
+                {
+                    se.SetAttribute("__cond", "1");
+                    if (!se.HasAttribute("__pdef")) se.SetAttribute("__pdef", sel);
+                }
+        }
         foreach (var n in nodes.Cast<XmlElement>().ToList())
         {
             var all = n.GetAttribute("MayRequire");

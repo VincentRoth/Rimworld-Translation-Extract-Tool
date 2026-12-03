@@ -26,14 +26,14 @@ public static class Worksheet
 
     sealed class Todo { public string Rel = "", Key = "", En = "", Info = ""; public bool List; public int Items; }
 
-    static List<Todo> Scan(string langDir, string ph)
+    static List<Todo> Scan(string langDir, string ph, string prefix = "")
     {
         var res = new List<Todo>();
         var rx = EntryRx(ph);
         foreach (var f in Directory.EnumerateFiles(langDir, "*.xml", SearchOption.AllDirectories).OrderBy(x => x, StringComparer.OrdinalIgnoreCase))
         {
             var t = File.ReadAllText(f);
-            var rel = Path.GetRelativePath(langDir, f);
+            var rel = prefix + Path.GetRelativePath(langDir, f);
             foreach (Match m in rx.Matches(t))
             {
                 bool rep = m.Groups[6].Success;
@@ -71,7 +71,9 @@ public static class Worksheet
             var modDir = LangFile.ModDir(id!, outRoot);
             var langDir = Path.Combine(modDir, "Languages", lang);
             if (!Directory.Exists(langDir)) { if (targets.Length > 1 || mods != targets) continue; throw new Exception("Dossier introuvable : " + langDir); }
-            all.AddRange(Scan(langDir, ph).Select(t => (Path.GetFileName(modDir), t)));
+            // variants: path relative to the mod folder (Variantes\<X>\Languages\French\...)
+            foreach (var ld in LangFile.LangDirs(modDir, lang))
+                all.AddRange(Scan(ld, ph, ld == langDir ? "" : Path.GetRelativePath(modDir, ld) + Path.DirectorySeparatorChar).Select(t => (Path.GetFileName(modDir), t)));
         }
         if (all.Count == 0) { Console.WriteLine("Aucune entrée TODO."); return 0; }
 
@@ -127,7 +129,9 @@ public static class Worksheet
         var touched = new SortedSet<string>(StringComparer.OrdinalIgnoreCase);
         foreach (var g in lines.GroupBy(l => (l.id, l.rel)))
         {
-            var path = Path.Combine(LangFile.ModDir(g.Key.id, outRoot), "Languages", lang, g.Key.rel);
+            var path = g.Key.rel.StartsWith("Variantes" + Path.DirectorySeparatorChar)
+                ? Path.Combine(LangFile.ModDir(g.Key.id, outRoot), g.Key.rel)
+                : Path.Combine(LangFile.ModDir(g.Key.id, outRoot), "Languages", lang, g.Key.rel);
             if (!File.Exists(path)) { foreach (var l in g) Console.WriteLine($"  ligne {l.n} : fichier introuvable {g.Key.id}\\{g.Key.rel}"); notFound += g.Count(); continue; }
             var text = File.ReadAllText(path);
             var orig = text;

@@ -10,11 +10,14 @@ public sealed class WriterOptions
     public string Placeholder = "TODO";
     public bool PrefillEn;
     public bool Fresh;
+    /// <summary>Commentaire en tête de chaque fichier (variantes : « Variante : avec X »).</summary>
+    public string? HeaderNote;
 }
 
 public sealed class LanguageWriter
 {
     readonly WriterOptions opt;
+    public string OutDir => opt.OutDir;
     readonly ContextResolver ctx;
     readonly OfficialFr official;
     readonly Report rep;
@@ -151,7 +154,7 @@ public sealed class LanguageWriter
                 Rename(existing, vanished, used, e.Key, e.LegacyPath == null ? null : e.DefName + "." + e.LegacyPath, e.Value, e.Items);
                 used.Add(e.Key);
                 var (c, max, isShort) = ctx.ForDef(e);
-                if (e.Note != null) c = (string.IsNullOrEmpty(c) ? "" : c + " | ") + "Texte absent du XML : " + e.Note;
+                if (e.Note != null) c = (string.IsNullOrEmpty(c) ? "" : c + " | ") + (e.Note.StartsWith("texte de la traduction anglaise du mod") ? "Texte remplacé : " : "Texte absent du XML : ") + e.Note;
                 var soft = ctx.IsSoftDef(e);
                 var fr = official.Def(e.Folder, e.Key);
                 EmitEntry(sb, e.Key, e.Value, e.Items, c, max, isShort, e.Marked, fr, existing,
@@ -263,10 +266,11 @@ public sealed class LanguageWriter
 
     // -------------------- commun --------------------
 
-    static StringBuilder Header()
+    StringBuilder Header()
     {
         var sb = new StringBuilder();
         sb.Append("<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<LanguageData>\n\n");
+        if (opt.HeaderNote != null) sb.Append("  <!-- " + San(opt.HeaderNote) + " -->\n\n");
         return sb;
     }
     static void Footer(StringBuilder sb) => sb.Append("</LanguageData>\n");
@@ -381,6 +385,11 @@ public static class Checker
         var files = Directory.Exists(path)
             ? Directory.EnumerateFiles(path, "*.xml", SearchOption.AllDirectories).ToList()
             : new List<string> { path };
+        // out\<id>\Languages\French : vérifier aussi les variantes conditionnelles du mod (out\<id>\Variantes\*\Languages\French)
+        var pd = new DirectoryInfo(path);
+        if (Directory.Exists(path) && pd.Parent?.Name == "Languages" && pd.Parent.Parent != null)
+            foreach (var ld in LangFile.LangDirs(pd.Parent.Parent.FullName, pd.Name).Skip(1))
+                files.AddRange(Directory.EnumerateFiles(ld, "*.xml", SearchOption.AllDirectories));
         int todo = 0, tooLong = 0, missingPh = 0, total = 0, softLong = 0, edge = 0;
         foreach (var f in files)
         {
@@ -403,6 +412,8 @@ public static class Checker
                     var (key, ve) = LangXml.Read(e);
                     var val = ve.HasElements ? string.Join(" | ", ve.Elements("li").Select(x => x.Value)) : ve.Value;
                     var rel = Path.GetFileName(f);
+                    var vm = Regex.Match(f, @"[\\/]Variantes[\\/]([^\\/]+)[\\/]");
+                    if (vm.Success) rel = $"[avec {vm.Groups[1].Value}] {rel}";
                     if (val.Contains("TODO")) { todo++; Console.WriteLine($"TODO       {rel}: {key}"); }
                     else
                     {
