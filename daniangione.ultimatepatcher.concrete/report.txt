@@ -4,7 +4,19 @@ Note : Mods visés par les conditions, chargés pour la passe « toutes conditio
 Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
 Note : Defs du mod : 175 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 42
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 207 entrées en plus du mod seul
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
 Note : Textes pris dans la traduction anglaise du mod (absents du XML des defs) : 67
+Note : Textes du XML remplacés par ceux de la traduction anglaise du mod (le jeu affiche ces derniers en anglais) : 3
 Note : Aucun dossier Languages/English/Keyed dans le mod.
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
@@ -23,8 +35,6 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ReBuild: Doors and Corners/Options_Patches_Walls.xml: ReBuildDoorsAndCorners.ReBuild_DiagonalWallToggles
   ReBuild: Doors and Corners/Anomaly-Toggleable-Patches.xml: ModSettingsFramework.PatchOperationModOption
   Dubs Bad Hygiene/HygienePatches.xml: DubsBadHygiene.PatchOperationAddDesignator  xpath=*/DesignationCategoryDef[defName = "Temperature"]/specialDesignatorClasses
-  Adaptive Storage Framework/AdjustStoredWeaponRotation.xml: PostInheritanceOperation.Patch
-  Adaptive Storage Framework/EnhanceFixedStorageSettings.xml: PostInheritanceOperation.Patch
 
 == Types de def introuvables (DLL absente ?) ==
   CombatExtended.AmmoSetDef (mod aoba.fortress.industrial) : type introuvable, repli sur les champs usuels
@@ -35,17 +45,18 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   RimBees.BeeListDef (mod vanillaexpanded.vgeneticse) : type introuvable, repli sur les champs usuels
   AchievementsExpanded.AchievementDef (mod vanillaexpanded.vgeneticse) : type introuvable, repli sur les champs usuels
   AchievementsExpanded.AchievementTabDef (mod vanillaexpanded.vgeneticse) : type introuvable, repli sur les champs usuels
+  XmlExtensions.SettingsMenuDef (mod aoba.fortress.industrial) : type introuvable, repli sur les champs usuels
 
 == Champs texte non marqués ignorés (top 40) ==
-      78  ProcessDef.noProperTempDestroyed
-      78  ProcessDef.noPowerDestroysMessage
-      78  ProcessDef.noPowerDestroysInitialWarning
-      78  ProcessDef.messageIfOutsideLightRangesWarning
-      78  ProcessDef.messageIfOutsideLightRanges
-      78  ProcessDef.messageIfRainingWarning
-      78  ProcessDef.messageIfRaining
-      14  ReplaceData.replace
-      14  ReplaceData.with
+     870  ProcessDef.noProperTempDestroyed
+     870  ProcessDef.noPowerDestroysMessage
+     870  ProcessDef.noPowerDestroysInitialWarning
+     870  ProcessDef.messageIfOutsideLightRangesWarning
+     870  ProcessDef.messageIfOutsideLightRanges
+     870  ProcessDef.messageIfRainingWarning
+     870  ProcessDef.messageIfRaining
+     164  ReplaceData.replace
+     164  ReplaceData.with
 
 == Avertissements ==
   ParentName introuvable : BaseExplosiveBullet (def ThingDef/BaseFT105mmHowitzerShell)
@@ -129,5 +140,6 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : LTS_RoughTileBase_H (def TerrainDef/LTS_RoughTileBaseHConcrete)
   ParentName introuvable : LTS_RoughTileBase_V (def TerrainDef/LTS_RoughTileBaseVConcrete)
   ParentName introuvable : BiomesCore_FloatingGarden (def TerrainDef/FloatinggardenConcrete)
+  Passes « toutes conditions sauf » limitées à 12 : argon.expandedmaterials.metals [non installé] et les suivants non essayés
   Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\PipeSystem.ProcessDef\Patches_concrete_processes.xml
   Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\ThingDef\Patches_concrete_buildings.xml

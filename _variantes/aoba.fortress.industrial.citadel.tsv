@@ -1,0 +1,256 @@
+﻿candidat	type	liste	dossier	clé	texte mod seul	texte variante
+ceteam.combatextended [non installé]	ajoutée		CombatExtended.AmmoSetDef	AmmoSet_FT_132mmM13.label		132mm M13 rockets
+ceteam.combatextended [non installé]	ajoutée		CombatExtended.AmmoSetDef	AmmoSet_FT_132mmM13_arty.label		132mm M13 rockets
+ceteam.combatextended [non installé]	ajoutée		CombatExtended.AmmoDef	Bullet_FT_132mmM13_HE_arty.label		132mm M13 rocket (HE-Frag)
+ceteam.combatextended [non installé]	ajoutée		CombatExtended.AmmoDef	Bullet_FT_132mmM13_HE_arty.description		132mm heavy high explosive fragmentation rocket typically used in multi-rail rocket artillery launchers.
+ceteam.combatextended [non installé]	ajoutée		CombatExtended.AmmoDef	Bullet_FT_132mmM13_HE.label		132mm M13 rocket (HE-Frag)
+ceteam.combatextended [non installé]	ajoutée		CombatExtended.AmmoDef	Bullet_FT_132mmM13_HE.description		132mm heavy high explosive fragmentation rocket typically used in multi-rail rocket artillery launchers.
+ceteam.combatextended [non installé]	différent		ThingDef	FTC_Bunker_Turret.description	a manned stationary machinegun bunker half buried beneath as a permanent fortification, Gunner can safely man the gun inside \n\n This is a permanent structure, site wisely.	A quad-mounted machinegun firing full powered rifle cartridges inside a half-buried bunker. Has very high ammo capacity.\n\nThis is a permanent structure, meaning it cannot be deconstructed once built. However, it is much tougher than normal defensive structures and gunners are completely safe from enemy fire until this structure is destroyed.
+ceteam.combatextended [non installé]	différent		ThingDef	FTC_Bunker_Gun.label	quad machine gun	quadruple machine gun
+ceteam.combatextended [non installé]	différent		ThingDef	FTC_Bunker_Gun.description	four machinegun mounted inside bunker.	Four machineguns mounted inside the bunker.
+ceteam.combatextended [non installé]	ajoutée		ThingDef	FTC_Bunker_Gun.verbs.Verb_ShootCE.label		quadruple machine gun
+ceteam.combatextended [non installé]	différent		ThingDef	FTC_Autocannon_Bunker.description	a manned stationary autocannon bunker half buried beneath as a permanent fortification, Gunner can safely man the gun inside \n\n This is a permanent structure, site wisely.	A 20mm autocannon emplaced within a half-buried bunker.\n\nThis is a permanent structure, meaning it cannot be deconstructed once built. However, it is much tougher than normal defensive structures and gunners are completely safe from enemy fire until this structure is destroyed.
+ceteam.combatextended [non installé]	différent		ThingDef	FTC_Autocannon_Bunker_Gun.label	autocannon bunker gun	autocannon
+ceteam.combatextended [non installé]	différent		ThingDef	FTC_Autocannon_Bunker_Gun.description	an autocannon mounted inside the bunker.	A 20mm autocannon mounted inside the bunker.
+ceteam.combatextended [non installé]	ajoutée		ThingDef	FTC_Autocannon_Bunker_Gun.verbs.Verb_ShootCE.label		autocannon
+ceteam.combatextended [non installé]	différent		ThingDef	FTC_AntiTank_Turret.label	Tank Bunker	tank bunker
+ceteam.combatextended [non installé]	différent		ThingDef	FTC_AntiTank_Turret.description	a fixed tank turret mounting on a half-buried concrete box. n\n As a bunker fortification, the gunner could operate the weapon internally until it was destroyed.\n\n This is a permanent structure, site wisely.	A 76mm tank cannon mounted on a half-buried bunker.\n\nThis is a permanent structure, meaning it cannot be deconstructed once built. However, it is much tougher than normal defensive structures and gunners are completely safe from enemy fire until this structure is destroyed.
+ceteam.combatextended [non installé]	différent		ThingDef	FTC_AntiTank_Gun.label	anti tank cannon turret	tank cannon
+ceteam.combatextended [non installé]	différent		ThingDef	FTC_AntiTank_Gun.description	an anti tank cannon mounted on an armoured turret.	A 76mm tank cannon mounted on an armored turret.
+ceteam.combatextended [non installé]	ajoutée		ThingDef	FTC_AntiTank_Gun.verbs.Verb_ShootCE.label		tank cannon
+ceteam.combatextended [non installé]	différent		ThingDef	FTC_Batterey_Turret.label	coastal batterey	coastal artillery
+ceteam.combatextended [non installé]	différent		ThingDef	FTC_Batterey_Turret.description	A heavy navy gun mounted on a large concrete bunker that can effectively destroy enemies within range. n\n as a permanent fortification, Gunner can safely man the gun inside \n\n This is a permanent structure, site wisely.	A large bunker with a mounted 155mm naval gun turret. Purpose built for defending coastlines against maritime threats such as amphibious landing forces and naval warships.\n\nThis is a permanent structure, meaning it cannot be deconstructed once built. However, it is much tougher than normal defensive structures and gunners are completely safe from enemy fire until this structure is destroyed.\nRequires electricity to power on its large electric turret drives.
+ceteam.combatextended [non installé]	différent		ThingDef	FTC_Batterey_Gun.description	a navy gun turret. In the past era of sea power, the scope of a country's territorial waters was the maximum range of its coastal defense artillery.	A 155mm naval gun mounted in a reinforced housing.
+ceteam.combatextended [non installé]	ajoutée		ThingDef	FTC_Batterey_Gun.verbs.Verb_ShootMortarCE.label		coastal artillery
+ceteam.combatextended [non installé]	ajoutée		ThingDef	FTC_SpotterBunker.label		artillery rangefinder
+ceteam.combatextended [non installé]	ajoutée		ThingDef	FTC_SpotterBunker.description		A large bunker mounted with a towering device used to accurately measure the distance to a target, enabling precise artillery strikes by feeding target calculation data to indirect fire weapon systems.\n\nThis is a permanent structure, meaning it cannot be deconstructed once built. However, it is much tougher than normal defensive structures and gunners are completely safe from enemy fire until this structure is destroyed.
+ceteam.combatextended [non installé]	ajoutée		ThingDef	FTC_SpotterBunker_Gun.label		artillery rangefinder
+ceteam.combatextended [non installé]	ajoutée		ThingDef	FTC_SpotterBunker_Gun.description		A manned artillery rangefinder with radio. Useful to coordinate artillery strikes.\n\nUsing this on a target will mark it, removing the indirect fire penalty from any artillery pieces targeting it. Additionally, any directed fire will use the aiming accuracy and efficiency of the spotter, rather than the artillery operator to determine final accuracy.
+ceteam.combatextended [non installé]	ajoutée		ThingDef	FTC_SpotterBunker_Gun.verbs.Verb_MarkForArtillery.label		artillery rangefinder
+ceteam.combatextended [non installé]	différent		ThingDef	FTC_Mortar_Bunker.label	mortar bunker	81mm mortar bunker
+ceteam.combatextended [non installé]	différent		ThingDef	FTC_Mortar_Bunker.description	a mortar bunker half buried beneath as a permanent fortification, Gunner can safely man the gun inside \n\n This is a permanent structure, site wisely.	An 81mm mortar mounted on a half-buried bunker.\n\nThis is a permanent structure, meaning it cannot be deconstructed once built. However, it is much tougher than normal defensive structures and gunners are completely safe from enemy fire until this structure is destroyed.
+ceteam.combatextended [non installé]	différent		ThingDef	FTC_Bunker_Mortar.label	mortar	81mm mortar turret
+ceteam.combatextended [non installé]	différent		ThingDef	FTC_Bunker_Mortar.description	a mortar mounted inside the bunker.	An 81mm mortar turret mounted on the bunker.
+ceteam.combatextended [non installé]	ajoutée		ThingDef	FTC_Bunker_Mortar.verbs.Verb_ShootMortarCE.label		81mm mortar turret
+ceteam.combatextended [non installé]	ajoutée		ThingDef	FTC_Wall_Flame.label		flamethrower citadel bunker
+ceteam.combatextended [non installé]	ajoutée		ThingDef	FTC_Wall_Flame.description		A flamethrower mounted inside a half-buried bunker.\n\nThis is a permanent structure, meaning it cannot be deconstructed once built. However, it is much tougher than normal defensive structures and gunners are completely safe from enemy fire until this structure is destroyed.\nCitadel bunkers must be placed on walls, indicated by the blue indicator.
+ceteam.combatextended [non installé]	ajoutée		ThingDef	FTC_Wall_Flame_Gun.label		flamethrower
+ceteam.combatextended [non installé]	ajoutée		ThingDef	FTC_Wall_Flame_Gun.description		A flamethrower mounted inside the bunker.
+ceteam.combatextended [non installé]	ajoutée		ThingDef	FTC_Wall_Flame_Gun.verbs.Verb_ShootCE.label		flamethrower
+ceteam.combatextended [non installé]	différent		ThingDef	FTC_Wall_MG.label	machinegun bunker	machinegun citadel bunker
+ceteam.combatextended [non installé]	différent		ThingDef	FTC_Wall_MG.description	a manned stationary machinegun bunker half buried beneath as a permanent fortification, Gunner can safely man the gun inside \n\n This is a permanent structure, site wisely.	A medium machine gun mounted inside a half-buried bunker.\n\nThis is a permanent structure, meaning it cannot be deconstructed once built. However, it is much tougher than normal defensive structures and gunners are completely safe from enemy fire until this structure is destroyed.\nCitadel bunkers must be placed on walls, indicated by the blue indicator.
+ceteam.combatextended [non installé]	différent		ThingDef	FTC_Wall_MG_Gun.label	quad machine gun	machine gun
+ceteam.combatextended [non installé]	différent		ThingDef	FTC_Wall_MG_Gun.description	four machinegun mounted inside bunker.	A 7.62x51mm machine gun mounted inside the bunker.
+ceteam.combatextended [non installé]	ajoutée		ThingDef	FTC_Wall_MG_Gun.verbs.Verb_ShootCE.label		machine gun
+ceteam.combatextended [non installé]	différent		ThingDef	FTC_Wall_AT.label	ATgun bunker	37mm AT gun citadel bunker
+ceteam.combatextended [non installé]	différent		ThingDef	FTC_Wall_AT.description	a manned stationary ATgun bunker half buried beneath as a permanent fortification, Gunner can safely man the gun inside \n\n This is a permanent structure, site wisely.	A manned, stationary 37mm anti-tank gun in a half-buried bunker.\n\nThis is a permanent structure, meaning it cannot be deconstructed once built. However, it is much tougher than normal defensive structures and gunners are completely safe from enemy fire until this structure is destroyed.\nCitadel bunkers must be placed on walls, indicated by the blue indicator.
+ceteam.combatextended [non installé]	différent		ThingDef	FTC_Wall_AT_Gun.label	anti tank cannon turret	37mm anti-tank gun
+ceteam.combatextended [non installé]	différent		ThingDef	FTC_Wall_AT_Gun.description	an anti tank cannon mounted on an armoured turret.	A 37mm anti-tank gun mounted inside the bunker.
+ceteam.combatextended [non installé]	ajoutée		ThingDef	FTC_Wall_AT_Gun.verbs.Verb_ShootCE.label		37mm anti-tank gun
+ceteam.combatextended [non installé]	différent		ThingDef	FTC_Wall_Howitzer.label	howitzer bunker	105mm howitzer citadel bunker
+ceteam.combatextended [non installé]	différent		ThingDef	FTC_Wall_Howitzer.description	a fixed artillery turret mounting on a concrete box. n\n As a turret fortification, the gunner could operate the weapon internally until it was destroyed, but could not receive direct orders.\n\n This is a permanent structure, site wisely.	A fixed 105mm artillery piece mounted on a concrete box.\n\nThis is a permanent structure, meaning it cannot be deconstructed once built. However, it is much tougher than normal defensive structures and gunners are completely safe from enemy fire until this structure is destroyed.\nCitadel bunkers must be placed on walls, indicated by the blue indicator.
+ceteam.combatextended [non installé]	différent		ThingDef	FTC_Wall_Howitzer_Turret.label	coastal artillery	105mm howitzer
+ceteam.combatextended [non installé]	différent		ThingDef	FTC_Wall_Howitzer_Turret.description	an howitzer mounted on an armoured turret.	A 105mm howitzer mounted on an armoured turret.
+ceteam.combatextended [non installé]	ajoutée		ThingDef	FTC_Wall_Howitzer_Turret.verbs.Verb_ShootMortarCE.label		105mm howitzer
+ceteam.combatextended [non installé]	ajoutée		CombatExtended.AmmoSetDef	AmmoSet_FT_Flamethrower.label		flamethrower fuel
+ceteam.combatextended [non installé]	ajoutée		ThingDef	Bullet_FT_Flamethrower_Napalm.label		jellied chemfuel stream
+ceteam.combatextended [non installé]	ajoutée		ThingDef	Bullet_FT_Flamethrower_Prometheum.label		jellied prometheum stream
+ceteam.combatextended [non installé]	ajoutée		ThingDef	Bullet_FT_Flamethrower_Bioferrite.label		infused chemfuel stream
+ceteam.combatextended [non installé]	différent		ThingDef	FTC_Katyusha_Turret.description	A manned, stationary rocket artillery launcher with eight rails, each mounting two rockets. Capable of firing a sixteen-rocket salvo in a single launch. However, it's far from accurate and consumes a huge amount of chemfuel each time it fires.	A crew-served, stationary rocket artillery system featuring eight launch rails with dual-rocket mounts. Fires a sixteen-rocket saturation salvo before requiring a full reload.
+ceteam.combatextended [non installé]	différent		ThingDef	FTC_Katyusha_Gun.description	A rail-mounted rocket launcher that lobs explosive shells over walls. Extremely inaccurate, but capable of delivering devastating saturation fire.	Rail-mounted rocket launcher for indirect fire. Highly inaccurate, but devastating in large salvos.
+ceteam.combatextended [non installé]	ajoutée		ThingDef	FTC_Katyusha_Gun.verbs.Verb_ShootMortarCE.label		multi-railed rocket launcher
+ceteam.combatextended [non installé]	différent		ThingDef	FTC_TurretTwinHeavyFlak.label	Twin Heavy flak gun	twin heavy flak gun
+ceteam.combatextended [non installé]	différent		ThingDef	FTC_TurretTwinHeavyFlak.description	A pair of high caliber flak been lay flat to engage ground target.	>A large bunker mounted with twin-mounted, old school heavy anti-aircraft guns. Ineffective against modern aviation but still popular in pre-industrial worlds against hardened targets like bunkers and vehicles.\n\nThis is a permanent structure, meaning it cannot be deconstructed once built. However, it is much tougher than normal defensive structures and gunners are completely safe from enemy fire until this structure is destroyed.
+ceteam.combatextended [non installé]	différent		ThingDef	FTC_Gun_TurretTwinHeavyFlak.label	Twin Heavy Flak gun	twin heavy flak gun
+ceteam.combatextended [non installé]	différent		ThingDef	FTC_Gun_TurretTwinHeavyFlak.description	A pair of high caliber flak cannon lay flat to engage ground target.	Twin-mounted 128mm Flak cannons mounted on a large bunker.
+ceteam.combatextended [non installé]	ajoutée		ThingDef	FTC_Gun_TurretTwinHeavyFlak.verbs.Verb_ShootCE.label		twin heavy flak gun
+ceteam.combatextended [non installé]	différent		ThingDef	FTC_TwinMG_Turret.label	machinegun turret	twin machinegun turret bunker
+ceteam.combatextended [non installé]	différent		ThingDef	FTC_TwinMG_Turret.description	a fixed machine gun turret mounting on a half-buried concrete box. n\n As a turret fortification, the gunner could operate the weapon internally until it was destroyed, but could not receive direct orders.\n\n This is a permanent structure, site wisely.	A twin-linked machinegun turret mounted on a half-buried bunker.\n\nThis is a permanent structure, meaning it cannot be deconstructed once built. However, it is much tougher than normal defensive structures and gunners are completely safe from enemy fire until this structure is destroyed.
+ceteam.combatextended [non installé]	différent		ThingDef	FTC_TwinMG_Gun.label	machine gun turret	twin machine gun
+ceteam.combatextended [non installé]	différent		ThingDef	FTC_TwinMG_Gun.description	Twin machine gun mounted on an armoured turret.	Twin-linked machine gun mounted on an armoured turret.
+ceteam.combatextended [non installé]	ajoutée		ThingDef	FTC_TwinMG_Gun.verbs.Verb_ShootCE.label		twin machine gun
+ceteam.combatextended [non installé]	différent		ThingDef	FTC_Autocannon_Turret.label	autocannon turret	autocannon turret bunker
+ceteam.combatextended [non installé]	différent		ThingDef	FTC_Autocannon_Turret.description	a fixed autocannon gun turret mounting on a half-buried concrete box. n\n As a turret fortification, the gunner could operate the weapon internally until it was destroyed, but could not receive direct orders.\n\n This is a permanent structure, site wisely.	A single barrel autocannon turret mounted on a half-buried bunker.\n\nThis is a permanent structure, meaning it cannot be deconstructed once built. However, it is much tougher than normal defensive structures and gunners are completely safe from enemy fire until this structure is destroyed.
+ceteam.combatextended [non installé]	différent		ThingDef	FTC_Autocannon_Gun.label	autocannon turret	autocannon
+ceteam.combatextended [non installé]	différent		ThingDef	FTC_Autocannon_Gun.description	an autocannon mounted on an armoured turret.	A 20mm autocannon mounted on an armoured turret.
+ceteam.combatextended [non installé]	ajoutée		ThingDef	FTC_Autocannon_Gun.verbs.Verb_ShootCE.label		autocannon
+ceteam.combatextended [non installé]	retirée		ThingDef	FTC_Bunker_Turret.comps.CompRefuelable.fuelLabel	Shots until ammo exhaust	
+ceteam.combatextended [non installé]	retirée		ThingDef	FTC_Bunker_Turret.comps.CompRefuelable.fuelGizmoLabel	Ammunition	
+ceteam.combatextended [non installé]	retirée		ThingDef	FTC_Bunker_Turret.comps.CompRefuelable.outOfFuelMessage	Cannot shoot: Needs ammo	
+ceteam.combatextended [non installé]	retirée		ThingDef	FTC_Bunker_Gun.verbs.Verb_Shoot.label	quad machine gun	
+ceteam.combatextended [non installé]	retirée		ThingDef	FTC_Autocannon_Bunker.comps.CompRefuelable.fuelLabel	Shots until barrel change	
+ceteam.combatextended [non installé]	retirée		ThingDef	FTC_Autocannon_Bunker.comps.CompRefuelable.fuelGizmoLabel	Barrel durability	
+ceteam.combatextended [non installé]	retirée		ThingDef	FTC_Autocannon_Bunker.comps.CompRefuelable.outOfFuelMessage	Cannot shoot: Needs new reinforced barrel	
+ceteam.combatextended [non installé]	retirée		ThingDef	FTC_Autocannon_Bunker_Gun.verbs.Verb_Shoot.label	autocannon bunker gun	
+ceteam.combatextended [non installé]	retirée		ThingDef	FTC_AntiTank_Turret.comps.CompRefuelable.fuelLabel	Shots until barrel change	
+ceteam.combatextended [non installé]	retirée		ThingDef	FTC_AntiTank_Turret.comps.CompRefuelable.fuelGizmoLabel	Barrel durability	
+ceteam.combatextended [non installé]	retirée		ThingDef	FTC_AntiTank_Turret.comps.CompRefuelable.outOfFuelMessage	Cannot shoot: Needs new reinforced barrel	
+ceteam.combatextended [non installé]	retirée		ThingDef	FTC_AntiTank_Gun.verbs.Verb_Shoot.label	anti tank cannon turret	
+ceteam.combatextended [non installé]	retirée		ThingDef	FTC_Batterey_Turret.comps.CompRefuelable.fuelLabel	Shots until barrel change	
+ceteam.combatextended [non installé]	retirée		ThingDef	FTC_Batterey_Turret.comps.CompRefuelable.fuelGizmoLabel	Barrel durability	
+ceteam.combatextended [non installé]	retirée		ThingDef	FTC_Batterey_Turret.comps.CompRefuelable.outOfFuelMessage	Cannot shoot: Needs new reinforced barrel	
+ceteam.combatextended [non installé]	retirée		ThingDef	FTC_Batterey_Gun.verbs.Verb_Shoot.label	coastal artillery	
+ceteam.combatextended [non installé]	retirée		ThingDef	FT_Bullet_BatteryShell.label	heavy explosive shell	
+ceteam.combatextended [non installé]	retirée		ThingDef	FTC_Mortar_Bunker.comps.CompRefuelable.fuelLabel	Shots until barrel change	
+ceteam.combatextended [non installé]	retirée		ThingDef	FTC_Mortar_Bunker.comps.CompRefuelable.fuelGizmoLabel	Barrel durability	
+ceteam.combatextended [non installé]	retirée		ThingDef	FTC_Mortar_Bunker.comps.CompRefuelable.outOfFuelMessage	Cannot shoot: Needs new reinforced barrel	
+ceteam.combatextended [non installé]	retirée		ThingDef	FTC_Bunker_Mortar.verbs.Verb_Shoot.label	mortar	
+ceteam.combatextended [non installé]	retirée		ThingDef	FT_Bunker_MortarShell.label	heavy explosive shell	
+ceteam.combatextended [non installé]	retirée		ThingDef	FTC_Wall_MG.comps.CompRefuelable.fuelLabel	Shots until ammo exhaust	
+ceteam.combatextended [non installé]	retirée		ThingDef	FTC_Wall_MG.comps.CompRefuelable.fuelGizmoLabel	Ammunition	
+ceteam.combatextended [non installé]	retirée		ThingDef	FTC_Wall_MG.comps.CompRefuelable.outOfFuelMessage	Cannot shoot: Needs ammo	
+ceteam.combatextended [non installé]	retirée		ThingDef	FTC_Wall_MG_Gun.verbs.Verb_Shoot.label	quad machine gun	
+ceteam.combatextended [non installé]	retirée		ThingDef	FTC_Wall_AT.comps.CompRefuelable.fuelLabel	Shots until barrel change	
+ceteam.combatextended [non installé]	retirée		ThingDef	FTC_Wall_AT.comps.CompRefuelable.fuelGizmoLabel	Barrel durability	
+ceteam.combatextended [non installé]	retirée		ThingDef	FTC_Wall_AT.comps.CompRefuelable.outOfFuelMessage	Cannot shoot: Needs new reinforced barrel	
+ceteam.combatextended [non installé]	retirée		ThingDef	FTC_Wall_AT_Gun.verbs.Verb_Shoot.label	anti tank cannon turret	
+ceteam.combatextended [non installé]	retirée		ThingDef	FTC_Wall_Howitzer.comps.CompRefuelable.fuelLabel	Shots until barrel change	
+ceteam.combatextended [non installé]	retirée		ThingDef	FTC_Wall_Howitzer.comps.CompRefuelable.fuelGizmoLabel	Barrel durability	
+ceteam.combatextended [non installé]	retirée		ThingDef	FTC_Wall_Howitzer.comps.CompRefuelable.outOfFuelMessage	Cannot shoot: Needs new reinforced barrel	
+ceteam.combatextended [non installé]	retirée		ThingDef	FTC_Wall_Howitzer_Turret.verbs.Verb_Shoot.label	coastal artillery	
+ceteam.combatextended [non installé]	retirée		ThingDef	FT_Test_HowitzerShell_AB.label	heavy explosive shell air burst	
+ceteam.combatextended [non installé]	retirée		ThingDef	FT_Bunker_HowitzerShell.label	heavy explosive shell	
+ceteam.combatextended [non installé]	retirée		ThingDef	FTC_Katyusha_Turret.comps.CompRefuelable.fuelLabel	Shots until no propellant	
+ceteam.combatextended [non installé]	retirée		ThingDef	FTC_Katyusha_Turret.comps.CompRefuelable.fuelGizmoLabel	propellant amount	
+ceteam.combatextended [non installé]	retirée		ThingDef	FTC_Katyusha_Turret.comps.CompRefuelable.outOfFuelMessage	Cannot shoot: Needs more propellant	
+ceteam.combatextended [non installé]	retirée		ThingDef	FTC_Katyusha_Gun.verbs.Verb_MultiShoot.label	multi-railed rocket launcher	
+ceteam.combatextended [non installé]	retirée		ThingDef	FTC_TurretTwinHeavyFlak.comps.CompRefuelable.fuelLabel	Shots until barrel change	
+ceteam.combatextended [non installé]	retirée		ThingDef	FTC_TurretTwinHeavyFlak.comps.CompRefuelable.fuelGizmoLabel	Barrel durability	
+ceteam.combatextended [non installé]	retirée		ThingDef	FTC_TurretTwinHeavyFlak.comps.CompRefuelable.outOfFuelMessage	Cannot shoot: Needs new reinforced barrel	
+ceteam.combatextended [non installé]	retirée		ThingDef	FTC_Gun_TurretTwinHeavyFlak.verbs.Verb_Shoot.label	Twin Heavy Flak gun	
+ceteam.combatextended [non installé]	retirée		ThingDef	FTC_TwinMG_Turret.comps.CompRefuelable.fuelLabel	Shots until barrel change	
+ceteam.combatextended [non installé]	retirée		ThingDef	FTC_TwinMG_Turret.comps.CompRefuelable.fuelGizmoLabel	Barrel durability	
+ceteam.combatextended [non installé]	retirée		ThingDef	FTC_TwinMG_Turret.comps.CompRefuelable.outOfFuelMessage	Cannot shoot: Out of ammo	
+ceteam.combatextended [non installé]	retirée		ThingDef	FTC_TwinMG_Gun.verbs.Verb_Shoot.label	machine gun turret	
+ceteam.combatextended [non installé]	retirée		ThingDef	FTC_Autocannon_Turret.comps.CompRefuelable.fuelLabel	Shots until barrel change	
+ceteam.combatextended [non installé]	retirée		ThingDef	FTC_Autocannon_Turret.comps.CompRefuelable.fuelGizmoLabel	Barrel durability	
+ceteam.combatextended [non installé]	retirée		ThingDef	FTC_Autocannon_Turret.comps.CompRefuelable.outOfFuelMessage	Cannot shoot: Needs new barrels	
+ceteam.combatextended [non installé]	retirée		ThingDef	FTC_Autocannon_Gun.verbs.Verb_Shoot.label	autocannon turret	
+Alpha Animals (sarg.alphaanimals)	ajoutée		ScenarioDef	FTC_LostFortress.scenario.parts.GameStartDialog.text		everything seems new, machines, weapons, and there is even fuel and medicine in the stockpile, just like someone was still here a week ago.\n\n the trace of the former owner is unknown, left over the ending of an untold story to us with many mysteries. but one thing can be sure, the story of us starts here.
+Alpha Animals (sarg.alphaanimals)	ajoutée		ScenarioDef	FTC_LostFortress.scenario.parts.VFEC_AddStartingStructure.structureLabel		An abandoned Bunker
+Alpha Animals (sarg.alphaanimals)	ajoutée		ScenarioDef	FTC_LostFortress.scenario.summary		A group of stray refugees. and a newly abandoned bunker.
+Alpha Animals (sarg.alphaanimals)	ajoutée		ScenarioDef	FTC_LostFortress.label		Abandoned frontline
+Alpha Animals (sarg.alphaanimals)	ajoutée		ScenarioDef	FTC_LostFortress.description		You and the other two discovered this bunker while searching for a place to settle, the facility inside were relatively intact. No matter why the bunker was abandoned, you all decided to settle it here.
+Alpha Animals (sarg.alphaanimals)	ajoutée		ScenarioDef	FTC_LostFortress.scenario.name		Abandoned frontline
+Alpha Animals (sarg.alphaanimals)	ajoutée		ScenarioDef	FTC_LostFortress.scenario.description		You and the other two discovered this bunker while searching for a place to settle, the facility inside were relatively intact. No matter why the bunker was abandoned, you all decided to settle it here.
+Alpha Animals (sarg.alphaanimals)	ajoutée		ThingDef	FTC_Wall_Flame.label		flamethrower bunker
+Alpha Animals (sarg.alphaanimals)	ajoutée		ThingDef	FTC_Wall_Flame.description		a manned stationary flame thrower bunker half buried beneath as a permanent fortification, Gunner can safely man the gun inside \n\n This is a permanent structure, site wisely.
+Alpha Animals (sarg.alphaanimals)	ajoutée		ThingDef	FTC_Wall_Flame.comps.CompRefuelable.fuelLabel		Shots until ammo exhaust
+Alpha Animals (sarg.alphaanimals)	ajoutée		ThingDef	FTC_Wall_Flame.comps.CompRefuelable.fuelGizmoLabel		Ammunition
+Alpha Animals (sarg.alphaanimals)	ajoutée		ThingDef	FTC_Wall_Flame.comps.CompRefuelable.outOfFuelMessage		Cannot shoot: Needs ammo
+Alpha Animals (sarg.alphaanimals)	ajoutée		ThingDef	FTC_Wall_Flame_Gun.label		flame thrower
+Alpha Animals (sarg.alphaanimals)	ajoutée		ThingDef	FTC_Wall_Flame_Gun.description		flame thrower mounted inside the bunker.
+Alpha Animals (sarg.alphaanimals)	ajoutée		ThingDef	FTC_Wall_Flame_Gun.verbs.Verb_Shoot.label		flame thrower
+Alpha Animals (sarg.alphaanimals)	ajoutée		ThingDef	FT_Bullet_InfernoSpewer.label		inferno spewer shot
+Vanilla Genetics Expanded (vanillaexpanded.vgeneticse)	ajoutée		ScenarioDef	FTC_LostFortress.scenario.parts.GameStartDialog.text		everything seems new, machines, weapons, and there is even fuel and medicine in the stockpile, just like someone was still here a week ago.\n\n the trace of the former owner is unknown, left over the ending of an untold story to us with many mysteries. but one thing can be sure, the story of us starts here.
+Vanilla Genetics Expanded (vanillaexpanded.vgeneticse)	ajoutée		ScenarioDef	FTC_LostFortress.scenario.parts.VFEC_AddStartingStructure.structureLabel		An abandoned Bunker
+Vanilla Genetics Expanded (vanillaexpanded.vgeneticse)	ajoutée		ScenarioDef	FTC_LostFortress.scenario.summary		A group of stray refugees. and a newly abandoned bunker.
+Vanilla Genetics Expanded (vanillaexpanded.vgeneticse)	ajoutée		ScenarioDef	FTC_LostFortress.label		Abandoned frontline
+Vanilla Genetics Expanded (vanillaexpanded.vgeneticse)	ajoutée		ScenarioDef	FTC_LostFortress.description		You and the other two discovered this bunker while searching for a place to settle, the facility inside were relatively intact. No matter why the bunker was abandoned, you all decided to settle it here.
+Vanilla Genetics Expanded (vanillaexpanded.vgeneticse)	ajoutée		ScenarioDef	FTC_LostFortress.scenario.name		Abandoned frontline
+Vanilla Genetics Expanded (vanillaexpanded.vgeneticse)	ajoutée		ScenarioDef	FTC_LostFortress.scenario.description		You and the other two discovered this bunker while searching for a place to settle, the facility inside were relatively intact. No matter why the bunker was abandoned, you all decided to settle it here.
+Vanilla Genetics Expanded (vanillaexpanded.vgeneticse)	ajoutée		ThingDef	FTC_Wall_Flame.label		flamethrower bunker
+Vanilla Genetics Expanded (vanillaexpanded.vgeneticse)	ajoutée		ThingDef	FTC_Wall_Flame.description		a manned stationary flame thrower bunker half buried beneath as a permanent fortification, Gunner can safely man the gun inside \n\n This is a permanent structure, site wisely.
+Vanilla Genetics Expanded (vanillaexpanded.vgeneticse)	ajoutée		ThingDef	FTC_Wall_Flame.comps.CompRefuelable.fuelLabel		Shots until ammo exhaust
+Vanilla Genetics Expanded (vanillaexpanded.vgeneticse)	ajoutée		ThingDef	FTC_Wall_Flame.comps.CompRefuelable.fuelGizmoLabel		Ammunition
+Vanilla Genetics Expanded (vanillaexpanded.vgeneticse)	ajoutée		ThingDef	FTC_Wall_Flame.comps.CompRefuelable.outOfFuelMessage		Cannot shoot: Needs ammo
+Vanilla Genetics Expanded (vanillaexpanded.vgeneticse)	ajoutée		ThingDef	FTC_Wall_Flame_Gun.label		flame thrower
+Vanilla Genetics Expanded (vanillaexpanded.vgeneticse)	ajoutée		ThingDef	FTC_Wall_Flame_Gun.description		flame thrower mounted inside the bunker.
+Vanilla Genetics Expanded (vanillaexpanded.vgeneticse)	ajoutée		ThingDef	FTC_Wall_Flame_Gun.verbs.Verb_Shoot.label		flame thrower
+Vanilla Genetics Expanded (vanillaexpanded.vgeneticse)	ajoutée		ThingDef	FT_Bullet_InfernoSpewer.label		inferno spewer shot
+Vanilla Events Expanded (vanillaexpanded.vee)	ajoutée		ScenarioDef	FTC_LostFortress.scenario.parts.GameStartDialog.text		everything seems new, machines, weapons, and there is even fuel and medicine in the stockpile, just like someone was still here a week ago.\n\n the trace of the former owner is unknown, left over the ending of an untold story to us with many mysteries. but one thing can be sure, the story of us starts here.
+Vanilla Events Expanded (vanillaexpanded.vee)	ajoutée		ScenarioDef	FTC_LostFortress.scenario.parts.VFEC_AddStartingStructure.structureLabel		An abandoned Bunker
+Vanilla Events Expanded (vanillaexpanded.vee)	ajoutée		ScenarioDef	FTC_LostFortress.scenario.summary		A group of stray refugees. and a newly abandoned bunker.
+Vanilla Events Expanded (vanillaexpanded.vee)	ajoutée		ScenarioDef	FTC_LostFortress.label		Abandoned frontline
+Vanilla Events Expanded (vanillaexpanded.vee)	ajoutée		ScenarioDef	FTC_LostFortress.description		You and the other two discovered this bunker while searching for a place to settle, the facility inside were relatively intact. No matter why the bunker was abandoned, you all decided to settle it here.
+Vanilla Events Expanded (vanillaexpanded.vee)	ajoutée		ScenarioDef	FTC_LostFortress.scenario.name		Abandoned frontline
+Vanilla Events Expanded (vanillaexpanded.vee)	ajoutée		ScenarioDef	FTC_LostFortress.scenario.description		You and the other two discovered this bunker while searching for a place to settle, the facility inside were relatively intact. No matter why the bunker was abandoned, you all decided to settle it here.
+Vanilla Events Expanded (vanillaexpanded.vee)	ajoutée		ThingDef	FTC_Wall_Flame.label		flamethrower bunker
+Vanilla Events Expanded (vanillaexpanded.vee)	ajoutée		ThingDef	FTC_Wall_Flame.description		a manned stationary flame thrower bunker half buried beneath as a permanent fortification, Gunner can safely man the gun inside \n\n This is a permanent structure, site wisely.
+Vanilla Events Expanded (vanillaexpanded.vee)	ajoutée		ThingDef	FTC_Wall_Flame.comps.CompRefuelable.fuelLabel		Shots until ammo exhaust
+Vanilla Events Expanded (vanillaexpanded.vee)	ajoutée		ThingDef	FTC_Wall_Flame.comps.CompRefuelable.fuelGizmoLabel		Ammunition
+Vanilla Events Expanded (vanillaexpanded.vee)	ajoutée		ThingDef	FTC_Wall_Flame.comps.CompRefuelable.outOfFuelMessage		Cannot shoot: Needs ammo
+Vanilla Events Expanded (vanillaexpanded.vee)	ajoutée		ThingDef	FTC_Wall_Flame_Gun.label		flame thrower
+Vanilla Events Expanded (vanillaexpanded.vee)	ajoutée		ThingDef	FTC_Wall_Flame_Gun.description		flame thrower mounted inside the bunker.
+Vanilla Events Expanded (vanillaexpanded.vee)	ajoutée		ThingDef	FTC_Wall_Flame_Gun.verbs.Verb_Shoot.label		flame thrower
+Vanilla Events Expanded (vanillaexpanded.vee)	ajoutée		ThingDef	FT_Bullet_InfernoSpewer.label		inferno spewer shot
+Vanilla Factions Expanded - Vikings (oskarpotocki.vfe.vikings)	ajoutée		ScenarioDef	FTC_LostFortress.scenario.parts.GameStartDialog.text		everything seems new, machines, weapons, and there is even fuel and medicine in the stockpile, just like someone was still here a week ago.\n\n the trace of the former owner is unknown, left over the ending of an untold story to us with many mysteries. but one thing can be sure, the story of us starts here.
+Vanilla Factions Expanded - Vikings (oskarpotocki.vfe.vikings)	ajoutée		ScenarioDef	FTC_LostFortress.scenario.parts.VFEC_AddStartingStructure.structureLabel		An abandoned Bunker
+Vanilla Factions Expanded - Vikings (oskarpotocki.vfe.vikings)	ajoutée		ScenarioDef	FTC_LostFortress.scenario.summary		A group of stray refugees. and a newly abandoned bunker.
+Vanilla Factions Expanded - Vikings (oskarpotocki.vfe.vikings)	ajoutée		ScenarioDef	FTC_LostFortress.label		Abandoned frontline
+Vanilla Factions Expanded - Vikings (oskarpotocki.vfe.vikings)	ajoutée		ScenarioDef	FTC_LostFortress.description		You and the other two discovered this bunker while searching for a place to settle, the facility inside were relatively intact. No matter why the bunker was abandoned, you all decided to settle it here.
+Vanilla Factions Expanded - Vikings (oskarpotocki.vfe.vikings)	ajoutée		ScenarioDef	FTC_LostFortress.scenario.name		Abandoned frontline
+Vanilla Factions Expanded - Vikings (oskarpotocki.vfe.vikings)	ajoutée		ScenarioDef	FTC_LostFortress.scenario.description		You and the other two discovered this bunker while searching for a place to settle, the facility inside were relatively intact. No matter why the bunker was abandoned, you all decided to settle it here.
+Vanilla Factions Expanded - Vikings (oskarpotocki.vfe.vikings)	ajoutée		ThingDef	FTC_Wall_Flame.label		flamethrower bunker
+Vanilla Factions Expanded - Vikings (oskarpotocki.vfe.vikings)	ajoutée		ThingDef	FTC_Wall_Flame.description		a manned stationary flame thrower bunker half buried beneath as a permanent fortification, Gunner can safely man the gun inside \n\n This is a permanent structure, site wisely.
+Vanilla Factions Expanded - Vikings (oskarpotocki.vfe.vikings)	ajoutée		ThingDef	FTC_Wall_Flame.comps.CompRefuelable.fuelLabel		Shots until ammo exhaust
+Vanilla Factions Expanded - Vikings (oskarpotocki.vfe.vikings)	ajoutée		ThingDef	FTC_Wall_Flame.comps.CompRefuelable.fuelGizmoLabel		Ammunition
+Vanilla Factions Expanded - Vikings (oskarpotocki.vfe.vikings)	ajoutée		ThingDef	FTC_Wall_Flame.comps.CompRefuelable.outOfFuelMessage		Cannot shoot: Needs ammo
+Vanilla Factions Expanded - Vikings (oskarpotocki.vfe.vikings)	ajoutée		ThingDef	FTC_Wall_Flame_Gun.label		flame thrower
+Vanilla Factions Expanded - Vikings (oskarpotocki.vfe.vikings)	ajoutée		ThingDef	FTC_Wall_Flame_Gun.description		flame thrower mounted inside the bunker.
+Vanilla Factions Expanded - Vikings (oskarpotocki.vfe.vikings)	ajoutée		ThingDef	FTC_Wall_Flame_Gun.verbs.Verb_Shoot.label		flame thrower
+Vanilla Factions Expanded - Vikings (oskarpotocki.vfe.vikings)	ajoutée		ThingDef	FT_Bullet_InfernoSpewer.label		inferno spewer shot
+Vanilla Cooking Expanded (vanillaexpanded.vcooke)	ajoutée		ScenarioDef	FTC_LostFortress.scenario.parts.GameStartDialog.text		everything seems new, machines, weapons, and there is even fuel and medicine in the stockpile, just like someone was still here a week ago.\n\n the trace of the former owner is unknown, left over the ending of an untold story to us with many mysteries. but one thing can be sure, the story of us starts here.
+Vanilla Cooking Expanded (vanillaexpanded.vcooke)	ajoutée		ScenarioDef	FTC_LostFortress.scenario.parts.VFEC_AddStartingStructure.structureLabel		An abandoned Bunker
+Vanilla Cooking Expanded (vanillaexpanded.vcooke)	ajoutée		ScenarioDef	FTC_LostFortress.scenario.summary		A group of stray refugees. and a newly abandoned bunker.
+Vanilla Cooking Expanded (vanillaexpanded.vcooke)	ajoutée		ScenarioDef	FTC_LostFortress.label		Abandoned frontline
+Vanilla Cooking Expanded (vanillaexpanded.vcooke)	ajoutée		ScenarioDef	FTC_LostFortress.description		You and the other two discovered this bunker while searching for a place to settle, the facility inside were relatively intact. No matter why the bunker was abandoned, you all decided to settle it here.
+Vanilla Cooking Expanded (vanillaexpanded.vcooke)	ajoutée		ScenarioDef	FTC_LostFortress.scenario.name		Abandoned frontline
+Vanilla Cooking Expanded (vanillaexpanded.vcooke)	ajoutée		ScenarioDef	FTC_LostFortress.scenario.description		You and the other two discovered this bunker while searching for a place to settle, the facility inside were relatively intact. No matter why the bunker was abandoned, you all decided to settle it here.
+Vanilla Cooking Expanded (vanillaexpanded.vcooke)	ajoutée		ThingDef	FTC_Wall_Flame.label		flamethrower bunker
+Vanilla Cooking Expanded (vanillaexpanded.vcooke)	ajoutée		ThingDef	FTC_Wall_Flame.description		a manned stationary flame thrower bunker half buried beneath as a permanent fortification, Gunner can safely man the gun inside \n\n This is a permanent structure, site wisely.
+Vanilla Cooking Expanded (vanillaexpanded.vcooke)	ajoutée		ThingDef	FTC_Wall_Flame.comps.CompRefuelable.fuelLabel		Shots until ammo exhaust
+Vanilla Cooking Expanded (vanillaexpanded.vcooke)	ajoutée		ThingDef	FTC_Wall_Flame.comps.CompRefuelable.fuelGizmoLabel		Ammunition
+Vanilla Cooking Expanded (vanillaexpanded.vcooke)	ajoutée		ThingDef	FTC_Wall_Flame.comps.CompRefuelable.outOfFuelMessage		Cannot shoot: Needs ammo
+Vanilla Cooking Expanded (vanillaexpanded.vcooke)	ajoutée		ThingDef	FTC_Wall_Flame_Gun.label		flame thrower
+Vanilla Cooking Expanded (vanillaexpanded.vcooke)	ajoutée		ThingDef	FTC_Wall_Flame_Gun.description		flame thrower mounted inside the bunker.
+Vanilla Cooking Expanded (vanillaexpanded.vcooke)	ajoutée		ThingDef	FTC_Wall_Flame_Gun.verbs.Verb_Shoot.label		flame thrower
+Vanilla Cooking Expanded (vanillaexpanded.vcooke)	ajoutée		ThingDef	FT_Bullet_InfernoSpewer.label		inferno spewer shot
+Vanilla Expanded Framework (oskarpotocki.vanillafactionsexpanded.core)	ajoutée		ScenarioDef	FTC_LostFortress.scenario.parts.GameStartDialog.text		everything seems new, machines, weapons, and there is even fuel and medicine in the stockpile, just like someone was still here a week ago.\n\n the trace of the former owner is unknown, left over the ending of an untold story to us with many mysteries. but one thing can be sure, the story of us starts here.
+Vanilla Expanded Framework (oskarpotocki.vanillafactionsexpanded.core)	ajoutée		ScenarioDef	FTC_LostFortress.scenario.parts.VFEC_AddStartingStructure.structureLabel		An abandoned Bunker
+Vanilla Expanded Framework (oskarpotocki.vanillafactionsexpanded.core)	ajoutée		ScenarioDef	FTC_LostFortress.scenario.summary		A group of stray refugees. and a newly abandoned bunker.
+Vanilla Expanded Framework (oskarpotocki.vanillafactionsexpanded.core)	ajoutée		ScenarioDef	FTC_LostFortress.label		Abandoned frontline
+Vanilla Expanded Framework (oskarpotocki.vanillafactionsexpanded.core)	ajoutée		ScenarioDef	FTC_LostFortress.description		You and the other two discovered this bunker while searching for a place to settle, the facility inside were relatively intact. No matter why the bunker was abandoned, you all decided to settle it here.
+Vanilla Expanded Framework (oskarpotocki.vanillafactionsexpanded.core)	ajoutée		ScenarioDef	FTC_LostFortress.scenario.name		Abandoned frontline
+Vanilla Expanded Framework (oskarpotocki.vanillafactionsexpanded.core)	ajoutée		ScenarioDef	FTC_LostFortress.scenario.description		You and the other two discovered this bunker while searching for a place to settle, the facility inside were relatively intact. No matter why the bunker was abandoned, you all decided to settle it here.
+Vanilla Expanded Framework (oskarpotocki.vanillafactionsexpanded.core)	ajoutée		ThingDef	FTC_Wall_Flame.label		flamethrower bunker
+Vanilla Expanded Framework (oskarpotocki.vanillafactionsexpanded.core)	ajoutée		ThingDef	FTC_Wall_Flame.description		a manned stationary flame thrower bunker half buried beneath as a permanent fortification, Gunner can safely man the gun inside \n\n This is a permanent structure, site wisely.
+Vanilla Expanded Framework (oskarpotocki.vanillafactionsexpanded.core)	ajoutée		ThingDef	FTC_Wall_Flame.comps.CompRefuelable.fuelLabel		Shots until ammo exhaust
+Vanilla Expanded Framework (oskarpotocki.vanillafactionsexpanded.core)	ajoutée		ThingDef	FTC_Wall_Flame.comps.CompRefuelable.fuelGizmoLabel		Ammunition
+Vanilla Expanded Framework (oskarpotocki.vanillafactionsexpanded.core)	ajoutée		ThingDef	FTC_Wall_Flame.comps.CompRefuelable.outOfFuelMessage		Cannot shoot: Needs ammo
+Vanilla Expanded Framework (oskarpotocki.vanillafactionsexpanded.core)	ajoutée		ThingDef	FTC_Wall_Flame_Gun.label		flame thrower
+Vanilla Expanded Framework (oskarpotocki.vanillafactionsexpanded.core)	ajoutée		ThingDef	FTC_Wall_Flame_Gun.description		flame thrower mounted inside the bunker.
+Vanilla Expanded Framework (oskarpotocki.vanillafactionsexpanded.core)	ajoutée		ThingDef	FTC_Wall_Flame_Gun.verbs.Verb_Shoot.label		flame thrower
+Vanilla Expanded Framework (oskarpotocki.vanillafactionsexpanded.core)	ajoutée		ThingDef	FT_Bullet_InfernoSpewer.label		inferno spewer shot
+Vanilla Furniture Expanded - Security (vanillaexpanded.vfesecurity)	ajoutée		ScenarioDef	FTC_LostFortress.scenario.parts.GameStartDialog.text		everything seems new, machines, weapons, and there is even fuel and medicine in the stockpile, just like someone was still here a week ago.\n\n the trace of the former owner is unknown, left over the ending of an untold story to us with many mysteries. but one thing can be sure, the story of us starts here.
+Vanilla Furniture Expanded - Security (vanillaexpanded.vfesecurity)	ajoutée		ScenarioDef	FTC_LostFortress.scenario.parts.VFEC_AddStartingStructure.structureLabel		An abandoned Bunker
+Vanilla Furniture Expanded - Security (vanillaexpanded.vfesecurity)	ajoutée		ScenarioDef	FTC_LostFortress.scenario.summary		A group of stray refugees. and a newly abandoned bunker.
+Vanilla Furniture Expanded - Security (vanillaexpanded.vfesecurity)	ajoutée		ScenarioDef	FTC_LostFortress.label		Abandoned frontline
+Vanilla Furniture Expanded - Security (vanillaexpanded.vfesecurity)	ajoutée		ScenarioDef	FTC_LostFortress.description		You and the other two discovered this bunker while searching for a place to settle, the facility inside were relatively intact. No matter why the bunker was abandoned, you all decided to settle it here.
+Vanilla Furniture Expanded - Security (vanillaexpanded.vfesecurity)	ajoutée		ScenarioDef	FTC_LostFortress.scenario.name		Abandoned frontline
+Vanilla Furniture Expanded - Security (vanillaexpanded.vfesecurity)	ajoutée		ScenarioDef	FTC_LostFortress.scenario.description		You and the other two discovered this bunker while searching for a place to settle, the facility inside were relatively intact. No matter why the bunker was abandoned, you all decided to settle it here.
+Vanilla Furniture Expanded - Security (vanillaexpanded.vfesecurity)	ajoutée		ThingDef	FTC_Wall_Flame.label		flamethrower bunker
+Vanilla Furniture Expanded - Security (vanillaexpanded.vfesecurity)	ajoutée		ThingDef	FTC_Wall_Flame.description		a manned stationary flame thrower bunker half buried beneath as a permanent fortification, Gunner can safely man the gun inside \n\n This is a permanent structure, site wisely.
+Vanilla Furniture Expanded - Security (vanillaexpanded.vfesecurity)	ajoutée		ThingDef	FTC_Wall_Flame.comps.CompRefuelable.fuelLabel		Shots until ammo exhaust
+Vanilla Furniture Expanded - Security (vanillaexpanded.vfesecurity)	ajoutée		ThingDef	FTC_Wall_Flame.comps.CompRefuelable.fuelGizmoLabel		Ammunition
+Vanilla Furniture Expanded - Security (vanillaexpanded.vfesecurity)	ajoutée		ThingDef	FTC_Wall_Flame.comps.CompRefuelable.outOfFuelMessage		Cannot shoot: Needs ammo
+Vanilla Furniture Expanded - Security (vanillaexpanded.vfesecurity)	ajoutée		ThingDef	FTC_Wall_Flame_Gun.label		flame thrower
+Vanilla Furniture Expanded - Security (vanillaexpanded.vfesecurity)	ajoutée		ThingDef	FTC_Wall_Flame_Gun.description		flame thrower mounted inside the bunker.
+Vanilla Furniture Expanded - Security (vanillaexpanded.vfesecurity)	ajoutée		ThingDef	FTC_Wall_Flame_Gun.verbs.Verb_Shoot.label		flame thrower
+Vanilla Furniture Expanded - Security (vanillaexpanded.vfesecurity)	ajoutée		ThingDef	FT_Bullet_InfernoSpewer.label		inferno spewer shot
+Fortification Industrial -Nuclear Dawn (aoba.fortress.industrial.nucleardawn)	ajoutée		ScenarioDef	FTC_LostFortress.scenario.parts.GameStartDialog.text		everything seems new, machines, weapons, and there is even fuel and medicine in the stockpile, just like someone was still here a week ago.\n\n the trace of the former owner is unknown, left over the ending of an untold story to us with many mysteries. but one thing can be sure, the story of us starts here.
+Fortification Industrial -Nuclear Dawn (aoba.fortress.industrial.nucleardawn)	ajoutée		ScenarioDef	FTC_LostFortress.scenario.parts.VFEC_AddStartingStructure.structureLabel		An abandoned Bunker
+Fortification Industrial -Nuclear Dawn (aoba.fortress.industrial.nucleardawn)	ajoutée		ScenarioDef	FTC_LostFortress.scenario.summary		A group of stray refugees. and a newly abandoned bunker.
+Fortification Industrial -Nuclear Dawn (aoba.fortress.industrial.nucleardawn)	ajoutée		ScenarioDef	FTC_LostFortress.label		Abandoned frontline
+Fortification Industrial -Nuclear Dawn (aoba.fortress.industrial.nucleardawn)	ajoutée		ScenarioDef	FTC_LostFortress.description		You and the other two discovered this bunker while searching for a place to settle, the facility inside were relatively intact. No matter why the bunker was abandoned, you all decided to settle it here.
+Fortification Industrial -Nuclear Dawn (aoba.fortress.industrial.nucleardawn)	ajoutée		ScenarioDef	FTC_LostFortress.scenario.name		Abandoned frontline
+Fortification Industrial -Nuclear Dawn (aoba.fortress.industrial.nucleardawn)	ajoutée		ScenarioDef	FTC_LostFortress.scenario.description		You and the other two discovered this bunker while searching for a place to settle, the facility inside were relatively intact. No matter why the bunker was abandoned, you all decided to settle it here.
+Fortification Industrial -Nuclear Dawn (aoba.fortress.industrial.nucleardawn)	ajoutée		ThingDef	FTC_Wall_Flame.label		flamethrower bunker
+Fortification Industrial -Nuclear Dawn (aoba.fortress.industrial.nucleardawn)	ajoutée		ThingDef	FTC_Wall_Flame.description		a manned stationary flame thrower bunker half buried beneath as a permanent fortification, Gunner can safely man the gun inside \n\n This is a permanent structure, site wisely.
+Fortification Industrial -Nuclear Dawn (aoba.fortress.industrial.nucleardawn)	ajoutée		ThingDef	FTC_Wall_Flame.comps.CompRefuelable.fuelLabel		Shots until ammo exhaust
+Fortification Industrial -Nuclear Dawn (aoba.fortress.industrial.nucleardawn)	ajoutée		ThingDef	FTC_Wall_Flame.comps.CompRefuelable.fuelGizmoLabel		Ammunition
+Fortification Industrial -Nuclear Dawn (aoba.fortress.industrial.nucleardawn)	ajoutée		ThingDef	FTC_Wall_Flame.comps.CompRefuelable.outOfFuelMessage		Cannot shoot: Needs ammo
+Fortification Industrial -Nuclear Dawn (aoba.fortress.industrial.nucleardawn)	ajoutée		ThingDef	FTC_Wall_Flame_Gun.label		flame thrower
+Fortification Industrial -Nuclear Dawn (aoba.fortress.industrial.nucleardawn)	ajoutée		ThingDef	FTC_Wall_Flame_Gun.description		flame thrower mounted inside the bunker.
+Fortification Industrial -Nuclear Dawn (aoba.fortress.industrial.nucleardawn)	ajoutée		ThingDef	FTC_Wall_Flame_Gun.verbs.Verb_Shoot.label		flame thrower
+Fortification Industrial -Nuclear Dawn (aoba.fortress.industrial.nucleardawn)	ajoutée		ThingDef	FT_Bullet_InfernoSpewer.label		inferno spewer shot
