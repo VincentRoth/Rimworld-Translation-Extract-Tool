@@ -1,14 +1,14 @@
 ﻿Mod : Many Many Many Mods Modularized - Integrations - Genetics [danzinagri.mmmm.integrations.genetics]  — version jeu 1.6
-Entrées defs : 37, Keyed : 0
+Entrées defs : 0, Keyed : 37
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Races Expanded - Phytokin, Alpha Genes, Vanilla Races Expanded - Insector, Vanilla Races Expanded - Lycanthrope, Vanilla Traits Expanded, Goji's Fantasy Race: Merren, Vanilla Quests Expanded - Ancients, Big and Small - Framework, ReGrowth 2, Vanilla Races Expanded - Saurid, Vanilla Races Expanded - Pigskin, Vanilla Races Expanded - Hussar, Vanilla Races Expanded - Archon, Biotech Expansion - Core, Vanilla Anomaly Expanded - Insanity, Fortified Features Framework, Faction - Elves
 Note : Defs du mod : 0 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 37
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 37 entrées en plus du mod seul
+Note : Variante « avec Alpha Genes (sarg.alphagenes) » (defs propres aux conditions, base = toutes conditions sauf Alpha Genes (sarg.alphagenes)) : 11 clés -> Variantes\sarg.alphagenes
 Note : Aucun dossier Languages/English/Keyed dans le mod.
+Note : Éléments de liste sans handle ajoutés par patch (index variable selon les mods) : 41 textes en 37 clés Keyed (DFP_TextPatch.xml), 37 opérations de patch par texte anglais (Patches\DFP_TextPatch.xml)
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
-    29  BigAndSmall.DefAltNamer
-     8  GeneDef
 
 == Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
   ReGrowth 2/General-Patches.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/JoyGiverDef[defName="RG_BatheJoyGiver"]/baseChance
@@ -32,6 +32,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   FacialAnimation.LidTypeDef (mod redmattis.betterprerequisites) : type introuvable, repli sur les champs usuels
   FacialAnimation.BrowTypeDef (mod redmattis.betterprerequisites) : type introuvable, repli sur les champs usuels
   VanillaPsycastsExpanded.PsycasterPathDef (mod vanillaracesexpanded.archon) : type introuvable, repli sur les champs usuels
+  VREAndroids.AndroidConvertableGenesDef (mod vanillaracesexpanded.lycanthrope) : type introuvable, repli sur les champs usuels
 
 == Avertissements ==
   ParentName introuvable : VFEI2_InsectGlide_Base (def AbilityDef/VFEI2_InsectGlide_Far_Colonists)
@@ -47,3 +48,17 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/VREA_PsychicThrow)
   ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/VREA_PsychicWarp)
   ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/VREA_PsychicLance)
+  Def BS_GeneRenamer modifiée par plusieurs mods conditionnels : variante « avec det.brawnum [non installé] » non écrite (base = sans le premier), à vérifier
+  Def BS_GeneRenamer modifiée par plusieurs mods conditionnels : variante « avec redmattis.bigsmall.core [non installé] » non écrite (base = sans le premier), à vérifier
+  Def BS_GeneRenamer modifiée par plusieurs mods conditionnels : variante « avec sov.tenmo [non installé] » non écrite (base = sans le premier), à vérifier
+  Def BS_GeneRenamer modifiée par plusieurs mods conditionnels : variante « avec Vanilla Races Expanded - Saurid (vanillaracesexpanded.saurid) » non écrite (base = sans le premier), à vérifier
+  Def BS_GeneRenamer modifiée par plusieurs mods conditionnels : variante « avec Vanilla Races Expanded - Pigskin (vanillaracesexpanded.pigskin) » non écrite (base = sans le premier), à vérifier
+  Def BS_GeneRenamer modifiée par plusieurs mods conditionnels : variante « avec Vanilla Races Expanded - Hussar (vanillaracesexpanded.hussar) » non écrite (base = sans le premier), à vérifier
+  Def BS_GeneRenamer modifiée par plusieurs mods conditionnels : variante « avec Vanilla Races Expanded - Archon (vanillaracesexpanded.archon) » non écrite (base = sans le premier), à vérifier
+  Def BS_GeneRenamer modifiée par plusieurs mods conditionnels : variante « avec rimsenal.harana [non installé] » non écrite (base = sans le premier), à vérifier
+  Passes « toutes conditions sauf » limitées à 12 : rimsenal.askbarn [non installé] et les suivants non essayés
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\GeneDef\Patches_GeneDefs_Armour.xml
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\GeneDef\Patches_GeneDefs_Effects.xml
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\GeneDef\Patches_GeneDefs_Attacks_Anomaly.xml
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\GeneDef\Patches_GeneDefs_ShoulderCritters_Anomaly.xml
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\BigAndSmall.DefAltNamer\Patches_DefAlteNamer.xml

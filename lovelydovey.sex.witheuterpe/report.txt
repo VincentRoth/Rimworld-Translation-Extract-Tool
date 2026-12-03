@@ -1,12 +1,17 @@
 ﻿Mod : Intimacy - Friends n' Lovers [lovelydovey.sex.witheuterpe]  — version jeu 1.6
-Entrées defs : 74, Keyed : 81
+Entrées defs : 73, Keyed : 82
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Way Better Romance, Vanilla Ideology Expanded - Memes and Structures, ReSplice: Charmweavers, Vanilla Social Interactions Expanded, Vanilla Races Expanded - Highmate, Alpha Skills, [NL] Facial Animation - WIP, Big and Small - Framework, Vanilla Factions Expanded - Medieval 2, Vanilla Factions Expanded - Empire, Vanilla Factions Expanded - Pirates, Altered Carbon 2: ReSleeved, Vanilla Gravship Expanded - Chapter 1, Vanilla Races Expanded - Android, Progression: Education, Vanilla Expanded Framework, Vanilla Traits Expanded
+Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 2
+Note :   touché : ProgressionLESS: Education [cruesoe.progressionlesseducation] (5 def(s), xpath : PE_AttendClass)
+Note :   touché : [NL] Facial Animation - Experimentals [nals.facialanimationexperimentals] (2 def(s), xpath : Lovin)
 Note : Defs du mod : 65 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 9
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 4 entrées en plus du mod seul
+Note :   aucune clé modifiée sur les defs des mods touchés
+Note : Éléments de liste sans handle ajoutés par patch (index variable selon les mods) : 1 textes en 1 clés Keyed (DFP_TextPatch.xml), 1 opérations de patch par texte anglais (Patches\DFP_TextPatch.xml)
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
-    19  GeneDef
+    18  GeneDef
     12  ThoughtDef
     11  PreceptDef
      6  TraitDef

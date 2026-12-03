@@ -1,14 +1,15 @@
 ﻿Mod : Talias Brewery [talias.brewery]  — version jeu 1.6
-Entrées defs : 25, Keyed : 0
+Entrées defs : 13, Keyed : 12
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Brewing Expanded, Vanilla Factions Expanded - Medieval 2, Vanilla Factions Expanded - Settlers, Vanilla Factions Expanded - Pirates, Vanilla Cooking Expanded, Mushroom Beer, Toxicity Evolved
 Note : Defs du mod : 24 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 1
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 19 entrées en plus du mod seul
 Note : Aucun dossier Languages/English/Keyed dans le mod.
+Note : Éléments de liste sans handle ajoutés par patch (index variable selon les mods) : 12 textes en 12 clés Keyed (DFP_TextPatch.xml), 12 opérations de patch par texte anglais (Patches\DFP_TextPatch.xml)
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
-    17  ThingDef
      8  PipeSystem.ProcessDef
+     5  ThingDef
 
 == Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
   Toxicity Evolved/TE_CE_Defenses.xml: CombatExtended.PatchOperationMakeGunCECompatible

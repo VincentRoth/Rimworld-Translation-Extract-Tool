@@ -1,14 +1,17 @@
 ﻿Mod : Vanilla Gravship Expanded - Expanded [soa.compactworkbenches]  — version jeu 1.6
-Entrées defs : 21, Keyed : 0
+Entrées defs : 18, Keyed : 3
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : ReSplice: Core, Vanilla Recycling Expanded, Vanilla Furniture Expanded - Props and Decor
+Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 1
+Note :   touché : MendAndRecycle [notfood.mendandrecycle] (1 def(s), xpath : DoBillsMending)
 Note : Defs du mod : 18 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 3
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 19 entrées en plus du mod seul
+Note :   aucune clé modifiée sur les defs des mods touchés
 Note : Aucun dossier Languages/English/Keyed dans le mod.
+Note : Éléments de liste sans handle ajoutés par patch (index variable selon les mods) : 3 textes en 3 clés Keyed (DFP_TextPatch.xml), 3 opérations de patch par texte anglais (Patches\DFP_TextPatch.xml)
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
     17  ThingDef
-     3  RitualOutcomeEffectDef
      1  TransportShipDef
 
 == Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
@@ -22,3 +25,6 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
        2  SkyfallerProperties.shadow
        1  CompProperties_GravMaintainable.toggleMaintainLabelKey
        1  CompProperties_GravMaintainable.toggleMaintainDescKey
+
+== Avertissements ==
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\RitualOutcomeEffectDef\Patches_Ritual_Outcomes.xml

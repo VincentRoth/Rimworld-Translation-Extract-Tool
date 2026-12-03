@@ -1,8 +1,12 @@
 ﻿Mod : Alpha Animals [sarg.alphaanimals]  — version jeu 1.6
 Entrées defs : 5685, Keyed : 218
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Psycasts Expanded, Biomes! Islands, Vanilla Factions Expanded - Insectoids 2, Vanilla Achievements Expanded, Vanilla Storytellers Expanded - Winston Waves, Alpha Biomes, Vanilla Factions Expanded - Mechanoids, Vanilla Races Expanded - Insector
+Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 2
+Note :   touché : Vanilla Gravship Expanded - Chapter 2 [vanillaexpanded.gravship2] (6 def(s), xpath : VGE_Exohive)
+Note :   touché : Vanilla Quests Expanded - Cryptoforge [vanillaquestsexpanded.cryptoforge] (2 def(s), xpath : VQE_IceCrawler)
 Note : Defs du mod : 5685 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 632 entrées en plus du mod seul
+Note :   aucune clé modifiée sur les defs des mods touchés
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
@@ -45,6 +49,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   VFECore.ExpandableProjectileDef (mod oskarpotocki.vfe.mechanoid) : type introuvable, repli sur les champs usuels
   FactionColonies.BiomeResourceDef (mod sarg.alphabiomes) : type introuvable, repli sur les champs usuels
   RimWar.RimWarDef (mod oskarpotocki.vfe.mechanoid) : type introuvable, repli sur les champs usuels
+  VSE.Expertise.ExpertiseDef (mod vanillaexpanded.gravship) : type introuvable, repli sur les champs usuels
 
 == Mods manquants ==
   Biomes! Islands dépend de pathfinding.framework (introuvable)

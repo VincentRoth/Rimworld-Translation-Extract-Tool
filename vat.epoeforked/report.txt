@@ -1,7 +1,7 @@
 ﻿Mod : Expanded Prosthetics and Organ Engineering - Forked [vat.epoeforked]  — version jeu 1.6
-Entrées defs : 1047, Keyed : 40
+Entrées defs : 1041, Keyed : 46
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : XML Extensions, Elite Bionics Framework, Vanilla Furniture Expanded - Production, A Dog Said... Animal Prosthetics 2, Medical System Expansion 2
-Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 15
+Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 10
 Note :   touché : Integrated Implants [lts.i] (60 def(s), xpath : LTS_GourmandTongue)
 Note :   touché : Remove All Bodyparts (Continued) [mlie.removeallbodyparts] (34 def(s), xpath : Torso)
 Note :   touché : CeleTech Arsenal MKIII - Integrated Bionic Organs [axzero.celetech.integratedorgans] (14 def(s), xpath : CMC_CS01_NeuralCoordinator)
@@ -12,11 +12,6 @@ Note :   touché : [FSF] Better Exploration Loot [frozensnowfox.betterexploratio
 Note :   touché : GravTech [als.gravtech] (4 def(s), xpath : GravSpine)
 Note :   touché : CeleTech Arsenal MKIII [tot.celetech.mkiii] (3 def(s), xpath : CMC_BionicArm_Hediff)
 Note :   touché : Protocol Anomaly: Syndicate [ghastly.protocolanomaly] (2 def(s), xpath : Spitbane)
-Note :   touché : Dubs Bad Hygiene [dubwise.dubsbadhygiene] (2 def(s), xpath : BionicBladder)
-Note :   touché : Repair Hubs | Fork by [ECC] [echocrosscat.repairhubsforked] (2 def(s), xpath : RepairHubImplant)
-Note :   touché : The Dead Man's Switch - Control Spine [riko.controlspine] (1 def(s), xpath : RKCS_ControlSpine)
-Note :   touché : Mechanitor Encounters [makinglovetomy.warqueenmechwife.allnightlong] (1 def(s), patche aussi Mech_Scyther)
-Note :   touché : Dibolic's personal tweaks [dibolic.personaltweaks] (1 def(s), xpath : Mindscrew)
 Note : Fichier ignoré, remplacé par celui d'un dossier prioritaire (même chemin relatif, le jeu n'en lit qu'un) : 1.6\Defs\HediffDefs\HediffDefs_Glitterworld_AnomalyAffected.xml
 Note : Fichier ignoré, remplacé par celui d'un dossier prioritaire (même chemin relatif, le jeu n'en lit qu'un) : 1.6\Defs\HediffDefs\HediffDefs_RoyaltyAffected.xml
 Note : Fichier ignoré, remplacé par celui d'un dossier prioritaire (même chemin relatif, le jeu n'en lit qu'un) : 1.6\Patches\ThingSetMakers_AncientComplex.xml
@@ -56,6 +51,7 @@ Note : Textes ajoutés par les patchs liés à une option du mod (désactivée p
 Note :   aucune clé modifiée sur les defs des mods touchés
 Note : Aucun dossier Languages/English/Keyed dans le mod.
 Note : ATTENTION traduction déjà fournie par le mod. Le mod embarque déjà une traduction (French) : 849 clés defs + 31 Keyed. Couverture des textes extraits : 852/1083 (79 %) ; défs probablement couvertes par d'anciennes clés indexées : 64 ; manquantes : 167.
+Note : Éléments de liste sans handle ajoutés par patch (index variable selon les mods) : 12 textes en 6 clés Keyed (DFP_TextPatch.xml), 6 opérations de patch par texte anglais (Patches\DFP_TextPatch.xml)
 Note : Menus XML Extensions (clés Keyed, sans index de liste) : 40 textes en 40 clés Keyed (DFP_XmlExtensionsMenu.xml), dont 33 sous la clé tKey déjà posée par le mod, et 7 opérations de patch (Patches\DFP_XmlExtensionsMenu_tKeys.xml)
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
@@ -65,7 +61,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
    157  ThingDef
     34  ResearchProjectDef
     20  ThoughtDef
-    17  TipSetDef
+    11  TipSetDef
     10  MentalStateDef
      9  WorkGiverDef
      4  AbilityDef
@@ -144,89 +140,6 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
     ? EPOE_InstinctOptimizedFoot.stages.Optimizing.label
 
 == Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
-  Medical System Expansion 2/Bionics.xml: PatchOperationAddOrMergeCopy  xpath=/Defs/RecipeDef[@ParentName="SurgeryFleshAnimal"][defName="InstallBionicPawAnimal" or defName="InstallBionicHoofAnimal"]
-  Medical System Expansion 2/Bionics.xml: PatchOperationAddOrMergeCopy  xpath=/Defs/RecipeDef[@ParentName="MSE_SurgeryInstallModuleBase"][defName="InstallPowerClawAnimal"]
-  Medical System Expansion 2/Bionics.xml: PatchOperationAddOrMerge  xpath=/Defs/HediffDef[@ParentName="addedPartAnimal"][defName="BionicLegAnimal" or defName="BionicArmAnimal"]
-  Medical System Expansion 2/Simple.xml: PatchOperationAddOrMergeCopy  xpath=
-			/Defs/RecipeDef[@ParentName="SurgeryFleshAnimal"]
-			[defName="InstallSimpleProstheticPawAnimal" or defName="InstallSimpleProstheticHoofAnimal" or defName="InstallSimpleProstheticFootAnimal" or defName="InstallSimpleProstheticToeAnimal"]
-		
-  Medical System Expansion 2/Copies.xml: PatchOperationAddOrMergeCopy  xpath=/Defs/ThingDef[@Name="CombatAdvancedBionicsBase_Module"]
-  Medical System Expansion 2/Copies.xml: PatchOperationAddOrMergeCopy  xpath=/Defs/HediffDef[@ParentName="MSE_ModuleAddedBionic"][defName="CONN_hediff_OuterBlade"]
-  Medical System Expansion 2/Copies.xml: PatchOperationAddOrMergeCopy  xpath=/Defs/ThingDef[@Name="CombatBionicsBase_Module"]
-  Medical System Expansion 2/Copies.xml: PatchOperationAddOrMergeCopy  xpath=/Defs/HediffDef[@ParentName="MSE_ModuleAddedBionic"][defName="CONN_hediff_EnergyFist"]
-  Medical System Expansion 2/Copies.xml: PatchOperationAddOrMergeCopy  xpath=/Defs/ThingDef[@Name="ProductiveBionicsBase_Module"]
-  Medical System Expansion 2/Hediffs_Local_AddedParts.xml: PatchOperationAddOrMerge  xpath=/Defs/ThingDef[@ParentName="AA_BodyPartMutantBase"][defName="AA_MutantLeg"]
-  Medical System Expansion 2/Hediffs_Local_AddedParts.xml: PatchOperationAddOrMerge  xpath=/Defs/ThingDef[@ParentName="AA_BodyPartMutantBase"][defName="AA_MutantArm"]
-  Medical System Expansion 2/Hediffs_Local_AddedParts.xml: PatchOperationAddCopy  xpath=/Defs/HediffDef[@ParentName="AA_MutantAddedBodyPartBase"][defName="AA_MutantHand"]/comps
-  Medical System Expansion 2/Hediffs_CyberNet_BodyParts.xml: PatchOperationAddCopy  xpath=/Defs/HediffDef[defName="CNNetworkedHand"]
-  Medical System Expansion 2/Hediffs_CyberNet_BodyParts.xml: PatchOperationAddCopy  xpath=/Defs/HediffDef[defName="CNNetworkedHandPart" or defName="CNNetworkedHand"]/comps
-  Medical System Expansion 2/Hediffs_CyberNet_BodyParts.xml: PatchOperationAddCopy  xpath=/Defs/HediffDef[defName="CNAdvancedNetworkedHand"]
-  Medical System Expansion 2/Hediffs_CyberNet_BodyParts.xml: PatchOperationAddCopy  xpath=/Defs/HediffDef[defName="CNAdvancedNetworkedHand"]/comps
-  Medical System Expansion 2/Hediffs_CyberNet_BodyParts.xml: PatchOperationAddOrMerge  xpath=/Defs/HediffDef[@ParentName="CNHediffProsthetic"][defName="CNAdvancedNetworkedArm" or defName="CNNetworkedArm"]
-  Medical System Expansion 2/Hediffs_CyberNet_BodyParts.xml: PatchOperationAddOrMerge  xpath=/Defs/HediffDef[@ParentName="CNHediffProsthetic"][defName="CNAdvancedNetworkedLeg" or defName="CNNetworkedLeg"]
-  Medical System Expansion 2/Bones.xml: PatchOperationAddOrMerge  xpath=/Defs/HediffDef[@Abstract="True" and @Name="AddedBodyPart_Bone_Prosthetic"]
-  Medical System Expansion 2/Bones.xml: PatchOperationAddOrMerge  xpath=/Defs/HediffDef[@Abstract="True" and @Name="AddedBodyPart_Bone_Bionic"]
-  Medical System Expansion 2/LimbParts.xml: PatchOperationAddOrMerge  xpath=/Defs/HediffDef[@Abstract="True" and @Name="AddedBodyPart_Limb_Bionic"]
-  Medical System Expansion 2/LimbParts.xml: PatchOperationAddOrMerge  xpath=/Defs/HediffDef[@Abstract="True" and @Name="AddedBodyPart_Limb_Archotech"]
-  Medical System Expansion 2/Items_BodyParts_AdvancedArchotech.xml: PatchOperationAddOrMerge  xpath=/Defs/HediffDef[@ParentName="AddedBodyPart_Limb_AdvancedArchotech"][defName="AdvancedArchotechHand"]
-  Medical System Expansion 2/Items_BodyParts_AdvancedArchotech.xml: PatchOperationAddCopy  xpath=/Defs/HediffDef[@ParentName="AddedBodyPart_Limb_AdvancedArchotech"][defName="AdvancedArchotechHand"]/comps
-  Medical System Expansion 2/Modules_AdvancedArchotech.xml: PatchOperationAddOrMergeCopy  xpath=/Defs/HediffDef[@ParentName="MSE_ModuleAddedArchotech"][defName="ArchotechObliterator"]
-  Medical System Expansion 2/Modules_AdvancedArchotech.xml: PatchOperationAddOrMergeCopy  xpath=/Defs/HediffDef[@ParentName="MSE_ModuleAddedArchotech"][defName="ArchotechDeathClaw"]
-  Medical System Expansion 2/Royalty.xml: PatchOperationAddOrMerge  xpath=Defs/ThingDef[defName="FSFBionicDrillArm"]
-  Medical System Expansion 2/HediffDefs_Bionic.xml: PatchOperationAddOrMergeCopy  xpath=/Defs/ThingDef[@Name="BodyPartBionic_Limb" or @Name="BodyPartBionic_Bone"]
-  Medical System Expansion 2/HediffDefs_Simple.xml: PatchOperationAddCopy  xpath=/Defs/HediffDef[@Name="AddedBodyPart_Limb_Simple" or @Name="AddedBodyPart_Bone_Prosthetic"]
-  Medical System Expansion 2/HediffDefs_Simple.xml: PatchOperationAddOrMergeCopy  xpath=/Defs/ThingDef[@Name="BodyPartProsthetic_Limb" or @Name="BodyPartProsthetic_Bone"]
-  Medical System Expansion 2/HediffDefs_Bionics.xml: PatchOperationAddCopy  xpath=/Defs/HediffDef[@Name="AddedBodyPart_Limb_Bionic" or @Name="AddedBodyPart_Bone_Bionic"]
-  Medical System Expansion 2/HediffDefs_SimpleProsthetics.xml: PatchOperationAddCopy  xpath=/Defs/HediffDef[@Name="AddedBodyPart_Limb_Simple" or @Name="AddedBodyPart_Bone_Prosthetic"]
-  Medical System Expansion 2/HediffDefs_Bionic.xml: PatchOperationAddCopy  xpath=/Defs/HediffDef[@Name="AddedBodyPart_Limb_Bionic" or @Name="AddedBodyPart_Bone_Bionic"]
-  Medical System Expansion 2/BodyParts.xml: PatchOperationAddOrMergeCopy  xpath=/Defs/HediffDef[@ParentName="MSE_ModuleAddedBionic"][defName="HandTalonModule"]
-  Medical System Expansion 2/BodyParts.xml: PatchOperationAddOrMergeCopy  xpath=/Defs/HediffDef[@ParentName="MSE_ModuleAddedBionic"][defName="ElbowBladeModule"]
-  Medical System Expansion 2/BodyParts.xml: PatchOperationAddOrMergeCopy  xpath=/Defs/HediffDef[@ParentName="MSE_ModuleAddedBionic"][defName="KneeSpikeModule"]
-  Medical System Expansion 2/BodyParts.xml: PatchOperationAddOrMergeCopy  xpath=/Defs/HediffDef[@ParentName="MSE_ModuleAddedBionic"][defName="VenomTalonModule"]
-  Medical System Expansion 2/BodyParts.xml: PatchOperationAddOrMerge  xpath=/Defs/ThingDef[defName="HandTalon"]
-  Medical System Expansion 2/BodyParts.xml: PatchOperationAddOrMerge  xpath=/Defs/ThingDef[defName="ElbowBlade"]
-  Medical System Expansion 2/BodyParts.xml: PatchOperationAddOrMerge  xpath=/Defs/ThingDef[defName="KneeSpike"]
-  Medical System Expansion 2/BodyParts.xml: PatchOperationAddOrMerge  xpath=/Defs/ThingDef[defName="VenomTalon"]
-  Medical System Expansion 2/BodyParts.xml: PatchOperationAddCopy  xpath=/Defs/ThingDef[defName="HandTalon" or defName="ElbowBlade" or defName="KneeSpike" or defName="VenomTalon"]
-  Medical System Expansion 2/Hediffs_AddedParts_BionicSpecial.xml: PatchOperationAddOrMergeCopy  xpath=/Defs/HediffDef[@ParentName="MSE_ModuleAddedBionic"][defName="PowerClaw"]
-  Medical System Expansion 2/Items_BodyParts_Archotech.xml: PatchOperationAddOrMerge  xpath=/Defs/HediffDef[@ParentName="AddedBodyPart_Limb_Archotech"][defName="ArchotechHand"]
-  Medical System Expansion 2/Items_BodyParts_Archotech.xml: PatchOperationAddCopy  xpath=/Defs/HediffDef[@ParentName="AddedBodyPart_Limb_Archotech"][defName="ArchotechHand"]/comps
-  Medical System Expansion 2/Items_BodyParts_Bionic.xml: PatchOperationAddOrMerge  xpath=/Defs/HediffDef[@ParentName="AddedBodyPart_Limb_Bionic"][defName="BionicHand"]
-  Medical System Expansion 2/Items_BodyParts_Bionic.xml: PatchOperationAddCopy  xpath=/Defs/HediffDef[@ParentName="AddedBodyPart_Limb_Bionic"][defName="BionicHand"]/comps
-  Medical System Expansion 2/StatPart.xml: PatchOperationAddOrMerge  xpath=/Defs/StatDef[defName="MarketValue"]
-  Medical System Expansion 2/StatPart.xml: PatchOperationAddOrMerge  xpath=/Defs/StatDef[defName="Mass"]
-  A Dog Said... Animal Prosthetics 2/z_Category_Patches_XMLE.xml: PatchOperationAddOrMergeCopy  xpath=/Defs/RecipeDef[
-					@Name="SurgeryInstallMedievalBodyPartAnimalBase" or
-					defName="InstallDentureAnimal"
-				]
-  A Dog Said... Animal Prosthetics 2/z_Category_Patches_XMLE.xml: PatchOperationAddOrMergeCopy  xpath=/Defs/RecipeDef[
-					@Name="SurgeryInstallSimpleProstheticBodyPartAnimalBase"
-				]
-  A Dog Said... Animal Prosthetics 2/z_Category_Patches_XMLE.xml: PatchOperationAddOrMergeCopy  xpath=/Defs/RecipeDef[
-					@Name="SurgeryInstallBionicBodyPartAnimalBase" or
-					@Name="SurgeryInstallMiscBodyPartAnimalBase"
-				]
-  A Dog Said... Animal Prosthetics 2/Category_Patches_EPOE.xml: PatchOperationAddOrMergeCopy  xpath=/Defs/RecipeDef[
-			@Name="EPIA_SurgerySyntheticRepair" or
-			defName="EPIA_RestoreBones"
-		]
-  A Dog Said... Animal Prosthetics 2/Category_Patches_EPOE.xml: PatchOperationAddOrMergeCopy  xpath=/Defs/RecipeDef[
-			defName="InstallScytherBlade"
-		]
-  A Dog Said... Animal Prosthetics 2/z_Category_Patches.xml: PatchOperationAddOrMergeCopy  xpath=/Defs/RecipeDef[
-						@Name="SurgeryInstallMedievalBodyPartAnimalBase" or
-						defName="InstallDentureAnimal"
-					]
-  A Dog Said... Animal Prosthetics 2/z_Category_Patches.xml: PatchOperationAddOrMergeCopy  xpath=/Defs/RecipeDef[
-						@Name="SurgeryInstallSimpleProstheticBodyPartAnimalBase"
-					]
-  A Dog Said... Animal Prosthetics 2/z_Category_Patches.xml: PatchOperationAddOrMergeCopy  xpath=/Defs/RecipeDef[
-						@Name="SurgeryInstallBionicBodyPartAnimalBase" or
-						@Name="SurgeryInstallMiscBodyPartAnimalBase"
-					]
-  Medical System Expansion 2/Items_BodyParts_Simple.xml: PatchOperationAddOrMerge  xpath=/Defs/HediffDef[@ParentName="AddedBodyPart_Limb_Simple"][defName="SimpleProstheticHand"]
-  Medical System Expansion 2/Items_BodyParts_Simple.xml: PatchOperationAddOrMergeCopy  xpath=/Defs/HediffDef[@ParentName="AddedBodyPart_Limb_Simple"][defName="SimpleProstheticHand"]/comps
   CeleTech Arsenal MKIII/CE_Turret.xml: CombatExtended.PatchOperationMakeGunCECompatible
   CeleTech Arsenal MKIII/CE_Weapon_Ranged.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Sunset Technology 3/CY.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="CYJ22sniperRifle_cy"]
@@ -265,20 +178,6 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   Intimacy - Friends n' Lovers/VRE_Androids.xml: LoveyDoveySexWithEuterpe.PatchOperationIntimacyNeed
   Intimacy - Gender Works/Gender_works_gene_integrations.xml: LoveyDoveySexWithRosaline.PatchOperationGenderWorksGenes
   GravTech/CE_Patch_GravTech.xml: CombatExtended.PatchOperationMakeGunCECompatible
-  Dubs Bad Hygiene/HygienePatches.xml: DubsBadHygiene.PatchOperationAddDesignator  xpath=*/DesignationCategoryDef[defName = "Temperature"]/specialDesignatorClasses
-  The Dead Man's Switch/Security_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
-  The Dead Man's Switch/CiviGuns_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
-  The Dead Man's Switch/MiliGunsGatling_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
-  The Dead Man's Switch/MiliGunsHeavy_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
-  The Dead Man's Switch/MiliGunsLight_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
-  The Dead Man's Switch/MiliGunsMounted_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
-  The Dead Man's Switch/MiliGuns_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
-  ReBuild: Doors and Corners/Options_Patches_Doors.xml: ModSettingsFramework.PatchOperationModOption
-  ReBuild: Doors and Corners/Options_Patches_Floor.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/TerrainDef[@Name="RB_TileGrateMetalBase" or defName="RB_SterileGrateTile"]/pathCost
-  ReBuild: Doors and Corners/Options_Patches_Walls.xml: ModSettingsFramework.PatchOperationRadioButtons
-  ReBuild: Doors and Corners/Options_Patches_Walls.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/ThingDef[defName="RB_OverwallArmor"]/statBases/MaxHitPoints
-  ReBuild: Doors and Corners/Options_Patches_Walls.xml: ReBuildDoorsAndCorners.ReBuild_DiagonalWallToggles
-  ReBuild: Doors and Corners/Anomaly-Toggleable-Patches.xml: ModSettingsFramework.PatchOperationModOption
 
 == Types de def introuvables (DLL absente ?) ==
   BionicIconsTextureDef (mod sambucher.adogsaidanimalprosthetics2) : type introuvable, repli sur les champs usuels
@@ -286,10 +185,6 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   CombatExtended.AmmoDef (mod tot.celetech.mkiii) : type introuvable, repli sur les champs usuels
   CombatExtended.AmmoCategoryDef (mod tot.celetech.mkiii) : type introuvable, repli sur les champs usuels
   MuzzleFlash.MuzzleFlashDef (mod tot.celetech.mkiii) : type introuvable, repli sur les champs usuels
-  VREAndroids.AndroidGeneDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
-  FactionLanguages.DialectDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
-  FacialAnimation.EyeballTypeDef (mod riko.controlspine) : type introuvable, repli sur les champs usuels
-  FacialAnimation.LidTypeDef (mod riko.controlspine) : type introuvable, repli sur les champs usuels
 
 == Champs texte non marqués ignorés (top 40) ==
       82  HediffDef.tags
@@ -302,6 +197,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
        2  SettingsMenuDef.modId
 
 == Avertissements ==
+  Mods actifs touchés par les patchs : 15, seuls les 10 plus touchés sont chargés (xpath trop général ?)
   ParentName introuvable : EPIA_RecipeUpgradeAdvanced (def RecipeDef/CreateAdvancedBionicEye)
   ParentName introuvable : EPIA_RecipeUpgradeAdvanced (def RecipeDef/CreateAdvancedBionicSpine)
   ParentName introuvable : EPIA_RecipeUpgradeAdvanced (def RecipeDef/CreateAdvancedBionicEar)
@@ -436,25 +332,5 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : BaseBulletCE (def ThingDef/Bullet_GravRifle_HE)
   ParentName introuvable : AmmoRecipeBase (def RecipeDef/GravRifle_HE_Rec)
   ParentName introuvable : BaseBulletCE (def ThingDef/Bullet_GravRifleDistant_CE)
-  ParentName introuvable : BaseExplosiveBullet (def ThingDef/Base60mmMortarShell_DF)
-  ParentName introuvable : HeavyAmmoBase (def ThingDef/9M311Base)
-  ParentName introuvable : BaseBulletCE (def ThingDef/Bullet_9M311_SAM)
-  ParentName introuvable : LauncherAmmoRecipeBase (def RecipeDef/MakeAmmo_9M311_SAM)
-  ParentName introuvable : BaseFlamethrowerBullet (def ThingDef/Bullet_DMS_Flamethrower_Napalm)
-  ParentName introuvable : BaseFlamethrowerBullet (def ThingDef/Bullet_DMS_Flamethrower_Prometheum)
-  ParentName introuvable : BaseFlamethrowerBullet (def ThingDef/Bullet_DMS_Flamethrower_Bioferrite)
-  ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_Gecko_FlameTurret)
-  ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_Iguana_SubMachineGun)
-  ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_SubTurret_127Gatling)
-  ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_Tarbosaurus_SubMachineGun)
-  ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_Tarbosaurus_ShotgunGun)
-  ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_Dozer_KordMG)
-  ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/DMS_SyntheticSkin)
-  ParentName introuvable : PolarisblocApparelMakeableBase (def ThingDef/Polarisbloc_NibelungStandardArmor)
-  ParentName introuvable : PolarisblocApparelMakeableBase (def ThingDef/Polarisbloc_NibelungStandardTights)
-  ParentName introuvable : PolarisblocApparelMakeableBase (def ThingDef/Polarisbloc_NibelungTacticalGoggles)
-  ParentName introuvable : Milira_OnSkinBase (def ThingDef/RKCS_PandoraArmor)
-  ParentName introuvable : Milira_OverheadBase (def ThingDef/RKCS_PandoraMask)
-  ParentName introuvable : BaseAutoTurretGun (def ThingDef/SEX_MakeshiftHeavyHumanChargedTurret)
-  ParentName introuvable : ksWoodBase (def TerrainDef/ksWoodAnimaPlankBase)
   Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\XmlExtensions.SettingsMenuDef\Menu.xml
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\TipSetDef\Tips.xml

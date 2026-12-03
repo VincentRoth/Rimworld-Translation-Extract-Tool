@@ -1,15 +1,15 @@
 ﻿Mod : GravTech - Big cannons [als.gravtech.bc]  — version jeu 1.6
-Entrées defs : 69, Keyed : 29
+Entrées defs : 68, Keyed : 30
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Gravship Expanded - Chapter 2, Vanilla Gravship Expanded - Chapter 1
 Note : Defs du mod : 67 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 2
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
+Note : Éléments de liste sans handle ajoutés par patch (index variable selon les mods) : 1 textes en 1 clés Keyed (DFP_TextPatch.xml), 1 opérations de patch par texte anglais (Patches\DFP_TextPatch.xml)
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
     62  ThingDef
      4  DamageDef
      2  ResearchProjectDef
-     1  RitualOutcomeEffectDef
 
 == Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
   GravTech/CE_Patch_GravTech.xml: CombatExtended.PatchOperationMakeGunCECompatible
@@ -52,3 +52,4 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : VFEI2_TurretBase (def ThingDef/VFEI2_Siegeworm)
   ParentName introuvable : VFEI2_ThumperBase (def ThingDef/VFEI2_Thumper_Nullipede)
   ParentName introuvable : VFEI2_PherocoreBase (def ThingDef/VFEI2_PherocoreExo)
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\RitualOutcomeEffectDef\Patches_Ritual_Outcomes.xml

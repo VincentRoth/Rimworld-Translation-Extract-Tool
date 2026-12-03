@@ -1,8 +1,12 @@
 ﻿Mod : Vanilla Furniture Expanded [vanillaexpanded.vfecore]  — version jeu 1.6
-Entrées defs : 175, Keyed : 16
+Entrées defs : 169, Keyed : 21
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Factions Expanded - Tribals, Vanilla Factions Expanded - Medieval 2, Vanilla Furniture Expanded - Spacer Module, Vanilla Factions Expanded - Empire, Vanilla Plants Expanded - Mushrooms, Vanilla Ideology Expanded - Memes and Structures
+Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 1
+Note :   touché : Polyamory Beds (Vanilla Edition) [meltup.polyamorybeds.vanilla] (1 def(s), patche aussi BedrollDouble)
 Note : Defs du mod : 165 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 10
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
+Note :   aucune clé modifiée sur les defs des mods touchés
+Note : Éléments de liste sans handle ajoutés par patch (index variable selon les mods) : 6 textes en 5 clés Keyed (DFP_TextPatch.xml), 5 opérations de patch par texte anglais (Patches\DFP_TextPatch.xml)
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
@@ -10,7 +14,6 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
     16  ResearchProjectDef
      9  JobDef
      9  WorkGiverDef
-     6  RitualBehaviorDef
      4  TaleDef
      3  HediffDef
      3  JoyKindDef
@@ -23,3 +26,14 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
        2  BuildingProperties.storageGroupTag
        2  CompProperties_CustomizableGraphic.iconPath
        2  CustomizableGraphicOptionData.name
+
+== Avertissements ==
+  ParentName introuvable : BeddingBase (def ThingDef/TripleBedding)
+  ParentName introuvable : BeddingBase (def ThingDef/QuadBedding)
+  ParentName introuvable : BeddingBase (def ThingDef/PentaBedding)
+  ParentName introuvable : BlanketBase (def ThingDef/TripleBlanket)
+  ParentName introuvable : BlanketBase (def ThingDef/QuadBlanket)
+  ParentName introuvable : BlanketBase (def ThingDef/TripleRoyalBlanket)
+  ParentName introuvable : BlanketBase (def ThingDef/QuadRoyalBlanket)
+  ParentName introuvable : BlanketBase (def ThingDef/PentaRoyalBlanket)
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\RitualBehaviorDef\Patches_Ritual_Behaviors.xml

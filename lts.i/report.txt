@@ -1,13 +1,17 @@
 ﻿Mod : Integrated Implants [lts.i]  — version jeu 1.6
-Entrées defs : 3265, Keyed : 0
+Entrées defs : 3250, Keyed : 10
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Races Expanded - Sanguophage, Medical System Expansion 2, Vanilla Factions Expanded - Deserters, Vanilla Factions Expanded - Pirates, EBSG Framework, Vanilla Quests Expanded - Cryptoforge, Prosthetic No Missing Body Parts (Continued), Vanilla Expanded Framework, Vanilla Psycasts Expanded, Vanilla Gravship Expanded - Chapter 1, Expanded Prosthetics and Organ Engineering - Forked, Vanilla Weapons Expanded - Laser, Vanilla Weapons Expanded - Coilguns, Vanilla Weapons Expanded - Non-Lethal, Vanilla Factions Expanded - Empire, Anima Bionics - Forked, EPOE-Forked: Royalty DLC expansion, Save Our Ship 2
+Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 1
+Note :   touché : Protocol Anomaly: Syndicate [ghastly.protocolanomaly] (1 def(s), patche aussi Ghoul)
 Note : Fichier ignoré, remplacé par celui d'un dossier prioritaire (même chemin relatif, le jeu n'en lit qu'un) : 1.6\Defs\ResearchTabDefs\ResearchTabs.xml
 Note : Fichier ignoré, remplacé par celui d'un dossier prioritaire (même chemin relatif, le jeu n'en lit qu'un) : 1.6\Defs\WorkGiverDefs\WorkGivers.xml
 Note : Fichier ignoré, remplacé par celui d'un dossier prioritaire (même chemin relatif, le jeu n'en lit qu'un) : 1.6\Mods\Biotech\Patches\Stats_Pawns_Combat_Patches.xml
 Note : Fichier ignoré, remplacé par celui d'un dossier prioritaire (même chemin relatif, le jeu n'en lit qu'un) : 1.6\Mods\MedicalSystemExpansion2Absent\Patches\Thoughts_NoxiousHaze_Patch.xml
 Note : Defs du mod : 3190 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 11
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 1594 entrées en plus du mod seul
+Note :   aucune clé modifiée sur les defs des mods touchés
 Note : Aucun dossier Languages/English/Keyed dans le mod.
+Note : Éléments de liste sans handle ajoutés par patch (index variable selon les mods) : 15 textes en 10 clés Keyed (DFP_TextPatch.xml), 10 opérations de patch par texte anglais (Patches\DFP_TextPatch.xml)
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
@@ -16,12 +20,11 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
    371  ThingDef
    108  ResearchProjectDef
     85  AbilityDef
-    61  StatDef
+    52  StatDef
     18  PawnKindDef
     10  ThoughtDef
      8  DamageDef
      6  ResearchTabDef
-     6  RitualOutcomeEffectDef
      5  ThingCategoryDef
      4  BodyDef
      4  JobDef
@@ -31,58 +34,6 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
      2  MVCF.ModDef
 
 == Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
-  Medical System Expansion 2/Bionics.xml: PatchOperationAddOrMergeCopy  xpath=/Defs/RecipeDef[@ParentName="SurgeryFleshAnimal"][defName="InstallBionicPawAnimal" or defName="InstallBionicHoofAnimal"]
-  Medical System Expansion 2/Bionics.xml: PatchOperationAddOrMergeCopy  xpath=/Defs/RecipeDef[@ParentName="MSE_SurgeryInstallModuleBase"][defName="InstallPowerClawAnimal"]
-  Medical System Expansion 2/Bionics.xml: PatchOperationAddOrMerge  xpath=/Defs/HediffDef[@ParentName="addedPartAnimal"][defName="BionicLegAnimal" or defName="BionicArmAnimal"]
-  Medical System Expansion 2/Simple.xml: PatchOperationAddOrMergeCopy  xpath=
-			/Defs/RecipeDef[@ParentName="SurgeryFleshAnimal"]
-			[defName="InstallSimpleProstheticPawAnimal" or defName="InstallSimpleProstheticHoofAnimal" or defName="InstallSimpleProstheticFootAnimal" or defName="InstallSimpleProstheticToeAnimal"]
-		
-  Medical System Expansion 2/Copies.xml: PatchOperationAddOrMergeCopy  xpath=/Defs/ThingDef[@Name="CombatAdvancedBionicsBase_Module"]
-  Medical System Expansion 2/Copies.xml: PatchOperationAddOrMergeCopy  xpath=/Defs/HediffDef[@ParentName="MSE_ModuleAddedBionic"][defName="CONN_hediff_OuterBlade"]
-  Medical System Expansion 2/Copies.xml: PatchOperationAddOrMergeCopy  xpath=/Defs/ThingDef[@Name="CombatBionicsBase_Module"]
-  Medical System Expansion 2/Copies.xml: PatchOperationAddOrMergeCopy  xpath=/Defs/HediffDef[@ParentName="MSE_ModuleAddedBionic"][defName="CONN_hediff_EnergyFist"]
-  Medical System Expansion 2/Copies.xml: PatchOperationAddOrMergeCopy  xpath=/Defs/ThingDef[@Name="ProductiveBionicsBase_Module"]
-  Medical System Expansion 2/Hediffs_Local_AddedParts.xml: PatchOperationAddOrMerge  xpath=/Defs/ThingDef[@ParentName="AA_BodyPartMutantBase"][defName="AA_MutantLeg"]
-  Medical System Expansion 2/Hediffs_Local_AddedParts.xml: PatchOperationAddOrMerge  xpath=/Defs/ThingDef[@ParentName="AA_BodyPartMutantBase"][defName="AA_MutantArm"]
-  Medical System Expansion 2/Hediffs_Local_AddedParts.xml: PatchOperationAddCopy  xpath=/Defs/HediffDef[@ParentName="AA_MutantAddedBodyPartBase"][defName="AA_MutantHand"]/comps
-  Medical System Expansion 2/Hediffs_CyberNet_BodyParts.xml: PatchOperationAddCopy  xpath=/Defs/HediffDef[defName="CNNetworkedHand"]
-  Medical System Expansion 2/Hediffs_CyberNet_BodyParts.xml: PatchOperationAddCopy  xpath=/Defs/HediffDef[defName="CNNetworkedHandPart" or defName="CNNetworkedHand"]/comps
-  Medical System Expansion 2/Hediffs_CyberNet_BodyParts.xml: PatchOperationAddCopy  xpath=/Defs/HediffDef[defName="CNAdvancedNetworkedHand"]
-  Medical System Expansion 2/Hediffs_CyberNet_BodyParts.xml: PatchOperationAddCopy  xpath=/Defs/HediffDef[defName="CNAdvancedNetworkedHand"]/comps
-  Medical System Expansion 2/Hediffs_CyberNet_BodyParts.xml: PatchOperationAddOrMerge  xpath=/Defs/HediffDef[@ParentName="CNHediffProsthetic"][defName="CNAdvancedNetworkedArm" or defName="CNNetworkedArm"]
-  Medical System Expansion 2/Hediffs_CyberNet_BodyParts.xml: PatchOperationAddOrMerge  xpath=/Defs/HediffDef[@ParentName="CNHediffProsthetic"][defName="CNAdvancedNetworkedLeg" or defName="CNNetworkedLeg"]
-  Medical System Expansion 2/Bones.xml: PatchOperationAddOrMerge  xpath=/Defs/HediffDef[@Abstract="True" and @Name="AddedBodyPart_Bone_Prosthetic"]
-  Medical System Expansion 2/Bones.xml: PatchOperationAddOrMerge  xpath=/Defs/HediffDef[@Abstract="True" and @Name="AddedBodyPart_Bone_Bionic"]
-  Medical System Expansion 2/LimbParts.xml: PatchOperationAddOrMerge  xpath=/Defs/HediffDef[@Abstract="True" and @Name="AddedBodyPart_Limb_Bionic"]
-  Medical System Expansion 2/LimbParts.xml: PatchOperationAddOrMerge  xpath=/Defs/HediffDef[@Abstract="True" and @Name="AddedBodyPart_Limb_Archotech"]
-  Medical System Expansion 2/Items_BodyParts_AdvancedArchotech.xml: PatchOperationAddOrMerge  xpath=/Defs/HediffDef[@ParentName="AddedBodyPart_Limb_AdvancedArchotech"][defName="AdvancedArchotechHand"]
-  Medical System Expansion 2/Items_BodyParts_AdvancedArchotech.xml: PatchOperationAddCopy  xpath=/Defs/HediffDef[@ParentName="AddedBodyPart_Limb_AdvancedArchotech"][defName="AdvancedArchotechHand"]/comps
-  Medical System Expansion 2/Modules_AdvancedArchotech.xml: PatchOperationAddOrMergeCopy  xpath=/Defs/HediffDef[@ParentName="MSE_ModuleAddedArchotech"][defName="ArchotechObliterator"]
-  Medical System Expansion 2/Modules_AdvancedArchotech.xml: PatchOperationAddOrMergeCopy  xpath=/Defs/HediffDef[@ParentName="MSE_ModuleAddedArchotech"][defName="ArchotechDeathClaw"]
-  Medical System Expansion 2/Royalty.xml: PatchOperationAddOrMerge  xpath=Defs/ThingDef[defName="FSFBionicDrillArm"]
-  Medical System Expansion 2/HediffDefs_Bionic.xml: PatchOperationAddOrMergeCopy  xpath=/Defs/ThingDef[@Name="BodyPartBionic_Limb" or @Name="BodyPartBionic_Bone"]
-  Medical System Expansion 2/HediffDefs_Simple.xml: PatchOperationAddCopy  xpath=/Defs/HediffDef[@Name="AddedBodyPart_Limb_Simple" or @Name="AddedBodyPart_Bone_Prosthetic"]
-  Medical System Expansion 2/HediffDefs_Simple.xml: PatchOperationAddOrMergeCopy  xpath=/Defs/ThingDef[@Name="BodyPartProsthetic_Limb" or @Name="BodyPartProsthetic_Bone"]
-  Medical System Expansion 2/HediffDefs_Bionics.xml: PatchOperationAddCopy  xpath=/Defs/HediffDef[@Name="AddedBodyPart_Limb_Bionic" or @Name="AddedBodyPart_Bone_Bionic"]
-  Medical System Expansion 2/HediffDefs_SimpleProsthetics.xml: PatchOperationAddCopy  xpath=/Defs/HediffDef[@Name="AddedBodyPart_Limb_Simple" or @Name="AddedBodyPart_Bone_Prosthetic"]
-  Medical System Expansion 2/HediffDefs_Bionic.xml: PatchOperationAddCopy  xpath=/Defs/HediffDef[@Name="AddedBodyPart_Limb_Bionic" or @Name="AddedBodyPart_Bone_Bionic"]
-  Medical System Expansion 2/BodyParts.xml: PatchOperationAddOrMergeCopy  xpath=/Defs/HediffDef[@ParentName="MSE_ModuleAddedBionic"][defName="HandTalonModule"]
-  Medical System Expansion 2/BodyParts.xml: PatchOperationAddOrMergeCopy  xpath=/Defs/HediffDef[@ParentName="MSE_ModuleAddedBionic"][defName="ElbowBladeModule"]
-  Medical System Expansion 2/BodyParts.xml: PatchOperationAddOrMergeCopy  xpath=/Defs/HediffDef[@ParentName="MSE_ModuleAddedBionic"][defName="KneeSpikeModule"]
-  Medical System Expansion 2/BodyParts.xml: PatchOperationAddOrMergeCopy  xpath=/Defs/HediffDef[@ParentName="MSE_ModuleAddedBionic"][defName="VenomTalonModule"]
-  Medical System Expansion 2/BodyParts.xml: PatchOperationAddOrMerge  xpath=/Defs/ThingDef[defName="HandTalon"]
-  Medical System Expansion 2/BodyParts.xml: PatchOperationAddOrMerge  xpath=/Defs/ThingDef[defName="ElbowBlade"]
-  Medical System Expansion 2/BodyParts.xml: PatchOperationAddOrMerge  xpath=/Defs/ThingDef[defName="KneeSpike"]
-  Medical System Expansion 2/BodyParts.xml: PatchOperationAddOrMerge  xpath=/Defs/ThingDef[defName="VenomTalon"]
-  Medical System Expansion 2/BodyParts.xml: PatchOperationAddCopy  xpath=/Defs/ThingDef[defName="HandTalon" or defName="ElbowBlade" or defName="KneeSpike" or defName="VenomTalon"]
-  Medical System Expansion 2/Hediffs_AddedParts_BionicSpecial.xml: PatchOperationAddOrMergeCopy  xpath=/Defs/HediffDef[@ParentName="MSE_ModuleAddedBionic"][defName="PowerClaw"]
-  Medical System Expansion 2/Items_BodyParts_Archotech.xml: PatchOperationAddOrMerge  xpath=/Defs/HediffDef[@ParentName="AddedBodyPart_Limb_Archotech"][defName="ArchotechHand"]
-  Medical System Expansion 2/Items_BodyParts_Archotech.xml: PatchOperationAddCopy  xpath=/Defs/HediffDef[@ParentName="AddedBodyPart_Limb_Archotech"][defName="ArchotechHand"]/comps
-  Medical System Expansion 2/Items_BodyParts_Bionic.xml: PatchOperationAddOrMerge  xpath=/Defs/HediffDef[@ParentName="AddedBodyPart_Limb_Bionic"][defName="BionicHand"]
-  Medical System Expansion 2/Items_BodyParts_Bionic.xml: PatchOperationAddCopy  xpath=/Defs/HediffDef[@ParentName="AddedBodyPart_Limb_Bionic"][defName="BionicHand"]/comps
-  Medical System Expansion 2/StatPart.xml: PatchOperationAddOrMerge  xpath=/Defs/StatDef[defName="MarketValue"]
-  Medical System Expansion 2/StatPart.xml: PatchOperationAddOrMerge  xpath=/Defs/StatDef[defName="Mass"]
   EBSG Framework/EBSG_BiotechPatch.xml: EBSGFramework.PatchOperationSetting
   Anima Bionics - Forked/Hediffs_Brain_Dryad.xml: XmlExtensions.PatchByCase
 
@@ -176,3 +127,14 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : CyberNetProsthetic (def ThingDef/CyberNetProsthetic_Subsegment)
   ParentName introuvable : CyberNetSurgery (def RecipeDef/CyberNetSurgery_Subsegment)
   ParentName introuvable : ArchotechBase (def ThingDef/BodyPartAchotech_Limb)
+  ParentName introuvable : EPIA_RecipeUpgradeAdvanced (def RecipeDef/CreateAdvancedBionicArm)
+  ParentName introuvable : EPIA_RecipeUpgradeAdvanced (def RecipeDef/CreateAdvancedBionicLeg)
+  ParentName introuvable : EPIA_RecipeUpgradeAdvanced (def RecipeDef/CreateAdvancedBionicHand)
+  ParentName introuvable : EPIA_RecipeUpgradeAdvanced (def RecipeDef/CreateAdvancedBionicFoot)
+  ParentName introuvable : EPIA_RecipeUpgradeAdvanced (def RecipeDef/EPIA_UpgradeAdvancedBionicFinger)
+  ParentName introuvable : EPIA_RecipeUpgradeAdvanced (def RecipeDef/EPIA_UpgradeAdvancedBionicToe)
+  ParentName introuvable : EPIA_RecipeUpgradeBionic (def RecipeDef/CreatePowerArm)
+  ParentName introuvable : EPIA_RecipeUpgradeAdvanced (def RecipeDef/CreateAdvancedPowerArm)
+  Passes « toutes conditions sauf » limitées à 12 : Vanilla Factions Expanded - Empire (oskarpotocki.vfe.empire) et les suivants non essayés
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\StatDef\Patches_Stats_Pawns_Combat.xml
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\RitualOutcomeEffectDef\Patches_Ritual_Outcomes.xml

@@ -1,5 +1,5 @@
 ﻿Mod : VVE - Secondary Weapons [tgbm.vve.secondary.weapons]  — version jeu 1.6
-Entrées defs : 769, Keyed : 0
+Entrées defs : 705, Keyed : 74
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Expanded Framework, Vanilla Vehicles Expanded - Tier 3, Vanilla Vehicles Expanded - Upgrades, VVE: Tier 3 Upgrades
 Note : Defs du mod : 651 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 120
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 403 entrées en plus du mod seul
@@ -28,25 +28,41 @@ Note :   à risque : Vehicles.VehicleTurretDef/TGBM_WisentMMG.fireModes (clés a
 Note : Variante « avec ceteam.combatextended [non installé] » : 21 clés au texte différent, 0 propres à cette variante -> Variantes\ceteam.combatextended
 Note : Variante « avec ceteam.combatextended [non installé] » (defs propres aux conditions, base = toutes conditions sauf ceteam.combatextended [non installé]) : 18 clés -> Variantes\ceteam.combatextended
 Note : Aucun dossier Languages/English/Keyed dans le mod.
+Note : Éléments de liste sans handle ajoutés par patch, textes plus profonds non convertis (index instable) : 43 (ex. SEX_CargoPlane_UpgradeTree.nodes.8.upgrades.0.roles.0.label)
+Note : Éléments de liste sans handle ajoutés par patch (index variable selon les mods) : 74 textes en 74 clés Keyed (DFP_TextPatch.xml), 74 opérations de patch par texte anglais (Patches\DFP_TextPatch.xml)
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
-   531  Vehicles.UpgradeTreeDef
-   215  Vehicles.VehicleTurretDef
-    23  ThingDef
+   491  Vehicles.UpgradeTreeDef
+   208  Vehicles.VehicleTurretDef
+     6  ThingDef
 
 == Champs texte non marqués ignorés (top 40) ==
-    1944  UpgradeNode.key
-    1944  UpgradeNode.icon
-     963  FireMode.texPath
-     797  RoleUpgrade.key
-     676  VehicleTurret.key
-     537  RoleUpgrade.editKey
-     515  RoleUpgrade.turretIds
-     513  UpgradeNode.disableIfUpgradeNodesEnabled
-     266  CETurretDataDefModExtension.ammoSet
-      84  VehicleTurretDef.gizmoIconTexPath
-      83  TurretUpgrade.removeTurrets
-      63  VehicleTurret.parentKey
-      30  VerbProperties.commandIcon
-      28  SubSoundDef.name
+     270  UpgradeNode.key
+     270  UpgradeNode.icon
+     137  FireMode.texPath
+     111  RoleUpgrade.key
+      93  VehicleTurret.key
+      75  RoleUpgrade.editKey
+      71  UpgradeNode.disableIfUpgradeNodesEnabled
+      71  RoleUpgrade.turretIds
+      38  CETurretDataDefModExtension.ammoSet
+      12  VehicleTurretDef.gizmoIconTexPath
+      11  TurretUpgrade.removeTurrets
+       9  VehicleTurret.parentKey
+       4  SubSoundDef.name
+       4  VerbProperties.commandIcon
+
+== Avertissements ==
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\ThingDef\Patches_Bunsen_VehiclePawn.xml
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\ThingDef\Patches_Roadkill_VehiclePawn.xml
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\ThingDef\Patches_Bulldog_VehiclePawn.xml
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\ThingDef\Patches_Roadrunner_VehiclePawn.xml
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\ThingDef\Patches_Tango_VehiclePawn.xml
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\ThingDef\Patches_Trawler_VehiclePawn.xml
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\ThingDef\Patches_Mule_VehiclePawn.xml
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\ThingDef\Patches_Badger_VehiclePawn.xml
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\ThingDef\Patches_Marshal_VehiclePawn.xml
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\Vehicles.VehicleTurretDef\Patches_Paladin_MainTurret.xml
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\Vehicles.VehicleTurretDef\Patches_Prowler_MiniTurret.xml
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\Vehicles.VehicleTurretDef\Patches_SEX_SiegeEngine.xml

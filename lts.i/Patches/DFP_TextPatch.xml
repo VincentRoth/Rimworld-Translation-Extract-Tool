@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Généré par TranslationExtractTool (TextPatches) : éléments de liste sans handle ajoutés par patch, retrouvés par leur texte anglais. {{clé}} = traduction de Keyed\DFP_TextPatch.xml, remplacée par Sync-Translations.ps1. -->
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/StatDef[defName=&quot;MeleeHitChance&quot;]//li[normalize-space(label)=&quot;Offset from mechanitor&quot;]/label</xpath>
+    <value><label>{{DFP_TP_441fb8_cf2fa69a4f}}</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/StatDef[defName=&quot;MeleeDodgeChance&quot;]//li[normalize-space(label)=&quot;Offset from mechanitor&quot;]/label</xpath>
+    <value><label>{{DFP_TP_8de7d8_cf2fa69a4f}}</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/StatDef[defName=&quot;ShootingAccuracyPawn&quot;]//li[normalize-space(label)=&quot;Offset from mechanitor&quot;]/label</xpath>
+    <value><label>{{DFP_TP_64f295_cf2fa69a4f}}</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/StatDef[defName=&quot;AimingDelayFactor&quot;]//li[normalize-space(label)=&quot;Offset from mechanitor&quot;]/label</xpath>
+    <value><label>{{DFP_TP_d833c2_cf2fa69a4f}}</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/RitualOutcomeEffectDef[defName=&quot;ChildBirth&quot;]//li[normalize-space(labelMet)=&quot;Synthwomb&quot;]/labelMet</xpath>
+    <value><labelMet>{{DFP_TP_1f6683_3b3aab29cb}}</labelMet></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/RitualOutcomeEffectDef[defName=&quot;ChildBirth&quot;]//li[normalize-space(labelNotMet)=&quot;synthwomb absent (not that this message should show up)&quot;]/labelNotMet</xpath>
+    <value><labelNotMet>{{DFP_TP_1f6683_43126d57cd}}</labelNotMet></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/RitualOutcomeEffectDef[defName=&quot;ChildBirth&quot;]//li[normalize-space(labelMet)=&quot;Archowomb&quot;]/labelMet</xpath>
+    <value><labelMet>{{DFP_TP_1f6683_3d75ad0d8c}}</labelMet></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/RitualOutcomeEffectDef[defName=&quot;ChildBirth&quot;]//li[normalize-space(labelNotMet)=&quot;archowomb absent (not that this message should show up)&quot;]/labelNotMet</xpath>
+    <value><labelNotMet>{{DFP_TP_1f6683_b52a9f021f}}</labelNotMet></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/RitualOutcomeEffectDef[defName=&quot;ChildBirth&quot;]//li[normalize-space(specialMessage)=&quot;Forces Healthy&quot;]/specialMessage</xpath>
+    <value><specialMessage>{{DFP_TP_1f6683_5965d9aaf9}}</specialMessage></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/RitualOutcomeEffectDef[defName=&quot;ChildBirth&quot;]//li[normalize-space(tipMessage)=&quot;Child will be born healthy, regardless of quality.&quot;]/tipMessage</xpath>
+    <value><tipMessage>{{DFP_TP_1f6683_d53087e2b1}}</tipMessage></value>
+  </Operation>
+</Patch>

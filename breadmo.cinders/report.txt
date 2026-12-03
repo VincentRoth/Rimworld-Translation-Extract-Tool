@@ -1,16 +1,33 @@
 ﻿Mod : Cinders of the Embergarden [breadmo.cinders]  — version jeu 1.6
-Entrées defs : 1833, Keyed : 21
+Entrées defs : 1828, Keyed : 25
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : [NL] Facial Animation - WIP, The Dead Man's Switch, Amorphous style pack, Dubs Bad Hygiene, Vanilla Weapons Expanded - Heavy Weapons, Ancient amorphous threat, The Dead Man's Switch - AncientCorps
+Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 3
+Note :   touché : The Dead Man's Switch - MobileDragoon [aoba.deadmanswitch.mobiledragoon] (2 def(s), xpath : DMS_Cinder_Vanguard)
+Note :   touché : ReGrowth 2 [regrowth.botr.core] (1 def(s), xpath : RG_CaravanCamp)
+Note :   touché : Biotech for Gravship [als.biotechgravship] (1 def(s), patche aussi LargeMechGestator)
 Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
 Note : Defs du mod : 1786 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 4
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 205 entrées en plus du mod seul
 Note : Clés hors listes au texte différent selon une condition (le texte « mod seul » est gardé) : 1
 Note : Fichier ignoré, remplacé par celui d'un dossier prioritaire (même chemin relatif, le jeu n'en lit qu'un) : 1.6\Patches\StatPart.xml
 Note : Variante « avec ceteam.combatextended [non installé] » : 1 clés au texte différent, 0 propres à cette variante -> Variantes\ceteam.combatextended
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
+Note : Variante « avec Ancient amorphous threat (xmb.ancientthreat.mo) » (defs propres aux conditions, base = toutes conditions sauf Ancient amorphous threat (xmb.ancientthreat.mo)) : 1 clés -> Variantes\xmb.ancientthreat.mo
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
+Note :   aucune clé modifiée sur les defs des mods touchés
+Note : Éléments de liste sans handle ajoutés par patch, textes plus profonds non convertis (index instable) : 1 (ex. Cinder_WalkerTurret.thinkRoot.subNodes.9.subNodes.0.subNodes.1.subNodes.0.reportStringOverride)
+Note : Éléments de liste sans handle ajoutés par patch (index variable selon les mods) : 4 textes en 4 clés Keyed (DFP_TextPatch.xml), 4 opérations de patch par texte anglais (Patches\DFP_TextPatch.xml)
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
-   520  ThingDef
+   519  ThingDef
    288  PawnKindDef
    270  BackstoryDef
    170  WeaponTraitDef
@@ -30,7 +47,6 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
      9  QuestScriptDef
      6  RulePackDef
      5  MentalStateDef
-     4  StatDef
      3  ResearchTabDef
      3  TraitDef
      3  WorkGiverDef
@@ -70,6 +86,18 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   Ancient amorphous threat/Guns.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Ancient amorphous threat/Turrets.xml: CombatExtended.PatchOperationMakeGunCECompatible
   The Dead Man's Switch - AncientCorps/Guns_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Exosuit Framework/PatchBackCompat.xml: Exosuit.XmlBackCompat
+  The Dead Man's Switch - MobileDragoon/ModuleWeapon_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  ReGrowth 2/General-Patches.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/JoyGiverDef[defName="RG_BatheJoyGiver"]/baseChance
+  ReGrowth 2/General-Patches.xml: ModSettingsFramework.PatchOperationModOption
+  ReGrowth 2/Special-Patches.xml: ReGrowthCore.ReGrowthCore_SmartFarming
+  ReGrowth 2/Special-Patches.xml: ReGrowthCore.ReGrowthCore_PerspectiveOres
+  ReGrowth 2/Special-Patches.xml: ReGrowthCore.ReGrowthCore_MakeCamp
+  ReGrowth 2/Special-Patches.xml: ReGrowthCore.ReGrowthCore_WeatherStates
+  ReGrowth 2/VisualEffects-Patches.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/ThingDef[@Name="RG_BaseFilthLeaves"]/statBases/Beauty
+  ReGrowth 2/VisualEffects-Patches.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/ThingDef[@Name="RG_BaseFilthLeaves"]/statBases/BeautyOutdoors
+  ReGrowth 2/VisualEffects-Patches.xml: ReGrowthCore.ReGrowthCore_SnowOnWalls
+  ReGrowth 2/VisualEffects-Patches.xml: ReGrowthCore.ReGrowthCore_Puddles
 
 == Types de def introuvables (DLL absente ?) ==
   VREAndroids.AndroidGeneDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
@@ -80,39 +108,41 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   CombatExtended.AmmoCategoryDef (mod breadmo.cinders) : type introuvable, repli sur les champs usuels
   CombatExtended.AmmoDef (mod breadmo.cinders) : type introuvable, repli sur les champs usuels
   CombatExtended.AmmoSetDef (mod breadmo.cinders) : type introuvable, repli sur les champs usuels
+  CombatExtended.AmmoSetDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
+  CombatExtended.AmmoDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
 
 == Champs texte non marqués ignorés (top 40) ==
-    1024  SpecificApparelRequirement.requiredTag
-     598  WeaponTraitDef.exclusionTags
-     460  BackstoryCategoryFilter.categories
-     391  StockGenerator_BuyTradeTag.tag
-     322  StorytellerCompProperties.enableIfAnyModActive
-     253  SubSoundDef.name
-     230  GeneDef.exclusionTags
+     140  SpecificApparelRequirement.requiredTag
      108  FaceAnimationDef.raceName
-      92  ScenPart_PlanetLayer.tag
       82  ProjectilePropertiesCE.casingMoteDefname
       82  ProjectilePropertiesCE.casingFilthDefname
+      78  WeaponTraitDef.exclusionTags
       72  FaceAnimationDef.targetJobs
+      60  BackstoryCategoryFilter.categories
       60  FaceTypeDef.texPath
       60  FaceTypeDef.shader
       60  FaceTypeDef.raceName
-      28  HeadTypeDef.graphicPath
-      23  StorytellerCompProperties.disableIfAnyModActive
-      23  CultureDef.iconPath
-      23  TagChance.tag
-      23  TagFilter.tags
-      20  CostListForDifficulty.difficultyVar
+      51  StockGenerator_BuyTradeTag.tag
+      42  StorytellerCompProperties.enableIfAnyModActive
+      33  SubSoundDef.name
+      30  GeneDef.exclusionTags
       16  MouthShapeDef.altShapeDef
       16  FaceTypeDef.shaderColorOverride
       14  FaceTypeDef.altMaskPath
+      14  HeadTypeDef.graphicPath
+      12  ScenPart_PlanetLayer.tag
       10  SidearmOption.weaponTags
-       8  MechWeaponExtension.UsableWeaponTags
        6  FaceAnimationDef.targetThoughtDefs
        6  EmotionShapeDef.altShapeDef
+       4  MechWeaponExtension.UsableWeaponTags
        4  HeadShapeDef.altShapeDef
        4  LidOptionShapeDef.altShapeDef
+       3  StorytellerCompProperties.disableIfAnyModActive
+       3  CultureDef.iconPath
+       3  TagChance.tag
+       3  TagFilter.tags
        2  LidShapeDef.altShapeDef
+       1  CostListForDifficulty.difficultyVar
 
 == Avertissements ==
   ParentName introuvable : BaseExplosiveBullet (def ThingDef/Base60mmMortarShell_DF)
@@ -225,3 +255,19 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_Ru125mmTCADV_Sabot)
   ParentName introuvable : BaseExplosiveBullet (def ThingDef/DMSAC_Bullet_StugnaATGM)
   ParentName introuvable : BaseExplosiveBullet (def ThingDef/DMSAC_Bullet_80mmS8DF_Thermobaric)
+  ParentName introuvable : AmmoBase (def ThingDef/40x102mmBase)
+  ParentName introuvable : BaseBulletCE (def ThingDef/Base40x102mmBullet)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_40x102mm_Buck)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_40x102mm_Slug)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_40x102mm_Beanbag)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_40x102mm_ElectroSlug)
+  ParentName introuvable : HeavyAmmoBase (def ThingDef/80mmRocketBase)
+  ParentName introuvable : BaseExplosiveBullet (def ThingDef/Base80mmRocket)
+  ParentName introuvable : LauncherAmmoRecipeBase (def RecipeDef/MakeAmmo_80mmRocket_HE)
+  ParentName introuvable : LauncherAmmoRecipeBase (def RecipeDef/MakeAmmo_80mmRocket_HEAT)
+  ParentName introuvable : LauncherAmmoRecipeBase (def RecipeDef/MakeAmmo_80mmRocket_Thermobaric)
+  ParentName introuvable : BaseBloodCharger (def ThingDef/BfG_BasicBloodRecharger)
+  ParentName introuvable : BaseBloodCharger (def ThingDef/BfG_StandardBloodRecharger)
+  ParentName introuvable : HemoGestatorBase (def ThingDef/BfG_HemoGestator)
+  ParentName introuvable : HemoGestatorBase (def ThingDef/BfG_LargeHemoGestator)
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\StatDef\Patches_Stats_Weapons_Ranged.xml

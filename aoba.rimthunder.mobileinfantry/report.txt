@@ -1,13 +1,18 @@
 ﻿Mod : RimThunder - Mobile Infantry [aoba.rimthunder.mobileinfantry]  — version jeu 1.6
-Entrées defs : 43, Keyed : 0
+Entrées defs : 37, Keyed : 6
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Weapons Expanded - Heavy Weapons, Vanilla Factions Expanded - Pirates
+Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 2
+Note :   touché : Vanilla Weapons Expanded - Frontier [vanillaexpanded.vweft] (1 def(s), xpath : VWEFT_Gun_HandheldGatlingGun)
+Note :   touché : Vanilla Weapons Expanded - Bioferrite [vanillaexpanded.vwebf] (1 def(s), xpath : VWEB_HeavyIncinerator)
 Note : Defs du mod : 43 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 14 entrées en plus du mod seul
+Note :   aucune clé modifiée sur les defs des mods touchés
 Note : Aucun dossier Languages/English/Keyed dans le mod.
+Note : Éléments de liste sans handle ajoutés par patch (index variable selon les mods) : 6 textes en 6 clés Keyed (DFP_TextPatch.xml), 6 opérations de patch par texte anglais (Patches\DFP_TextPatch.xml)
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
-    34  ThingDef
+    28  ThingDef
      3  RecipeDef
      2  MVCF.ModDef
      2  CombatExtended.AmmoDef
@@ -36,3 +41,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : BaseRPG7Grenade (def ThingDef/Bullet_9M133_HEAT)
   ParentName introuvable : LauncherAmmoRecipeBase (def RecipeDef/MakeAmmo_9M133_HEAT)
   ParentName introuvable : BaseBulletCE (def ThingDef/Kornet_Ammo)
+  ParentName introuvable : BaseLaserGun (def ThingDef/VWEFT_Gun_SalvagedLaserRevolver)
+  ParentName introuvable : BaseLaserGun (def ThingDef/VWEFT_Gun_SalvagedLaserRepeater)
+  ParentName introuvable : VWEL_Bullet_LaserGeneric (def ThingDef/VWEFT_Bullet_SalvagedLaserHuntingRifle)
+  ParentName introuvable : BaseLaserGun (def ThingDef/VWEFT_Gun_SalvagedLaserHuntingRifle)
