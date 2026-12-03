@@ -11,11 +11,6 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
 
 == Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
   Dubs Bad Hygiene/HygienePatches.xml: DubsBadHygiene.PatchOperationAddDesignator  xpath=*/DesignationCategoryDef[defName = "Temperature"]/specialDesignatorClasses
-  Adaptive Storage Framework/AdjustStoredWeaponRotation.xml: PostInheritanceOperation.Patch
-  Adaptive Storage Framework/EnhanceFixedStorageSettings.xml: PostInheritanceOperation.Patch
-
-== Types de def introuvables (DLL absente ?) ==
-  VEF.Buildings.HiddenDesignatorsDef (mod ferny.decorintostyles) : type introuvable, repli sur les champs usuels
 
 == Avertissements ==
   ParentName introuvable : BeddingBase (def ThingDef/TripleBedding)
@@ -28,3 +23,4 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : BlanketBase (def ThingDef/PentaRoyalBlanket)
   ParentName introuvable : LWM_DeepStorage (def ThingDef/PFK_DeepShelfSmall)
   ParentName introuvable : LWM_DeepStorage (def ThingDef/PFK_DeepClothingRack)
+  Passes « toutes conditions sauf » limitées à 12 : tw.nrh.furniture [non installé] et les suivants non essayés

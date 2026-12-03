@@ -1,15 +1,26 @@
 ﻿Mod : ProgressionLESS: Waste [cruesoe.progressionlesswaste]  — version jeu 1.6
-Entrées defs : 0, Keyed : 10
-Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Vehicles Expanded, Reel's Expanded Storage, Vanilla Furniture Expanded, Adaptive Storage Framework, ProgressionLESS: Storage
-Note : Defs du mod : 0 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
-Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
+Entrées defs : 39, Keyed : 10
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Visual Progression Framework, Vanilla Vehicles Expanded, Reel's Expanded Storage, Vanilla Furniture Expanded, Adaptive Storage Framework, ProgressionLESS: Storage, ProgressionLESS: Furniture
+Note : Defs du mod : 37 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 2
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 39 entrées en plus du mod seul
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
-
-== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
-  Adaptive Storage Framework/AdjustStoredWeaponRotation.xml: PostInheritanceOperation.Patch
-  Adaptive Storage Framework/EnhanceFixedStorageSettings.xml: PostInheritanceOperation.Patch
+    35  ThingDef
+     4  ResearchProjectDef
 
 == Types de def introuvables (DLL absente ?) ==
   VisualProgression.ItemLooksDef (mod cruesoe.progressionlesswaste) : type introuvable, repli sur les champs usuels
+  ReplaceLib.ReplacerDef (mod cruesoe.progressionlessfurniture) : type introuvable, repli sur les champs usuels
+  VFEProps.PropDef (mod cruesoe.progressionlessstorage) : type introuvable, repli sur les champs usuels
+
+== Mods manquants ==
+  ProgressionLESS: Waste dépend de memegoddess.pickupandhaul (introuvable)
+
+== Champs texte non marqués ignorés (top 40) ==
+      42  VehicleComponentProperties.tags
+      14  VehicleRole.key
+      12  BuildingProperties.storageGroupTag
+       7  StatExtension.statToAdd
+       7  StatExtension.statValues
+       7  StatExtension.statDescriptions

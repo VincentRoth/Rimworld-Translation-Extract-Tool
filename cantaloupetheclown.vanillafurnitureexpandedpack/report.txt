@@ -1,6 +1,6 @@
 ﻿Mod : VFE Pack for Adaptive Storage Framework [cantaloupetheclown.vanillafurnitureexpandedpack]  — version jeu 1.6
 Entrées defs : 6, Keyed : 0
-Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Brewing Expanded, [sbz] Fridge
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Brewing Expanded, Vanilla Factions Expanded - Medieval, Vanilla Factions Expanded - Vikings, [sbz] Fridge
 Note : Defs du mod : 6 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 2 entrées en plus du mod seul
 Note : Aucun dossier Languages/English/Keyed dans le mod.
@@ -9,13 +9,19 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
 == Entrées par type de def ==
      6  ThingDef
 
-== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
-  Adaptive Storage Framework/AdjustStoredWeaponRotation.xml: PostInheritanceOperation.Patch
-  Adaptive Storage Framework/EnhanceFixedStorageSettings.xml: PostInheritanceOperation.Patch
-
 == Types de def introuvables (DLL absente ?) ==
   AchievementsExpanded.AchievementTabDef (mod vanillaexpanded.vbrewe) : type introuvable, repli sur les champs usuels
   AchievementsExpanded.AchievementDef (mod vanillaexpanded.vbrewe) : type introuvable, repli sur les champs usuels
+  ItemProcessor.CombinationDef (mod oskarpotocki.vanillafactionsexpanded.medievalmodule) : type introuvable, repli sur les champs usuels
+  ItemProcessor.ItemAcceptedDef (mod oskarpotocki.vanillafactionsexpanded.medievalmodule) : type introuvable, repli sur les champs usuels
+  VFEV.Facepaint.ColourPresetDef (mod oskarpotocki.vfe.vikings) : type introuvable, repli sur les champs usuels
+  REB_Code.BackstoryDef (mod oskarpotocki.vanillafactionsexpanded.medievalmodule) : type introuvable, repli sur les champs usuels
+  VFECore.SiegeParameterSetDef (mod oskarpotocki.vanillafactionsexpanded.medievalmodule) : type introuvable, repli sur les champs usuels
+  ItemProcessor.ItemAcceptedDef (mod oskarpotocki.vfe.vikings) : type introuvable, repli sur les champs usuels
+  ItemProcessor.CombinationDef (mod oskarpotocki.vfe.vikings) : type introuvable, repli sur les champs usuels
 
 == Champs texte non marqués ignorés (top 40) ==
-       5  BuildingProperties.storageGroupTag
+      16  BuildingProperties.storageGroupTag
+
+== Avertissements ==
+  ParentName introuvable : VCEF_RawFishBase (def ThingDef/VFEM_SmokedFish)

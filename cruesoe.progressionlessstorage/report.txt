@@ -1,6 +1,6 @@
 ﻿Mod : ProgressionLESS: Storage [cruesoe.progressionlessstorage]  — version jeu 1.6
 Entrées defs : 35, Keyed : 3
-Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : [sbz] Neat Storage, Hospitality: Vending machines, Adaptive Primitive Storage, Vanilla Furniture Expanded - Art, Vanilla Factions Expanded - Mechanoids, Vanilla Factions Expanded - Medieval 2, Cargo Holds, [sbz] Gravship Storage, [sbz] Fridge, Reel's Expanded Storage, More Prop Categories, Ponpeco Furnitures : Sci-Fi, ReBuild: Doors and Corners, [sbz] Bookcase, Manipulator Beam Emitter, ProgressionLESS: Furniture, Progression: Furniture, Vanilla Factions Expanded - Tribals, Vanilla Furniture Expanded
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : [sbz] Neat Storage, Hospitality: Vending machines, Adaptive Primitive Storage, Vanilla Furniture Expanded - Art, Vanilla Factions Expanded - Mechanoids, Vanilla Factions Expanded - Medieval 2, Cargo Holds, [sbz] Gravship Storage, [sbz] Fridge, Reel's Expanded Storage, More Prop Categories, Ponpeco Furnitures : Sci-Fi, ReBuild: Doors and Corners, [sbz] Bookcase, Manipulator Beam Emitter, Gerrymon's Misc Props: Market, Adaptive Storage Framework, ProgressionLESS: Furniture, Progression: Furniture, Vanilla Factions Expanded - Tribals, Vanilla Furniture Expanded
 Note : Defs du mod : 11 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 24
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 30 entrées en plus du mod seul
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
@@ -11,8 +11,6 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
      3  StatDef
 
 == Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
-  Adaptive Storage Framework/AdjustStoredWeaponRotation.xml: PostInheritanceOperation.Patch
-  Adaptive Storage Framework/EnhanceFixedStorageSettings.xml: PostInheritanceOperation.Patch
   ReBuild: Doors and Corners/Options_Patches_Doors.xml: ModSettingsFramework.PatchOperationModOption
   ReBuild: Doors and Corners/Options_Patches_Floor.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/TerrainDef[@Name="RB_TileGrateMetalBase" or defName="RB_SterileGrateTile"]/pathCost
   ReBuild: Doors and Corners/Options_Patches_Walls.xml: ModSettingsFramework.PatchOperationRadioButtons
@@ -21,12 +19,12 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ReBuild: Doors and Corners/Anomaly-Toggleable-Patches.xml: ModSettingsFramework.PatchOperationModOption
 
 == Types de def introuvables (DLL absente ?) ==
-  VFEProps.PropDef (mod cruesoe.progressionlessstorage) : type introuvable, repli sur les champs usuels
   ItemProcessor.CombinationDef (mod oskarpotocki.vfe.mechanoid) : type introuvable, repli sur les champs usuels
   VanillaFurnitureExpanded.ConfigurableSpawnerDef (mod oskarpotocki.vfe.mechanoid) : type introuvable, repli sur les champs usuels
   VFECore.ExpandableProjectileDef (mod oskarpotocki.vfe.mechanoid) : type introuvable, repli sur les champs usuels
   RimWar.RimWarDef (mod oskarpotocki.vfe.mechanoid) : type introuvable, repli sur les champs usuels
   ReplaceLib.ReplacerDef (mod ferny.progressionfurniture) : type introuvable, repli sur les champs usuels
+  ReplaceLib.ReplacerDef (mod cruesoe.progressionlessfurniture) : type introuvable, repli sur les champs usuels
 
 == Avertissements ==
   ParentName introuvable : LWM_DeepStorage (def ThingDef/VFE_MechanoidLiquidFreezer)

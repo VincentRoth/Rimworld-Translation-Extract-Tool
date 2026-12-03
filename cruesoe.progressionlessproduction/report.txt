@@ -1,9 +1,8 @@
 ﻿Mod : ProgressionLESS: Production [cruesoe.progressionlessproduction]  — version jeu 1.6
 Entrées defs : 32, Keyed : 0
-Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Node Research, Vanilla Furniture Expanded - Production, Alpha Crafts, Vanilla Factions Expanded - Medieval 2, ProgressionLESS: Attire, Progression: Attire, Industrial Hardleather, Concrete and Cheese, Vanilla Chemfuel Expanded, Vanilla Helixien Gas Expanded, Helixien Gas Production, Manipulator Beam Emitter, Progression: Storage, ProgressionLESS: Storage, Progression: Furniture, ProgressionLESS: Furniture, Vanilla Factions Expanded - Classical, Vanilla Factions Expanded - Tribals, Generally More Research, Progression: Kitchen, ProgressionLESS: Kitchen
-Note : Fichier ignoré, remplacé par celui d'un dossier prioritaire (même chemin relatif, le jeu n'en lit qu'un) : Common\Mods and Shit\Appliances Expanded VFE Production\Patches\large production patch.xml
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : ProgressionLESS: Furniture, Node Research, Vanilla Furniture Expanded - Production, Alpha Crafts, Vanilla Factions Expanded - Medieval 2, ProgressionLESS: Attire, Progression: Attire, Industrial Hardleather, Concrete and Cheese, Vanilla Chemfuel Expanded, Vanilla Helixien Gas Expanded, Helixien Gas Production, Manipulator Beam Emitter, Progression: Storage, ProgressionLESS: Storage, Progression: Furniture, Vanilla Factions Expanded - Classical, Vanilla Factions Expanded - Tribals, Generally More Research, Progression: Kitchen, ProgressionLESS: Kitchen, Vanilla Expanded Framework
 Note : Defs du mod : 20 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 12
-Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 23 entrées en plus du mod seul
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 25 entrées en plus du mod seul
 Note : Aucun dossier Languages/English/Keyed dans le mod.
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
@@ -11,14 +10,12 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
     29  ResearchProjectDef
      3  ThingDef
 
-== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
-  Adaptive Storage Framework/AdjustStoredWeaponRotation.xml: PostInheritanceOperation.Patch
-  Adaptive Storage Framework/EnhanceFixedStorageSettings.xml: PostInheritanceOperation.Patch
-
 == Types de def introuvables (DLL absente ?) ==
+  VFEProps.PropDef (mod ferny.progressionstorage) : type introuvable, repli sur les champs usuels
   VanillaCookingExpandedVariety.BlacklistedIngredientDefs (mod sarg.alphacrafts) : type introuvable, repli sur les champs usuels
   VanillaCookingExpandedVariety.BlacklistedFoodDefs (mod sarg.alphacrafts) : type introuvable, repli sur les champs usuels
   VSE.Expertise.ExpertiseDef (mod sarg.alphacrafts) : type introuvable, repli sur les champs usuels
+  ProcessorFramework.ProcessDef (mod cruesoe.progressionlesskitchen) : type introuvable, repli sur les champs usuels
   ProcessorFramework.ProcessDef (mod ferny.progressionkitchen) : type introuvable, repli sur les champs usuels
   VFEProps.PropDef (mod cruesoe.progressionlessstorage) : type introuvable, repli sur les champs usuels
 
@@ -32,3 +29,4 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressCapryakCheeseProcess_Electric)
   ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressDuskhornCheeseProcess_Electric)
   ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressAminoxBlueCheeseProcess_Electric)
+  Passes « toutes conditions sauf » limitées à 12 : Progression: Furniture (ferny.progressionfurniture) et les suivants non essayés

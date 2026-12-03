@@ -21,28 +21,25 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
      1  ResearchTabDef
      1  IssueDef
 
-== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
-  Adaptive Storage Framework/AdjustStoredWeaponRotation.xml: PostInheritanceOperation.Patch
-  Adaptive Storage Framework/EnhanceFixedStorageSettings.xml: PostInheritanceOperation.Patch
-
 == Types de def introuvables (DLL absente ?) ==
   SaveOurShip2.ArchoGiftDef (mod zal.morearchotechgarbage) : type introuvable, repli sur les champs usuels
+  PipeSystem.ProcessDef (mod zal.morearchotechgarbage) : type introuvable, repli sur les champs usuels
 
 == Champs texte non marqués ignorés (top 40) ==
-     126  HediffCompProperties_VaccineEffect.linkedDiseaseDefName
-      15  HediffCompProperties_ArchoTrojanWatcher.hostileHediffDefName
-       9  IngestionOutcomeDoer_MechaniteJailbreak.hostileHediffDefName
-       7  HediffCompProperties_StabilizerTrigger.hostileHediffDefName
-       7  HediffCompProperties_StabilizerProgression.hostileHediffDefName
-       6  VaccineTarget.linkedDiseaseDefName
-       4  HediffCompProperties_ArchoTrojanWatcher.activationLetterLabelKey
-       4  HediffCompProperties_ArchoTrojanWatcher.activationLetterDescKey
-       2  MainButtonDef.iconPath
-       2  TraitDef.exclusionTags
-       2  IssueDef.iconPath
-       2  HediffCompProperties_MetalhorrorEmerge.emergenceLetterLabelKey
-       2  HediffCompProperties_MetalhorrorEmerge.emergenceLetterDescKey
-       2  HediffCompProperties_MetalhorrorEmerge.metalhorrorKindDefName
+    1158  HediffCompProperties_VaccineEffect.linkedDiseaseDefName
+     102  HediffCompProperties_ArchoTrojanWatcher.hostileHediffDefName
+      66  IngestionOutcomeDoer_MechaniteJailbreak.hostileHediffDefName
+      60  VaccineTarget.linkedDiseaseDefName
+      54  HediffCompProperties_StabilizerTrigger.hostileHediffDefName
+      54  HediffCompProperties_StabilizerProgression.hostileHediffDefName
+      24  HediffCompProperties_ArchoTrojanWatcher.activationLetterLabelKey
+      24  HediffCompProperties_ArchoTrojanWatcher.activationLetterDescKey
+      12  MainButtonDef.iconPath
+      12  TraitDef.exclusionTags
+      12  IssueDef.iconPath
+      12  HediffCompProperties_MetalhorrorEmerge.emergenceLetterLabelKey
+      12  HediffCompProperties_MetalhorrorEmerge.emergenceLetterDescKey
+      12  HediffCompProperties_MetalhorrorEmerge.metalhorrorKindDefName
 
 == Avertissements ==
   ParentName introuvable : RB_HoneyBase (def ThingDef/MAG_RB_ArchotechHoney)

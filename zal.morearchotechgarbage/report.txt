@@ -23,8 +23,6 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
 
 == Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
   Dubs Bad Hygiene/HygienePatches.xml: DubsBadHygiene.PatchOperationAddDesignator  xpath=*/DesignationCategoryDef[defName = "Temperature"]/specialDesignatorClasses
-  Adaptive Storage Framework/AdjustStoredWeaponRotation.xml: PostInheritanceOperation.Patch
-  Adaptive Storage Framework/EnhanceFixedStorageSettings.xml: PostInheritanceOperation.Patch
   Medical System Expansion 2/Bionics.xml: PatchOperationAddOrMergeCopy  xpath=/Defs/RecipeDef[@ParentName="SurgeryFleshAnimal"][defName="InstallBionicPawAnimal" or defName="InstallBionicHoofAnimal"]
   Medical System Expansion 2/Bionics.xml: PatchOperationAddOrMergeCopy  xpath=/Defs/RecipeDef[@ParentName="MSE_SurgeryInstallModuleBase"][defName="InstallPowerClawAnimal"]
   Medical System Expansion 2/Bionics.xml: PatchOperationAddOrMerge  xpath=/Defs/HediffDef[@ParentName="addedPartAnimal"][defName="BionicLegAnimal" or defName="BionicArmAnimal"]
@@ -89,18 +87,18 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   RimBees.BeeListDef (mod vanillaexpanded.vgeneticse) : type introuvable, repli sur les champs usuels
 
 == Champs texte non marqués ignorés (top 40) ==
-      22  ProximityDefs.ProxHediff
-      22  ProcessDef.noProperTempDestroyed
-      22  ProcessDef.noPowerDestroysMessage
-      22  ProcessDef.noPowerDestroysInitialWarning
-      22  ProcessDef.messageIfOutsideLightRangesWarning
-      22  ProcessDef.messageIfOutsideLightRanges
-      22  ProcessDef.messageIfRainingWarning
-      22  ProcessDef.messageIfRaining
-       2  ThingDef.replaceTags
-       1  CompProperties_ThoughtEffecter.thoughtDef
-       1  CompProperties_ThoughtEffecter.thoughtDefWhenSuffering
-       1  BuildingProperties.storageGroupTag
+     286  ProximityDefs.ProxHediff
+     286  ProcessDef.noProperTempDestroyed
+     286  ProcessDef.noPowerDestroysMessage
+     286  ProcessDef.noPowerDestroysInitialWarning
+     286  ProcessDef.messageIfOutsideLightRangesWarning
+     286  ProcessDef.messageIfOutsideLightRanges
+     286  ProcessDef.messageIfRainingWarning
+     286  ProcessDef.messageIfRaining
+      14  ThingDef.replaceTags
+      13  CompProperties_ThoughtEffecter.thoughtDef
+      13  CompProperties_ThoughtEffecter.thoughtDefWhenSuffering
+      13  BuildingProperties.storageGroupTag
 
 == Avertissements ==
   ParentName introuvable : ROM_RawCHFoodBase (def ThingDef/GR_ROM_RawCHFood_FormlessMeat)
@@ -176,3 +174,4 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : AbstractHeronDoorBase (def ThingDef/PH_MAG_DoorDouble)
   ParentName introuvable : AbstractHeronDoorBase (def ThingDef/PH_MAG_DoorTriple)
   ParentName introuvable : LWM_DeepStorage (def ThingDef/MAG_LWM_BoxOne)
+  Passes « toutes conditions sauf » limitées à 12 : lwm.deepstorage.patched [non installé] et les suivants non essayés

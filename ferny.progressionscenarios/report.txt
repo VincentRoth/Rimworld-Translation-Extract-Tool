@@ -1,5 +1,5 @@
 ﻿Mod : Progression: Scenarios [ferny.progressionscenarios]  — version jeu 1.6
-Entrées defs : 203, Keyed : 21
+Entrées defs : 196, Keyed : 21
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Factions Expanded - Empire, Vanilla Factions Expanded - Insectoids 2, Vanilla Factions Expanded - Pirates, Vanilla Factions Expanded - Settlers, Vanilla Races Expanded - Android, Vanilla Races Expanded - Insector, Vanilla Factions Expanded - Deserters, Save Our Ship 2, Vanilla Factions Expanded - Tribals, Vanilla Factions Expanded - Classical, Vanilla Factions Expanded - Mechanoids, Vanilla Factions Expanded - Medieval 2, Vanilla Furniture Expanded - Art, War Crimes Expanded 2 Core (Updated), Vanilla Cooking Expanded, Dark Ages : Crypts and Tombs, Dubs Bad Hygiene, Progression: Warrants, Vanilla Furniture Expanded, Reel's Expanded Storage, Vanilla Furniture Expanded - Farming, Vanilla Weapons Expanded, Vanilla Cooking Expanded - Stews, Alpha Crafts, Vanilla Brewing Expanded - Coffees and Teas, Vanilla Plants Expanded - More Plants, Vanilla Cooking Expanded - Sushi, Vanilla Brewing Expanded, Vanilla Temperature Expanded, Vanilla Apparel Expanded, Roo's Painting Expansion, Vanilla Armour Expanded, Vanilla Weapons Expanded - Makeshift, Vanilla Weapons Expanded - Frontier, Vanilla Furniture Expanded - Power, Vanilla Events Expanded, Vanilla Quests Expanded - Ancients, Vanilla Races Expanded - Saurid, Alpha Genes, Progression: Robotics, Alpha Books, Vanilla Gravship Expanded - Chapter 1, Vanilla Gravship Expanded - Chapter 2, Progression: Agriculture, Progression: Production, Progression: Kitchen
 Note : Defs du mod : 168 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 41
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 161 entrées en plus du mod seul
@@ -8,16 +8,15 @@ Note : Fichier ignoré, remplacé par celui d'un dossier prioritaire (même chem
 Note : Clés présentes dans plusieurs variantes : 2 (ex. ScenarioDef/GravshipEarth.label : vanillaexpanded.gravship, vanillaexpanded.gravship2)
 Note : Variante « avec Vanilla Gravship Expanded - Chapter 1 (vanillaexpanded.gravship) » : 2 clés au texte différent, 0 propres à cette variante -> Variantes\vanillaexpanded.gravship
 Note : Variante « avec Vanilla Gravship Expanded - Chapter 2 (vanillaexpanded.gravship2) » : 2 clés au texte différent, 0 propres à cette variante -> Variantes\vanillaexpanded.gravship2
+Note : Variante « avec vanillaexpanded.vfea [non installé] » (defs propres aux conditions, base = toutes conditions sauf vanillaexpanded.vfea [non installé]) : 4 clés -> Variantes\vanillaexpanded.vfea
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
-   175  ScenarioDef
+   168  ScenarioDef
     28  FactionDef
 
 == Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
   Dubs Bad Hygiene/HygienePatches.xml: DubsBadHygiene.PatchOperationAddDesignator  xpath=*/DesignationCategoryDef[defName = "Temperature"]/specialDesignatorClasses
-  Adaptive Storage Framework/AdjustStoredWeaponRotation.xml: PostInheritanceOperation.Patch
-  Adaptive Storage Framework/EnhanceFixedStorageSettings.xml: PostInheritanceOperation.Patch
   Progression: Agriculture/regrowth medieval overhaul patch.xml: MedievalOverhaul.PatchOperation_ToggleSettings
 
 == Types de def introuvables (DLL absente ?) ==
@@ -45,19 +44,19 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
 
 == Champs ignorés : utilisés comme identifiant par le code (comparés, clé de dictionnaire, clé Keyed...) ==
    Une traduction casserait la recherche (cas Facial Animation RightEyeLabel). Une traduction déjà saisie passe en OBSOLETE.
-     126  RimWorld.ScenPart_GameStartDialog.textKey  [nom en *Key, valeur d'un mot (clé Keyed)]  ex. scenario.parts.GameStartDialog.textKey = GameStartDialog
+     168  RimWorld.ScenPart_GameStartDialog.textKey  [nom en *Key, valeur d'un mot (clé Keyed)]  ex. scenario.parts.GameStartDialog.textKey = GameStartDialog
 
 == Champs texte non marqués ignorés (top 40) ==
-     552  ScenPart_PlanetLayer.tag
-     549  SymbolDef.thing
-     276  ScenarioExtension.iconPath
-     126  BackstoryCategoryFilter.categories
-      61  StructureLayoutDef.roofGrid
-      61  StructureLayoutDef.terrainGrid
-      61  StructureLayoutDef.modRequirements
-      61  SymbolDef.stuff
-       5  ScenPart_ChooseStartingGravship.tag
-       2  ScenarioExtension.recommendedWithMods
+      52  ScenPart_PlanetLayer.tag
+      26  ScenarioExtension.iconPath
+      18  SymbolDef.thing
+       6  BackstoryCategoryFilter.categories
+       3  ScenPart_ChooseStartingGravship.tag
+       2  StructureLayoutDef.roofGrid
+       2  StructureLayoutDef.terrainGrid
+       2  StructureLayoutDef.modRequirements
+       2  SymbolDef.stuff
+       1  ScenarioExtension.recommendedWithMods
 
 == Avertissements ==
   ParentName introuvable : VWEL_Bullet_LaserGeneric (def ThingDef/VWEP_Bullet_WarcasketSalvagedLaserEradicator)
@@ -76,3 +75,6 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressCapryakCheeseProcess_Electric)
   ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressDuskhornCheeseProcess_Electric)
   ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressAminoxBlueCheeseProcess_Electric)
+  Def Ferny_TribalVault modifiée par plusieurs mods conditionnels : variante « avec Vanilla Quests Expanded - Ancients (vanillaquestsexpanded.ancients) » non écrite (base = sans le premier), à vérifier
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\ScenarioDef\Patched_vqe ancients patch.xml
+  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ScenarioDef\Patched_vqe ancients patch.xml
