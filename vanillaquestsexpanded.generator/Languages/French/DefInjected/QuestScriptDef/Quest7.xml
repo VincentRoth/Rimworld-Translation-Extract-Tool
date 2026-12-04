@@ -30,30 +30,30 @@
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [adj] [arcType] [siteType] -->
   <VQE_GeothermalArcSite.questNameRules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>questName-&gt;[arcType] [siteType] [adj]</li>
+    <li>adj-&gt;saisi</li>
+    <li>adj-&gt;abandonné</li>
+    <li>adj-&gt;gardé</li>
+    <li>adj-&gt;ancien</li>
+    <li>adj-&gt;envahi</li>
+    <li>adj-&gt;occupé</li>
+    <li>adj-&gt;disputé</li>
+    <li>adj-&gt;en ruine</li>
+    <li>adj-&gt;oublié</li>
+    <li>adj-&gt;caché</li>
+    <li>arcType-&gt;ARC géothermique :</li>
+    <li>arcType-&gt;Générateur ARC :</li>
+    <li>arcType-&gt;Cœur géothermique :</li>
+    <li>arcType-&gt;Station ARC :</li>
+    <li>arcType-&gt;Cœur énergétique :</li>
+    <li>arcType-&gt;Source d'énergie :</li>
+    <li>arcType-&gt;Centrale géothermique :</li>
+    <li>siteType-&gt;site</li>
+    <li>siteType-&gt;complexe</li>
+    <li>siteType-&gt;avant-poste</li>
+    <li>siteType-&gt;ensemble</li>
+    <li>siteType-&gt;camp</li>
+    <li>siteType-&gt;poste</li>
   </VQE_GeothermalArcSite.questNameRules.rulesStrings>
 
   <!-- EN: 
@@ -69,14 +69,14 @@
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [asker_nameFull] [asker_faction_leaderTitle] [asker_faction_name] [siteFaction_pawnsPlural] [siteFaction_name] [asker_nameDef] [sitePart0_description] -->
   <VQE_GeothermalArcSite.questDescriptionRules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>questDescription(asker_factionLeader==True)-&gt;[asker_nameFull], [asker_faction_leaderTitle] de [asker_faction_name], nous a envoyé un message. Un groupe de [siteFaction_pawnsPlural] a pris le contrôle du site abandonné d'un ARC géothermique. Le camp est sous le contrôle de [siteFaction_name].\n\n[asker_nameDef] nous demande de nettoyer la zone en éliminant tous les ennemis et toutes les défenses. Sécuriser le site nous permettra d'étudier l'ARC géothermique et de récupérer de précieux composants pour plus tard. De plus, [sitePart0_description].</li>
+    <li>questDescription(askerIsNull==true)-&gt;Nous avons appris que le site d'un ancien ARC géothermique est occupé par des [siteFaction_pawnsPlural] de [siteFaction_name]. Les bandits ont fortifié leur position et se servent du site pour contrôler les environs.\n\nSécuriser le site nous permettra d'étudier l'ARC géothermique et d'en extraire des composants utiles. Le site est sans doute bien défendu : préparez-vous à de la résistance. De plus, [sitePart0_description].</li>
+    <li>sitePart0_description-&gt;le site est en partie envahi par la végétation, et des restes de ses machines d'origine sont éparpillés alentour</li>
+    <li>sitePart0_description-&gt;les bandits ont renforcé la zone avec des barricades et des postes de garde rudimentaires</li>
+    <li>sitePart0_description-&gt;l'ARC géothermique semble très usé, mais assez intact pour qu'on en récupère des pièces</li>
+    <li>sitePart0_description-&gt;l'infrastructure du site tient encore debout, malgré de nets signes d'usure</li>
+    <li>sitePart0_description-&gt;des patrouilles hostiles ont été repérées dans la zone, et personne ne s'en approche sans être intercepté</li>
+    <li>sitePart0_description-&gt;les bandits semblent se servir de l'ARC pour alimenter leurs installations</li>
   </VQE_GeothermalArcSite.questDescriptionRules.rulesStrings>
 
   <!-- EN: Quest expired: [resolvedQuestName] -->

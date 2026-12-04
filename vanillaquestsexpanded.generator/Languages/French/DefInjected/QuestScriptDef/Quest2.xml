@@ -36,36 +36,36 @@
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [adj] [constructionName] -->
   <VQE_AbandonedARC.questNameRules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>questName-&gt;Le [constructionName] [adj]</li>
+    <li>adj-&gt;tentaculaire</li>
+    <li>adj-&gt;abandonné</li>
+    <li>adj-&gt;industriel</li>
+    <li>adj-&gt;délaissé</li>
+    <li>adj-&gt;ancien</li>
+    <li>adj-&gt;oublié</li>
+    <li>adj-&gt;envahi par la végétation</li>
+    <li>adj-&gt;incomplet</li>
+    <li>adj-&gt;immense</li>
+    <li>adj-&gt;inachevé</li>
+    <li>adj-&gt;délabré</li>
+    <li>adj-&gt;isolé</li>
+    <li>adj-&gt;mystérieux</li>
+    <li>adj-&gt;raté</li>
+    <li>adj-&gt;jadis prospère</li>
+    <li>constructionName-&gt;chantier</li>
+    <li>constructionName-&gt;site de développement</li>
+    <li>constructionName-&gt;complexe industriel</li>
+    <li>constructionName-&gt;atelier</li>
+    <li>constructionName-&gt;parc énergétique</li>
+    <li>constructionName-&gt;site du générateur</li>
+    <li>constructionName-&gt;hall d'assemblage</li>
+    <li>constructionName-&gt;centre d'essai</li>
+    <li>constructionName-&gt;village ouvrier</li>
+    <li>constructionName-&gt;parc de prototypes</li>
+    <li>constructionName-&gt;pôle d'ingénierie</li>
+    <li>constructionName-&gt;chantier de construction</li>
+    <li>constructionName-&gt;complexe ARC</li>
+    <li>constructionName-&gt;site du projet énergétique</li>
   </VQE_AbandonedARC.questNameRules.rulesStrings>
 
   <!-- EN: 
@@ -120,53 +120,53 @@
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [adj] [arcName] [siteDetails] [siteThreat] [studyWarning] [questFailWarning] [questOutcome] [inventor_nameFull] [Number] [AnimalPlural] -->
   <VQE_AbandonedARC.questDescriptionRules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>questDescription-&gt;Grâce aux données extraites de l'ancien site du prototype, nous avons localisé un complexe industriel [adj] où s'est poursuivie la construction du [arcName]. Ce vaste site grouillait autrefois d'ingénieurs et de scientifiques qui repoussaient les limites de la technologie ; il se dresse aujourd'hui dans le silence, rattrapé par le temps.\n\nLe site contient [siteDetails], mais il est désormais [siteThreat].\n\n[studyWarning] [questFailWarning]\n\nRéussir cette expédition [questOutcome].</li>
+    <li>questDescription-&gt;Les données du site du prototype ont révélé les coordonnées d'un chantier industriel [adj], où [inventor_nameFull] et son équipe ont poursuivi le développement du [arcName]. Le site s'étend sur une vaste surface, et ses charpentes rouillées et ses murs croulants rappellent sa gloire passée.\n\nLe complexe renferme [siteDetails], mais il est [siteThreat] : il faudra régler ce problème avant toute recherche sérieuse.\n\n[studyWarning] [questFailWarning]\n\nMener à bien cette tâche [questOutcome].</li>
+    <li>questDescription-&gt;En analysant les données du prototype, nous avons repéré un chantier [adj] qui fut l'étape suivante du projet du [arcName]. Ce site, jadis phare de l'ambition industrielle, est désormais un cimetière de l'innovation, ses machines laissées à pourrir à ciel ouvert.\n\nVous y trouverez [siteDetails], mais il est [siteThreat].\n\n[studyWarning] [questFailWarning]\n\nVos efforts ici [questOutcome].</li>
+    <li>questDescription-&gt;Les données récupérées sur l'ancien prototype nous ont menés à un complexe industriel [adj] qui a joué un rôle clé dans l'avancée du projet du [arcName]. Autrefois pôle florissant du développement technologique, le site est aujourd'hui en ruine, et seul le vent résonne dans ses halls.\n\nParmi les vestiges se trouvent [siteDetails], mais le complexe est devenu [siteThreat].\n\n[studyWarning] [questFailWarning]\n\nAccomplir cette mission [questOutcome].</li>
+    <li>adj-&gt;oublié</li>
+    <li>adj-&gt;ancien</li>
+    <li>adj-&gt;délaissé</li>
+    <li>adj-&gt;tentaculaire</li>
+    <li>adj-&gt;décrépit</li>
+    <li>adj-&gt;envahi par la végétation</li>
+    <li>adj-&gt;en ruine</li>
+    <li>adj-&gt;immense</li>
+    <li>adj-&gt;abandonné</li>
+    <li>arcName-&gt;générateur ARC</li>
+    <li>arcName-&gt;générateur</li>
+    <li>arcName-&gt;mécanisme</li>
+    <li>arcName-&gt;cœur énergétique</li>
+    <li>arcName-&gt;réacteur</li>
+    <li>arcName-&gt;dispositif</li>
+    <li>arcName-&gt;prototype</li>
+    <li>siteDetails-&gt;d'anciennes machines et des composants de générateur inachevés</li>
+    <li>siteDetails-&gt;des notes de recherche essentielles et de gros composants de générateur</li>
+    <li>siteDetails-&gt;des plans précieux et de l'équipement industriel</li>
+    <li>siteDetails-&gt;des données de recherche et des machines prototypes</li>
+    <li>siteDetails-&gt;un équipement complexe et des plans expérimentaux de générateur</li>
+    <li>siteDetails-&gt;des machines industrielles abandonnées et des archives de recherche</li>
+    <li>siteDetails-&gt;des notes de recherche essentielles et des pièces de générateur uniques</li>
+    <li>siteThreat-&gt;infesté par [Number] [AnimalPlural] en furie</li>
+    <li>siteThreat-&gt;envahi par [Number] [AnimalPlural] en furie</li>
+    <li>siteThreat-&gt;habité par une meute de [AnimalPlural]</li>
+    <li>siteThreat-&gt;gardé par [Number] [AnimalPlural] redoutables</li>
+    <li>siteThreat-&gt;occupé par [Number] [AnimalPlural] hostiles</li>
+    <li>studyWarning-&gt;Il faudra examiner la zone avec soin pour en tirer des informations précieuses.</li>
+    <li>studyWarning-&gt;Vous devez étudier attentivement les machines anciennes et les composants de générateur.</li>
+    <li>studyWarning-&gt;Pour en tirer des connaissances, il faudra examiner en détail les notes de recherche et les pièces de générateur.</li>
+    <li>studyWarning-&gt;Une étude approfondie est indispensable pour récupérer des données utiles sur le site.</li>
+    <li>studyWarning-&gt;Les données de ce site pourraient être capitales : il faut tout faire pour l'étudier en profondeur.</li>
+    <li>questFailWarning-&gt;Si plus de la moitié des machines et notes à étudier sont détruites, la mission échouera.</li>
+    <li>questFailWarning-&gt;Trop de dégâts au complexe entraîneront l'échec de la mission.</li>
+    <li>questFailWarning-&gt;Détruire trop de matériel de recherche fera échouer la mission.</li>
+    <li>questFailWarning-&gt;Si vous ne préservez pas assez de composants à étudier, la mission prendra fin.</li>
+    <li>questFailWarning-&gt;Mesurez vos actes : la réussite de la mission dépend de la préservation du site.</li>
+    <li>questOutcome-&gt;pourrait nous mener au véritable emplacement de l'ARC</li>
+    <li>questOutcome-&gt;pourrait révéler le véritable site de l'ARC</li>
+    <li>questOutcome-&gt;pourrait nous orienter vers le projet final de l'ARC</li>
+    <li>questOutcome-&gt;devrait révéler les prochaines étapes pour trouver l'ancien ARC</li>
+    <li>questOutcome-&gt;nous rapprochera des secrets de l'ARC</li>
   </VQE_AbandonedARC.questDescriptionRules.rulesStrings>
 
   <!-- EN: 
@@ -175,8 +175,8 @@
    -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <VQE_AbandonedARC.questContentRules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>allObjectsStudiedMessage-&gt;Tous les objets ont été étudiés. Vous avez recueilli les informations et pouvez maintenant partir.</li>
+    <li>halfOfObjectsDestroyedMessage-&gt;Plus de la moitié des données de recherche ont été perdues.</li>
   </VQE_AbandonedARC.questContentRules.rulesStrings>
 
 </LanguageData>

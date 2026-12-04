@@ -27,27 +27,27 @@
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [adj] [nuclearArcName] -->
   <VQE_NuclearArcSite.questNameRules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>questName-&gt;[nuclearArcName] [adj]</li>
+    <li>adj-&gt;abandonné</li>
+    <li>adj-&gt;en ruine</li>
+    <li>adj-&gt;occupé par des bandits</li>
+    <li>adj-&gt;oublié</li>
+    <li>adj-&gt;délabré</li>
+    <li>adj-&gt;ancien</li>
+    <li>adj-&gt;envahi</li>
+    <li>adj-&gt;profané</li>
+    <li>adj-&gt;dangereux</li>
+    <li>adj-&gt;caché</li>
+    <li>nuclearArcName-&gt;Site d'ARC nucléaire</li>
+    <li>nuclearArcName-&gt;Carcasse d'ARC</li>
+    <li>nuclearArcName-&gt;Vestige de réacteur</li>
+    <li>nuclearArcName-&gt;Champ de ruines d'ARC</li>
+    <li>nuclearArcName-&gt;Vestige de générateur</li>
+    <li>nuclearArcName-&gt;Cœur de réacteur</li>
+    <li>nuclearArcName-&gt;Squelette énergétique</li>
+    <li>nuclearArcName-&gt;Abri énergétique</li>
+    <li>nuclearArcName-&gt;Réacteur maudit</li>
+    <li>nuclearArcName-&gt;Site de générateur</li>
   </VQE_NuclearArcSite.questNameRules.rulesStrings>
 
   <!-- EN: 
@@ -68,19 +68,19 @@
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [asker_nameFull] [asker_faction_leaderTitle] [asker_faction_name] [siteFaction_pawnsPlural] [siteFaction_name] [asker_nameDef] [asker_label] [sitePart0_description] [sitePart1_description] -->
   <VQE_NuclearArcSite.questDescriptionRules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>questDescription(asker_factionLeader==True)-&gt;[asker_nameFull], [asker_faction_leaderTitle] de [asker_faction_name], nous a envoyé un message. Un groupe de [siteFaction_pawnsPlural] a pris le contrôle du site abandonné d'une carcasse d'ARC nucléaire. Le camp est actuellement sous le contrôle de [siteFaction_name].\n\n[asker_nameDef] nous demande de nettoyer la zone en éliminant tous les ennemis et toutes les défenses. Une fois le site sécurisé, nous pourrons étudier la carcasse d'ARC nucléaire et récupérer de précieux composants d'ARC. [asker_label] mentionne aussi que [sitePart0_description]. [sitePart1_description]</li>
+    <li>questDescription(askerIsNull==true)-&gt;Selon nos renseignements, le site abandonné d'une carcasse d'ARC nucléaire a été pris par des [siteFaction_pawnsPlural] de [siteFaction_name]. Les bandits ont fortifié leur position et se servent du lieu comme repaire.\n\nSécuriser le site nous permettra d'examiner la carcasse d'ARC nucléaire à la recherche de données de recherche et de composants d'ARC récupérables. Attendez-vous à de la résistance, car les bandits ont sans doute installé d'importantes défenses. De plus, [sitePart0_description]. [sitePart1_description]</li>
+    <li>sitePart0_description-&gt;la carcasse d'ARC nucléaire est envahie par la végétation, et une grande partie de sa structure montre des signes de délabrement</li>
+    <li>sitePart0_description-&gt;les bandits ont lourdement fortifié la zone avec des barricades et des pièges de fortune</li>
+    <li>sitePart0_description-&gt;la carcasse semble en partie intacte et promet de précieux matériaux à récupérer</li>
+    <li>sitePart0_description-&gt;le site mêle anciennes ruines industrielles et campements de bandits délabrés</li>
+    <li>sitePart0_description-&gt;des patrouilles hostiles ont été repérées autour du périmètre</li>
+    <li>sitePart0_description-&gt;les bandits se servent de la carcasse d'ARC pour alimenter leurs machines et armes rudimentaires</li>
+    <li>sitePart1_description-&gt;Toute la zone est couverte de retombées toxiques : y rester longtemps sans équipement adapté est dangereux.</li>
+    <li>sitePart1_description-&gt;Une épaisse couche de retombées toxiques recouvre le site, un danger de plus pour quiconque tente d'en approcher.</li>
+    <li>sitePart1_description-&gt;Les retombées toxiques du vieux réacteur de la carcasse d'ARC ont empoisonné la zone, ce qui représente un grave danger environnemental.</li>
+    <li>sitePart1_description-&gt;Le site est couvert de retombées toxiques : survivre sans équipement de protection y est extrêmement difficile.</li>
+    <li>sitePart1_description-&gt;Des retombées dangereuses voilent la zone, sinistre rappel du passé nucléaire instable de l'ARC.</li>
   </VQE_NuclearArcSite.questDescriptionRules.rulesStrings>
 
   <!-- EN: Quest expired: [resolvedQuestName] -->

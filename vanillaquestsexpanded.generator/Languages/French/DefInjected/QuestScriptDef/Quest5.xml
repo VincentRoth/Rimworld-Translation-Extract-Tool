@@ -28,28 +28,28 @@
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [adj] [arcName] -->
   <VQE_ArcSite.questNameRules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>questName->[arcName] [adj]</li>
+    <li>adj->abandonné</li>
+    <li>adj->délabré</li>
+    <li>adj->délaissé</li>
+    <li>adj->en ruine</li>
+    <li>adj->isolé</li>
+    <li>adj->désolé</li>
+    <li>adj->oublié</li>
+    <li>adj->caché</li>
+    <li>adj->aux mains des bandits</li>
+    <li>adj->ennemi</li>
+    <li>adj->servant de repaire</li>
+    <li>adj->envahi</li>
+    <li>adj->dangereux</li>
+    <li>arcName->Site de générateur ARC</li>
+    <li>arcName->Complexe énergétique</li>
+    <li>arcName->Poste de générateurs</li>
+    <li>arcName->Cœur industriel</li>
+    <li>arcName->Vestige énergétique</li>
+    <li>arcName->Champ de ruines énergétique</li>
+    <li>arcName->Vestige d'ARC</li>
+    <li>arcName->Générateur prototype</li>
   </VQE_ArcSite.questNameRules.rulesStrings>
 
   <!-- EN: 
@@ -65,14 +65,14 @@
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [asker_nameFull] [asker_faction_leaderTitle] [asker_faction_name] [siteFaction_pawnsPlural] [siteFaction_name] [asker_nameDef] [asker_label] [sitePart0_description] -->
   <VQE_ArcSite.questDescriptionRules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>questDescription(asker_factionLeader==True)->[asker_nameFull], [asker_faction_leaderTitle] de [asker_faction_name], nous a envoyé un message. Un groupe de [siteFaction_pawnsPlural] occupe le site d'un générateur ARC abandonné. Le camp est sous le contrôle de [siteFaction_name].\n\n[asker_nameDef] nous demande de nettoyer la zone en éliminant tous les ennemis et toutes les défenses. Une fois le site sécurisé, nous pourrons étudier le générateur ARC et récupérer de précieux composants d'ARC. [asker_label] précise aussi que [sitePart0_description].</li>
+    <li>questDescription(askerIsNull==true)->Nous avons appris que le site d'un ancien générateur ARC a été pris par des [siteFaction_pawnsPlural] de [siteFaction_name]. Les bandits ont fortifié leur position et se servent du lieu comme repaire.\n\nSécuriser le site nous permettra d'examiner le générateur à la recherche de données de recherche et de composants d'ARC récupérables. Attendez-vous à de la résistance, car le site est sans doute bien gardé. De plus, [sitePart0_description].</li>
+    <li>sitePart0_description->le site est en partie envahi par la végétation, et nombre de ses structures d'origine tombent en ruine</li>
+    <li>sitePart0_description->les bandits ont fortifié le site avec des défenses et des pièges de fortune</li>
+    <li>sitePart0_description->le générateur ARC est visiblement endommagé, mais recèle encore de précieux matériaux à récupérer</li>
+    <li>sitePart0_description->le site mêle vieilles ruines et campements de bandits bâtis à la hâte</li>
+    <li>sitePart0_description->des patrouilles hostiles ont été vues autour du périmètre</li>
+    <li>sitePart0_description->les bandits se servent du générateur pour alimenter leurs installations rudimentaires</li>
   </VQE_ArcSite.questDescriptionRules.rulesStrings>
 
   <!-- EN: Quest expired: [resolvedQuestName] -->

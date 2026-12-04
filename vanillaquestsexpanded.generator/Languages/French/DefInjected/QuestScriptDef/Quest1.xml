@@ -34,34 +34,33 @@
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [adj] [prototypeName] -->
   <VQE_PrototypeARC.questNameRules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>questName-&gt;Le [prototypeName] [adj]</li>
+    <li>adj-&gt;inachevé</li>
+    <li>adj-&gt;abandonné</li>
+    <li>adj-&gt;expérimental</li>
+    <li>adj-&gt;ancien</li>
+    <li>adj-&gt;oublié</li>
+    <li>adj-&gt;délaissé</li>
+    <li>adj-&gt;raté</li>
+    <li>adj-&gt;non éprouvé</li>
+    <li>adj-&gt;mystérieux</li>
+    <li>adj-&gt;partiellement achevé</li>
+    <li>adj-&gt;incomplet</li>
+    <li>adj-&gt;préliminaire</li>
+    <li>adj-&gt;caché</li>
+    <li>prototypeName-&gt;prototype</li>
+    <li>prototypeName-&gt;projet</li>
+    <li>prototypeName-&gt;plan</li>
+    <li>prototypeName-&gt;cœur énergétique</li>
+    <li>prototypeName-&gt;mécanisme</li>
+    <li>prototypeName-&gt;concept</li>
+    <li>prototypeName-&gt;générateur</li>
+    <li>prototypeName-&gt;réacteur</li>
+    <li>prototypeName-&gt;dispositif</li>
+    <li>prototypeName-&gt;modèle</li>
+    <li>prototypeName-&gt;vestige</li>
+    <li>prototypeName-&gt;site d'essai</li>
+    <li>prototypeName-&gt;châssis</li>
   </VQE_PrototypeARC.questNameRules.rulesStrings>
 
   <!-- EN: 
@@ -91,28 +90,28 @@
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [asker_nameDef] [asker_faction_leaderTitle] [asker_faction_name] [inventor_nameFull] [terminalDetails] [potentialRewards] [journeyDetails] [finalDetails] -->
   <VQE_PrototypeARC.questDescriptionRules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>questDescription(asker_factionLeader==True)-&gt;[asker_nameDef], [asker_faction_leaderTitle] de [asker_faction_name], nous a signalé un ancien chantier où [inventor_nameFull] travaillait autrefois sur un énorme prototype de générateur. Le site semble abandonné et isolé, entouré des vestiges d'un projet oublié depuis longtemps.\n\n[terminalDetails] Visiter ce site pourrait nous rapporter [potentialRewards]. [journeyDetails] [finalDetails]</li>
+    <li>questDescription(askerIsNull==True)-&gt;Nous avons découvert un ancien chantier où [inventor_nameFull] travaillait sur un grand prototype de générateur. Le site se trouve dans un lieu reculé, entouré des ruines d'un projet inachevé.\n\n[terminalDetails] Explorer le site pourrait nous rapporter [potentialRewards]. [journeyDetails] [finalDetails]</li>
+    <li>terminalDetails-&gt;Un terminal encore en état de marche contient des notes de recherche et des plans des travaux de [inventor_nameFull].</li>
+    <li>terminalDetails-&gt;Un terminal actif renferme des journaux de données essentiels et des observations expérimentales sur la construction de générateurs.</li>
+    <li>terminalDetails-&gt;Le site abriterait un terminal contenant des plans et des avancées de recherche sur l'énergie.</li>
+    <li>terminalDetails-&gt;D'anciens systèmes bourdonnent encore faiblement et laissent entrevoir l'ambitieux prototype de [inventor_nameFull].</li>
+    <li>terminalDetails-&gt;Un terminal endommagé contient peut-être encore des données sur le prototype d'ARC, mais son état est incertain.</li>
+    <li>potentialRewards-&gt;des composants rares, des données de recherche avancées et des ressources précieuses</li>
+    <li>potentialRewards-&gt;des matériaux essentiels, des plans de générateurs et des connaissances technologiques avancées</li>
+    <li>potentialRewards-&gt;des connaissances précieuses, des matériaux de construction uniques et des artefacts rares</li>
+    <li>potentialRewards-&gt;des avancées de recherche cruciales et quantité de matériaux récupérables</li>
+    <li>potentialRewards-&gt;un butin rare et peut-être des recherches révolutionnaires sur l'énergie</li>
+    <li>journeyDetails-&gt;Le site est loin et le voyage demandera une préparation soigneuse.</li>
+    <li>journeyDetails-&gt;La distance rend l'expédition difficile, mais peut-être fructueuse.</li>
+    <li>journeyDetails-&gt;Se rendre sur le site demandera beaucoup de temps et de ressources.</li>
+    <li>journeyDetails-&gt;Le voyage vers ce site reculé peut être dangereux, mais en vaut la peine.</li>
+    <li>journeyDetails-&gt;Son éloignement laisse prévoir peu de menaces immédiates, mais les provisions seront essentielles.</li>
+    <li>finalDetails-&gt;Aucun danger n'est attendu, mais le voyage lui-même présente des risques pour des colons mal préparés.</li>
+    <li>finalDetails-&gt;Le site semble abandonné, mais la prudence s'impose : son isolement peut cacher des difficultés inattendues.</li>
+    <li>finalDetails-&gt;La zone semble inhabitée, mais son ancienneté peut rendre l'orientation et la survie difficiles.</li>
+    <li>finalDetails-&gt;Préparez-vous au pire en espérant le meilleur : l'occasion s'accompagne souvent de risques.</li>
+    <li>finalDetails-&gt;L'isolement peut offrir une certaine sécurité, mais laisse peu de marge d'erreur en cas de problème.</li>
   </VQE_PrototypeARC.questDescriptionRules.rulesStrings>
 
   <!-- EN: 
@@ -120,7 +119,7 @@
    -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <VQE_PrototypeARC.questContentRules.rulesStrings>
-    <li>TODO</li>
+    <li>terminalStudiedMessage-&gt;Terminal étudié. Vous avez recueilli les informations et pouvez maintenant partir.</li>
   </VQE_PrototypeARC.questContentRules.rulesStrings>
 
 </LanguageData>

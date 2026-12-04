@@ -25,25 +25,25 @@
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [Inventor_LastName] [adj] [structureType] -->
   <VQE_InventorShelter.questNameRules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>questName-&gt;Le [structureType] [adj] de [Inventor_LastName]</li>
+    <li>adj-&gt;oublié</li>
+    <li>adj-&gt;ancien</li>
+    <li>adj-&gt;caché</li>
+    <li>adj-&gt;abandonné</li>
+    <li>adj-&gt;scellé</li>
+    <li>adj-&gt;mystérieux</li>
+    <li>adj-&gt;isolé</li>
+    <li>adj-&gt;perdu</li>
+    <li>adj-&gt;secret</li>
+    <li>adj-&gt;délaissé</li>
+    <li>structureType-&gt;bunker</li>
+    <li>structureType-&gt;abri</li>
+    <li>structureType-&gt;caveau</li>
+    <li>structureType-&gt;tombeau</li>
+    <li>structureType-&gt;refuge</li>
+    <li>structureType-&gt;sanctuaire</li>
+    <li>structureType-&gt;complexe</li>
+    <li>structureType-&gt;abri souterrain</li>
   </VQE_InventorShelter.questNameRules.rulesStrings>
 
   <!-- EN: 
@@ -93,48 +93,48 @@
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [dataDiscovery] [adj] [structureType] [inventor_nameFull] [coldSnapDesc] [turretDefense] [arcName] [arcComponents] [hypothermiaDanger] -->
   <VQE_InventorShelter.questDescriptionRules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>questDescription-&gt;[dataDiscovery] ont révélé l'emplacement d'un [structureType] souterrain [adj] où [inventor_nameFull] repose en hypersommeil. Le voyage sera éprouvant, car la région est frappée par [coldSnapDesc] qui fait chuter les températures à des niveaux anormaux.\n\nÀ l'intérieur du bunker, [turretDefense] gardent encore les lieux, alimentées par un ancien [arcName]. L'ARC ne peut pas être étudié, mais on peut le déconstruire pour récupérer [arcComponents]. Votre tâche principale reste toutefois d'atteindre le caisson et de libérer l'inventeur. Préparez-vous soigneusement au froid extrême, sous peine de subir [hypothermiaDanger].</li>
+    <li>questDescription-&gt;Les données récupérées nous mènent à un bunker [adj], enfoui sous une région frappée par [coldSnapDesc]. C'est là que [inventor_nameFull], l'esprit légendaire à l'origine du projet ARC, repose scellé en hypersommeil.\n\nLes températures de la zone chutent à des niveaux dangereux : à l'approche, vous risquez [hypothermiaDanger]. À l'intérieur, [turretDefense] sont toujours en service, alimentées par un [arcName] envahi par la végétation. On peut déconstruire l'ARC pour récupérer [arcComponents], mais le vrai trésor est de libérer l'inventeur et de le ramener dans votre colonie.</li>
+    <li>questDescription-&gt;Nous avons repéré l'emplacement d'un [structureType] [adj] où [inventor_nameFull] est conservé dans un caisson d'hypersommeil. Les environs du site subissent [coldSnapDesc] qui fait plonger les températures jusqu'à des extrêmes mortels.\n\nLe bunker lui-même abrite [turretDefense], alimentées par un [arcName] envahi par la végétation. L'ARC ne peut pas être étudié, mais on peut le démonter pour récupérer [arcComponents]. Préparez-vous au gel et à l'hypothermie pour aller chercher l'inventeur légendaire.</li>
+    <li>dataDiscovery-&gt;D'anciens plans</li>
+    <li>dataDiscovery-&gt;Des transmissions décodées</li>
+    <li>dataDiscovery-&gt;Des coordonnées récupérées</li>
+    <li>dataDiscovery-&gt;Des journaux de données archivés</li>
+    <li>adj-&gt;oublié</li>
+    <li>adj-&gt;ancien</li>
+    <li>adj-&gt;caché</li>
+    <li>adj-&gt;scellé</li>
+    <li>adj-&gt;abandonné</li>
+    <li>adj-&gt;envahi par la végétation</li>
+    <li>adj-&gt;mystérieux</li>
+    <li>adj-&gt;isolé</li>
+    <li>structureType-&gt;bunker</li>
+    <li>structureType-&gt;abri</li>
+    <li>structureType-&gt;sanctuaire</li>
+    <li>structureType-&gt;refuge</li>
+    <li>structureType-&gt;caveau</li>
+    <li>structureType-&gt;complexe</li>
+    <li>coldSnapDesc-&gt;une vague de froid surnaturelle</li>
+    <li>coldSnapDesc-&gt;une étrange anomalie glaciale</li>
+    <li>coldSnapDesc-&gt;un front froid inexplicable</li>
+    <li>coldSnapDesc-&gt;un mystérieux gel profond</li>
+    <li>coldSnapDesc-&gt;une chute brutale et extrême des températures</li>
+    <li>coldSnapDesc-&gt;une anomalie de gel mortelle</li>
+    <li>turretDefense-&gt;des tourelles inactives qui se réveillent parfois</li>
+    <li>turretDefense-&gt;une poignée de vieilles tourelles de sécurité</li>
+    <li>turretDefense-&gt;de vieilles tourelles automatiques encore mortelles</li>
+    <li>turretDefense-&gt;des tourelles de défense qui fonctionnent par intermittence</li>
+    <li>turretDefense-&gt;quelques tourelles délabrées mais opérationnelles</li>
+    <li>arcComponents-&gt;de rares composants d'ARC</li>
+    <li>arcComponents-&gt;de précieux débris technologiques</li>
+    <li>arcComponents-&gt;des pièces d'ARC essentielles</li>
+    <li>arcComponents-&gt;des fragments de générateur avancés</li>
+    <li>hypothermiaDanger-&gt;des gelures et une hypothermie</li>
+    <li>hypothermiaDanger-&gt;une hypothermie fulgurante</li>
+    <li>hypothermiaDanger-&gt;une exposition au froid mortelle</li>
+    <li>hypothermiaDanger-&gt;des blessures dues au gel et l'épuisement</li>
+    <li>hypothermiaDanger-&gt;de graves gelures, voire la mort</li>
+    <li>arcName-&gt;générateur ARC</li>
   </VQE_InventorShelter.questDescriptionRules.rulesStrings>
 
 </LanguageData>
