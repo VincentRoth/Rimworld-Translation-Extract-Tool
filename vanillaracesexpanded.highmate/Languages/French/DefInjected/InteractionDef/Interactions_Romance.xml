@@ -4,7 +4,7 @@
   <!-- EN: flirty words -->
   <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
   <!-- Limite: ~18 car. (EN: 12) max=18 -->
-  <VRE_FlirtingAttempt.label>TODO</VRE_FlirtingAttempt.label>
+  <VRE_FlirtingAttempt.label>mots charmeurs</VRE_FlirtingAttempt.label>
 
   <!-- EN: 
     <li>r_logentry->[INITIATOR_nameDef] [wooed] [RECIPIENT_nameDef] by [wootactic].</li>
@@ -69,65 +69,65 @@
    -->
   <!-- Conserver tels quels : [INITIATOR_nameDef] [wooed] [RECIPIENT_nameDef] [wootactic] [complimenting] [RECIPIENT_possessive] [PersonalCharacteristic] [TalkTopicAny] [boasting] [INITIATOR_possessive] [RECIPIENT_objective] [romantic_adj] [romantic_noun] [AdjectiveBadass] [TreeType] [TerrainFeature] [NaturalObject] -->
   <VRE_FlirtingAttempt.logRulesInitiator.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>r_logentry->[INITIATOR_nameDef] [wooed] [RECIPIENT_nameDef] en [wootactic].</li>
+    <li>wooed->a essayé de flirter avec</li>
+    <li>wooed->a flirté avec</li>
+    <li>wooed->a essayé de séduire</li>
+    <li>wooed->a essayé de charmer</li>
+    <li>wooed->a fait la cour à</li>
+    <li>wooed->a dragué</li>
+    <li>wooed->a charmé</li>
+    <li>wooed->a courtisé</li>
+    <li>wootactic(p=4)->[complimenting] [PersonalCharacteristic]</li>
+    <li>wootactic->racontant une histoire sur [TalkTopicAny]</li>
+    <li>wootactic->narrant un conte sur [TalkTopicAny]</li>
+    <li>wootactic->plaisantant sur [TalkTopicAny]</li>
+    <li>wootactic->faisant une remarque sur [TalkTopicAny]</li>
+    <li>wootactic(p=2)->[boasting] [PersonalCharacteristic]</li>
+    <li>wootactic->{RECIPIENT_gender ? le : la} comparant à [romantic_noun] [romantic_adj]</li>
+    <li>wootactic->{RECIPIENT_gender ? le : la} décrivant comme [romantic_noun] [romantic_adj]</li>
+    <li>boasting->se vantant de</li>
+    <li>boasting->évoquant</li>
+    <li>boasting->vantant</li>
+    <li>boasting->exagérant</li>
+    <li>boasting->parlant de</li>
+    <li>boasting->attirant l'attention sur</li>
+    <li>complimenting(p=3)->complimentant</li>
+    <li>complimenting->complimentant subtilement</li>
+    <li>complimenting->louant</li>
+    <li>complimenting->vantant</li>
+    <li>complimenting->disant du bien de</li>
+    <li>complimenting(p=2)->se moquant gentiment de</li>
+    <li>complimenting->taquinant</li>
+    <li>complimenting->complimentant à demi pour rire</li>
+    <li>complimenting->interrogeant malicieusement sur</li>
+    <li>complimenting->se moquant joyeusement de</li>
+    <li>romantic_adj->splendide</li>
+    <li>romantic_adj->admirable</li>
+    <li>romantic_adj->féerique</li>
+    <li>romantic_adj->céleste</li>
+    <li>romantic_adj->sublime</li>
+    <li>romantic_adj->formidable</li>
+    <li>romantic_adj->incroyable</li>
+    <li>romantic_adj->adorable</li>
+    <li>romantic_adj->irrésistible</li>
+    <li>romantic_adj->gracile</li>
+    <li>romantic_adj->aimable</li>
+    <li>romantic_adj->magnifique</li>
+    <li>romantic_adj->agréable</li>
+    <li>romantic_adj->fantastique</li>
+    <li>romantic_adj(p=3)->[AdjectiveBadass]</li>
+    <li>romantic_noun->une fleur</li>
+    <li>romantic_noun->un printemps</li>
+    <li>romantic_noun->une rivière</li>
+    <li>romantic_noun->une étoile</li>
+    <li>romantic_noun->la lune</li>
+    <li>romantic_noun->le soleil</li>
+    <li>romantic_noun->une maison</li>
+    <li>romantic_noun->une aurore</li>
+    <li>romantic_noun->un arbre [TreeType]</li>
+    <li>romantic_noun(p=2)->[TerrainFeature]</li>
+    <li>romantic_noun(p=2)->[NaturalObject]</li>
   </VRE_FlirtingAttempt.logRulesInitiator.rulesStrings>
 
 </LanguageData>

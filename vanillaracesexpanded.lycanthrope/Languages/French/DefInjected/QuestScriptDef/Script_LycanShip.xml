@@ -21,21 +21,21 @@
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [shipAdjective] [shipNoun] -->
   <VRE_WolfmenTransport.questNameRules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>questName-&gt;[shipNoun] [shipAdjective]</li>
+    <li>shipAdjective-&gt;des hommes-loups</li>
+    <li>shipAdjective-&gt;du loup</li>
+    <li>shipAdjective-&gt;lycan</li>
+    <li>shipAdjective-&gt;garou</li>
+    <li>shipAdjective-&gt;nocturne</li>
+    <li>shipAdjective-&gt;hurlant</li>
+    <li>shipAdjective-&gt;poilu</li>
+    <li>shipAdjective-&gt;canin</li>
+    <li>shipNoun-&gt;vaisseau</li>
+    <li>shipNoun-&gt;appareil</li>
+    <li>shipNoun-&gt;engin</li>
+    <li>shipNoun-&gt;transport</li>
+    <li>shipNoun-&gt;crash</li>
+    <li>shipNoun-&gt;naufrage</li>
   </VRE_WolfmenTransport.questNameRules.rulesStrings>
 
   <!-- EN: 
@@ -45,8 +45,8 @@
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [WolfmenCount] [map_definite] [wolfmenInfo] -->
   <VRE_WolfmenTransport.questDescriptionRules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>questDescription-&gt;Vous avez intercepté un signal de détresse ! Une navette transportant un groupe de réfugiés hommes-loups a du mal à rester en vol. Leur chef, avec [WolfmenCount] autres réfugiés, vous supplie de les laisser s'écraser près de [map_definite]. \n\nUne fois le vaisseau écrasé, les réfugiés se regrouperont et se prépareront à repartir. Leur chef propose de transformer l'un de vos colons en homme-loup. Pour accepter, sélectionnez un colon et faites un clic droit sur le chef. Les hommes-loups partiront une demi-journée après l'atterrissage si personne n'accepte. Vous pouvez aussi les combattre ou les arrêter ; si vous en capturez un, vous pourrez le forcer à transformer un colon en homme-loup.\n\n[wolfmenInfo]</li>
+    <li>wolfmenInfo-&gt;(*Gray)À propos des hommes-loups : les hommes-loups se sont répandus sans entrave dans tout l'espace colonisé pour revendiquer des territoires et fonder des meutes ou des clans plus vastes. Leur forme d'homme-loup a des capacités nocturnes réduites : elle renonce à bien des avantages en échange de la faculté de partager son xénogerme. Leur forme lycan, en revanche, a des avantages nocturnes, une meilleure efficacité au corps à corps, une vitesse et une régénération surnaturelles, et un hurlement revigorant qui empêche la parole et gagne en force à mesure que d'autres membres de la meute s'y joignent.(/Gray)</li>
   </VRE_WolfmenTransport.questDescriptionRules.rulesStrings>
 
   <!-- EN: 
@@ -60,12 +60,12 @@
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [WolfmenCount] -->
   <VRE_WolfmenTransport.questContentRules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>wolfmanShuttleCrashedLetterLabel-&gt;Navette écrasée</li>
+    <li>wolfmanShuttleCrashedLetterText-&gt;Une navette transportant un chef homme-loup et [WolfmenCount] réfugiés hommes-loups s'est écrasée à proximité. Ils vont sortir de l'épave et se préparer à repartir. Le chef est prêt à implanter sa lignée germinale chez l'un de vos colons. Sélectionnez un colon, faites un clic droit sur le chef et choisissez « Accepter la transformation en homme-loup ». Les réfugiés partiront dans une demi-journée si personne n'accepte.</li>
+    <li>reinforcementsArrivedLetterLabel-&gt;Renforts hommes-loups</li>
+    <li>reinforcementsArrivedLetterText-&gt;Des hommes-loups arrivent en module de largage pour renforcer les réfugiés de l'épave.</li>
+    <li>letterLabelBeggarsBetrayed-&gt;Réfugiés trahis</li>
+    <li>letterTextBeggarsBetrayed-&gt;Les réfugiés hommes-loups se sentent trahis par vos actes et vont tenter de se défendre.</li>
   </VRE_WolfmenTransport.questContentRules.rulesStrings>
 
 </LanguageData>
