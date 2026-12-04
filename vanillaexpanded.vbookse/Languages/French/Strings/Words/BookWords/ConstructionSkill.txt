@@ -1,112 +1,113 @@
 ﻿// Fichier de mots : Words/BookWords/ConstructionSkill (106 lignes, mod Vanilla Books Expanded)
+// Inutilisé en 1.6 (les recettes produisent le manuel du jeu) : anglais recopié, décision du 04/12/2026.
 // Utilisé par : VBE_BookUtility ([ConstructionSkill])
 // Une ligne = une entrée tirée au hasard par le générateur de texte. Remplacer TODO par le français ; le jeu ignore le texte après //.
 // Fichier copié dans le pack seulement s'il ne reste aucun TODO (sinon l'anglais est gardé).
 // Noms inventés (syllabes, noms propres) : laisser tel quel, l'anglais reste utilisé (Conventions §1).
 // Accord (genre, élision) : découper en plusieurs fichiers et adapter rulesFiles / rulesStrings du RulePackDef.
-TODO // EN: monuments
-TODO // EN: wonders
-TODO // EN: abodes
-TODO // EN: establishments
-TODO // EN: defenses
-TODO // EN: villages
-TODO // EN: bunker building
-TODO // EN: towns
-TODO // EN: township
-TODO // EN: hamlets
-TODO // EN: districts
-TODO // EN: cities
-TODO // EN: settlements
-TODO // EN: encampments
-TODO // EN: campsites
-TODO // EN: barbed wire
-TODO // EN: barricades
-TODO // EN: defensive fences
-TODO // EN: sandbags
-TODO // EN: pitffalls
-TODO // EN: setting traps
-TODO // EN: IEDs
-TODO // EN: trenches
-TODO // EN: bunker sanitation
-TODO // EN: plazas
-TODO // EN: homes
-TODO // EN: trapping
-TODO // EN: fortifying
-TODO // EN: fortifications
-TODO // EN: materials
-TODO // EN: hammers
-TODO // EN: demolition
-TODO // EN: air conditioning
-TODO // EN: accent walls
-TODO // EN: access floors
-TODO // EN: accessibility
-TODO // EN: autodoors
-TODO // EN: beds
-TODO // EN: end tables
-TODO // EN: dressers
-TODO // EN: floors
-TODO // EN: walls
-TODO // EN: architecture
-TODO // EN: windows
-TODO // EN: air flow
-TODO // EN: architects
-TODO // EN: tables
-TODO // EN: chairs
-TODO // EN: arches
-TODO // EN: asphalt
-TODO // EN: atrium
-TODO // EN: attic
-TODO // EN: bedroom
-TODO // EN: kitchen
-TODO // EN: house
-TODO // EN: home
-TODO // EN: flat
-TODO // EN: semi-detached houses
-TODO // EN: barracks
-TODO // EN: bunkers
-TODO // EN: roads
-TODO // EN: paths
-TODO // EN: highways
-TODO // EN: skyscrapers
-TODO // EN: balconies
-TODO // EN: porches
-TODO // EN: beams
-TODO // EN: balustrades
-TODO // EN: bungalows
-TODO // EN: cottages
-TODO // EN: barns
-TODO // EN: apartments
-TODO // EN: condos
-TODO // EN: plasteel
-TODO // EN: silver
-TODO // EN: steel
-TODO // EN: uranium
-TODO // EN: jade
-TODO // EN: wood
-TODO // EN: gold
-TODO // EN: stone blocks
-TODO // EN: roofs
-TODO // EN: columns
-TODO // EN: stools
-TODO // EN: animal beds
-TODO // EN: lamps
-TODO // EN: sun lamps
-TODO // EN: shelves
-TODO // EN: armchairs
-TODO // EN: couches
-TODO // EN: dining chairs
-TODO // EN: animal sleeping boxes
-TODO // EN: royal furniture
-TODO // EN: royal beds
-TODO // EN: hospital beds
-TODO // EN: furniture
-TODO // EN: electrical devices
-TODO // EN: supports
-TODO // EN: foundations
-TODO // EN: energy generation
-TODO // EN: bunk housing
-TODO // EN: greco architecture
-TODO // EN: gothic design
-TODO // EN: rennaissance constructions
-TODO // EN: entrenching
-TODO // EN: carpentry
+monuments // EN: monuments
+wonders // EN: wonders
+abodes // EN: abodes
+establishments // EN: establishments
+defenses // EN: defenses
+villages // EN: villages
+bunker building // EN: bunker building
+towns // EN: towns
+township // EN: township
+hamlets // EN: hamlets
+districts // EN: districts
+cities // EN: cities
+settlements // EN: settlements
+encampments // EN: encampments
+campsites // EN: campsites
+barbed wire // EN: barbed wire
+barricades // EN: barricades
+defensive fences // EN: defensive fences
+sandbags // EN: sandbags
+pitffalls // EN: pitffalls
+setting traps // EN: setting traps
+IEDs // EN: IEDs
+trenches // EN: trenches
+bunker sanitation // EN: bunker sanitation
+plazas // EN: plazas
+homes // EN: homes
+trapping // EN: trapping
+fortifying // EN: fortifying
+fortifications // EN: fortifications
+materials // EN: materials
+hammers // EN: hammers
+demolition // EN: demolition
+air conditioning // EN: air conditioning
+accent walls // EN: accent walls
+access floors // EN: access floors
+accessibility // EN: accessibility
+autodoors // EN: autodoors
+beds // EN: beds
+end tables // EN: end tables
+dressers // EN: dressers
+floors // EN: floors
+walls // EN: walls
+architecture // EN: architecture
+windows // EN: windows
+air flow // EN: air flow
+architects // EN: architects
+tables // EN: tables
+chairs // EN: chairs
+arches // EN: arches
+asphalt // EN: asphalt
+atrium // EN: atrium
+attic // EN: attic
+bedroom // EN: bedroom
+kitchen // EN: kitchen
+house // EN: house
+home // EN: home
+flat // EN: flat
+semi-detached houses // EN: semi-detached houses
+barracks // EN: barracks
+bunkers // EN: bunkers
+roads // EN: roads
+paths // EN: paths
+highways // EN: highways
+skyscrapers // EN: skyscrapers
+balconies // EN: balconies
+porches // EN: porches
+beams // EN: beams
+balustrades // EN: balustrades
+bungalows // EN: bungalows
+cottages // EN: cottages
+barns // EN: barns
+apartments // EN: apartments
+condos // EN: condos
+plasteel // EN: plasteel
+silver // EN: silver
+steel // EN: steel
+uranium // EN: uranium
+jade // EN: jade
+wood // EN: wood
+gold // EN: gold
+stone blocks // EN: stone blocks
+roofs // EN: roofs
+columns // EN: columns
+stools // EN: stools
+animal beds // EN: animal beds
+lamps // EN: lamps
+sun lamps // EN: sun lamps
+shelves // EN: shelves
+armchairs // EN: armchairs
+couches // EN: couches
+dining chairs // EN: dining chairs
+animal sleeping boxes // EN: animal sleeping boxes
+royal furniture // EN: royal furniture
+royal beds // EN: royal beds
+hospital beds // EN: hospital beds
+furniture // EN: furniture
+electrical devices // EN: electrical devices
+supports // EN: supports
+foundations // EN: foundations
+energy generation // EN: energy generation
+bunk housing // EN: bunk housing
+greco architecture // EN: greco architecture
+gothic design // EN: gothic design
+rennaissance constructions // EN: rennaissance constructions
+entrenching // EN: entrenching
+carpentry // EN: carpentry

@@ -1,121 +1,122 @@
 ﻿// Fichier de mots : Words/BookWords/CookingSkill (115 lignes, mod Vanilla Books Expanded)
+// Inutilisé en 1.6 (les recettes produisent le manuel du jeu) : anglais recopié, décision du 04/12/2026.
 // Utilisé par : VBE_BookUtility ([CookingSkill])
 // Une ligne = une entrée tirée au hasard par le générateur de texte. Remplacer TODO par le français ; le jeu ignore le texte après //.
 // Fichier copié dans le pack seulement s'il ne reste aucun TODO (sinon l'anglais est gardé).
 // Noms inventés (syllabes, noms propres) : laisser tel quel, l'anglais reste utilisé (Conventions §1).
 // Accord (genre, élision) : découper en plusieurs fichiers et adapter rulesFiles / rulesStrings du RulePackDef.
-TODO // EN: cooking
-TODO // EN: grilling
-TODO // EN: brewing
-TODO // EN: chefs
-TODO // EN: culinary arts
-TODO // EN: baking
-TODO // EN: frying
-TODO // EN: broiling
-TODO // EN: boiling
-TODO // EN: seasoning
-TODO // EN: marinating
-TODO // EN: cake decorating
-TODO // EN: pasta rolling
-TODO // EN: butchering
-TODO // EN: dicing
-TODO // EN: canning
-TODO // EN: cheese making
-TODO // EN: alcohol aging
-TODO // EN: food plating
-TODO // EN: candy making
-TODO // EN: microplaning
-TODO // EN: mixing
-TODO // EN: whipping
-TODO // EN: cooks
-TODO // EN: caramelizing
-TODO // EN: stewing
-TODO // EN: simmering
-TODO // EN: preserving
-TODO // EN: barbequing
-TODO // EN: fermenting
-TODO // EN: filleting
-TODO // EN: deglazing
-TODO // EN: descaling
-TODO // EN: garnishing
-TODO // EN: battering
-TODO // EN: proaching
-TODO // EN: blanching
-TODO // EN: creaming
-TODO // EN: infusing
-TODO // EN: julienning
-TODO // EN: leavening
-TODO // EN: parboiling
-TODO // EN: chocolate tempering
-TODO // EN: slow cooking
-TODO // EN: pickling
-TODO // EN: pureeing
-TODO // EN: kneading
-TODO // EN: sauteing
-TODO // EN: smoking
-TODO // EN: scalloping
-TODO // EN: skewering
-TODO // EN: steaming
-TODO // EN: steeping
-TODO // EN: slicing
-TODO // EN: chopping
-TODO // EN: sweetening
-TODO // EN: tenderizing
-TODO // EN: whisking
-TODO // EN: curing
-TODO // EN: dry aging
-TODO // EN: aromatics
-TODO // EN: fine dining
-TODO // EN: stir-fry
-TODO // EN: seafood
-TODO // EN: sweets
-TODO // EN: pizza
-TODO // EN: steaks
-TODO // EN: burgers
-TODO // EN: cake
-TODO // EN: beer
-TODO // EN: booze
-TODO // EN: sausage
-TODO // EN: fish
-TODO // EN: pasta
-TODO // EN: condiments
-TODO // EN: breakfast
-TODO // EN: eggs
-TODO // EN: toast
-TODO // EN: snacks
-TODO // EN: chips
-TODO // EN: crisps
-TODO // EN: fries
-TODO // EN: soda
-TODO // EN: juice
-TODO // EN: milk
-TODO // EN: chocolate bars
-TODO // EN: espresso
-TODO // EN: coffee
-TODO // EN: tea
-TODO // EN: sandwiches
-TODO // EN: platters
-TODO // EN: buffets
-TODO // EN: charcuterie
-TODO // EN: soups
-TODO // EN: stews
-TODO // EN: appetizers
-TODO // EN: rotisserie
-TODO // EN: donuts
-TODO // EN: curry
-TODO // EN: bagels
-TODO // EN: tacos
-TODO // EN: burritos
-TODO // EN: kebabs
-TODO // EN: cheese
-TODO // EN: mushrooms
-TODO // EN: salads
-TODO // EN: cloches
-TODO // EN: silverware
-TODO // EN: butchering
-TODO // EN: desserts
-TODO // EN: gourmets
-TODO // EN: gourmands
-TODO // EN: preserves
-TODO // EN: nutrient paste
-TODO // EN: syrups
+cooking // EN: cooking
+grilling // EN: grilling
+brewing // EN: brewing
+chefs // EN: chefs
+culinary arts // EN: culinary arts
+baking // EN: baking
+frying // EN: frying
+broiling // EN: broiling
+boiling // EN: boiling
+seasoning // EN: seasoning
+marinating // EN: marinating
+cake decorating // EN: cake decorating
+pasta rolling // EN: pasta rolling
+butchering // EN: butchering
+dicing // EN: dicing
+canning // EN: canning
+cheese making // EN: cheese making
+alcohol aging // EN: alcohol aging
+food plating // EN: food plating
+candy making // EN: candy making
+microplaning // EN: microplaning
+mixing // EN: mixing
+whipping // EN: whipping
+cooks // EN: cooks
+caramelizing // EN: caramelizing
+stewing // EN: stewing
+simmering // EN: simmering
+preserving // EN: preserving
+barbequing // EN: barbequing
+fermenting // EN: fermenting
+filleting // EN: filleting
+deglazing // EN: deglazing
+descaling // EN: descaling
+garnishing // EN: garnishing
+battering // EN: battering
+proaching // EN: proaching
+blanching // EN: blanching
+creaming // EN: creaming
+infusing // EN: infusing
+julienning // EN: julienning
+leavening // EN: leavening
+parboiling // EN: parboiling
+chocolate tempering // EN: chocolate tempering
+slow cooking // EN: slow cooking
+pickling // EN: pickling
+pureeing // EN: pureeing
+kneading // EN: kneading
+sauteing // EN: sauteing
+smoking // EN: smoking
+scalloping // EN: scalloping
+skewering // EN: skewering
+steaming // EN: steaming
+steeping // EN: steeping
+slicing // EN: slicing
+chopping // EN: chopping
+sweetening // EN: sweetening
+tenderizing // EN: tenderizing
+whisking // EN: whisking
+curing // EN: curing
+dry aging // EN: dry aging
+aromatics // EN: aromatics
+fine dining // EN: fine dining
+stir-fry // EN: stir-fry
+seafood // EN: seafood
+sweets // EN: sweets
+pizza // EN: pizza
+steaks // EN: steaks
+burgers // EN: burgers
+cake // EN: cake
+beer // EN: beer
+booze // EN: booze
+sausage // EN: sausage
+fish // EN: fish
+pasta // EN: pasta
+condiments // EN: condiments
+breakfast // EN: breakfast
+eggs // EN: eggs
+toast // EN: toast
+snacks // EN: snacks
+chips // EN: chips
+crisps // EN: crisps
+fries // EN: fries
+soda // EN: soda
+juice // EN: juice
+milk // EN: milk
+chocolate bars // EN: chocolate bars
+espresso // EN: espresso
+coffee // EN: coffee
+tea // EN: tea
+sandwiches // EN: sandwiches
+platters // EN: platters
+buffets // EN: buffets
+charcuterie // EN: charcuterie
+soups // EN: soups
+stews // EN: stews
+appetizers // EN: appetizers
+rotisserie // EN: rotisserie
+donuts // EN: donuts
+curry // EN: curry
+bagels // EN: bagels
+tacos // EN: tacos
+burritos // EN: burritos
+kebabs // EN: kebabs
+cheese // EN: cheese
+mushrooms // EN: mushrooms
+salads // EN: salads
+cloches // EN: cloches
+silverware // EN: silverware
+butchering // EN: butchering
+desserts // EN: desserts
+gourmets // EN: gourmets
+gourmands // EN: gourmands
+preserves // EN: preserves
+nutrient paste // EN: nutrient paste
+syrups // EN: syrups
