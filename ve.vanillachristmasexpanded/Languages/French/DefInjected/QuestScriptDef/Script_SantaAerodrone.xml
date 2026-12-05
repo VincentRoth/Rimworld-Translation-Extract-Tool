@@ -21,21 +21,21 @@
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [santaAdj] [aerodrone] [cargo] -->
   <VCE_SantaAerodrone.questNameRules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>questName-&gt;Détournement d'un [aerodrone] [santaAdj]</li>
+    <li>questName-&gt;Interception d'un [aerodrone] chargé de [cargo]</li>
+    <li>questName-&gt;Pluie de [cargo]</li>
+    <li>santaAdj-&gt;festif</li>
+    <li>santaAdj-&gt;joyeux</li>
+    <li>santaAdj-&gt;des fêtes</li>
+    <li>santaAdj-&gt;chargé de cadeaux</li>
+    <li>aerodrone-&gt;aérodrone</li>
+    <li>aerodrone-&gt;drone de livraison</li>
+    <li>aerodrone-&gt;vaisseau à cadeaux</li>
+    <li>aerodrone-&gt;drone-traîneau</li>
+    <li>cargo-&gt;marchandises</li>
+    <li>cargo-&gt;présents</li>
+    <li>cargo-&gt;cadeaux</li>
+    <li>cargo-&gt;trésors</li>
   </VCE_SantaAerodrone.questNameRules.rulesStrings>
 
   <!-- EN: 
@@ -58,21 +58,21 @@
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [map_definite] [raidsDescription] [destroyDelayTicks_duration] [enemyFaction_pawnsPlural] [enemyFaction_name] [droneDetectionMethod] [raidIntervalAvg_duration] -->
   <VCE_SantaAerodrone.questDescriptionRules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>questDescription-&gt;Un aérodrone festif a été repéré en orbite, avec une cargaison de cadeaux. Vous avez trouvé le moyen de le détourner pour le faire s'écraser à [map_definite].\n\nÀ l'impact, l'aérodrone projettera de nombreux cadeaux dans les airs, qui s'éparpilleront dans la zone. Ramassez-les vite, avant qu'ils ne soient perdus ou détruits. [raidsDescription]\n\nLes restes de l'aérodrone s'autodétruiront dans [destroyDelayTicks_duration] sans rien laisser derrière eux.</li>
+    <li>questDescription-&gt;Un joyeux aérodrone chargé de cadeaux a été repéré en orbite. Avec les bons codes, vous pouvez le détourner pour le faire s'écraser à [map_definite].\n\nÀ l'impact, le drone éparpillera sa précieuse cargaison de cadeaux dans la zone. Rassemblez-les vite, avant que d'autres ne s'en emparent ou qu'ils ne soient détruits. [raidsDescription]\n\nAttention : l'épave de l'aérodrone s'autodétruira dans [destroyDelayTicks_duration].</li>
+    <li>questDescription-&gt;Un drone de livraison festif transportant une cargaison de cadeaux a été localisé. Un code spécial vous permet de le forcer à s'écraser à [map_definite].\n\nÀ l'impact, une pluie de cadeaux s'abattra sur la zone, prête à être ramassée. Mettez-en le plus possible à l'abri avant que le danger n'arrive. [raidsDescription]\n\nL'épave du drone se désintégrera dans [destroyDelayTicks_duration].</li>
+    <li>questDescription-&gt;Vous avez intercepté le signal d'un aérodrone des fêtes rempli de cadeaux. Détournez-le pour le faire s'écraser à [map_definite] et emparez-vous du butin de cadeaux qu'il éjectera à l'impact. [raidsDescription]\n\nFaites vite : les restes du drone s'autodétruiront dans [destroyDelayTicks_duration] sans rien laisser derrière eux.</li>
+    <li>questDescription-&gt;Un aérodrone en orbite débordant de cadeaux festifs a été repéré. Grâce à vos codes, vous pouvez le faire s'écraser à [map_definite], ce qui libérera une cascade de cadeaux dans les airs. Ramassez-les vite et préparez-vous à d'éventuels ennuis. [raidsDescription]\n\nL'épave du drone se détruira d'elle-même dans [destroyDelayTicks_duration].</li>
+    <li>raidsDescription(allowViolence==true)-&gt;\n\nDes [enemyFaction_pawnsPlural] de la faction [enemyFaction_name] vont [droneDetectionMethod]. Ils tenteront de s'emparer des cadeaux et enverront des assaillants environ toutes les [raidIntervalAvg_duration]. Vous aurez peu de temps pour sécuriser la zone et défendre votre butin avant leur arrivée.</li>
+    <li>raidsDescription(allowViolence==false)-&gt;</li>
+    <li>droneDetectionMethod(enemyFactionNeolithic==true)-&gt;apercevoir l'aérodrone pendant sa descente</li>
+    <li>droneDetectionMethod(enemyFactionNeolithic==false)-&gt;détecter la signature énergétique de l'aérodrone</li>
+    <li>droneDetectionMethod(enemyFactionNeolithic==true)-&gt;apercevoir l'aérodrone festif pendant sa descente</li>
+    <li>droneDetectionMethod(enemyFactionNeolithic==false)-&gt;détecter la signature énergétique unique de l'aérodrone festif</li>
+    <li>raidsDescription(allowViolence==true)-&gt;\n\nDes [enemyFaction_pawnsPlural] de la faction [enemyFaction_name] vont [droneDetectionMethod]. Ils tenteront de s'emparer des cadeaux et enverront des assaillants environ toutes les [raidIntervalAvg_duration]. Profitez du temps avant leur arrivée pour renforcer vos défenses et mettre les cadeaux à l'abri.</li>
+    <li>raidsDescription(allowViolence==true)-&gt;\n\nDes [enemyFaction_pawnsPlural] de la faction [enemyFaction_name] ne manqueront pas de [droneDetectionMethod]. Ils attaqueront environ toutes les [raidIntervalAvg_duration] pour s'emparer du butin. Soyez prêts à défendre votre prise.</li>
+    <li>raidsDescription(allowViolence==true)-&gt;\n\nDes [enemyFaction_pawnsPlural] de la faction [enemyFaction_name] vont [droneDetectionMethod]. Convaincus de la valeur de l'aérodrone, ils attaqueront environ toutes les [raidIntervalAvg_duration]. Préparez-vous à protéger les cadeaux de leurs griffes.</li>
+    <li>raidsDescription(allowViolence==false)-&gt;</li>
   </VCE_SantaAerodrone.questDescriptionRules.rulesStrings>
 
 </LanguageData>
