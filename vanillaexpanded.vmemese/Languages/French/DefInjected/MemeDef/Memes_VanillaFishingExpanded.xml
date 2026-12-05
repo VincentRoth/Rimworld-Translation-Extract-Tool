@@ -3,11 +3,11 @@
 
   <!-- EN: fishing culture -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <VME_Angler.label>TODO</VME_Angler.label>
+  <VME_Angler.label>culture de la pêche</VME_Angler.label>
 
   <!-- EN: Serene and therapeutic, placid lakes and lapping shores are criminally underappreciated. With a little time or simple engineering rivers and oceans alike can leave our bellies full of tasty fish. -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <VME_Angler.description>TODO</VME_Angler.description>
+  <VME_Angler.description>Sereins et apaisants, les lacs paisibles et les rivages clapotants sont terriblement sous-estimés. Avec un peu de temps ou d'ingéniosité, rivières et océans peuvent tout aussi bien nous remplir le ventre de délicieux poissons.</VME_Angler.description>
 
   <!-- EN: 
     <li>memeAdjective->piscatorial</li>
@@ -21,14 +21,14 @@
    -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <VME_Angler.generalRules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>memeAdjective-&gt;halieutique</li>
+    <li>memeAdjective-&gt;côtier</li>
+    <li>memeAdjective-&gt;marin</li>
+    <li>memeAdjective-&gt;pêcheur</li>
+    <li>memeHyphenPrefix-&gt;poisson</li>
+    <li>memeHyphenPrefix-&gt;fleuve</li>
+    <li>memeHyphenPrefix-&gt;mer</li>
+    <li>memeConcept-&gt;pêche</li>
   </VME_Angler.generalRules.rulesStrings>
 
   <!-- EN: 
@@ -56,42 +56,42 @@
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <!-- Conserver tels quels : [deity0_name] [deity0_possessive] [memberNamePlural] [altarName] [place_summary] [place_name] [foeLeader] [foeLeader_possessive] [foeSoldiers] [place_job] [founderName] [founder_pronoun] [founderName_objective] [founderName_pronoun] [inTheEnd] [itIsSaid] -->
   <VME_Angler.descriptionMaker.rules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>creation(tag=meme_Anglers)-&gt;[deity0_name] parla à tous ses fidèles et leur dit : « Le royaume des cieux est encore semblable à un filet jeté dans la mer et ramassant des poissons de toute espèce. »</li>
+    <li>episode(uses=1,tag=meme_Anglers)-&gt;[deity0_name] dit à tous les [memberNamePlural] : « Suivez-moi, et je vous ferai pêcheurs d'hommes. »</li>
+    <li>intro(tag=meme_Anglers)-&gt;Les [memberNamePlural] bâtirent un grand [altarName] sur [place_summary] [place_name], et de grands concours de pêche s'y tenaient chaque année.</li>
+    <li>conflict(tag=meme_Anglers)-&gt;Un envieux, [foeLeader], voulant nier la volonté de [deity0_name], ordonna à ses [foeSoldiers] d'empoisonner les lacs et les mers autour de l'[altarName].</li>
+    <li>founderJoin(tag=meme_Anglers)-&gt;[deity0_name] bénit un [place_job] du nom de [founderName] de son intelligence divine ; [founder_pronoun] bâtit un grand purificateur d'eau, et les eaux grouillèrent de nouveau de milliers de poissons.</li>
+    <li>victory(tag=meme_Anglers)-&gt;Les [foeSoldiers] et [foeLeader], humiliés et mis en échec, durent laisser les [memberNamePlural] en paix.</li>
+    <li>setup(tag=meme_Anglers)-&gt;Notre fondateur, [founderName], était le plus grand pêcheur qui ait jamais vécu. Aucun poisson n'était trop gros pour lui.</li>
+    <li>story(uses=1,tag=meme_Anglers)-&gt;[founderName] nous enseigna que la pêche est un état d'esprit. Il disait toujours que le charme de la pêche, c'est la poursuite de ce qui est insaisissable mais accessible, une perpétuelle série d'occasions d'espérer.</li>
+    <li>lessonIntro(tag=meme_Anglers)-&gt;J'ai passé à pêcher autant de ma vie que la décence le permettait, et parfois, même elle ne m'a pas arrêté. J'ai appris que</li>
+    <li>lesson(tag=meme_Anglers)-&gt;la pêche est un dur métier. Pêcher la nuit. La pluie. Le jour, la nuit. Il faut être sage et malin. Et rapide.</li>
+    <li>lessonReinforcement(tag=meme_Anglers)-&gt;Après une journée de pêche, je trouve la solution à un problème, ou j'ai de bonnes idées qui m'échappaient avant.</li>
+    <li>archistBasis(tag=meme_Anglers)-&gt;Les archotechs ont empli les océans et les rivières d'une merveilleuse abondance, accessible à quiconque sait en tirer parti.</li>
+    <li>archistFact(tag=meme_Anglers)-&gt;Les archotechs placent l'ingéniosité au-dessus de tout, et nous devons accepter les richesses des eaux comme leur cadeau.</li>
+    <li>archistProphecy(tag=meme_Anglers)-&gt;[inTheEnd], les archotechs seront les plus grands pêcheurs, et ce sont leurs prises qui seront dignes de la transcendance.</li>
+    <li>animistFact(tag=meme_Anglers)-&gt;Les esprits des poissons nous offrent la plus grande des richesses : la vie grouillante des rivières et des océans.</li>
+    <li>serketistProphecy(tag=meme_Anglers)-&gt;[itIsSaid] nous apprendrons des insectes à trouver de la nourriture chaque fois qu'il le faut, en exploitant la plus grande des richesses : la vie grouillante des rivières et des océans.</li>
+    <li>chthonianProphecy(tag=meme_Anglers)-&gt;Ph'nglui mglw'nafh [deity0_name] [place_name] wgah'nagl fhtagn.</li>
+    <li>esotericismProphecy(tag=meme_Anglers)-&gt;Nous discernerons ce qui se cache derrière ces secrets, peut-être en lisant l'avenir dans les entrailles de poissons morts.</li>
+    <li>eschatologismFact(tag=meme_Anglers)-&gt;Comme les poissons glissants qui se cachent au-delà des profondeurs abyssales, nous frapperons depuis les ténèbres, et nous serons inarrêtables.</li>
+    <li>introMemo(tag=meme_Anglers)-&gt;Bonne nouvelle ! La tombola annuelle de l'entreprise offre de nouveau en lot un séjour de pêche de deux semaines, tous frais payés ! Je sais que vous êtes aussi impatients que moi, alors prenez vite vos billets !</li>
   </VME_Angler.descriptionMaker.rules.rulesStrings>
 
   <!-- EN: Angler -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <VME_Angler.symbolPacks.0.ideoName>TODO</VME_Angler.symbolPacks.0.ideoName>
+  <VME_Angler.symbolPacks.0.ideoName>Pêcheur</VME_Angler.symbolPacks.0.ideoName>
 
   <!-- EN: fishing -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <VME_Angler.symbolPacks.0.theme>TODO</VME_Angler.symbolPacks.0.theme>
+  <VME_Angler.symbolPacks.0.theme>pêche</VME_Angler.symbolPacks.0.theme>
 
   <!-- EN: angling -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <VME_Angler.symbolPacks.0.adjective>TODO</VME_Angler.symbolPacks.0.adjective>
+  <VME_Angler.symbolPacks.0.adjective>pêcheur</VME_Angler.symbolPacks.0.adjective>
 
   <!-- EN: angler -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <VME_Angler.symbolPacks.0.member>TODO</VME_Angler.symbolPacks.0.member>
+  <VME_Angler.symbolPacks.0.member>pêcheur</VME_Angler.symbolPacks.0.member>
 
 </LanguageData>

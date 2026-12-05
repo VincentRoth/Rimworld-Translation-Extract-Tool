@@ -3,11 +3,11 @@
 
   <!-- EN: cultured -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <VME_Cultured.label>TODO</VME_Cultured.label>
+  <VME_Cultured.label>cultivé</VME_Cultured.label>
 
   <!-- EN: Reading and passing on knowledge is a most scholarly mission. -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <VME_Cultured.description>TODO</VME_Cultured.description>
+  <VME_Cultured.description>Lire et transmettre le savoir est une mission des plus érudites.</VME_Cultured.description>
 
   <!-- EN: 
     <li>memeAdjective->cultured</li>
@@ -22,15 +22,15 @@
    -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <VME_Cultured.generalRules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>memeAdjective-&gt;cultivé</li>
+    <li>memeAdjective-&gt;éclairé</li>
+    <li>memeAdjective-&gt;instruit</li>
+    <li>memeAdjective-&gt;érudit</li>
+    <li>memeAdjective-&gt;savant</li>
+    <li>memeConcept-&gt;écriture de livres</li>
+    <li>memeConcept-&gt;lecture</li>
+    <li>memeLeaderNoun-&gt;bibliothécaire</li>
+    <li>memeMoralist-&gt;scribe</li>
   </VME_Cultured.generalRules.rulesStrings>
 
   <!-- EN: 
@@ -58,31 +58,31 @@
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <!-- Conserver tels quels : [deity0_name] [deity0_possessive] [memberNamePlural] [place_summary] [place_name] [foeLeader] [foeLeader_possessive] [foeSoldiers] [foeLeader_pronoun] [place_job] [founderName] [founder_pronoun] [founderName_possessive] [inTheEnd] [itIsSaid] -->
   <VME_Cultured.descriptionMaker.rules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>creation(tag=meme_Cultured)-&gt;[deity0_name] enseigna à tous ses fidèles les secrets de l'écriture : « Écrivez dans un livre toutes les paroles que je vous ai dites. »</li>
+    <li>episode(uses=1,tag=meme_Cultured)-&gt;[deity0_name] dit à tous les [memberNamePlural] : « Tout scribe instruit de ce qui regarde le royaume des cieux est semblable à un maître de maison qui tire de son trésor des choses nouvelles et des choses anciennes. »</li>
+    <li>intro(tag=meme_Cultured)-&gt;Les [memberNamePlural] bâtirent une grande bibliothèque sur [place_summary] [place_name], et l'emplirent de merveilleux livres et parchemins renfermant la sagesse de leurs ancêtres.</li>
+    <li>conflict(tag=meme_Cultured)-&gt;Un simple d'esprit, [foeLeader], voulant nier la volonté de [deity0_name], ordonna à ses [foeSoldiers] de réduire tout le savoir en cendres, car c'était un anti-intellectuel enragé.</li>
+    <li>founderJoin(tag=meme_Cultured)-&gt;[deity0_name] bénit un [place_job] du nom de [founderName] de son savoir infini, et [founder_pronoun] retranscrivit tout le savoir des [memberNamePlural] dans des noyaux de données presque indestructibles.</li>
+    <li>victory(tag=meme_Cultured)-&gt;Les [foeSoldiers] parvinrent à brûler et à détruire tous les livres anciens des [memberNamePlural], mais peu importait : les données étaient déjà à l'abri grâce aux efforts de [founderName].</li>
+    <li>setup(tag=meme_Cultured)-&gt;Notre fondateur, [founderName], était écrivain, l'un des plus grands que la galaxie ait connus. Sa prose vous faisait visiter des mondes lointains et vous perdre dans des récits fantastiques foisonnants.</li>
+    <li>story(uses=1,tag=meme_Cultured)-&gt;[founderName] nous enseigna qu'une société qui n'accorde aucune valeur à la tradition écrite est perdue.</li>
+    <li>lessonIntro(tag=meme_Cultured)-&gt;J'écris des livres depuis presque toute ma vie, et j'ai surtout appris une chose :</li>
+    <li>lesson(tag=meme_Cultured)-&gt;il n'est pas de plus grande agonie que de porter en soi une histoire jamais racontée</li>
+    <li>lessonReinforcement(tag=meme_Cultured)-&gt;S'il existe un livre que vous voulez lire mais qui n'a pas encore été écrit, alors vous devez l'écrire.</li>
+    <li>archistBasis(tag=meme_Cultured)-&gt;Les archotechs placent le savoir au-dessus de tout, et respectent les traditions écrites de l'humanité.</li>
+    <li>archistFact(tag=meme_Cultured)-&gt;Les archotechs ne voudraient pas que nous soyons des simples d'esprit incultes, traversant la vie comme des automates sans cervelle.</li>
+    <li>archistProphecy(tag=meme_Cultured)-&gt;[inTheEnd], les archotechs ne choisiront pour la transcendance que ceux qui sont assez cultivés et instruits.</li>
+    <li>animistFact(tag=meme_Cultured)-&gt;Les esprits veulent que nous développions notre intelligence, que nous soyons cultivés et instruits, car un esprit simple les offense.</li>
+    <li>serketistProphecy(tag=meme_Cultured)-&gt;[itIsSaid] nous graverons le savoir des insectes sur des tablettes d'obsidienne, afin que leurs paroles divines ne puissent être effacées par le passage du temps.</li>
+    <li>chthonianProphecy(tag=meme_Cultured)-&gt;On dit qu'un Tome noir de magie interdite renferme des lumières sur la folie de ces intelligences transhumaines. Peut-être nos scribes déchiffreront-ils un jour son message indicible.</li>
+    <li>esotericismProphecy(tag=meme_Cultured)-&gt;Ce n'est que par l'étude attentive des textes arcaniques les plus obscurs que nous pourrons espérer percer ces secrets.</li>
+    <li>eschatologismFact(tag=meme_Cultured)-&gt;Trois parchemins de peau humaine écrits avec le sang de nos ennemis seront le témoignage de notre victoire, et nos ennemis ne connaîtront que la peur en les voyant.</li>
+    <li>introMemo(tag=meme_Cultured)-&gt;Je suis tellement, TELLEMENT fatigué de devoir vous le rappeler... PAR PITIÉ, au nom de tout ce qui est sacré, DOCUMENTEZ VOTRE CODE ! Un code non documenté ne sert à rien par la suite, et je ne veux pas avoir à former le prochain développeur à déchiffrer les vagues divagations du dernier qui a « opportunément oublié » de le faire ! Allez, les gens !</li>
   </VME_Cultured.descriptionMaker.rules.rulesStrings>
 
   <!-- EN: Cultured -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <VME_Cultured.symbolPacks.0.ideoName>TODO</VME_Cultured.symbolPacks.0.ideoName>
+  <VME_Cultured.symbolPacks.0.ideoName>Culture</VME_Cultured.symbolPacks.0.ideoName>
 
   <!-- EN: books -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
@@ -90,11 +90,11 @@
 
   <!-- EN: cultured -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <VME_Cultured.symbolPacks.0.adjective>TODO</VME_Cultured.symbolPacks.0.adjective>
+  <VME_Cultured.symbolPacks.0.adjective>cultivé</VME_Cultured.symbolPacks.0.adjective>
 
   <!-- EN: reader -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <VME_Cultured.symbolPacks.0.member>TODO</VME_Cultured.symbolPacks.0.member>
+  <VME_Cultured.symbolPacks.0.member>lecteur</VME_Cultured.symbolPacks.0.member>
 
   <!-- EN: Writing -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
@@ -103,14 +103,14 @@
 
   <!-- EN: writing -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <VME_Cultured.symbolPacks.1.theme>TODO</VME_Cultured.symbolPacks.1.theme>
+  <VME_Cultured.symbolPacks.1.theme>écriture</VME_Cultured.symbolPacks.1.theme>
 
   <!-- EN: writing -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <VME_Cultured.symbolPacks.1.adjective>TODO</VME_Cultured.symbolPacks.1.adjective>
+  <VME_Cultured.symbolPacks.1.adjective>littéraire</VME_Cultured.symbolPacks.1.adjective>
 
   <!-- EN: writer -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <VME_Cultured.symbolPacks.1.member>TODO</VME_Cultured.symbolPacks.1.member>
+  <VME_Cultured.symbolPacks.1.member>écrivain</VME_Cultured.symbolPacks.1.member>
 
 </LanguageData>

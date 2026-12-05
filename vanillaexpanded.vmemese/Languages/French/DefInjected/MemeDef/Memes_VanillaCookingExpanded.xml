@@ -3,12 +3,12 @@
 
   <!-- EN: sweet teeth -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <VME_SweetTeeth.label>TODO</VME_SweetTeeth.label>
+  <VME_SweetTeeth.label>bec sucré</VME_SweetTeeth.label>
 
   <!-- EN: Every meal should include a dessert, it's important to indulge.\n\n<color=#E5E54C>Gameplay effect:</color>\n - Unlocks a "Desserts Need" that will make colonists happier if they consume desserts and chocolate regularly (needs expectation to be moderate or higher)\n - Unlocks sowing the cocoa bush, a cocoa producing plant that is more efficient than the tree and can be grown indoors and on hydroponics\n - Colony receives 15 Chocolate to start -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <!-- Conserver tels quels : <color=#E5E54C> </color> -->
-  <VME_SweetTeeth.description>TODO</VME_SweetTeeth.description>
+  <VME_SweetTeeth.description>Chaque repas doit comporter un dessert : il est important de se faire plaisir.\n\n&lt;color=#E5E54C&gt;Effets en jeu :&lt;/color&gt;\n - Débloque un besoin « Desserts » qui rend les colons plus heureux s'ils mangent régulièrement des desserts et du chocolat (exigences modérées ou plus élevées requises)\n - Débloque la culture du cacaoyer nain, une plante à cacao plus efficace que l'arbre, cultivable en intérieur et en hydroponie\n - La colonie reçoit 15 chocolats au départ</VME_SweetTeeth.description>
 
   <!-- EN: 
     <li>memeAdjective->sweet</li>
@@ -22,14 +22,14 @@
    -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <VME_SweetTeeth.generalRules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>memeAdjective-&gt;sucré</li>
+    <li>memeAdjective-&gt;doux</li>
+    <li>memeAdjective-&gt;mielleux</li>
+    <li>memeAdjective-&gt;confit</li>
+    <li>memeAdjective-&gt;gourmand</li>
+    <li>memeHyphenPrefix-&gt;sucre</li>
+    <li>memeConcept-&gt;desserts</li>
+    <li>memeLeaderNoun-&gt;pâtissier</li>
   </VME_SweetTeeth.generalRules.rulesStrings>
 
   <!-- EN: 
@@ -57,31 +57,31 @@
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <!-- Conserver tels quels : [deity0_name] [deity0_possessive] [memberNamePlural] [altarName] [place_summary] [place_name] [foeLeader] [foeLeader_possessive] [foeSoldiers] [foeLeader_pronoun] [place_job] [founderName] [founder_pronoun] [founderName_possessive] [inTheEnd] [itIsSaid] -->
   <VME_SweetTeeth.descriptionMaker.rules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>creation(tag=meme_SweetTeeth)-&gt;[deity0_name] parla à tous ses fidèles et dit : « Celui qui mange ce gâteau, qui est ma chair, demeure en moi, et moi en lui. »</li>
+    <li>episode(uses=1,tag=meme_SweetTeeth)-&gt;[deity0_name] dit à tous les [memberNamePlural] : « Regardez le monde comme un gigantesque gâteau d'anniversaire. Prenez-en une part, mais n'en prenez pas trop. »</li>
+    <li>intro(tag=meme_SweetTeeth)-&gt;Les [memberNamePlural] bâtirent un grand [altarName] sur [place_summary] [place_name], et l'emplirent de douceurs sucrées à offrir aux pèlerins de passage.</li>
+    <li>conflict(tag=meme_SweetTeeth)-&gt;Un austère, [foeLeader], voulant nier la volonté de [deity0_name], ordonna à ses [foeSoldiers] de se débarrasser de tous les délicieux desserts, car il suivait un régime strict.</li>
+    <li>founderJoin(tag=meme_SweetTeeth)-&gt;[deity0_name] bénit un [place_job] du nom de [founderName] de son appétit et de sa créativité sans fin, et [founder_pronoun] créa les plus grandes créations de confiserie qu'on ait jamais vues.</li>
+    <li>victory(tag=meme_SweetTeeth)-&gt;[founderName] servit ses créations aux [foeSoldiers], qui en furent ravis. Même [foeLeader] fut convaincu de leur qualité sublime, et proclama la sagesse de la volonté de [deity0_name].</li>
+    <li>setup(tag=meme_SweetTeeth)-&gt;Notre fondateur, [founderName], était pâtissier, auteur des plus grandes créations de confiserie qu'on ait jamais vues.</li>
+    <li>story(uses=1,tag=meme_SweetTeeth)-&gt;[founderName] croyait que son art n'était pas seulement un moyen de nourrir les gens, mais quelque chose de plus profond, capable d'unir et de réconcilier même les pires ennemis.</li>
+    <li>lessonIntro(tag=meme_SweetTeeth)-&gt;Je travaille comme pâtissier depuis bien, bien des années, et j'ai appris que</li>
+    <li>lesson(tag=meme_SweetTeeth)-&gt;rien en ce monde ne vaut mieux qu'un gâteau, sinon encore plus de gâteau</li>
+    <li>lessonReinforcement(tag=meme_SweetTeeth)-&gt;« Obsessionnel » ne suffit même pas à décrire mon amour du gâteau. Je me battrais même contre des petits enfants s'il le fallait.</li>
+    <li>archistBasis(tag=meme_SweetTeeth)-&gt;Les archotechs nous ont bénis d'un appétit exquis pour que nous puissions savourer les plus douces saveurs de la vie.</li>
+    <li>archistFact(tag=meme_SweetTeeth)-&gt;Les archotechs ne veulent pas que nous passions notre vie sans nous faire plaisir ni régaler nos papilles.</li>
+    <li>archistProphecy(tag=meme_SweetTeeth)-&gt;[inTheEnd], les archotechs nous montreront que la transcendance, sans s'accorder quelques-uns des plaisirs les plus simples, n'est qu'un but vide.</li>
+    <li>animistFact(tag=meme_SweetTeeth)-&gt;Les esprits veulent que nous explorions nos sens et savourions les plus douces saveurs de la vie. Ils ne veulent pas que nous passions notre vie sans nous faire plaisir ni régaler nos papilles.</li>
+    <li>serketistProphecy(tag=meme_SweetTeeth)-&gt;[itIsSaid] nous apprendrons à intégrer leur sagesse à nos propres recettes. La gelée d'insecte est une ambroisie qui offre l'une des saveurs les plus douces de la nature.</li>
+    <li>chthonianProphecy(tag=meme_SweetTeeth)-&gt;Il n'y a ni échappatoire ni délivrance. Autant nous gaver de délicieuses pâtisseries et profiter de nos vies brèves et sordides.</li>
+    <li>esotericismProphecy(tag=meme_SweetTeeth)-&gt;Peut-être se cache-t-il, parmi tous ces arcanes, une merveilleuse recette de délice de confiserie à vous briser l'esprit. On peut rêver.</li>
+    <li>eschatologismFact(tag=meme_SweetTeeth)-&gt;Nous noierons tout sous une mer de sang et... de gâteau. Oui, de gâteau.</li>
+    <li>introMemo(tag=meme_SweetTeeth)-&gt;Comme vous le savez, la politique de l'entreprise veut qu'on fête l'anniversaire de ses collègues en apportant au moins 4 pâtisseries par personne présente. Nous avons dû encadrer cela parce que QUELQU'UN en abusait et mangeait plus que sa part. Il se reconnaîtra, et devrait avoir honte.</li>
   </VME_SweetTeeth.descriptionMaker.rules.rulesStrings>
 
   <!-- EN: Sweet Teeth -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <VME_SweetTeeth.symbolPacks.0.ideoName>TODO</VME_SweetTeeth.symbolPacks.0.ideoName>
+  <VME_SweetTeeth.symbolPacks.0.ideoName>Bec sucré</VME_SweetTeeth.symbolPacks.0.ideoName>
 
   <!-- EN: desserts -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
@@ -90,10 +90,10 @@
 
   <!-- EN: sweet-toothed -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <VME_SweetTeeth.symbolPacks.0.adjective>TODO</VME_SweetTeeth.symbolPacks.0.adjective>
+  <VME_SweetTeeth.symbolPacks.0.adjective>gourmand</VME_SweetTeeth.symbolPacks.0.adjective>
 
   <!-- EN: dessert enthusiast -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <VME_SweetTeeth.symbolPacks.0.member>TODO</VME_SweetTeeth.symbolPacks.0.member>
+  <VME_SweetTeeth.symbolPacks.0.member>amateur de desserts</VME_SweetTeeth.symbolPacks.0.member>
 
 </LanguageData>

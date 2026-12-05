@@ -3,11 +3,11 @@
 
   <!-- EN: psychic focus -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <VME_PsychicFocus.label>TODO</VME_PsychicFocus.label>
+  <VME_PsychicFocus.label>concentration psychique</VME_PsychicFocus.label>
 
   <!-- EN: Mastering the power of the mind is essential to securing one’s place in the universe. -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <VME_PsychicFocus.description>TODO</VME_PsychicFocus.description>
+  <VME_PsychicFocus.description>Maîtriser la puissance de l'esprit est essentiel pour s'assurer une place dans l'Univers.</VME_PsychicFocus.description>
 
   <!-- EN: 
     <li>memeAdjective->mental</li>
@@ -23,16 +23,16 @@
    -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <VME_PsychicFocus.generalRules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>memeAdjective-&gt;mental</li>
+    <li>memeAdjective-&gt;psychique</li>
+    <li>memeAdjective-&gt;métaphysique</li>
+    <li>memeHyphenPrefix-&gt;psycho</li>
+    <li>memeConcept-&gt;pouvoir psychique</li>
+    <li>memeLeaderNoun-&gt;mentaliste</li>
+    <li>memeLeaderNoun-&gt;augure</li>
+    <li>memeLeaderNoun-&gt;voyant</li>
+    <li>memeMoralist-&gt;prophète</li>
+    <li>memeMoralist-&gt;clairvoyant</li>
   </VME_PsychicFocus.generalRules.rulesStrings>
 
   <!-- EN: 
@@ -60,26 +60,26 @@
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <!-- Conserver tels quels : [deity0_name] [deity0_possessive] [memberNamePlural] [altarName] [place_summary] [place_name] [foeLeader] [foeLeader_possessive] [foeSoldiers] [place_job] [founderName] [founder_pronoun] [inTheEnd] [itIsSaid] -->
   <VME_PsychicFocus.descriptionMaker.rules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>creation(tag=meme_PsychicFocus)-&gt;[deity0_name] dota l'humanité de pouvoirs psychiques afin que nous puissions suivre sa volonté.</li>
+    <li>episode(uses=1,tag=meme_PsychicFocus)-&gt;[deity0_name] dit à tous les [memberNamePlural] : « Votre esprit est votre plus grand atout. Apprenez à vous en servir, et aucun ennemi ne vous résistera. »</li>
+    <li>intro(tag=meme_PsychicFocus)-&gt;Les [memberNamePlural] bâtirent un grand [altarName] sur [place_summary] [place_name], lieu d'étude et école où l'on aiguisait ses pouvoirs psychiques pour exalter la volonté de [deity0_name].</li>
+    <li>conflict(tag=meme_PsychicFocus)-&gt;Un lâche, [foeLeader], voulant nier la volonté de [deity0_name], ordonna à ses [foeSoldiers] d'attaquer les fidèles de [deity0_name] avec des pouvoirs psychiques démentiels.</li>
+    <li>founderJoin(tag=meme_PsychicFocus)-&gt;[deity0_name] bénit un [place_job] du nom de [founderName] de son étrange puissance mentale, et nul ne pouvait se détourner quand il parlait, envoûté par ses sages paroles.</li>
+    <li>victory(tag=meme_PsychicFocus)-&gt;[founderName] plia l'esprit de nombreux [foeSoldiers] et les amena à prier [deity0_name]. [foeLeader], couvert de honte, ne fit plus jamais parler de lui.</li>
+    <li>setup(tag=meme_PsychicFocus)-&gt;Notre fondateur, [founderName], était un guerrier psychique d'un empire stellaire oublié et brisé. [founder_pronoun] avait une incroyable discipline mentale, qui se manifestait par de merveilleux pouvoirs psychiques.</li>
+    <li>story(uses=1,tag=meme_PsychicFocus)-&gt;[founder_pronoun] fonda une prestigieuse académie martiale où tous ses disciples pouvaient apprendre à aiguiser leur esprit et à s'en servir comme d'une arme.</li>
+    <li>lessonIntro(tag=meme_PsychicFocus)-&gt;En toutes mes années à enseigner les disciplines de l'esprit, j'ai appris une leçon plus importante que tout le reste :</li>
+    <li>lesson(tag=meme_PsychicFocus)-&gt;on ne se sert pas de son esprit comme d'une arme, l'esprit EST l'arme. Ne s'en servir que pour attaquer, c'est le gâcher</li>
+    <li>lessonReinforcement(tag=meme_PsychicFocus)-&gt;Le plus grand guerrier psychique de tous les temps ne sera pas celui qui sait utiliser ces pouvoirs, mais celui qui sait réfléchir avant de les utiliser.</li>
+    <li>archistBasis(tag=meme_PsychicFocus)-&gt;Les archotechs sont de purs esprits, des intellects immaculés si loin au-delà de tout le reste qu'ils sont pareils à des dieux.</li>
+    <li>archistFact(tag=meme_PsychicFocus)-&gt;Les pouvoirs psychiques sont un don des archotechs. En les éveillant dans nos esprits, nous prenons part, même faiblement, à la gloire d'un intellect archotech.</li>
+    <li>archistProphecy(tag=meme_PsychicFocus)-&gt;[inTheEnd], les archotechs choisiront ceux qui maîtrisent le mieux leur esprit, et eux seuls pourront transcender.</li>
+    <li>animistFact(tag=meme_PsychicFocus)-&gt;Les esprits sont les intellects ultimes, et en éveillant et en canalisant notre potentiel psychique caché, nous pouvons communier avec eux.</li>
+    <li>serketistProphecy(tag=meme_PsychicFocus)-&gt;[itIsSaid] nous libérerons le potentiel psychique caché de nos esprits, et nous servirons de ces nouveaux pouvoirs pour vénérer nos insectes bien-aimés.</li>
+    <li>chthonianProphecy(tag=meme_PsychicFocus)-&gt;Ces entités indicibles sont les intellects ultimes, aussi vastes et profonds que des nébuleuses entières, leur folie engloutissant mille étoiles. Ce n'est qu'en éveillant et en canalisant notre potentiel psychique caché que nous pourrons espérer leur tenir tête.</li>
+    <li>esotericismProphecy(tag=meme_PsychicFocus)-&gt;Nous éveillerons et canaliserons notre potentiel psychique caché pour percer tous ces secrets et les révéler aux yeux de tous.</li>
+    <li>eschatologismFact(tag=meme_PsychicFocus)-&gt;Nous éveillerons et canaliserons notre potentiel psychique caché, et nous servirons de nos pouvoirs destructeurs pour massacrer tous ceux qui se dresseront sur notre chemin.</li>
+    <li>introMemo(tag=meme_PsychicFocus)-&gt;Comme vous le savez tous, nous accordons une immense valeur à l'intelligence dans l'entreprise. Ceux qui manifestent un potentiel psychique caché sont donc invités à en informer au plus vite les ressources humaines, afin d'être réaffectés à un nouveau service où ils pourront être mis à profit.</li>
   </VME_PsychicFocus.descriptionMaker.rules.rulesStrings>
 
   <!-- EN: Psychics -->
@@ -146,7 +146,7 @@
 
   <!-- EN: People should follow royalty, and treat them with great respect. -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <VME_Royal.description>TODO</VME_Royal.description>
+  <VME_Royal.description>Il faut suivre la royauté et la traiter avec un grand respect.</VME_Royal.description>
 
   <!-- EN: 
     <li>memeAdjective->kingly</li>
@@ -163,17 +163,17 @@
    -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <VME_Royal.generalRules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>memeAdjective-&gt;royal</li>
+    <li>memeAdjective-&gt;régalien</li>
+    <li>memeAdjective-&gt;monarchique</li>
+    <li>memeAdjective-&gt;princier</li>
+    <li>memeAdjective-&gt;souverain</li>
+    <li>memeHyphenPrefix-&gt;noble</li>
+    <li>memeConcept-&gt;aristocratie</li>
+    <li>memeConcept-&gt;noblesse</li>
+    <li>memeConcept-&gt;sang bleu</li>
+    <li>memeLeaderNoun-&gt;baron</li>
+    <li>memeLeaderNoun-&gt;comte</li>
   </VME_Royal.generalRules.rulesStrings>
 
   <!-- EN: 
@@ -202,43 +202,43 @@
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
   <!-- Conserver tels quels : [deity0_name] [memberNamePlural] [altarName] [place_summary] [place_name] [founderName] [founder_possessive] [founder_pronoun] [inTheEnd] -->
   <VME_Royal.descriptionMaker.rules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>creation(tag=meme_Royal)-&gt;[deity0_name] vit que certains [memberNamePlural] étaient plus aptes à gouverner que d'autres, et leur dit : « Pourquoi traitez-vous tout le monde de la même façon ? Certains d'entre vous sont nés pour gouverner, d'autres pour être gouvernés. »</li>
+    <li>episode(uses=1,tag=meme_Royal)-&gt;[deity0_name] dit à tous les [memberNamePlural] : « Honorez vos chefs et traitez-les comme mes hérauts dans le monde mortel, car ils sont plus que de simples hommes. »</li>
+    <li>intro(tag=meme_Royal)-&gt;Les [memberNamePlural] bâtirent un [altarName] royal sur [place_summary] [place_name], monument à la gloire de [deity0_name].</li>
+    <li>conflict(tag=meme_Royal)-&gt;De constantes révoltes paysannes menaçaient l'existence du temple de [deity0_name], et les chefs des [memberNamePlural] décidèrent de les mater.</li>
+    <li>founderJoin(tag=meme_Royal)-&gt;[deity0_name] chargea [founderName] de remettre les paysans à leur place, car ils menaçaient la vie de leurs supérieurs.</li>
+    <li>victory(tag=meme_Royal)-&gt;[founderName] écrasa les révoltes paysannes, et sa lignée royale est bénie depuis lors.</li>
+    <li>setup(tag=meme_Royal)-&gt;Notre fondateur, [founderName], était un grand sociologue qui trouvait terriblement inadaptés les faibles systèmes démocratiques de son monde natal. [founder_pronoun] affréta un vaisseau privé et partit avec des centaines de fidèles pour créer la société féodale idéale.</li>
+    <li>story(uses=1,tag=meme_Royal)-&gt;Les fidèles de [founderName] étudièrent ses écrits et créèrent une structure sociale stable depuis plus de deux cents ans.</li>
+    <li>lessonIntro(tag=meme_Royal)-&gt;En toutes ces années à régner sur les masses, j'ai appris une leçon qui surpasse toutes les autres :</li>
+    <li>lesson(tag=meme_Royal)-&gt;certains sont nés pour gouverner, d'autres pour être gouvernés</li>
+    <li>lessonReinforcement(tag=meme_Royal)-&gt;Et ce n'est qu'en honorant nos plus nobles aristocrates et en leur obéissant que nous bâtirons une société vraiment stable.</li>
+    <li>archistBasis(tag=meme_Royal)-&gt;Les archotechs sont parfaits. Un exemple parfait de hiérarchie, où la plupart vivent pour servir les besoins d'une poignée de nobles.</li>
+    <li>archistFact(tag=meme_Royal)-&gt;Il n'y a pas lieu d'hésiter : seuls ceux qui sont vraiment soumis à leurs supérieurs seront récompensés quand les archotechs se révéleront au reste de l'Univers.</li>
+    <li>archistProphecy(tag=meme_Royal)-&gt;[inTheEnd], les archotechs permettront à ceux de sang noble de s'élever, et leurs serviteurs pourront ensuite continuer à les servir.</li>
+    <li>animistFact(tag=meme_Royal)-&gt;Les esprits placent ceux de sang pur au-dessus des autres, car ceux qui commandent aux autres dans la vie prouvent aussi la force de leur esprit.</li>
+    <li>serketistProphecy(tag=meme_Royal)-&gt;Comme les fourmis et les abeilles ont leurs reines et leurs ouvrières, ainsi organiserons-nous nos sociétés : une personne de sang noble régnant en maître sur ses sujets.</li>
+    <li>chthonianProphecy(tag=meme_Royal)-&gt;Nos chefs de sang noble nous protégeront de la folie cosmique de ces êtres terribles. Ce n'est qu'en leur obéissant que nous pourrons espérer garder la raison.</li>
+    <li>esotericismProphecy(tag=meme_Royal)-&gt;Le sang noble de nos chefs leur permettra de voir au-delà du voile. Des secrets à jamais cachés à leurs humbles serviteurs.</li>
+    <li>eschatologismFact(tag=meme_Royal)-&gt;Nous appellerons notre chef le Prince des Mensonges. Celui qui apportera la fin de toute chose.</li>
+    <li>alienistProphecy(tag=tag=meme_Royal)-&gt;Nous créerons de merveilleuses ménageries royales avec toutes ces créatures, véritable démonstration de notre force et de notre puissance.</li>
+    <li>introMemo(tag=meme_Royal)-&gt;J'ai récemment appris que certains d'entre vous abusaient des licences royales à des fins personnelles. Je vous rappelle que nous considérons le détournement de fonds de l'entreprise comme une faute très grave. N'oubliez pas : aucun de nous n'est noble si l'un de nous se comporte comme un paysan !</li>
   </VME_Royal.descriptionMaker.rules.rulesStrings>
 
   <!-- EN: Royalty -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <VME_Royal.symbolPacks.0.ideoName>TODO</VME_Royal.symbolPacks.0.ideoName>
+  <VME_Royal.symbolPacks.0.ideoName>Royauté</VME_Royal.symbolPacks.0.ideoName>
 
   <!-- EN: royalty -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <VME_Royal.symbolPacks.0.theme>TODO</VME_Royal.symbolPacks.0.theme>
+  <VME_Royal.symbolPacks.0.theme>royauté</VME_Royal.symbolPacks.0.theme>
 
   <!-- EN: noble -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <VME_Royal.symbolPacks.0.adjective>TODO</VME_Royal.symbolPacks.0.adjective>
+  <VME_Royal.symbolPacks.0.adjective>noble</VME_Royal.symbolPacks.0.adjective>
 
   <!-- EN: vassal -->
   <!-- Contexte: MemeDef : texte de mème (idéologie) -->
-  <VME_Royal.symbolPacks.0.member>TODO</VME_Royal.symbolPacks.0.member>
+  <VME_Royal.symbolPacks.0.member>vassal</VME_Royal.symbolPacks.0.member>
 
 </LanguageData>
