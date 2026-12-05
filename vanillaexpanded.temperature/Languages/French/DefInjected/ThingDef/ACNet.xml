@@ -4,73 +4,73 @@
   <!-- EN: air duct -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
-  <VTE_AirDuct.label>TODO</VTE_AirDuct.label>
+  <VTE_AirDuct.label>conduit d'air</VTE_AirDuct.label>
 
   <!-- EN: An air duct used by the AC network to transport air between the AC units and compressors. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <VTE_AirDuct.description>TODO</VTE_AirDuct.description>
+  <VTE_AirDuct.description>Un conduit d'air utilisé par le réseau de climatisation pour faire circuler l'air entre les unités de climatisation et les compresseurs.</VTE_AirDuct.description>
 
   <!-- EN: air duct valve -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
-  <VTE_VentValve.label>TODO</VTE_VentValve.label>
+  <VTE_VentValve.label>vanne de conduit d'air</VTE_VentValve.label>
 
   <!-- EN: Switches air flow on/off. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <VTE_VentValve.description>TODO</VTE_VentValve.description>
+  <VTE_VentValve.description>Ouvre ou ferme le passage de l'air.</VTE_VentValve.description>
 
   <!-- EN: subterranean air duct -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <VTE_UndergroundAirDuct.label>TODO</VTE_UndergroundAirDuct.label>
+  <VTE_UndergroundAirDuct.label>conduit d'air souterrain</VTE_UndergroundAirDuct.label>
 
   <!-- EN: A subterranean air duct used by the AC network to transport air between the AC units and compressors. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <VTE_UndergroundAirDuct.description>TODO</VTE_UndergroundAirDuct.description>
+  <VTE_UndergroundAirDuct.description>Un conduit d'air souterrain utilisé par le réseau de climatisation pour faire circuler l'air entre les unités de climatisation et les compresseurs.</VTE_UndergroundAirDuct.description>
 
   <!-- EN: AC control unit -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
-  <VTE_ACControlUnit.label>TODO</VTE_ACControlUnit.label>
+  <VTE_ACControlUnit.label>unité de contrôle de climatisation</VTE_ACControlUnit.label>
 
   <!-- EN: A main air conditioning control unit. Connects to compressors to allow AC units to generate cool or hot air. Needs to be connected to compressors by air ducts. AC control unit dictates the desired temperature for all AC units in the same network. Installing too many AC units may decrease the efficiency of the network, increasing the power drain of all devices. Constructing additional compressors will improve the efficiency of the network. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <VTE_ACControlUnit.description>TODO</VTE_ACControlUnit.description>
+  <VTE_ACControlUnit.description>L'unité centrale de contrôle de la climatisation. Reliée aux compresseurs, elle permet aux unités de climatisation de produire de l'air froid ou chaud. Doit être reliée aux compresseurs par des conduits d'air. Elle fixe la température voulue pour toutes les unités de climatisation du même réseau. Installer trop d'unités de climatisation peut réduire l'efficacité du réseau et augmenter la consommation de tous les appareils. Construire des compresseurs supplémentaires améliore l'efficacité du réseau.</VTE_ACControlUnit.description>
 
   <!-- EN: AC unit -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
-  <VTE_ACUnit.label>TODO</VTE_ACUnit.label>
+  <VTE_ACUnit.label>unité de climatisation</VTE_ACUnit.label>
 
   <!-- EN: An air-conditioning machine that fits into a wall. Emits either cool or warm air in the same direction, depending on the current temperature of the room. Unless unlinked from the network settings, it will aim to achieve the temperature specified in the AC control unit. Needs to be connected to the AC control unit via air ducts. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <VTE_ACUnit.description>TODO</VTE_ACUnit.description>
+  <VTE_ACUnit.description>Une machine de climatisation qui s'encastre dans un mur. Souffle de l'air froid ou chaud dans une même direction, selon la température actuelle de la pièce. Sauf si elle est détachée du réseau dans ses réglages, elle cherche à atteindre la température fixée par l'unité de contrôle de climatisation. Doit être reliée à l'unité de contrôle de climatisation par des conduits d'air.</VTE_ACUnit.description>
 
   <!-- EN: wall-mounted AC unit -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <VTE_ACUnitWall.label>TODO</VTE_ACUnitWall.label>
+  <VTE_ACUnitWall.label>unité de climatisation murale</VTE_ACUnitWall.label>
 
   <!-- EN: A wall-mounted air-conditioning machine. Emits either cool or warm air in the same direction, depending on the current temperature of the room. Unless unlinked from the network settings, it will aim to achieve the temperature specified in the AC control unit. Needs to be connected to the AC control unit via air ducts. Can only be constructed on a wall. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <VTE_ACUnitWall.description>TODO</VTE_ACUnitWall.description>
+  <VTE_ACUnitWall.description>Une machine de climatisation fixée au mur. Souffle de l'air froid ou chaud dans une même direction, selon la température actuelle de la pièce. Sauf si elle est détachée du réseau dans ses réglages, elle cherche à atteindre la température fixée par l'unité de contrôle de climatisation. Doit être reliée à l'unité de contrôle de climatisation par des conduits d'air. Ne peut être construite que sur un mur.</VTE_ACUnitWall.description>
 
   <!-- EN: AC compressor -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
-  <VTE_ACCompressor.label>TODO</VTE_ACCompressor.label>
+  <VTE_ACCompressor.label>compresseur de climatisation</VTE_ACCompressor.label>
 
   <!-- EN: An air conditioning compressor that needs to be connected to an AC control unit via air ducts. Can only be placed outside. When powered, it allows the AC network to operate two additional AC devices without losing efficiency. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <VTE_ACCompressor.description>TODO</VTE_ACCompressor.description>
+  <VTE_ACCompressor.description>Un compresseur de climatisation qui doit être relié à une unité de contrôle de climatisation par des conduits d'air. Ne peut être placé qu'à l'extérieur. Alimenté, il permet au réseau de climatisation de faire fonctionner deux appareils de plus sans perte d'efficacité.</VTE_ACCompressor.description>
 
   <!-- EN: large AC compressor -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
-  <VTE_LargeACCompressor.label>TODO</VTE_LargeACCompressor.label>
+  <VTE_LargeACCompressor.label>grand compresseur de climatisation</VTE_LargeACCompressor.label>
 
   <!-- EN: A large air conditioning compressor that needs to be connected to an AC control unit via air ducts. Can only be placed outside. When powered, it allows the AC network to operate six additional AC devices without losing efficiency. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <VTE_LargeACCompressor.description>TODO</VTE_LargeACCompressor.description>
+  <VTE_LargeACCompressor.description>Un grand compresseur de climatisation qui doit être relié à une unité de contrôle de climatisation par des conduits d'air. Ne peut être placé qu'à l'extérieur. Alimenté, il permet au réseau de climatisation de faire fonctionner six appareils de plus sans perte d'efficacité.</VTE_LargeACCompressor.description>
 
 </LanguageData>

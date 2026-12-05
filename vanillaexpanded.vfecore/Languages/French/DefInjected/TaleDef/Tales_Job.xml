@@ -4,7 +4,7 @@
   <!-- EN: used punching bag -->
   <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
   <!-- Limite: ~25 car. (EN: 17) max=25 -->
-  <Tale_UsedPunchingBag.label>TODO</Tale_UsedPunchingBag.label>
+  <Tale_UsedPunchingBag.label>a utilisé un sac de frappe</Tale_UsedPunchingBag.label>
 
   <!-- EN: 
     <li>tale_noun->[PAWN_nameDef] taking out his anger on a [OBJECT_label]</li>
@@ -26,28 +26,28 @@
    -->
   <!-- Conserver tels quels : [PAWN_nameDef] [OBJECT_label] [PAWN_objective] [PAWN_nameFull] [circumstance_group] [PAWN_possessive] [angstyverb] [AdjectiveAngsty] [Color] [Community] [TerrainFeature] -->
   <Tale_UsedPunchingBag.rulePack.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>tale_noun->[PAWN_nameDef] passant sa colère sur [OBJECT_indefinite]</li>
+    <li>tale_noun->[PAWN_nameDef] regardant [OBJECT_indefinite] avec colère</li>
+    <li>tale_noun->[PAWN_nameDef] s'amusant avec [OBJECT_indefinite]</li>
+    <li>image->[PAWN_nameFull] en garde devant [OBJECT_definite], [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] frappant [OBJECT_definite], [circumstance_group]</li>
+    <li>circumstance_phrase->débordant d'énergie</li>
+    <li>circumstance_phrase->son corps relâché et détendu</li>
+    <li>circumstance_phrase->se massant doucement les poignets</li>
+    <li>circumstance_phrase->[angstyverb] avec un air [AdjectiveAngsty]</li>
+    <li>circumstance_phrase->se bandant les mains</li>
+    <li>circumstance_phrase->[angstyverb]</li>
+    <li>desc_sentence->Une aurore [Color_Feminine] brille en arrière-plan.</li>
+    <li>desc_sentence->Au loin, on aperçoit un [Community].</li>
+    <li>desc_sentence->Au loin, on aperçoit un [TerrainFeature].</li>
+    <li>desc_sentence->Les caractéristiques de [PAWN_nameDef] sont exagérées.</li>
+    <li>desc_sentence->[PAWN_nameDef] domine la scène.</li>
   </Tale_UsedPunchingBag.rulePack.rulesStrings>
 
   <!-- EN: used computer -->
   <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
   <!-- Limite: ~19 car. (EN: 13) max=19 -->
-  <Tale_UsedComputer.label>TODO</Tale_UsedComputer.label>
+  <Tale_UsedComputer.label>a utilisé un ordinateur</Tale_UsedComputer.label>
 
   <!-- EN: 
     <li>tale_noun->[PAWN_nameDef] focusing heavily on the [OBJECT_label] in front of them</li>
@@ -66,19 +66,19 @@
    -->
   <!-- Conserver tels quels : [PAWN_nameDef] [OBJECT_label] [PAWN_objective] [PAWN_nameFull] [circumstance_group] [PAWN_possessive] [Color] [Community] [TerrainFeature] -->
   <Tale_UsedComputer.rulePack.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>tale_noun->[PAWN_nameDef] très concentré{PAWN_gender ? : e} sur [OBJECT_definite]</li>
+    <li>tale_noun->[PAWN_nameDef] regardant [OBJECT_indefinite] avec colère</li>
+    <li>tale_noun->[PAWN_nameDef] s'amusant devant [OBJECT_indefinite]</li>
+    <li>image->[PAWN_nameFull] penché{PAWN_gender ? : e} sur [OBJECT_definite], [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] tapant fort sur [OBJECT_definite], [circumstance_group]</li>
+    <li>circumstance_phrase->concentré{PAWN_gender ? : e}</li>
+    <li>circumstance_phrase->son corps relâché et détendu</li>
+    <li>circumstance_phrase->renversé{PAWN_gender ? : e} dans sa chaise</li>
+    <li>desc_sentence->Une aurore [Color_Feminine] brille en arrière-plan.</li>
+    <li>desc_sentence->Au loin, on aperçoit un [Community].</li>
+    <li>desc_sentence->Au loin, on aperçoit un [TerrainFeature].</li>
+    <li>desc_sentence->[PAWN_nameDef] a les yeux rivés sur l'écran.</li>
+    <li>desc_sentence->[PAWN_nameDef] domine la scène.</li>
   </Tale_UsedComputer.rulePack.rulesStrings>
 
 </LanguageData>

@@ -13,13 +13,13 @@
   <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
   <!-- Conserver tels quels : [rug] [depicts] [image] [desc_sentence_group] [depiction] -->
   <ArtDescription_Rug.rulePack.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>physical_description_root->[rug] [depicts] [image]. [desc_sentence_group]</li>
+    <li>physical_description_root->[rug] porte une [depiction] illustrant [image]. [desc_sentence_group]</li>
+    <li>physical_description_root->Sur [rug], il y a une [depiction] illustrant [image]. [desc_sentence_group]</li>
+    <li>rug->ce tapis</li>
+    <li>rug->cette œuvre</li>
+    <li>rug->cette pièce</li>
+    <li>rug->ce textile</li>
   </ArtDescription_Rug.rulePack.rulesStrings>
 
   <!-- EN: 
@@ -34,13 +34,13 @@
   <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
   <!-- Conserver tels quels : [pottery] [depicts] [image] [desc_sentence_group] [depiction] -->
   <ArtDescription_Pottery.rulePack.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>physical_description_root->[pottery] [depicts] [image]. [desc_sentence_group]</li>
+    <li>physical_description_root->[pottery] porte une [depiction] illustrant [image]. [desc_sentence_group]</li>
+    <li>physical_description_root->Sur [pottery], il y a une [depiction] illustrant [image]. [desc_sentence_group]</li>
+    <li>pottery->cette poterie</li>
+    <li>pottery->cette œuvre</li>
+    <li>pottery->cette pièce</li>
+    <li>pottery->ce service</li>
   </ArtDescription_Pottery.rulePack.rulesStrings>
 
   <!-- EN: 
@@ -55,13 +55,13 @@
   <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
   <!-- Conserver tels quels : [hologram] [depicts] [image] [desc_sentence_group] [depiction] -->
   <ArtDescription_Hologram.rulePack.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>physical_description_root->[hologram] [depicts] [image]. [desc_sentence_group]</li>
+    <li>physical_description_root->[hologram] porte une [depiction] illustrant [image]. [desc_sentence_group]</li>
+    <li>physical_description_root->Sur [hologram], il y a une [depiction] illustrant [image]. [desc_sentence_group]</li>
+    <li>hologram->cet hologramme</li>
+    <li>hologram->cette sculpture de lumière</li>
+    <li>hologram->cette pièce</li>
+    <li>hologram->ce modèle</li>
   </ArtDescription_Hologram.rulePack.rulesStrings>
 
   <!-- EN: 
@@ -77,14 +77,14 @@
   <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
   <!-- Conserver tels quels : [machine] [imprints] [image] [desc_sentence_group] -->
   <ArtDescription_Archotech.rulePack.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>physical_description_root->[machine] [imprints] une image de [image]. [desc_sentence_group]</li>
+    <li>machine->cette machine</li>
+    <li>machine->cet appareil ancien</li>
+    <li>machine->cette structure inexplicable</li>
+    <li>machine->cette sculpture archotech</li>
+    <li>imprints->transmet</li>
+    <li>imprints->imprime</li>
+    <li>imprints->évoque</li>
   </ArtDescription_Archotech.rulePack.rulesStrings>
 
 </LanguageData>
