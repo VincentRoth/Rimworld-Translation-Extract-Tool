@@ -3,6 +3,11 @@ Entrées defs : 216, Keyed : 8
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Cooking Expanded, Vanilla Factions Expanded - Medieval 2, Vanilla Landmarks Expanded, Vanilla Plants Expanded - Succulents, Vanilla Cooking Expanded - Sushi
 Note : Defs du mod : 215 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 1
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 37 entrées en plus du mod seul
+Note : Clés hors listes au texte différent selon une condition (le texte « mod seul » est gardé) : 10
+Note : Clés présentes dans plusieurs variantes : 4 (ex. ThingDef/VCE_RawOats.label : vanillaexpanded.vcooke, vanillaexpanded.vcookesushi)
+Note : Variante « avec Vanilla Cooking Expanded (vanillaexpanded.vcooke) » : 4 clés au texte différent, 0 propres à cette variante -> Variantes\vanillaexpanded.vcooke
+Note : Variante « avec Vanilla Factions Expanded - Medieval 2 (oskarpotocki.vfe.medieval2) » : 4 clés au texte différent, 0 propres à cette variante -> Variantes\oskarpotocki.vfe.medieval2
+Note : Variante « avec Vanilla Cooking Expanded - Sushi (vanillaexpanded.vcookesushi) » : 4 clés au texte différent, 0 propres à cette variante -> Variantes\vanillaexpanded.vcookesushi
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
@@ -23,3 +28,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
 == Champs texte non marqués ignorés (top 40) ==
        2  AquaticGrowZoneTerrainsDef.allowedTerrains
        2  SandyGrowZoneTerrainsDef.allowedTerrains
+
+== Avertissements ==
+  Variante sans packageId connu, non écrite (6 clés) : RimCuisine 2 Core (Continued) [non installé]
+  Variante sans packageId connu, non écrite (4 clés) : VGP Vegetable Garden [non installé]

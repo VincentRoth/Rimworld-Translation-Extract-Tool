@@ -1,5 +1,6 @@
 ﻿Mod : Vanilla Chemfuel Expanded [vanillaexpanded.vchemfuele]  — version jeu 1.6
 Entrées defs : 34, Keyed : 11
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Factions Expanded - Mechanoids
 Note : Defs du mod : 34 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
@@ -8,6 +9,12 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
     30  ThingDef
      3  RecipeDef
      1  DesignationCategoryDef
+
+== Types de def introuvables (DLL absente ?) ==
+  ItemProcessor.CombinationDef (mod oskarpotocki.vfe.mechanoid) : type introuvable, repli sur les champs usuels
+  VanillaFurnitureExpanded.ConfigurableSpawnerDef (mod oskarpotocki.vfe.mechanoid) : type introuvable, repli sur les champs usuels
+  VFECore.ExpandableProjectileDef (mod oskarpotocki.vfe.mechanoid) : type introuvable, repli sur les champs usuels
+  RimWar.RimWarDef (mod oskarpotocki.vfe.mechanoid) : type introuvable, repli sur les champs usuels
 
 == Champs texte non marqués ignorés (top 40) ==
        4  Resource.name
@@ -21,3 +28,6 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
        4  SubSoundDef.name
        2  CompProperties_ResourceProcessor.notWorkingKey
        2  CompProperties_DeepExtractor.noStorageLeftKey
+
+== Avertissements ==
+  ParentName introuvable : LWM_DeepStorage (def ThingDef/VFE_MechanoidLiquidFreezer)

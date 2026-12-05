@@ -1,0 +1,27 @@
+﻿Mod : Vanilla Textures Expanded - Variations [vanillaexpanded.vtexvariations]  — version jeu 1.6
+Entrées defs : 517, Keyed : 0
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Furniture Expanded, Vanilla Helixien Gas Expanded, Vanilla Furniture Expanded - Power, Vanilla Furniture Expanded - Production
+Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 1
+Note :   touché : Polyamory Beds (Vanilla Edition) [meltup.polyamorybeds.vanilla] (1 def(s), patche aussi RoyalBed)
+Note : Defs du mod : 0 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 478
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 51 entrées en plus du mod seul
+Note : Listes modifiées par une variante conditionnelle avant leur fin : 2 ; à risque (même clé, texte différent selon la condition) : 2 listes, 5 clés ; clés propres à la variante (erreur sans effet sans la condition) : 0 ; clés absentes de la variante : 0
+Note :   à risque : ThingDef/HiTechResearchBench.comps.CompRandomBuildingGraphic.optionalNames (clés au texte différent : 2)
+Note :   à risque : ThingDef/MultiAnalyzer.comps.CompRandomBuildingGraphic.optionalNames (clés au texte différent : 3)
+Note :   clés sur les defs de meltup.polyamorybeds.vanilla : 36
+Note : Aucun dossier Languages/English/Keyed dans le mod.
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+   517  ThingDef
+
+== Avertissements ==
+  Variante sans packageId connu, non écrite (5 clés) : High Tech Laboratory Facilities (Continued) [non installé]
+  ParentName introuvable : BeddingBase (def ThingDef/TripleBedding)
+  ParentName introuvable : BeddingBase (def ThingDef/QuadBedding)
+  ParentName introuvable : BeddingBase (def ThingDef/PentaBedding)
+  ParentName introuvable : BlanketBase (def ThingDef/TripleBlanket)
+  ParentName introuvable : BlanketBase (def ThingDef/QuadBlanket)
+  ParentName introuvable : BlanketBase (def ThingDef/TripleRoyalBlanket)
+  ParentName introuvable : BlanketBase (def ThingDef/QuadRoyalBlanket)
+  ParentName introuvable : BlanketBase (def ThingDef/PentaRoyalBlanket)

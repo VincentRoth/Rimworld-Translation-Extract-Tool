@@ -1,6 +1,6 @@
 ﻿Mod : [FM] Furniture Expanded Pack [farxmai2.vfestandalone]  — version jeu 1.6
 Entrées defs : 86, Keyed : 0
-Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Textures Expanded - Variations, Vanilla Cooking Expanded, Vanilla Furniture Expanded, Vanilla Furniture Expanded - Medical Module, Vanilla Furniture Expanded - Production
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Textures Expanded - Variations, Vanilla Factions Expanded - Mechanoids, Vanilla Cooking Expanded, Vanilla Furniture Expanded, Vanilla Furniture Expanded - Medical Module, Vanilla Furniture Expanded - Production
 Note : Defs du mod : 81 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 5
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 5 entrées en plus du mod seul
 Note : Aucun dossier Languages/English/Keyed dans le mod.
@@ -12,11 +12,18 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
      6  WorkGiverDef
 
 == Types de def introuvables (DLL absente ?) ==
+  ItemProcessor.CombinationDef (mod oskarpotocki.vfe.mechanoid) : type introuvable, repli sur les champs usuels
+  VanillaFurnitureExpanded.ConfigurableSpawnerDef (mod oskarpotocki.vfe.mechanoid) : type introuvable, repli sur les champs usuels
+  VFECore.ExpandableProjectileDef (mod oskarpotocki.vfe.mechanoid) : type introuvable, repli sur les champs usuels
   AchievementsExpanded.AchievementTabDef (mod vanillaexpanded.vcooke) : type introuvable, repli sur les champs usuels
   AchievementsExpanded.AchievementDef (mod vanillaexpanded.vcooke) : type introuvable, repli sur les champs usuels
   VSE.Expertise.ExpertiseDef (mod vanillaexpanded.vcooke) : type introuvable, repli sur les champs usuels
+  RimWar.RimWarDef (mod oskarpotocki.vfe.mechanoid) : type introuvable, repli sur les champs usuels
 
 == Champs texte non marqués ignorés (top 40) ==
        3  CompProperties_RandomBuildingGraphic.randomGraphics
        2  ThingDef.replaceTags
        2  CompProperties_RandomBuildingGraphic.optionalNames
+
+== Avertissements ==
+  ParentName introuvable : LWM_DeepStorage (def ThingDef/VFE_MechanoidLiquidFreezer)

@@ -1,8 +1,20 @@
 ﻿Mod : Vanilla Genetics Expanded [vanillaexpanded.vgeneticse]  — version jeu 1.6
 Entrées defs : 6936, Keyed : 209
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Alpha Animals, Biomes! Prehistoric, Vanilla Achievements Expanded, Vanilla Chemfuel Expanded, Vanilla Factions Expanded - Insectoids 2, Vanilla Animals Expanded — Endangered, Vanilla Animals Expanded, Vanilla Cooking Expanded
+Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 10
+Note :   touché : Vanilla Ideology Expanded - Dryads [vanillaexpanded.ideo.dryads] (14 def(s), xpath : VDE_AwakenedDryad_Carrier)
+Note :   touché : ReGrowth 2 [regrowth.botr.core] (12 def(s), xpath : RG_Dodo)
+Note :   touché : Vanilla Animals Expanded — Waste Animals [vanillaexpanded.vaewaste] (11 def(s), xpath : VAEWaste_Hydra)
+Note :   touché : Vanilla Animals Expanded — Royal Animals [vanillaexpanded.vaeroy] (9 def(s), xpath : VAERoy_AngoraRabbit)
+Note :   touché : Dryads & Gauranlen Trees Rework + Vanilla Ideology Expanded - Dryads: Compatibility - Greater Dryads [redmattis.dryads.greater] (9 def(s), xpath : DVE_GreaterDryad_Clawer)
+Note :   touché : Alpha Biomes [sarg.alphabiomes] (8 def(s), xpath : AB_Slimefish)
+Note :   touché : Alpha Memes [sarg.alphamemes] (7 def(s), xpath : AM_Dryad_Ocular)
+Note :   touché : [WG] RimPacts - Diplomacy Overhaul [wowgag.rimpacts] (7 def(s), xpath : Rpt_Puppet_Industrial)
+Note :   touché : Vanilla Gravship Expanded - Chapter 2 [vanillaexpanded.gravship2] (6 def(s), xpath : VGE_Exohive)
+Note :   touché : Vanilla Quests Expanded - Ancients [vanillaquestsexpanded.ancients] (4 def(s), xpath : VQEA_Spliceling)
 Note : Defs du mod : 6933 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 1921 entrées en plus du mod seul
+Note :   aucune clé modifiée sur les defs des mods touchés
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
@@ -45,6 +57,18 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
      1  IncidentDef
      1  AchievementsExpanded.AchievementTabDef
 
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  ReGrowth 2/General-Patches.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/JoyGiverDef[defName="RG_BatheJoyGiver"]/baseChance
+  ReGrowth 2/General-Patches.xml: ModSettingsFramework.PatchOperationModOption
+  ReGrowth 2/Special-Patches.xml: ReGrowthCore.ReGrowthCore_SmartFarming
+  ReGrowth 2/Special-Patches.xml: ReGrowthCore.ReGrowthCore_PerspectiveOres
+  ReGrowth 2/Special-Patches.xml: ReGrowthCore.ReGrowthCore_MakeCamp
+  ReGrowth 2/Special-Patches.xml: ReGrowthCore.ReGrowthCore_WeatherStates
+  ReGrowth 2/VisualEffects-Patches.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/ThingDef[@Name="RG_BaseFilthLeaves"]/statBases/Beauty
+  ReGrowth 2/VisualEffects-Patches.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/ThingDef[@Name="RG_BaseFilthLeaves"]/statBases/BeautyOutdoors
+  ReGrowth 2/VisualEffects-Patches.xml: ReGrowthCore.ReGrowthCore_SnowOnWalls
+  ReGrowth 2/VisualEffects-Patches.xml: ReGrowthCore.ReGrowthCore_Puddles
+
 == Types de def introuvables (DLL absente ?) ==
   VanillaPsycastsExpanded.PsycasterPathDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
   VSEWW.RewardDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
@@ -54,6 +78,8 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   RimBees.BeeCombinationDef (mod vanillaexpanded.vgeneticse) : type introuvable, repli sur les champs usuels
   RimBees.BeeListDef (mod vanillaexpanded.vgeneticse) : type introuvable, repli sur les champs usuels
   VanillaRacesExpandedInsector.GenelineGeneDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
+  VanillaRacesExpandedInsector.GenelineGeneDef (mod vanillaexpanded.gravship2) : type introuvable, repli sur les champs usuels
+  FactionColonies.BiomeResourceDef (mod sarg.alphabiomes) : type introuvable, repli sur les champs usuels
 
 == Champs texte non marqués ignorés (top 40) ==
      275  AnimalStatExtension.statToAdd
@@ -98,6 +124,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
        1  CompProperties_AsexualReproduction.asexualHatchedMessage
 
 == Avertissements ==
+  Mods actifs touchés par les patchs : 24, seuls les 10 plus touchés sont chargés (xpath trop général ?)
   ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_VenomSpit)
   ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SummonBlackScarab)
   ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SummonBlackSpelopede)
@@ -165,3 +192,8 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : VRE_EvolutionGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_MechanoidRendingClaws)
   ParentName introuvable : VRE_MutationGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_EcholocativeFeedbackLoop)
   ParentName introuvable : VRE_MutationGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_PhotosensitiveExoskeleton)
+  ParentName introuvable : BiomesCore_SaltWaterAnimal (def ThingDef/AA_Fangsquid)
+  ParentName introuvable : VRE_EvolutionGene (def VanillaRacesExpandedInsector.GenelineGeneDef/VGE_Gene_SealedExoskeleton)
+  ParentName introuvable : VRE_EvolutionGene (def VanillaRacesExpandedInsector.GenelineGeneDef/VGE_Gene_MicrogravityAdapted)
+  ParentName introuvable : VRE_MutationGene (def VanillaRacesExpandedInsector.GenelineGeneDef/VGE_Gene_AstrofuelSacks)
+  ParentName introuvable : VRE_MutationGene (def VanillaRacesExpandedInsector.GenelineGeneDef/VGE_Gene_FloatingOrgans)
