@@ -1,18 +1,23 @@
-﻿Mod : Controlled Rituals - Ideology [nuanki.controlledritualsideo]  — version jeu 1.6
-Entrées defs : 0, Keyed : 21
-Note : Defs du mod : 38 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
-Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
-Note : Aucun dossier Languages/English/Keyed dans le mod.
-Note : Menus XML Extensions (clés Keyed, sans index de liste) : 38 textes en 21 clés Keyed (DFP_XmlExtensionsMenu.xml), dont 0 sous la clé tKey déjà posée par le mod, et 22 opérations de patch (Patches\DFP_XmlExtensionsMenu_tKeys.xml)
+﻿Mod : Controlled Rituals - Ideology [nuanki.controlledritualsideo]  — version jeu 1.7
+Entrées defs : 47, Keyed : 85
+Note : Defs du mod : 47 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 47 entrées en plus du mod seul
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
+    39  RimGuide.GuideArticleDef
+     6  RimGuide.GuideCategoryDef
+     1  RimGuide.GuideBookDef
+     1  RimGuide.GuideFragmentDef
 
-== Champs texte non marqués ignorés (top 40) ==
-      68  SettingContainer.key
-      68  KeyedSettingContainer.defaultValue
-       2  SettingsMenuDef.modId
-       2  Container.tag
+== Types de def introuvables (DLL absente ?) ==
+  RimGuide.GuideBookDef (mod nuanki.controlledritualsideo) : type introuvable, repli sur les champs usuels
+  RimGuide.GuideCategoryDef (mod nuanki.controlledritualsideo) : type introuvable, repli sur les champs usuels
+  RimGuide.GuideFragmentDef (mod nuanki.controlledritualsideo) : type introuvable, repli sur les champs usuels
+  RimGuide.GuideArticleDef (mod nuanki.controlledritualsideo) : type introuvable, repli sur les champs usuels
+  RimGuide.GuideBindingDef (mod nuanki.controlledritualsideo) : type introuvable, repli sur les champs usuels
+  RimGuide.GuideHookDef (mod nuanki.controlledritualsideo) : type introuvable, repli sur les champs usuels
 
 == Avertissements ==
   Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\XmlExtensions.SettingsMenuDef\SettingsMenuDefs.xml
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : Keyed\DFP_XmlExtensionsMenu.xml

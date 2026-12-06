@@ -1,0 +1,519 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Triage -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <DoctorTriage_TabLabel>TODO</DoctorTriage_TabLabel>
+
+  <!-- EN: No One Left Bleeding is on -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <DoctorTriage_Settings_Enable>TODO</DoctorTriage_Settings_Enable>
+
+  <!-- EN: Off: doctors tend as they do without the mod, and nothing else on this page applies. -->
+  <!-- Contexte: Infobulle -->
+  <DoctorTriage_Settings_EnableTip>TODO</DoctorTriage_Settings_EnableTip>
+
+  <!-- EN: Switched off while Job Logic is loaded, because two mods cannot both send the doctors. Doctor work runs as it does without this mod. -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <DoctorTriage_Settings_ConflictDisabled>TODO</DoctorTriage_Settings_ConflictDisabled>
+
+  <!-- EN: Bleeding -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <DoctorTriage_Settings_BleedingHeader>TODO</DoctorTriage_Settings_BleedingHeader>
+
+  <!-- EN: Step in when a patient would bleed out within {0} hours -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <DoctorTriage_Settings_EmergencyHours>TODO</DoctorTriage_Settings_EmergencyHours>
+
+  <!-- EN: On the game's own estimate: the time until death the Health tab shows. -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <DoctorTriage_Settings_EmergencyHoursNote>TODO</DoctorTriage_Settings_EmergencyHoursNote>
+
+  <!-- EN: A bleeding colonist tends themselves if no doctor is coming and they are about to pass out -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <DoctorTriage_Settings_SelfTend>TODO</DoctorTriage_Settings_SelfTend>
+
+  <!-- EN: They wait for a doctor as long as that is safe, then tend themselves only until the danger has passed. Works with their own self-tend box unticked. Drafted colonists, colonists following your order and colonists on No care are left alone. -->
+  <!-- Contexte: Infobulle -->
+  <DoctorTriage_Settings_SelfTendTip>TODO</DoctorTriage_Settings_SelfTendTip>
+
+  <!-- EN: Allow better medicine than a patient's medical care setting when that is expected to save more patients -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <DoctorTriage_Settings_MedicineOverride>TODO</DoctorTriage_Settings_MedicineOverride>
+
+  <!-- EN: Off by default. Goes no higher than it has to. Never overrides No care, and never overrides a medicine mod such as Pharmacist. -->
+  <!-- Contexte: Infobulle -->
+  <DoctorTriage_Settings_MedicineOverrideTip>TODO</DoctorTriage_Settings_MedicineOverrideTip>
+
+  <!-- EN: Move patients to a better bed once their bleeding has stopped -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <DoctorTriage_Settings_Relocate>TODO</DoctorTriage_Settings_Relocate>
+
+  <!-- EN: Off by default. An ordinary job that interrupts nothing: your own colonists only, once per patient per emergency, to a better medical bed. Any order from you cancels it. -->
+  <!-- Contexte: Infobulle -->
+  <DoctorTriage_Settings_RelocateTip>TODO</DoctorTriage_Settings_RelocateTip>
+
+  <!-- EN: Alert me when a bleeding patient is sent no doctor -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <DoctorTriage_Settings_DeclinedAlert>TODO</DoctorTriage_Settings_DeclinedAlert>
+
+  <!-- EN: The alert names the patient and the reason, such as no doctor being able to reach them in time. -->
+  <!-- Contexte: Infobulle -->
+  <DoctorTriage_Settings_DeclinedAlertTip>TODO</DoctorTriage_Settings_DeclinedAlertTip>
+
+  <!-- EN: Infections -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <DoctorTriage_Settings_InfectionHeader>TODO</DoctorTriage_Settings_InfectionHeader>
+
+  <!-- EN: Send a doctor when an infection cannot wait -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <DoctorTriage_Settings_AdmitInfection>TODO</DoctorTriage_Settings_AdmitInfection>
+
+  <!-- EN: An infection is a race between the disease and the patient's immunity, and a tend only slows the disease. A doctor is sent in time for the last tend that can still win. Patients winning anyway, or past saving, are left to ordinary tending. -->
+  <!-- Contexte: Infobulle -->
+  <DoctorTriage_Settings_AdmitInfectionTip>TODO</DoctorTriage_Settings_AdmitInfectionTip>
+
+  <!-- EN: Send a doctor unless immunity wins with {0} hours to spare -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <DoctorTriage_Settings_InfectionMargin>TODO</DoctorTriage_Settings_InfectionMargin>
+
+  <!-- EN: Higher sends doctors sooner and to more infections, and asks for better medicine. The game rolls the quality of every tend, so some room to spare is worth having. -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <DoctorTriage_Settings_InfectionMarginNote>TODO</DoctorTriage_Settings_InfectionMarginNote>
+
+  <!-- EN: Doctors -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <DoctorTriage_Settings_DoctorsHeader>TODO</DoctorTriage_Settings_DoctorsHeader>
+
+  <!-- EN: Call doctors to an emergency -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <DoctorTriage_Settings_Mobilization>TODO</DoctorTriage_Settings_Mobilization>
+
+  <!-- EN: Wakes doctors and takes them off other work when a patient cannot wait. Off: the mod only chooses the patient for doctors who are already looking for doctor work. -->
+  <!-- Contexte: Infobulle -->
+  <DoctorTriage_Settings_MobilizationTip>TODO</DoctorTriage_Settings_MobilizationTip>
+
+  <!-- EN: Leave doctors alone in their Sleep, Recreation and Meditation hours -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <DoctorTriage_Settings_RespectSchedule>TODO</DoctorTriage_Settings_RespectSchedule>
+
+  <!-- EN: Off by default: an emergency ignores the schedule. On: a doctor is called only in their Work and Anything hours. -->
+  <!-- Contexte: Infobulle -->
+  <DoctorTriage_Settings_RespectScheduleTip>TODO</DoctorTriage_Settings_RespectScheduleTip>
+
+  <!-- EN: Take doctors off ordinary work -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <DoctorTriage_Settings_InterruptOrdinary>TODO</DoctorTriage_Settings_InterruptOrdinary>
+
+  <!-- EN: Sleeping, eating, recreation, hauling, crafting, research and the like. Off: the mod does not take a doctor off any of it. -->
+  <!-- Contexte: Infobulle -->
+  <DoctorTriage_Settings_InterruptOrdinaryTip>TODO</DoctorTriage_Settings_InterruptOrdinaryTip>
+
+  <!-- EN: When a doctor is already doing something urgent: -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <DoctorTriage_Settings_BusyIntro>TODO</DoctorTriage_Settings_BusyIntro>
+
+  <!-- EN: Last resort: called only when the doctors who are free cannot save as many patients. A doctor rescuing or treating a bleeding patient is taken away only when the plan accounts for that patient as well. -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <DoctorTriage_Settings_BusyNote>TODO</DoctorTriage_Settings_BusyNote>
+
+  <!-- EN: Each doctor can be set differently in their Triage tab. -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <DoctorTriage_Settings_PerDoctorNote>TODO</DoctorTriage_Settings_PerDoctorNote>
+
+  <!-- EN: Fighting a fire -->
+  <DoctorTriage_Category_Firefighting>TODO</DoctorTriage_Category_Firefighting>
+
+  <!-- EN: Rescuing someone -->
+  <DoctorTriage_Category_Rescue>TODO</DoctorTriage_Category_Rescue>
+
+  <!-- EN: On other medical work -->
+  <DoctorTriage_Category_ActiveMedical>TODO</DoctorTriage_Category_ActiveMedical>
+
+  <!-- EN: Call right away -->
+  <DoctorTriage_Policy_Normal>TODO</DoctorTriage_Policy_Normal>
+
+  <!-- EN: Last resort only -->
+  <DoctorTriage_Policy_Reserve>TODO</DoctorTriage_Policy_Reserve>
+
+  <!-- EN: Never call -->
+  <DoctorTriage_Policy_Never>TODO</DoctorTriage_Policy_Never>
+
+  <!-- EN: Performance -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <DoctorTriage_Settings_PerformanceHeader>TODO</DoctorTriage_Settings_PerformanceHeader>
+
+  <!-- EN: Planning effort -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <DoctorTriage_Settings_PlanningThoroughness>TODO</DoctorTriage_Settings_PlanningThoroughness>
+
+  <!-- EN: Set the limits by hand -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <DoctorTriage_Settings_ShowAdvancedCaps>TODO</DoctorTriage_Settings_ShowAdvancedCaps>
+
+  <!-- EN: Doctors planned together: {0} -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <DoctorTriage_Settings_DoctorCap>TODO</DoctorTriage_Settings_DoctorCap>
+
+  <!-- EN: Patients planned together: {0} -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <DoctorTriage_Settings_PatientCap>TODO</DoctorTriage_Settings_PatientCap>
+
+  <!-- EN: Ways compared for each doctor and patient: {0} -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <DoctorTriage_Settings_RouteCap>TODO</DoctorTriage_Settings_RouteCap>
+
+  <!-- EN: Medicine stacks looked at: {0} -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <DoctorTriage_Settings_MedicineCandidateCap>TODO</DoctorTriage_Settings_MedicineCandidateCap>
+
+  <!-- EN: Higher numbers compare more possibilities. A fixed ceiling on the work stops a search from running away. -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <DoctorTriage_Settings_CapsNote>TODO</DoctorTriage_Settings_CapsNote>
+
+  <!-- EN: Low -->
+  <DoctorTriage_Preset_Low>TODO</DoctorTriage_Preset_Low>
+
+  <!-- EN: Default -->
+  <DoctorTriage_Preset_Default>TODO</DoctorTriage_Preset_Default>
+
+  <!-- EN: Thorough -->
+  <DoctorTriage_Preset_Thorough>TODO</DoctorTriage_Preset_Thorough>
+
+  <!-- EN: Custom -->
+  <DoctorTriage_Preset_Custom>TODO</DoctorTriage_Preset_Custom>
+
+  <!-- EN: Lightest on the game. Looks at fewer doctors, patients and medicine at once, so a very large emergency is planned less completely. -->
+  <!-- Contexte: Description / infobulle -->
+  <DoctorTriage_Preset_LowDescription>TODO</DoctorTriage_Preset_LowDescription>
+
+  <!-- EN: The balance the mod ships with. -->
+  <!-- Contexte: Description / infobulle -->
+  <DoctorTriage_Preset_DefaultDescription>TODO</DoctorTriage_Preset_DefaultDescription>
+
+  <!-- EN: Plans more of a very large emergency, at more cost while one is going on. A fixed ceiling still stops a search from running away. -->
+  <!-- Contexte: Description / infobulle -->
+  <DoctorTriage_Preset_ThoroughDescription>TODO</DoctorTriage_Preset_ThoroughDescription>
+
+  <!-- EN: Limits set by hand below. Pick a named level to go back to a known set. -->
+  <!-- Contexte: Description / infobulle -->
+  <DoctorTriage_Preset_CustomDescription>TODO</DoctorTriage_Preset_CustomDescription>
+
+  <!-- EN: Reset all to defaults -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <DoctorTriage_Settings_Reset>TODO</DoctorTriage_Settings_Reset>
+
+  <!-- EN: Put every setting on this page back to its default? What you have set in a pawn's Triage tab is kept. -->
+  <!-- Contexte: Dialogue de confirmation -->
+  <DoctorTriage_Settings_ResetConfirm>TODO</DoctorTriage_Settings_ResetConfirm>
+
+  <!-- EN: Open decision log (dev mode) -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <DoctorTriage_Settings_OpenDecisionLog>TODO</DoctorTriage_Settings_OpenDecisionLog>
+
+  <!-- EN: Decision log (dev mode): available once a colony is loaded. -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <DoctorTriage_Settings_DecisionLogNeedsGame>TODO</DoctorTriage_Settings_DecisionLogNeedsGame>
+
+  <!-- EN: As a doctor -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <DoctorTriage_Tab_Header>TODO</DoctorTriage_Tab_Header>
+
+  <!-- EN: Right now: {STATUS} -->
+  <!-- Conserver tels quels : {STATUS} -->
+  <DoctorTriage_Tab_EffectiveNow>TODO</DoctorTriage_Tab_EffectiveNow>
+
+  <!-- EN: The mod is not calling doctors: that is switched off in its settings. -->
+  <DoctorTriage_Tab_NotCalling>TODO</DoctorTriage_Tab_NotCalling>
+
+  <!-- EN: Outside work hours -->
+  <DoctorTriage_Tab_Schedule>TODO</DoctorTriage_Tab_Schedule>
+
+  <!-- EN: Whether an emergency may call this doctor in their Sleep, Recreation and Meditation hours. -->
+  <!-- Contexte: Infobulle -->
+  <DoctorTriage_Tab_ScheduleTip>TODO</DoctorTriage_Tab_ScheduleTip>
+
+  <!-- EN: Call anyway -->
+  <DoctorTriage_Tab_ScheduleIgnore>TODO</DoctorTriage_Tab_ScheduleIgnore>
+
+  <!-- EN: Leave alone -->
+  <DoctorTriage_Tab_ScheduleRespect>TODO</DoctorTriage_Tab_ScheduleRespect>
+
+  <!-- EN: On ordinary work -->
+  <DoctorTriage_Tab_OrdinaryWork>TODO</DoctorTriage_Tab_OrdinaryWork>
+
+  <!-- EN: Whether an emergency may take this doctor off sleeping, eating, hauling, crafting and the like. -->
+  <!-- Contexte: Infobulle -->
+  <DoctorTriage_Tab_OrdinaryWorkTip>TODO</DoctorTriage_Tab_OrdinaryWorkTip>
+
+  <!-- EN: Call right away -->
+  <DoctorTriage_Tab_OrdinaryInterrupt>TODO</DoctorTriage_Tab_OrdinaryInterrupt>
+
+  <!-- EN: Never call -->
+  <DoctorTriage_Tab_OrdinaryProtect>TODO</DoctorTriage_Tab_OrdinaryProtect>
+
+  <!-- EN: Last resort: called only when the doctors who are free cannot save as many patients. -->
+  <!-- Contexte: Infobulle -->
+  <DoctorTriage_Tab_CategoryTip>TODO</DoctorTriage_Tab_CategoryTip>
+
+  <!-- EN: Colony setting ({0}) -->
+  <!-- Conserver tels quels : {0} -->
+  <DoctorTriage_Tab_UsesColony>TODO</DoctorTriage_Tab_UsesColony>
+
+  <!-- EN: Group setting ({0}) -->
+  <!-- Conserver tels quels : {0} -->
+  <DoctorTriage_Tab_UsesGroup>TODO</DoctorTriage_Tab_UsesGroup>
+
+  <!-- EN: Reset to colony settings -->
+  <DoctorTriage_Tab_ResetDefaults>TODO</DoctorTriage_Tab_ResetDefaults>
+
+  <!-- EN: Never called while drafted, following your order, in a mental break or unable to work. -->
+  <DoctorTriage_Tab_ExcludedNote>TODO</DoctorTriage_Tab_ExcludedNote>
+
+  <!-- EN: Free. Can be called. -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <DoctorTriage_DoctorStatus_Free>TODO</DoctorTriage_DoctorStatus_Free>
+
+  <!-- EN: On ordinary work. Can be called. -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~44 car. (EN: 32) max=44 -->
+  <DoctorTriage_DoctorStatus_OrdinaryWork>TODO</DoctorTriage_DoctorStatus_OrdinaryWork>
+
+  <!-- EN: On ordinary work. Not called. -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~40 car. (EN: 29) max=40 -->
+  <DoctorTriage_DoctorStatus_OrdinaryWorkKept>TODO</DoctorTriage_DoctorStatus_OrdinaryWorkKept>
+
+  <!-- EN: Fighting a fire. Can be called. -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~43 car. (EN: 31) max=43 -->
+  <DoctorTriage_DoctorStatus_FirefightingCalled>TODO</DoctorTriage_DoctorStatus_FirefightingCalled>
+
+  <!-- EN: Fighting a fire. Called only as a last resort. -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~62 car. (EN: 46) max=62 -->
+  <DoctorTriage_DoctorStatus_FirefightingLastResort>TODO</DoctorTriage_DoctorStatus_FirefightingLastResort>
+
+  <!-- EN: Fighting a fire. Not called. -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~39 car. (EN: 28) max=39 -->
+  <DoctorTriage_DoctorStatus_FirefightingKept>TODO</DoctorTriage_DoctorStatus_FirefightingKept>
+
+  <!-- EN: Rescuing someone. Can be called. -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~44 car. (EN: 32) max=44 -->
+  <DoctorTriage_DoctorStatus_RescueCalled>TODO</DoctorTriage_DoctorStatus_RescueCalled>
+
+  <!-- EN: Rescuing someone. Called only as a last resort. -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~64 car. (EN: 47) max=64 -->
+  <DoctorTriage_DoctorStatus_RescueLastResort>TODO</DoctorTriage_DoctorStatus_RescueLastResort>
+
+  <!-- EN: Rescuing someone. Not called. -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~40 car. (EN: 29) max=40 -->
+  <DoctorTriage_DoctorStatus_RescueKept>TODO</DoctorTriage_DoctorStatus_RescueKept>
+
+  <!-- EN: Rescuing a bleeding patient the mod cannot plan for. Left to finish. -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~91 car. (EN: 68) max=91 -->
+  <DoctorTriage_DoctorStatus_RescueUnplanned>TODO</DoctorTriage_DoctorStatus_RescueUnplanned>
+
+  <!-- EN: On other medical work. Can be called. -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~51 car. (EN: 37) max=51 -->
+  <DoctorTriage_DoctorStatus_TreatingCalled>TODO</DoctorTriage_DoctorStatus_TreatingCalled>
+
+  <!-- EN: On other medical work. Called only as a last resort. -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~70 car. (EN: 52) max=70 -->
+  <DoctorTriage_DoctorStatus_TreatingLastResort>TODO</DoctorTriage_DoctorStatus_TreatingLastResort>
+
+  <!-- EN: On other medical work. Not called. -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~47 car. (EN: 34) max=47 -->
+  <DoctorTriage_DoctorStatus_TreatingKept>TODO</DoctorTriage_DoctorStatus_TreatingKept>
+
+  <!-- EN: Treating a bleeding patient the mod cannot plan for. Left to finish. -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~91 car. (EN: 68) max=91 -->
+  <DoctorTriage_DoctorStatus_TreatingUnplanned>TODO</DoctorTriage_DoctorStatus_TreatingUnplanned>
+
+  <!-- EN: Cannot be called: drafted, downed, in a mental break or not able to doctor. -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~100 car. (EN: 75) max=100 -->
+  <DoctorTriage_DoctorStatus_Unable>TODO</DoctorTriage_DoctorStatus_Unable>
+
+  <!-- EN: Following your order. Not called. -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~45 car. (EN: 33) max=45 -->
+  <DoctorTriage_DoctorStatus_Ordered>TODO</DoctorTriage_DoctorStatus_Ordered>
+
+  <!-- EN: Has medical work lined up. Not called. -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~52 car. (EN: 38) max=52 -->
+  <DoctorTriage_DoctorStatus_LinedUp>TODO</DoctorTriage_DoctorStatus_LinedUp>
+
+  <!-- EN: Outside work hours. Not called. -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~43 car. (EN: 31) max=43 -->
+  <DoctorTriage_DoctorStatus_OffHours>TODO</DoctorTriage_DoctorStatus_OffHours>
+
+  <!-- EN: Already on an emergency. -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <DoctorTriage_DoctorStatus_OnEmergency>TODO</DoctorTriage_DoctorStatus_OnEmergency>
+
+  <!-- EN: On fire. Not called. -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <DoctorTriage_DoctorStatus_OnFire>TODO</DoctorTriage_DoctorStatus_OnFire>
+
+  <!-- EN: Doing something that should not be interrupted. Not called. -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~79 car. (EN: 59) max=79 -->
+  <DoctorTriage_DoctorStatus_Busy>TODO</DoctorTriage_DoctorStatus_Busy>
+
+  <!-- EN: Standing not known. -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <DoctorTriage_DoctorStatus_Other>TODO</DoctorTriage_DoctorStatus_Other>
+
+  <!-- EN: Bleeding patient not triaged -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~39 car. (EN: 28) max=39 -->
+  <DoctorTriage_Alert_DeclinedLabel>TODO</DoctorTriage_Alert_DeclinedLabel>
+
+  <!-- EN: {0} bleeding patients not triaged -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~45 car. (EN: 33) max=45 -->
+  <DoctorTriage_Alert_DeclinedLabelPlural>TODO</DoctorTriage_Alert_DeclinedLabelPlural>
+
+  <!-- EN: No modeled treatment sequence stabilizes this patient before the predicted bleedout. -->
+  <DoctorTriage_Reason_LostCause>TODO</DoctorTriage_Reason_LostCause>
+
+  <!-- EN: No available doctor is modeled as able to reach and stabilize this patient in time. -->
+  <DoctorTriage_Reason_NoDispatchableDoctor>TODO</DoctorTriage_Reason_NoDispatchableDoctor>
+
+  <!-- EN: No available doctor can currently reach this patient. -->
+  <DoctorTriage_Reason_Unreachable>TODO</DoctorTriage_Reason_Unreachable>
+
+  <!-- EN: This patient's medical care is set to no care. -->
+  <DoctorTriage_Reason_MedicinePolicy>TODO</DoctorTriage_Reason_MedicinePolicy>
+
+  <!-- EN: This patient is not in a sleeping spot or bed this colony has claimed. -->
+  <DoctorTriage_Reason_NotInClaimedBed>TODO</DoctorTriage_Reason_NotInClaimedBed>
+
+  <!-- EN: This patient's current state is left to vanilla's own medical work. -->
+  <DoctorTriage_Reason_PolicyExcluded>TODO</DoctorTriage_Reason_PolicyExcluded>
+
+  <!-- EN: This patient was not selected for triage dispatch. -->
+  <DoctorTriage_Reason_None>TODO</DoctorTriage_Reason_None>
+
+  <!-- EN: No treatment found that stops the bleeding in time -->
+  <DoctorTriage_ReasonShort_LostCause>TODO</DoctorTriage_ReasonShort_LostCause>
+
+  <!-- EN: No doctor available in time -->
+  <DoctorTriage_ReasonShort_NoDispatchableDoctor>TODO</DoctorTriage_ReasonShort_NoDispatchableDoctor>
+
+  <!-- EN: Unreachable -->
+  <DoctorTriage_ReasonShort_Unreachable>TODO</DoctorTriage_ReasonShort_Unreachable>
+
+  <!-- EN: Medical care set to No care -->
+  <DoctorTriage_ReasonShort_MedicinePolicy>TODO</DoctorTriage_ReasonShort_MedicinePolicy>
+
+  <!-- EN: Not in a claimed bed or sleeping spot -->
+  <DoctorTriage_ReasonShort_NotInClaimedBed>TODO</DoctorTriage_ReasonShort_NotInClaimedBed>
+
+  <!-- EN: Left to ordinary doctor work -->
+  <DoctorTriage_ReasonShort_PolicyExcluded>TODO</DoctorTriage_ReasonShort_PolicyExcluded>
+
+  <!-- EN: Other -->
+  <DoctorTriage_ReasonShort_None>TODO</DoctorTriage_ReasonShort_None>
+
+  <!-- EN: Patients -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <DoctorTriage_PatientPolicy_Header>TODO</DoctorTriage_PatientPolicy_Header>
+
+  <!-- EN: Low and High only decide between plans expected to save equally many patients; they never outrank who would die first. "Do not triage" takes a group out of the mod's plans altogether. A single pawn can be set in their Triage tab. -->
+  <DoctorTriage_PatientPolicy_Note>TODO</DoctorTriage_PatientPolicy_Note>
+
+  <!-- EN: High -->
+  <DoctorTriage_PatientPriority_High>TODO</DoctorTriage_PatientPriority_High>
+
+  <!-- EN: Normal -->
+  <DoctorTriage_PatientPriority_Normal>TODO</DoctorTriage_PatientPriority_Normal>
+
+  <!-- EN: Low -->
+  <DoctorTriage_PatientPriority_Low>TODO</DoctorTriage_PatientPriority_Low>
+
+  <!-- EN: Do not triage -->
+  <DoctorTriage_PatientPriority_Exclude>TODO</DoctorTriage_PatientPriority_Exclude>
+
+  <!-- EN: Colonists -->
+  <DoctorTriage_PatientCategory_Colonists>TODO</DoctorTriage_PatientCategory_Colonists>
+
+  <!-- EN: Prisoners -->
+  <DoctorTriage_PatientCategory_Prisoners>TODO</DoctorTriage_PatientCategory_Prisoners>
+
+  <!-- EN: Slaves -->
+  <DoctorTriage_PatientCategory_Slaves>TODO</DoctorTriage_PatientCategory_Slaves>
+
+  <!-- EN: Guests -->
+  <DoctorTriage_PatientCategory_Guests>TODO</DoctorTriage_PatientCategory_Guests>
+
+  <!-- EN: Hostiles -->
+  <DoctorTriage_PatientCategory_Hostiles>TODO</DoctorTriage_PatientCategory_Hostiles>
+
+  <!-- EN: As a patient -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <DoctorTriage_Tab_AsPatientHeader>TODO</DoctorTriage_Tab_AsPatientHeader>
+
+  <!-- EN: Triage priority -->
+  <DoctorTriage_Tab_AsPatientRow>TODO</DoctorTriage_Tab_AsPatientRow>
+
+  <!-- EN: High and Low only decide between plans expected to save equally many patients. They never outrank who would die first. -->
+  <!-- Contexte: Infobulle -->
+  <DoctorTriage_Tab_AsPatientTip>TODO</DoctorTriage_Tab_AsPatientTip>
+
+  <!-- EN: This game -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <DoctorTriage_Tally_Header>TODO</DoctorTriage_Tally_Header>
+
+  <!-- EN: Patients sent a doctor: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <DoctorTriage_Tally_Assigned>TODO</DoctorTriage_Tally_Assigned>
+
+  <!-- EN: Bleeding stopped after a doctor was sent: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <DoctorTriage_Tally_Stabilized>TODO</DoctorTriage_Tally_Stabilized>
+
+  <!-- EN: Patients sent no doctor: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <DoctorTriage_Tally_Declined>TODO</DoctorTriage_Tally_Declined>
+
+  <!-- EN: Of all these, later found dead: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <DoctorTriage_Tally_Died>TODO</DoctorTriage_Tally_Died>
+
+  <!-- EN: This game only. "Bleeding stopped" counts tends the mod sent; it does not say the patient lived through the day. -->
+  <DoctorTriage_Tally_Note>TODO</DoctorTriage_Tally_Note>
+
+</LanguageData>

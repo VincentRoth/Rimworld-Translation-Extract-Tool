@@ -1,4 +1,4 @@
-﻿Mod : CeleTech Arsenal MKIII [tot.celetech.mkiii]  — version jeu 1.6
+﻿Mod : CeleTech Arsenal MKIII [tot.celetech.mkiii]  — version jeu 1.7
 Entrées defs : 1326, Keyed : 616
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : 飞行器框架 Aerocraft Framework[Unofficial], Save Our Ship 2
 Note : Defs du mod : 1265 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
@@ -30,12 +30,11 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
      1  ToolCapacityDef
 
 == Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
-  飞行器框架 Aerocraft Framework[Unofficial]/CombatExtended.xml: CombatExtended.PatchOperationMakeGunCECompatible
   CeleTech Arsenal MKIII/CE_Turret.xml: CombatExtended.PatchOperationMakeGunCECompatible
   CeleTech Arsenal MKIII/CE_Weapon_Ranged.xml: CombatExtended.PatchOperationMakeGunCECompatible
 
 == Types de def introuvables (DLL absente ?) ==
-  CombatExtended.AmmoSetDef (mod myde.aerocraftframework) : type introuvable, repli sur les champs usuels
+  CombatExtended.AmmoSetDef (mod tot.celetech.mkiii) : type introuvable, repli sur les champs usuels
   CombatExtended.AmmoDef (mod tot.celetech.mkiii) : type introuvable, repli sur les champs usuels
   CombatExtended.AmmoCategoryDef (mod tot.celetech.mkiii) : type introuvable, repli sur les champs usuels
   MuzzleFlash.MuzzleFlashDef (mod tot.celetech.mkiii) : type introuvable, repli sur les champs usuels
@@ -83,7 +82,6 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
        2  CompProperties_CMCShield.breakHediffDefName
 
 == Avertissements ==
-  ParentName introuvable : Base50mmRocket (def ThingDef/Bullet_50mmRocket_HE_ForFourPropeller_ExtraWeapon_Rocket_Weapon)
   ParentName introuvable : SpacerMediumAmmoBase (def ThingDef/Ammo_CMC_12x80mmSmart_Base)
   ParentName introuvable : BaseBulletCE (def ThingDef/Bullet_CMC_12x80mmSmart_Base)
   ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_CMC_12x80mmSmart_Regular)

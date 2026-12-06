@@ -1,4 +1,4 @@
-﻿Mod : Fortifications - Neolithic [aoba.fortress.neolithic]  — version jeu 1.6
+﻿Mod : Fortifications - Neolithic [aoba.fortress.neolithic]  — version jeu 1.7
 Entrées defs : 14, Keyed : 0
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Fortified Features Framework
 Note : Defs du mod : 14 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
@@ -33,6 +33,16 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
     ~ FT_Palisade_Frame.label
   Entrées extraites sans traduction dans le mod : 2 defs, 0 Keyed
         2  ThingDef  ex: FT_PalisadeGate.label
+
+== Types de def introuvables (DLL absente ?) ==
+  Fortified.AirDefenseTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.AirDefenseAlertTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.InterceptDebrisProfileDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.MissilePartCategoryDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.MissileSizeClassDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.HoldFireClassDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.CombatDomainDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.TransferFlightTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
 
 == Champs texte non marqués ignorés (top 40) ==
        4  ThingDef.replaceTags

@@ -1,4 +1,4 @@
-﻿Mod : Vanilla Storytellers Expanded - Winston Waves [vanillastorytellersexpanded.winstonwave]  — version jeu 1.6
+﻿Mod : Vanilla Storytellers Expanded - Winston Waves [vanillastorytellersexpanded.winstonwave]  — version jeu 1.7
 Entrées defs : 471, Keyed : 103
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Weapons Expanded, Alpha Animals, Alpha Genes, Alpha Implants, Alpha Mechs, Alpha Prefabs, Alpha Random, Vanilla Races Expanded - Android, Vanilla Races Expanded - Sanguophage, Vanilla Quests Expanded - Ancients, Vanilla Weapons Expanded - Laser, Vanilla Weapons Expanded - Heavy Weapons, Vanilla Factions Expanded - Deserters, Vanilla Factions Expanded - Insectoids 2, Vanilla Factions Expanded - Pirates, Vanilla Vehicles Expanded
 Note : Defs du mod : 471 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
@@ -25,6 +25,10 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   VanillaPsycastsExpanded.PsycasterPathDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
   VanillaRacesExpandedInsector.GenelineGeneDef (mod sarg.alphagenes) : type introuvable, repli sur les champs usuels
   VanillaMemesExpanded.SupportedDrinksForPreceptDefs (mod oskarpotocki.vfe.pirates) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementDef (mod oskarpotocki.vfe.insectoid2) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementTabDef (mod oskarpotocki.vfe.insectoid2) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.Reward_MapIncident (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
+  VanillaRacesExpandedInsector.GenelineGeneDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
 
 == Champs texte non marqués ignorés (top 40) ==
      300  RewardDef.texPath
@@ -118,3 +122,4 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : VRE_EvolutionGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_MechanoidRendingClaws)
   ParentName introuvable : VRE_MutationGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_EcholocativeFeedbackLoop)
   ParentName introuvable : VRE_MutationGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_PhotosensitiveExoskeleton)
+  Passes « toutes conditions sauf » limitées à 12 : Vanilla Factions Expanded - Pirates (oskarpotocki.vfe.pirates) et les suivants non essayés

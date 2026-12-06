@@ -1,9 +1,10 @@
-﻿Mod : RimThunder - Core [rimthunder.core]  — version jeu 1.6
+﻿Mod : RimThunder - Core [rimthunder.core]  — version jeu 1.7
 Entrées defs : 166, Keyed : 11
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Expanded Framework, Fortifications - Medieval, Fortification Industrial - Citadel, Save Our Ship 2
 Note : Defs du mod : 160 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 59 entrées en plus du mod seul
 Note : Textes pris dans la traduction anglaise du mod (absents du XML des defs) : 6
+Note : Textes du XML remplacés par ceux de la traduction anglaise du mod (le jeu affiche ces derniers en anglais) : 1
 Note : Defs de la traduction anglaise du mod introuvables (retirées du mod, clés ignorées) : 2 : ThingDef/ComponentWheelWooden, ThingDef/EngineSteam
 Note : Clés de la traduction anglaise du mod sur un champ absent de la classe de la def (clés ignorées) : 3
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
@@ -21,6 +22,14 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
      1  ResearchTabDef
 
 == Types de def introuvables (DLL absente ?) ==
+  Fortified.AirDefenseTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.AirDefenseAlertTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.InterceptDebrisProfileDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.MissilePartCategoryDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.MissileSizeClassDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.HoldFireClassDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.CombatDomainDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.TransferFlightTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
   CombatExtended.AmmoSetDef (mod aoba.fortress.industrial) : type introuvable, repli sur les champs usuels
   CombatExtended.AmmoDef (mod aoba.fortress.industrial) : type introuvable, repli sur les champs usuels
   CombatExtended.AmmoCategoryDef (mod aoba.fortress.industrial) : type introuvable, repli sur les champs usuels

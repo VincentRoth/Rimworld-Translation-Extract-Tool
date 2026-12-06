@@ -6,8 +6,9 @@
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
   <WMFF_WallMountedSprinkler.label>arroseur mural</WMFF_WallMountedSprinkler.label>
 
-  <!-- EN: Waters nearby crops. Walls block the water from reaching cells beyond them. It provides the same growth boost as a regular sprinkler and does not affect trees. Its effects do not stack with regular sprinklers, even when their coverage areas overlap. -->
-  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- EN: A wall-mounted sprinkler that waters a 7-cell-wide, 4-cell-deep rectangle extending away from the wall, including its own cell. Walls block watering of the cells behind them. It uses the same watering schedule and plant growth boost as a regular sprinkler. Trees are not affected. Overlapping regular and wall-mounted sprinklers do not stack. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Waters nearby crops. Walls block the water from reaching cells beyond them. It provides the same growth boost as a regular sprinkler and does not affect trees. Its effects do not stack with regular sprinklers, even when their coverage areas overlap. -->
   <WMFF_WallMountedSprinkler.description>Arrose les cultures proches. Les murs empêchent l'eau d'atteindre les cases situées au-delà. Il accélère la croissance comme un arroseur ordinaire et n'a pas d'effet sur les arbres. Ses effets ne se cumulent pas avec ceux des arroseurs ordinaires, même si leurs zones se chevauchent.</WMFF_WallMountedSprinkler.description>
 
 </LanguageData>

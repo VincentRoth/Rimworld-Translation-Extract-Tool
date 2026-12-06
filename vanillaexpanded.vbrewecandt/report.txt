@@ -1,6 +1,6 @@
-﻿Mod : Vanilla Brewing Expanded - Coffees and Teas [vanillaexpanded.vbrewecandt]  — version jeu 1.6
+﻿Mod : Vanilla Brewing Expanded - Coffees and Teas [vanillaexpanded.vbrewecandt]  — version jeu 1.7
 Entrées defs : 221, Keyed : 1
-Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Plants Expanded, Vanilla Cooking Expanded, Alpha Animals, Vanilla Genetics Expanded
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Plants Expanded, Vanilla Cooking Expanded, Alpha Animals, Alpha Bees, Vanilla Genetics Expanded
 Note : Defs du mod : 221 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 127 entrées en plus du mod seul
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
@@ -22,9 +22,8 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   VFEInsectoids.InsectWaveDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
   AchievementsExpanded.Reward_MapIncident (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
   VSEWW.RewardDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
-  RimBees.BeeCombinationDef (mod vanillaexpanded.vgeneticse) : type introuvable, repli sur les champs usuels
-  RimBees.BeeListDef (mod vanillaexpanded.vgeneticse) : type introuvable, repli sur les champs usuels
   VanillaRacesExpandedInsector.GenelineGeneDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
+  VSE.Expertise.ExpertiseDef (mod sarg.rimbees) : type introuvable, repli sur les champs usuels
 
 == Champs texte non marqués ignorés (top 40) ==
        2  HediffCompProperties_WhileHavingThoughts.hediffReduction
@@ -87,35 +86,10 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : VFEI2_BaseInsect (def ThingDef/VFEI2_BlackEmpress)
   ParentName introuvable : VFEI2_BaseInsect (def ThingDef/VFEI2_BlackQueen)
   ParentName introuvable : VFEI2_BaseInsect (def ThingDef/VFEI2_BlackSwarmling)
-  ParentName introuvable : ROM_RawCHFoodBase (def ThingDef/GR_ROM_RawCHFood_FormlessMeat)
-  ParentName introuvable : RB_ResearchPapersBase (def ThingDef/RB_ResearchPapersBaseGenetic)
-  ParentName introuvable : RB_BeeBase (def ThingDef/RB_OrganicBeeBase)
-  ParentName introuvable : RB_BeeBase (def ThingDef/RB_CattleBeeBase)
-  ParentName introuvable : RB_BeeBase (def ThingDef/RB_CluckingBeeBase)
-  ParentName introuvable : RB_BeeBase (def ThingDef/RB_ExplodingBeeBase)
-  ParentName introuvable : RB_BeeBase (def ThingDef/RB_HornedBeeBase)
-  ParentName introuvable : RB_BeeBase (def ThingDef/RB_HoundBeeBase)
-  ParentName introuvable : RB_BeeBase (def ThingDef/RB_HybernatingBeeBase)
-  ParentName introuvable : RB_BeeBase (def ThingDef/RB_MegaspideryBeeBase)
-  ParentName introuvable : RB_BeeBase (def ThingDef/RB_MousyBeeBase)
-  ParentName introuvable : RB_BeeBase (def ThingDef/RB_PurringBeeBase)
-  ParentName introuvable : RB_BeeBase (def ThingDef/RB_ScalyBeeBase)
-  ParentName introuvable : RB_CombBase (def ThingDef/RB_Organic_Honeycomb)
-  ParentName introuvable : RB_CombBase (def ThingDef/RB_Cattle_Honeycomb)
-  ParentName introuvable : RB_CombBase (def ThingDef/RB_Clucking_Honeycomb)
-  ParentName introuvable : RB_CombBase (def ThingDef/RB_Exploding_Honeycomb)
-  ParentName introuvable : RB_CombBase (def ThingDef/RB_Horned_Honeycomb)
-  ParentName introuvable : RB_CombBase (def ThingDef/RB_Hound_Honeycomb)
-  ParentName introuvable : RB_CombBase (def ThingDef/RB_Hybernating_Honeycomb)
-  ParentName introuvable : RB_CombBase (def ThingDef/RB_Megaspidery_Honeycomb)
-  ParentName introuvable : RB_CombBase (def ThingDef/RB_Mousy_Honeycomb)
-  ParentName introuvable : RB_CombBase (def ThingDef/RB_Purring_Honeycomb)
-  ParentName introuvable : RB_CombBase (def ThingDef/RB_Scaly_Honeycomb)
-  ParentName introuvable : RB_HoneyBase (def ThingDef/RB_GeneticHoney)
-  ParentName introuvable : RB_BeesWaxBase (def ThingDef/RB_Genewax)
   ParentName introuvable : VG_ResourceBase (def ThingDef/RB_SpunSynthreadSilk)
   ParentName introuvable : VG_ResourceBase (def ThingDef/RB_SpunHyperweaveSilk)
   ParentName introuvable : VRE_EvolutionGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_GreaterVileSpit)
   ParentName introuvable : VRE_EvolutionGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_MechanoidRendingClaws)
   ParentName introuvable : VRE_MutationGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_EcholocativeFeedbackLoop)
   ParentName introuvable : VRE_MutationGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_PhotosensitiveExoskeleton)
+  ParentName introuvable : LWM_DeepStorage (def ThingDef/LWM_RB_BeeRack)

@@ -1,9 +1,14 @@
-﻿Mod : Progression: Ammunition [ferny.progressionammunition]  — version jeu 1.6
+﻿Mod : Progression: Ammunition [ferny.progressionammunition]  — version jeu 1.7
 Entrées defs : 51, Keyed : 43
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Eventide Warcasket, Forsaken Faction For Alpha Genes, Reel's Turret Pipeline, Trauma Team Missions, Trauma Team Complete, Vanilla Factions Expanded - Classical, Vanilla Factions Expanded - Medieval 2, Vanilla Furniture Expanded - Factory, Vanilla Factions Expanded - Pirates, Vanilla Furniture Expanded - Security, Vanilla Psycasts Expanded, Vanilla Skills Expanded, Vanilla Weapons Expanded, Vanilla Weapons Expanded - Heavy Weapons, Vehicle Framework, Vanilla Factions Expanded - Tribals, Vanilla Ideology Expanded - Memes and Structures, Vanilla Factions Expanded - Settlers, Vanilla Weapons Expanded - Non-Lethal, Vanilla Weapons Expanded - Tribal, Vanilla Weapons Expanded - Frontier, Vanilla Weapons Expanded - Laser, Ushankas Biological Warfare
+Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 3
+Note :   touché : Vanilla Weapons Expanded - Quickdraw [vanillaexpanded.vweq] (1 def(s), xpath : VWE_Gun_AutomaticPistol)
+Note :   touché : Alpha Biomes [sarg.alphabiomes] (1 def(s), xpath : AB_WeaponPoisonDart)
+Note :   touché : Unique Melee Weapons [shunter.uniquemeleeweapons] (1 def(s), patche aussi MeleeWeapon_Knife, MeleeWeapon_Mace, MeleeWeapon_Axe)
 Note : Fichier ignoré, remplacé par celui d'un dossier prioritaire (même chemin relatif, le jeu n'en lit qu'un) : 1.6\Patches\GrenadeAmmo.xml
 Note : Defs du mod : 50 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 1
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 7 entrées en plus du mod seul
+Note :   aucune clé modifiée sur les defs des mods touchés
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
@@ -30,6 +35,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   AchievementsExpanded.Reward_MapIncident (mod vanillaexpanded.vwe) : type introuvable, repli sur les champs usuels
   AchievementsExpanded.Reward_RandomEvent (mod vanillaexpanded.vwe) : type introuvable, repli sur les champs usuels
   AchievementsExpanded.Reward_RandomQuestItem (mod vanillaexpanded.vwe) : type introuvable, repli sur les champs usuels
+  FactionColonies.BiomeResourceDef (mod sarg.alphabiomes) : type introuvable, repli sur les champs usuels
 
 == Champs texte non marqués ignorés (top 40) ==
        4  SubSoundDef.name

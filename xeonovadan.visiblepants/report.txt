@@ -1,8 +1,17 @@
-﻿Mod : [XND] Visible Pants [xeonovadan.visiblepants]  — version jeu 1.6
+﻿Mod : [XND] Visible Pants [xeonovadan.visiblepants]  — version jeu 1.7
 Entrées defs : 0, Keyed : 3
-Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Apparel Expanded
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Factions Expanded - Mechanoids, Vanilla Apparel Expanded
 Note : Defs du mod : 0 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
+
+== Types de def introuvables (DLL absente ?) ==
+  ItemProcessor.CombinationDef (mod oskarpotocki.vfe.mechanoid) : type introuvable, repli sur les champs usuels
+  VanillaFurnitureExpanded.ConfigurableSpawnerDef (mod oskarpotocki.vfe.mechanoid) : type introuvable, repli sur les champs usuels
+  VFECore.ExpandableProjectileDef (mod oskarpotocki.vfe.mechanoid) : type introuvable, repli sur les champs usuels
+  RimWar.RimWarDef (mod oskarpotocki.vfe.mechanoid) : type introuvable, repli sur les champs usuels
+
+== Avertissements ==
+  ParentName introuvable : LWM_DeepStorage (def ThingDef/VFE_MechanoidLiquidFreezer)

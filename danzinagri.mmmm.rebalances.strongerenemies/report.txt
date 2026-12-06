@@ -1,8 +1,16 @@
-﻿Mod : Many Many Many Mods Modularized - Rebalances - Stronger Enemies [danzinagri.mmmm.rebalances.strongerenemies]  — version jeu 1.6
+﻿Mod : Many Many Many Mods Modularized - Rebalances - Stronger Enemies [danzinagri.mmmm.rebalances.strongerenemies]  — version jeu 1.7
 Entrées defs : 102, Keyed : 0
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Alpha Mechs, Altered Carbon 2: ReSleeved, Vanilla Factions Expanded - Medieval 2, Vanilla Factions Expanded - Settlers, Vanilla Factions Expanded - Empire, Vanilla Psycasts Expanded, Vehicle Framework, Vanilla Factions Expanded - Pirates, Vanilla Races Expanded - Hussar, Biotech Expansion - Mammalia, Vanilla Races Expanded - Archon, Alpha Animals, VPE - Hydromancer, VPE - Aeromancer, Vanilla Weapons Expanded - Coilguns, Vanilla Races Expanded - Sanguophage, Vanilla Factions Expanded - Deserters, Vanilla Armour Expanded, Vanilla Prestige Specialist Armours Reworked, Alpha Genes
+Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 6
+Note :   touché : [WG] RimPacts - Diplomacy Overhaul [wowgag.rimpacts] (10 def(s), xpath : Rpt_Puppet_Neolithic)
+Note :   touché : Spite the Sky: Fer'Liebor Xenotype [sinner.xenotype.bun] (3 def(s), xpath : CivilWarren)
+Note :   touché : Vanilla Races Expanded - Saurid [vanillaracesexpanded.saurid] (1 def(s), xpath : VRESaurids_MercenaryElite_Saurid)
+Note :   touché : Uncompromising Tribal Faction [fuu.uncompromisingtribalfaction] (1 def(s), patche aussi Tribal_HeavyArcher)
+Note :   touché : Many Many Many Mods Modularized - Integrations - Factions [danzinagri.mmmm.integrations.factions] (1 def(s), xpath : Empire_Fighter_Cataphract_Hussar)
+Note :   touché : Unique Melee Weapons [shunter.uniquemeleeweapons] (1 def(s), patche aussi VFEP_WarcasketMeleeWeapon_GravityHammer)
 Note : Defs du mod : 102 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 102 entrées en plus du mod seul
+Note :   aucune clé modifiée sur les defs des mods touchés
 Note : Aucun dossier Languages/English/Keyed dans le mod.
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
@@ -28,6 +36,9 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   AchievementsExpanded.Reward_RandomQuestItem (mod vanillaexpanded.varme) : type introuvable, repli sur les champs usuels
   VREAndroids.AndroidConvertableGenesDef (mod sarg.alphagenes) : type introuvable, repli sur les champs usuels
   VanillaRacesExpandedInsector.GenelineGeneDef (mod sarg.alphagenes) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementDef (mod vanillaexpanded.varme) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementTabDef (mod vanillaexpanded.varme) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.Reward_MapIncident (mod vanillaexpanded.varme) : type introuvable, repli sur les champs usuels
 
 == Champs texte non marqués ignorés (top 40) ==
       10  BackstoryCategoryFilter.categories
@@ -111,3 +122,4 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : VRE_EvolutionGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_MechanoidRendingClaws)
   ParentName introuvable : VRE_MutationGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_EcholocativeFeedbackLoop)
   ParentName introuvable : VRE_MutationGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_PhotosensitiveExoskeleton)
+  Passes « toutes conditions sauf » limitées à 12 : rimsenal.harana [non installé] et les suivants non essayés

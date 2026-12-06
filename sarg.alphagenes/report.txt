@@ -1,8 +1,22 @@
-﻿Mod : Alpha Genes [sarg.alphagenes]  — version jeu 1.6
+﻿Mod : Alpha Genes [sarg.alphagenes]  — version jeu 1.7
 Entrées defs : 2666, Keyed : 71
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Alpha Biomes, Alpha Animals, Vanilla Factions Expanded - Insectoids 2, Vanilla Races Expanded - Phytokin, Vanilla Races Expanded - Sanguophage, Vanilla Races Expanded - Android, Vanilla Races Expanded - Fungoid, Vanilla Animals Expanded — Waste Animals, Vanilla Races Expanded - Insector, Alpha Mythology, Vanilla Weapons Expanded - Heavy Weapons, Vanilla Weapons Expanded - Frontier, Vanilla Factions Expanded - Pirates, Vanilla Genetics Expanded, Vanilla Races Expanded - Genie, Vanilla Races Expanded - Pigskin, Vanilla Psycasts Expanded
+Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 10
+Note :   touché : Erin's Auraeyl [erin.auraeyl] (13 def(s), xpath : ERN_AuraeylEars_Cat)
+Note :   touché : Vanilla Races Expanded - Saurid [vanillaracesexpanded.saurid] (2 def(s), xpath : VRESaurids_FrilledEars)
+Note :   touché : Vanilla Races Expanded - Highmate [vanillaracesexpanded.highmate] (2 def(s), xpath : VRE_FelineEars)
+Note :   touché : Vanilla Races Expanded - Lycanthrope [vanillaracesexpanded.lycanthrope] (2 def(s), xpath : VRE_CanineEars)
+Note :   touché : Spite the Sky: Fer'Liebor Xenotype [sinner.xenotype.bun] (2 def(s), xpath : Fer_Liebor_Ear)
+Note :   touché : Vanilla Races Expanded - Archon [vanillaracesexpanded.archon] (1 def(s), xpath : VRE_SerratedEars)
+Note :   touché : Vanilla Races Expanded - Starjack [vanillaracesexpanded.starjack] (1 def(s), xpath : VREStarjack_SpacejumpLegs)
+Note :   touché : ReSplice: Charmweavers [resplice.xotr.charmweavers] (1 def(s), xpath : RS_Tail_Spiked)
+Note :   touché : The Gilded Spiral - Brimstone Angels [addie.brimstoneangels] (1 def(s), xpath : Addie_BasaltTail)
+Note :   touché : Eventide Warcasket [notdvd.eventide] (1 def(s), xpath : dvd_CollapseWeapon)
 Note : Defs du mod : 2666 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 249 entrées en plus du mod seul
+Note : Clés hors listes au texte différent selon une condition (le texte « mod seul » est gardé) : 5
+Note : Variante « avec Vanilla Races Expanded - Phytokin (vanillaracesexpanded.phytokin) » : 3 clés au texte différent, 0 propres à cette variante -> Variantes\vanillaracesexpanded.phytokin
+Note :   aucune clé modifiée sur les defs des mods touchés
 Note : Fichiers de mots (Strings) : 1 fichiers, 296 lignes, 0 traductions reprises
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
@@ -49,6 +63,10 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   RimBees.BeeCombinationDef (mod vanillaexpanded.vgeneticse) : type introuvable, repli sur les champs usuels
   RimBees.BeeListDef (mod vanillaexpanded.vgeneticse) : type introuvable, repli sur les champs usuels
   FactionColonies.BiomeResourceDef (mod sarg.alphabiomes) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementTabDef (mod sarg.magicalmenagerie) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementDef (mod sarg.magicalmenagerie) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementTabDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
 
 == Champs texte non marqués ignorés (top 40) ==
      762  GeneExtension.backgroundPathEndogenes
@@ -93,7 +111,6 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : VWEL_Bullet_LaserGeneric (def ThingDef/VWEP_Bullet_WarcasketSalvagedLaserEradicator)
   ParentName introuvable : VWEL_Bullet_LaserGeneric (def ThingDef/VWEL_Bullet_LaserRifle)
   ParentName introuvable : BiomesCore_SaltWaterAnimal (def ThingDef/AA_Fangsquid)
-  ParentName introuvable : ROM_RawCHFoodBase (def ThingDef/GR_ROM_RawCHFood_FormlessMeat)
   ParentName introuvable : RB_ResearchPapersBase (def ThingDef/RB_ResearchPapersBaseGenetic)
   ParentName introuvable : RB_BeeBase (def ThingDef/RB_OrganicBeeBase)
   ParentName introuvable : RB_BeeBase (def ThingDef/RB_CattleBeeBase)

@@ -7,14 +7,14 @@
   <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
   <!-- Conserver tels quels : [wantedNoun] [wantedAdj] -->
   <NamerWantedNickname.rulePack.rulesStrings>
-    <li>defaultWantedNick(p=13)->[wantedNickM]</li>
-    <li>defaultWantedNick(p=2)->[wantedNickF]</li>
-    <li>wantedNickM(p=11)->[wantedAdj] [wantedNoun]</li>
-    <li>wantedNickM(p=4)->[wantedNounPre] [wantedAdj]</li>
-    <li>wantedNickM(p=1)->[wantedAdjDef]</li>
-    <li>wantedNickF(p=11)->[wantedAdj_Feminine] [wantedNoun_Feminine]</li>
-    <li>wantedNickF(p=4)->[wantedNounPre_Feminine] [wantedAdj_Feminine]</li>
-    <li>wantedNickF(p=1)->[wantedAdjDef_Feminine]</li>
+    <li>defaultWantedNick(p=13)-&gt;[wantedNickM]</li>
+    <li>defaultWantedNick(p=2)-&gt;[wantedNickF]</li>
+    <li>wantedNickM(p=11)-&gt;[wantedAdj] [wantedNoun]</li>
+    <li>wantedNickM(p=4)-&gt;[wantedNounPre] [wantedAdj]</li>
+    <li>wantedNickM(p=1)-&gt;[wantedAdjDef]</li>
+    <li>wantedNickF(p=11)-&gt;[wantedAdj_Feminine] [wantedNoun_Feminine]</li>
+    <li>wantedNickF(p=4)-&gt;[wantedNounPre_Feminine] [wantedAdj_Feminine]</li>
+    <li>wantedNickF(p=1)-&gt;[wantedAdjDef_Feminine]</li>
   </NamerWantedNickname.rulePack.rulesStrings>
 
   <!-- EN: 
@@ -23,14 +23,14 @@
    -->
   <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichiers de mots (symbole->chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : les listes traduites vont dans Strings/ au même chemin. À modifier seulement pour découper une liste (féminin, élision, pluriel), comme l'officiel (GlobalUtility : BusinessType_Feminine->Words/Nouns/BusinessTypes_Feminine), en adaptant aussi rulesStrings -->
   <NamerWantedNickname.rulePack.rulesFiles>
-    <li>wantedAdj->Nickname/WantedAdj</li>
-    <li>wantedNoun->Nickname/WantedNoun</li>
-    <li>wantedAdj_Feminine->Nickname/WantedAdj_Feminine</li>
-    <li>wantedNoun_Feminine->Nickname/WantedNoun_Feminine</li>
-    <li>wantedNounPre->Nickname/WantedNounPre</li>
-    <li>wantedNounPre_Feminine->Nickname/WantedNounPre_Feminine</li>
-    <li>wantedAdjDef->Nickname/WantedAdj_Def</li>
-    <li>wantedAdjDef_Feminine->Nickname/WantedAdj_Def_Feminine</li>
+    <li>wantedAdj-&gt;Nickname/WantedAdj</li>
+    <li>wantedNoun-&gt;Nickname/WantedNoun</li>
+    <li>wantedAdj_Feminine-&gt;Nickname/WantedAdj_Feminine</li>
+    <li>wantedNoun_Feminine-&gt;Nickname/WantedNoun_Feminine</li>
+    <li>wantedNounPre-&gt;Nickname/WantedNounPre</li>
+    <li>wantedNounPre_Feminine-&gt;Nickname/WantedNounPre_Feminine</li>
+    <li>wantedAdjDef-&gt;Nickname/WantedAdj_Def</li>
+    <li>wantedAdjDef_Feminine-&gt;Nickname/WantedAdj_Def_Feminine</li>
   </NamerWantedNickname.rulePack.rulesFiles>
 
 </LanguageData>

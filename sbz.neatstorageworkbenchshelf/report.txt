@@ -1,12 +1,45 @@
-﻿Mod : [sbz] Workbench Shelf [sbz.neatstorageworkbenchshelf]  — version jeu 1.6
+﻿Mod : [sbz] Workbench Shelf [sbz.neatstorageworkbenchshelf]  — version jeu 1.7
 Entrées defs : 6, Keyed : 1
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Furniture Expanded, Vanilla Furniture Expanded - Production
+Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 10
+Note :   touché : [sbz] Neat Storage [sbz.neatstorage] (27 def(s), xpath : sbz_DisplayTable)
+Note :   touché : Adaptive Ideology Storage [adaptive.ideology.storage] (27 def(s), xpath : BarrelD)
+Note :   touché : Adaptive Simple Storage [adaptive.simplestorage] (21 def(s), xpath : BarrelA)
+Note :   touché : LWM's Adaptive Deep Storage [asf.deepstorage] (16 def(s), xpath : ASF_Basket)
+Note :   touché : Adaptive Primitive Storage [adaptive.primitivestorage] (14 def(s), xpath : ASF_CellarStone)
+Note :   touché : [sbz] Gravship Storage [sbz.gravshipstorage] (13 def(s), xpath : sbz_GravshipCrate)
+Note :   touché : Cargo Holds [jdgg.adaptive.cargoholds] (13 def(s), xpath : jdgg_SqCargoHold)
+Note :   touché : Adaptive Storage Neolithic Renew [nelim.adaptivestorageneolithic] (12 def(s), xpath : ASNeolithicBasketWoody)
+Note :   touché : Gerrymon's Misc Props: Market [gmmp.market] (8 def(s), xpath : GM_OpenCrate)
+Note :   touché : [sbz] Fridge [sbz.neatstoragefridge] (7 def(s), xpath : sbz_Fridge)
 Note : Defs du mod : 6 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
+Note :   aucune clé modifiée sur les defs des mods touchés
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
      6  ThingDef
 
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Adaptive Storage Framework/AddStuffPropsToChunks.xml: CopyOperation.Set
+  Adaptive Storage Neolithic Renew/ChunkBackCompatibility.xml: GeneratorOperationV2.PatchGenerator  xpath=Defs/ThingDef[@ParentName="ChunkRockBase"]
+  Adaptive Storage Framework/AddStuffPropsToChunks.xml: CopyOperation.Add  xpath=Defs/ThingDef
+									[thingCategories/li="StoneChunks"]
+									[butcherProducts/*
+										[name()=/Defs/ThingDef
+											[stuffProps/categories/li="Stony"]
+											[stuffProps/*
+												[not(name()="categories")]
+											]/defName
+										]
+									]
+									[not(stuffProps/categories/li="ASFStoneChunks")]
+  Adaptive Storage Framework/AddStuffPropsToChunks.xml: GeneratorOperationV2.PatchGenerator  xpath=Defs/ThingDef[@ASFStoneChunkButcherProduct]
+  Adaptive Storage Framework/AddStuffPropsToChunks.xml: PatchOperationTryAdd.Operation  xpath=Defs/ThingDef
+									[@ASFStoneChunkButcherProduct]/stuffProps/categories
+
 == Champs texte non marqués ignorés (top 40) ==
        6  BuildingProperties.storageGroupTag
+
+== Avertissements ==
+  Mods actifs touchés par les patchs : 36, seuls les 10 plus touchés sont chargés (xpath trop général ?)

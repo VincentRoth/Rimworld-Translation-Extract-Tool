@@ -1,6 +1,6 @@
-﻿Mod : Many Many Many Mods Modularized - Integrations - Other [danzinagri.mmmm.integrations.other]  — version jeu 1.6
+﻿Mod : Many Many Many Mods Modularized - Integrations - Other [danzinagri.mmmm.integrations.other]  — version jeu 1.7
 Entrées defs : 3, Keyed : 0
-Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Races Expanded - Highmate, Vanilla Traits Expanded, Vanilla Factions Expanded - Medieval 2, Vanilla Furniture Expanded, FEB's Biopunk Livestock, Vanilla Anomaly Expanded - Insanity, VPE - Fleshshaper, New Anomaly Threats, Integrated Implants, Alpha Genes, Vanilla Genetics Expanded, Biomes! Prehistoric, Vanilla Quests Expanded - Cryptoforge, Dlc collaboration - Void universe
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Races Expanded - Highmate, Vanilla Traits Expanded, Vanilla Factions Expanded - Medieval 2, Vanilla Furniture Expanded, FEB's Biopunk Livestock, Vanilla Anomaly Expanded - Insanity, VPE - Fleshshaper, New Anomaly Threats, Integrated Implants, Alpha Genes, Vanilla Genetics Expanded, Biomes! Prehistoric, Vanilla Quests Expanded - Cryptoforge, Dark Ages : Beasts and Monsters, Dlc collaboration - Void universe
 Note : Defs du mod : 3 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 3 entrées en plus du mod seul
 Note : Aucun dossier Languages/English/Keyed dans le mod.
@@ -22,6 +22,9 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   VBE.BackgroundImageDef (mod biomesteam.biomesprehistoric) : type introuvable, repli sur les champs usuels
   RimBees.BeeCombinationDef (mod vanillaexpanded.vgeneticse) : type introuvable, repli sur les champs usuels
   RimBees.BeeListDef (mod vanillaexpanded.vgeneticse) : type introuvable, repli sur les champs usuels
+  ProcessorFramework.ProcessDef (mod van.beasts) : type introuvable, repli sur les champs usuels
+  VCE_Fishing.BiomeTempDef (mod van.beasts) : type introuvable, repli sur les champs usuels
+  VCE_Fishing.FishDef (mod van.beasts) : type introuvable, repli sur les champs usuels
   AchievementsExpanded.AchievementDef (mod vanillaexpanded.vgeneticse) : type introuvable, repli sur les champs usuels
   AchievementsExpanded.AchievementTabDef (mod vanillaexpanded.vgeneticse) : type introuvable, repli sur les champs usuels
 
@@ -54,7 +57,6 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_BumbledroneWings)
   ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_WaspWings)
   ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_DrainerWings)
-  ParentName introuvable : ROM_RawCHFoodBase (def ThingDef/GR_ROM_RawCHFood_FormlessMeat)
   ParentName introuvable : RB_ResearchPapersBase (def ThingDef/RB_ResearchPapersBaseGenetic)
   ParentName introuvable : RB_BeeBase (def ThingDef/RB_OrganicBeeBase)
   ParentName introuvable : RB_BeeBase (def ThingDef/RB_CattleBeeBase)
@@ -80,3 +82,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : RB_CombBase (def ThingDef/RB_Scaly_Honeycomb)
   ParentName introuvable : RB_HoneyBase (def ThingDef/RB_GeneticHoney)
   ParentName introuvable : RB_BeesWaxBase (def ThingDef/RB_Genewax)
+  ParentName introuvable : DankPyon_CheeseBase (def ThingDef/DA_MealMufftonCheese)
+  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/DA_PressMufftonCheeseProcess)
+  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/DA_PressGoldfortProcess)
+  ParentName introuvable : VCEF_RawFishBase (def ThingDef/DA_RawTadpole)

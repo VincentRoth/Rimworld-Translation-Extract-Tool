@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Gene tuning recipes -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <DMSSR_GeneRecipeTuning.label>TODO</DMSSR_GeneRecipeTuning.label>
+
+  <!-- EN: Build a recoding storage array within linking range of the workbench, power it, and load it with genepacks. The bench looks at the combined genes in all its powered arrays. Keep backup packs in a separate bank that the bench cannot link to.\n\nOpen Gene tuning and select a recipe on the left. The cream cell shows the target genes. Each blue-green cell is a stored pack, and a larger cell matches the target better. Hover over a pack to see its score or double-click to inspect it.\n\nDistance measures how far the whole stock is from the target. Start with exact matches, then try packs with similar effects to cover any missing target genes. Swap out unrelated packs and check the preview. Lower distance usually means a better chance of success. Some recipes require a minimum fit.\n\nYield tells you how much you get on a successful run. It rises as the linked genes' total effective metabolism approaches zero. Each point of archite cost subtracts 10 from a gene’s effective metabolism. A gene with +2 metabolism and an archite cost of 1 counts as −8. For example, if the total is +2, try adding a useful gene worth −2. Check both yield and success chance before committing. -->
+  <DMSSR_GeneRecipeTuning.helpText>TODO</DMSSR_GeneRecipeTuning.helpText>
+
+  <!-- EN: Gene experiment parameters -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <DMSSR_GeneExperiments.label>TODO</DMSSR_GeneExperiments.label>
+
+  <!-- EN: Start with a few useful genepacks in the biological computing array tower. Keep production stock and backups in powered storage outside its links. The tower counts its own packs and those in linked, powered storage when calculating complexity. A larger, more varied stock raises complexity. Extra copies count less.\n\nFor mutation, choose a source with effects like the target's. Cold tolerance can help produce stronger cold tolerance. Use another gene to balance the metabolic total if needed. The selected sources do most of the work. Unselected packs and linked stasis pod occupants provide limited support. For copying and stripping, try a smaller batch if the chance is low.\n\nCompare complexity and compatibility before starting. A gap within the displayed tolerance gives a guaranteed result. Beyond it, a wider gap lowers the chance.\n\nCompleted operations widen this tower's tolerance. Build experience with small, well-matched experiments. An experienced tower can reliably handle larger stocks and batches. If the preview is low, try a closer source or move unused packs to separate storage. -->
+  <DMSSR_GeneExperiments.helpText>TODO</DMSSR_GeneExperiments.helpText>
+
+</LanguageData>

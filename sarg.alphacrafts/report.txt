@@ -1,9 +1,21 @@
-﻿Mod : Alpha Crafts [sarg.alphacrafts]  — version jeu 1.6
+﻿Mod : Alpha Crafts [sarg.alphacrafts]  — version jeu 1.7
 Entrées defs : 661, Keyed : 44
-Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Plants Expanded - More Plants, Vanilla Plants Expanded, Vanilla Brewing Expanded - Coffees and Teas, Vanilla Cooking Expanded - Sushi, Vanilla Factions Expanded - Medieval 2, Vanilla Cooking Expanded, Vanilla Fishing Expanded, Vanilla Brewing Expanded, Dubs Bad Hygiene, Vanilla Food Variety Expanded, Vanilla Skills Expanded, Alpha Animals, Alpha Biomes, Vanilla Factions Expanded - Insectoids 2
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Plants Expanded - More Plants, Vanilla Plants Expanded, Vanilla Brewing Expanded - Coffees and Teas, Vanilla Cooking Expanded - Sushi, Vanilla Factions Expanded - Medieval 2, Vanilla Cooking Expanded, Vanilla Fishing Expanded, Vanilla Brewing Expanded, Dubs Bad Hygiene, Vanilla Food Variety Expanded, Vanilla Skills Expanded, Alpha Animals, Alpha Biomes, Vanilla Factions Expanded - Insectoids 2, Alpha Bees
 Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
 Note : Defs du mod : 663 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 207 entrées en plus du mod seul
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
@@ -36,6 +48,9 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   VSEWW.RewardDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
   VanillaRacesExpandedInsector.GenelineGeneDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
   FactionColonies.BiomeResourceDef (mod sarg.alphabiomes) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementTabDef (mod vanillaexpanded.vcooke) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementDef (mod vanillaexpanded.vcooke) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.Reward_MapIncident (mod sarg.rimbees) : type introuvable, repli sur les champs usuels
 
 == Champs texte non marqués ignorés (top 40) ==
       65  ProcessDef.noProperTempDestroyed
@@ -99,3 +114,5 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : VRE_EvolutionGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_MechanoidRendingClaws)
   ParentName introuvable : VRE_MutationGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_EcholocativeFeedbackLoop)
   ParentName introuvable : VRE_MutationGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_PhotosensitiveExoskeleton)
+  ParentName introuvable : LWM_DeepStorage (def ThingDef/LWM_RB_BeeRack)
+  Passes « toutes conditions sauf » limitées à 12 : Vanilla Factions Expanded - Insectoids 2 (oskarpotocki.vfe.insectoid2) et les suivants non essayés

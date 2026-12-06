@@ -1,8 +1,9 @@
-﻿Mod : Ancient urban ruins [xmb.ancienturbanruins.mo]  — version jeu 1.6
+﻿Mod : Ancient urban ruins [xmb.ancienturbanruins.mo]  — version jeu 1.7
 Entrées defs : 1411, Keyed : 37
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : ReBuild: Doors and Corners, Vanilla Vehicles Expanded, Vanilla Plants Expanded
 Note : Defs du mod : 1403 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 48 entrées en plus du mod seul
+Note : Textes du XML remplacés par ceux de la traduction anglaise du mod (le jeu affiche ces derniers en anglais) : 51
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
@@ -54,7 +55,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
 
 == Champs ignorés : utilisés comme identifiant par le code (comparés, clé de dictionnaire, clé Keyed...) ==
    Une traduction casserait la recherche (cas Facial Animation RightEyeLabel). Une traduction déjà saisie passe en OBSOLETE.
-       4  RimWorld.ScenPart_GameStartDialog.textKey  [nom en *Key, valeur d'un mot (clé Keyed)]  ex. scenario.parts.GameStartDialog.textKey = GameStartDialog
+       6  RimWorld.ScenPart_GameStartDialog.textKey  [nom en *Key, valeur d'un mot (clé Keyed)]  ex. scenario.parts.GameStartDialog.textKey = GameStartDialog
 
 == Champs texte non marqués ignorés (top 40) ==
    13594  ThingData.def

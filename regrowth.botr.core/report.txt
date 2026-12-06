@@ -1,9 +1,22 @@
-﻿Mod : ReGrowth 2 [regrowth.botr.core]  — version jeu 1.6
+﻿Mod : ReGrowth 2 [regrowth.botr.core]  — version jeu 1.7
 Entrées defs : 703, Keyed : 136
-Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Races Expanded - Android, Vanilla Fishing Expanded, Vanilla Expanded Framework, Vanilla Landmarks Expanded, Vanilla Factions Expanded - Tribals, Vanilla Chemfuel Expanded, Vanilla Helixien Gas Expanded, Alpha Biomes, Biomes! Prehistoric, Vanilla Factions Expanded - Settlers, Vanilla Factions Expanded - Pirates, Outland - Toxic Forest, Vanilla Psycasts Expanded, ReGrowth 2: Aspen, Vanilla Plants Expanded - Mushrooms, Vanilla Ideology Expanded - Anima Theme, Vanilla Animals Expanded
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Races Expanded - Android, Vanilla Fishing Expanded, Vanilla Expanded Framework, Vanilla Landmarks Expanded, Vanilla Factions Expanded - Tribals, Vanilla Chemfuel Expanded, Vanilla Helixien Gas Expanded, Alpha Biomes, Biomes! Prehistoric, ReGrowth: Boiling, Vanilla Factions Expanded - Settlers, Vanilla Factions Expanded - Pirates, Outland - Toxic Forest, Vanilla Psycasts Expanded, Dark Ages : Beasts and Monsters, Vanilla Plants Expanded - Mushrooms, Vanilla Ideology Expanded - Anima Theme, Vanilla Animals Expanded
+Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 10
+Note :   touché : Alpha Genes [sarg.alphagenes] (20 def(s), xpath : AG_FilthMucus)
+Note :   touché : Vanilla Gravship Expanded - Chapter 1 [vanillaexpanded.gravship] (9 def(s), xpath : VGE_Compressed_Vacstone)
+Note :   touché : Worksites Expanded [godsfathermixtape.worksitesexpanded] (6 def(s), xpath : Filth_DyeRed)
+Note :   touché : Vanilla Races Expanded - Insector [vanillaracesexpanded.insector] (4 def(s), xpath : VRE_Filth_BugBlood)
+Note :   touché : Alpha Animals [sarg.alphaanimals] (4 def(s), xpath : AA_SkySteelClumps)
+Note :   touché : Jewelry [kikohi.jewelry] (3 def(s), xpath : MineableDiamond)
+Note :   touché : Vanilla Factions Expanded - Insectoids 2 [oskarpotocki.vfe.insectoid2] (3 def(s), xpath : VFEI2_Filth_InsectJelly)
+Note :   touché : Biomes! Fossils [biomesteam.biomesfossils] (2 def(s), xpath : BMT_MineableAmber)
+Note :   touché : Vanilla Races Expanded - Genie [vanillaracesexpanded.genie] (2 def(s), xpath : VRE_Filth_BlueBlood)
+Note :   touché : Vanilla Quests Expanded - Ancients [vanillaquestsexpanded.ancients] (2 def(s), xpath : VQEA_Filth_DriedBlood)
 Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
 Note : Defs du mod : 672 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 31
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
+Note :   aucune clé modifiée sur les defs des mods touchés
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
@@ -37,6 +50,8 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ReGrowth 2/VisualEffects-Patches.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/ThingDef[@Name="RG_BaseFilthLeaves"]/statBases/BeautyOutdoors
   ReGrowth 2/VisualEffects-Patches.xml: ReGrowthCore.ReGrowthCore_SnowOnWalls
   ReGrowth 2/VisualEffects-Patches.xml: ReGrowthCore.ReGrowthCore_Puddles
+  ReGrowth: Boiling/Slider-Patches.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/WeatherDef[defName="RG_BoilingRain" or defName="RG_BoilingDrizzle" or defName="RG_BoilingFoggyRain" or defName="RG_BoilingRainyThunderstorm"]/modExtensions/li[@Class="ReGrowthCore.WeatherExtension_FogMotes"]/fogSize
+  ReGrowth: Boiling/Slider-Patches.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/WeatherDef[defName="RG_BoilingRain" or defName="RG_BoilingDrizzle" or defName="RG_BoilingFoggyRain" or defName="RG_BoilingRainyThunderstorm"]/modExtensions/li[@Class="ReGrowthCore.WeatherExtension_FogMotes"]/fogSpawnRate
 
 == Types de def introuvables (DLL absente ?) ==
   VCE_Fishing.BiomeTempDef (mod vanillaexpanded.vcef) : type introuvable, repli sur les champs usuels
@@ -45,10 +60,16 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   VanillaPlantsExpandedMorePlants.AquaticGrowZoneTerrainsDef (mod biomesteam.biomescore) : type introuvable, repli sur les champs usuels
   VBE.BackgroundImageDef (mod biomesteam.biomesprehistoric) : type introuvable, repli sur les champs usuels
   VanillaMemesExpanded.SupportedDrinksForPreceptDefs (mod oskarpotocki.vfe.pirates) : type introuvable, repli sur les champs usuels
+  ProcessorFramework.ProcessDef (mod van.beasts) : type introuvable, repli sur les champs usuels
   AchievementsExpanded.AchievementTabDef (mod vanillaexpanded.vcef) : type introuvable, repli sur les champs usuels
   AchievementsExpanded.AchievementDef (mod vanillaexpanded.vcef) : type introuvable, repli sur les champs usuels
   VSE.Expertise.ExpertiseDef (mod vanillaexpanded.vcef) : type introuvable, repli sur les champs usuels
   FactionColonies.BiomeResourceDef (mod sarg.alphabiomes) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementDef (mod oskarpotocki.vfe.insectoid2) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementTabDef (mod oskarpotocki.vfe.insectoid2) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.Reward_MapIncident (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
+  VSEWW.RewardDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
+  VSE.Expertise.ExpertiseDef (mod vanillaexpanded.gravship) : type introuvable, repli sur les champs usuels
 
 == Champs texte non marqués ignorés (top 40) ==
       42  SubSoundDef.name
@@ -62,10 +83,17 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
        2  GenericToggleableAnimalDef.toggleablePawns
 
 == Avertissements ==
+  Mods actifs touchés par les patchs : 33, seuls les 10 plus touchés sont chargés (xpath trop général ?)
   ParentName introuvable : VWEL_Bullet_LaserGeneric (def ThingDef/VWEP_Bullet_WarcasketSalvagedLaserEradicator)
   ParentName introuvable : VWEL_Bullet_LaserGeneric (def ThingDef/VWEL_Bullet_LaserRifle)
+  ParentName introuvable : Outland_PlayerTribeBase (def FactionDef/Outland_PlayerNausican)
   ParentName introuvable : OutlandHatMakeableBase (def ThingDef/Outland_NausicHood)
   ParentName introuvable : OutlandHatMakeableBase (def ThingDef/Outland_NausicToxmask)
   ParentName introuvable : OutlandApparelMakeableBase (def ThingDef/Outland_NausicTunic)
   ParentName introuvable : OutlandBaseMakeableGun (def ThingDef/Outland_NausicRifle)
   ParentName introuvable : OutlandBaseBullet (def ThingDef/Outland_NausicRifleBullet)
+  ParentName introuvable : DankPyon_CheeseBase (def ThingDef/DA_MealMufftonCheese)
+  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/DA_PressMufftonCheeseProcess)
+  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/DA_PressGoldfortProcess)
+  ParentName introuvable : VG_ResourceBase (def ThingDef/RB_SpunSynthreadSilk)
+  ParentName introuvable : VG_ResourceBase (def ThingDef/RB_SpunHyperweaveSilk)

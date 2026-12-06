@@ -1,13 +1,29 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <!-- EN: Form Flesh Wall -->
+  <!-- EN: Biomutation -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 11) max=22 -->
+  <VPE_Fleshshaper_Ability_Biomutation_STNL.label>TODO</VPE_Fleshshaper_Ability_Biomutation_STNL.label>
+
+  <!-- EN: Emit a twisted psychic pulse into the target, the affected creature will begin to mutate into an entity of twisted flesh.\n\nThe resulting entity will attack everything and everyone it sees. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VPE_Fleshshaper_Ability_Biomutation_STNL.description>TODO</VPE_Fleshshaper_Ability_Biomutation_STNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <VPE_Fleshshaper_Ability_Biomutation_STNL.jobReportString>TODO</VPE_Fleshshaper_Ability_Biomutation_STNL.jobReportString>
+
+  <!-- EN: Form flesh wall -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Form Flesh Wall -->
   <VPE_FleshwallSTNL.label>former un mur de chair</VPE_FleshwallSTNL.label>
 
-  <!-- EN: Use biomass located in the deep layers of the Rim to form a wall made of flesh. -->
+  <!-- EN: Shape underground biomass into a wall of twisted flesh. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Use biomass located in the deep layers of the Rim to form a wall made of flesh. -->
   <VPE_FleshwallSTNL.description>Utilise la biomasse des couches profondes de la Bordure pour former un mur de chair.</VPE_FleshwallSTNL.description>
 
   <!-- EN: Using ability: {0} -->
@@ -16,144 +32,24 @@
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
   <VPE_FleshwallSTNL.jobReportString>Utilise la capacité : {0}</VPE_FleshwallSTNL.jobReportString>
 
-  <!-- EN: Form Fleshbulb -->
+  <!-- EN: Biomutation pulse -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 17) max=22 -->
+  <VPE_Fleshshaper_Ability_BiomutationPulse_STNL.label>TODO</VPE_Fleshshaper_Ability_BiomutationPulse_STNL.label>
+
+  <!-- EN: Emit a twisted psychic pulse at the target location, affected creatures will quickly mutate into entities made out of twisted flesh. These entities will assault any living creature they see. \n\nCreatures of the caster's faction are unaffected by this ability. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VPE_Fleshshaper_Ability_BiomutationPulse_STNL.description>TODO</VPE_Fleshshaper_Ability_BiomutationPulse_STNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <VPE_Fleshshaper_Ability_BiomutationPulse_STNL.jobReportString>TODO</VPE_Fleshshaper_Ability_BiomutationPulse_STNL.jobReportString>
+
+  <!-- EN: Organ mutation -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 14) max=22 -->
-  <VPE_FleshbulbSTNL.label>former un bulbochair</VPE_FleshbulbSTNL.label>
-
-  <!-- EN: Use biomass located in the deep layers of the Rim to form a bioluminescent node of flesh. -->
-  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
-  <VPE_FleshbulbSTNL.description>Utilise la biomasse des couches profondes de la Bordure pour former un nœud de chair bioluminescent.</VPE_FleshbulbSTNL.description>
-
-  <!-- EN: Using ability: {0} -->
-  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
-  <!-- Conserver tels quels : {0} -->
-  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
-  <VPE_FleshbulbSTNL.jobReportString>Utilise la capacité : {0}</VPE_FleshbulbSTNL.jobReportString>
-
-  <!-- EN: Regenerative Mutation -->
-  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
-  <!-- Limite: ~22 car. (EN: 21) max=22 -->
-  <VPE_FleshmancerregenSTNL.label>mutation régénératrice</VPE_FleshmancerregenSTNL.label>
-
-  <!-- EN: Mutate the flesh inside of the target to grant them a slow regenerative capability. -->
-  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
-  <VPE_FleshmancerregenSTNL.description>Fait muter la chair de la cible pour lui donner une lente capacité de régénération.</VPE_FleshmancerregenSTNL.description>
-
-  <!-- EN: Using ability: {0} -->
-  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
-  <!-- Conserver tels quels : {0} -->
-  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
-  <VPE_FleshmancerregenSTNL.jobReportString>Utilise la capacité : {0}</VPE_FleshmancerregenSTNL.jobReportString>
-
-  <!-- EN: Form Flesh Hive -->
-  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
-  <!-- Limite: ~22 car. (EN: 15) max=22 -->
-  <FleshmassHiveSMNSTNL.label>former un nid de chair</FleshmassHiveSMNSTNL.label>
-
-  <!-- EN: Use biomass located in the deep layers of the Rim to form a hive of flesh creatures. -->
-  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
-  <FleshmassHiveSMNSTNL.description>Utilise la biomasse des couches profondes de la Bordure pour former un nid de créatures de chair.</FleshmassHiveSMNSTNL.description>
-
-  <!-- EN: Using ability: {0} -->
-  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
-  <!-- Conserver tels quels : {0} -->
-  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
-  <FleshmassHiveSMNSTNL.jobReportString>Utilise la capacité : {0}</FleshmassHiveSMNSTNL.jobReportString>
-
-  <!-- EN: Form Harbinger Tree -->
-  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
-  <!-- Limite: ~22 car. (EN: 19) max=22 -->
-  <VPE_HarbingertreespawnSTNL.label>former un arbre-héraut</VPE_HarbingertreespawnSTNL.label>
-
-  <!-- EN: Gather biomass and shape it into an Harbinger tree. -->
-  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
-  <VPE_HarbingertreespawnSTNL.description>Rassemble de la biomasse et la façonne en arbre-héraut.</VPE_HarbingertreespawnSTNL.description>
-
-  <!-- EN: Using ability: {0} -->
-  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
-  <!-- Conserver tels quels : {0} -->
-  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
-  <VPE_HarbingertreespawnSTNL.jobReportString>Utilise la capacité : {0}</VPE_HarbingertreespawnSTNL.jobReportString>
-
-  <!-- EN: Form Fleshmass Spitter -->
-  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
-  <!-- Limite: ~22 car. (EN: 22) max=22 -->
-  <FleshmassSpitterSTNL.label>former un cracheur de masse de chair</FleshmassSpitterSTNL.label>
-
-  <!-- EN: Use biomass located in the underground layer of the rim to form a Fleshmass Spitter for the colony. -->
-  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
-  <FleshmassSpitterSTNL.description>Utilise la biomasse des couches souterraines de la Bordure pour former un cracheur de masse de chair pour la colonie.</FleshmassSpitterSTNL.description>
-
-  <!-- EN: Using ability: {0} -->
-  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
-  <!-- Conserver tels quels : {0} -->
-  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
-  <FleshmassSpitterSTNL.jobReportString>Utilise la capacité : {0}</FleshmassSpitterSTNL.jobReportString>
-
-  <!-- EN: Summon Fleshmass Regenerator -->
-  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
-  <!-- Limite: ~22 car. (EN: 28) max=22 -->
-  <VPE_FleshmassregenspawnSTNL.label>invoquer un régénérateur de masse de chair</VPE_FleshmassregenspawnSTNL.label>
-
-  <!-- EN: Gather biomass and shape it into a mini-heart, the heart can be consumed to obtain enhanced regeneration for a day. -->
-  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
-  <VPE_FleshmassregenspawnSTNL.description>Rassemble de la biomasse et la façonne en petit cœur, qu'on peut consommer pour une régénération accrue pendant une journée.</VPE_FleshmassregenspawnSTNL.description>
-
-  <!-- EN: Using ability: {0} -->
-  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
-  <!-- Conserver tels quels : {0} -->
-  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
-  <VPE_FleshmassregenspawnSTNL.jobReportString>Utilise la capacité : {0}</VPE_FleshmassregenspawnSTNL.jobReportString>
-
-  <!-- EN: Form Fleshmass Meat Node -->
-  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
-  <!-- Limite: ~22 car. (EN: 24) max=22 -->
-  <FleshmassMeatNodeSTNL.label>former un nœud de viande de masse de chair</FleshmassMeatNodeSTNL.label>
-
-  <!-- EN: Shape the local biomass into a node of flesh which will spew out twisted meat every 3 days. -->
-  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
-  <FleshmassMeatNodeSTNL.description>Façonne la biomasse locale en un nœud de chair qui crache de la viande difforme tous les 3 jours.</FleshmassMeatNodeSTNL.description>
-
-  <!-- EN: Using ability: {0} -->
-  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
-  <!-- Conserver tels quels : {0} -->
-  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
-  <FleshmassMeatNodeSTNL.jobReportString>Utilise la capacité : {0}</FleshmassMeatNodeSTNL.jobReportString>
-
-  <!-- EN: Mitosis -->
-  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
-  <!-- Limite: ~22 car. (EN: 7) max=22 -->
-  <VPE_MitosisSTNL.label>mitose</VPE_MitosisSTNL.label>
-
-  <!-- EN: Separate the target humanoid into two entities of identical composition. -->
-  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
-  <VPE_MitosisSTNL.description>Sépare l'humanoïde ciblé en deux êtres de composition identique.</VPE_MitosisSTNL.description>
-
-  <!-- EN: Using ability: {0} -->
-  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
-  <!-- Conserver tels quels : {0} -->
-  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
-  <VPE_MitosisSTNL.jobReportString>Utilise la capacité : {0}</VPE_MitosisSTNL.jobReportString>
-
-  <!-- EN: Anomalous Sustenance -->
-  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
-  <!-- Limite: ~22 car. (EN: 20) max=22 -->
-  <VPE_SustenanceTNL.label>subsistance anormale</VPE_SustenanceTNL.label>
-
-  <!-- EN: Shape a fleshmass meat node which feeds off psychic energy directly inside of the target, this node will feed the target and negate their need to eat. -->
-  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
-  <VPE_SustenanceTNL.description>Façonne directement dans la cible un nœud de viande de masse de chair qui se nourrit d'énergie psychique ; ce nœud nourrit la cible et supprime son besoin de manger.</VPE_SustenanceTNL.description>
-
-  <!-- EN: Using ability: {0} -->
-  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
-  <!-- Conserver tels quels : {0} -->
-  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
-  <VPE_SustenanceTNL.jobReportString>Utilise la capacité : {0}</VPE_SustenanceTNL.jobReportString>
-
-  <!-- EN: Organ Mutation -->
-  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
-  <!-- Limite: ~22 car. (EN: 14) max=22 -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Organ Mutation -->
   <VPE_MutationFleshSTNL.label>mutation d'organe</VPE_MutationFleshSTNL.label>
 
   <!-- EN: Alters a random organ within the target to turn it into its fleshmass counterpart. The process will induce blood loss in the target. -->
@@ -166,9 +62,160 @@
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
   <VPE_MutationFleshSTNL.jobReportString>Utilise la capacité : {0}</VPE_MutationFleshSTNL.jobReportString>
 
-  <!-- EN: Form Super Flesh Hive -->
+  <!-- EN: Form fleshbulb -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 14) max=22 -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Form Fleshbulb -->
+  <VPE_FleshbulbSTNL.label>former un bulbochair</VPE_FleshbulbSTNL.label>
+
+  <!-- EN: Shape biomass into a bioluminescent bulb of twisted flesh. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Use biomass located in the deep layers of the Rim to form a bioluminescent node of flesh. -->
+  <VPE_FleshbulbSTNL.description>Utilise la biomasse des couches profondes de la Bordure pour former un nœud de chair bioluminescent.</VPE_FleshbulbSTNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
+  <VPE_FleshbulbSTNL.jobReportString>Utilise la capacité : {0}</VPE_FleshbulbSTNL.jobReportString>
+
+  <!-- EN: Regenerative mutation -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 21) max=22 -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Regenerative Mutation -->
+  <VPE_FleshmancerregenSTNL.label>mutation régénératrice</VPE_FleshmancerregenSTNL.label>
+
+  <!-- EN: Infuse the target with fleshweaving archites. These archites will slowly heal the affected creatures over time. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Mutate the flesh inside of the target to grant them a slow regenerative capability. -->
+  <VPE_FleshmancerregenSTNL.description>Fait muter la chair de la cible pour lui donner une lente capacité de régénération.</VPE_FleshmancerregenSTNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
+  <VPE_FleshmancerregenSTNL.jobReportString>Utilise la capacité : {0}</VPE_FleshmancerregenSTNL.jobReportString>
+
+  <!-- EN: Form flesh hive -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Form Flesh Hive -->
+  <FleshmassHiveSMNSTNL.label>former un nid de chair</FleshmassHiveSMNSTNL.label>
+
+  <!-- EN: Accumulate biomass and twist it into a fleshmass hive. Over time, fleshbeasts will emerge from the hive to defend it. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Use biomass located in the deep layers of the Rim to form a hive of flesh creatures. -->
+  <FleshmassHiveSMNSTNL.description>Utilise la biomasse des couches profondes de la Bordure pour former un nid de créatures de chair.</FleshmassHiveSMNSTNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
+  <FleshmassHiveSMNSTNL.jobReportString>Utilise la capacité : {0}</FleshmassHiveSMNSTNL.jobReportString>
+
+  <!-- EN: Summon fleshmass regenerator -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 28) max=22 -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Summon Fleshmass Regenerator -->
+  <VPE_FleshmassregenspawnSTNL.label>invoquer un régénérateur de masse de chair</VPE_FleshmassregenspawnSTNL.label>
+
+  <!-- EN: Gather biomass and shape it into a miniature fleshmass heart, the heart can be consumed to obtain enhanced regeneration for a day. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Gather biomass and shape it into a mini-heart, the heart can be consumed to obtain enhanced regeneration for a day. -->
+  <VPE_FleshmassregenspawnSTNL.description>Rassemble de la biomasse et la façonne en petit cœur, qu'on peut consommer pour une régénération accrue pendant une journée.</VPE_FleshmassregenspawnSTNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
+  <VPE_FleshmassregenspawnSTNL.jobReportString>Utilise la capacité : {0}</VPE_FleshmassregenspawnSTNL.jobReportString>
+
+  <!-- EN: Form fleshmass spitter -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 22) max=22 -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Form Fleshmass Spitter -->
+  <FleshmassSpitterSTNL.label>former un cracheur de masse de chair</FleshmassSpitterSTNL.label>
+
+  <!-- EN: Accumulate biomass and weave it in the shape of a fleshmass spitter, fleshmass spitter will periodically spit acid on nearby enemies. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Use biomass located in the underground layer of the rim to form a Fleshmass Spitter for the colony. -->
+  <FleshmassSpitterSTNL.description>Utilise la biomasse des couches souterraines de la Bordure pour former un cracheur de masse de chair pour la colonie.</FleshmassSpitterSTNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
+  <FleshmassSpitterSTNL.jobReportString>Utilise la capacité : {0}</FleshmassSpitterSTNL.jobReportString>
+
+  <!-- EN: Anomalous sustenance -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 20) max=22 -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Anomalous Sustenance -->
+  <VPE_SustenanceTNL.label>subsistance anormale</VPE_SustenanceTNL.label>
+
+  <!-- EN: Shape a fleshmass meat node which feeds off psychic energy directly inside of the target, this node will sustain the target's need to eat. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Shape a fleshmass meat node which feeds off psychic energy directly inside of the target, this node will feed the target and negate their need to eat. -->
+  <VPE_SustenanceTNL.description>Façonne directement dans la cible un nœud de viande de masse de chair qui se nourrit d'énergie psychique ; ce nœud nourrit la cible et supprime son besoin de manger.</VPE_SustenanceTNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
+  <VPE_SustenanceTNL.jobReportString>Utilise la capacité : {0}</VPE_SustenanceTNL.jobReportString>
+
+  <!-- EN: Form harbinger tree -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 19) max=22 -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Form Harbinger Tree -->
+  <VPE_HarbingertreespawnSTNL.label>former un arbre-héraut</VPE_HarbingertreespawnSTNL.label>
+
+  <!-- EN: Psychically induce the growth of an harbinger tree, this tree will consume the flesh of the deceased to produce twisted meat. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Gather biomass and shape it into an Harbinger tree. -->
+  <VPE_HarbingertreespawnSTNL.description>Rassemble de la biomasse et la façonne en arbre-héraut.</VPE_HarbingertreespawnSTNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
+  <VPE_HarbingertreespawnSTNL.jobReportString>Utilise la capacité : {0}</VPE_HarbingertreespawnSTNL.jobReportString>
+
+  <!-- EN: Form fleshmass meat node -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 24) max=22 -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Form Fleshmass Meat Node -->
+  <FleshmassMeatNodeSTNL.label>former un nœud de viande de masse de chair</FleshmassMeatNodeSTNL.label>
+
+  <!-- EN: Provoke the growth of a tumorous growth at the target location, this growth will produce chunks of twisted meat over time. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Shape the local biomass into a node of flesh which will spew out twisted meat every 3 days. -->
+  <FleshmassMeatNodeSTNL.description>Façonne la biomasse locale en un nœud de chair qui crache de la viande difforme tous les 3 jours.</FleshmassMeatNodeSTNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
+  <FleshmassMeatNodeSTNL.jobReportString>Utilise la capacité : {0}</FleshmassMeatNodeSTNL.jobReportString>
+
+  <!-- EN: Assimilate -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 10) max=22 -->
+  <VPE_Fleshshaper_Ability_Assimilate_STNL.label>TODO</VPE_Fleshshaper_Ability_Assimilate_STNL.label>
+
+  <!-- EN: Melt and absorb the target creature, absorbing a creature will both fully heal and grant its skill levels to the caster. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VPE_Fleshshaper_Ability_Assimilate_STNL.description>TODO</VPE_Fleshshaper_Ability_Assimilate_STNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <VPE_Fleshshaper_Ability_Assimilate_STNL.jobReportString>TODO</VPE_Fleshshaper_Ability_Assimilate_STNL.jobReportString>
+
+  <!-- EN: Form super flesh hive -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 21) max=22 -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Form Super Flesh Hive -->
   <FleshmassSuperHiveSMNSTNL.label>former un super-nid de chair</FleshmassSuperHiveSMNSTNL.label>
 
   <!-- EN: Use biomass located in the deep layers of the Rim to form a hive of Bulbfreaks. -->
@@ -180,5 +227,21 @@
   <!-- Conserver tels quels : {0} -->
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
   <FleshmassSuperHiveSMNSTNL.jobReportString>Utilise la capacité : {0}</FleshmassSuperHiveSMNSTNL.jobReportString>
+
+  <!-- EN: Mitosis -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 7) max=22 -->
+  <VPE_MitosisSTNL.label>mitose</VPE_MitosisSTNL.label>
+
+  <!-- EN: Separate the target humanoid creature into two entities of identical composition. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Separate the target humanoid into two entities of identical composition. -->
+  <VPE_MitosisSTNL.description>Sépare l'humanoïde ciblé en deux êtres de composition identique.</VPE_MitosisSTNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
+  <VPE_MitosisSTNL.jobReportString>Utilise la capacité : {0}</VPE_MitosisSTNL.jobReportString>
 
 </LanguageData>

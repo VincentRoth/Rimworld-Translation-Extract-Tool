@@ -1,7 +1,19 @@
-﻿Mod : Psycasts² [astryl.psycasts]  — version jeu 1.6
+﻿Mod : Psycasts² [astryl.psycasts]  — version jeu 1.7
 Entrées defs : 131, Keyed : 615
+Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 10
+Note :   touché : Alpha Prefabs [sarg.alphaprefabs] (184 def(s), xpath : AP_FakeSculptureSmallA)
+Note :   touché : Gerrymon's Cannibal Style [gm.cannibal.style] (26 def(s), xpath : GM_Cannibal_SkullClean)
+Note :   touché : Dark Ages : Crypts and Tombs [van.dacrypts] (25 def(s), xpath : DA_SkeletonStatue)
+Note :   touché : Biomes! Fossils [biomesteam.biomesfossils] (24 def(s), xpath : BMT_AmberSculptureMedium)
+Note :   touché : Noble and Psycaster Furniture [morton.nobleandpsycasterfurniture] (20 def(s), xpath : MortonNatureShrine_Tiny)
+Note :   touché : Ancient urban ruins [xmb.ancienturbanruins.mo] (14 def(s), xpath : AM_Wall_Atlas_AcientConcrete_HP)
+Note :   touché : ReBuild: Doors and Corners [rebuild.cotr.doorsandcorners] (14 def(s), xpath : RB_LargeOrnateDoor)
+Note :   touché : Vanilla Furniture Expanded - Art [vanillaexpanded.vfeart] (11 def(s), xpath : VFE_Pottery)
+Note :   touché : Vanilla Factions Expanded - Medieval 2 [oskarpotocki.vfe.medieval2] (9 def(s), xpath : VFEM2_Hearth)
+Note :   touché : Alpha Memes [sarg.alphamemes] (9 def(s), xpath : AM_Pyramid)
 Note : Defs du mod : 131 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
+Note :   aucune clé modifiée sur les defs des mods touchés
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
@@ -17,6 +29,22 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
      2  ThoughtDef
      1  MeditationFocusDef
 
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Ancient urban ruins/InventoryStockGroup.xml: AncientMarket_Libraray.PatchOperationConditionModSetting
+  Ancient urban ruins/PatchesReplace.xml: AncientMarket_Libraray.PatchOperationConditionModSetting
+  Ancient urban ruins/Weapons_Guns.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  ReBuild: Doors and Corners/Options_Patches_Doors.xml: ModSettingsFramework.PatchOperationModOption
+  ReBuild: Doors and Corners/Options_Patches_Floor.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/TerrainDef[@Name="RB_TileGrateMetalBase" or defName="RB_SterileGrateTile"]/pathCost
+  ReBuild: Doors and Corners/Options_Patches_Walls.xml: ModSettingsFramework.PatchOperationRadioButtons
+  ReBuild: Doors and Corners/Options_Patches_Walls.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/ThingDef[defName="RB_OverwallArmor"]/statBases/MaxHitPoints
+  ReBuild: Doors and Corners/Options_Patches_Walls.xml: ReBuildDoorsAndCorners.ReBuild_DiagonalWallToggles
+  ReBuild: Doors and Corners/Anomaly-Toggleable-Patches.xml: ModSettingsFramework.PatchOperationModOption
+
+== Types de def introuvables (DLL absente ?) ==
+  CombatExtended.AmmoCategoryDef (mod xmb.ancienturbanruins.mo) : type introuvable, repli sur les champs usuels
+  CombatExtended.AmmoSetDef (mod xmb.ancienturbanruins.mo) : type introuvable, repli sur les champs usuels
+  CombatExtended.AmmoDef (mod xmb.ancienturbanruins.mo) : type introuvable, repli sur les champs usuels
+
 == Champs texte non marqués ignorés (top 40) ==
       14  HediffCompProperties_AscensionFx.path
       10  AwakeningTriggerExtension.incidentTarget
@@ -27,3 +55,9 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
        2  MeditationFocusExtension.icon
        2  QuestNode_PilgrimRoot.focusOverride
        2  QuestNode_AnimaPilgrimRoot.lastSiteFocusOverride
+
+== Avertissements ==
+  Mods actifs touchés par les patchs : 48, seuls les 10 plus touchés sont chargés (xpath trop général ?)
+  ParentName introuvable : 556x45mmNATOBase (def ThingDef/Ammo_556x45mmNATO_SSAAP)
+  ParentName introuvable : Base556x45mmNATOBullet (def ThingDef/Bullet_556x45mmNATO_SSAAP)
+  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_556x45mmNATO_SSAAP)

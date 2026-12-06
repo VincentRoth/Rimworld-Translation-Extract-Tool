@@ -1,6 +1,6 @@
-﻿Mod : ProgressionLESS: Drugs [cruesoe.progressionlessdrugs]  — version jeu 1.6
+﻿Mod : ProgressionLESS: Drugs [cruesoe.progressionlessdrugs]  — version jeu 1.7
 Entrées defs : 31, Keyed : 0
-Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Races Expanded - Genie, Vanilla Brewing Expanded, Vanilla Furniture Expanded - Production, Vanilla Factions Expanded - Medieval 2, Vanilla Genetics Expanded, Forsaken Faction For Alpha Genes, Medical Expansion - Vaccines, Vanilla Factions Expanded - Tribals, Vanilla Plants Expanded - Succulents, Vanilla Factions Expanded - Classical
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Races Expanded - Genie, Vanilla Brewing Expanded, Vanilla Furniture Expanded - Production, Vanilla Factions Expanded - Medieval 2, Dark Ages : Beasts and Monsters, Vanilla Genetics Expanded, Forsaken Faction For Alpha Genes, Medical Expansion - Vaccines, Vanilla Factions Expanded - Tribals, Vanilla Plants Expanded - Succulents, Vanilla Factions Expanded - Classical
 Note : Defs du mod : 26 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 5
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 27 entrées en plus du mod seul
 Note : Aucun dossier Languages/English/Keyed dans le mod.
@@ -12,19 +12,27 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
 == Types de def introuvables (DLL absente ?) ==
   AchievementsExpanded.AchievementTabDef (mod vanillaexpanded.vbrewe) : type introuvable, repli sur les champs usuels
   AchievementsExpanded.AchievementDef (mod vanillaexpanded.vbrewe) : type introuvable, repli sur les champs usuels
+  ProcessorFramework.ProcessDef (mod van.beasts) : type introuvable, repli sur les champs usuels
+  VCE_Fishing.BiomeTempDef (mod van.beasts) : type introuvable, repli sur les champs usuels
+  VCE_Fishing.FishDef (mod van.beasts) : type introuvable, repli sur les champs usuels
   RimBees.BeeCombinationDef (mod vanillaexpanded.vgeneticse) : type introuvable, repli sur les champs usuels
   RimBees.BeeListDef (mod vanillaexpanded.vgeneticse) : type introuvable, repli sur les champs usuels
   VREAndroids.AndroidConvertableGenesDef (mod sarg.alphagenes) : type introuvable, repli sur les champs usuels
   VREAndroids.AndroidGeneDef (mod sarg.alphagenes) : type introuvable, repli sur les champs usuels
   VanillaRacesExpandedInsector.GenelineGeneDef (mod sarg.alphagenes) : type introuvable, repli sur les champs usuels
   AdaptiveStorage.GraphicsDef (mod onofre150.me.vaccines) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementDef (mod vanillaexpanded.vgeneticse) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementTabDef (mod vanillaexpanded.vgeneticse) : type introuvable, repli sur les champs usuels
 
 == Champs texte non marqués ignorés (top 40) ==
        5  ReplaceData.replace
        5  ReplaceData.with
 
 == Avertissements ==
-  ParentName introuvable : ROM_RawCHFoodBase (def ThingDef/GR_ROM_RawCHFood_FormlessMeat)
+  ParentName introuvable : DankPyon_CheeseBase (def ThingDef/DA_MealMufftonCheese)
+  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/DA_PressMufftonCheeseProcess)
+  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/DA_PressGoldfortProcess)
+  ParentName introuvable : VCEF_RawFishBase (def ThingDef/DA_RawTadpole)
   ParentName introuvable : RB_ResearchPapersBase (def ThingDef/RB_ResearchPapersBaseGenetic)
   ParentName introuvable : RB_BeeBase (def ThingDef/RB_OrganicBeeBase)
   ParentName introuvable : RB_BeeBase (def ThingDef/RB_CattleBeeBase)

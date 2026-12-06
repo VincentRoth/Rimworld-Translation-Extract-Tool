@@ -1,0 +1,46 @@
+﻿Mod : ReGrowth: Boiling [regrowth.botr.boilingforest]  — version jeu 1.7
+Entrées defs : 81, Keyed : 0
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Landmarks Expanded, Vanilla Animals Expanded — Waste Animals, Vanilla Fishing Expanded, Vanilla Brewing Expanded, Vanilla Plants Expanded, Vanilla Cooking Expanded
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
+Note : Defs du mod : 81 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
+Note : Aucun dossier Languages/English/Keyed dans le mod.
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+    42  ThingDef
+    24  PawnKindDef
+     8  WeatherDef
+     4  TerrainDef
+     2  BiomeDef
+     1  ModSettingsFramework.ModOptionCategoryDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  ReGrowth 2/General-Patches.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/JoyGiverDef[defName="RG_BatheJoyGiver"]/baseChance
+  ReGrowth 2/General-Patches.xml: ModSettingsFramework.PatchOperationModOption
+  ReGrowth 2/Special-Patches.xml: ReGrowthCore.ReGrowthCore_SmartFarming
+  ReGrowth 2/Special-Patches.xml: ReGrowthCore.ReGrowthCore_PerspectiveOres
+  ReGrowth 2/Special-Patches.xml: ReGrowthCore.ReGrowthCore_MakeCamp
+  ReGrowth 2/Special-Patches.xml: ReGrowthCore.ReGrowthCore_WeatherStates
+  ReGrowth 2/VisualEffects-Patches.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/ThingDef[@Name="RG_BaseFilthLeaves"]/statBases/Beauty
+  ReGrowth 2/VisualEffects-Patches.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/ThingDef[@Name="RG_BaseFilthLeaves"]/statBases/BeautyOutdoors
+  ReGrowth 2/VisualEffects-Patches.xml: ReGrowthCore.ReGrowthCore_SnowOnWalls
+  ReGrowth 2/VisualEffects-Patches.xml: ReGrowthCore.ReGrowthCore_Puddles
+  ReGrowth: Boiling/Slider-Patches.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/WeatherDef[defName="RG_BoilingRain" or defName="RG_BoilingDrizzle" or defName="RG_BoilingFoggyRain" or defName="RG_BoilingRainyThunderstorm"]/modExtensions/li[@Class="ReGrowthCore.WeatherExtension_FogMotes"]/fogSize
+  ReGrowth: Boiling/Slider-Patches.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/WeatherDef[defName="RG_BoilingRain" or defName="RG_BoilingDrizzle" or defName="RG_BoilingFoggyRain" or defName="RG_BoilingRainyThunderstorm"]/modExtensions/li[@Class="ReGrowthCore.WeatherExtension_FogMotes"]/fogSpawnRate
+
+== Types de def introuvables (DLL absente ?) ==
+  VCE_Fishing.BiomeTempDef (mod vanillaexpanded.vcef) : type introuvable, repli sur les champs usuels
+  VCE_Fishing.FishableTerrainDef (mod vanillaexpanded.vcef) : type introuvable, repli sur les champs usuels
+  VCE_Fishing.FishDef (mod vanillaexpanded.vcef) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementTabDef (mod vanillaexpanded.vbrewe) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementDef (mod vanillaexpanded.vbrewe) : type introuvable, repli sur les champs usuels
+  VSE.Expertise.ExpertiseDef (mod vanillaexpanded.vcooke) : type introuvable, repli sur les champs usuels
+
+== Champs texte non marqués ignorés (top 40) ==
+      12  SubSoundDef.name
+       3  BiomesKitControl.materialPath
+       3  ModOptionCategoryDef.modSettingsName
+       3  ModOptionCategoryDef.modPackageSettingsID
+       3  WeatherOverlayExtension.overlayPath
+       3  WeatherOverlayExtension.copyPropertiesFrom

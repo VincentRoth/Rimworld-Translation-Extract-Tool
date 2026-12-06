@@ -1,4 +1,4 @@
-﻿Mod : Flooring Floors [ks.flooringfloors]  — version jeu 1.6
+﻿Mod : Flooring Floors [ks.flooringfloors]  — version jeu 1.7
 Entrées defs : 10610, Keyed : 22
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : XML Extensions, Alpha Biomes, Epochs - Pottery, Fortifications - Industrial, Gemstones, Gulden Biome (Continued)
 Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 40
@@ -26,6 +26,14 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   Gulden Biome (Continued)/LockAurelianStonePatch.xml: GuldenBiome.LockAurelianPatch  xpath=Defs/BiomeDef[defName="TemperateGuldenForest"]/extraRockTypes
 
 == Types de def introuvables (DLL absente ?) ==
+  Fortified.AirDefenseTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.AirDefenseAlertTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.InterceptDebrisProfileDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.MissilePartCategoryDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.MissileSizeClassDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.HoldFireClassDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.CombatDomainDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.TransferFlightTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
   CombatExtended.AmmoSetDef (mod aoba.fortress.industrial) : type introuvable, repli sur les champs usuels
   CombatExtended.AmmoDef (mod aoba.fortress.industrial) : type introuvable, repli sur les champs usuels
   CombatExtended.AmmoCategoryDef (mod aoba.fortress.industrial) : type introuvable, repli sur les champs usuels

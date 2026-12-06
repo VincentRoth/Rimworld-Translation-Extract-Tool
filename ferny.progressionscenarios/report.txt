@@ -1,6 +1,12 @@
-﻿Mod : Progression: Scenarios [ferny.progressionscenarios]  — version jeu 1.6
+﻿Mod : Progression: Scenarios [ferny.progressionscenarios]  — version jeu 1.7
 Entrées defs : 196, Keyed : 21
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Factions Expanded - Empire, Vanilla Factions Expanded - Insectoids 2, Vanilla Factions Expanded - Pirates, Vanilla Factions Expanded - Settlers, Vanilla Races Expanded - Android, Vanilla Races Expanded - Insector, Vanilla Factions Expanded - Deserters, Save Our Ship 2, Vanilla Factions Expanded - Tribals, Vanilla Factions Expanded - Classical, Vanilla Factions Expanded - Mechanoids, Vanilla Factions Expanded - Medieval 2, Vanilla Furniture Expanded - Art, War Crimes Expanded 2 Core (Updated), Vanilla Cooking Expanded, Dark Ages : Crypts and Tombs, Dubs Bad Hygiene, Progression: Warrants, Vanilla Furniture Expanded, Reel's Expanded Storage, Vanilla Furniture Expanded - Farming, Vanilla Weapons Expanded, Vanilla Cooking Expanded - Stews, Alpha Crafts, Vanilla Brewing Expanded - Coffees and Teas, Vanilla Plants Expanded - More Plants, Vanilla Cooking Expanded - Sushi, Vanilla Brewing Expanded, Vanilla Temperature Expanded, Vanilla Apparel Expanded, Roo's Painting Expansion, Vanilla Armour Expanded, Vanilla Weapons Expanded - Makeshift, Vanilla Weapons Expanded - Frontier, Vanilla Furniture Expanded - Power, Vanilla Events Expanded, Vanilla Quests Expanded - Ancients, Vanilla Races Expanded - Saurid, Alpha Genes, Progression: Robotics, Alpha Books, Vanilla Gravship Expanded - Chapter 1, Vanilla Gravship Expanded - Chapter 2, Progression: Agriculture, Progression: Production, Progression: Kitchen
+Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 5
+Note :   touché : Ancient urban ruins [xmb.ancienturbanruins.mo] (2 def(s), xpath : AM_SafeHouse)
+Note :   touché : Better Traders Guild [shunter.bettertradersguild] (2 def(s), xpath : BTG_ExiledTraders)
+Note :   touché : Anima Gear - Continued [xrushha.notdemo.animagear] (1 def(s), xpath : DomesticationAnimaGrass)
+Note :   touché : Apex Mechanoids [mortis.apexmechanoids] (1 def(s), xpath : APM_BuriedLegacy)
+Note :   touché : ProgressionLESS: Robotics [cruesoe.progressionlessrobotics] (1 def(s), xpath : Ferny_ProgRoboticsSpacers)
 Note : Defs du mod : 168 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 41
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 161 entrées en plus du mod seul
 Note : Clés hors listes au texte différent selon une condition (le texte « mod seul » est gardé) : 4
@@ -9,6 +15,7 @@ Note : Clés présentes dans plusieurs variantes : 2 (ex. ScenarioDef/GravshipEa
 Note : Variante « avec Vanilla Gravship Expanded - Chapter 1 (vanillaexpanded.gravship) » : 2 clés au texte différent, 0 propres à cette variante -> Variantes\vanillaexpanded.gravship
 Note : Variante « avec Vanilla Gravship Expanded - Chapter 2 (vanillaexpanded.gravship2) » : 2 clés au texte différent, 0 propres à cette variante -> Variantes\vanillaexpanded.gravship2
 Note : Variante « avec vanillaexpanded.vfea [non installé] » (defs propres aux conditions, base = toutes conditions sauf vanillaexpanded.vfea [non installé]) : 4 clés -> Variantes\vanillaexpanded.vfea
+Note :   aucune clé modifiée sur les defs des mods touchés
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
@@ -18,6 +25,11 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
 == Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
   Dubs Bad Hygiene/HygienePatches.xml: DubsBadHygiene.PatchOperationAddDesignator  xpath=*/DesignationCategoryDef[defName = "Temperature"]/specialDesignatorClasses
   Progression: Agriculture/regrowth medieval overhaul patch.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Apex Mechanoids/SpecialWeapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Apex Mechanoids/WeaponPatches.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Ancient urban ruins/InventoryStockGroup.xml: AncientMarket_Libraray.PatchOperationConditionModSetting
+  Ancient urban ruins/PatchesReplace.xml: AncientMarket_Libraray.PatchOperationConditionModSetting
+  Ancient urban ruins/Weapons_Guns.xml: CombatExtended.PatchOperationMakeGunCECompatible
 
 == Types de def introuvables (DLL absente ?) ==
   AchievementsExpanded.AchievementDef (mod oskarpotocki.vfe.insectoid2) : type introuvable, repli sur les champs usuels
@@ -38,13 +50,16 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   VCE_Fishing.FishDef (mod vanillaexpanded.vcef) : type introuvable, repli sur les champs usuels
   ProcessorFramework.ProcessDef (mod ferny.progressionkitchen) : type introuvable, repli sur les champs usuels
   RimWar.RimWarDef (mod oskarpotocki.vfe.mechanoid) : type introuvable, repli sur les champs usuels
+  CombatExtended.AmmoSetDef (mod mortis.apexmechanoids) : type introuvable, repli sur les champs usuels
+  CombatExtended.AmmoCategoryDef (mod xmb.ancienturbanruins.mo) : type introuvable, repli sur les champs usuels
+  CombatExtended.AmmoDef (mod xmb.ancienturbanruins.mo) : type introuvable, repli sur les champs usuels
 
 == Mods manquants ==
   Progression: Warrants dépend de pb3n.simplewarrants (introuvable)
 
 == Champs ignorés : utilisés comme identifiant par le code (comparés, clé de dictionnaire, clé Keyed...) ==
    Une traduction casserait la recherche (cas Facial Animation RightEyeLabel). Une traduction déjà saisie passe en OBSOLETE.
-     168  RimWorld.ScenPart_GameStartDialog.textKey  [nom en *Key, valeur d'un mot (clé Keyed)]  ex. scenario.parts.GameStartDialog.textKey = GameStartDialog
+     174  RimWorld.ScenPart_GameStartDialog.textKey  [nom en *Key, valeur d'un mot (clé Keyed)]  ex. scenario.parts.GameStartDialog.textKey = GameStartDialog
 
 == Champs texte non marqués ignorés (top 40) ==
       52  ScenPart_PlanetLayer.tag
@@ -76,5 +91,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressDuskhornCheeseProcess_Electric)
   ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressAminoxBlueCheeseProcess_Electric)
   Def Ferny_TribalVault modifiée par plusieurs mods conditionnels : variante « avec Vanilla Quests Expanded - Ancients (vanillaquestsexpanded.ancients) » non écrite (base = sans le premier), à vérifier
-  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\ScenarioDef\Patched_vqe ancients patch.xml
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\ScenarioDef\Patched_vqe ancients patch.xml
+  ParentName introuvable : Base12x64mmChargedBullet (def ThingDef/APM_CE_Bullet_MaulBlaster)
+  ParentName introuvable : 556x45mmNATOBase (def ThingDef/Ammo_556x45mmNATO_SSAAP)
+  ParentName introuvable : Base556x45mmNATOBullet (def ThingDef/Bullet_556x45mmNATO_SSAAP)
+  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_556x45mmNATO_SSAAP)

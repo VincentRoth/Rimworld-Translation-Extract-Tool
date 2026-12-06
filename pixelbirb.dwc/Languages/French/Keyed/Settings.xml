@@ -1,0 +1,77 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Configurable Dynamic Cooldown -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~40 car. (EN: 29) max=40 -->
+  <!-- Auto (mémoire de traduction, autre mod : danzinagri.configurabledynamiccooldown) : à relire -->
+  <ConfigurableDynamicCooldownTitle>Configurable Dynamic Cooldown</ConfigurableDynamicCooldownTitle>
+
+  <!-- EN: Ranged Cooldown Patch -->
+  <!-- Auto (mémoire de traduction, autre mod : danzinagri.configurabledynamiccooldown) : à relire -->
+  <ConfigurableDynamicCooldown.RangedCooldownFactor>Patch du délai à distance</ConfigurableDynamicCooldown.RangedCooldownFactor>
+
+  <!-- EN: If enabled, ranged cooldown is modified by manipulation. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Auto (mémoire de traduction, autre mod : danzinagri.configurabledynamiccooldown) : à relire -->
+  <ConfigurableDynamicCooldown.RangedCooldownFactor.Desc>Activé, le délai entre deux tirs dépend de la manipulation.</ConfigurableDynamicCooldown.RangedCooldownFactor.Desc>
+
+  <!-- EN: Melee Cooldown Patch -->
+  <!-- Auto (mémoire de traduction, autre mod : danzinagri.configurabledynamiccooldown) : à relire -->
+  <ConfigurableDynamicCooldown.MeleeeCooldownFactor>Patch du délai au corps à corps</ConfigurableDynamicCooldown.MeleeeCooldownFactor>
+
+  <!-- EN: If enabled, melee cooldown is modified by manipulation. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Auto (mémoire de traduction, autre mod : danzinagri.configurabledynamiccooldown) : à relire -->
+  <ConfigurableDynamicCooldown.MeleeeCooldownFactor.Desc>Activé, le délai entre deux coups au corps à corps dépend de la manipulation.</ConfigurableDynamicCooldown.MeleeeCooldownFactor.Desc>
+
+  <!-- EN: Cooldown Scale -->
+  <!-- Auto (mémoire de traduction, autre mod : danzinagri.configurabledynamiccooldown) : à relire -->
+  <ConfigurableDynamicCooldown.Scale>Échelle du délai</ConfigurableDynamicCooldown.Scale>
+
+  <!-- EN: Diminishing Returns -->
+  <!-- Auto (mémoire de traduction, autre mod : danzinagri.configurabledynamiccooldown) : à relire -->
+  <ConfigurableDynamicCooldown.DiminishingReturns>Rendements décroissants</ConfigurableDynamicCooldown.DiminishingReturns>
+
+  <!-- EN: Melee Diminishing Return Rate -->
+  <!-- Auto (mémoire de traduction, autre mod : danzinagri.configurabledynamiccooldown) : à relire -->
+  <ConfigurableDynamicCooldown.MeleeDiminishingReturns>Taux de rendement décroissant au corps à corps</ConfigurableDynamicCooldown.MeleeDiminishingReturns>
+
+  <!-- EN: Ranged Diminishing Return Rate -->
+  <!-- Auto (mémoire de traduction, autre mod : danzinagri.configurabledynamiccooldown) : à relire -->
+  <ConfigurableDynamicCooldown.RangedDiminishingReturns>Taux de rendement décroissant à distance</ConfigurableDynamicCooldown.RangedDiminishingReturns>
+
+  <!-- EN: How much we begin to diminsh the further beyond 100% manipulation we get. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Auto (mémoire de traduction, autre mod : danzinagri.configurabledynamiccooldown) : à relire -->
+  <ConfigurableDynamicCooldown.DiminishingReturns.Desc>À quel point l'effet diminue au-delà de 100 % de manipulation.</ConfigurableDynamicCooldown.DiminishingReturns.Desc>
+
+  <!-- EN: Curve Mode (how manipulation maps to cooldown): -->
+  <!-- Auto (mémoire de traduction, autre mod : danzinagri.configurabledynamiccooldown) : à relire -->
+  <ConfigurableDynamicCooldown.CurveMode>Mode de courbe (effet de la manipulation sur le délai) :</ConfigurableDynamicCooldown.CurveMode>
+
+  <!-- EN: Diminishing Returns (default) -->
+  <!-- Auto (mémoire de traduction, autre mod : danzinagri.configurabledynamiccooldown) : à relire -->
+  <ConfigurableDynamicCooldown.CurveMode.Diminishing>Rendements décroissants (par défaut)</ConfigurableDynamicCooldown.CurveMode.Diminishing>
+
+  <!-- EN: Inverse Manipulation (cooldown = 1 / manipulation^strength) -->
+  <!-- Auto (mémoire de traduction, autre mod : danzinagri.configurabledynamiccooldown) : à relire -->
+  <ConfigurableDynamicCooldown.CurveMode.Inverse>Manipulation inverse (délai = 1 / manipulation^force)</ConfigurableDynamicCooldown.CurveMode.Inverse>
+
+  <!-- EN: Linear (no curve) -->
+  <!-- Auto (mémoire de traduction, autre mod : danzinagri.configurabledynamiccooldown) : à relire -->
+  <ConfigurableDynamicCooldown.CurveMode.Linear>Linéaire (sans courbe)</ConfigurableDynamicCooldown.CurveMode.Linear>
+
+  <!-- EN: Cooldown multiplier = Manipulation^(-strength). At strength 1.0: 100% manipulation = 100% cooldown, 200% = 50%, 500% = 20%, 1000% = 10%. Higher strength rewards manipulation more aggressively. -->
+  <!-- Auto (mémoire de traduction, autre mod : danzinagri.configurabledynamiccooldown) : à relire -->
+  <ConfigurableDynamicCooldown.InverseInfo>Multiplicateur de délai = manipulation^(-force). À force 1,0 : 100 % de manipulation = 100 % de délai, 200 % = 50 %, 500 % = 20 %, 1 000 % = 10 %. Une force plus élevée récompense davantage la manipulation.</ConfigurableDynamicCooldown.InverseInfo>
+
+  <!-- EN: Ranged Inverse Strength -->
+  <!-- Auto (mémoire de traduction, autre mod : danzinagri.configurabledynamiccooldown) : à relire -->
+  <ConfigurableDynamicCooldown.RangedInverseStrength>Force inverse à distance</ConfigurableDynamicCooldown.RangedInverseStrength>
+
+  <!-- EN: Melee Inverse Strength -->
+  <!-- Auto (mémoire de traduction, autre mod : danzinagri.configurabledynamiccooldown) : à relire -->
+  <ConfigurableDynamicCooldown.MeleeInverseStrength>Force inverse au corps à corps</ConfigurableDynamicCooldown.MeleeInverseStrength>
+
+</LanguageData>

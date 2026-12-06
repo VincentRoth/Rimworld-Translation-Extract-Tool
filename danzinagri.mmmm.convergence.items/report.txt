@@ -1,4 +1,4 @@
-﻿Mod : Many Many Many Mods Modularized - Convergence - Items [danzinagri.mmmm.convergence.items]  — version jeu 1.6
+﻿Mod : Many Many Many Mods Modularized - Convergence - Items [danzinagri.mmmm.convergence.items]  — version jeu 1.7
 Entrées defs : 6, Keyed : 3
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Big and Small - Sapient Animals, Alpha Genes, Big and Small - Framework, Alpha Crafts, Vanilla Cooking Expanded, Vanilla Plants Expanded - More Plants, [FSF] FrozenSnowFox Tweaks, Vanilla Fishing Expanded - Fishing Treasures AddOn, Vanilla Brewing Expanded, Dragons Descent, Vanilla Genetics Expanded, Alpha Animals, Dragon Genetics, Biomes! Prehistoric, Cherry Picker
 Note : Defs du mod : 6 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
@@ -35,6 +35,9 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   VBE.BackgroundImageDef (mod biomesteam.biomesprehistoric) : type introuvable, repli sur les champs usuels
   RimBees.BeeCombinationDef (mod vanillaexpanded.vgeneticse) : type introuvable, repli sur les champs usuels
   RimBees.BeeListDef (mod vanillaexpanded.vgeneticse) : type introuvable, repli sur les champs usuels
+  VSE.Expertise.ExpertiseDef (mod vanillaexpanded.vcooke) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementTabDef (mod vanillaexpanded.vcooke) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementDef (mod vanillaexpanded.vcooke) : type introuvable, repli sur les champs usuels
 
 == Champs texte non marqués ignorés (top 40) ==
        2  DefList.defs
@@ -117,7 +120,6 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_BumbledroneWings)
   ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_WaspWings)
   ParentName introuvable : VRE_InsectorCosmeticGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AG_GenelineCosmetic_DrainerWings)
-  ParentName introuvable : ROM_RawCHFoodBase (def ThingDef/GR_ROM_RawCHFood_FormlessMeat)
   ParentName introuvable : RB_ResearchPapersBase (def ThingDef/RB_ResearchPapersBaseGenetic)
   ParentName introuvable : RB_BeeBase (def ThingDef/RB_OrganicBeeBase)
   ParentName introuvable : RB_BeeBase (def ThingDef/RB_CattleBeeBase)
@@ -149,3 +151,4 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : VRE_EvolutionGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_MechanoidRendingClaws)
   ParentName introuvable : VRE_MutationGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_EcholocativeFeedbackLoop)
   ParentName introuvable : VRE_MutationGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_PhotosensitiveExoskeleton)
+  ParentName introuvable : BiomesCore_SaltWaterAnimal (def ThingDef/AA_Fangsquid)

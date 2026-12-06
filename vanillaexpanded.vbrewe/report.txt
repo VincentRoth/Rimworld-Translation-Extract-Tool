@@ -1,6 +1,6 @@
-﻿Mod : Vanilla Brewing Expanded [vanillaexpanded.vbrewe]  — version jeu 1.6
+﻿Mod : Vanilla Brewing Expanded [vanillaexpanded.vbrewe]  — version jeu 1.7
 Entrées defs : 447, Keyed : 55
-Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Cooking Expanded, Vanilla Plants Expanded, Vanilla Achievements Expanded, Alpha Biomes, Dubs Bad Hygiene, Vanilla Factions Expanded - Medieval 2, Vanilla Factions Expanded - Settlers, Vanilla Furniture Expanded
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Cooking Expanded, Vanilla Plants Expanded, Vanilla Achievements Expanded, Alpha Bees, Alpha Biomes, Dubs Bad Hygiene, Vanilla Factions Expanded - Medieval 2, Vanilla Factions Expanded - Settlers, Vanilla Furniture Expanded
 Note : Defs du mod : 447 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 95 entrées en plus du mod seul
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
@@ -26,6 +26,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
 == Types de def introuvables (DLL absente ?) ==
   VSE.Expertise.ExpertiseDef (mod vanillaexpanded.vcooke) : type introuvable, repli sur les champs usuels
   FactionColonies.BiomeResourceDef (mod sarg.alphabiomes) : type introuvable, repli sur les champs usuels
+  VSE.Expertise.ExpertiseDef (mod sarg.rimbees) : type introuvable, repli sur les champs usuels
 
 == Champs texte non marqués ignorés (top 40) ==
       20  AchievementDef.bgtexPath
@@ -44,3 +45,6 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
        3  CompProperties_MaturingAlcohol.maturingStopped
        3  CompProperties_MaturingAlcohol.thingToTransformTo
        2  CompProperties_TempTransforms.thingToTransformInto
+
+== Avertissements ==
+  ParentName introuvable : LWM_DeepStorage (def ThingDef/LWM_RB_BeeRack)

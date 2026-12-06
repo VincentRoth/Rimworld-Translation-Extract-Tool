@@ -1,9 +1,21 @@
-﻿Mod : Alpha Biomes [sarg.alphabiomes]  — version jeu 1.6
+﻿Mod : Alpha Biomes [sarg.alphabiomes]  — version jeu 1.7
 Entrées defs : 1295, Keyed : 74
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Alpha Memes, Vanilla Furniture Expanded - Power, Vanilla Races Expanded - Phytokin, Alpha Animals, Alpha Books, Alpha Genes, Vanilla Cooking Expanded, Vanilla Landmarks Expanded, Vanilla Animals Expanded, Vanilla Animals Expanded — Waste Animals, Vanilla Plants Expanded, Vanilla Psycasts Expanded, Vanilla Helixien Gas Expanded, Vanilla Plants Expanded - Succulents, Vanilla Plants Expanded - More Plants, Geological Landforms, Biome Transitions, Vanilla Fishing Expanded, Vanilla Races Expanded - Sanguophage
 Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
 Note : Defs du mod : 1295 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 64 entrées en plus du mod seul
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
@@ -47,6 +59,10 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   VCE_Fishing.FishableTerrainDef (mod vanillaexpanded.vcef) : type introuvable, repli sur les champs usuels
   VCE_Fishing.FishDef (mod vanillaexpanded.vcef) : type introuvable, repli sur les champs usuels
   FactionColonies.BiomeResourceDef (mod sarg.alphabiomes) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementTabDef (mod vanillaexpanded.vcooke) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementDef (mod vanillaexpanded.vcooke) : type introuvable, repli sur les champs usuels
+  VanillaRacesExpandedInsector.GenelineGeneDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
+  VSE.Expertise.ExpertiseDef (mod vanillaexpanded.vcef) : type introuvable, repli sur les champs usuels
 
 == Champs texte non marqués ignorés (top 40) ==
      992  MutatorAndIcon.icon
@@ -73,6 +89,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
        3  Resource.unit
        3  Resource.offTexPath
        3  OverlayOption.transmitterAtlas
+       3  PipeNetDef.resourceAmountFormat
        3  ExtractOptions.texPath
        3  ExtractOptions.labelKey
        3  ExtractOptions.descKey
@@ -88,7 +105,6 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
        3  CompProperties_CauseThoughtIfThoughtFound.thoughtDef
        3  ExpandableGraphicData.texPath
        3  ExpandableGraphicData.texPathFadeOut
-       3  CompProperties_SpawnerPawnCustom.spawnablePawnKinds
 
 == Avertissements ==
   ParentName introuvable : BiomesCore_SaltWaterAnimal (def ThingDef/AA_Fangsquid)
@@ -140,3 +156,4 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : VRE_EvolutionGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_MechanoidRendingClaws)
   ParentName introuvable : VRE_MutationGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_EcholocativeFeedbackLoop)
   ParentName introuvable : VRE_MutationGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_PhotosensitiveExoskeleton)
+  Passes « toutes conditions sauf » limitées à 12 : Vanilla Helixien Gas Expanded (vanillaexpanded.helixiengas) et les suivants non essayés

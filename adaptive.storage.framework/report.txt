@@ -1,7 +1,12 @@
-﻿Mod : Adaptive Storage Framework [adaptive.storage.framework]  — version jeu 1.6
+﻿Mod : Adaptive Storage Framework [adaptive.storage.framework]  — version jeu 1.7
 Entrées defs : 18, Keyed : 22
+Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 3
+Note :   touché : Gerrymon's Misc Props: Market [gmmp.market] (8 def(s), xpath : GM_OpenCrate)
+Note :   touché : More Archotech Garbage (Continued) [zal.morearchotechgarbage] (1 def(s), xpath : MAG_ASF_BoxOne)
+Note :   touché : Fray of the Fog [notdvd.fraymod] (1 def(s), xpath : dvd_FrayStorage)
 Note : Defs du mod : 18 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
+Note :   aucune clé modifiée sur les defs des mods touchés
 Note : ATTENTION traduction déjà fournie par le mod. Le mod embarque déjà une traduction (French) : 0 clés defs + 6 Keyed. Couverture des textes extraits : 6/40 (15 %) ; défs probablement couvertes par d'anciennes clés indexées : 0 ; manquantes : 34.
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
@@ -30,3 +35,18 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
     Keyed : ASF_MaxZoomLevelSetting
     Keyed : ASF_MaxZoomLevelDescription
     Keyed : ASF_OtherItems
+
+== Types de def introuvables (DLL absente ?) ==
+  SaveOurShip2.ArchoGiftDef (mod zal.morearchotechgarbage) : type introuvable, repli sur les champs usuels
+
+== Avertissements ==
+  ParentName introuvable : RB_HoneyBase (def ThingDef/MAG_RB_ArchotechHoney)
+  ParentName introuvable : SmallShipChunkBase (def ThingDef/ShipChunk_MAG_large)
+  ParentName introuvable : LargeShipChunkBase (def ThingDef/ShipChunk_MAG_small)
+  ParentName introuvable : AbstractHeronDoorBase (def ThingDef/PH_MAG_DoorDouble)
+  ParentName introuvable : AbstractHeronDoorBase (def ThingDef/PH_MAG_DoorTriple)
+  ParentName introuvable : BasedWaterTower (def ThingDef/MAG_ArchotechWaterThing)
+  ParentName introuvable : LWM_DeepStorage (def ThingDef/MAG_LWM_BoxOne)
+  ParentName introuvable : VCE_CookGourmetMealBase (def RecipeDef/MAG_CookArchotechUncookedSoup)
+  ParentName introuvable : BuildingShipBase (def ThingDef/MAG_Ship_Engine_Small)
+  ParentName introuvable : VBE_DrugToolBase (def ThingDef/MAG_ArchotechSoda)

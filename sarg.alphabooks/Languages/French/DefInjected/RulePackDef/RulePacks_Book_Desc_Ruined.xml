@@ -77,77 +77,77 @@
   <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
   <!-- Conserver tels quels : [writingQualityAdjective] [bookType] [follows] [trainer] [heOrShe] [storyStruggles] [writingQualitySentence] [maybe_date] [greater_than] [excellentDesc] [excellentExtra] [less_than] [decentDesc] [decentExtra] [awfulDesc] [awfulExtra] [date_form] [date] [date_season] -->
   <ABooks_RuinedBook_Description.rulePack.rulesStrings>
-    <li>desc->Ce [bookType] [writingQualityAdjective] [follows] [trainer], qui [storyStruggles]. [writingQualitySentence]. [maybe_date].</li>
-    <li>follows->partage les t_______niques d'un</li>
-    <li>follows->met en lum_______les enseignements d'un</li>
-    <li>follows->documente l'entr_______ment d'un</li>
-    <li>follows->expl_______les méthodes d'un</li>
-    <li>heOrShe->il</li>
-    <li>heOrShe->elle</li>
-    <li>storyStruggles->___________</li>
-    <li>storyStruggles->_____________________</li>
-    <li>storyStruggles->_______</li>
-    <li>storyStruggles->_________________________________________</li>
-    <li>trainer->_______</li>
-    <li>trainer->coach</li>
-    <li>trainer->_______</li>
-    <li>trainer->instructeur</li>
-    <li>trainer->_______</li>
-    <li>trainer->expert</li>
-    <li>trainer->_______</li>
-    <li>trainer->maître</li>
-    <li>trainer->_______</li>
-    <li>trainer->praticien</li>
-    <li>writingQualityAdjective(quality==6)->magistr_______ conçu</li>
-    <li>writingQualityAdjective(quality==5)->int_______ligent et per_______icace</li>
-    <li>writingQualityAdjective(quality==4)->clair _______réfléchi</li>
-    <li>writingQualityAdjective(quality==3)->cor_______ment composé</li>
-    <li>writingQualityAdjective(quality==2)->moy_______au mieux</li>
-    <li>writingQualityAdjective(quality==1)->mal e_______té</li>
-    <li>writingQualityAdjective(quality==0)->à pei_______lisible</li>
-    <li>writingQualitySentence(quality[greater_than]4)->C'est [excellentDesc][excellentExtra]</li>
-    <li>writingQualitySentence(quality[less_than]5,quality[greater_than]1)->C'est [decentDesc][decentExtra]</li>
-    <li>writingQualitySentence(quality[less_than]2)->C'est [awfulDesc][awfulExtra]</li>
-    <li>excellentDesc->une explo_______réfléchie de l'acquisition des compétences</li>
-    <li>excellentDesc->un ouvrage très éclai_______processus d'apprentissage</li>
-    <li>excellentDesc->un texte se_______rempli de sagesse pratique</li>
-    <li>excellentDesc->un ouvrage créa_______spirant</li>
-    <li>excellentDesc->un guide remarqu_______nal et bien _______</li>
-    <li>excellentDesc->un ouvrage plein d'anec_______d'entraîneurs ch_______onnés</li>
-    <li>excellentExtra->. Chaque é_______s'appuie sur la pré_______de façon logique</li>
-    <li>excellentExtra->. C'est une lec_______nante qui m_______progrès constant</li>
-    <li>excellentExtra->. Ses c_______très concr_______efficaces</li>
-    <li>decentDesc->un gui_______ correct</li>
-    <li>decentDesc->un ouvrage intéres_______instructif,_______olides conseils</li>
-    <li>decentDesc->un ouvrage centr_______ule technique _______ntraînement efficace</li>
-    <li>decentDesc->un ouvrage parfois enc_______geant, aux ex_______parlants</li>
-    <li>decentDesc->un ouvrage attray_______ceux qui veulent _______leurs compétences</li>
-    <li>decentExtra->, mais il_______stratégies</li>
-    <li>decentExtra->, mais c_______nes semblent dépa_______es</li>
-    <li>decentExtra->, mais ses _______ sont parfo_______flous</li>
-    <li>decentExtra->, mais il privil_______trop la théorie_______ la pratique</li>
-    <li>decentExtra->, mais il c_______plique des idées s_______ples</li>
-    <li>awfulDesc->un ouvrage écr_______quelqu'un qui comp_______mal l'entraî_______ment</li>
-    <li>awfulDesc->un ouvrage plei_______anecdotes perso_______les hors sujet</li>
-    <li>awfulDesc->un ouvrage flo_______structuré</li>
-    <li>awfulDesc->un ouvrage san_______conseils clairs et conc_______</li>
-    <li>awfulDesc->un ouvrage truf_______affirmations contrad_______</li>
-    <li>awfulExtra->, et _______conseils sont so_______contre-productifs</li>
-    <li>awfulExtra->, et il_______ les principes clés _______l'entraînement</li>
-    <li>awfulExtra->, et il cont_______des méthodes fan_______istes ou dange_______</li>
-    <li>maybe_date-></li>
-    <li>maybe_date->Le liv_______publié [date_form].</li>
-    <li>maybe_date->Le te_______imprimé [date_form].</li>
-    <li>maybe_date->On ne sai_______quand le li_______a été écrit.</li>
-    <li>date_form->réce_______t</li>
-    <li>date_form->il y a des si_______les</li>
-    <li>date_form->e_______[date]</li>
-    <li>date_form->e_______ [date_season]</li>
-    <li>bookType(p=4)->manu_______'entraînement</li>
-    <li>bookType(p=2)->gui_______d'étude</li>
-    <li>bookType->ouvra_______e référence</li>
-    <li>bookType->gui_______éducatif</li>
-    <li>bookType->supp_______d'apprentissage</li>
+    <li>desc-&gt;Ce [bookType] [writingQualityAdjective] [follows] [trainer], qui [storyStruggles]. [writingQualitySentence]. [maybe_date].</li>
+    <li>follows-&gt;partage les t_______niques d'un</li>
+    <li>follows-&gt;met en lum_______les enseignements d'un</li>
+    <li>follows-&gt;documente l'entr_______ment d'un</li>
+    <li>follows-&gt;expl_______les méthodes d'un</li>
+    <li>heOrShe-&gt;il</li>
+    <li>heOrShe-&gt;elle</li>
+    <li>storyStruggles-&gt;___________</li>
+    <li>storyStruggles-&gt;_____________________</li>
+    <li>storyStruggles-&gt;_______</li>
+    <li>storyStruggles-&gt;_________________________________________</li>
+    <li>trainer-&gt;_______</li>
+    <li>trainer-&gt;coach</li>
+    <li>trainer-&gt;_______</li>
+    <li>trainer-&gt;instructeur</li>
+    <li>trainer-&gt;_______</li>
+    <li>trainer-&gt;expert</li>
+    <li>trainer-&gt;_______</li>
+    <li>trainer-&gt;maître</li>
+    <li>trainer-&gt;_______</li>
+    <li>trainer-&gt;praticien</li>
+    <li>writingQualityAdjective(quality==6)-&gt;magistr_______ conçu</li>
+    <li>writingQualityAdjective(quality==5)-&gt;int_______ligent et per_______icace</li>
+    <li>writingQualityAdjective(quality==4)-&gt;clair _______réfléchi</li>
+    <li>writingQualityAdjective(quality==3)-&gt;cor_______ment composé</li>
+    <li>writingQualityAdjective(quality==2)-&gt;moy_______au mieux</li>
+    <li>writingQualityAdjective(quality==1)-&gt;mal e_______té</li>
+    <li>writingQualityAdjective(quality==0)-&gt;à pei_______lisible</li>
+    <li>writingQualitySentence(quality[greater_than]4)-&gt;C'est [excellentDesc][excellentExtra]</li>
+    <li>writingQualitySentence(quality[less_than]5,quality[greater_than]1)-&gt;C'est [decentDesc][decentExtra]</li>
+    <li>writingQualitySentence(quality[less_than]2)-&gt;C'est [awfulDesc][awfulExtra]</li>
+    <li>excellentDesc-&gt;une explo_______réfléchie de l'acquisition des compétences</li>
+    <li>excellentDesc-&gt;un ouvrage très éclai_______processus d'apprentissage</li>
+    <li>excellentDesc-&gt;un texte se_______rempli de sagesse pratique</li>
+    <li>excellentDesc-&gt;un ouvrage créa_______spirant</li>
+    <li>excellentDesc-&gt;un guide remarqu_______nal et bien _______</li>
+    <li>excellentDesc-&gt;un ouvrage plein d'anec_______d'entraîneurs ch_______onnés</li>
+    <li>excellentExtra-&gt;. Chaque é_______s'appuie sur la pré_______de façon logique</li>
+    <li>excellentExtra-&gt;. C'est une lec_______nante qui m_______progrès constant</li>
+    <li>excellentExtra-&gt;. Ses c_______très concr_______efficaces</li>
+    <li>decentDesc-&gt;un gui_______ correct</li>
+    <li>decentDesc-&gt;un ouvrage intéres_______instructif,_______olides conseils</li>
+    <li>decentDesc-&gt;un ouvrage centr_______ule technique _______ntraînement efficace</li>
+    <li>decentDesc-&gt;un ouvrage parfois enc_______geant, aux ex_______parlants</li>
+    <li>decentDesc-&gt;un ouvrage attray_______ceux qui veulent _______leurs compétences</li>
+    <li>decentExtra-&gt;, mais il_______stratégies</li>
+    <li>decentExtra-&gt;, mais c_______nes semblent dépa_______es</li>
+    <li>decentExtra-&gt;, mais ses _______ sont parfo_______flous</li>
+    <li>decentExtra-&gt;, mais il privil_______trop la théorie_______ la pratique</li>
+    <li>decentExtra-&gt;, mais il c_______plique des idées s_______ples</li>
+    <li>awfulDesc-&gt;un ouvrage écr_______quelqu'un qui comp_______mal l'entraî_______ment</li>
+    <li>awfulDesc-&gt;un ouvrage plei_______anecdotes perso_______les hors sujet</li>
+    <li>awfulDesc-&gt;un ouvrage flo_______structuré</li>
+    <li>awfulDesc-&gt;un ouvrage san_______conseils clairs et conc_______</li>
+    <li>awfulDesc-&gt;un ouvrage truf_______affirmations contrad_______</li>
+    <li>awfulExtra-&gt;, et _______conseils sont so_______contre-productifs</li>
+    <li>awfulExtra-&gt;, et il_______ les principes clés _______l'entraînement</li>
+    <li>awfulExtra-&gt;, et il cont_______des méthodes fan_______istes ou dange_______</li>
+    <li>maybe_date-&gt;</li>
+    <li>maybe_date-&gt;Le liv_______publié [date_form].</li>
+    <li>maybe_date-&gt;Le te_______imprimé [date_form].</li>
+    <li>maybe_date-&gt;On ne sai_______quand le li_______a été écrit.</li>
+    <li>date_form-&gt;réce_______t</li>
+    <li>date_form-&gt;il y a des si_______les</li>
+    <li>date_form-&gt;e_______[date]</li>
+    <li>date_form-&gt;e_______ [date_season]</li>
+    <li>bookType(p=4)-&gt;manu_______'entraînement</li>
+    <li>bookType(p=2)-&gt;gui_______d'étude</li>
+    <li>bookType-&gt;ouvra_______e référence</li>
+    <li>bookType-&gt;gui_______éducatif</li>
+    <li>bookType-&gt;supp_______d'apprentissage</li>
   </ABooks_RuinedBook_Description.rulePack.rulesStrings>
 
 </LanguageData>

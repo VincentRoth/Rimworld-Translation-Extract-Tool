@@ -1,6 +1,9 @@
-﻿Mod : ProgressionLESS: Kitchen [cruesoe.progressionlesskitchen]  — version jeu 1.6
+﻿Mod : ProgressionLESS: Kitchen [cruesoe.progressionlesskitchen]  — version jeu 1.7
 Entrées defs : 52, Keyed : 0
-Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Node Research, Vanilla Factions Expanded - Tribals, Vanilla Cooking Expanded - Stews, Vanilla Cooking Expanded - Sushi, Vanilla Brewing Expanded, Vanilla Cooking Expanded, Vanilla Chemfuel Expanded, Vanilla Furniture Expanded - Production, Industrial Hardleather, Concrete and Cheese, Vanilla Factions Expanded - Classical, Vanilla Helixien Gas Expanded, Helixien Gas Production, Alpha Crafts, Vanilla Cooking Expanded - Haute, Vanilla Cooking Expanded - Bakery, Erin's Cottage Collection, Vanilla Plants Expanded - More Plants, Vanilla Plants Expanded, Progression: Furniture, ProgressionLESS: Furniture, Progression: Arsenal, ProgressionLESS: Arsenal, Generally More Research, Vanilla Factions Expanded - Medieval 2, Alpha Animals, Vanilla Genetics Expanded, Royal Thrumbos (Continued)
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Node Research, Vanilla Factions Expanded - Tribals, Vanilla Cooking Expanded - Stews, Vanilla Cooking Expanded - Sushi, Vanilla Brewing Expanded, Vanilla Cooking Expanded, Vanilla Chemfuel Expanded, Vanilla Furniture Expanded - Production, Industrial Hardleather, Concrete and Cheese, Vanilla Factions Expanded - Classical, Vanilla Helixien Gas Expanded, Helixien Gas Production, Dark Ages : Beasts and Monsters, Alpha Crafts, Vanilla Cooking Expanded - Haute, Vanilla Cooking Expanded - Bakery, Erin's Cottage Collection, Vanilla Plants Expanded - More Plants, Vanilla Plants Expanded, Progression: Furniture, ProgressionLESS: Furniture, Progression: Arsenal, ProgressionLESS: Arsenal, Generally More Research, Vanilla Factions Expanded - Medieval 2, Alpha Animals, Vanilla Genetics Expanded, Royal Thrumbos (Continued)
+Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 2
+Note :   touché : Chemfuel Appliances Expanded (Continued) [huxsby.chemfuelappliances] (2 def(s), xpath : CE_ChemfuelStove)
+Note :   touché : Simple Immersion - VBE Coffees and Teas [nishe.sicoffeesandteas] (1 def(s), xpath : SI_TeaCounter)
 Note : Defs du mod : 22 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 30
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 41 entrées en plus du mod seul
 Note : Clés hors listes au texte différent selon une condition (le texte « mod seul » est gardé) : 4
@@ -11,6 +14,7 @@ Note : Variante « avec Vanilla Cooking Expanded - Sushi (vanillaexpanded.vcooke
 Note : Variante « avec Vanilla Cooking Expanded (vanillaexpanded.vcooke) » : 3 clés au texte différent, 0 propres à cette variante -> Variantes\vanillaexpanded.vcooke
 Note : Variante « avec Vanilla Cooking Expanded - Haute (vanillaexpanded.vcookehaute) » : 3 clés au texte différent, 0 propres à cette variante -> Variantes\vanillaexpanded.vcookehaute
 Note : Variante « avec Vanilla Cooking Expanded - Bakery (vanillaexpanded.vcookebakery) » : 3 clés au texte différent, 0 propres à cette variante -> Variantes\vanillaexpanded.vcookebakery
+Note :   aucune clé modifiée sur les defs des mods touchés
 Note : Aucun dossier Languages/English/Keyed dans le mod.
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
@@ -26,6 +30,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   VCE_Fishing.BiomeTempDef (mod vanillaexpanded.vcef) : type introuvable, repli sur les champs usuels
   VCE_Fishing.FishableTerrainDef (mod vanillaexpanded.vcef) : type introuvable, repli sur les champs usuels
   VCE_Fishing.FishDef (mod vanillaexpanded.vcef) : type introuvable, repli sur les champs usuels
+  ProcessorFramework.ProcessDef (mod van.beasts) : type introuvable, repli sur les champs usuels
   VanillaCookingExpandedVariety.BlacklistedIngredientDefs (mod sarg.alphacrafts) : type introuvable, repli sur les champs usuels
   VanillaCookingExpandedVariety.BlacklistedFoodDefs (mod sarg.alphacrafts) : type introuvable, repli sur les champs usuels
   VanillaPsycastsExpanded.PsycasterPathDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
@@ -35,15 +40,20 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   VSEWW.RewardDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
   RimBees.BeeCombinationDef (mod vanillaexpanded.vgeneticse) : type introuvable, repli sur les champs usuels
   RimBees.BeeListDef (mod vanillaexpanded.vgeneticse) : type introuvable, repli sur les champs usuels
-  ProcessorFramework.ProcessDef (mod cruesoe.progressionlesskitchen) : type introuvable, repli sur les champs usuels
   VanillaRacesExpandedInsector.GenelineGeneDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
   VEF.Buildings.HiddenDesignatorsDef (mod cruesoe.progressionlesskitchen) : type introuvable, repli sur les champs usuels
+  VCE_Fishing.BiomeTempDef (mod van.beasts) : type introuvable, repli sur les champs usuels
+  VCE_Fishing.FishDef (mod van.beasts) : type introuvable, repli sur les champs usuels
+  ProcessorFramework.ProcessDef (mod cruesoe.progressionlesskitchen) : type introuvable, repli sur les champs usuels
 
 == Champs texte non marqués ignorés (top 40) ==
        8  ReplaceData.replace
        8  ReplaceData.with
 
 == Avertissements ==
+  ParentName introuvable : DankPyon_CheeseBase (def ThingDef/DA_MealMufftonCheese)
+  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/DA_PressMufftonCheeseProcess)
+  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/DA_PressGoldfortProcess)
   ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_VenomSpit)
   ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SummonBlackScarab)
   ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SummonBlackSpelopede)
@@ -97,7 +107,6 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : VFEI2_BaseInsect (def ThingDef/VFEI2_BlackEmpress)
   ParentName introuvable : VFEI2_BaseInsect (def ThingDef/VFEI2_BlackQueen)
   ParentName introuvable : VFEI2_BaseInsect (def ThingDef/VFEI2_BlackSwarmling)
-  ParentName introuvable : ROM_RawCHFoodBase (def ThingDef/GR_ROM_RawCHFood_FormlessMeat)
   ParentName introuvable : RB_ResearchPapersBase (def ThingDef/RB_ResearchPapersBaseGenetic)
   ParentName introuvable : RB_BeeBase (def ThingDef/RB_OrganicBeeBase)
   ParentName introuvable : RB_BeeBase (def ThingDef/RB_CattleBeeBase)
@@ -138,4 +147,6 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : VRE_EvolutionGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_MechanoidRendingClaws)
   ParentName introuvable : VRE_MutationGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_EcholocativeFeedbackLoop)
   ParentName introuvable : VRE_MutationGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_PhotosensitiveExoskeleton)
+  ParentName introuvable : VCEF_RawFishBase (def ThingDef/DA_RawTadpole)
+  Passes « toutes conditions sauf » limitées à 12 : Vanilla Cooking Expanded - Haute (vanillaexpanded.vcookehaute) et les suivants non essayés
   Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\ThingDef\Patches_cheese_buildings.xml

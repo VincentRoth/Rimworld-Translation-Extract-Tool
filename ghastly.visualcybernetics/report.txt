@@ -1,6 +1,11 @@
-﻿Mod : Visible Cybernetics [ghastly.visualcybernetics]  — version jeu 1.6
+﻿Mod : Visible Cybernetics [ghastly.visualcybernetics]  — version jeu 1.7
 Entrées defs : 37, Keyed : 2
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Show Me Your Hands
+Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 4
+Note :   touché : Expanded Prosthetics and Organ Engineering - Forked [vat.epoeforked] (4 def(s), xpath : BionicSpine)
+Note :   touché : Medical System Expansion 2 [mse2.core] (2 def(s), xpath : BionicArm)
+Note :   touché : Bionic icons [automatic.bionicicons] (2 def(s), xpath : Painstopper)
+Note :   touché : Dibolic's personal tweaks [dibolic.personaltweaks] (1 def(s), xpath : Mindscrew)
 Note : Fichier ignoré, remplacé par celui d'un dossier prioritaire (même chemin relatif, le jeu n'en lit qu'un) : Defs\HediffDefs\Bionic_Appendiges.xml
 Note : Fichier ignoré, remplacé par celui d'un dossier prioritaire (même chemin relatif, le jeu n'en lit qu'un) : Defs\HediffDefs\ReconEye.xml
 Note : Fichier ignoré, remplacé par celui d'un dossier prioritaire (même chemin relatif, le jeu n'en lit qu'un) : Defs\ResearchProjectDefs\ResearchProjects_Appendage.xml
@@ -9,6 +14,7 @@ Note : Fichier ignoré, remplacé par celui d'un dossier prioritaire (même chem
 Note : Fichier ignoré, remplacé par celui d'un dossier prioritaire (même chemin relatif, le jeu n'en lit qu'un) : Patches\Vanilla Patch.xml
 Note : Defs du mod : 37 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
+Note :   aucune clé modifiée sur les defs des mods touchés
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
@@ -16,3 +22,74 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
     12  RecipeDef
      8  ThingDef
      2  ResearchProjectDef
+
+== Types de def introuvables (DLL absente ?) ==
+  XmlExtensions.SettingsMenuDef (mod vat.epoeforked) : type introuvable, repli sur les champs usuels
+
+== Avertissements ==
+  ParentName introuvable : EPIA_RecipeUpgradeAdvanced (def RecipeDef/CreateAdvancedBionicEye)
+  ParentName introuvable : EPIA_RecipeUpgradeAdvanced (def RecipeDef/CreateAdvancedBionicSpine)
+  ParentName introuvable : EPIA_RecipeUpgradeAdvanced (def RecipeDef/CreateAdvancedBionicEar)
+  ParentName introuvable : EPIA_RecipeUpgradeAdvanced (def RecipeDef/CreateAdvancedBionicJaw)
+  ParentName introuvable : EPIA_RecipeUpgradeSynthetic (def RecipeDef/EPIA_RecipeUpgradeBionicRib)
+  ParentName introuvable : EPIA_RecipeUpgradeSynthetic (def RecipeDef/CreateAIChip)
+  ParentName introuvable : EPOEDebugRecipeBionic (def RecipeDef/CreateBionicEye)
+  ParentName introuvable : EPOEDebugRecipeBionic (def RecipeDef/CreateBionicLeg)
+  ParentName introuvable : EPOEDebugRecipeBionic (def RecipeDef/CreateBionicArm)
+  ParentName introuvable : EPOEDebugRecipeBionic (def RecipeDef/CreateBionicSpine)
+  ParentName introuvable : EPOEDebugRecipeBionic (def RecipeDef/CreateBionicEar)
+  ParentName introuvable : EPOEDebugRecipeBionic (def RecipeDef/CreateBionicHand)
+  ParentName introuvable : EPOEDebugRecipeBionic (def RecipeDef/CreateBionicFoot)
+  ParentName introuvable : EPOEDebugRecipeBionic (def RecipeDef/EPIA_UpgradeBionicFinger)
+  ParentName introuvable : EPOEDebugRecipeBionic (def RecipeDef/EPIA_UpgradeBionicToe)
+  ParentName introuvable : EPOEDebugRecipeBionic (def RecipeDef/CreateBionicJaw)
+  ParentName introuvable : EPOEDebugRecipeBionic (def RecipeDef/CreateSilentJaw)
+  ParentName introuvable : EPOEDebugRecipeBionic (def RecipeDef/CreateSyntheticHeart)
+  ParentName introuvable : EPOEDebugRecipeBionic (def RecipeDef/CreateSyntheticLung)
+  ParentName introuvable : EPOEDebugRecipeBionic (def RecipeDef/CreateSyntheticStomach)
+  ParentName introuvable : EPOEDebugRecipeBionic (def RecipeDef/CreateSyntheticLiver)
+  ParentName introuvable : EPOEDebugRecipeBionic (def RecipeDef/CreateSyntheticKidney)
+  ParentName introuvable : BodyPartBionicBaseADS (def ThingDef/BionicLegAnimal)
+  ParentName introuvable : BodyPartBionicBaseADS (def ThingDef/BionicPawAnimal)
+  ParentName introuvable : addedPartAnimal (def HediffDef/BionicPawAnimal)
+  ParentName introuvable : SurgeryFleshAnimal (def RecipeDef/InstallBionicPawAnimal)
+  ParentName introuvable : BodyPartBionicBaseADS (def ThingDef/BionicHoofAnimal)
+  ParentName introuvable : addedPartAnimal (def HediffDef/BionicHoofAnimal)
+  ParentName introuvable : SurgeryFleshAnimal (def RecipeDef/InstallBionicHoofAnimal)
+  ParentName introuvable : BodyPartProstheticBaseADS (def ThingDef/SimpleProstheticLegAnimal)
+  ParentName introuvable : BodyPartProstheticBaseADS (def ThingDef/SimpleProstheticPawAnimal)
+  ParentName introuvable : addedPartAnimal (def HediffDef/SimpleProstheticPawAnimal)
+  ParentName introuvable : SurgeryFleshAnimal (def RecipeDef/InstallSimpleProstheticPawAnimal)
+  ParentName introuvable : BodyPartProstheticBaseADS (def ThingDef/SimpleProstheticHoofAnimal)
+  ParentName introuvable : addedPartAnimal (def HediffDef/SimpleProstheticHoofAnimal)
+  ParentName introuvable : SurgeryFleshAnimal (def RecipeDef/InstallSimpleProstheticHoofAnimal)
+  ParentName introuvable : BodyPartProstheticBaseADS (def ThingDef/SimpleProstheticFootAnimal)
+  ParentName introuvable : addedPartAnimal (def HediffDef/SimpleProstheticFootAnimal)
+  ParentName introuvable : SurgeryFleshAnimal (def RecipeDef/InstallSimpleProstheticFootAnimal)
+  ParentName introuvable : BodyPartProstheticBaseADS (def ThingDef/SimpleProstheticToeAnimal)
+  ParentName introuvable : addedPartAnimal (def HediffDef/SimpleProstheticToeAnimal)
+  ParentName introuvable : SurgeryFleshAnimal (def RecipeDef/InstallSimpleProstheticToeAnimal)
+  ParentName introuvable : AA_MutantAddedBodyPartBase (def HediffDef/AA_MutantBone)
+  ParentName introuvable : AA_BodyPartMutantBase (def ThingDef/AA_MutantBone)
+  ParentName introuvable : AA_MutantAddedBodyPartBase (def HediffDef/AA_MutantFoot)
+  ParentName introuvable : AA_BodyPartMutantBase (def ThingDef/AA_MutantFoot)
+  ParentName introuvable : AA_MutantAddedBodyPartBase (def HediffDef/AA_MutantToe)
+  ParentName introuvable : AA_BodyPartMutantBase (def ThingDef/AA_MutantToe)
+  ParentName introuvable : AA_MutantAddedBodyPartBase (def HediffDef/AA_MutantHand)
+  ParentName introuvable : AA_BodyPartMutantBase (def ThingDef/AA_MutantHand)
+  ParentName introuvable : AA_MutantAddedBodyPartBase (def HediffDef/AA_MutantFinger)
+  ParentName introuvable : AA_BodyPartMutantBase (def ThingDef/AA_MutantFinger)
+  ParentName introuvable : CyberNetProsthetic (def ThingDef/CNAdvancedNetworkedArm)
+  ParentName introuvable : CNHediffProsthetic (def HediffDef/CNAdvancedNetworkedHand)
+  ParentName introuvable : CyberNetProsthetic (def ThingDef/CNAdvancedNetworkedHand)
+  ParentName introuvable : CyberNetSurgery (def RecipeDef/CNInstallAdvancedNetworkedHand)
+  ParentName introuvable : CyberNetProsthetic (def ThingDef/CNAdvancedNetworkedLeg)
+  ParentName introuvable : CyberNetProsthetic (def ThingDef/CNNetworkedArm)
+  ParentName introuvable : CNHediffProsthetic (def HediffDef/CNNetworkedHand)
+  ParentName introuvable : CyberNetProsthetic (def ThingDef/CNNetworkedHand)
+  ParentName introuvable : CyberNetSurgery (def RecipeDef/CNInstallNetworkedHand)
+  ParentName introuvable : CyberNetProsthetic (def ThingDef/CNNetworkedLeg)
+  ParentName introuvable : CyberNetProsthetic (def ThingDef/CyberNetProsthetic_Subsegment)
+  ParentName introuvable : CyberNetSurgery (def RecipeDef/CyberNetSurgery_Subsegment)
+  ParentName introuvable : ArchotechBase (def ThingDef/BodyPartAchotech_Limb)
+  ParentName introuvable : ksWoodBase (def TerrainDef/ksWoodAnimaPlankBase)

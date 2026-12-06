@@ -1,20 +1,25 @@
-﻿Mod : Exosuit Framework [aoba.exosuit.framework]  — version jeu 1.6
-Entrées defs : 153, Keyed : 194
-Note : Defs du mod : 128 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
-Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 18 entrées en plus du mod seul
+﻿Mod : Exosuit Framework [aoba.exosuit.framework]  — version jeu 1.7
+Entrées defs : 137, Keyed : 111
+Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 2
+Note :   touché : Vanilla Expanded Framework [oskarpotocki.vanillafactionsexpanded.core] (1 def(s), xpath : VEF_MassCarryCapacity)
+Note :   touché : Fortified Features Framework [aoba.framework] (1 def(s), xpath : FFF_MassCarryCapacity)
+Note : Defs du mod : 112 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 2 entrées en plus du mod seul
+Note :   aucune clé modifiée sur les defs des mods touchés
 Note : Textes pris dans la traduction anglaise du mod (absents du XML des defs) : 17
+Note : Textes du XML remplacés par ceux de la traduction anglaise du mod (le jeu affiche ces derniers en anglais) : 4
 Note : Defs de la traduction anglaise du mod introuvables (retirées du mod, clés ignorées) : 2 : MVCF.ModDef/MF_MVCF, ThingDef/Apparel_Dummy
 Note : Clés de la traduction anglaise du mod sur un champ absent de la classe de la def (clés ignorées) : 2
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
-    40  ThingDef
+    28  ThingDef
     24  ConceptDef
-    15  JobDef
+    14  JobDef
     14  Exosuit.SlotDef
     14  WalkerGear.SlotDef
-    12  WorkGiverDef
     10  StatDef
+     9  WorkGiverDef
      6  ApparelLayerDef
      3  HediffDef
      3  RecipeDef
@@ -32,9 +37,21 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
 
 == Types de def introuvables (DLL absente ?) ==
   AlienRace.ThingDef_AlienRace (mod aoba.exosuit.framework) : type introuvable, repli sur les champs usuels
+  Fortified.AirDefenseTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.AirDefenseAlertTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.InterceptDebrisProfileDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.MissilePartCategoryDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.MissileSizeClassDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.HoldFireClassDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.CombatDomainDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.TransferFlightTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
 
 == Champs texte non marqués ignorés (top 40) ==
        2  BuildingProperties.storageGroupTag
 
 == Avertissements ==
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\ThingDef\AmmoBackpackDefs.xml
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\JobDef\JobDefs_CE.xml
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\WorkGiverDef\JobDefs_CE.xml
   Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\MVCF.ModDef\MVCF.xml
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : Keyed\AmmoBackpack.xml

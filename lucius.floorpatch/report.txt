@@ -1,15 +1,14 @@
-﻿Mod : Flooring floor patches [lucius.floorpatch]  — version jeu 1.6
-Entrées defs : 1557, Keyed : 0
-Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Flooring Floors, Biomes! Caverns, Biomes! Fossils, FEB's Biopunk Livestock, Vanilla Recycling Expanded, [TW1.6]幻彩林地 Rainbow forest, Vanilla Factions Expanded - Classical, Alpha Memes
-Note : Fichier ignoré, remplacé par celui d'un dossier prioritaire (même chemin relatif, le jeu n'en lit qu'un) : 1.6\Compatibility\Biomes Caverns\Vanilla\Patches\FlooringFloors_Caverns.xml
-Note : Defs du mod : 1557 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
-Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
+﻿Mod : Flooring floor patches [lucius.floorpatch]  — version jeu 1.7
+Entrées defs : 1902, Keyed : 0
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Flooring Floors, Biomes! Caverns, Biomes! Fossils, FEB's Biopunk Livestock, Vanilla Recycling Expanded, [TW1.6]幻彩林地 Rainbow forest, Vanilla Factions Expanded - Classical, Dark Ages : Beasts and Monsters, Alpha Memes
+Note : Defs du mod : 1902 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 1815 entrées en plus du mod seul
 Note : Aucun dossier Languages/English/Keyed dans le mod.
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
-  1536  TerrainDef
-    21  DesignatorDropdownGroupDef
+  1876  TerrainDef
+    26  DesignatorDropdownGroupDef
 
 == Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
   Biomes! Caverns/MOPatchesForCompat.xml: MedievalOverhaul.PatchOperation_ToggleSettings
@@ -18,8 +17,13 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   XmlExtensions.SettingsMenuDef (mod ks.flooringfloors) : type introuvable, repli sur les champs usuels
   VanillaPlantsExpandedMorePlants.AquaticGrowZoneTerrainsDef (mod biomesteam.biomescore) : type introuvable, repli sur les champs usuels
   BiomeVariantDef (mod biomesteam.biomescaverns) : type introuvable, repli sur les champs usuels
+  BiomesCore.Defs.AvoidTerrainOnGameStartDef (mod biomesteam.biomescaverns) : type introuvable, repli sur les champs usuels
+  BiomesCore.PlantSproutIncidentDef (mod biomesteam.biomescaverns) : type introuvable, repli sur les champs usuels
   VBE.BackgroundImageDef (mod biomesteam.biomescaverns) : type introuvable, repli sur les champs usuels
   ItemProcessor.CombinationDef (mod biomesteam.biomescaverns) : type introuvable, repli sur les champs usuels
+  ProcessorFramework.ProcessDef (mod van.beasts) : type introuvable, repli sur les champs usuels
+  VCE_Fishing.BiomeTempDef (mod van.beasts) : type introuvable, repli sur les champs usuels
+  VCE_Fishing.FishDef (mod van.beasts) : type introuvable, repli sur les champs usuels
   MusicExpanded.ThemeDef (mod biomesteam.biomescaverns) : type introuvable, repli sur les champs usuels
   MusicExpanded.TrackDef (mod biomesteam.biomescaverns) : type introuvable, repli sur les champs usuels
   SeedsPlease.SeedDef (mod biomesteam.biomescaverns) : type introuvable, repli sur les champs usuels
@@ -28,6 +32,10 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : DankPyon_MakeTimberBase (def RecipeDef/BMT_MushroomLog_Make_Planks)
   ParentName introuvable : DankPyon_MakeTimberBase (def RecipeDef/BMT_MushroomLog_Make_PlanksBulk)
   ParentName introuvable : DankPyon_MakeTimberBase (def RecipeDef/BMT_MushroomLog_Make_PlanksBulkExtra)
+  ParentName introuvable : DankPyon_CheeseBase (def ThingDef/DA_MealMufftonCheese)
+  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/DA_PressMufftonCheeseProcess)
+  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/DA_PressGoldfortProcess)
+  ParentName introuvable : VCEF_RawFishBase (def ThingDef/DA_RawTadpole)
   ParentName introuvable : SeedBase (def SeedsPlease.SeedDef/BMT_BrightbellsSeed)
   ParentName introuvable : SeedBase (def SeedsPlease.SeedDef/BMT_GleamcapSeed)
   ParentName introuvable : ExtractSeed (def RecipeDef/BMT_ExtractSeed_Gleamcap)
@@ -41,3 +49,4 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : ExtractSeed (def RecipeDef/BMT_ExtractSeed_RoyalBracket)
   ParentName introuvable : VBE_MixJuiceBase (def RecipeDef/BMT_BlendShimmersmoothie)
   ParentName introuvable : SweetSodaBase (def RecipeDef/BMT_BlendShimmersmoothie)
+  Passes « toutes conditions sauf » limitées à 12 : Alpha Memes (sarg.alphamemes) et les suivants non essayés

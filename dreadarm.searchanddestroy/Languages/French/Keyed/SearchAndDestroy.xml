@@ -1,0 +1,214 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Enable automatic Search and Destroy -->
+  <SD_AutoSearchAndDestroy>TODO</SD_AutoSearchAndDestroy>
+
+  <!-- EN: Opted-in eligible colonists, mechs and ghouls draft and activate Search and Destroy during active threats on their map. Only automatically started drafts are restored afterward. An ordinary order before Search and Destroy is active does not suspend it. Once it is active, or the pawn was automatically drafted, manual orders, manual undrafting or switching it off suspend automatic activation until threats end or the pawn is deliberately drafted again. -->
+  <!-- Contexte: Infobulle -->
+  <SD_AutoSearchAndDestroyTooltip>TODO</SD_AutoSearchAndDestroyTooltip>
+
+  <!-- EN: Auto Search and Destroy -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <SD_Auto_Gizmo_Label>TODO</SD_Auto_Gizmo_Label>
+
+  <!-- EN: Allow this pawn to draft and activate Search and Destroy automatically during active threats on this map. Automatically started drafts are restored afterward. An ordinary order while it is off does not block the first automatic activation. Manual orders, manual undrafting and switching Search and Destroy off take precedence once it is active. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~450 car. (EN: 344) max=450 -->
+  <SD_Auto_Gizmo_Description>TODO</SD_Auto_Gizmo_Description>
+
+  <!-- EN: Automatic search is suspended for the current threat. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~71 car. (EN: 53) max=71 -->
+  <SD_Auto_Gizmo_Suspended>TODO</SD_Auto_Gizmo_Suspended>
+
+  <!-- EN: Search and Destroy for mechs -->
+  <SD_Mechs>TODO</SD_Mechs>
+
+  <!-- EN: Needs Biotech. On by default. Colony mechs you control get the Search and Destroy and Auto Search and Destroy buttons, like colonists, and hunt as far as colonists do. A mech stops hunting as soon as its mechanitor can no longer control it. Turning this off returns mechs to the game's own behavior and hides their buttons. -->
+  <!-- Contexte: Infobulle -->
+  <SD_MechsTooltip>TODO</SD_MechsTooltip>
+
+  <!-- EN: Mech low energy for Auto Search and Destroy: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <SD_MechLowEnergy>TODO</SD_MechLowEnergy>
+
+  <!-- EN: Used only by Auto Search and Destroy, so it is dimmed while that or Search and Destroy for mechs is off; a mech you set hunting yourself keeps hunting. Auto does not draft a mech below this energy, one that is charging or shut down, or one whose control group is set to recharge or dormant self-charge. It undrafts a mech it drafted once its energy falls below this or its group is set to rest, so the mech returns to its control group's work mode. Default 5%, the game's own recharge level for a new control group. -->
+  <!-- Contexte: Infobulle -->
+  <SD_MechLowEnergyTooltip>TODO</SD_MechLowEnergyTooltip>
+
+  <!-- EN: Search and Destroy for ghouls -->
+  <SD_Ghouls>TODO</SD_Ghouls>
+
+  <!-- EN: Needs Anomaly. On by default. Ghouls get the Search and Destroy and Auto Search and Destroy buttons, like colonists. Turning this off returns ghouls to the game's own behavior and hides their buttons. -->
+  <!-- Contexte: Infobulle -->
+  <SD_GhoulsTooltip>TODO</SD_GhoulsTooltip>
+
+  <!-- EN: Hunt insect hives -->
+  <SD_HuntInsectHives>TODO</SD_HuntInsectHives>
+
+  <!-- EN: On by default. Pawns on Search and Destroy also attack awake insect hives they can see, but only when they find no enemy pawn or turret to fight, and they turn to an enemy pawn or turret as soon as one is found. Turning this off leaves hives to your manual attack orders. -->
+  <!-- Contexte: Infobulle -->
+  <SD_HuntInsectHivesTooltip>TODO</SD_HuntInsectHivesTooltip>
+
+  <!-- EN: Adapt weapons during automatic combat -->
+  <SD_AdaptiveWeapons>TODO</SD_AdaptiveWeapons>
+
+  <!-- EN: Requires the updated Simple Sidearms - Reworked. Reconsider carried weapons for the target while respecting pawn preferences and manual choices. -->
+  <!-- Contexte: Infobulle -->
+  <SD_AdaptiveWeaponsTooltip>TODO</SD_AdaptiveWeaponsTooltip>
+
+  <!-- EN: Let ranged pawns move away to shoot -->
+  <SD_RangedDisengagement>TODO</SD_RangedDisengagement>
+
+  <!-- EN: Requires adaptive weapons. Ranged-preferring pawns can make a short move to a reachable firing position away from nearby enemies. If none is available, normal combat continues. -->
+  <!-- Contexte: Infobulle -->
+  <SD_RangedDisengagementTooltip>TODO</SD_RangedDisengagementTooltip>
+
+  <!-- EN: Ranged pawns shoot from where they stand -->
+  <SD_ShootFromPosition>TODO</SD_ShootFromPosition>
+
+  <!-- EN: Off by default. Once a ranged pawn on Search and Destroy can hit its target, it shoots from where it stands instead of walking to cover. Out of range, it still moves until it can hit, to the nearest firing spot, without looking for cover. Ranged disengagement still works. Melee pawns and manual orders are not affected. -->
+  <!-- Contexte: Infobulle -->
+  <SD_ShootFromPositionTooltip>TODO</SD_ShootFromPositionTooltip>
+
+  <!-- EN: Cannot activate Search and Destroy for a downed pawn. -->
+  <SD_Reason_Downed>TODO</SD_Reason_Downed>
+
+  <!-- EN: Search and Destroy (m) -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <SD_Gizmo_Melee_Label>TODO</SD_Gizmo_Melee_Label>
+
+  <!-- EN: Activate search and destroy for a melee pawn. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~61 car. (EN: 45) max=61 -->
+  <SD_Gizmo_Melee_Description>TODO</SD_Gizmo_Melee_Description>
+
+  <!-- EN: Search and Destroy (r) -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <SD_Gizmo_Ranged_Label>TODO</SD_Gizmo_Ranged_Label>
+
+  <!-- EN: Activate search and destroy for a ranged pawn. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~62 car. (EN: 46) max=62 -->
+  <SD_Gizmo_Ranged_Description>TODO</SD_Gizmo_Ranged_Description>
+
+  <!-- EN: Use carried Go-juice on engagement -->
+  <SD_UseGoJuiceOnEngagement>TODO</SD_UseGoJuiceOnEngagement>
+
+  <!-- EN: Off by default. Active Search and Destroy colonists may inject one carried Go-juice after starting a hostile attack; ranged warmup counts, but a threat arriving does not. Active bursts finish first. No drug fetching or restocking. Skips teetotalers, native-ineligible doses and an existing Go-juice high. One attempt until 2,500 ticks pass without another attack start; interrupted attempts are not retried in that engagement. Normal drug risks apply. Manual orders take priority. -->
+  <!-- Contexte: Infobulle -->
+  <SD_UseGoJuiceOnEngagementTooltip>TODO</SD_UseGoJuiceOnEngagementTooltip>
+
+  <!-- EN: Re-enable after manual orders -->
+  <SD_ReEnableAfterManualOrders>TODO</SD_ReEnableAfterManualOrders>
+
+  <!-- EN: Off by default. When a pawn whose auto-tracking was on receives an accepted manual order, auto-tracking turns back on automatically once that manual order and any queued orders have finished. Does not turn it on for pawns that had it switched off with the toggle. -->
+  <!-- Contexte: Infobulle -->
+  <SD_ReEnableAfterManualOrdersTooltip>TODO</SD_ReEnableAfterManualOrdersTooltip>
+
+  <!-- EN: Keep auto-tracking during manual attack orders -->
+  <SD_KeepAutoTrackingDuringManualAttackOrders>TODO</SD_KeepAutoTrackingDuringManualAttackOrders>
+
+  <!-- EN: Off by default. Manual melee and ranged attack orders, including force-attacking doors and other buildings, leave auto-tracking enabled. The manual attack order runs first, and automatic combat resumes after it finishes. Other manual orders still turn auto-tracking off. -->
+  <!-- Contexte: Infobulle -->
+  <SD_KeepAutoTrackingDuringManualAttackOrdersTooltip>TODO</SD_KeepAutoTrackingDuringManualAttackOrdersTooltip>
+
+  <!-- EN: Run and Gun -->
+  <SD_RunAndGun>TODO</SD_RunAndGun>
+
+  <!-- EN: On by default. Drafted pawns with a gun get a Run and Gun button, off for each pawn until you turn it on. With it and Fire at will on, the pawn shoots at enemies it sees while it walks where you sent it, instead of stopping to aim. A manual attack order still stops to shoot. Turning this off hides the button and stops all Run and Gun behavior. -->
+  <!-- Contexte: Infobulle -->
+  <SD_RunAndGunTooltip>TODO</SD_RunAndGunTooltip>
+
+  <!-- EN: Accuracy penalty while moving: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <SD_RunAndGun_Accuracy>TODO</SD_RunAndGun_Accuracy>
+
+  <!-- EN: How much hit chance a shot fired on the move loses. Default 10%. -->
+  <!-- Contexte: Infobulle -->
+  <SD_RunAndGun_AccuracyTooltip>TODO</SD_RunAndGun_AccuracyTooltip>
+
+  <!-- EN: Heavy weapon movement penalty: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <SD_RunAndGun_HeavyMove>TODO</SD_RunAndGun_HeavyMove>
+
+  <!-- EN: Light weapon movement penalty: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <SD_RunAndGun_LightMove>TODO</SD_RunAndGun_LightMove>
+
+  <!-- EN: How much slower a pawn walks while it fires or cools down after a shot on the move. Defaults: 40% for heavy weapons, 10% for light ones. -->
+  <!-- Contexte: Infobulle -->
+  <SD_RunAndGun_MoveTooltip>TODO</SD_RunAndGun_MoveTooltip>
+
+  <!-- EN: Heavy weapons weigh at least: {0} kg -->
+  <!-- Conserver tels quels : {0} -->
+  <SD_RunAndGun_HeavyMass>TODO</SD_RunAndGun_HeavyMass>
+
+  <!-- EN: Weapons this heavy or heavier use the heavy movement penalty. Weapons you set yourself in the weapon list keep your choice. Default 3.4 kg. -->
+  <!-- Contexte: Infobulle -->
+  <SD_RunAndGun_HeavyMassTooltip>TODO</SD_RunAndGun_HeavyMassTooltip>
+
+  <!-- EN: Other factions run and gun -->
+  <SD_RunAndGun_Npcs>TODO</SD_RunAndGun_Npcs>
+
+  <!-- EN: On by default. Humanlike guests, allies and enemies shoot while moving from the start. Your own pawns, colony mechs included, follow their own buttons either way. -->
+  <!-- Contexte: Infobulle -->
+  <SD_RunAndGun_NpcsTooltip>TODO</SD_RunAndGun_NpcsTooltip>
+
+  <!-- EN: Fleeing enemies run and gun: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <SD_RunAndGun_FleeChance>TODO</SD_RunAndGun_FleeChance>
+
+  <!-- EN: The chance, rolled once each time an enemy starts to flee in panic, that it keeps shooting while it runs. Default 100%. -->
+  <!-- Contexte: Infobulle -->
+  <SD_RunAndGun_FleeChanceTooltip>TODO</SD_RunAndGun_FleeChanceTooltip>
+
+  <!-- EN: Off -->
+  <SD_RunAndGun_Off>TODO</SD_RunAndGun_Off>
+
+  <!-- EN: Run and Gun weapons -->
+  <SD_RunAndGun_Weapons>TODO</SD_RunAndGun_Weapons>
+
+  <!-- EN: Heavy -->
+  <SD_RunAndGun_Heavy>TODO</SD_RunAndGun_Heavy>
+
+  <!-- EN: Forbid -->
+  <SD_RunAndGun_Forbid>TODO</SD_RunAndGun_Forbid>
+
+  <!-- EN: Reset -->
+  <SD_RunAndGun_Reset>TODO</SD_RunAndGun_Reset>
+
+  <!-- EN: {0} ({1}) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <SD_RunAndGun_WeaponRow>TODO</SD_RunAndGun_WeaponRow>
+
+  <!-- EN: Run and gun -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <SD_RunAndGun_Gizmo_Label>TODO</SD_RunAndGun_Gizmo_Label>
+
+  <!-- EN: Shoot at enemies in sight while walking where you send this pawn, instead of stopping to aim. Needs Fire at will. Shots are less accurate, and walking slows while firing. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~223 car. (EN: 170) max=223 -->
+  <SD_RunAndGun_Gizmo_Description>TODO</SD_RunAndGun_Gizmo_Description>
+
+  <!-- EN: This weapon is forbidden from Run and Gun in the mod settings. -->
+  <SD_RunAndGun_Forbidden>TODO</SD_RunAndGun_Forbidden>
+
+  <!-- EN: Running and gunning: x{0} -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <SD_RunAndGun_MoveStat>TODO</SD_RunAndGun_MoveStat>
+
+  <!-- EN: Running and gunning: x{0} -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <SD_RunAndGun_AccuracyStat>TODO</SD_RunAndGun_AccuracyStat>
+
+</LanguageData>

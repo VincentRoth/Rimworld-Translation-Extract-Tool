@@ -1,8 +1,16 @@
-﻿Mod : Jewelry [kikohi.jewelry]  — version jeu 1.6
+﻿Mod : Jewelry [kikohi.jewelry]  — version jeu 1.7
 Entrées defs : 90, Keyed : 6
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Achievements Expanded, Vanilla Psycasts Expanded, Gemstones
+Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 6
+Note :   touché : Vanilla Furniture Expanded - Art [vanillaexpanded.vfeart] (11 def(s), xpath : VFE_Pottery)
+Note :   touché : Vanilla Factions Expanded - Empire [oskarpotocki.vfe.empire] (11 def(s), xpath : VFEE_Empire_Royal_Archcount)
+Note :   touché : Dark Ages : Crypts and Tombs [van.dacrypts] (1 def(s), xpath : DA_SkeletonStatue)
+Note :   touché : Protocol Anomaly: Syndicate [ghastly.protocolanomaly] (1 def(s), xpath : Gha_Syndicate_Royal_Duke)
+Note :   touché : Alpha Memes [sarg.alphamemes] (1 def(s), xpath : AM_Pyramid)
+Note :   touché : Hostile Empire Space Faction [geojak.mystuff.hostileempirespacefaction] (1 def(s), xpath : Renegades_Grand_Warlord)
 Note : Defs du mod : 89 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 19 entrées en plus du mod seul
+Note :   aucune clé modifiée sur les defs des mods touchés
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==

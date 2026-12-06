@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Tolerance: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <DMS.GeneOpWindow.Tolerance>TODO</DMS.GeneOpWindow.Tolerance>
+
+  <!-- EN: The operation is certain when the gap between complexity and compatibility is within this tolerance. Operations completed on this tower increase its tolerance. -->
+  <!-- Contexte: Infobulle -->
+  <DMS.GeneOpWindow.ToleranceTip>TODO</DMS.GeneOpWindow.ToleranceTip>
+
+  <!-- EN: Complexity depends on the genes stored in the tower and its linked, powered storage. More genes and heavier gene loads usually raise complexity. -->
+  <!-- Contexte: Infobulle -->
+  <DMS.GeneOpWindow.ComplexityTip>TODO</DMS.GeneOpWindow.ComplexityTip>
+
+  <!-- EN: Compatibility mainly depends on how closely the chosen sources match the genes being processed. Batch size also matters when copying or stripping. -->
+  <!-- Contexte: Infobulle -->
+  <DMS.GeneOpWindow.CompatibilityTip>TODO</DMS.GeneOpWindow.CompatibilityTip>
+
+  <!-- EN: Complexity depends on the genes stored in the tower and its linked, powered storage. More genes and heavier gene loads usually raise complexity. Extra copies of the same gene contribute less.\n\nCompatibility mainly depends on your chosen sources and the genes being processed. For mutations, sources with similar effects match more closely. Copying and stripping also depend on batch size. Stored genes and genes from occupants of linked pods can provide limited support.\n\nCopying, stripping and mutation compare the gap between complexity and compatibility with the tower's tolerance. If the gap is within tolerance, success is guaranteed. The further the gap exceeds tolerance, the lower the chance of success.\n\nTolerance is measured in percentage points. It starts at 2.5 and grows as this tower completes operations. Later gains are smaller, and the upper limit is 22 percentage points.\n\nFor example, with 40% complexity, 35% compatibility and 5 percentage points of tolerance, success is guaranteed. If compatibility falls to 25%, the gap exceeds tolerance by 10 percentage points and the chance of success is about 80%. -->
+  <DMS.GeneOpWindow.InfoText>TODO</DMS.GeneOpWindow.InfoText>
+
+</LanguageData>

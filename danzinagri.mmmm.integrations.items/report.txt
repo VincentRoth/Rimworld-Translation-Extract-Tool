@@ -1,6 +1,6 @@
-﻿Mod : Many Many Many Mods Modularized - Integrations - Items [danzinagri.mmmm.integrations.items]  — version jeu 1.6
+﻿Mod : Many Many Many Mods Modularized - Integrations - Items [danzinagri.mmmm.integrations.items]  — version jeu 1.7
 Entrées defs : 26, Keyed : 3
-Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Factions Expanded - Empire, Vanilla Factions Expanded - Deserters, Alpha Mechs, Vanilla Weapons Expanded, Vanilla Weapons Expanded - Tribal, Vanilla Weapons Expanded - Coilguns, Vanilla Vehicles Expanded, Integrated Implants, ReBuild: Doors and Corners, Alpha Genes, Big and Small - Sapient Animals, Vanilla Brewing Expanded, Alpha Memes, Vanilla Cooking Expanded, Ancient urban ruins, Vanilla Races Expanded - Genie, Vanilla Factions Expanded - Settlers, Vanilla Factions Expanded - Pirates, Vanilla Factions Expanded - Medieval 2, Vanilla Factions Expanded - Classical, Vanilla Apparel Expanded — Accessories, Alpha Crafts, Vanilla Plants Expanded - More Plants, Vanilla Factions Expanded - Insectoids 2, Cat's Boots and Gloves, Vanilla Armour Expanded, Dragons Descent, Big and Small - Framework, Vanilla Genetics Expanded, Alpha Animals, Dragon Genetics, Biomes! Prehistoric, Vanilla Apparel Expanded, Progression: Attire, Progression: Kitchen, Vanilla Factions Expanded - Tribals, Fortified Features Framework, Expanded Prosthetics and Organ Engineering - Forked, Vanilla Weapons Expanded - Frontier, EBSG Framework, Vanilla Plants Expanded, Vanilla Cooking Expanded - Sushi, Royal Thrumbos (Continued), WarCasket Expanded, Eventide Warcasket, Shipcracker Warcasket, Toxin Warcasket
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Factions Expanded - Empire, Vanilla Factions Expanded - Deserters, Alpha Mechs, Vanilla Weapons Expanded, Vanilla Weapons Expanded - Tribal, Vanilla Weapons Expanded - Coilguns, Vanilla Vehicles Expanded, Integrated Implants, ReBuild: Doors and Corners, Alpha Genes, Big and Small - Sapient Animals, Vanilla Brewing Expanded, Alpha Memes, Vanilla Cooking Expanded, Ancient urban ruins, Vanilla Races Expanded - Genie, Vanilla Factions Expanded - Settlers, Vanilla Factions Expanded - Pirates, Vanilla Factions Expanded - Medieval 2, Vanilla Factions Expanded - Classical, Vanilla Apparel Expanded — Accessories, Alpha Crafts, Vanilla Plants Expanded - More Plants, Vanilla Factions Expanded - Insectoids 2, Cat's Boots and Gloves, Vanilla Armour Expanded, Dragons Descent, Dark Ages : Beasts and Monsters, Big and Small - Framework, Vanilla Genetics Expanded, Alpha Animals, Dragon Genetics, Biomes! Prehistoric, Vanilla Apparel Expanded, Progression: Attire, Progression: Kitchen, Vanilla Factions Expanded - Tribals, Fortified Features Framework, Expanded Prosthetics and Organ Engineering - Forked, Vanilla Weapons Expanded - Frontier, EBSG Framework, Vanilla Plants Expanded, Vanilla Cooking Expanded - Sushi, Royal Thrumbos (Continued), Anima Animals Combined (Continued), WarCasket Expanded, Eventide Warcasket, Shipcracker Warcasket, Toxin Warcasket
 Note : Defs du mod : 26 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 26 entrées en plus du mod seul
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
@@ -50,11 +50,21 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   VanillaMemesExpanded.SupportedDrinksForPreceptDefs (mod oskarpotocki.vfe.pirates) : type introuvable, repli sur les champs usuels
   VanillaCookingExpandedVariety.BlacklistedIngredientDefs (mod sarg.alphacrafts) : type introuvable, repli sur les champs usuels
   VanillaCookingExpandedVariety.BlacklistedFoodDefs (mod sarg.alphacrafts) : type introuvable, repli sur les champs usuels
+  ProcessorFramework.ProcessDef (mod van.beasts) : type introuvable, repli sur les champs usuels
   VBE.BackgroundImageDef (mod biomesteam.biomesprehistoric) : type introuvable, repli sur les champs usuels
   RimBees.BeeCombinationDef (mod vanillaexpanded.vgeneticse) : type introuvable, repli sur les champs usuels
   RimBees.BeeListDef (mod vanillaexpanded.vgeneticse) : type introuvable, repli sur les champs usuels
-  ProcessorFramework.ProcessDef (mod ferny.progressionkitchen) : type introuvable, repli sur les champs usuels
+  Fortified.AirDefenseTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.AirDefenseAlertTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.InterceptDebrisProfileDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.MissilePartCategoryDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.MissileSizeClassDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.HoldFireClassDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.CombatDomainDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.TransferFlightTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
   XmlExtensions.SettingsMenuDef (mod vat.epoeforked) : type introuvable, repli sur les champs usuels
+  VSE.Expertise.ExpertiseDef (mod sarg.alphacrafts) : type introuvable, repli sur les champs usuels
+  ProcessorFramework.ProcessDef (mod ferny.progressionkitchen) : type introuvable, repli sur les champs usuels
 
 == Avertissements ==
   ParentName introuvable : VFE_MechanoidWalker (def ThingDef/VFE_Mech_Aura)
@@ -146,7 +156,9 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_556x45mmNATO_SSAAP)
   ParentName introuvable : VWEL_Bullet_LaserGeneric (def ThingDef/VWEP_Bullet_WarcasketSalvagedLaserEradicator)
   ParentName introuvable : VWEL_Bullet_LaserGeneric (def ThingDef/VWEL_Bullet_LaserRifle)
-  ParentName introuvable : ROM_RawCHFoodBase (def ThingDef/GR_ROM_RawCHFood_FormlessMeat)
+  ParentName introuvable : DankPyon_CheeseBase (def ThingDef/DA_MealMufftonCheese)
+  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/DA_PressMufftonCheeseProcess)
+  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/DA_PressGoldfortProcess)
   ParentName introuvable : RB_ResearchPapersBase (def ThingDef/RB_ResearchPapersBaseGenetic)
   ParentName introuvable : RB_BeeBase (def ThingDef/RB_OrganicBeeBase)
   ParentName introuvable : RB_BeeBase (def ThingDef/RB_CattleBeeBase)
@@ -191,3 +203,5 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : VRE_EvolutionGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_MechanoidRendingClaws)
   ParentName introuvable : VRE_MutationGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_EcholocativeFeedbackLoop)
   ParentName introuvable : VRE_MutationGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_PhotosensitiveExoskeleton)
+  ParentName introuvable : BiomesCore_SaltWaterAnimal (def ThingDef/AA_Fangsquid)
+  Passes « toutes conditions sauf » limitées à 12 : ponpeco.ponpecopajamas [non installé] et les suivants non essayés

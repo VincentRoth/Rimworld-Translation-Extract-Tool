@@ -1,6 +1,6 @@
-﻿Mod : Progression: Agriculture [ferny.progressionagriculture]  — version jeu 1.6
+﻿Mod : Progression: Agriculture [ferny.progressionagriculture]  — version jeu 1.7
 Entrées defs : 23, Keyed : 27
-Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Plants Expanded - More Plants, Vanilla Cooking Expanded, ReGrowth 2, Vanilla Furniture Expanded - Farming, Biomes! Core, Vanilla Races Expanded - Insector, Vanilla Factions Expanded - Settlers, Vanilla Factions Expanded - Pirates, Vanilla Factions Expanded - Insectoids 2, Vanilla Factions Expanded - Empire, Vanilla Factions Expanded - Deserters, Vanilla Factions Expanded - Classical, Save Our Ship 2, Alpha Genes, Vanilla Plants Expanded - Mushrooms, Gulden Biome (Continued), Vanilla Factions Expanded - Tribals, Vanilla Plants Expanded - Succulents, Ancient hydroponic farm facilities, Vanilla Factions Expanded - Medieval 2, Vanilla Furniture Expanded, Alpha Biomes, Big and Small - Framework, Ancient urban ruins, Dragons Descent, New Anomaly Threats, Vanilla Gravship Expanded - Chapter 1, Vanilla Plants Expanded - Flowers, Vanilla Outposts Expanded, Progression: Furniture, Vanilla Plants Expanded, Vanilla Brewing Expanded - Coffees and Teas, Forsaken Faction For Alpha Genes, Progression: Scenarios
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Plants Expanded - More Plants, Vanilla Cooking Expanded, ReGrowth 2, Vanilla Furniture Expanded - Farming, Biomes! Core, Vanilla Races Expanded - Insector, Vanilla Factions Expanded - Settlers, Vanilla Factions Expanded - Pirates, Vanilla Factions Expanded - Mechanoids, Vanilla Factions Expanded - Insectoids 2, Vanilla Factions Expanded - Empire, Vanilla Factions Expanded - Deserters, Vanilla Factions Expanded - Classical, Save Our Ship 2, Alpha Genes, Vanilla Plants Expanded - Mushrooms, Gulden Biome (Continued), Vanilla Factions Expanded - Tribals, Vanilla Plants Expanded - Succulents, Ancient hydroponic farm facilities, Vanilla Factions Expanded - Medieval 2, Vanilla Furniture Expanded, Alpha Biomes, Big and Small - Framework, Ancient urban ruins, Dragons Descent, New Anomaly Threats, Vanilla Gravship Expanded - Chapter 1, Vanilla Plants Expanded - Flowers, Vanilla Outposts Expanded, Progression: Furniture, Vanilla Plants Expanded, Vanilla Brewing Expanded - Coffees and Teas, Forsaken Faction For Alpha Genes, Progression: Scenarios
 Note : Defs du mod : 18 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 5
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 6 entrées en plus du mod seul
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
@@ -33,12 +33,16 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   Ancient urban ruins/Weapons_Guns.xml: CombatExtended.PatchOperationMakeGunCECompatible
   New Anomaly Threats/Weapons_RustedGuns.xml: CombatExtended.PatchOperationMakeGunCECompatible
   New Anomaly Threats/Weapons_RustedTurrets.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Progression: Agriculture/regrowth medieval overhaul patch.xml: MedievalOverhaul.PatchOperation_ToggleSettings
 
 == Types de def introuvables (DLL absente ?) ==
   AchievementsExpanded.AchievementTabDef (mod vanillaexpanded.vcooke) : type introuvable, repli sur les champs usuels
   AchievementsExpanded.AchievementDef (mod vanillaexpanded.vcooke) : type introuvable, repli sur les champs usuels
   VSE.Expertise.ExpertiseDef (mod vanillaexpanded.vcooke) : type introuvable, repli sur les champs usuels
   VanillaMemesExpanded.SupportedDrinksForPreceptDefs (mod oskarpotocki.vfe.pirates) : type introuvable, repli sur les champs usuels
+  ItemProcessor.CombinationDef (mod oskarpotocki.vfe.mechanoid) : type introuvable, repli sur les champs usuels
+  VanillaFurnitureExpanded.ConfigurableSpawnerDef (mod oskarpotocki.vfe.mechanoid) : type introuvable, repli sur les champs usuels
+  VFECore.ExpandableProjectileDef (mod oskarpotocki.vfe.mechanoid) : type introuvable, repli sur les champs usuels
   VREAndroids.AndroidConvertableGenesDef (mod sarg.alphagenes) : type introuvable, repli sur les champs usuels
   VREAndroids.AndroidGeneDef (mod sarg.alphagenes) : type introuvable, repli sur les champs usuels
   GeneticRim.ExtractableAnimalsList (mod pphhyy.guldennew) : type introuvable, repli sur les champs usuels
@@ -52,6 +56,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   CombatExtended.AmmoSetDef (mod xmb.ancienturbanruins.mo) : type introuvable, repli sur les champs usuels
   CombatExtended.AmmoDef (mod xmb.ancienturbanruins.mo) : type introuvable, repli sur les champs usuels
   VSEWW.RewardDef (mod gogatio.newanomalythreats) : type introuvable, repli sur les champs usuels
+  RimWar.RimWarDef (mod oskarpotocki.vfe.mechanoid) : type introuvable, repli sur les champs usuels
   FactionColonies.BiomeResourceDef (mod sarg.alphabiomes) : type introuvable, repli sur les champs usuels
 
 == Champs texte non marqués ignorés (top 40) ==
@@ -62,6 +67,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
 == Avertissements ==
   ParentName introuvable : VWEL_Bullet_LaserGeneric (def ThingDef/VWEP_Bullet_WarcasketSalvagedLaserEradicator)
   ParentName introuvable : VWEL_Bullet_LaserGeneric (def ThingDef/VWEL_Bullet_LaserRifle)
+  ParentName introuvable : LWM_DeepStorage (def ThingDef/VFE_MechanoidLiquidFreezer)
   ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AG_WorkerDroidHead)
   ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AG_ServantDroidHead)
   ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AG_KillerDroidHead)

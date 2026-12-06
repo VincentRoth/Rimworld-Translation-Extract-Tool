@@ -82,13 +82,6 @@
   <!-- Contexte: Infobulle -->
   <VF_DiagonalVehicleRenderingTooltip>Les véhicules qui le permettent s'affichent en diagonale quand ils sont orientés en diagonale (nord-est, sud-est, sud-ouest, nord-ouest)</VF_DiagonalVehicleRenderingTooltip>
 
-  <!-- EN: Full Vehicle Pathing -->
-  <VF_FullVehiclePathing>Chemins sur tout le véhicule</VF_FullVehiclePathing>
-
-  <!-- EN: Use the entire hitbox of the vehicle when determining shortest path. Vehicle will still be constrained by its size. -->
-  <!-- Contexte: Infobulle -->
-  <VF_FullVehiclePathingTooltip>Utilise toute l'emprise du véhicule pour calculer le chemin le plus court. Le véhicule reste contraint par sa taille.</VF_FullVehiclePathingTooltip>
-
   <!-- EN: Smooth Vehicle Paths -->
   <VF_SmoothVehiclePathing>Chemins lissés</VF_SmoothVehiclePathing>
 
@@ -96,12 +89,12 @@
   <!-- Contexte: Infobulle -->
   <VF_SmoothVehiclePathingTooltip>Ajoute un coût de « virage » aux chemins des véhicules, pour éviter les zigzags inutiles du chemin le plus court.</VF_SmoothVehiclePathingTooltip>
 
-  <!-- EN: Hierarchal Pathfinding -->
-  <VF_HierarchalPathfinding>Recherche de chemin hiérarchique</VF_HierarchalPathfinding>
+  <!-- EN: Use Hand Brakes -->
+  <VF_UseHandBrakes>TODO</VF_UseHandBrakes>
 
-  <!-- EN: Use HPA* instead of A* for faster pathfinding. Sacrifices a small amount of pathfinding accuracy for substantially faster pathfinding across large distances. -->
+  <!-- EN: Vehicles will apply hand brakes when signaled to stop, decelerating faster at the cost of some health. -->
   <!-- Contexte: Infobulle -->
-  <VF_HierarchalPathfindingTooltip>Utilise HPA* au lieu de A* pour une recherche de chemin plus rapide. Sacrifie un peu de précision pour une recherche bien plus rapide sur de longues distances.</VF_HierarchalPathfindingTooltip>
+  <VF_UseHandBrakesTooltip>TODO</VF_UseHandBrakesTooltip>
 
   <!-- EN: Ignore Biomes on Roads -->
   <VF_RoadBiomeCostPathing>Ignorer les biomes sur les routes</VF_RoadBiomeCostPathing>
@@ -116,6 +109,16 @@
   <!-- EN: Allows vehicle related jobs to allow more than 1 pawn to reserve and work on it. Max allowed pawns determined by modders. -->
   <!-- Contexte: Infobulle -->
   <VF_MultiplePawnsPerJobTooltip>Permet à plus d'un personnage de réserver et d'effectuer une même tâche sur un véhicule. Le maximum est fixé par les créateurs de mods.</VF_MultiplePawnsPerJobTooltip>
+
+  <!-- EN: Use Burst -->
+  <VF_UseBurstLib>TODO</VF_UseBurstLib>
+
+  <!-- EN: Load external burst library for better performance. -->
+  <!-- Contexte: Infobulle -->
+  <VF_UseBurstLibTooltip>TODO</VF_UseBurstLibTooltip>
+
+  <!-- EN: RimWorld crashed while attempting to load Vehicle Framework's external burst library.  It has been disabled to prevent further crashes, but can re-enabled from the mod settings.  This won't affect gameplay, the external burst library is only for performance. -->
+  <VF_BurstDisabledFromCrash>TODO</VF_BurstDisabledFromCrash>
 
   <!-- EN: Graphics -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
@@ -178,7 +181,8 @@
   <!-- Contexte: Infobulle -->
   <VF_FishingSkillTooltip>Expérience gagnée en pêchant depuis un bateau</VF_FishingSkillTooltip>
 
-  <!-- EN: Air -->
+  <!-- EN: Aerial -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Air -->
   <VF_AerialVehicles>Air</VF_AerialVehicles>
 
   <!-- EN: Draw Landing Spot -->
@@ -265,5 +269,13 @@
   <!-- EN: When any upgrade is applied that comes with a pattern or draw color, the previous paint job will be overridden. -->
   <!-- Contexte: Infobulle -->
   <VF_OverrideDrawColorTooltip>Quand une amélioration apporte un motif ou une couleur, la peinture précédente est remplacée.</VF_OverrideDrawColorTooltip>
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <VF_FullVehiclePathing>Chemins sur tout le véhicule</VF_FullVehiclePathing> EN: Full Vehicle Pathing -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <VF_FullVehiclePathingTooltip>Utilise toute l'emprise du véhicule pour calculer le chemin le plus court. Le véhicule reste contraint par sa taille.</VF_FullVehiclePathingTooltip> EN: Use the entire hitbox of the vehicle when determining shortest path. Vehicle will still be constrained by its size. -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <VF_HierarchalPathfinding>Recherche de chemin hiérarchique</VF_HierarchalPathfinding> EN: Hierarchal Pathfinding -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <VF_HierarchalPathfindingTooltip>Utilise HPA* au lieu de A* pour une recherche de chemin plus rapide. Sacrifie un peu de précision pour une recherche bien plus rapide sur de longues distances.</VF_HierarchalPathfindingTooltip> EN: Use HPA* instead of A* for faster pathfinding. Sacrifices a small amount of pathfinding accuracy for substantially faster pathfinding across large distances. -->
 
 </LanguageData>

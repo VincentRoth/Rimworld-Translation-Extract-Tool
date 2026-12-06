@@ -1,4 +1,4 @@
-﻿Mod : The Dead Man's Switch - Motorized [aoba.deadmanswitch.motorized]  — version jeu 1.6
+﻿Mod : The Dead Man's Switch - Motorized [aoba.deadmanswitch.motorized]  — version jeu 1.7
 Entrées defs : 190, Keyed : 0
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Engine Industries, RimThunder - Core, The Dead Man's Switch - AncientCorps
 Note : Defs du mod : 184 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
@@ -19,38 +19,50 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
     12  RecipeDef
 
 == Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  The Dead Man's Switch/DeployableTurret_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   The Dead Man's Switch/Security_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  The Dead Man's Switch/BullHound_Mounted_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   The Dead Man's Switch/CiviGuns_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   The Dead Man's Switch/MiliGunsGatling_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   The Dead Man's Switch/MiliGunsHeavy_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   The Dead Man's Switch/MiliGunsLight_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   The Dead Man's Switch/MiliGunsMounted_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  The Dead Man's Switch/MiliGunsOneUse_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   The Dead Man's Switch/MiliGuns_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   The Dead Man's Switch - AncientCorps/Guns_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
 
 == Types de def introuvables (DLL absente ?) ==
-  VEF.Planet.HireableFactionDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
+  Fortified.AirDefenseTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.AirDefenseAlertTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.InterceptDebrisProfileDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.MissilePartCategoryDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.MissileSizeClassDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.HoldFireClassDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.CombatDomainDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.TransferFlightTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
   CombatExtended.AmmoSetDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
   CombatExtended.AmmoDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
   VREAndroids.AndroidGeneDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
   FactionLanguages.DialectDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
+  FactionTerritories2.BuildingDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
+  FactionTerritories2.FactionDispositionDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
 
 == Champs texte non marqués ignorés (top 40) ==
-     126  FireMode.texPath
-     120  VehicleComponentProperties.tags
-     114  VehicleTurret.key
-      96  SubSoundDef.name
-      60  VehicleTurretDef.gizmoIconTexPath
-      48  UpgradeNode.key
-      48  UpgradeNode.icon
-      42  VehicleTurret.parentKey
-      30  VehicleRole.key
-      30  TurretUpgrade.removeTurrets
-      24  UpgradeNode.disableIfUpgradeNodesEnabled
-      20  CETurretDataDefModExtension.ammoSet
-      18  RoleUpgrade.key
-      12  UpgradeNode.label
-      12  UpgradeNode.disableIfUpgradeNodeEnabled
+      40  VehicleComponentProperties.tags
+      40  FireMode.texPath
+      38  VehicleTurret.key
+      32  SubSoundDef.name
+      20  VehicleTurretDef.gizmoIconTexPath
+      16  UpgradeNode.key
+      16  UpgradeNode.icon
+      14  VehicleTurret.parentKey
+      10  VehicleRole.key
+      10  TurretUpgrade.removeTurrets
+      10  CETurretDataDefModExtension.ammoSet
+       8  UpgradeNode.disableIfUpgradeNodesEnabled
+       6  RoleUpgrade.key
+       4  UpgradeNode.label
+       4  UpgradeNode.disableIfUpgradeNodeEnabled
 
 == Avertissements ==
   ParentName introuvable : BaseExplosiveBullet (def ThingDef/Base60mmMortarShell_DF)
@@ -60,6 +72,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : BaseFlamethrowerBullet (def ThingDef/Bullet_DMS_Flamethrower_Napalm)
   ParentName introuvable : BaseFlamethrowerBullet (def ThingDef/Bullet_DMS_Flamethrower_Prometheum)
   ParentName introuvable : BaseFlamethrowerBullet (def ThingDef/Bullet_DMS_Flamethrower_Bioferrite)
+  ParentName introuvable : BaseExplosiveBullet (def ThingDef/DMS_Bullet_GravekeeperStugna_CE)
   ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_Gecko_FlameTurret)
   ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_Iguana_SubMachineGun)
   ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_SubTurret_127Gatling)

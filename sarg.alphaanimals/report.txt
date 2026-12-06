@@ -1,11 +1,13 @@
-﻿Mod : Alpha Animals [sarg.alphaanimals]  — version jeu 1.6
-Entrées defs : 5685, Keyed : 218
-Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Psycasts Expanded, Biomes! Islands, Vanilla Factions Expanded - Insectoids 2, Vanilla Achievements Expanded, Vanilla Storytellers Expanded - Winston Waves, Alpha Biomes, Vanilla Factions Expanded - Mechanoids, Vanilla Races Expanded - Insector
+﻿Mod : Alpha Animals [sarg.alphaanimals]  — version jeu 1.7
+Entrées defs : 5775, Keyed : 218
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Psycasts Expanded, Biomes! Islands, Vanilla Factions Expanded - Insectoids 2, Vanilla Achievements Expanded, Vanilla Storytellers Expanded - Winston Waves, Vanilla Ranching Expanded, Alpha Biomes, Vanilla Animals Expanded — Waste Animals, Vanilla Factions Expanded - Mechanoids, Vanilla Races Expanded - Insector, Vanilla Animals Expanded
 Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 2
 Note :   touché : Vanilla Gravship Expanded - Chapter 2 [vanillaexpanded.gravship2] (6 def(s), xpath : VGE_Exohive)
 Note :   touché : Vanilla Quests Expanded - Cryptoforge [vanillaquestsexpanded.cryptoforge] (2 def(s), xpath : VQE_IceCrawler)
-Note : Defs du mod : 5685 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
-Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 632 entrées en plus du mod seul
+Note : Defs du mod : 5775 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 722 entrées en plus du mod seul
+Note : Clés hors listes au texte différent selon une condition (le texte « mod seul » est gardé) : 1
+Note : Variante « avec Vanilla Ranching Expanded (vanillaexpanded.ranching) » : 1 clés au texte différent, 0 propres à cette variante -> Variantes\vanillaexpanded.ranching
 Note :   aucune clé modifiée sur les defs des mods touchés
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
@@ -20,17 +22,21 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
     68  BodyPartDef
     51  RecipeDef
     50  AbilityDef
+    40  VEF.AnimalGenes.AnimalGeneDef
+    34  VEF.AnimalGenes.FeratypeDef
     27  ToolCapacityDef
     24  BodyPartGroupDef
     24  ThoughtDef
     18  IncidentDef
     16  VanillaPsycastsExpanded.PsycasterPathDef
     14  VSEWW.RewardDef
+    12  VEF.AnimalGenes.FeratypeFamilyDef
     10  GeneDef
      8  FactionDef
      8  TerrainDef
      8  MentalStateDef
      4  GameConditionDef
+     4  VEF.AnimalGenes.AnimalGeneFamilyTagDef
      3  LifeStageDef
      2  InteractionDef
      2  JobDef
@@ -44,9 +50,11 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
 == Types de def introuvables (DLL absente ?) ==
   VanillaPlantsExpandedMorePlants.AquaticGrowZoneTerrainsDef (mod biomesteam.biomescore) : type introuvable, repli sur les champs usuels
   BiomeVariantDef (mod biomesteam.biomesislands) : type introuvable, repli sur les champs usuels
+  AlphaMemes.RanchAnimalsDef (mod vanillaexpanded.ranching) : type introuvable, repli sur les champs usuels
   ItemProcessor.CombinationDef (mod oskarpotocki.vfe.mechanoid) : type introuvable, repli sur les champs usuels
   VanillaFurnitureExpanded.ConfigurableSpawnerDef (mod oskarpotocki.vfe.mechanoid) : type introuvable, repli sur les champs usuels
   VFECore.ExpandableProjectileDef (mod oskarpotocki.vfe.mechanoid) : type introuvable, repli sur les champs usuels
+  GeneticRim.ExtractableAnimalsList (mod vanillaexpanded.ranching) : type introuvable, repli sur les champs usuels
   FactionColonies.BiomeResourceDef (mod sarg.alphabiomes) : type introuvable, repli sur les champs usuels
   RimWar.RimWarDef (mod oskarpotocki.vfe.mechanoid) : type introuvable, repli sur les champs usuels
   VSE.Expertise.ExpertiseDef (mod vanillaexpanded.gravship) : type introuvable, repli sur les champs usuels
@@ -80,7 +88,6 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
        8  CompProperties_Metamorphosis.pawnToTurnInto
        8  CompProperties_Metamorphosis.reportString
        7  RewardDef.texPath
-       6  CompProperties_InitialHediff.hediffname
        6  CompProperties_ThoughtEffecter.thoughtDef
        6  CompProperties_ThoughtEffecter.thoughtDefWhenSuffering
        6  CompProperties_GasProducer.gasType
@@ -95,6 +102,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
        4  CompProperties_GraphicByTerrain.terrains
        4  CompProperties_GraphicByTerrain.suffix
        4  CompProperties_GraphicByTerrain.hediffToApply
+       4  CompProperties_GraphicByTerrain.waterSuffix
 
 == Avertissements ==
   ParentName introuvable : StoneBridgeBase (def TerrainDef/VFEArch_BridgeCoral)

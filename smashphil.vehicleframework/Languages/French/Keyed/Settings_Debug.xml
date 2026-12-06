@@ -50,13 +50,6 @@
   <!-- Contexte: Infobulle -->
   <VF_DevMode_DebugLoggingTooltip>Active l'écriture de messages contenant des valeurs et informations utiles pour déboguer les véhicules. À n'utiliser que pour créer un add-on de véhicule.</VF_DevMode_DebugLoggingTooltip>
 
-  <!-- EN: Debug PathCost Recalculation Logging -->
-  <VF_DevMode_DebugPathCostRecalculationLogging>Journal du recalcul des coûts de chemin</VF_DevMode_DebugPathCostRecalculationLogging>
-
-  <!-- EN: Log summary of path cost change for all vehicles affected by region dirtying. -->
-  <!-- Contexte: Infobulle -->
-  <VF_DevMode_DebugPathCostRecalculationLoggingTooltip>Journalise un résumé des changements de coût de chemin pour tous les véhicules touchés par une région modifiée.</VF_DevMode_DebugPathCostRecalculationLoggingTooltip>
-
   <!-- EN: Log Thread Activity -->
   <VF_DevMode_LogThreadActivity>Journal de l'activité des threads</VF_DevMode_LogThreadActivity>
 
@@ -168,5 +161,9 @@
   <!-- EN: Draws Pathfinder search as it opens and closes nodes searching for a path.  Will also show chunk search if Hierarchal Pathfinding is enabled. Pathfinder is intentionally slowed down in order to clearly show the process, as the async search is too fast in most cases to view. -->
   <!-- Contexte: Infobulle -->
   <VF_DevMode_DebugDrawPathfinderSearchTooltip>Affiche la recherche de chemin à mesure qu'elle ouvre et ferme des nœuds. Montre aussi la recherche par blocs si la recherche hiérarchique est activée. La recherche est volontairement ralentie pour bien montrer le processus, la recherche asynchrone étant en général trop rapide pour être suivie.</VF_DevMode_DebugDrawPathfinderSearchTooltip>
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <VF_DevMode_DebugPathCostRecalculationLogging>Journal du recalcul des coûts de chemin</VF_DevMode_DebugPathCostRecalculationLogging> EN: Debug PathCost Recalculation Logging -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <VF_DevMode_DebugPathCostRecalculationLoggingTooltip>Journalise un résumé des changements de coût de chemin pour tous les véhicules touchés par une région modifiée.</VF_DevMode_DebugPathCostRecalculationLoggingTooltip> EN: Log summary of path cost change for all vehicles affected by region dirtying. -->
 
 </LanguageData>
