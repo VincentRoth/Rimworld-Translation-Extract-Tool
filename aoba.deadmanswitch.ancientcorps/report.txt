@@ -1,41 +1,47 @@
-﻿Mod : The Dead Man's Switch - AncientCorps [aoba.deadmanswitch.ancientcorps]  — version jeu 1.6
-Entrées defs : 829, Keyed : 46
+﻿Mod : The Dead Man's Switch - AncientCorps [aoba.deadmanswitch.ancientcorps]  — version jeu 1.7
+Entrées defs : 975, Keyed : 60
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Ancient urban ruins, Elite Bionics Framework, Vanilla Vehicles Expanded, The Dead Man's Switch - MobileDragoon, Cinders of the Embergarden, RimThunder - Core, Vanilla Weapons Expanded - Heavy Weapons
-Note : Defs du mod : 811 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Defs du mod : 957 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 94 entrées en plus du mod seul
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
-   342  PawnKindDef
-   314  ThingDef
+   360  PawnKindDef
+   341  ThingDef
+    56  Fortified.CompanyDef
     42  BodyDef
-    27  AncientCorps.CompanyDef
+    25  Fortified.ReadinessDef
     25  SitePartDef
-    12  AbilityDef
-    12  RecipeDef
+    21  HediffDef
+    18  AbilityDef
+    15  QuestScriptDef
+    15  RecipeDef
+    12  WorldObjectDef
     10  RulePackDef
-    10  QuestScriptDef
      7  FactionDef
+     6  Fortified.HuntdownDef
      5  BackstoryDef
-     4  WorldObjectDef
      4  CombatExtended.AmmoDef
      3  ColorDef
-     3  HediffDef
      2  BossgroupDef
      2  ConceptDef
      1  SongDef
      1  TerrainDef
      1  MapGeneratorDef
+     1  Fortified.Structures.StructureAugmentDef
      1  ThingCategoryDef
      1  CombatExtended.AmmoSetDef
 
 == Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  The Dead Man's Switch/DeployableTurret_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   The Dead Man's Switch/Security_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  The Dead Man's Switch/BullHound_Mounted_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   The Dead Man's Switch/CiviGuns_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   The Dead Man's Switch/MiliGunsGatling_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   The Dead Man's Switch/MiliGunsHeavy_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   The Dead Man's Switch/MiliGunsLight_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   The Dead Man's Switch/MiliGunsMounted_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  The Dead Man's Switch/MiliGunsOneUse_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   The Dead Man's Switch/MiliGuns_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Ancient urban ruins/InventoryStockGroup.xml: AncientMarket_Libraray.PatchOperationConditionModSetting
   Ancient urban ruins/PatchesReplace.xml: AncientMarket_Libraray.PatchOperationConditionModSetting
@@ -55,10 +61,20 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   The Dead Man's Switch - AncientCorps/Guns_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
 
 == Types de def introuvables (DLL absente ?) ==
+  Fortified.AirDefenseTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.AirDefenseAlertTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.InterceptDebrisProfileDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.MissilePartCategoryDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.MissileSizeClassDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.HoldFireClassDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.CombatDomainDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.TransferFlightTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
   CombatExtended.AmmoSetDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
   CombatExtended.AmmoDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
   VREAndroids.AndroidGeneDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
   FactionLanguages.DialectDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
+  FactionTerritories2.BuildingDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
+  FactionTerritories2.FactionDispositionDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
   CombatExtended.AmmoCategoryDef (mod xmb.ancienturbanruins.mo) : type introuvable, repli sur les champs usuels
   AlienRace.ThingDef_AlienRace (mod aoba.exosuit.framework) : type introuvable, repli sur les champs usuels
   FacialAnimation.FaceAnimationDef (mod breadmo.cinders) : type introuvable, repli sur les champs usuels
@@ -77,25 +93,25 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   FacialAnimation.SkinTypeDef (mod breadmo.cinders) : type introuvable, repli sur les champs usuels
   AlienRace.RaceSettings (mod breadmo.cinders) : type introuvable, repli sur les champs usuels
   rjw.RaceGroupDef (mod breadmo.cinders) : type introuvable, repli sur les champs usuels
+  Exosuit.CE.NPCAmmoPresetDef (mod aoba.deadmanswitch.mobiledragoon) : type introuvable, repli sur les champs usuels
 
 == Champs texte non marqués ignorés (top 40) ==
-      58  SymbolDef.color
       54  FFF_Element_PawnGroup.lordTag
-      48  StructureLayoutDef.roofGrid
-      48  StructureLayoutDef.terrainGrid
-      48  StructureLayoutDef.tags
-      48  StructureLayoutDef.modRequirements
-      26  SymbolDef.pawnKindDef
-      26  SymbolDef.faction
-      16  StructureLayoutDef.terrainColorGrid
-      10  MechWeaponExtension.UsableWeaponTags
+      48  FFF_StructureDef.tags
+      12  MechWeaponExtension.UsableWeaponTags
+      12  GenStep_FFFStructureGen.useTag
+      12  FFF_SatelliteScatter.tag
+      10  MechWeaponExtension.BypassUsableWeapons
       10  GenStep_FFFStructureGen.symbolResolvers
+      10  DMS_GenStep_ScatterStructures.tag
        8  GenStep_FFFStructureGen.filthTypes
        6  SubSoundDef.name
+       4  CompProperties_AlertEffector.listenSignal
        4  AmmoOption.iconPath
        2  CompProperties_ActiveProtectionSystem.interceptThings
+       2  CompProperties_AlertScanner.signalString
        2  VerbProperties.commandIcon
-       2  SymbolDef.replacementDef
+       2  StructureAugmentDef.targetTags
 
 == Avertissements ==
   ParentName introuvable : BaseExplosiveBullet (def ThingDef/Base60mmMortarShell_DF)
@@ -105,6 +121,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : BaseFlamethrowerBullet (def ThingDef/Bullet_DMS_Flamethrower_Napalm)
   ParentName introuvable : BaseFlamethrowerBullet (def ThingDef/Bullet_DMS_Flamethrower_Prometheum)
   ParentName introuvable : BaseFlamethrowerBullet (def ThingDef/Bullet_DMS_Flamethrower_Bioferrite)
+  ParentName introuvable : BaseExplosiveBullet (def ThingDef/DMS_Bullet_GravekeeperStugna_CE)
   ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_Gecko_FlameTurret)
   ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_Iguana_SubMachineGun)
   ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_SubTurret_127Gatling)
@@ -237,3 +254,8 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_Ru125mmTCADV_Sabot)
   ParentName introuvable : BaseExplosiveBullet (def ThingDef/DMSAC_Bullet_StugnaATGM)
   ParentName introuvable : BaseExplosiveBullet (def ThingDef/DMSAC_Bullet_80mmS8DF_Thermobaric)
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\AncientCorps.CompanyDef\CompanyDef_Antipersonal.xml
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\AncientCorps.CompanyDef\CompanyDef_Armour.xml
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\AncientCorps.CompanyDef\CompanyDef_Combine.xml
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\AncientCorps.CompanyDef\CompanyDef_Engineer.xml
+  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\AncientCorps.CompanyDef\CompanyDef_Mortar.xml

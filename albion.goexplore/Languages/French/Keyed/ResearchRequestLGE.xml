@@ -6,10 +6,20 @@
   <!-- Limite: ~35 car. (EN: 25) max=35 -->
   <LetterLabelResearchRequest_DisasterLGE>Demande de recherche : désastre</LetterLabelResearchRequest_DisasterLGE>
 
-  <!-- EN: The research ended in a disaster. There was an explosion that killed a few people.\n\nYour caravan scrambled to depart early but {0} from {1} caught up with it and attackes!\n\nRelations with {1}: {2}. -->
+  <!-- EN: The research ended in a disaster. There was an explosion that killed a few people.\n\nYour caravan scrambled to depart early, but {0} from {1} caught up with it and attacked!\n\nRelations with {1}: {2}. -->
   <!-- Contexte: Lettre (alerte à droite de l'écran) -->
   <!-- Conserver tels quels : {0} {1} {2} -->
   <LetterResearchRequest_DisasterLGE>La recherche s'est achevée en désastre. Une explosion a tué plusieurs personnes.\n\nVotre caravane s'est hâtée de repartir, mais {0}, de {1}, l'a rattrapée et l'attaque !\n\nRelations avec {1} : {2}.</LetterResearchRequest_DisasterLGE>
+
+  <!-- EN: The research ended in a disaster. There was an explosion that killed a few people.\n\n{0} from {1} are now attacking your landing site!\n\nRelations with {1}: {2}. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <LetterResearchRequest_DisasterGravshipLGE>La recherche s'est terminée en désastre. Une explosion a tué plusieurs personnes.\n\n{0} de {1} attaquent maintenant votre site d'atterrissage !\n\nRelations avec {1} : {2}.</LetterResearchRequest_DisasterGravshipLGE>
+
+  <!-- EN: The research ended in a disaster. There was an explosion that killed a few people.\n\n{0} from {1} are furious, but they did not come after your colonists.\n\nRelations with {1}: {2}. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <LetterResearchRequest_DisasterNoRaidLGE>La recherche s'est terminée en désastre. Une explosion a tué plusieurs personnes.\n\n{0} de {1} sont furieux, mais ne s'en sont pas pris à vos colons.\n\nRelations avec {1} : {2}.</LetterResearchRequest_DisasterNoRaidLGE>
 
   <!-- EN: Research request major failure -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
@@ -26,7 +36,7 @@
   <!-- Limite: ~41 car. (EN: 30) max=41 -->
   <LetterLabelResearchRequest_NeutralLGE>Demande de recherche : échec mineur</LetterLabelResearchRequest_NeutralLGE>
 
-  <!-- EN: Despite your researchers best effort there was no progress made.\n\nRelations with {0} remain unchanged. -->
+  <!-- EN: Despite your researcher's best efforts, no progress was made.\n\nRelations with {0} remain unchanged. -->
   <!-- Contexte: Lettre (alerte à droite de l'écran) -->
   <!-- Conserver tels quels : {0} -->
   <LetterResearchRequest_NeutralLGE>Malgré tous les efforts de votre chercheur, il n'y a eu aucun progrès.\n\nLes relations avec {0} ne changent pas.</LetterResearchRequest_NeutralLGE>
@@ -36,23 +46,37 @@
   <!-- Limite: ~34 car. (EN: 24) max=34 -->
   <LetterLabelResearchRequest_SuccessLGE>Demande de recherche : réussite</LetterLabelResearchRequest_SuccessLGE>
 
-  <!-- EN: The research was a success. A lot of progress has been made.\n\nRelations with {0} have improved by {1}.\n\nAdditionally you got some insights into {2}. -->
+  <!-- EN: The research was a success. A lot of progress has been made.\n\nRelations with {0} have improved by {1}.\n\nAdditionally, you gained insights into {2}. -->
   <!-- Contexte: Lettre (alerte à droite de l'écran) -->
   <!-- Conserver tels quels : {0} {1} {2} -->
   <LetterResearchRequest_SuccessLGE>La recherche a réussi et beaucoup progressé.\n\nLes relations avec {0} se sont améliorées de {1}.\n\nVous avez aussi appris des choses sur ce sujet : {2}.</LetterResearchRequest_SuccessLGE>
+
+  <!-- EN: The research was a success. A lot of progress has been made.\n\nRelations with {0} have improved by {1}.\n\nYour colony has nothing left to research, so there were no further insights to gain. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <LetterResearchRequest_SuccessNoProjectLGE>La recherche a été un succès. De grands progrès ont été accomplis.\n\nLes relations avec {0} se sont améliorées de {1}.\n\nVotre colonie n'a plus rien à rechercher : il n'y avait donc aucune découverte supplémentaire à obtenir.</LetterResearchRequest_SuccessNoProjectLGE>
 
   <!-- EN: Research request triumph -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Limite: ~34 car. (EN: 24) max=34 -->
   <LetterLabelResearchRequest_TriumphLGE>Demande de recherche : triomphe</LetterLabelResearchRequest_TriumphLGE>
 
-  <!-- EN: The research was a great triumph! More progress was made then thought possible.\n\nRelations with {0} have improved by {1}.\n\nAdditionally you got some insights into {2}. -->
+  <!-- EN: The research was a great triumph! More progress was made than anyone thought possible.\n\nRelations with {0} have improved by {1}.\n\nAdditionally, you gained insights into {2}. -->
   <!-- Contexte: Lettre (alerte à droite de l'écran) -->
   <!-- Conserver tels quels : {0} {1} {2} -->
   <LetterResearchRequest_TriumphLGE>La recherche est un triomphe ! Elle a progressé plus qu'on ne le croyait possible.\n\nLes relations avec {0} se sont améliorées de {1}.\n\nVous avez aussi appris des choses sur ce sujet : {2}.</LetterResearchRequest_TriumphLGE>
 
+  <!-- EN: The research was a great triumph! More progress was made than anyone thought possible.\n\nRelations with {0} have improved by {1}.\n\nYour colony has nothing left to research, so there were no further insights to gain. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <LetterResearchRequest_TriumphNoProjectLGE>La recherche a été un triomphe ! Les progrès ont dépassé tout ce qu'on croyait possible.\n\nLes relations avec {0} se sont améliorées de {1}.\n\nVotre colonie n'a plus rien à rechercher : il n'y avait donc aucune découverte supplémentaire à obtenir.</LetterResearchRequest_TriumphNoProjectLGE>
+
   <!-- EN: {0}, your researcher, has gained {1} intellectual experience. -->
   <!-- Conserver tels quels : {0} {1} -->
   <ResearchRequestXPGainLGE>{0}, votre chercheur, a gagné {1} points d'expérience (intellectuel).</ResearchRequestXPGainLGE>
+
+  <!-- EN: No conscious, capable researcher. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <MessageResearchRequestNoResearcherLGE>Aucun chercheur conscient et capable.</MessageResearchRequestNoResearcherLGE>
 
 </LanguageData>

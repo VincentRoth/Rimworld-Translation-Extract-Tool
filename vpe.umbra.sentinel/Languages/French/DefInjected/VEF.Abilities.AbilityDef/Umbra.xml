@@ -1,9 +1,10 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <!-- EN: Shadow Claw -->
+  <!-- EN: Shadow claw -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 11) max=22 -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Shadow Claw -->
   <VPE_ShadowStrikeSTNL.label>griffe d'ombre</VPE_ShadowStrikeSTNL.label>
 
   <!-- EN: Strike the target with a claw made of psychic energy, targets in the dark will receive an additional hit.\n\n(100% Psychic Sensitivity = 10 Damage || Targets must be in a cell with less than/equal to 30% light to take a second hit.)\n\n(Darklight is considered as darkness for this ability.) -->
@@ -15,6 +16,20 @@
   <!-- Conserver tels quels : {0} -->
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
   <VPE_ShadowStrikeSTNL.jobReportString>Utilise la capacité : {0}</VPE_ShadowStrikeSTNL.jobReportString>
+
+  <!-- EN: Darklight pinhole -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 17) max=22 -->
+  <VPE_Umbra_DarklightPinhole_STNL.label>sténopé de lumière noire</VPE_Umbra_DarklightPinhole_STNL.label>
+
+  <!-- EN: Weave a darklight solar pinhole to cover the designed area with a somber light, darklight pinholes allow secondary effects of Umbra psycasts to activate on things within reach of the pinhole's glow. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VPE_Umbra_DarklightPinhole_STNL.description>Tisse un sténopé solaire de lumière noire qui baigne la zone désignée d'une lumière sombre ; les sténopés de lumière noire permettent aux effets secondaires des pouvoirs Umbra de s'activer sur ce qui se trouve à portée de leur lueur.</VPE_Umbra_DarklightPinhole_STNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <VPE_Umbra_DarklightPinhole_STNL.jobReportString>Utilise la capacité : {0}</VPE_Umbra_DarklightPinhole_STNL.jobReportString>
 
   <!-- EN: Curse -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
@@ -31,13 +46,15 @@
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
   <VPE_UmbralCurseSTNL.jobReportString>Utilise la capacité : {0}</VPE_UmbralCurseSTNL.jobReportString>
 
-  <!-- EN: Conceal Skip -->
+  <!-- EN: Conceal skip -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 12) max=22 -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Conceal Skip -->
   <VPE_ConcealSkipSTNL.label>saut dissimulé</VPE_ConcealSkipSTNL.label>
 
-  <!-- EN: Turn yourself into a shadow and emerge at the target location, nearby allies will become shrouded in darkness as the caster reforms, rendering them invisible. -->
+  <!-- EN: The caster will turn into a shadow and emerge at the target location, nearby allies will become shrouded in darkness as the caster reforms, rendering them invisible. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Turn yourself into a shadow and emerge at the target location, nearby allies will become shrouded in darkness as the caster reforms, rendering them invisible. -->
   <VPE_ConcealSkipSTNL.description>Vous transforme en ombre et vous fait surgir à l'endroit ciblé ; les alliés proches sont enveloppés d'obscurité quand le lanceur se reforme, ce qui les rend invisibles.</VPE_ConcealSkipSTNL.description>
 
   <!-- EN: Using ability: {0} -->
@@ -46,9 +63,10 @@
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
   <VPE_ConcealSkipSTNL.jobReportString>Utilise la capacité : {0}</VPE_ConcealSkipSTNL.jobReportString>
 
-  <!-- EN: Mass Curse -->
+  <!-- EN: Mass curse -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 10) max=22 -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Mass Curse -->
   <VPE_MassUmbralCurseSTNL.label>malédiction de masse</VPE_MassUmbralCurseSTNL.label>
 
   <!-- EN: Sap the energy from multiple targets by cursing them with a looming psychic phenomenon that feeds on their life force.\n\nSubsequent casts will further decrease the maximum capacity for the target's stats up to a maximum of 30%.\n\nCasting this ability on targets that are standing in a location with a light level of 30% or less will instantly afflict them with the full effect of Curse.\n\n(Darklight is considered as darkness for this ability.) -->
@@ -61,9 +79,10 @@
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
   <VPE_MassUmbralCurseSTNL.jobReportString>Utilise la capacité : {0}</VPE_MassUmbralCurseSTNL.jobReportString>
 
-  <!-- EN: Hunting Mark -->
+  <!-- EN: Hunting mark -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 12) max=22 -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Hunting Mark -->
   <VPE_HuntingMarkSTNL.label>marque de chasse</VPE_HuntingMarkSTNL.label>
 
   <!-- EN: Inflict a psychic mark upon enemies to weaken them, greatly increasing incoming damage. The effectiveness of the mark depends on the light level at their position.\n\n(25% incoming damage bonus if standing in an area with more than 30% light, 100% incoming damage bonus if standing in an area with a light level of 30% or less.)\n\n(Darklight is considered as darkness for this ability.) -->
@@ -76,9 +95,10 @@
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
   <VPE_HuntingMarkSTNL.jobReportString>Utilise la capacité : {0}</VPE_HuntingMarkSTNL.jobReportString>
 
-  <!-- EN: Umbral Veil -->
+  <!-- EN: Umbral veil -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 11) max=22 -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Umbral Veil -->
   <VPE_UmbralVeilSTNL.label>voile d'ombre</VPE_UmbralVeilSTNL.label>
 
   <!-- EN: Generate a psychic field around the local area, this field will prevent sunlight from passing through. This veil is capable of preventing the electromagnetic radiation emanated by solar flares from affecting the protected area. -->
@@ -106,9 +126,10 @@
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
   <VPE_ShadowCloneSTNL.jobReportString>Utilise la capacité : {0}</VPE_ShadowCloneSTNL.jobReportString>
 
-  <!-- EN: Shadow Fang -->
+  <!-- EN: Shadow fang -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 11) max=22 -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Shadow Fang -->
   <VPE_ShadowFangSTNL.label>croc d'ombre</VPE_ShadowFangSTNL.label>
 
   <!-- EN: Bite down on the target with fangs made of psychic energy, these fangs will continuously bite on them for as long as they remain in an area with less than 30% light.\n\n(Damage scales with the psychic sensitivity of the target, 100% = 10 damage. 0% = 1 Damage.)\n\nThe initial bite scales with the caster's sensitivity (100% = 15 Damage)\n\n(Darklight is considered as darkness for this ability.) -->
@@ -121,9 +142,10 @@
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
   <VPE_ShadowFangSTNL.jobReportString>Utilise la capacité : {0}</VPE_ShadowFangSTNL.jobReportString>
 
-  <!-- EN: Shadow Hunt -->
+  <!-- EN: Shadow hunt -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 11) max=22 -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Shadow Hunt -->
   <VPE_ShadowHuntSTNL.label>chasse d'ombre</VPE_ShadowHuntSTNL.label>
 
   <!-- EN: Assault targets in the radius with fangs made of psychic energy, these fangs will continuously bite on them for as long as they remain in an area with less than 30% light.\n\n(Damage scales with the psychic sensitivity of the target, 100% = 10 damage. 0% = 1 Damage.)\n\nThe initial bite scales with the caster's sensitivity (100% = 10 Damage)\n\n(Darklight is considered as darkness for this ability.) -->
@@ -136,9 +158,10 @@
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
   <VPE_ShadowHuntSTNL.jobReportString>Utilise la capacité : {0}</VPE_ShadowHuntSTNL.jobReportString>
 
-  <!-- EN: Umbral Swarm -->
+  <!-- EN: Umbral swarm -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 12) max=22 -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Umbral Swarm -->
   <VPE_UmbraPsychicDarknessSTNL.label>essaim d'ombre</VPE_UmbraPsychicDarknessSTNL.label>
 
   <!-- EN: Shroud the area under a psychic field capable of blocking sunlight to awaken shadowy creatures that will assault those who are not of the caster's faction.\n\n(These entities will only be able to reach targets that are in a location with a light level of 30% or less.)\n\n(Darklight is considered as darkness for this ability.) -->

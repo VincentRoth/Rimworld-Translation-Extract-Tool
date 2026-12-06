@@ -2,25 +2,108 @@
 <LanguageData>
 
   <!-- EN: 
-    <li>questName(priority=1)->[asker_nameDef]'s [verb] [abj] [facility]</li>
-    <li>questName->[abj] [facility]</li>
-    <li>verb->Located</li>
-    <li>verb->Detected</li>
-    <li>verb->Exposed</li>
-    <li>abj->Military</li>
-    <li>abj->Fortified</li>
-    <li>abj->Militarized</li>
-    <li>abj->Confidential</li>
-    <li>facility->Base</li>
-    <li>facility->Facility</li>
-    <li>facility->Fortress</li>
-    <li>facility->Shelter</li>
-    <li>facility->Installation</li>
+    <li>questName(installation==DMSAC_Graveyard)->The [graveyard]</li>
+    <li>graveyard->automatroid graveyard</li>
+    <li>graveyard->scrap field</li>
+    <li>graveyard->hulk yard</li>
+    <li>questName(installation==DMSAC_Garage)->The [garage]</li>
+    <li>garage->field maintenance base</li>
+    <li>garage->repair yard</li>
+    <li>garage->forward workshop</li>
+    <li>questName(installation==DMSAC_FacilityEnterance)->The [facility]</li>
+    <li>facility->buried facility</li>
+    <li>facility->sealed installation</li>
+    <li>facility->corps shaft</li>
    -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
-  <!-- Conserver tels quels : [asker_nameDef] [verb] [abj] [facility] -->
-  <DMSAC_OpportunitySite_Facility.questNameRules.rulesStrings>
-    <li>questName(priority=1)-&gt;[facility] [abj] [verb] par [asker_nameDef]</li>
+  <!-- Conserver tels quels : [graveyard] [garage] [facility] -->
+  <DMSAC_Installation_Field.questNameRules.rulesStrings>
+    <li>questName(installation==DMSAC_Graveyard)-&gt;[graveyard]</li>
+    <li>graveyard-&gt;Le cimetière d'automatroïdes</li>
+    <li>graveyard-&gt;Le champ de ferraille</li>
+    <li>graveyard-&gt;Le parc d'épaves</li>
+    <li>questName(installation==DMSAC_Garage)-&gt;[garage]</li>
+    <li>garage-&gt;La base de maintenance de campagne</li>
+    <li>garage-&gt;Le chantier de réparation</li>
+    <li>garage-&gt;L'atelier avancé</li>
+    <li>questName(installation==DMSAC_FacilityEnterance)-&gt;[facility]</li>
+    <li>facility-&gt;L'installation enfouie</li>
+    <li>facility-&gt;L'installation scellée</li>
+    <li>facility-&gt;Le puits du Corps</li>
+  </DMSAC_Installation_Field.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription(installation==DMSAC_Graveyard)->Intercepted corps traffic points to an automatroid graveyard held by [siteFactionName]. Decommissioned machines are piled across the field, and scavengers have been stripping them for parts, so the corps posted a guard: (*Threat)[enemiesCount] [enemiesLabel](/Threat).\n\nSome of the hulks may still be recoverable, and the guard post keeps its supplies on site.\n\nThe position fix expires in [siteTimeout].\n\nCaution: entering the graveyard counts as an attack on the corps. Once you arrive, its monitoring network will call in reinforcements after a countdown.</li>
+    <li>questDescription(installation==DMSAC_Garage)->A [siteFactionName] field maintenance base has been located. It services frontline units and moves with the task forces, so it will not stay put for long. It is defended by (*Threat)[enemiesCount] [enemiesLabel](/Threat), and machines in for repair may be among them.\n\nThe workshop holds spare parts and stock for the units it maintains.\n\nThe base is expected to relocate in [siteTimeout].\n\nCaution: entering the base counts as an attack on the corps. Once you arrive, its monitoring network will call in reinforcements after a countdown.</li>
+    <li>questDescription(installation==DMSAC_FacilityEnterance)->The surface shaft of a [siteFactionName] underground facility has been found. Military supplies are staged around the shaft, guarded by (*Threat)[enemiesCount] [enemiesLabel](/Threat).\n\nThe lift leads down into the facility itself. Its command core runs an alarm network and can lock the lifts once the alert is full.\n\nThe position fix expires in [siteTimeout].\n\nCaution: entering the site counts as an attack on the corps. Once you arrive, its monitoring network will call in reinforcements after a countdown.</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [siteFactionName] [enemiesCount] [enemiesLabel] [siteTimeout] -->
+  <DMSAC_Installation_Field.questDescriptionRules.rulesStrings>
+    <li>questDescription(installation==DMSAC_Graveyard)-&gt;Des communications interceptées du Corps signalent un cimetière d'automatroïdes tenu par [siteFactionName]. Des machines déclassées s'entassent sur tout le terrain, et des récupérateurs les dépouillent de leurs pièces : le Corps y a donc posté une garde, (*Threat)[enemiesCount] [enemiesLabel](/Threat).\n\nCertaines épaves sont peut-être encore récupérables, et le poste de garde conserve ses provisions sur place.\n\nLa position relevée expire dans [siteTimeout].\n\nAttention : pénétrer dans le cimetière compte comme une attaque contre le Corps. Dès votre arrivée, son réseau de surveillance appellera des renforts après un compte à rebours.</li>
+    <li>questDescription(installation==DMSAC_Garage)-&gt;Une base de maintenance de campagne de [siteFactionName] a été localisée. Elle entretient les unités du front et se déplace avec les groupements tactiques : elle ne restera pas longtemps au même endroit. Elle est défendue par (*Threat)[enemiesCount] [enemiesLabel](/Threat), et des machines en réparation peuvent se trouver parmi eux.\n\nL'atelier contient des pièces de rechange et des stocks pour les unités qu'il entretient.\n\nLa base devrait se déplacer dans [siteTimeout].\n\nAttention : pénétrer dans la base compte comme une attaque contre le Corps. Dès votre arrivée, son réseau de surveillance appellera des renforts après un compte à rebours.</li>
+    <li>questDescription(installation==DMSAC_FacilityEnterance)-&gt;Le puits de surface d'une installation souterraine de [siteFactionName] a été découvert. Des fournitures militaires sont entreposées autour du puits, gardées par (*Threat)[enemiesCount] [enemiesLabel](/Threat).\n\nL'ascenseur descend dans l'installation elle-même. Son noyau de commandement gère un réseau d'alarme et peut bloquer les ascenseurs une fois l'alerte au maximum.\n\nLa position relevée expire dans [siteTimeout].\n\nAttention : pénétrer sur le site compte comme une attaque contre le Corps. Dès votre arrivée, son réseau de surveillance appellera des renforts après un compte à rebours.</li>
+  </DMSAC_Installation_Field.questDescriptionRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questName(installation==DMSAC_LogisticTerminal)->The [terminal]</li>
+    <li>terminal->logistic terminal</li>
+    <li>terminal->supply terminal</li>
+    <li>terminal->ammunition point</li>
+    <li>questName(installation==DMSAC_Checkpoint)->The [checkpoint]</li>
+    <li>checkpoint->corps checkpoint</li>
+    <li>checkpoint->road block</li>
+    <li>checkpoint->patrol station</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [terminal] [checkpoint] -->
+  <DMSAC_Installation_Logistic.questNameRules.rulesStrings>
+    <li>questName(installation==DMSAC_LogisticTerminal)-&gt;[terminal]</li>
+    <li>terminal-&gt;Le terminal logistique</li>
+    <li>terminal-&gt;Le terminal de ravitaillement</li>
+    <li>terminal-&gt;Le point de munitions</li>
+    <li>questName(installation==DMSAC_Checkpoint)-&gt;[checkpoint]</li>
+    <li>checkpoint-&gt;Le poste de contrôle du Corps</li>
+    <li>checkpoint-&gt;Le barrage routier</li>
+    <li>checkpoint-&gt;La station de patrouille</li>
+  </DMSAC_Installation_Logistic.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription(installation==DMSAC_LogisticTerminal)->A [siteFactionName] logistic terminal has been located. It is an automated supply point where company-level squads rearm and drop off damaged machines, defended by turrets and a small guard of (*Threat)[enemiesCount] [enemiesLabel](/Threat).\n\nThe terminal's stock is still on site.\n\nThe terminal's position holds for [siteTimeout].\n\nCaution: entering the terminal counts as an attack on the corps. Once you arrive, its monitoring network will call in reinforcements after a countdown.</li>
+    <li>questDescription(installation==DMSAC_Checkpoint)->A [siteFactionName] checkpoint sits on a road nearby. It doubles as a transit station for the corps' patrols and is held by (*Threat)[enemiesCount] [enemiesLabel](/Threat).\n\nThe station keeps supplies for the patrols that pass through.\n\nThe checkpoint's position holds for [siteTimeout].\n\nCaution: entering the checkpoint counts as an attack on the corps. Once you arrive, its monitoring network will call in reinforcements after a countdown.</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [siteFactionName] [enemiesCount] [enemiesLabel] [siteTimeout] -->
+  <DMSAC_Installation_Logistic.questDescriptionRules.rulesStrings>
+    <li>questDescription(installation==DMSAC_LogisticTerminal)-&gt;Un terminal logistique de [siteFactionName] a été localisé. C'est un point de ravitaillement automatisé où les escouades de niveau compagnie se réarment et déposent leurs machines endommagées. Il est défendu par des tourelles et une petite garde de (*Threat)[enemiesCount] [enemiesLabel](/Threat).\n\nLe stock du terminal est toujours sur place.\n\nLa position du terminal reste valable [siteTimeout].\n\nAttention : pénétrer dans le terminal compte comme une attaque contre le Corps. Dès votre arrivée, son réseau de surveillance appellera des renforts après un compte à rebours.</li>
+    <li>questDescription(installation==DMSAC_Checkpoint)-&gt;Un poste de contrôle de [siteFactionName] se trouve sur une route proche. Il sert aussi de station de transit aux patrouilles du Corps et est tenu par (*Threat)[enemiesCount] [enemiesLabel](/Threat).\n\nLa station conserve des provisions pour les patrouilles de passage.\n\nLa position du poste de contrôle reste valable [siteTimeout].\n\nAttention : pénétrer dans le poste de contrôle compte comme une attaque contre le Corps. Dès votre arrivée, son réseau de surveillance appellera des renforts après un compte à rebours.</li>
+  </DMSAC_Installation_Logistic.questDescriptionRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questName->The [facility]</li>
+    <li>facility->buried facility</li>
+    <li>facility->sealed installation</li>
+    <li>facility->corps shaft</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [facility] -->
+  <DMSAC_Installation_Facility.questNameRules.rulesStrings>
+    <li>questName-&gt;[facility]</li>
+    <li>facility-&gt;L'installation enfouie</li>
+    <li>facility-&gt;L'installation scellée</li>
+    <li>facility-&gt;Le puits du Corps</li>
+  </DMSAC_Installation_Facility.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription->The surface shaft of a [siteFactionName] underground facility has been found. Military supplies are staged around the shaft, guarded by (*Threat)[enemiesCount] [enemiesLabel](/Threat).\n\nThe lift leads down into the facility itself. Its command core runs an alarm network and can lock the lifts once the alert is full.\n\nThe position fix expires in [siteTimeout].\n\nCaution: entering the site counts as an attack on the corps. Once you arrive, its monitoring network will call in reinforcements after a countdown.</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [siteFactionName] [enemiesCount] [enemiesLabel] [siteTimeout] -->
+  <DMSAC_Installation_Facility.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;Le puits de surface d'une installation souterraine de [siteFactionName] a été découvert. Des fournitures militaires sont entreposées autour du puits, gardées par (*Threat)[enemiesCount] [enemiesLabel](/Threat).\n\nL'ascenseur descend dans l'installation elle-même. Son noyau de commandement gère un réseau d'alarme et peut bloquer les ascenseurs une fois l'alerte au maximum.\n\nLa position relevée expire dans [siteTimeout].\n\nAttention : pénétrer sur le site compte comme une attaque contre le Corps. Dès votre arrivée, son réseau de surveillance appellera des renforts après un compte à rebours.</li>
+  </DMSAC_Installation_Facility.questDescriptionRules.rulesStrings>
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <DMSAC_OpportunitySite_Facility.questNameRules.rulesStrings><li>questName(priority=1)-&gt;[facility] [abj] [verb] par [asker_nameDef]</li>
     <li>questName-&gt;[facility] [abj]</li>
     <li>verb-&gt;localisée</li>
     <li>verb-&gt;détectée</li>
@@ -33,39 +116,28 @@
     <li>facility-&gt;Installation</li>
     <li>facility-&gt;Forteresse</li>
     <li>facility-&gt;Casemate</li>
-    <li>facility-&gt;Place forte</li>
-  </DMSAC_OpportunitySite_Facility.questNameRules.rulesStrings>
+    <li>facility-&gt;Place forte</li></DMSAC_OpportunitySite_Facility.questNameRules.rulesStrings> EN: <li>questName(priority=1)->[asker_nameDef]'s [verb] [abj] [facility]</li>
+    <li>questName->[abj] [facility]</li>
+    <li>verb->Located</li>
+    <li>verb->Detected</li>
+    <li>verb->Exposed</li>
+    <li>abj->Military</li>
+    <li>abj->Fortified</li>
+    <li>abj->Militarized</li>
+    <li>abj->Confidential</li>
+    <li>facility->Base</li>
+    <li>facility->Facility</li>
+    <li>facility->Fortress</li>
+    <li>facility->Shelter</li>
+    <li>facility->Installation</li> -->
 
-  <!-- EN: 
-    <li>questDescription(askerIsNull==true)->We've intercepted messages about an Ancient Corps facility not far from us. \n\nIt seems that [allSitePartsDescriptions]</li>
-    <li>questDescription(asker_factionLeader==true)->[asker_nameDef],[asker_faction_leaderTitle] of [asker_faction_name], has informed us of an Ancient Corps facility not far from us.\n\n[asker_label] says that [allSitePartsDescriptions]</li>
-    <li>questDescription(asker!=null)->[asker_nameDef] from [asker_faction_name] has informed us of an Ancient Corps facility not far from us.\n\n[asker_label] says that [allSitePartsDescriptions]</li>
-   -->
-  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
-  <!-- Conserver tels quels : [allSitePartsDescriptions] [asker_nameDef] [asker_faction_leaderTitle] [asker_faction_name] [asker_label] -->
-  <DMSAC_OpportunitySite_Facility.questDescriptionRules.rulesStrings>
-    <li>questDescription(askerIsNull==true)-&gt;Nous avons intercepté des messages à propos d'une installation du Corps ancien non loin de nous. \n\nIl semble que [allSitePartsDescriptions]</li>
+  <!-- OBSOLETE (clé disparue de l'extraction) : <DMSAC_OpportunitySite_Facility.questDescriptionRules.rulesStrings><li>questDescription(askerIsNull==true)-&gt;Nous avons intercepté des messages à propos d'une installation du Corps ancien non loin de nous. \n\nIl semble que [allSitePartsDescriptions]</li>
     <li>questDescription(asker_factionLeader==true)-&gt;[asker_nameDef], [asker_faction_leaderTitle] de [asker_faction_name], nous a informés d'une installation du Corps ancien non loin de nous.\n\n[asker_label] dit que [allSitePartsDescriptions]</li>
-    <li>questDescription(asker!=null)-&gt;[asker_nameDef] de [asker_faction_name] nous a informés d'une installation du Corps ancien non loin de nous.\n\n[asker_label] dit que [allSitePartsDescriptions]</li>
-  </DMSAC_OpportunitySite_Facility.questDescriptionRules.rulesStrings>
+    <li>questDescription(asker!=null)-&gt;[asker_nameDef] de [asker_faction_name] nous a informés d'une installation du Corps ancien non loin de nous.\n\n[asker_label] dit que [allSitePartsDescriptions]</li></DMSAC_OpportunitySite_Facility.questDescriptionRules.rulesStrings> EN: <li>questDescription(askerIsNull==true)->We've intercepted messages about an Ancient Corps facility not far from us. \n\nIt seems that [allSitePartsDescriptions]</li>
+    <li>questDescription(asker_factionLeader==true)->[asker_nameDef],[asker_faction_leaderTitle] of [asker_faction_name], has informed us of an Ancient Corps facility not far from us.\n\n[asker_label] says that [allSitePartsDescriptions]</li>
+    <li>questDescription(asker!=null)->[asker_nameDef] from [asker_faction_name] has informed us of an Ancient Corps facility not far from us.\n\n[asker_label] says that [allSitePartsDescriptions]</li> -->
 
-  <!-- EN: 
-    <li>questName(priority=1)->[asker_nameDef]'s [stash] of [treasure]</li>
-    <li>questName->[stash] of [treasure]</li>
-    <li>stash->Stash</li>
-    <li>stash->Cache</li>
-    <li>stash->Collection</li>
-    <li>stash->Shack</li>
-    <li>treasure->Treasure</li>
-    <li>treasure->Valuables</li>
-    <li>treasure->Fortune</li>
-    <li>treasure->Goodies</li>
-    <li>treasure->Supplies</li>
-   -->
-  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
-  <!-- Conserver tels quels : [asker_nameDef] [stash] [treasure] -->
-  <DMSAC_OpportunitySite_Graveyard.questNameRules.rulesStrings>
-    <li>questName(priority=1)-&gt;[asker_nameDef] : [stash] de [treasure]</li>
+  <!-- OBSOLETE (clé disparue de l'extraction) : <DMSAC_OpportunitySite_Graveyard.questNameRules.rulesStrings><li>questName(priority=1)-&gt;[asker_nameDef] : [stash] de [treasure]</li>
     <li>questName-&gt;[stash] de [treasure]</li>
     <li>stash-&gt;Planque</li>
     <li>stash-&gt;Cache</li>
@@ -75,34 +147,7 @@
     <li>treasure-&gt;valeurs</li>
     <li>treasure-&gt;fortune</li>
     <li>treasure-&gt;gâteries</li>
-    <li>treasure-&gt;provisions</li>
-  </DMSAC_OpportunitySite_Graveyard.questNameRules.rulesStrings>
-
-  <!-- EN: 
-    <li>questDescription(askerIsNull==true)->We've intercepted messages about an Ancient Corps facility not far from us. \n\nIt seems that [allSitePartsDescriptions]</li>
-    <li>questDescription(asker_factionLeader==true)->[asker_nameDef],[asker_faction_leaderTitle] of [asker_faction_name], has informed us of an Ancient Corps facility not far from us.\n\n[asker_label] says that [allSitePartsDescriptions]</li>
-    <li>questDescription(asker!=null)->[asker_nameDef] from [asker_faction_name] has informed us of an Ancient Corps facility not far from us.\n\n[asker_label] says that [allSitePartsDescriptions]</li>
-   -->
-  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
-  <!-- Conserver tels quels : [allSitePartsDescriptions] [asker_nameDef] [asker_faction_leaderTitle] [asker_faction_name] [asker_label] -->
-  <DMSAC_OpportunitySite_Graveyard.questDescriptionRules.rulesStrings>
-    <li>questDescription(askerIsNull==true)-&gt;Nous avons intercepté des messages à propos d'une installation du Corps ancien non loin de nous. \n\nIl semble que [allSitePartsDescriptions]</li>
-    <li>questDescription(asker_factionLeader==true)-&gt;[asker_nameDef], [asker_faction_leaderTitle] de [asker_faction_name], nous a informés d'une installation du Corps ancien non loin de nous.\n\n[asker_label] dit que [allSitePartsDescriptions]</li>
-    <li>questDescription(asker!=null)-&gt;[asker_nameDef] de [asker_faction_name] nous a informés d'une installation du Corps ancien non loin de nous.\n\n[asker_label] dit que [allSitePartsDescriptions]</li>
-  </DMSAC_OpportunitySite_Graveyard.questDescriptionRules.rulesStrings>
-
-  <!-- EN: Quest expired: [resolvedQuestName] -->
-  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
-  <!-- Conserver tels quels : [resolvedQuestName] -->
-  <DMSAC_OpportunitySite_Graveyard.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>Quête expirée : [resolvedQuestName]</DMSAC_OpportunitySite_Graveyard.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>
-
-  <!-- EN: Intercepted communications indicate the facility has moved position or being claimed by others. The quest [resolvedQuestName] has expired. -->
-  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
-  <!-- Conserver tels quels : [resolvedQuestName] -->
-  <DMSAC_OpportunitySite_Graveyard.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>Des communications interceptées indiquent que l'installation s'est déplacée ou a été revendiquée par d'autres. La quête [resolvedQuestName] a expiré.</DMSAC_OpportunitySite_Graveyard.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
-
-  <!-- EN: 
-    <li>questName(priority=1)->[asker_nameDef]'s [stash] of [treasure]</li>
+    <li>treasure-&gt;provisions</li></DMSAC_OpportunitySite_Graveyard.questNameRules.rulesStrings> EN: <li>questName(priority=1)->[asker_nameDef]'s [stash] of [treasure]</li>
     <li>questName->[stash] of [treasure]</li>
     <li>stash->Stash</li>
     <li>stash->Cache</li>
@@ -112,12 +157,19 @@
     <li>treasure->Valuables</li>
     <li>treasure->Fortune</li>
     <li>treasure->Goodies</li>
-    <li>treasure->Supplies</li>
-   -->
-  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
-  <!-- Conserver tels quels : [asker_nameDef] [stash] [treasure] -->
-  <DMSAC_OpportunitySite_LogisticTerminal.questNameRules.rulesStrings>
-    <li>questName(priority=1)-&gt;[asker_nameDef] : [stash] de [treasure]</li>
+    <li>treasure->Supplies</li> -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <DMSAC_OpportunitySite_Graveyard.questDescriptionRules.rulesStrings><li>questDescription(askerIsNull==true)-&gt;Nous avons intercepté des messages à propos d'une installation du Corps ancien non loin de nous. \n\nIl semble que [allSitePartsDescriptions]</li>
+    <li>questDescription(asker_factionLeader==true)-&gt;[asker_nameDef], [asker_faction_leaderTitle] de [asker_faction_name], nous a informés d'une installation du Corps ancien non loin de nous.\n\n[asker_label] dit que [allSitePartsDescriptions]</li>
+    <li>questDescription(asker!=null)-&gt;[asker_nameDef] de [asker_faction_name] nous a informés d'une installation du Corps ancien non loin de nous.\n\n[asker_label] dit que [allSitePartsDescriptions]</li></DMSAC_OpportunitySite_Graveyard.questDescriptionRules.rulesStrings> EN: <li>questDescription(askerIsNull==true)->We've intercepted messages about an Ancient Corps facility not far from us. \n\nIt seems that [allSitePartsDescriptions]</li>
+    <li>questDescription(asker_factionLeader==true)->[asker_nameDef],[asker_faction_leaderTitle] of [asker_faction_name], has informed us of an Ancient Corps facility not far from us.\n\n[asker_label] says that [allSitePartsDescriptions]</li>
+    <li>questDescription(asker!=null)->[asker_nameDef] from [asker_faction_name] has informed us of an Ancient Corps facility not far from us.\n\n[asker_label] says that [allSitePartsDescriptions]</li> -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <DMSAC_OpportunitySite_Graveyard.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>Quête expirée : [resolvedQuestName]</DMSAC_OpportunitySite_Graveyard.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef> EN: Quest expired: [resolvedQuestName] -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <DMSAC_OpportunitySite_Graveyard.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>Des communications interceptées indiquent que l'installation s'est déplacée ou a été revendiquée par d'autres. La quête [resolvedQuestName] a expiré.</DMSAC_OpportunitySite_Graveyard.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef> EN: Intercepted communications indicate the facility has moved position or being claimed by others. The quest [resolvedQuestName] has expired. -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <DMSAC_OpportunitySite_LogisticTerminal.questNameRules.rulesStrings><li>questName(priority=1)-&gt;[asker_nameDef] : [stash] de [treasure]</li>
     <li>questName-&gt;[stash] de [treasure]</li>
     <li>stash-&gt;Planque</li>
     <li>stash-&gt;Cache</li>
@@ -127,30 +179,26 @@
     <li>treasure-&gt;valeurs</li>
     <li>treasure-&gt;fortune</li>
     <li>treasure-&gt;gâteries</li>
-    <li>treasure-&gt;provisions</li>
-  </DMSAC_OpportunitySite_LogisticTerminal.questNameRules.rulesStrings>
+    <li>treasure-&gt;provisions</li></DMSAC_OpportunitySite_LogisticTerminal.questNameRules.rulesStrings> EN: <li>questName(priority=1)->[asker_nameDef]'s [stash] of [treasure]</li>
+    <li>questName->[stash] of [treasure]</li>
+    <li>stash->Stash</li>
+    <li>stash->Cache</li>
+    <li>stash->Collection</li>
+    <li>stash->Shack</li>
+    <li>treasure->Treasure</li>
+    <li>treasure->Valuables</li>
+    <li>treasure->Fortune</li>
+    <li>treasure->Goodies</li>
+    <li>treasure->Supplies</li> -->
 
-  <!-- EN: 
-    <li>questDescription(askerIsNull==true)->We've intercepted messages about an Ancient Corps facility not far from us. \n\nIt seems that [allSitePartsDescriptions]</li>
-    <li>questDescription(asker_factionLeader==true)->[asker_nameDef],[asker_faction_leaderTitle] of [asker_faction_name], has informed us of an Ancient Corps facility not far from us.\n\n[asker_label] says that [allSitePartsDescriptions]</li>
-    <li>questDescription(asker!=null)->[asker_nameDef] from [asker_faction_name] has informed us of an Ancient Corps facility not far from us.\n\n[asker_label] says that [allSitePartsDescriptions]</li>
-   -->
-  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
-  <!-- Conserver tels quels : [allSitePartsDescriptions] [asker_nameDef] [asker_faction_leaderTitle] [asker_faction_name] [asker_label] -->
-  <DMSAC_OpportunitySite_LogisticTerminal.questDescriptionRules.rulesStrings>
-    <li>questDescription(askerIsNull==true)-&gt;Nous avons intercepté des messages à propos d'une installation du Corps ancien non loin de nous. \n\nIl semble que [allSitePartsDescriptions]</li>
+  <!-- OBSOLETE (clé disparue de l'extraction) : <DMSAC_OpportunitySite_LogisticTerminal.questDescriptionRules.rulesStrings><li>questDescription(askerIsNull==true)-&gt;Nous avons intercepté des messages à propos d'une installation du Corps ancien non loin de nous. \n\nIl semble que [allSitePartsDescriptions]</li>
     <li>questDescription(asker_factionLeader==true)-&gt;[asker_nameDef], [asker_faction_leaderTitle] de [asker_faction_name], nous a informés d'une installation du Corps ancien non loin de nous.\n\n[asker_label] dit que [allSitePartsDescriptions]</li>
-    <li>questDescription(asker!=null)-&gt;[asker_nameDef] de [asker_faction_name] nous a informés d'une installation du Corps ancien non loin de nous.\n\n[asker_label] dit que [allSitePartsDescriptions]</li>
-  </DMSAC_OpportunitySite_LogisticTerminal.questDescriptionRules.rulesStrings>
+    <li>questDescription(asker!=null)-&gt;[asker_nameDef] de [asker_faction_name] nous a informés d'une installation du Corps ancien non loin de nous.\n\n[asker_label] dit que [allSitePartsDescriptions]</li></DMSAC_OpportunitySite_LogisticTerminal.questDescriptionRules.rulesStrings> EN: <li>questDescription(askerIsNull==true)->We've intercepted messages about an Ancient Corps facility not far from us. \n\nIt seems that [allSitePartsDescriptions]</li>
+    <li>questDescription(asker_factionLeader==true)->[asker_nameDef],[asker_faction_leaderTitle] of [asker_faction_name], has informed us of an Ancient Corps facility not far from us.\n\n[asker_label] says that [allSitePartsDescriptions]</li>
+    <li>questDescription(asker!=null)->[asker_nameDef] from [asker_faction_name] has informed us of an Ancient Corps facility not far from us.\n\n[asker_label] says that [allSitePartsDescriptions]</li> -->
 
-  <!-- EN: Quest expired: [resolvedQuestName] -->
-  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
-  <!-- Conserver tels quels : [resolvedQuestName] -->
-  <DMSAC_OpportunitySite_LogisticTerminal.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>Quête expirée : [resolvedQuestName]</DMSAC_OpportunitySite_LogisticTerminal.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>
+  <!-- OBSOLETE (clé disparue de l'extraction) : <DMSAC_OpportunitySite_LogisticTerminal.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>Quête expirée : [resolvedQuestName]</DMSAC_OpportunitySite_LogisticTerminal.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef> EN: Quest expired: [resolvedQuestName] -->
 
-  <!-- EN: Intercepted communications indicate the station has moved position or being claimed by others. The quest [resolvedQuestName] has expired. -->
-  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
-  <!-- Conserver tels quels : [resolvedQuestName] -->
-  <DMSAC_OpportunitySite_LogisticTerminal.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>Des communications interceptées indiquent que la station s'est déplacée ou a été revendiquée par d'autres. La quête [resolvedQuestName] a expiré.</DMSAC_OpportunitySite_LogisticTerminal.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
+  <!-- OBSOLETE (clé disparue de l'extraction) : <DMSAC_OpportunitySite_LogisticTerminal.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>Des communications interceptées indiquent que la station s'est déplacée ou a été revendiquée par d'autres. La quête [resolvedQuestName] a expiré.</DMSAC_OpportunitySite_LogisticTerminal.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef> EN: Intercepted communications indicate the station has moved position or being claimed by others. The quest [resolvedQuestName] has expired. -->
 
 </LanguageData>

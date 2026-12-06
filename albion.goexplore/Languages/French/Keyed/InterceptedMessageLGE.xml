@@ -1,15 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <!-- EN: Intercepted Message -->
-  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
-  <!-- Limite: ~27 car. (EN: 19) max=27 -->
-  <LetterLabelInterceptedMessageLGE>Message intercepté</LetterLabelInterceptedMessageLGE>
-
-  <!-- EN: Your comm unit intercepted an unencrypted message. It indicates a nearby location where some loot is stored.\nThe message was unspecific about the exact items stored.\nYou suspect it could also be a trap to lure your caravan into an ambush. -->
-  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
-  <LetterInterceptedMessageLGE>Votre unité de communication a intercepté un message non chiffré. Il indique un lieu proche où un butin est caché.\nLe message ne précise pas ce qu'il contient.\nVous soupçonnez que ce pourrait aussi être un piège pour attirer votre caravane dans une embuscade.</LetterInterceptedMessageLGE>
-
   <!-- EN: It's a trap! -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Limite: ~18 car. (EN: 12) max=18 -->
@@ -18,6 +9,19 @@
   <!-- EN: The intercepted message was a trap! There is no treasure and your caravan walked into an ambush. -->
   <!-- Contexte: Lettre (alerte à droite de l'écran) -->
   <LetterIMAmbushLGE>Le message intercepté était un piège ! Il n'y a pas de trésor et votre caravane est tombée dans une embuscade.</LetterIMAmbushLGE>
+
+  <!-- EN: The intercepted message was a trap! There is no treasure and your landing site is under attack. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <LetterIMAmbushGravshipLGE>Le message intercepté était un piège ! Il n'y a aucun trésor et votre site d'atterrissage est attaqué.</LetterIMAmbushGravshipLGE>
+
+  <!-- EN: Nothing found -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <LetterLabelIMEmptyLGE>Rien trouvé</LetterLabelIMEmptyLGE>
+
+  <!-- EN: Your colonists searched the location indicated by the intercepted message, but there is no treasure. It looks like a trap, yet nobody was waiting for them. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <LetterIMEmptyGravshipLGE>Vos colons ont fouillé le lieu indiqué par le message intercepté, mais il n'y a aucun trésor. On dirait un piège, mais personne ne les attendait.</LetterIMEmptyGravshipLGE>
 
   <!-- EN: Found treasure -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
@@ -29,14 +33,28 @@
   <!-- Conserver tels quels : {0} {1} -->
   <LetterFoundTreasureLGE>Votre caravane est arrivée au lieu indiqué par le message intercepté et a trouvé une cache sans défense d'une valeur de {0} :\n\n{1}</LetterFoundTreasureLGE>
 
+  <!-- EN: Your colonists searched the location indicated by the intercepted message and found an undefended item stash worth {0}:\n\n{1} -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <LetterFoundTreasureGravshipLGE>Vos colons ont fouillé le lieu indiqué par le message intercepté et ont trouvé une cache d'objets sans défense d'une valeur de {0} :\n\n{1}</LetterFoundTreasureGravshipLGE>
+
   <!-- EN: Treasure ambush -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Limite: ~22 car. (EN: 15) max=22 -->
   <LetterLabelTreasureAmbushLGE>Trésor et embuscade</LetterLabelTreasureAmbushLGE>
 
-  <!-- EN: Your caravan arrived at the location indicated by the intercepted messageand found an undefended item stash worth {0}:\n\n{1}\n\nHowever as they are leaving they walked into an ambush! -->
+  <!-- EN: Your caravan arrived at the location indicated by the intercepted message and found an undefended item stash worth {0}:\n\n{1}\n\nHowever, as they were leaving, they walked into an ambush! -->
   <!-- Contexte: Lettre (alerte à droite de l'écran) -->
   <!-- Conserver tels quels : {0} {1} -->
   <LetterTreasureAmbushLGE>Votre caravane est arrivée au lieu indiqué par le message intercepté et a trouvé une cache sans défense d'une valeur de {0} :\n\n{1}\n\nMais en repartant, elle est tombée dans une embuscade !</LetterTreasureAmbushLGE>
+
+  <!-- EN: Your colonists searched the location indicated by the intercepted message and found an undefended item stash worth {0}:\n\n{1}\n\nHowever, it was a trap and your landing site is under attack! -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <LetterTreasureAmbushGravshipLGE>Vos colons ont fouillé le lieu indiqué par le message intercepté et ont trouvé une cache d'objets sans défense d'une valeur de {0} :\n\n{1}\n\nMais c'était un piège, et votre site d'atterrissage est attaqué !</LetterTreasureAmbushGravshipLGE>
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <LetterLabelInterceptedMessageLGE>Message intercepté</LetterLabelInterceptedMessageLGE> EN: Intercepted Message -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <LetterInterceptedMessageLGE>Votre unité de communication a intercepté un message non chiffré. Il indique un lieu proche où un butin est caché.\nLe message ne précise pas ce qu'il contient.\nVous soupçonnez que ce pourrait aussi être un piège pour attirer votre caravane dans une embuscade.</LetterInterceptedMessageLGE> EN: Your comm unit intercepted an unencrypted message. It indicates a nearby location where some loot is stored.\nThe message was unspecific about the exact items stored.\nYou suspect it could also be a trap to lure your caravan into an ambush. -->
 
 </LanguageData>

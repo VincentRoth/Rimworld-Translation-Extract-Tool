@@ -1,13 +1,15 @@
-﻿Mod : VPE - Deadlife [vpe.deadlife.sentinel]  — version jeu 1.6
-Entrées defs : 85, Keyed : 6
-Note : Defs du mod : 85 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+﻿Mod : VPE - Deadlife [vpe.deadlife.sentinel]  — version jeu 1.7
+Entrées defs : 101, Keyed : 6
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Dubs Bad Hygiene
+Note : Defs du mod : 101 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
-    36  VEF.Abilities.AbilityDef
-    22  HediffDef
+    42  VEF.Abilities.AbilityDef
+    25  HediffDef
      8  FactionDef
+     7  MutantDef
      6  PawnKindDef
      3  AbilityDef
      3  VanillaPsycastsExpanded.PsycasterPathDef
@@ -15,8 +17,11 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
      2  GameConditionDef
      2  WeatherDef
 
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Dubs Bad Hygiene/HygienePatches.xml: DubsBadHygiene.PatchOperationAddDesignator  xpath=*/DesignationCategoryDef[defName = "Temperature"]/specialDesignatorClasses
+
 == Champs texte non marqués ignorés (top 40) ==
-      24  AbilityDef.iconPath
+      28  AbilityDef.iconPath
        2  TagChance.tag
        2  SpecificApparelRequirement.requiredTag
        2  PsycasterPathDef.background

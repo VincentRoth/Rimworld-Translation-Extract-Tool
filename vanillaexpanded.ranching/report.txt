@@ -1,0 +1,164 @@
+﻿Mod : Vanilla Ranching Expanded [vanillaexpanded.ranching]  — version jeu 1.7
+Entrées defs : 946, Keyed : 29
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Animals Expanded — Waste Animals, Vanilla Animals Expanded, Vanilla Animals Expanded — Royal Animals, Vanilla Achievements Expanded, Alpha Memes, Alpha Animals, Vanilla Genetics Expanded
+Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 10
+Note :   touché : Vanilla Factions Expanded - Insectoids 2 [oskarpotocki.vfe.insectoid2] (24 def(s), xpath : VFEI2_Acidspitter)
+Note :   touché : [WG] RimPacts - Diplomacy Overhaul [wowgag.rimpacts] (17 def(s), xpath : Rpt_Puppet_Neolithic)
+Note :   touché : Vanilla Ideology Expanded - Dryads [vanillaexpanded.ideo.dryads] (14 def(s), xpath : VDE_AwakenedDryad_Carrier)
+Note :   touché : ReGrowth 2 [regrowth.botr.core] (12 def(s), xpath : RG_Dodo)
+Note :   touché : Vanilla Animals Expanded — Endangered [vanillaexpanded.vaeendandext] (11 def(s), xpath : AEXP_BlackFootedFerret)
+Note :   touché : Dryads & Gauranlen Trees Rework + Vanilla Ideology Expanded - Dryads: Compatibility - Greater Dryads [redmattis.dryads.greater] (9 def(s), xpath : DVE_GreaterDryad_Clawer)
+Note :   touché : Alpha Biomes [sarg.alphabiomes] (8 def(s), xpath : AB_Slimefish)
+Note :   touché : Vanilla Gravship Expanded - Chapter 2 [vanillaexpanded.gravship2] (6 def(s), xpath : VGE_Exohive)
+Note :   touché : Vanilla Quests Expanded - Ancients [vanillaquestsexpanded.ancients] (4 def(s), xpath : VQEA_Spliceling)
+Note :   touché : Erin's Auraeyl [erin.auraeyl] (4 def(s), xpath : ERN_Frystelk)
+Note : Defs du mod : 954 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 35 entrées en plus du mod seul
+Note : Clés hors listes au texte différent selon une condition (le texte « mod seul » est gardé) : 3
+Note :   aucune clé modifiée sur les defs des mods touchés
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+   408  PawnKindDef
+   157  VEF.AnimalGenes.AnimalGeneDef
+   120  ThingDef
+    90  VEF.AnimalGenes.FeratypeDef
+    38  VEF.AnimalGenes.FeratypeFamilyDef
+    34  HediffDef
+    29  StatDef
+    26  AchievementsExpanded.AchievementDef
+    16  VEF.AnimalGenes.AnimalGeneFamilyTagDef
+     8  MentalStateDef
+     5  JobDef
+     5  TraderKindDef
+     3  RecipeDef
+     2  VEF.OptionalFeatures.ModDef
+     2  TrainableDef
+     2  WorkGiverDef
+     1  AchievementsExpanded.AchievementTabDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  ReGrowth 2/General-Patches.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/JoyGiverDef[defName="RG_BatheJoyGiver"]/baseChance
+  ReGrowth 2/General-Patches.xml: ModSettingsFramework.PatchOperationModOption
+  ReGrowth 2/Special-Patches.xml: ReGrowthCore.ReGrowthCore_SmartFarming
+  ReGrowth 2/Special-Patches.xml: ReGrowthCore.ReGrowthCore_PerspectiveOres
+  ReGrowth 2/Special-Patches.xml: ReGrowthCore.ReGrowthCore_MakeCamp
+  ReGrowth 2/Special-Patches.xml: ReGrowthCore.ReGrowthCore_WeatherStates
+  ReGrowth 2/VisualEffects-Patches.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/ThingDef[@Name="RG_BaseFilthLeaves"]/statBases/Beauty
+  ReGrowth 2/VisualEffects-Patches.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/ThingDef[@Name="RG_BaseFilthLeaves"]/statBases/BeautyOutdoors
+  ReGrowth 2/VisualEffects-Patches.xml: ReGrowthCore.ReGrowthCore_SnowOnWalls
+  ReGrowth 2/VisualEffects-Patches.xml: ReGrowthCore.ReGrowthCore_Puddles
+
+== Types de def introuvables (DLL absente ?) ==
+  VanillaPsycastsExpanded.PsycasterPathDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
+  VFEInsectoids.InsectGenelineDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
+  VFEInsectoids.InsectWaveDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
+  VSEWW.RewardDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
+  RimBees.BeeCombinationDef (mod vanillaexpanded.vgeneticse) : type introuvable, repli sur les champs usuels
+  RimBees.BeeListDef (mod vanillaexpanded.vgeneticse) : type introuvable, repli sur les champs usuels
+  VanillaRacesExpandedInsector.GenelineGeneDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
+  VSE.Expertise.ExpertiseDef (mod vanillaexpanded.gravship) : type introuvable, repli sur les champs usuels
+  VanillaRacesExpandedInsector.GenelineGeneDef (mod vanillaexpanded.gravship2) : type introuvable, repli sur les champs usuels
+  FactionColonies.BiomeResourceDef (mod sarg.alphabiomes) : type introuvable, repli sur les champs usuels
+
+== Champs texte non marqués ignorés (top 40) ==
+      32  StockGenerator_BuyTradeTag.tag
+      13  AchievementDef.bgtexPath
+      13  AchievementDef.texPath
+       2  HediffDef.tags
+       2  ModDef.Activate
+       2  RecipeDef.incompatibleWithHediffTags
+       2  BuildingProperties.storageGroupTag
+       2  TraderKindDef.category
+       1  ExtractableAnimalsList.tier
+
+== Avertissements ==
+  Mods actifs touchés par les patchs : 24, seuls les 10 plus touchés sont chargés (xpath trop général ?)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_VenomSpit)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SummonBlackScarab)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SummonBlackSpelopede)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_StrengthenInsect)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SummonBlackSpider)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SummonMammothWorm)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SummonBlackQueen)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SummonHive)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SummonEyeling)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_OcularSprout)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_StrikeEyes)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_EyeEruption)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SummonOcularOriginator)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SummonEyelingHorde)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_GreaterOcularSprout)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_Slice)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_ClawFrenzy)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_DisablingStrike)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_Skewer)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_Charge)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_ChargeAndSkewer)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_EmpBlow)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SpinCut)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_LegSkip)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_KO)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_FatalBlow)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_ChemfuelNodules)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_Hover)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_FungalSkin)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_WebSlinging)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_LightSustenance)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_AcidSpit)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_Laser)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_Electrify)
+  ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_Regeneration)
+  ParentName introuvable : BiomesCore_SaltWaterAnimal (def ThingDef/AA_Fangsquid)
+  ParentName introuvable : VFEI2_BuildingInsectoidBase (def ThingDef/VFEI2_AA_BlackHive)
+  ParentName introuvable : VFEI2_BuildingInsectoidBase (def ThingDef/VFEI2_AA_ArtificialBlackHive)
+  ParentName introuvable : VFEI2_BuildingInsectoidBase (def ThingDef/VFEI2_BlackInsectoidCocoon)
+  ParentName introuvable : VFEI2_BuildingInsectoidBase (def ThingDef/AA_DarkLargeGlowPod)
+  ParentName introuvable : VFEI2_BuildingInsectoidBase (def ThingDef/AA_DarkGlowPodFormation)
+  ParentName introuvable : VFEI2_BuildingInsectoidBase (def ThingDef/AA_BlackJellyMorpher)
+  ParentName introuvable : VFEI2_BuildingInsectoidBase (def ThingDef/AA_FreezePod)
+  ParentName introuvable : VFEI2_TurretBase (def ThingDef/AA_BlackDefiler)
+  ParentName introuvable : VFEI2_InsectoidWallBase (def ThingDef/AA_BlackJellyWall)
+  ParentName introuvable : VFEI2_BuildingInsectoidBase (def ThingDef/AA_FoamBelcher)
+  ParentName introuvable : VFEI2_BuildingInsectoidBase (def ThingDef/AA_BioMechDisruptor)
+  ParentName introuvable : VFEI2_BuildingInsectoidBase (def ThingDef/AA_BlackCreeper)
+  ParentName introuvable : VFEI2_ThumperBase (def ThingDef/VFEI2_Thumper_BlackEmpress)
+  ParentName introuvable : VFEI2_PherocoreBase (def ThingDef/VFEI2_PherocoreBlack)
+  ParentName introuvable : VFEI2_BaseInsect (def ThingDef/VFEI2_BlackEmpress)
+  ParentName introuvable : VFEI2_BaseInsect (def ThingDef/VFEI2_BlackQueen)
+  ParentName introuvable : VFEI2_BaseInsect (def ThingDef/VFEI2_BlackSwarmling)
+  ParentName introuvable : RB_ResearchPapersBase (def ThingDef/RB_ResearchPapersBaseGenetic)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_OrganicBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_CattleBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_CluckingBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_ExplodingBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_HornedBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_HoundBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_HybernatingBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_MegaspideryBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_MousyBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_PurringBeeBase)
+  ParentName introuvable : RB_BeeBase (def ThingDef/RB_ScalyBeeBase)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Organic_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Cattle_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Clucking_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Exploding_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Horned_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Hound_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Hybernating_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Megaspidery_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Mousy_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Purring_Honeycomb)
+  ParentName introuvable : RB_CombBase (def ThingDef/RB_Scaly_Honeycomb)
+  ParentName introuvable : RB_HoneyBase (def ThingDef/RB_GeneticHoney)
+  ParentName introuvable : RB_BeesWaxBase (def ThingDef/RB_Genewax)
+  ParentName introuvable : VG_ResourceBase (def ThingDef/RB_SpunSynthreadSilk)
+  ParentName introuvable : VG_ResourceBase (def ThingDef/RB_SpunHyperweaveSilk)
+  ParentName introuvable : VRE_EvolutionGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_GreaterVileSpit)
+  ParentName introuvable : VRE_EvolutionGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_MechanoidRendingClaws)
+  ParentName introuvable : VRE_MutationGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_EcholocativeFeedbackLoop)
+  ParentName introuvable : VRE_MutationGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_PhotosensitiveExoskeleton)
+  ParentName introuvable : VRE_EvolutionGene (def VanillaRacesExpandedInsector.GenelineGeneDef/VGE_Gene_SealedExoskeleton)
+  ParentName introuvable : VRE_EvolutionGene (def VanillaRacesExpandedInsector.GenelineGeneDef/VGE_Gene_MicrogravityAdapted)
+  ParentName introuvable : VRE_MutationGene (def VanillaRacesExpandedInsector.GenelineGeneDef/VGE_Gene_AstrofuelSacks)
+  ParentName introuvable : VRE_MutationGene (def VanillaRacesExpandedInsector.GenelineGeneDef/VGE_Gene_FloatingOrgans)

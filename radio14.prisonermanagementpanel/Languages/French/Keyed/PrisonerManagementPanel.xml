@@ -12,6 +12,64 @@
   <!-- EN: Create and manage policy templates to control the surgical procedures for prisoners. -->
   <SurgeryPolicy_TipKey>Créer et gérer des modèles de politique pour contrôler les opérations chirurgicales des prisonniers.</SurgeryPolicy_TipKey>
 
+  <!-- EN: Load as new policy -->
+  <SurgeryPolicy_LoadAsNew>Charger comme nouvelle politique</SurgeryPolicy_LoadAsNew>
+
+  <!-- EN: Load -->
+  <SurgeryPolicy_Load>Charger</SurgeryPolicy_Load>
+
+  <!-- EN: Save -->
+  <SurgeryPolicy_Save>Enregistrer</SurgeryPolicy_Save>
+
+  <!-- EN: Global Templates -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <SurgeryPolicy_Templates_Title>Modèles globaux</SurgeryPolicy_Templates_Title>
+
+  <!-- EN: Name -->
+  <SurgeryPolicy_Templates_SaveName>Nom</SurgeryPolicy_Templates_SaveName>
+
+  <!-- EN: Overwrite -->
+  <SurgeryPolicy_Templates_Overwrite>Écraser</SurgeryPolicy_Templates_Overwrite>
+
+  <!-- EN: No global templates -->
+  <SurgeryPolicy_Templates_Empty>Aucun modèle global</SurgeryPolicy_Templates_Empty>
+
+  <!-- EN: Saved to global templates -->
+  <SurgeryPolicy_Templates_Saved>Enregistré dans les modèles globaux</SurgeryPolicy_Templates_Saved>
+
+  <!-- EN: Loaded as new policy -->
+  <SurgeryPolicy_Templates_Loaded>Chargé comme nouvelle politique</SurgeryPolicy_Templates_Loaded>
+
+  <!-- EN: The race this policy depends on is not loaded; fell back to Human -->
+  <SurgeryPolicy_Templates_RaceMissing>La race dont dépend cette politique n'est pas chargée ; remplacée par Humain</SurgeryPolicy_Templates_RaceMissing>
+
+  <!-- EN: {0} recipe(s) in this policy depend on unloaded mods and were skipped -->
+  <!-- Conserver tels quels : {0} -->
+  <SurgeryPolicy_Templates_RecipesMissing>{0} recette(s) de cette politique dépendent de mods non chargés et ont été ignorées</SurgeryPolicy_Templates_RecipesMissing>
+
+  <!-- EN: Global template file path -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <SurgeryTemplateFilePath_Label>Chemin du fichier des modèles globaux</SurgeryTemplateFilePath_Label>
+
+  <!-- EN: Leave empty to use default: {0}. A folder or a full file path is accepted; a folder uses the default file name. -->
+  <!-- Conserver tels quels : {0} -->
+  <SurgeryTemplateFilePath_Hint>Laisser vide pour utiliser le chemin par défaut : {0}. Un dossier ou un chemin complet de fichier est accepté ; un dossier utilise le nom de fichier par défaut.</SurgeryTemplateFilePath_Hint>
+
+  <!-- EN: Current path: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <SurgeryTemplateFilePath_Resolved>Chemin actuel : {0}</SurgeryTemplateFilePath_Resolved>
+
+  <!-- EN: Path is not usable; check that the folder exists and is readable/writable -->
+  <SurgeryTemplateFilePath_Problem>Chemin inutilisable ; vérifiez que le dossier existe et qu'il est accessible en lecture et en écriture</SurgeryTemplateFilePath_Problem>
+
+  <!-- EN: Failed to load the global template file; check the path and file permissions -->
+  <SurgeryPolicy_Templates_LoadFailed>Échec du chargement du fichier des modèles globaux ; vérifiez le chemin et les droits du fichier</SurgeryPolicy_Templates_LoadFailed>
+
+  <!-- EN: Failed to save the global template file; check the path and write permissions -->
+  <SurgeryPolicy_Templates_SaveFailed>Échec de l'enregistrement du fichier des modèles globaux ; vérifiez le chemin et les droits d'écriture</SurgeryPolicy_Templates_SaveFailed>
+
   <!-- EN: Assign a surgery policy to the prisoner: Create a new policy or select an existing one. \n Surgery policies are one-time procedures. Once assigned, the prisoner will undergo the surgeries in the policy. \n After completion, the policy remains marked but will not be repeated, unless the policy itself is modified. \n\n Special Policies: \n None Policy: Schedule no surgeries. \n Clear All Surgeries: Removes all pending surgeries from this prisoner's surgery list. Does not affect surgeries currently in progress. -->
   <SurgeryPolicy_Info>Attribuer une politique chirurgicale au prisonnier : créez une nouvelle politique ou choisissez-en une existante. \n Les politiques chirurgicales sont des actes ponctuels. Une fois la politique attribuée, le prisonnier subira les opérations qu'elle contient. \n Une fois terminée, la politique reste indiquée mais n'est pas répétée, sauf si elle est modifiée. \n\n Politiques spéciales : \n Aucune : ne planifie aucune opération. \n Annuler toutes les opérations : retire toutes les opérations en attente de la liste de ce prisonnier. N'affecte pas les opérations en cours.</SurgeryPolicy_Info>
 

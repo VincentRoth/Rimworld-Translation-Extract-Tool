@@ -36,8 +36,9 @@
   <!-- Limite: ~22 car. (EN: 10) max=22 -->
   <VPE_FlashSkipSTNL.label>saut éclair</VPE_FlashSkipSTNL.label>
 
-  <!-- EN: Turn yourself into a beam of light and dash to the target location, any creature caught in the radius will become stunned for a short time. -->
+  <!-- EN: Deconstruct the caster to emerge at the target location in a bright flash of light, resulting in creatures near the point of emergence becoming stunned for a short time. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Turn yourself into a beam of light and dash to the target location, any creature caught in the radius will become stunned for a short time. -->
   <VPE_FlashSkipSTNL.description>Vous transforme en rayon de lumière et vous propulse jusqu'à l'endroit ciblé ; toute créature prise dans le rayon est étourdie un court moment.</VPE_FlashSkipSTNL.description>
 
   <!-- EN: Using ability: {0} -->
@@ -51,8 +52,9 @@
   <!-- Limite: ~22 car. (EN: 12) max=22 -->
   <VPE_SavingLightSTNL.label>lumière salvatrice</VPE_SavingLightSTNL.label>
 
-  <!-- EN: Form bandages made out of pure light around the target's wounds to tend them. -->
+  <!-- EN: Tends the wound of the wounded by sealing them with photophagic mechanites. Who will prevent bleeding for the affected wound. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Form bandages made out of pure light around the target's wounds to tend them. -->
   <VPE_SavingLightSTNL.description>Forme autour des plaies de la cible des bandages de lumière pure pour les soigner.</VPE_SavingLightSTNL.description>
 
   <!-- EN: Using ability: {0} -->
@@ -66,8 +68,9 @@
   <!-- Limite: ~22 car. (EN: 11) max=22 -->
   <VPE_SolarFlareSTNL.label>éruption solaire</VPE_SolarFlareSTNL.label>
 
-  <!-- EN: Provoke a solar eruption in a nearby star and redirect the electromagnetic radiation to the local area, disabling electronics for a day. -->
+  <!-- EN: Unleash a small colony of photophagic mechanites around the region, the process of consuming ambient light will cause them to emit radiation that scrambles nearby electronics. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Provoke a solar eruption in a nearby star and redirect the electromagnetic radiation to the local area, disabling electronics for a day. -->
   <VPE_SolarFlareSTNL.description>Provoque une éruption solaire sur une étoile proche et redirige le rayonnement électromagnétique sur la zone, ce qui désactive l'électronique pendant une journée.</VPE_SolarFlareSTNL.description>
 
   <!-- EN: Using ability: {0} -->
@@ -81,8 +84,9 @@
   <!-- Limite: ~22 car. (EN: 10) max=22 -->
   <VPE_SolarRiftSTNL.label>faille solaire</VPE_SolarRiftSTNL.label>
 
-  <!-- EN: Create a massive rift in the sky that is directly connected to the sun, the rift will allow sunlight to pass through, resulting in global daytime. -->
+  <!-- EN: Create a large scale skipgate in outer space that is directly connected to the sun, the rift will allow sunlight to pass through, resulting in sunlight reaching the planet even during night time. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Create a massive rift in the sky that is directly connected to the sun, the rift will allow sunlight to pass through, resulting in global daytime. -->
   <VPE_SolarRiftSTNL.description>Crée dans le ciel une immense faille reliée directement au soleil, qui laisse passer la lumière du soleil : il fait jour sur toute la planète.</VPE_SolarRiftSTNL.description>
 
   <!-- EN: Using ability: {0} -->
@@ -96,8 +100,9 @@
   <!-- Limite: ~22 car. (EN: 9) max=22 -->
   <VPE_EnlightenSTNL.label>illuminer</VPE_EnlightenSTNL.label>
 
-  <!-- EN: Psychically grant greater learning capabilities as well as increased consciousness and psychic sensitivity to the target for a day. -->
+  <!-- EN: Psychically grant greater learning capabilities, increased consciousness and psychic sensitivity to the target for a day. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Psychically grant greater learning capabilities as well as increased consciousness and psychic sensitivity to the target for a day. -->
   <VPE_EnlightenSTNL.description>Donne psychiquement à la cible de meilleures capacités d'apprentissage, ainsi qu'une conscience et une sensibilité psychique accrues pendant une journée.</VPE_EnlightenSTNL.description>
 
   <!-- EN: Using ability: {0} -->
@@ -121,43 +126,15 @@
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
   <VPE_RadiantBeaconSTNL.jobReportString>Utilise la capacité : {0}</VPE_RadiantBeaconSTNL.jobReportString>
 
-  <!-- EN: Sun beam -->
+  <!-- EN: Passive: Light focus -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
-  <!-- Limite: ~22 car. (EN: 8) max=22 -->
-  <VPE_SunBeamSTNL.label>rayon de soleil</VPE_SunBeamSTNL.label>
-
-  <!-- EN: Form a controlled massive solar eruption at the target location to scorch the area. -->
-  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
-  <VPE_SunBeamSTNL.description>Forme à l'endroit ciblé une éruption solaire massive contrôlée qui brûle la zone.</VPE_SunBeamSTNL.description>
-
-  <!-- EN: Using ability: {0} -->
-  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
-  <!-- Conserver tels quels : {0} -->
-  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
-  <VPE_SunBeamSTNL.jobReportString>Utilise la capacité : {0}</VPE_SunBeamSTNL.jobReportString>
-
-  <!-- EN: Furari luminis -->
-  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
-  <!-- Limite: ~22 car. (EN: 14) max=22 -->
-  <VPE_FurariLuminisSTNL.label>furari luminis</VPE_FurariLuminisSTNL.label>
-
-  <!-- EN: Absorb the light of the world and convert it into pure energy to massively empower yourself for a short time, the world will become void of natural light for a day following the use of this ability. Furari Luminis will be unavailable during this time. -->
-  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
-  <VPE_FurariLuminisSTNL.description>Absorbe la lumière du monde et la convertit en énergie pure pour vous renforcer considérablement pendant un court moment ; le monde est privé de lumière naturelle pendant une journée après usage. Furari luminis est indisponible pendant ce temps.</VPE_FurariLuminisSTNL.description>
-
-  <!-- EN: Using ability: {0} -->
-  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
-  <!-- Conserver tels quels : {0} -->
-  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
-  <VPE_FurariLuminisSTNL.jobReportString>Utilise la capacité : {0}</VPE_FurariLuminisSTNL.jobReportString>
-
-  <!-- EN: Apocalypsis luminis -->
-  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
-  <!-- Limite: ~22 car. (EN: 19) max=22 -->
+  <!-- Limite: ~22 car. (EN: 20) max=22 -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Apocalypsis luminis -->
   <VPE_ApocalypsisLuminisSTNL.label>apocalypsis luminis</VPE_ApocalypsisLuminisSTNL.label>
 
-  <!-- EN: Absorb the light of the world and unleash it in the form of a devastating cataclysm, the world will become void of natural light for a day following the use of this ability. Apocalypsis Luminis will be unavailable during this time. -->
+  <!-- EN: Passive upgrade: Unlocking this ability will automatically apply its effects.\n\nAllows the user to draw psyfocus from ambient light, the efficiency of this process depends on the user's exposure to light. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Absorb the light of the world and unleash it in the form of a devastating cataclysm, the world will become void of natural light for a day following the use of this ability. Apocalypsis Luminis will be unavailable during this time. -->
   <VPE_ApocalypsisLuminisSTNL.description>Absorbe la lumière du monde et la libère en un cataclysme dévastateur ; le monde est privé de lumière naturelle pendant une journée après usage. Apocalypsis luminis est indisponible pendant ce temps.</VPE_ApocalypsisLuminisSTNL.description>
 
   <!-- EN: Using ability: {0} -->
@@ -166,13 +143,48 @@
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
   <VPE_ApocalypsisLuminisSTNL.jobReportString>Utilise la capacité : {0}</VPE_ApocalypsisLuminisSTNL.jobReportString>
 
-  <!-- EN: Ultima luminis -->
+  <!-- EN: Upgrade: Light surge -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
-  <!-- Limite: ~22 car. (EN: 14) max=22 -->
+  <!-- Limite: ~22 car. (EN: 20) max=22 -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Furari luminis -->
+  <VPE_FurariLuminisSTNL.label>furari luminis</VPE_FurariLuminisSTNL.label>
+
+  <!-- EN: Light focus upgrade: Light focus now grants stats increases for the following:\n-Consciousness\n-Global learning factor\n-Research speed.\n\nThe strength of this passive scales with the light level at the user's position.\n\nAdditionally, attacks will now inflict another hit on their targets, worth 10 points of damage that changes damage type based on the attack. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Absorb the light of the world and convert it into pure energy to massively empower yourself for a short time, the world will become void of natural light for a day following the use of this ability. Furari Luminis will be unavailable during this time. -->
+  <VPE_FurariLuminisSTNL.description>Absorbe la lumière du monde et la convertit en énergie pure pour vous renforcer considérablement pendant un court moment ; le monde est privé de lumière naturelle pendant une journée après usage. Furari luminis est indisponible pendant ce temps.</VPE_FurariLuminisSTNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
+  <VPE_FurariLuminisSTNL.jobReportString>Utilise la capacité : {0}</VPE_FurariLuminisSTNL.jobReportString>
+
+  <!-- EN: Sun beam -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 8) max=22 -->
+  <VPE_SunBeamSTNL.label>rayon de soleil</VPE_SunBeamSTNL.label>
+
+  <!-- EN: Release a large concentration of photophagic mechanites above the target area, these mechanites will feast on available light and release their stored energy to scorch the target area. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Form a controlled massive solar eruption at the target location to scorch the area. -->
+  <VPE_SunBeamSTNL.description>Forme à l'endroit ciblé une éruption solaire massive contrôlée qui brûle la zone.</VPE_SunBeamSTNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
+  <VPE_SunBeamSTNL.jobReportString>Utilise la capacité : {0}</VPE_SunBeamSTNL.jobReportString>
+
+  <!-- EN: Apocalypsis luminis -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 19) max=22 -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Ultima luminis -->
   <VPE_UltimaLuminisSTNL.label>ultima luminis</VPE_UltimaLuminisSTNL.label>
 
-  <!-- EN: Absorb the light of the universe and annihilate the target area with a super-massive cataclysm of pure light capable of destroying even heat resisting creatures, the universe will become void of natural light for a quadrum following the use of this ability. Ultima Luminis will be unavailable during this time.\n\nSolar pinholes will fail for the duration of this condition. -->
+  <!-- EN: Release a large concentration of photophagic mechanites above the target area, these mechanites will feast on available light and release their stored energy to glass the target area. These mechanites will then go haywire and reproduce to spread themselves around the planet until they run out of energy, causing a global night time until they expire.\n\nAnything within the inner radius of this ability will be eradicated, while things in the outer radius will take heavy damage.\n\nThe following photophagic eclipse will prevent sunlight from reaching the planet. If active, solar pinholes will be consumed by these mechanites and be forced to dissipate, and certain abilities that rely on light will be unavailable. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Absorb the light of the universe and annihilate the target area with a super-massive cataclysm of pure light capable of destroying even heat resisting creatures, the universe will become void of natural light for a quadrum following the use of this ability. Ultima Luminis will be unavailable during this time.\n\nSolar pinholes will fail for the duration of this condition. -->
   <VPE_UltimaLuminisSTNL.description>Absorbe la lumière de l'univers et anéantit la zone ciblée par un cataclysme surpuissant de lumière pure, capable de détruire même les créatures résistantes à la chaleur ; l'univers est privé de lumière naturelle pendant un quadrum après usage. Ultima luminis est indisponible pendant ce temps.\n\nLes trous d'épingle solaires échouent pendant toute la durée de cette condition.</VPE_UltimaLuminisSTNL.description>
 
   <!-- EN: Using ability: {0} -->
@@ -181,13 +193,15 @@
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
   <VPE_UltimaLuminisSTNL.jobReportString>Utilise la capacité : {0}</VPE_UltimaLuminisSTNL.jobReportString>
 
-  <!-- EN: Aeterna luminis -->
+  <!-- EN: Radiance -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
-  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <!-- Limite: ~22 car. (EN: 8) max=22 -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Aeterna luminis -->
   <VPE_AeternaLuminisSTNL.label>aeterna luminis</VPE_AeternaLuminisSTNL.label>
 
-  <!-- EN: Absorb the light of the universe and convert it into pure energy to reach a state of near immortality, the universe will become void of natural light for as long as the caster maintains their hold over it.\n\nSolar pinholes will fail for the duration of this condition. -->
+  <!-- EN: Ability augment: Radiant beacon now emits maximum light around the user while active, additionally grants the benefits of Light surge to nearby allies. Light surge will be lost once Radiant beacon ends.\n\nAbility augment: Saving light now treats missing limbs if every wound in the target has been tended to. Doing so will put the target into a short regeneration coma, the duration of the coma scales inversely with the amount of light at the target's position. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Absorb the light of the universe and convert it into pure energy to reach a state of near immortality, the universe will become void of natural light for as long as the caster maintains their hold over it.\n\nSolar pinholes will fail for the duration of this condition. -->
   <VPE_AeternaLuminisSTNL.description>Absorbe la lumière de l'univers et la convertit en énergie pure pour atteindre un état de quasi-immortalité ; l'univers est privé de lumière naturelle tant que le lanceur garde son emprise.\n\nLes trous d'épingle solaires échouent pendant toute la durée de cette condition.</VPE_AeternaLuminisSTNL.description>
 
   <!-- EN: Using ability: {0} -->

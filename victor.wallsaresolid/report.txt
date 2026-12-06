@@ -1,17 +1,17 @@
-﻿Mod : Walls are solid [victor.wallsaresolid]  — version jeu 1.6
+﻿Mod : Walls are solid [victor.wallsaresolid]  — version jeu 1.7
 Entrées defs : 3, Keyed : 21
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Alpha Animals, Vanilla Genetics Expanded, Integrated Implants, Vanilla Factions Expanded - Vikings, Alpha Mythology, Ancient amorphous threat
 Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 10
 Note :   touché : Sunset Technology 3 [sunsetmoderteam.sunsettechnology3] (17 def(s), xpath : BombOrange_HEAT_cy)
 Note :   touché : Vanilla Gravship Expanded - Chapter 1 [vanillaexpanded.gravship] (7 def(s), xpath : VGE_Compressed_Vacstone)
+Note :   touché : Apex Mechanoids [mortis.apexmechanoids] (5 def(s), xpath : APM_JavelinWarhead)
 Note :   touché : Vanilla Landmarks Expanded [vanillaexpanded.vexploratione] (4 def(s), xpath : VEE_MineableComponentSpacer)
 Note :   touché : Jewelry [kikohi.jewelry] (3 def(s), xpath : MineableDiamond)
 Note :   touché : Biomes! Fossils [biomesteam.biomesfossils] (2 def(s), xpath : BMT_MineableAmber)
 Note :   touché : Spacer Pack - Repackaged [notdvd.spacerpack2] (2 def(s), xpath : dvd_Skipwave)
 Note :   touché : Alpha Biomes [sarg.alphabiomes] (2 def(s), xpath : AB_MineableChocolate)
-Note :   touché : Titan Vehicles (Continued) [zal.spacervehicleshal] (2 def(s), xpath : JAHV_Bomb)
 Note :   touché : The Dead Man's Switch - Additional Upgrades [wsp.deadmanswitch.upgrades] (2 def(s), xpath : BombTrashcan)
-Note :   touché : CeleTech Arsenal MKIII [tot.celetech.mkiii] (1 def(s), xpath : CMCBomb_RingStack)
+Note :   touché : Vanilla Psycasts Expanded [vanillaexpanded.vpsycastse] (1 def(s), xpath : VPE_EltexOre)
 Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
 Note : Defs du mod : 24 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
@@ -60,15 +60,18 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   Sunset Technology 3/XY.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Gun_XYH155_cy"]
   Sunset Technology 3/XY.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Gun_XYLG1_cy"]
   Sunset Technology 3/XY.xml: SafePatcher.PatchOperationSetModExtension  xpath=Defs/ThingDef[defName="Gun_XYLCIWS6_cy"]
+  Apex Mechanoids/SpecialWeapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Apex Mechanoids/WeaponPatches.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  The Dead Man's Switch/DeployableTurret_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   The Dead Man's Switch/Security_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  The Dead Man's Switch/BullHound_Mounted_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   The Dead Man's Switch/CiviGuns_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   The Dead Man's Switch/MiliGunsGatling_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   The Dead Man's Switch/MiliGunsHeavy_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   The Dead Man's Switch/MiliGunsLight_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   The Dead Man's Switch/MiliGunsMounted_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  The Dead Man's Switch/MiliGunsOneUse_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   The Dead Man's Switch/MiliGuns_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
-  CeleTech Arsenal MKIII/CE_Turret.xml: CombatExtended.PatchOperationMakeGunCECompatible
-  CeleTech Arsenal MKIII/CE_Weapon_Ranged.xml: CombatExtended.PatchOperationMakeGunCECompatible
 
 == Types de def introuvables (DLL absente ?) ==
   VanillaPsycastsExpanded.PsycasterPathDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
@@ -87,8 +90,18 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   VanillaRacesExpandedInsector.GenelineGeneDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
   MuzzleFlash.MuzzleFlashDef (mod sunsetmoderteam.sunsettechnology3) : type introuvable, repli sur les champs usuels
   VSE.Expertise.ExpertiseDef (mod vanillaexpanded.gravship) : type introuvable, repli sur les champs usuels
+  Fortified.AirDefenseTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.AirDefenseAlertTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.InterceptDebrisProfileDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.MissilePartCategoryDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.MissileSizeClassDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.HoldFireClassDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.CombatDomainDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.TransferFlightTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
   VREAndroids.AndroidGeneDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
   FactionLanguages.DialectDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
+  FactionTerritories2.BuildingDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
+  FactionTerritories2.FactionDispositionDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
   FactionColonies.BiomeResourceDef (mod sarg.alphabiomes) : type introuvable, repli sur les champs usuels
 
 == Champs texte non marqués ignorés (top 40) ==
@@ -97,7 +110,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
        3  SettingsMenuDef.modId
 
 == Avertissements ==
-  Mods actifs touchés par les patchs : 17, seuls les 10 plus touchés sont chargés (xpath trop général ?)
+  Mods actifs touchés par les patchs : 19, seuls les 10 plus touchés sont chargés (xpath trop général ?)
   ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_VenomSpit)
   ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SummonBlackScarab)
   ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SummonBlackSpelopede)
@@ -151,7 +164,6 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : VFEI2_BaseInsect (def ThingDef/VFEI2_BlackEmpress)
   ParentName introuvable : VFEI2_BaseInsect (def ThingDef/VFEI2_BlackQueen)
   ParentName introuvable : VFEI2_BaseInsect (def ThingDef/VFEI2_BlackSwarmling)
-  ParentName introuvable : ROM_RawCHFoodBase (def ThingDef/GR_ROM_RawCHFood_FormlessMeat)
   ParentName introuvable : RB_ResearchPapersBase (def ThingDef/RB_ResearchPapersBaseGenetic)
   ParentName introuvable : RB_BeeBase (def ThingDef/RB_OrganicBeeBase)
   ParentName introuvable : RB_BeeBase (def ThingDef/RB_CattleBeeBase)
@@ -188,6 +200,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : VRE_MutationGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_EcholocativeFeedbackLoop)
   ParentName introuvable : VRE_MutationGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_PhotosensitiveExoskeleton)
   XPath invalide '{DEF}/tools/li[label="head"]/capacities/li[text()="Blunt"]' (Walls are solid/BaseWeapons_Patch.xml): '{DEF}/tools/li[label="head"]/capacities/li[text()="Blunt"]' has an invalid token.
+  ParentName introuvable : Base12x64mmChargedBullet (def ThingDef/APM_CE_Bullet_MaulBlaster)
   ParentName introuvable : BaseExplosiveBullet (def ThingDef/Base60mmMortarShell_DF)
   ParentName introuvable : HeavyAmmoBase (def ThingDef/9M311Base)
   ParentName introuvable : BaseBulletCE (def ThingDef/Bullet_9M311_SAM)
@@ -195,6 +208,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : BaseFlamethrowerBullet (def ThingDef/Bullet_DMS_Flamethrower_Napalm)
   ParentName introuvable : BaseFlamethrowerBullet (def ThingDef/Bullet_DMS_Flamethrower_Prometheum)
   ParentName introuvable : BaseFlamethrowerBullet (def ThingDef/Bullet_DMS_Flamethrower_Bioferrite)
+  ParentName introuvable : BaseExplosiveBullet (def ThingDef/DMS_Bullet_GravekeeperStugna_CE)
   ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_Gecko_FlameTurret)
   ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_Iguana_SubMachineGun)
   ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_SubTurret_127Gatling)
@@ -202,50 +216,4 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_Tarbosaurus_ShotgunGun)
   ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_Dozer_KordMG)
   ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/DMS_SyntheticSkin)
-  ParentName introuvable : MYDE_AerocraftFramework_XmlParent (def ThingDef/MYDE_CMC_J50X)
-  ParentName introuvable : MYDE_AerocraftFramework_WeaponBase_XmlParent (def ThingDef/CMC_J50_particleLance)
-  ParentName introuvable : MYDE_AerocraftFramework_WeaponBase_XmlParent (def ThingDef/CMC_J50_AAM)
-  ParentName introuvable : MYDE_AerocraftFramework_WeaponBase_XmlParent (def ThingDef/CMC_J50_AAM_EMP)
-  ParentName introuvable : MYDE_AerocraftFramework_XmlParent (def ThingDef/MYDE_AF_CMC_AeroFighter_WeaponGroup_missileVLS)
-  ParentName introuvable : MYDE_AerocraftFramework_XmlParent (def ThingDef/MYDE_AF_CMC_AeroFighter_WeaponGroup_missileVLS_EMP)
-  ParentName introuvable : SpacerMediumAmmoBase (def ThingDef/Ammo_CMC_12x80mmSmart_Base)
-  ParentName introuvable : BaseBulletCE (def ThingDef/Bullet_CMC_12x80mmSmart_Base)
-  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_CMC_12x80mmSmart_Regular)
-  ParentName introuvable : SpacerMediumAmmoBase (def ThingDef/Ammo_CMC_20x220mmSmart_Base)
-  ParentName introuvable : BaseBulletCE (def ThingDef/Bullet_CMC_20x220mmSmart_Base)
-  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_CMC_20x220mmSmart_Regular)
-  ParentName introuvable : SpacerMediumAmmoBase (def ThingDef/Ammo_CMC_30x390mm_Base)
-  ParentName introuvable : BaseBulletCE (def ThingDef/Bullet_CMC_30x390mm_Base)
-  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_CMC_30x390mm_APDS)
-  ParentName introuvable : SpacerAmmoBase (def ThingDef/Ammo_Ammo_45x50mmMTPG_Base)
-  ParentName introuvable : BaseBulletCE (def ThingDef/Bullet_Ammo_45x50mmMTPG_Base)
-  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_Ammo_45x50mmMTPG_HE)
-  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_Ammo_45x50mmMTPG_S)
-  ParentName introuvable : HeavyAmmoBase (def ThingDef/Ammo_CMC_Ammo_45x630mm_Base)
-  ParentName introuvable : BaseBulletCE (def ThingDef/Bullet_CMC_Ammo_45x630mm_Base)
-  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_CMC_Ammo_45x630mm_APHE)
-  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_CMC_Ammo_45x630mm_APDS-EMP)
-  ParentName introuvable : MediumAmmoBase (def ThingDef/Ammo_CMC_4x20mmAmmo_Base)
-  ParentName introuvable : BaseBulletCE (def ThingDef/Bullet_CMC_4x20mmAmmo_Base)
-  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_CMC_4x20mmAmmo_Regular)
-  ParentName introuvable : SmallAmmoBase (def ThingDef/Ammo_CMC_4x20mmsmartAmmo_Base)
-  ParentName introuvable : BaseBulletCE (def ThingDef/Bullet_CMC_4x20mmsmartAmmo_Base)
-  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_CMC_4x20mmsmartAmmo_Regular)
-  ParentName introuvable : SpacerSmallAmmoBase (def ThingDef/6x36mmElectromagneticBase)
-  ParentName introuvable : BaseBulletCE (def ThingDef/Base6x36mmElectromagneticBullet)
-  ParentName introuvable : ChargeAmmoRecipeBase (def RecipeDef/MakeAmmo_6x36mmElectromagnetic_AP)
-  ParentName introuvable : ChargeAmmoRecipeBase (def RecipeDef/MakeAmmo_6x36mmElectromagnetic_Ion)
-  ParentName introuvable : SpacerSmallAmmoBase (def ThingDef/6x36mmElectromagneticSmartBase)
-  ParentName introuvable : BaseBulletCE (def ThingDef/Base6x36mmElectromagneticSmartBullet)
-  ParentName introuvable : ChargeAmmoRecipeBase (def RecipeDef/MakeAmmo_6x36mmElectromagneticS_AP)
-  ParentName introuvable : ChargeAmmoRecipeBase (def RecipeDef/MakeAmmo_6x36mmElectromagneticS_Ion)
-  ParentName introuvable : SpacerAmmoBase (def ThingDef/8x50mmElectromagneticBase)
-  ParentName introuvable : BaseBulletCE (def ThingDef/Base8x50mmElectromagneticBullet)
-  ParentName introuvable : ChargeAmmoRecipeBase (def RecipeDef/MakeAmmo_8x50mmElectromagnetic_AP)
-  ParentName introuvable : ChargeAmmoRecipeBase (def RecipeDef/MakeAmmo_8x50mmElectromagnetic_Ion)
-  ParentName introuvable : SpacerMediumAmmoBase (def ThingDef/Ammo_8x50mmMTSmart_Base)
-  ParentName introuvable : BaseBulletCE (def ThingDef/Bullet_8x50mmMTSmart_Base)
-  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_8x50mmMTSmart_Regular)
-  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_8x50mmMTSmart_HE)
-  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_8x50mmMTSmart_ATB)
   Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\XmlExtensions.SettingsMenuDef\WallsAreSolid_Settings.xml

@@ -17,9 +17,10 @@
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
   <VPE_CleanSTNL.jobReportString>Utilise la capacité : {0}</VPE_CleanSTNL.jobReportString>
 
-  <!-- EN: Salt Wounds -->
+  <!-- EN: Salt wounds -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 11) max=22 -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Salt Wounds -->
   <VPE_SaltWoundsSTNL.label>plaies salées</VPE_SaltWoundsSTNL.label>
 
   <!-- EN: Skip ocean water directly onto the target's bleeding wounds, causing a horrible amount of pain in the affected part. -->
@@ -32,9 +33,10 @@
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
   <VPE_SaltWoundsSTNL.jobReportString>Utilise la capacité : {0}</VPE_SaltWoundsSTNL.jobReportString>
 
-  <!-- EN: Hydro Shield -->
+  <!-- EN: Hydro shield -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 12) max=22 -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Hydro Shield -->
   <VPE_HydromancerHydroShieldSTNL.label>bouclier d'eau</VPE_HydromancerHydroShieldSTNL.label>
 
   <!-- EN: Envelop the target with a shield made out of water that will prevent the target from catching fire for the duration of this ability.\n\nWill put out fire in a 2.5 cells radius. -->
@@ -47,9 +49,10 @@
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
   <VPE_HydromancerHydroShieldSTNL.jobReportString>Utilise la capacité : {0}</VPE_HydromancerHydroShieldSTNL.jobReportString>
 
-  <!-- EN: Scalding Strike -->
+  <!-- EN: Scalding strike -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Scalding Strike -->
   <VPE_ScaldingBurstSTNL.label>frappe bouillante</VPE_ScaldingBurstSTNL.label>
 
   <!-- EN: Inflict a burn on the target by skipping boiling water directly onto them. -->
@@ -92,13 +95,15 @@
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
   <VPE_DestroyGearSTNL.jobReportString>Utilise la capacité : {0}</VPE_DestroyGearSTNL.jobReportString>
 
-  <!-- EN: Purifying Tide -->
+  <!-- EN: Purifying tide -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 14) max=22 -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Purifying Tide -->
   <VPE_PurifyingTideSTNL.label>marée purificatrice</VPE_PurifyingTideSTNL.label>
 
-  <!-- EN: Purify the target of diseases and infections by purging their body of foreign bacteria. -->
+  <!-- EN: Purify the target of diseases and infections by purging their body of foreign bacteria.\nThis ability may cure blighted crops. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Purify the target of diseases and infections by purging their body of foreign bacteria. -->
   <VPE_PurifyingTideSTNL.description>Purifie la cible de ses maladies et infections en purgeant son corps des bactéries étrangères.</VPE_PurifyingTideSTNL.description>
 
   <!-- EN: Using ability: {0} -->
@@ -106,6 +111,20 @@
   <!-- Conserver tels quels : {0} -->
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
   <VPE_PurifyingTideSTNL.jobReportString>Utilise la capacité : {0}</VPE_PurifyingTideSTNL.jobReportString>
+
+  <!-- EN: Sunken prowl -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 12) max=22 -->
+  <VPE_Hydromancer_SunkenProwl_Ability_STNL.label>rôdeur immergé</VPE_Hydromancer_SunkenProwl_Ability_STNL.label>
+
+  <!-- EN: Passive upgrade: Unlocking this ability will automatically apply its effects.\n\nWhile touching water, a field of psychic energy will form around the user, granting increased movement speed and negating movement penalties from non-deep water terrain until contact ceases.\n\nAdditionally, while standing on water or under rain, this energy field will conceal the user through light refraction.\n\nThis process requires focus to upkeep, which will steadily drain neural heat as long as it is active. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VPE_Hydromancer_SunkenProwl_Ability_STNL.description>Amélioration passive : débloquer ce pouvoir applique automatiquement ses effets.\n\nAu contact de l'eau, un champ d'énergie psychique se forme autour de l'utilisateur ; il augmente sa vitesse de déplacement et annule les pénalités de déplacement des terrains d'eau non profonde jusqu'à la fin du contact.\n\nDe plus, quand l'utilisateur se tient sur l'eau ou sous la pluie, ce champ d'énergie le dissimule par réfraction de la lumière.\n\nEntretenir ce processus demande de la concentration, ce qui génère de l'échauffement neuronal tant qu'il est actif.</VPE_Hydromancer_SunkenProwl_Ability_STNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <VPE_Hydromancer_SunkenProwl_Ability_STNL.jobReportString>Utilise la capacité : {0}</VPE_Hydromancer_SunkenProwl_Ability_STNL.jobReportString>
 
   <!-- EN: Whirlpool -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
@@ -122,13 +141,15 @@
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
   <VPE_HydromancerVortexSTNL.jobReportString>Utilise la capacité : {0}</VPE_HydromancerVortexSTNL.jobReportString>
 
-  <!-- EN: Torrential Rain -->
+  <!-- EN: Torrential rain -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Torrential Rain -->
   <VPE_TorrentialRainSTNL.label>pluie torrentielle</VPE_TorrentialRainSTNL.label>
 
-  <!-- EN: Warp a distant storm towards your location, the rain will cause floods and put out fires while also reducing the movement speed of creatures that aren't under a roof. -->
+  <!-- EN: Warp a distant storm towards your location, the rain will cause floods and put out fires while also reducing the movement speed of creatures that aren't under a roof.\n\nCreatures affected by this condition will be unable to be set on fire. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Warp a distant storm towards your location, the rain will cause floods and put out fires while also reducing the movement speed of creatures that aren't under a roof. -->
   <VPE_TorrentialRainSTNL.description>Attire jusqu'à vous un orage lointain : la pluie provoque des inondations et éteint les incendies, tout en ralentissant les créatures qui ne sont pas sous un toit.</VPE_TorrentialRainSTNL.description>
 
   <!-- EN: Using ability: {0} -->
@@ -137,9 +158,10 @@
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
   <VPE_TorrentialRainSTNL.jobReportString>Utilise la capacité : {0}</VPE_TorrentialRainSTNL.jobReportString>
 
-  <!-- EN: Neural Siphon -->
+  <!-- EN: Neural siphon -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 13) max=22 -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Neural Siphon -->
   <VPE_HydromancerNeuralSiphonSTNL.label>siphon neuronal</VPE_HydromancerNeuralSiphonSTNL.label>
 
   <!-- EN: Become a living heat sink for nearby psycasters, taking their neural heat for yourself.\n\nThis ability will cancel itself early if the caster gets knocked down. -->

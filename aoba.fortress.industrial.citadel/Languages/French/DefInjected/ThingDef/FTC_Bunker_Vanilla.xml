@@ -317,14 +317,10 @@
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
   <FT_Bunker_HowitzerShell.label>obus explosif lourd</FT_Bunker_HowitzerShell.label>
 
-  <!-- EN: flamethrower bunker -->
+  <!-- EN: inferno spewer shot -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
-  <FTC_Wall_Flame.label>bunker à lance-flammes</FTC_Wall_Flame.label>
-
-  <!-- EN: a manned stationary flame thrower bunker half buried beneath as a permanent fortification, Gunner can safely man the gun inside \n\n This is a permanent structure, site wisely. -->
-  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <FTC_Wall_Flame.description>Un bunker fixe à lance-flammes, à demi enterré, servi par un opérateur : une fortification permanente. Le tireur peut servir l'arme en toute sécurité à l'intérieur.\n\n C'est un ouvrage permanent : choisissez bien son emplacement.</FTC_Wall_Flame.description>
+  <FT_Bullet_InfernoSpewer.label>jet de cracheur infernal</FT_Bullet_InfernoSpewer.label>
 
   <!-- EN: Shots until ammo exhaust -->
   <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
@@ -341,22 +337,16 @@
   <FTC_Wall_Flame.comps.CompRefuelable.outOfFuelMessage>Tir impossible : munitions nécessaires</FTC_Wall_Flame.comps.CompRefuelable.outOfFuelMessage>
 
   <!-- EN: flame thrower -->
-  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
-  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
-  <FTC_Wall_Flame_Gun.label>lance-flammes</FTC_Wall_Flame_Gun.label>
-
-  <!-- EN: flame thrower mounted inside the bunker. -->
-  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <FTC_Wall_Flame_Gun.description>Un lance-flammes installé dans le bunker.</FTC_Wall_Flame_Gun.description>
-
-  <!-- EN: flame thrower -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~19 car. (EN: 13) max=19 -->
   <FTC_Wall_Flame_Gun.verbs.Verb_Shoot.label>lance-flammes</FTC_Wall_Flame_Gun.verbs.Verb_Shoot.label>
 
-  <!-- EN: inferno spewer shot -->
-  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
-  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
-  <FT_Bullet_InfernoSpewer.label>jet de cracheur infernal</FT_Bullet_InfernoSpewer.label>
+  <!-- OBSOLETE (clé disparue de l'extraction) : <FTC_Wall_Flame.label>bunker à lance-flammes</FTC_Wall_Flame.label> EN: flamethrower bunker -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <FTC_Wall_Flame.description>Un bunker fixe à lance-flammes, à demi enterré, servi par un opérateur : une fortification permanente. Le tireur peut servir l'arme en toute sécurité à l'intérieur.\n\n C'est un ouvrage permanent : choisissez bien son emplacement.</FTC_Wall_Flame.description> EN: a manned stationary flame thrower bunker half buried beneath as a permanent fortification, Gunner can safely man the gun inside \n\n This is a permanent structure, site wisely. -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <FTC_Wall_Flame_Gun.label>lance-flammes</FTC_Wall_Flame_Gun.label> EN: flame thrower -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <FTC_Wall_Flame_Gun.description>Un lance-flammes installé dans le bunker.</FTC_Wall_Flame_Gun.description> EN: flame thrower mounted inside the bunker. -->
 
 </LanguageData>

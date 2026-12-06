@@ -1,0 +1,68 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Radar detection and air-defence radius -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~52 car. (EN: 38) max=52 -->
+  <FFF_NPCAirDefenseCircles.label>TODO</FFF_NPCAirDefenseCircles.label>
+
+  <!-- EN: With a radar detection network in place, factions above industrial can detect long-range strikes, raise their alert level, and intercept missiles from defended locations. Detection, interception, alert, and blockade circles are now shown on the world map. -->
+  <FFF_NPCAirDefenseCircles.helpText>TODO</FFF_NPCAirDefenseCircles.helpText>
+
+  <!-- EN: Air-defence chain -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <FFF_BVRChain.label>TODO</FFF_BVRChain.label>
+
+  <!-- EN: Search radars detect incoming waves and set the warning time. Fire-control radars lock targets, one channel per lock, and SAM launchers fire real interceptor missiles. CIWS is the last line, and artillery borrows the same channels. If any link is missing, the wave lands. -->
+  <FFF_BVRChain.helpText>TODO</FFF_BVRChain.helpText>
+
+  <!-- EN: Seeker target selection -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <FFF_SeekerTargeting.label>TODO</FFF_SeekerTargeting.label>
+
+  <!-- EN: A strike missile chooses its target after arrival, not at launch. Each seeker has its own rule: inertial hits a random hostile building, heat seeks the hottest room or largest pawn, anti-radiation hunts operating radars, and TV lets you choose. If it finds nothing, it falls back to inertial. Seekers do not coordinate, so two missiles can hit the same target. -->
+  <FFF_SeekerTargeting.helpText>TODO</FFF_SeekerTargeting.helpText>
+
+  <!-- EN: Electronic warfare -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <FFF_ElectronicWarfare.label>TODO</FFF_ElectronicWarfare.label>
+
+  <!-- EN: Anti-radiation missiles home on operating radars. Shut a radar down, or use a passive acoustic radar they cannot see. Chaff is a finite countermeasure: it can break a fire-control lock or lower hit chance, but it never reloads in flight. Stealth shortens search range and lowers fire-control hit chance. -->
+  <FFF_ElectronicWarfare.helpText>TODO</FFF_ElectronicWarfare.helpText>
+
+  <!-- EN: Missile assembly -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <FFF_MissileAssembly.label>TODO</FFF_MissileAssembly.label>
+
+  <!-- EN: A missile is a body plus parts. The body sets size class, launch mode, fuel and slots; parts set range, damage, accuracy and countermeasures. Item missiles come with default parts already paid for. Silos and racks start empty and charge for every part. -->
+  <FFF_MissileAssembly.helpText>TODO</FFF_MissileAssembly.helpText>
+
+  <!-- EN: Strike planning -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <FFF_StrikePlanning.label>TODO</FFF_StrikePlanning.label>
+
+  <!-- EN: Strike missiles are launched in waves, not one at a time. Wave size is limited by free fire-control channels; radio-command, semi-active fire-control and TV guidance reserve one, ballistic missiles reserve two, and TV adds one more. Auto-assign sends cheap missiles first to draw interceptors. -->
+  <FFF_StrikePlanning.helpText>TODO</FFF_StrikePlanning.helpText>
+
+  <!-- EN: Ballistic launch platforms -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <FFF_BallisticPlatforms.label>TODO</FFF_BallisticPlatforms.label>
+
+  <!-- EN: Ballistic missiles are assembled on the platform and never exist as items. The sealed silo launches safely; the open tower rack burns pawns and ignites flammables within 3.5 tiles without damaging buildings. Both accept any fitting ballistic body, and swapping one charges a new assembly. -->
+  <FFF_BallisticPlatforms.helpText>TODO</FFF_BallisticPlatforms.helpText>
+
+  <!-- EN: Enemy missile bases -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <FFF_EnemyMissileBases.label>TODO</FFF_EnemyMissileBases.label>
+
+  <!-- EN: Some hostile sites are mobile missile bases. They fire at your colony, resupply by drop pod, and relocate. Destroy their launchers and radars to end the site; killing only the crew is not enough. -->
+  <FFF_EnemyMissileBases.helpText>TODO</FFF_EnemyMissileBases.helpText>
+
+</LanguageData>

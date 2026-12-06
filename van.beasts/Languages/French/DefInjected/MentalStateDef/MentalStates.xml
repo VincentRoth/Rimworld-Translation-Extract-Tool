@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: manhunter -->
+  <!-- Contexte: MentalStateDef : texte d'état mental (barre d'info, journal) -->
+  <!-- Auto (officiel) : à relire -->
+  <ManhunterAttackColony.label>chasse à l'homme</ManhunterAttackColony.label>
+
+  <!-- EN: {0} has become a manhunter! -->
+  <!-- Contexte: MentalStateDef : lettre d'état mental (conserver les placeholders) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (officiel) : à relire -->
+  <ManhunterAttackColony.beginLetter>{0} est deven{PAWN_gender ? u : ue : u(e)} {PAWN_gender ? un : une : un(e)} chasseu{PAWN_gender ? r : se : r(se)} d'hommes !</ManhunterAttackColony.beginLetter>
+
+  <!-- EN: {0}'s manhunting bloodlust has come to an end. -->
+  <!-- Contexte: MentalStateDef : texte d'état mental (barre d'info, journal) -->
+  <!-- Conserver tels quels : {0} -->
+  <ManhunterAttackColony.recoveryMessage>{0} n'a plus la pulsion de chasser des hommes.</ManhunterAttackColony.recoveryMessage>
+
+  <!-- EN: Maddened: Manhunter -->
+  <!-- Contexte: MentalStateDef : texte d'état mental (barre d'info, journal) -->
+  <ManhunterAttackColony.baseInspectLine>TODO</ManhunterAttackColony.baseInspectLine>
+
+  <!-- EN: manhunter -->
+  <!-- Contexte: MentalStateDef : lettre d'état mental (conserver les placeholders) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <ManhunterAttackColony.beginLetterLabel>chasse à l'homme</ManhunterAttackColony.beginLetterLabel>
+
+</LanguageData>

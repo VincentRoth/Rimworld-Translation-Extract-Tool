@@ -155,9 +155,10 @@
   <!-- Contexte: Infobulle -->
   <WVC_ToolTip_enableShutdownSearching>Si activé, les mécanoïdes cherchent une zone de mise en veille avant de se mettre en veille.</WVC_ToolTip_enableShutdownSearching>
 
-  <!-- EN: Enable mechanoid hangar rooms (Beta) -->
+  <!-- EN: Enable mechanoid hangar rooms -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
-  <!-- Limite: ~49 car. (EN: 36) max=49 -->
+  <!-- Limite: ~40 car. (EN: 29) max=40 -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Enable mechanoid hangar rooms (Beta) -->
   <WVC_Label_enable_GoToShutdownRoomJob>Activer les hangars à mécanoïdes (bêta)</WVC_Label_enable_GoToShutdownRoomJob>
 
   <!-- EN: If enabled, all mechanoid chargers will create a new room type "Mechanoid Hangar". Mechanoids will sleep there if there are no alternatives in the form of zones.\n\nRecommended when playing through gravships (Odyssey DLC), since the zones are reset when the ship flies.\n\n(Beta) A special beacon is planned that will allow for fine-tuning similar to that with zones.\n\nRestart required! -->
@@ -227,5 +228,40 @@
   <!-- EN: After spawning, automatically switches the mechanoid's auto-repair to true. -->
   <!-- Contexte: Infobulle -->
   <WVC_WM_ToolTip_enableAutoRepairByDefault>À son apparition, active automatiquement la réparation automatique du mécanoïde.</WVC_WM_ToolTip_enableAutoRepairByDefault>
+
+  <!-- EN: Enemy check delay {0} ticks -->
+  <!-- Conserver tels quels : {0} -->
+  <WVC_WorkModes_EnemyCheckDelay>Délai de détection des ennemis : {0} ticks</WVC_WorkModes_EnemyCheckDelay>
+
+  <!-- EN: Allows you to set the delay between checks for enemy presence on the map. Used in safe modes. 60 ticks = 1 second.\n\nHigher values ​​improve performance, but are detrimental to mechanoid responsiveness. -->
+  <!-- Contexte: Description / infobulle -->
+  <WVC_WorkModes_EnemyCheckDelayDesc>Règle le délai entre deux vérifications de la présence d'ennemis sur la carte. Utilisé dans les modes sûrs. 60 ticks = 1 seconde.\n\nDes valeurs plus élevées améliorent les performances, mais nuisent à la réactivité des mécanoïdes.</WVC_WorkModes_EnemyCheckDelayDesc>
+
+  <!-- EN: Opportunistic chargers -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <WVC_Label_enableOpportunisticChargers>Recharges opportunistes</WVC_Label_enableOpportunisticChargers>
+
+  <!-- EN: If enabled, mechs heading for smart charging will track other mechs whose energy is below the group threshold and, if any, will interrupt smart charging, immediately heading to the shutdown spot, yielding the charger. -->
+  <!-- Contexte: Infobulle -->
+  <WVC_ToolTip_enableOpportunisticChargers>Si activé, les mécanoïdes qui partent en recharge intelligente surveillent les autres mécanoïdes dont l'énergie est sous le seuil du groupe ; s'il y en a, ils interrompent leur recharge et rejoignent aussitôt le point d'arrêt pour leur céder le chargeur.</WVC_ToolTip_enableOpportunisticChargers>
+
+  <!-- EN: Enable mechs work tab -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <WVC_Label_enableMechsWorkTab>Activer l'onglet de travail des mécanoïdes</WVC_Label_enableMechsWorkTab>
+
+  <!-- EN: If enabled, adds an additional tab that allows you to change the work priority of mechanoids.\n\nRestart required! -->
+  <!-- Contexte: Infobulle -->
+  <WVC_ToolTip_enableMechsWorkTab>Si activé, ajoute un onglet qui permet de changer la priorité de travail des mécanoïdes.\n\nRedémarrage nécessaire !</WVC_ToolTip_enableMechsWorkTab>
+
+  <!-- EN: Hide mechs work tab -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <WVC_Label_hideMechsWorkTab>Masquer l'onglet de travail des mécanoïdes</WVC_Label_hideMechsWorkTab>
+
+  <!-- EN: If enabled, the priorities tab will be moved to the mechanoid gizmos. -->
+  <!-- Contexte: Infobulle -->
+  <WVC_ToolTip_hideMechsWorkTab>Si activé, l'onglet des priorités est déplacé dans les boutons des mécanoïdes.</WVC_ToolTip_hideMechsWorkTab>
 
 </LanguageData>

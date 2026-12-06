@@ -1,12 +1,13 @@
-﻿Mod : Grouped Pawns Lists [name.krypt.rimworld.pawntablegrouped]  — version jeu 1.6
-Entrées defs : 7, Keyed : 17
+﻿Mod : Grouped Pawns Lists [name.krypt.rimworld.pawntablegrouped]  — version jeu 1.7
+Entrées defs : 6, Keyed : 17
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Hospitality (Continued), Numbers, [LTO] Colony Groups
 Note : Defs du mod : 7 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 6 entrées en plus du mod seul
+Note : Variante « avec fluffy.worktab [non installé] » (defs propres aux conditions, base = toutes conditions sauf fluffy.worktab [non installé]) : 1 clés -> Variantes\fluffy.worktab
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
-     7  PawnTableGrouped.CompatibilityInfoDef
+     6  PawnTableGrouped.CompatibilityInfoDef
 
 == Types de def introuvables (DLL absente ?) ==
   Numbers.PawnColumnOptionDef (mod mehni.numbers) : type introuvable, repli sur les champs usuels
@@ -19,3 +20,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
       13  CompatibilityInfoDef.packageId
        8  CompatibilityInfoDef.modName
        1  TableInfo.issues
+
+== Avertissements ==
+  Def fluffy_worktab modifiée par plusieurs mods conditionnels : variante « avec arof.fluffy.worktab.continued [non installé] » non écrite (base = sans le premier), à vérifier
+  Def fluffy_worktab modifiée par plusieurs mods conditionnels : variante « avec fluffy.worktab.dev [non installé] » non écrite (base = sans le premier), à vérifier

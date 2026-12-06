@@ -1,51 +1,95 @@
-﻿Mod : Fortified Features Framework [aoba.framework]  — version jeu 1.6
-Entrées defs : 263, Keyed : 517
+﻿Mod : Fortified Features Framework [aoba.framework]  — version jeu 1.7
+Entrées defs : 379, Keyed : 1498
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : The Dead Man's Switch, The Dead Man's Switch - Expedition, Alpha Genes
-Note : Defs du mod : 261 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Defs du mod : 377 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
 Note : Textes pris dans la traduction anglaise du mod (absents du XML des defs) : 2
+Note : Textes du XML remplacés par ceux de la traduction anglaise du mod (le jeu affiche ces derniers en anglais) : 12
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
    130  Fortified.FFF_InfoDef
-    45  ThingDef
-    26  JobDef
-    12  WorkGiverDef
+    50  ThingDef
+    39  JobDef
+    39  WorkGiverDef
+    20  ConceptDef
+    10  Fortified.FFF_FeatureDef
     10  StatDef
+     8  WorldObjectDef
+     8  Fortified.MissileSizeClassDef
      7  HediffDef
      6  PawnKindDef
      6  Fortified.FFF_CamoDef
      5  ScenPartDef
-     4  ConceptDef
+     5  StatCategoryDef
+     4  Fortified.MissilePartCategoryDef
+     4  Fortified.CombatDomainDef
      3  MentalStateDef
+     3  Fortified.HoldFireClassDef
+     3  TerrainAffordanceDef
+     3  GameConditionDef
      2  DamageDef
-     2  StatCategoryDef
+     2  KeyBindingCategoryDef
+     2  KeyBindingDef
+     2  RulePackDef
+     2  TerrainDef
      2  ThinkTreeDef
      1  DesignatorDropdownGroupDef
      1  DesignationCategoryDef
      1  IncidentDef
+     1  MapGeneratorDef
 
 == Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  The Dead Man's Switch/DeployableTurret_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   The Dead Man's Switch/Security_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  The Dead Man's Switch/BullHound_Mounted_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   The Dead Man's Switch/CiviGuns_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   The Dead Man's Switch/MiliGunsGatling_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   The Dead Man's Switch/MiliGunsHeavy_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   The Dead Man's Switch/MiliGunsLight_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   The Dead Man's Switch/MiliGunsMounted_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  The Dead Man's Switch/MiliGunsOneUse_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   The Dead Man's Switch/MiliGuns_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  The Dead Man's Switch - Expedition/GenerationTurrets_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  The Dead Man's Switch - Expedition/LongRangeArty_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   The Dead Man's Switch - Expedition/Security_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  The Dead Man's Switch - Expedition/EarlyTurrets_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  The Dead Man's Switch - Expedition/HeavyMortar_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   The Dead Man's Switch - Expedition/Weapons_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
 
 == Types de def introuvables (DLL absente ?) ==
+  Fortified.AirDefenseTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.AirDefenseAlertTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.InterceptDebrisProfileDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.MissilePartCategoryDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.MissileSizeClassDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.HoldFireClassDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.CombatDomainDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.TransferFlightTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
   CombatExtended.AmmoSetDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
   CombatExtended.AmmoDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
   VREAndroids.AndroidGeneDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
   FactionLanguages.DialectDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
+  FactionTerritories2.BuildingDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
+  FactionTerritories2.FactionDispositionDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
+  Fortified.MissileDoctrineDef (mod aoba.deadmanswitch.expedition) : type introuvable, repli sur les champs usuels
+  Fortified.LaunchFxProfileDef (mod aoba.deadmanswitch.expedition) : type introuvable, repli sur les champs usuels
+  Fortified.MissilePartDef (mod aoba.deadmanswitch.expedition) : type introuvable, repli sur les champs usuels
+  Fortified.MissileBodyDef (mod aoba.deadmanswitch.expedition) : type introuvable, repli sur les champs usuels
+  Fortified.MissileNamerDef (mod aoba.deadmanswitch.expedition) : type introuvable, repli sur les champs usuels
   CombatExtended.AmmoCategoryDef (mod aoba.deadmanswitch.expedition) : type introuvable, repli sur les champs usuels
   VREAndroids.AndroidConvertableGenesDef (mod sarg.alphagenes) : type introuvable, repli sur les champs usuels
   VanillaRacesExpandedInsector.GenelineGeneDef (mod sarg.alphagenes) : type introuvable, repli sur les champs usuels
 
 == Champs texte non marqués ignorés (top 40) ==
+     605  TypeRename.oldTypeName
+     144  DefRename.oldDefName
+     144  DefRename.newDefName
+       8  FFF_FeatureDef.harmonyCategory
+       4  SkyfallerProperties.shadow
+       4  ShaderProgramDefinition.vertexShaderFileName
+       4  ShaderProgramDefinition.fragmentShaderFileName
+       4  FFF_FeatureDef.requiredModIds
        2  BackstoryCategoryFilter.categories
        2  IncidentExtension_ScoutedRaid.scoutLetterLabel
        2  IncidentExtension_ScoutedRaid.scoutLetterText
@@ -62,6 +106,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : BaseFlamethrowerBullet (def ThingDef/Bullet_DMS_Flamethrower_Napalm)
   ParentName introuvable : BaseFlamethrowerBullet (def ThingDef/Bullet_DMS_Flamethrower_Prometheum)
   ParentName introuvable : BaseFlamethrowerBullet (def ThingDef/Bullet_DMS_Flamethrower_Bioferrite)
+  ParentName introuvable : BaseExplosiveBullet (def ThingDef/DMS_Bullet_GravekeeperStugna_CE)
   ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_Gecko_FlameTurret)
   ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_Iguana_SubMachineGun)
   ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_SubTurret_127Gatling)
@@ -74,16 +119,26 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : 5x50mmCaselessBase (def ThingDef/Ammo_5x50mmCaseless_HP)
   ParentName introuvable : 5x50mmCaselessBase (def ThingDef/Ammo_5x50mmCaseless_Incendiary)
   ParentName introuvable : 5x50mmCaselessBase (def ThingDef/Ammo_5x50mmCaseless_HE)
-  ParentName introuvable : BaseBulletCE (def ThingDef/Base5x50mmCaselessBullet)
+  ParentName introuvable : BaseBulletCE (def ThingDef/DMSE_Base5x50mmCaselessBullet)
   ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_5x50mmCaseless_FMJ)
   ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_5x50mmCaseless_AP)
   ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_5x50mmCaseless_HP)
   ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_5x50mmCaseless_Incendiary)
   ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_5x50mmCaseless_HE)
+  ParentName introuvable : 155mmHowitzerShellBase (def ThingDef/Ammo_155mmHowitzerShell_Cluster)
+  ParentName introuvable : Base155mmHowitzerShell (def ThingDef/Bullet_155mmHowitzerShell_Cluster)
+  ParentName introuvable : BaseExplosiveBullet (def ThingDef/Bullet_Bomblet_I)
+  ParentName introuvable : BaseExplosiveBullet (def ThingDef/Bullet_Bomblet_II)
+  ParentName introuvable : ArtilleryAmmoRecipeBase (def RecipeDef/MakeAmmo_155mmHowitzerShell_Cluster)
   ParentName introuvable : Base20x102mmNATOBullet (def ThingDef/DMSE_Bullet_20x102mmNATO_AP_HV)
   ParentName introuvable : Base20x102mmNATOBullet (def ThingDef/DMSE_Bullet_20x102mmNATO_Incendiary_HV)
   ParentName introuvable : Base20x102mmNATOBullet (def ThingDef/DMSE_Bullet_20x102mmNATO_HE_HV)
   ParentName introuvable : Base20x102mmNATOBullet (def ThingDef/DMSE_Bullet_20x102mmNATO_Sabot_HV)
+  ParentName introuvable : MediumAmmoBase (def ThingDef/DMSE_Ammo37x250mmFlakBase)
+  ParentName introuvable : BaseBulletCE (def ThingDef/DMSE_Base37x250mmFlakBullet)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeDMSE_Ammo_37x250mmFlak_AP)
+  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeDMSE_Ammo_37x250mmFlak_Incendiary)
+  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeDMSE_Ammo_37x250mmFlak_HE)
   ParentName introuvable : 762x385mmRCannonShellBase (def ThingDef/DMSE_Ammo_762x385mmRCannonShell_PELE)
   ParentName introuvable : Base762x385mmRCannonShell (def ThingDef/DMSE_Bullet_762x385mmRCannonShell_PELE_HV)
   ParentName introuvable : BaseFragment (def ThingDef/DMSE_Fragment_Large)

@@ -1,11 +1,15 @@
-﻿Mod : Titan Vehicles Upgrades [roundtwo.yepanotherupgrademod.sotiredofthisshit]  — version jeu 1.6
-Entrées defs : 87, Keyed : 0
+﻿Mod : Titan Vehicles Upgrades [roundtwo.yepanotherupgrademod.sotiredofthisshit]  — version jeu 1.7
+Entrées defs : 87, Keyed : 3
+Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 1
+Note :   touché : Titan Vehicles (Continued) [zal.spacervehicleshal] (6 def(s), xpath : JAHV_RE_Superchief)
 Note : Defs du mod : 87 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 1 entrées en plus du mod seul
 Note : Listes modifiées par une variante conditionnelle avant leur fin : 1 ; à risque (même clé, texte différent selon la condition) : 1 listes, 1 clés ; clés propres à la variante (erreur sans effet sans la condition) : 0 ; clés absentes de la variante : 0
 Note :   à risque : Vehicles.VehicleTurretDef/SEX_SuperchiefMainCannon.fireModes (clés au texte différent : 1)
 Note : Variante « avec ceteam.combatextended [non installé] » : 1 clés au texte différent, 0 propres à cette variante -> Variantes\ceteam.combatextended
+Note :   clés sur les defs de zal.spacervehicleshal : 3
 Note : Aucun dossier Languages/English/Keyed dans le mod.
+Note : Éléments de liste sans handle ajoutés par patch (index variable selon les mods) : 3 textes en 3 clés Keyed (DFP_TextPatch.xml), 3 opérations de patch par texte anglais (Patches\DFP_TextPatch.xml)
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
@@ -17,17 +21,17 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   Titan Vehicles Upgrades dépend de jahv.spacervehicleshal.continued (introuvable)
 
 == Champs texte non marqués ignorés (top 40) ==
-     102  UpgradeNode.key
-     102  UpgradeNode.icon
-      90  UpgradeNode.disableIfUpgradeNodeEnabled
-      24  HealthUpgrade.key
-      15  VehicleTurret.key
-      11  FireMode.texPath
-       9  TurretUpgrade.removeTurrets
-       6  ArmorUpgrade.key
-       3  RoleUpgrade.key
-       3  RoleUpgrade.editKey
-       2  CETurretDataDefModExtension.ammoSet
+      68  UpgradeNode.key
+      68  UpgradeNode.icon
+      60  UpgradeNode.disableIfUpgradeNodeEnabled
+      16  HealthUpgrade.key
+      10  VehicleTurret.key
+       7  FireMode.texPath
+       6  TurretUpgrade.removeTurrets
+       4  ArmorUpgrade.key
+       2  RoleUpgrade.key
+       2  RoleUpgrade.editKey
+       1  CETurretDataDefModExtension.ammoSet
 
 == Avertissements ==
   ParentName introuvable : SEX_BunsenShortTurret (def Vehicles.VehicleTurretDef/SEX_TitanTank_Flamer)

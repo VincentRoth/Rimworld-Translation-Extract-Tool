@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Généré par TranslationExtractTool (TextPatches) : éléments de liste sans handle ajoutés par patch, retrouvés par leur texte anglais. {{clé}} = traduction de Keyed\DFP_TextPatch.xml, remplacée par Sync-Translations.ps1. -->
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/Vehicles.VehicleDef[defName=&quot;JASV_Warchief&quot;]//li[normalize-space(label)=&quot;Main turret operator&quot;]/label</xpath>
+    <value><label>{{DFP_TP_a46cf9_2d96990a86}}</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/Vehicles.VehicleDef[defName=&quot;JASV_Warchief&quot;]//li[normalize-space(label)=&quot;Left auxiliary gunner&quot;]/label</xpath>
+    <value><label>{{DFP_TP_a46cf9_798f36be73}}</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/Vehicles.VehicleDef[defName=&quot;JASV_Warchief&quot;]//li[normalize-space(label)=&quot;Right auxiliary gunner&quot;]/label</xpath>
+    <value><label>{{DFP_TP_a46cf9_ee2eb6e9d5}}</label></value>
+  </Operation>
+</Patch>

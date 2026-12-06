@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: crowned witchort -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <DA_Witchort.label>TODO</DA_Witchort.label>
+
+  <!-- EN: The crowned witchort is a rare and extremely poisonous amphibian known for its bright purple skin color. It lives most of its short life in the gloomy waters of the glowforest.\n\nTribes harvest its skin to prepare what is commonly known as all-seer, a potent mixture used by shamans in their rituals in order to attain transcendence. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DA_Witchort.description>TODO</DA_Witchort.description>
+
+  <!-- EN: head -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <DA_Witchort.tools.head.label>tête</DA_Witchort.tools.head.label>
+
+  <!-- EN: Inject {0} -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (officiel) : à relire -->
+  <DA_AllSeer.ingestible.ingestCommandString>S'injecter du {0}</DA_AllSeer.ingestible.ingestCommandString>
+
+  <!-- EN: Injecting {0}. -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (officiel) : à relire -->
+  <DA_AllSeer.ingestible.ingestReportString>S'injecte du {0}.</DA_AllSeer.ingestible.ingestReportString>
+
+  <!-- EN: After injecting the secretion {PAWN_nameDef} started to have strange visions. -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <DA_AllSeer.ingestible.outcomeDoers.2.inspirationReason>TODO</DA_AllSeer.ingestible.outcomeDoers.2.inspirationReason>
+
+  <!-- EN: all-seer -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <DA_AllSeer.label>TODO</DA_AllSeer.label>
+
+  <!-- EN: A preparation made from the secretion of a witchort and crushed psychoid leaves, simmered for a long time over low heat.\n\nThe result is what is more commonly known as all-seer, an extremely toxic and potent concoction used by shamans to reach a trance-like state, thereby allowing them to access previously unknown knowledge and fresh inspirations.\n\n<color=#6e6e6eff>70% chance of gaining any kind of inspiration upon consumption\n60% toxicity upon consumption</color> -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Conserver tels quels : <color=#6e6e6eff> </color> -->
+  <DA_AllSeer.description>TODO</DA_AllSeer.description>
+
+</LanguageData>

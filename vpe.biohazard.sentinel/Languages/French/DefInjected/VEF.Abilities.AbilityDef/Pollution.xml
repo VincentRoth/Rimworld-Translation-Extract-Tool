@@ -1,13 +1,15 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <!-- EN: Tox-Gland Mutation -->
+  <!-- EN: Tox-gland mutation -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 18) max=22 -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Tox-Gland Mutation -->
   <VPE_ToxglandsSTNL.label>mutation des glandes tox</VPE_ToxglandsSTNL.label>
 
-  <!-- EN: Mutate the target to grant them the ability to spew out tox gas from themselves. Doesn't make them immune to toxic gas. -->
+  <!-- EN: Mutate the target to grant them the ability to spew out tox gas from themselves. The target will retain its toxic environemnt resistance. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Mutate the target to grant them the ability to spew out tox gas from themselves. Doesn't make them immune to toxic gas. -->
   <VPE_ToxglandsSTNL.description>Fait muter la cible pour lui donner la capacité de cracher du gaz tox. Ne l'immunise pas contre le gaz toxique.</VPE_ToxglandsSTNL.description>
 
   <!-- EN: Using ability: {0} -->
@@ -16,9 +18,10 @@
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
   <VPE_ToxglandsSTNL.jobReportString>Utilise la capacité : {0}</VPE_ToxglandsSTNL.jobReportString>
 
-  <!-- EN: Unstable Tox-Mine -->
+  <!-- EN: Tox-mine -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
-  <!-- Limite: ~22 car. (EN: 17) max=22 -->
+  <!-- Limite: ~22 car. (EN: 8) max=22 -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Unstable Tox-Mine -->
   <VPE_ToxmineSTNL.label>mine tox instable</VPE_ToxmineSTNL.label>
 
   <!-- EN: Skip a distant tox IED from a waster colony to your base, the skip process will make that IED unstable, causing it to be far more fragile than a standard one. -->
@@ -31,9 +34,10 @@
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
   <VPE_ToxmineSTNL.jobReportString>Utilise la capacité : {0}</VPE_ToxmineSTNL.jobReportString>
 
-  <!-- EN: Toxic Shock -->
+  <!-- EN: Toxic shock -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 11) max=22 -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Toxic Shock -->
   <VPE_ToxShockSTNL.label>choc toxique</VPE_ToxShockSTNL.label>
 
   <!-- EN: Skip toxic waste directly inside of the target, greatly reducing their consciousnes as well as breathing and moving capabilities. Ignores resistance. Considered an horrible action by the target's faction. -->
@@ -46,9 +50,10 @@
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
   <VPE_ToxShockSTNL.jobReportString>Utilise la capacité : {0}</VPE_ToxShockSTNL.jobReportString>
 
-  <!-- EN: Waste Focus -->
+  <!-- EN: Waste focus -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 11) max=22 -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Waste Focus -->
   <VPE_PollutionFocusSTNL.label>concentration des déchets</VPE_PollutionFocusSTNL.label>
 
   <!-- EN: Absorb the primary chemical present within wastepacks and convert it into psyfocus, the process will cause leftover chemicals to pollute the nearby area. -->
@@ -61,9 +66,10 @@
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
   <VPE_PollutionFocusSTNL.jobReportString>Utilise la capacité : {0}</VPE_PollutionFocusSTNL.jobReportString>
 
-  <!-- EN: Manifest Toxic Fallout -->
+  <!-- EN: Toxic fallout -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
-  <!-- Limite: ~22 car. (EN: 22) max=22 -->
+  <!-- Limite: ~22 car. (EN: 13) max=22 -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Manifest Toxic Fallout -->
   <VPE_FalloutSTNL.label>matérialiser une pluie toxique</VPE_FalloutSTNL.label>
 
   <!-- EN: Manifest a cloud of toxic fumes in the area, causing plants to die and toxic buildup on anyone outside for a day. -->
@@ -76,13 +82,15 @@
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
   <VPE_FalloutSTNL.jobReportString>Utilise la capacité : {0}</VPE_FalloutSTNL.jobReportString>
 
-  <!-- EN: Manifest Acidic Smog -->
+  <!-- EN: Toxic wasteland -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
-  <!-- Limite: ~22 car. (EN: 20) max=22 -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Manifest Acidic Smog -->
   <VPE_AcidSmogSTNL.label>matérialiser une brume acide</VPE_AcidSmogSTNL.label>
 
-  <!-- EN: Manifest a cloud of acidic smog in the area for a day. -->
+  <!-- EN: Provoke a toxic storm in the region, this condition will fully pollute unroofed areas over the span of a few days, creatures exposed to this condition will suffer from toxic buildup. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Manifest a cloud of acidic smog in the area for a day. -->
   <VPE_AcidSmogSTNL.description>Fait apparaître une brume acide sur la zone pendant une journée.</VPE_AcidSmogSTNL.description>
 
   <!-- EN: Using ability: {0} -->
@@ -106,13 +114,15 @@
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
   <VPE_ToxSwarmSTNL.jobReportString>Utilise la capacité : {0}</VPE_ToxSwarmSTNL.jobReportString>
 
-  <!-- EN: Induce Toxic Buildup -->
+  <!-- EN: Induce toxic buildup -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 20) max=22 -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Induce Toxic Buildup -->
   <VPE_ToxBuildupSTNL.label>provoquer une accumulation toxique</VPE_ToxBuildupSTNL.label>
 
-  <!-- EN: Skip toxic waste directly inside of the target, causing them to get poisoned, bypasses resistances. Considered an horrible action by the target's faction. -->
+  <!-- EN: Skip toxic waste directly inside of the target, causing them to get poisoned, bypasses resistances. Considered a horrible action by the target's faction. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Skip toxic waste directly inside of the target, causing them to get poisoned, bypasses resistances. Considered an horrible action by the target's faction. -->
   <VPE_ToxBuildupSTNL.description>Téléporte des déchets toxiques directement dans la cible pour l'empoisonner, en contournant les résistances. Considéré comme une action horrible par la faction de la cible.</VPE_ToxBuildupSTNL.description>
 
   <!-- EN: Using ability: {0} -->
@@ -121,13 +131,15 @@
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
   <VPE_ToxBuildupSTNL.jobReportString>Utilise la capacité : {0}</VPE_ToxBuildupSTNL.jobReportString>
 
-  <!-- EN: Toxic Shell -->
+  <!-- EN: Tox-shell -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
-  <!-- Limite: ~22 car. (EN: 11) max=22 -->
+  <!-- Limite: ~22 car. (EN: 9) max=22 -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Toxic Shell -->
   <VPE_ToxShellSTNL.label>obus toxique</VPE_ToxShellSTNL.label>
 
-  <!-- EN: Steal a shell of toxic gas from a distant laboratory, the shell will break upon arrival, causing toxic fumes to spread around the target area. -->
+  <!-- EN: Skip a toxic shell directly onto the target area to quickly fill it with toxic gasses. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Steal a shell of toxic gas from a distant laboratory, the shell will break upon arrival, causing toxic fumes to spread around the target area. -->
   <VPE_ToxShellSTNL.description>Vole un obus de gaz toxique dans un lointain laboratoire ; l'obus se brise à l'arrivée et répand des fumées toxiques autour de la zone ciblée.</VPE_ToxShellSTNL.description>
 
   <!-- EN: Using ability: {0} -->
@@ -136,13 +148,15 @@
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
   <VPE_ToxShellSTNL.jobReportString>Utilise la capacité : {0}</VPE_ToxShellSTNL.jobReportString>
 
-  <!-- EN: Leaking Nuclear Reactor -->
+  <!-- EN: Leaking nuclear reactor -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 23) max=22 -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Leaking Nuclear Reactor -->
   <VPE_DeadreactorSTNL.label>réacteur nucléaire qui fuit</VPE_DeadreactorSTNL.label>
 
-  <!-- EN: Skip a leaking nuclear reactor from a distant ruin to your base, it will quickly pollute the local area and cause toxic fallout in the region. -->
+  <!-- EN: Skip a leaking nuclear reactor from a distant ruin to the target area, it will quickly pollute the local area and cause toxic fallout in the region. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Skip a leaking nuclear reactor from a distant ruin to your base, it will quickly pollute the local area and cause toxic fallout in the region. -->
   <VPE_DeadreactorSTNL.description>Téléporte dans votre base un réacteur nucléaire qui fuit, pris dans une ruine lointaine ; il pollue vite les environs et provoque une pluie toxique dans la région.</VPE_DeadreactorSTNL.description>
 
   <!-- EN: Using ability: {0} -->
@@ -151,9 +165,10 @@
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
   <VPE_DeadreactorSTNL.jobReportString>Utilise la capacité : {0}</VPE_DeadreactorSTNL.jobReportString>
 
-  <!-- EN: Tox Catalyst -->
+  <!-- EN: Tox catalyst -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 12) max=22 -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Tox Catalyst -->
   <VPE_ToxCatalystSTNL.label>catalyseur tox</VPE_ToxCatalystSTNL.label>
 
   <!-- EN: Force the toxins present within the target creature/corpse/wastepack to burst out in the form of a cloud of noxious gas, dealing acid damage to nearby creatures depending on the severity of the target's toxic buildup or the amount of wastepacks in the stack. -->
@@ -166,9 +181,10 @@
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
   <VPE_ToxCatalystSTNL.jobReportString>Utilise la capacité : {0}</VPE_ToxCatalystSTNL.jobReportString>
 
-  <!-- EN: Wastepack Nuke -->
+  <!-- EN: Wastepack nuke -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 14) max=22 -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Wastepack Nuke -->
   <VPE_WastepackNukeSTNL.label>bombe à déchets</VPE_WastepackNukeSTNL.label>
 
   <!-- EN: Unleash a large-scale explosion of various chemical agents, covering the land with great amounts of pollution and toxic gas.\n\nThe radius of the explosion scales with psychic sensitivity (800% sensitivity = maxed out, resulting in a 60 cells pollution radius, and a 80 cells gas radius.) -->
@@ -181,88 +197,57 @@
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
   <VPE_WastepackNukeSTNL.jobReportString>Utilise la capacité : {0}</VPE_WastepackNukeSTNL.jobReportString>
 
-  <!-- EN: Manifest Polux tree -->
+  <!-- EN: Waste dispersion -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
-  <!-- Limite: ~22 car. (EN: 19) max=22 -->
-  <VPE_PoluxtreeSTNL.label>matérialiser un arbre polux</VPE_PoluxtreeSTNL.label>
+  <!-- Limite: ~22 car. (EN: 16) max=22 -->
+  <VPE_Biosoother_WasteDispersal_STNL.label>dispersion des déchets</VPE_Biosoother_WasteDispersal_STNL.label>
 
-  <!-- EN: Psychically alter a spot of dirt to grow a polux tree sprout. -->
+  <!-- EN: Psychically destabilize toxins in the target to neutralize them. Pollutant agents will erupt in the form of a noxious gas. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
-  <VPE_PoluxtreeSTNL.description>Modifie psychiquement un coin de terre pour y faire pousser une jeune pousse d'arbre polux.</VPE_PoluxtreeSTNL.description>
+  <VPE_Biosoother_WasteDispersal_STNL.description>Déstabilise psychiquement les toxines de la cible pour les neutraliser. Les agents polluants s'échappent sous forme de gaz nocif.</VPE_Biosoother_WasteDispersal_STNL.description>
 
   <!-- EN: Using ability: {0} -->
   <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
   <!-- Conserver tels quels : {0} -->
-  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
-  <VPE_PoluxtreeSTNL.jobReportString>Utilise la capacité : {0}</VPE_PoluxtreeSTNL.jobReportString>
+  <VPE_Biosoother_WasteDispersal_STNL.jobReportString>Utilise la capacité : {0}</VPE_Biosoother_WasteDispersal_STNL.jobReportString>
 
-  <!-- EN: Skip Temporary Pollution Pump -->
+  <!-- EN: Clear gas -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
-  <!-- Limite: ~22 car. (EN: 29) max=22 -->
-  <VPE_BasePumpSTNL.label>téléporter une pompe à pollution temporaire</VPE_BasePumpSTNL.label>
+  <!-- Limite: ~22 car. (EN: 9) max=22 -->
+  <VPE_Biosoother_GasSuppression_STNL.label>dissiper les gaz</VPE_Biosoother_GasSuppression_STNL.label>
 
-  <!-- EN: Skip a distant pollution pump from local ruins to help you in the fight against pollution, this pump will instantly clean a small patch of pollution before failing. -->
+  <!-- EN: Skip the noxious gasses affecting the target area to distant locations. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
-  <VPE_BasePumpSTNL.description>Téléporte une pompe à pollution lointaine, prise dans des ruines locales, pour vous aider à lutter contre la pollution ; elle nettoie aussitôt une petite zone polluée avant de tomber en panne.</VPE_BasePumpSTNL.description>
+  <VPE_Biosoother_GasSuppression_STNL.description>Téléporte au loin les gaz nocifs qui touchent la zone ciblée.</VPE_Biosoother_GasSuppression_STNL.description>
 
   <!-- EN: Using ability: {0} -->
   <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
   <!-- Conserver tels quels : {0} -->
-  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
-  <VPE_BasePumpSTNL.jobReportString>Utilise la capacité : {0}</VPE_BasePumpSTNL.jobReportString>
+  <VPE_Biosoother_GasSuppression_STNL.jobReportString>Utilise la capacité : {0}</VPE_Biosoother_GasSuppression_STNL.jobReportString>
 
-  <!-- EN: Skip Large Pollution Pump -->
+  <!-- EN: Waste dispersion pulse -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 22) max=22 -->
+  <VPE_Biosoother_RadialWasteDispersal_STNL.label>impulsion de dispersion des déchets</VPE_Biosoother_RadialWasteDispersal_STNL.label>
+
+  <!-- EN: Psychically destabilize toxins in the target area to neutralize them. Pollutant agents will erupt in the form of a noxious gas. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VPE_Biosoother_RadialWasteDispersal_STNL.description>Déstabilise psychiquement les toxines de la zone ciblée pour les neutraliser. Les agents polluants s'échappent sous forme de gaz nocif.</VPE_Biosoother_RadialWasteDispersal_STNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <VPE_Biosoother_RadialWasteDispersal_STNL.jobReportString>Utilise la capacité : {0}</VPE_Biosoother_RadialWasteDispersal_STNL.jobReportString>
+
+  <!-- EN: Tox-immunization mutation -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 25) max=22 -->
-  <VPE_LargePumpSTNL.label>téléporter une grande pompe à pollution</VPE_LargePumpSTNL.label>
-
-  <!-- EN: Skip a distant pollution pump from local ruins to help you in the fight against pollution. -->
-  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
-  <VPE_LargePumpSTNL.description>Téléporte une pompe à pollution lointaine, prise dans des ruines locales, pour vous aider à lutter contre la pollution.</VPE_LargePumpSTNL.description>
-
-  <!-- EN: Using ability: {0} -->
-  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
-  <!-- Conserver tels quels : {0} -->
-  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
-  <VPE_LargePumpSTNL.jobReportString>Utilise la capacité : {0}</VPE_LargePumpSTNL.jobReportString>
-
-  <!-- EN: Clear skies -->
-  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
-  <!-- Limite: ~22 car. (EN: 11) max=22 -->
-  <VPE_ClearweatherSTNL.label>ciel dégagé</VPE_ClearweatherSTNL.label>
-
-  <!-- EN: Provoke a blast high in the clouds, dispersing weathers such as fog and rain for a day. -->
-  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
-  <VPE_ClearweatherSTNL.description>Provoque une explosion haut dans les nuages, qui dissipe les conditions comme le brouillard et la pluie pendant une journée.</VPE_ClearweatherSTNL.description>
-
-  <!-- EN: Using ability: {0} -->
-  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
-  <!-- Conserver tels quels : {0} -->
-  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
-  <VPE_ClearweatherSTNL.jobReportString>Utilise la capacité : {0}</VPE_ClearweatherSTNL.jobReportString>
-
-  <!-- EN: Skip Massive Pollution Pump -->
-  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
-  <!-- Limite: ~22 car. (EN: 27) max=22 -->
-  <VPE_PollutionPumpSTNL.label>téléporter une pompe à pollution massive</VPE_PollutionPumpSTNL.label>
-
-  <!-- EN: Skip a distant pollution pump from local ruins to help you in the fight against pollution. -->
-  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
-  <VPE_PollutionPumpSTNL.description>Téléporte une pompe à pollution lointaine, prise dans des ruines locales, pour vous aider à lutter contre la pollution.</VPE_PollutionPumpSTNL.description>
-
-  <!-- EN: Using ability: {0} -->
-  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
-  <!-- Conserver tels quels : {0} -->
-  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
-  <VPE_PollutionPumpSTNL.jobReportString>Utilise la capacité : {0}</VPE_PollutionPumpSTNL.jobReportString>
-
-  <!-- EN: Tox-Immunization Mutation -->
-  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
-  <!-- Limite: ~22 car. (EN: 25) max=22 -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Tox-Immunization Mutation -->
   <VPE_ToxImmuneSTNL.label>mutation d'immunité tox</VPE_ToxImmuneSTNL.label>
 
-  <!-- EN: Mutate the target to grant them immunity to toxic buildup at the cost of slight breathing reduction. -->
+  <!-- EN: Mutate the target's lungs into organic toxin filters, making it immune to environmental toxins while decreasing breathing efficiency. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Mutate the target to grant them immunity to toxic buildup at the cost of slight breathing reduction. -->
   <VPE_ToxImmuneSTNL.description>Fait muter la cible pour l'immuniser contre l'accumulation toxique, au prix d'une légère baisse de la respiration.</VPE_ToxImmuneSTNL.description>
 
   <!-- EN: Using ability: {0} -->
@@ -271,19 +256,54 @@
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
   <VPE_ToxImmuneSTNL.jobReportString>Utilise la capacité : {0}</VPE_ToxImmuneSTNL.jobReportString>
 
-  <!-- EN: Skip Reconfigured Wastepack Atomizer -->
+  <!-- EN: Proto-pollution pump -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
-  <!-- Limite: ~22 car. (EN: 36) max=22 -->
-  <VPE_PollutionAtomizerSTNL.label>téléporter un atomiseur de déchets reconfiguré</VPE_PollutionAtomizerSTNL.label>
+  <!-- Limite: ~22 car. (EN: 20) max=22 -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Skip Massive Pollution Pump -->
+  <VPE_PollutionPumpSTNL.label>téléporter une pompe à pollution massive</VPE_PollutionPumpSTNL.label>
 
-  <!-- EN: Skip a distant wastepack atomizer prototype to help you disolve wastepacks, requires 1.5kW to run. -->
+  <!-- EN: Warp a prototype pollution pump to the target area. \n\nThis pollution pump breaks down and uses part of the harvested materials to power itself.\n\nThis model is quite large in size, requiring a 7x7 area to place down. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
-  <VPE_PollutionAtomizerSTNL.description>Téléporte un prototype lointain d'atomiseur de déchets pour vous aider à dissoudre les déchets toxiques ; nécessite 1,5 kW pour fonctionner.</VPE_PollutionAtomizerSTNL.description>
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Skip a distant pollution pump from local ruins to help you in the fight against pollution. -->
+  <VPE_PollutionPumpSTNL.description>Téléporte une pompe à pollution lointaine, prise dans des ruines locales, pour vous aider à lutter contre la pollution.</VPE_PollutionPumpSTNL.description>
 
   <!-- EN: Using ability: {0} -->
   <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
   <!-- Conserver tels quels : {0} -->
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
-  <VPE_PollutionAtomizerSTNL.jobReportString>Utilise la capacité : {0}</VPE_PollutionAtomizerSTNL.jobReportString>
+  <VPE_PollutionPumpSTNL.jobReportString>Utilise la capacité : {0}</VPE_PollutionPumpSTNL.jobReportString>
+
+  <!-- EN: Pollution breakdown -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 19) max=22 -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Clear skies -->
+  <VPE_ClearweatherSTNL.label>ciel dégagé</VPE_ClearweatherSTNL.label>
+
+  <!-- EN: Induce an orbital satelitte to neutralize pollution particules in the region over the span of a few days, the process requires the polluted area to be exposed to the sky. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Provoke a blast high in the clouds, dispersing weathers such as fog and rain for a day. -->
+  <VPE_ClearweatherSTNL.description>Provoque une explosion haut dans les nuages, qui dissipe les conditions comme le brouillard et la pluie pendant une journée.</VPE_ClearweatherSTNL.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
+  <VPE_ClearweatherSTNL.jobReportString>Utilise la capacité : {0}</VPE_ClearweatherSTNL.jobReportString>
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <VPE_PoluxtreeSTNL.label>matérialiser un arbre polux</VPE_PoluxtreeSTNL.label> EN: Manifest Polux tree -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <VPE_PoluxtreeSTNL.description>Modifie psychiquement un coin de terre pour y faire pousser une jeune pousse d'arbre polux.</VPE_PoluxtreeSTNL.description> EN: Psychically alter a spot of dirt to grow a polux tree sprout. -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <VPE_BasePumpSTNL.label>téléporter une pompe à pollution temporaire</VPE_BasePumpSTNL.label> EN: Skip Temporary Pollution Pump -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <VPE_BasePumpSTNL.description>Téléporte une pompe à pollution lointaine, prise dans des ruines locales, pour vous aider à lutter contre la pollution ; elle nettoie aussitôt une petite zone polluée avant de tomber en panne.</VPE_BasePumpSTNL.description> EN: Skip a distant pollution pump from local ruins to help you in the fight against pollution, this pump will instantly clean a small patch of pollution before failing. -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <VPE_LargePumpSTNL.label>téléporter une grande pompe à pollution</VPE_LargePumpSTNL.label> EN: Skip Large Pollution Pump -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <VPE_LargePumpSTNL.description>Téléporte une pompe à pollution lointaine, prise dans des ruines locales, pour vous aider à lutter contre la pollution.</VPE_LargePumpSTNL.description> EN: Skip a distant pollution pump from local ruins to help you in the fight against pollution. -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <VPE_PollutionAtomizerSTNL.label>téléporter un atomiseur de déchets reconfiguré</VPE_PollutionAtomizerSTNL.label> EN: Skip Reconfigured Wastepack Atomizer -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <VPE_PollutionAtomizerSTNL.description>Téléporte un prototype lointain d'atomiseur de déchets pour vous aider à dissoudre les déchets toxiques ; nécessite 1,5 kW pour fonctionner.</VPE_PollutionAtomizerSTNL.description> EN: Skip a distant wastepack atomizer prototype to help you disolve wastepacks, requires 1.5kW to run. -->
 
 </LanguageData>

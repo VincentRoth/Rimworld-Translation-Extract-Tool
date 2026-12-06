@@ -1,18 +1,21 @@
-﻿Mod : Dubs Bad Hygiene [dubwise.dubsbadhygiene]  — version jeu 1.6
-Entrées defs : 505, Keyed : 234
-Note : Defs du mod : 505 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+﻿Mod : Dubs Bad Hygiene [dubwise.dubsbadhygiene]  — version jeu 1.7
+Entrées defs : 513, Keyed : 244
+Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 1
+Note :   touché : Hospitality (Continued) [orion.hospitality] (1 def(s), xpath : Relax)
+Note : Defs du mod : 513 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
-Note : ATTENTION traduction déjà fournie par le mod. Le mod embarque déjà une traduction (French) : 450 clés defs + 163 Keyed. Couverture des textes extraits : 477/739 (65 %) ; défs probablement couvertes par d'anciennes clés indexées : 25 ; manquantes : 237.
+Note :   aucune clé modifiée sur les defs des mods touchés
+Note : ATTENTION traduction déjà fournie par le mod. Le mod embarque déjà une traduction (French) : 455 clés defs + 176 Keyed. Couverture des textes extraits : 493/757 (65 %) ; défs probablement couvertes par d'anciennes clés indexées : 27 ; manquantes : 237.
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
-   155  ThingDef
+   159  ThingDef
     63  WorkGiverDef
-    56  ThoughtDef
+    58  ThoughtDef
     52  DubsBadHygiene.DubsModOptions
     48  ResearchProjectDef
     42  HediffDef
-    32  JobDef
+    34  JobDef
     14  TerrainDef
     12  TraitDef
      9  RecipeDef
@@ -26,8 +29,8 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
      1  DesignatorDropdownGroupDef
 
 == Traduction déjà fournie par le mod ==
-  Le mod embarque déjà une traduction (French) : 450 clés defs + 163 Keyed. Couverture des textes extraits : 477/739 (65 %) ; défs probablement couvertes par d'anciennes clés indexées : 25 ; manquantes : 237.
-  Anciennes clés indexées dans la traduction du mod : 86 (le jeu les accepte, mais elles ne suivent pas les noms de handle actuels).
+  Le mod embarque déjà une traduction (French) : 455 clés defs + 176 Keyed. Couverture des textes extraits : 493/757 (65 %) ; défs probablement couvertes par d'anciennes clés indexées : 27 ; manquantes : 237.
+  Anciennes clés indexées dans la traduction du mod : 88 (le jeu les accepte, mais elles ne suivent pas les noms de handle actuels).
   Clés du mod ne correspondant à aucune entrée extraite (obsolètes ou noms différents) : 52
     ~ Architect_Hygiene.description
     ~ Architect_Hygiene.label
@@ -59,14 +62,14 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
     ~ Mote_Irrigation.label
     ~ Mote_Sewage.label
     ~ Mote_WashSteam.label
-  Entrées extraites sans traduction dans le mod : 156 defs, 81 Keyed
-       35  ThingDef  ex: BionicBladder.label
+  Entrées extraites sans traduction dans le mod : 159 defs, 78 Keyed
+       37  ThingDef  ex: BionicBladder.label
        24  DubsBadHygiene.DubsModOptions  ex: HygieneRateD.label
        24  WorkGiverDef  ex: PlaceFertilizer.label
        18  ThoughtDef  ex: DrankUrine.stages.drank_urine.label
        17  HediffDef  ex: Washing.description
        14  TerrainDef  ex: DBHMosaicTile.label
-        8  JobDef  ex: DrainWaterTankJob.reportString
+        9  JobDef  ex: DrainWaterTankJob.reportString
         6  RecipeDef  ex: InstallBionicBladder.label
         4  ResearchProjectDef  ex: SpacerHygieneRecycling.label
         4  TraitDef  ex: Hygienic.degreeDatas.germaphobe.labelFemale
@@ -84,7 +87,6 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
     Keyed : DBH.PoolTooCold
     Keyed : DBHPrisonWater
     Keyed : DBHPrisonWaterEx
-    Keyed : DBHVacuum
     Keyed : WellNeedsIce
     Keyed : NoWaterTowers
     Keyed : DBHExtractorFrozen
@@ -92,7 +94,8 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
     Keyed : dbh.Animalsonly
     Keyed : ChangeOccupancyRestriction
     Keyed : ChangeOccupancyRestrictionDesc
-  Entrées dont la clé exacte manque mais que d'anciennes clés indexées couvrent peut-être : 25
+    Keyed : dbh.AllowColonists
+  Entrées dont la clé exacte manque mais que d'anciennes clés indexées couvrent peut-être : 27
     ? Diarrhea.stages.major.label
     ? Diarrhea.stages.initial.label
     ? Dysentery.stages.minor.label
@@ -106,13 +109,13 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
     ? DrankCleanWater.stages.refreshed.description
     ? DrankDirtyWater.stages.drank_filthy_water.label
     ? DrankDirtyWater.stages.drank_filthy_water.description
+    ? DBHRelievedInVacSuit.stages.relieved_in_vac_suit.label
+    ? DBHRelievedInVacSuit.stages.relieved_in_vac_suit.description
     ? HygieneLevel.stages.filthy.label
     ? HygieneLevel.stages.filthy.description
     ? HygieneLevel.stages.grimy.label
     ? HygieneLevel.stages.grimy.description
     ? HygieneLevel.stages.clean.label
-    ? HygieneLevel.stages.clean.description
-    ? HygieneLevel.stages.squeaky_clean.label
 
 == Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
   Dubs Bad Hygiene/HygienePatches.xml: DubsBadHygiene.PatchOperationAddDesignator  xpath=*/DesignationCategoryDef[defName = "Temperature"]/specialDesignatorClasses
@@ -122,8 +125,9 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
       28  DubsModOptions.AddonPack
       22  SubSoundDef.name
       14  PollutionType.defName
+       8  ThingDef.replaceTags
        6  Exemptions.BodyDefs
        4  Exemptions.Hediffs
 
 == Avertissements ==
-  Traduction fournie illisible C:\Program Files (x86)\Steam\steamapps\workshop\content\294100\836308268\1.6\Languages\French\DefInjected\ThingDef\Buildings5_Floors.xml: Root element is missing.
+  Traduction fournie illisible C:\Program Files (x86)\Steam\steamapps\workshop\content\294100\836308268\1.7\Languages\French\DefInjected\ThingDef\Buildings5_Floors.xml: Root element is missing.

@@ -48,8 +48,9 @@
   <!-- EN: Set colour for all needs... -->
   <BNT_BulkColorAll>Couleur pour tous les besoins...</BNT_BulkColorAll>
 
-  <!-- EN: Opens the bar settings for these needs: bar colour and icon colour, plus the border settings that apply to all bars. -->
+  <!-- EN: Opens the bar settings for these needs: bar colour and icon colour, plus the bar style that applies to all bars. -->
   <!-- Contexte: Infobulle -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Opens the bar settings for these needs: bar colour and icon colour, plus the border settings that apply to all bars. -->
   <BNT_BulkColorBorderTip>Ouvre les réglages de barre de ces besoins : couleur de la barre et de l'icône, plus les réglages de bordure communs à toutes les barres.</BNT_BulkColorBorderTip>
 
   <!-- EN: Need and mood bar saturation: {0}% -->
@@ -102,7 +103,8 @@
   <!-- EN: Swap sides: negative left, positive right -->
   <BNT_Thoughts2ColNegativeOnLeft>Inversées : négatives à gauche, positives à droite</BNT_Thoughts2ColNegativeOnLeft>
 
-  <!-- EN: Show remaining time column for thoughts (infinity icon if no fixed duration) -->
+  <!-- EN: Show remaining-time column for thoughts (infinity icon if no fixed duration) -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Show remaining time column for thoughts (infinity icon if no fixed duration) -->
   <BNT_ShowThoughtRemainingTime>Colonne du temps restant des pensées (icône infini si sans durée fixe)</BNT_ShowThoughtRemainingTime>
 
   <!-- EN: Need bar row height: {0} px -->
@@ -116,8 +118,9 @@
   <!-- Limite: ~47 car. (EN: 34) max=47 -->
   <BNT_ResetButton>Rétablir tous les réglages des besoins</BNT_ResetButton>
 
-  <!-- EN: Reset all need settings to their defaults? The bar colours, icon colours, bar style, order and layout of all needs are lost. This cannot be undone. -->
+  <!-- EN: Reset all need settings to their defaults? The bar colours, icon colours, bar style, order and layout of all needs will be lost. This cannot be undone. -->
   <!-- Contexte: Dialogue de confirmation -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Reset all need settings to their defaults? The bar colours, icon colours, bar style, order and layout of all needs are lost. This cannot be undone. -->
   <BNT_ResetConfirm>Rétablir tous les réglages des besoins par défaut ? Couleurs des barres et des icônes, style des barres, ordre et disposition de tous les besoins seront perdus. C'est irréversible.</BNT_ResetConfirm>
 
   <!-- EN: Reset all thought settings to default -->
@@ -125,8 +128,9 @@
   <!-- Limite: ~51 car. (EN: 37) max=51 -->
   <BNT_ResetThoughtsButton>Rétablir tous les réglages des pensées</BNT_ResetThoughtsButton>
 
-  <!-- EN: Reset all thought settings to their defaults? Thought colours, effects, columns, sort order and the remaining-time column are lost. This cannot be undone. -->
+  <!-- EN: Reset all thought settings to their defaults? Your thought colours, effects, columns, sort order and remaining-time column setting will be lost. This cannot be undone. -->
   <!-- Contexte: Dialogue de confirmation -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Reset all thought settings to their defaults? Thought colours, effects, columns, sort order and the remaining-time column are lost. This cannot be undone. -->
   <BNT_ResetThoughtsConfirm>Rétablir tous les réglages des pensées par défaut ? Couleurs, effets, colonnes, tri des pensées et colonne du temps restant seront perdus. C'est irréversible.</BNT_ResetThoughtsConfirm>
 
   <!-- EN: Choose a custom colour -->
@@ -231,8 +235,9 @@
   <!-- Limite: ~27 car. (EN: 19) max=27 -->
   <BNT_ColorIconSectionTitle>Couleur d'icône pour {0}</BNT_ColorIconSectionTitle>
 
-  <!-- EN: Vanilla -->
+  <!-- EN: Default (vanilla) -->
   <!-- Auto (mémoire de traduction, autre mod : ogre.ogrestack) : à relire -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Vanilla -->
   <BNT_ColorModeVanilla>Jeu de base</BNT_ColorModeVanilla>
 
   <!-- EN: Gradient 1 -->
@@ -240,6 +245,14 @@
 
   <!-- EN: Gradient 2 -->
   <BNT_ColorModeGradient2>Dégradé 2</BNT_ColorModeGradient2>
+
+  <!-- EN: Shifts smoothly from red through yellow to green as the bar fills. On the mood bar: six fixed colours from red to green that show the colonist's mental break risk. -->
+  <!-- Contexte: Infobulle -->
+  <BNT_ColorModeGradient1Tip>Passe progressivement du rouge au vert en passant par le jaune à mesure que la barre se remplit. Sur la barre d'humeur : six couleurs fixes, du rouge au vert, qui indiquent le risque d'effondrement mental du colon.</BNT_ColorModeGradient1Tip>
+
+  <!-- EN: Six fixed colours from red to green, as if the fill level were the colonist's mood: red at extreme mental break risk, green when happy. On the mood bar: shifts smoothly from red through yellow to green as the mood rises. -->
+  <!-- Contexte: Infobulle -->
+  <BNT_ColorModeGradient2Tip>Six couleurs fixes, du rouge au vert, comme si le niveau de remplissage était l'humeur du colon : rouge au risque d'effondrement mental extrême, vert quand il est heureux. Sur la barre d'humeur : passe progressivement du rouge au vert en passant par le jaune à mesure que l'humeur monte.</BNT_ColorModeGradient2Tip>
 
   <!-- EN: Custom colour -->
   <BNT_ColorModeCustom>Couleur personnalisée</BNT_ColorModeCustom>
@@ -263,7 +276,8 @@
   <!-- EN: Half-width bar -->
   <BNT_NeedHalfWidth>Barre en demi-largeur</BNT_NeedHalfWidth>
 
-  <!-- EN: Show level % on need bars -->
+  <!-- EN: Show fill level (%) on need bars -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Show level % on need bars -->
   <BNT_ShowNeedPercent>Niveau en % sur les barres de besoins</BNT_ShowNeedPercent>
 
   <!-- EN: Show change rate on need bars (±%/h) -->
@@ -308,9 +322,10 @@
   <!-- Limite: ~22 car. (EN: 15) max=22 -->
   <BNT_ThoughtColourSettingsTitle>Réglages des couleurs</BNT_ThoughtColourSettingsTitle>
 
-  <!-- EN: Additional settings -->
+  <!-- EN: Effects -->
   <!-- Contexte: Titre de fenêtre ou d'en-tête -->
-  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Additional settings -->
   <BNT_ThoughtAdditionalSettingsTitle>Réglages supplémentaires</BNT_ThoughtAdditionalSettingsTitle>
 
   <!-- EN: Emphasise negative thoughts by mental break risk (italic, then bold, then capitals) -->

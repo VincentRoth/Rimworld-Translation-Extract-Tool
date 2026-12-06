@@ -46,9 +46,22 @@
   <!-- Auto (officiel) : à relire -->
   <VEF_AcidBuildup.label>brûlure acide</VEF_AcidBuildup.label>
 
-  <!-- EN: A splash of acid that continues to cause burn wounds for quite some time after the initial attack. -->
+  <!-- EN: A splash of acid that continues to cause burn wounds for quite some time after the initial attack. Can be treated to remove the acid and stop the burning. -->
   <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: A splash of acid that continues to cause burn wounds for quite some time after the initial attack. -->
   <VEF_AcidBuildup.description>Une projection d'acide qui continue de causer des brûlures longtemps après l'attaque.</VEF_AcidBuildup.description>
+
+  <!-- EN: bandaged -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <VEF_AcidBuildup.comps.HediffComp_TendDuration.labelTendedWell>bandé</VEF_AcidBuildup.comps.HediffComp_TendDuration.labelTendedWell>
+
+  <!-- EN: tended -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <VEF_AcidBuildup.comps.HediffComp_TendDuration.labelTendedWellInner>soignée</VEF_AcidBuildup.comps.HediffComp_TendDuration.labelTendedWellInner>
+
+  <!-- EN: tended -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <VEF_AcidBuildup.comps.HediffComp_TendDuration.labelSolidTendedWell>soigné</VEF_AcidBuildup.comps.HediffComp_TendDuration.labelSolidTendedWell>
 
   <!-- EN: minor, receiving burns -->
   <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
@@ -61,6 +74,11 @@
   <!-- Limite: ~35 car. (EN: 25) max=35 -->
   <!-- Auto (mémoire de traduction, autre mod : sarg.alphaanimals) : à relire -->
   <VEF_AcidBuildup.stages.moderate_receiving_burns.label>modérée, brûlures en cours</VEF_AcidBuildup.stages.moderate_receiving_burns.label>
+
+  <!-- EN: major, receiving burns -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <VEF_AcidBuildup.stages.major_receiving_burns.label>grave, brûlures en cours</VEF_AcidBuildup.stages.major_receiving_burns.label>
 
   <!-- EN: serious, receiving burns -->
   <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->

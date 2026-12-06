@@ -1,0 +1,65 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>questName->bossgroup</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <DMSAC_Boss.questNameRules.rulesStrings>
+    <li>questName-&gt;bossgroup</li>
+  </DMSAC_Boss.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription->bossgroup</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <DMSAC_Boss.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;bossgroup</li>
+  </DMSAC_Boss.questDescriptionRules.rulesStrings>
+
+  <!-- EN: 
+    <li>bossDefeatedLetterLabel->[escortees0_label] defeated</li>
+    <li>bossDefeatedStudyChipLetterText->[defeated][study][manufacture]</li>
+    <li>bossDefeatedLetterText->[defeated][manufacture]</li>
+    <li>defeated->The corps' [escortees0_label] has been defeated and has dropped a [reward_label]!</li>
+    <li>manufacture->\n\nUnless it was destroyed in the fight, you should be able to find the [reward_label] among the wreckage.</li>
+    <li>study->\n\nStudying the [reward_label] will unlock further research.</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [escortees0_label] [defeated] [study] [manufacture] [reward_label] -->
+  <DMSAC_Boss.questContentRules.rulesStrings>
+    <li>bossDefeatedLetterLabel-&gt;[escortees0_label] vaincu</li>
+    <li>bossDefeatedStudyChipLetterText-&gt;[defeated][study][manufacture]</li>
+    <li>bossDefeatedLetterText-&gt;[defeated][manufacture]</li>
+    <li>defeated-&gt;L'unité [escortees0_label] du Corps a été vaincue et a laissé tomber un objet : [reward_label] !</li>
+    <li>manufacture-&gt;\n\nÀ moins qu'il n'ait été détruit pendant le combat, vous devriez trouver cet objet ([reward_label]) parmi les débris.</li>
+    <li>study-&gt;\n\nÉtudier cet objet ([reward_label]) débloquera de nouvelles recherches.</li>
+  </DMSAC_Boss.questContentRules.rulesStrings>
+
+  <!-- EN: The corps answers -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <DMSAC_Boss.root.LetterLabelBossgroupSummoned>Le Corps répond</DMSAC_Boss.root.LetterLabelBossgroupSummoned>
+
+  <!-- EN: The automatroid division has picked up your signal and dispatched a detachment toward its source, which will arrive shortly. Prepare to engage. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <DMSAC_Boss.root.LetterBossgroupSummoned>La division d'automatroïdes a capté votre signal et envoyé un détachement vers sa source, qui arrivera sous peu. Préparez-vous au combat.</DMSAC_Boss.root.LetterBossgroupSummoned>
+
+  <!-- EN: Corps detachment -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <DMSAC_Boss.root.LetterLabelBossgroupArrived>Détachement du Corps</DMSAC_Boss.root.LetterLabelBossgroupArrived>
+
+  <!-- EN: The corps detachment has arrived! -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <DMSAC_Boss.root.LetterBossgroupArrived>Le détachement du Corps est arrivé !</DMSAC_Boss.root.LetterBossgroupArrived>
+
+  <!-- EN: Corps detachment approaching -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <DMSAC_Boss.root.AlertBossgroupIncoming>Détachement du Corps en approche</DMSAC_Boss.root.AlertBossgroupIncoming>
+
+  <!-- EN: A detachment of the automatroid division is following the signal you sent and closing in. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <DMSAC_Boss.root.AlertBossgroupIncomingDesc>Un détachement de la division d'automatroïdes suit le signal que vous avez envoyé et se rapproche.</DMSAC_Boss.root.AlertBossgroupIncomingDesc>
+
+</LanguageData>

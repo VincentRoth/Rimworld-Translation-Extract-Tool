@@ -14,10 +14,12 @@
   <!-- EN: Go dark -->
   <AsuNib_Voyage_EndingDark>Disparaître</AsuNib_Voyage_EndingDark>
 
-  <!-- EN: Going dark launches the ship with no destination filed. It follows its course into the horizon, into an unknown fate. -->
+  <!-- EN: Going dark launches the ship with no destination. This colony ends here. The ship is saved to your collection so it can be flown again. -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Going dark launches the ship with no destination filed. It follows its course into the horizon, into an unknown fate. -->
   <AsuNib_Voyage_GoingDark>Disparaître lance le vaisseau sans destination déclarée. Il suit sa trajectoire vers l'horizon, vers un sort inconnu.</AsuNib_Voyage_GoingDark>
 
-  <!-- EN: Anyone sealed in a cryptosleep casket sleeps through the crossing and arrives unchanged. Anyone left awake lives every year of it. Very few xenotypes can. -->
+  <!-- EN: Anyone sealed in a cryptosleep casket sleeps through the crossing unchanged. Anyone left awake lives through every year of it, which very few xenotypes survive. -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Anyone sealed in a cryptosleep casket sleeps through the crossing and arrives unchanged. Anyone left awake lives every year of it. Very few xenotypes can. -->
   <AsuNib_Voyage_WhoEndures>Quiconque est scellé dans un caisson d'hypersommeil dort pendant la traversée et arrive inchangé. Quiconque reste éveillé vit chacune de ces années. Très peu de xénotypes en sont capables.</AsuNib_Voyage_WhoEndures>
 
   <!-- EN: Crossing time: {0} years -->
@@ -42,9 +44,6 @@
   <!-- EN: Filing the voyage... -->
   <AsuNib_Voyage_Filing>Enregistrement du voyage...</AsuNib_Voyage_Filing>
 
-  <!-- EN: Waking the crew... -->
-  <AsuNib_Voyage_Waking>Réveil de l'équipage...</AsuNib_Voyage_Waking>
-
   <!-- EN: The crossing is over. Choose where to set down. -->
   <AsuNib_Voyage_PickLandingSite>La traversée est terminée. Choisissez où poser le vaisseau.</AsuNib_Voyage_PickLandingSite>
 
@@ -53,28 +52,34 @@
   <!-- Limite: ~13 car. (EN: 8) max=13 -->
   <AsuNib_Voyage_ArrivedLabel>Atterrissage</AsuNib_Voyage_ArrivedLabel>
 
-  <!-- EN: {PAWN_nameDef} is the first one up. The casket lights are amber. The air tastes of old metal. Outside the viewport there is a sky nobody aboard has ever seen.\n\n{PAWN_pronoun} has been gone {YEARS}. Everyone {PAWN_possessive} crew left behind is dust by now. Whatever they built has had time to fall down twice.\n\nThe ship held. That will have to be enough. -->
+  <!-- EN: {PAWN_nameDef} is the first one awake. The casket lights are amber and the air tastes of old metal. Outside the viewport is a sky nobody aboard has ever seen.\n\n{PAWN_pronoun} has been gone {YEARS}. Everyone {PAWN_possessive} crew left behind is long dead. Whatever they built is gone. -->
   <!-- Conserver tels quels : {PAWN_nameDef} {PAWN_pronoun} {YEARS} {PAWN_possessive} -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: {PAWN_nameDef} is the first one up. The casket lights are amber. The air tastes of old metal. Outside the viewport there is a sky nobody aboard has ever seen.\n\n{PAWN_pronoun} has been gone {YEARS}. Everyone {PAWN_possessive} crew left behind is dust by now. Whatever they built has had time to fall down twice.\n\nThe ship held. That will have to be enough. -->
   <AsuNib_Voyage_ArrivedText>{PAWN_nameDef} est {PAWN_gender ? le premier réveillé : la première réveillée}. Les voyants des caissons sont ambrés. L'air a un goût de vieux métal. Derrière le hublot, il y a un ciel que personne à bord n'a jamais vu.\n\n{PAWN_gender ? Il est absent : Elle est absente} depuis {YEARS}. Ceux de son équipage restés derrière ne sont plus que poussière à présent. Ce qu'ils ont bâti a eu le temps de s'effondrer deux fois.\n\nLe vaisseau a tenu. Il faudra que cela suffise.</AsuNib_Voyage_ArrivedText>
 
-  <!-- EN: {PAWN_nameDef} is the first one up. The casket lights are amber. Outside the viewport there is a sky nobody aboard has ever seen.\n\n{PAWN_pronoun} has been gone {YEARS}. Anyone {PAWN_possessive} crew left behind has stopped waiting by now.\n\nThe ship held. That will have to be enough. -->
+  <!-- EN: {PAWN_nameDef} is the first one awake. The casket lights are amber. Outside the viewport is a sky nobody aboard has ever seen.\n\n{PAWN_pronoun} has been gone {YEARS}. Anyone {PAWN_possessive} crew left behind has stopped waiting by now. -->
   <!-- Conserver tels quels : {PAWN_nameDef} {PAWN_pronoun} {YEARS} {PAWN_possessive} -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: {PAWN_nameDef} is the first one up. The casket lights are amber. Outside the viewport there is a sky nobody aboard has ever seen.\n\n{PAWN_pronoun} has been gone {YEARS}. Anyone {PAWN_possessive} crew left behind has stopped waiting by now.\n\nThe ship held. That will have to be enough. -->
   <AsuNib_Voyage_ArrivedTextShort>{PAWN_nameDef} est {PAWN_gender ? le premier réveillé : la première réveillée}. Les voyants des caissons sont ambrés. Derrière le hublot, il y a un ciel que personne à bord n'a jamais vu.\n\n{PAWN_gender ? Il est absent : Elle est absente} depuis {YEARS}. Ceux de son équipage restés derrière ont cessé d'attendre depuis longtemps.\n\nLe vaisseau a tenu. Il faudra que cela suffise.</AsuNib_Voyage_ArrivedTextShort>
 
-  <!-- EN: {PAWN_nameDef} is the first one up. The casket lights are amber. The air tastes of old metal. Outside the viewport there is a sky nobody aboard has ever seen.\n\n{PAWN_pronoun} has been gone {YEARS}. Anyone {PAWN_possessive} crew left behind is old now, or gone. Whatever they built belongs to somebody else.\n\nThe ship held. That will have to be enough. -->
+  <!-- EN: {PAWN_nameDef} is the first one awake. The casket lights are amber and the air tastes of old metal. Outside the viewport is a sky nobody aboard has ever seen.\n\n{PAWN_pronoun} has been gone {YEARS}. Anyone {PAWN_possessive} crew left behind is old now or dead. Whatever they built belongs to somebody else. -->
   <!-- Conserver tels quels : {PAWN_nameDef} {PAWN_pronoun} {YEARS} {PAWN_possessive} -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: {PAWN_nameDef} is the first one up. The casket lights are amber. The air tastes of old metal. Outside the viewport there is a sky nobody aboard has ever seen.\n\n{PAWN_pronoun} has been gone {YEARS}. Anyone {PAWN_possessive} crew left behind is old now, or gone. Whatever they built belongs to somebody else.\n\nThe ship held. That will have to be enough. -->
   <AsuNib_Voyage_ArrivedTextMiddle>{PAWN_nameDef} est {PAWN_gender ? le premier réveillé : la première réveillée}. Les voyants des caissons sont ambrés. L'air a un goût de vieux métal. Derrière le hublot, il y a un ciel que personne à bord n'a jamais vu.\n\n{PAWN_gender ? Il est absent : Elle est absente} depuis {YEARS}. Ceux de son équipage restés derrière sont vieux à présent, ou disparus. Ce qu'ils ont bâti appartient à quelqu'un d'autre.\n\nLe vaisseau a tenu. Il faudra que cela suffise.</AsuNib_Voyage_ArrivedTextMiddle>
 
-  <!-- EN: The ship set itself down without being asked. Nothing aboard is awake to see it.\n\nIt has been {YEARS}. -->
+  <!-- EN: The ship has landed on its own. No one aboard is awake.\n\nIt has been {YEARS} since it left. -->
   <!-- Conserver tels quels : {YEARS} -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: The ship set itself down without being asked. Nothing aboard is awake to see it.\n\nIt has been {YEARS}. -->
   <AsuNib_Voyage_ArrivedTextEmpty>Le vaisseau s'est posé de lui-même sans qu'on le lui demande. Personne à bord n'est éveillé pour le voir.\n\nCela fait {YEARS}.</AsuNib_Voyage_ArrivedTextEmpty>
 
-  <!-- EN: {0} is gone from this world.\n\n{1} lifted on the last of its power and did not come back. Whatever the colony had left went with it. Whatever would not fit was left where it stood. -->
+  <!-- EN: {0} is gone from this world.\n\n{1} lifted off with what the colony had left. Whatever would not fit was left behind. -->
   <!-- Conserver tels quels : {0} {1} -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: {0} is gone from this world.\n\n{1} lifted on the last of its power and did not come back. Whatever the colony had left went with it. Whatever would not fit was left where it stood. -->
   <AsuNib_Voyage_CreditsIntro>{0} a disparu de ce monde.\n\n{1} a décollé avec les dernières réserves d'énergie et n'est pas revenu. Tout ce qu'il restait à la colonie est parti avec lui. Tout ce qui ne tenait pas à bord a été laissé sur place.</AsuNib_Voyage_CreditsIntro>
 
-  <!-- EN: Somewhere past the last surveyed horizon, {0} is still going.\n\nIt will be found again. -->
+  <!-- EN: {0} is still on its way to another world. -->
   <!-- Conserver tels quels : {0} -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Somewhere past the last surveyed horizon, {0} is still going.\n\nIt will be found again. -->
   <AsuNib_Voyage_CreditsEnding>Quelque part au-delà du dernier horizon exploré, {0} poursuit sa route.\n\nOn le retrouvera.</AsuNib_Voyage_CreditsEnding>
 
   <!-- EN: These colonists made the crossing:\n\n{0} -->
@@ -106,9 +111,10 @@
   <!-- EN: Stage arrival -->
   <AsuNib_Voyage_StageArrival>Préparer l'arrivée</AsuNib_Voyage_StageArrival>
 
-  <!-- EN: Bring one of the {0} gravships still in the fleet down onto this world. You choose where it lands. -->
+  <!-- EN: Bring down one of the {0} gravships still waiting above this world. -->
   <!-- Contexte: Description / infobulle -->
   <!-- Conserver tels quels : {0} -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Bring one of the {0} gravships still in the fleet down onto this world. You choose where it lands. -->
   <AsuNib_Voyage_StageArrivalDesc>Faites descendre sur ce monde l'un des {0} vaisseaux encore dans la flotte. Vous choisissez où il se pose.</AsuNib_Voyage_StageArrivalDesc>
 
   <!-- EN: A gravship is already landing. -->
@@ -123,8 +129,9 @@
   <!-- Limite: ~19 car. (EN: 13) max=19 -->
   <AsuNib_Voyage_FleetInTheHoldLabel>Flotte en approche</AsuNib_Voyage_FleetInTheHoldLabel>
 
-  <!-- EN: The rest of the fleet is waiting above this world, including the following:\n\n{0}\n\nUse Stage arrival on any pilot console. It chooses which ship comes next and where it sets down. -->
+  <!-- EN: The rest of the fleet is waiting above this world:\n\n{0}\n\nUse Stage arrival on any pilot console to bring down the next ship and choose where it lands. -->
   <!-- Conserver tels quels : {0} -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: The rest of the fleet is waiting above this world, including the following:\n\n{0}\n\nUse Stage arrival on any pilot console. It chooses which ship comes next and where it sets down. -->
   <AsuNib_Voyage_FleetInTheHold>Le reste de la flotte attend au-dessus de ce monde, notamment les vaisseaux suivants :\n\n{0}\n\nUtilisez Préparer l'arrivée sur n'importe quelle console de pilotage. Elle choisit quel vaisseau vient ensuite et où il se pose.</AsuNib_Voyage_FleetInTheHold>
 
   <!-- EN: This is a fleet. Gravship Fleet must be installed to fly it. -->
@@ -152,10 +159,6 @@
   <!-- Conserver tels quels : {0} -->
   <AsuNib_Voyage_FleetOf>la flotte {0}</AsuNib_Voyage_FleetOf>
 
-  <!-- EN: {0} of {1} -->
-  <!-- Conserver tels quels : {0} {1} -->
-  <AsuNib_Voyage_FleetHullOf>{0} sur {1}</AsuNib_Voyage_FleetHullOf>
-
   <!-- EN: Ships -->
   <AsuNib_Voyage_ShowShips>Vaisseaux</AsuNib_Voyage_ShowShips>
 
@@ -176,12 +179,14 @@
   <!-- Limite: ~19 car. (EN: 13) max=19 -->
   <AsuNib_Voyage_PickShipTitle>Choisir un vaisseau</AsuNib_Voyage_PickShipTitle>
 
-  <!-- EN: Choose which gravship you'd like to start the voyage with. Your colonists will wake aboard it when the crossing ends. -->
+  <!-- EN: Your colonists wake aboard this ship when the crossing ends. -->
   <!-- Contexte: Description / infobulle -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Choose which gravship you'd like to start the voyage with. Your colonists will wake aboard it when the crossing ends. -->
   <AsuNib_Voyage_PickShipDesc>Choisissez avec quel vaisseau vous voulez commencer le voyage. Vos colons se réveilleront à son bord à la fin de la traversée.</AsuNib_Voyage_PickShipDesc>
 
-  <!-- EN: Choose which fleet you'd like to start the voyage with. Every hull in it makes the crossing together. -->
+  <!-- EN: Every hull in the fleet makes the crossing together. -->
   <!-- Contexte: Description / infobulle -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Choose which fleet you'd like to start the voyage with. Every hull in it makes the crossing together. -->
   <AsuNib_Voyage_PickFleetDesc>Choisissez avec quelle flotte vous voulez commencer le voyage. Toutes ses coques font la traversée ensemble.</AsuNib_Voyage_PickFleetDesc>
 
   <!-- EN: Select a voyage file -->
@@ -190,7 +195,8 @@
   <!-- EN: No voyage files -->
   <AsuNib_Voyage_NoFiles>Aucun fichier de voyage</AsuNib_Voyage_NoFiles>
 
-  <!-- EN: No ship selected. A ship has to go dark before it can be flown again. -->
+  <!-- EN: No ship selected. A ship must go dark before it can be flown again. -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: No ship selected. A ship has to go dark before it can be flown again. -->
   <AsuNib_Voyage_NoFileChosen>Aucun vaisseau sélectionné. Un vaisseau doit avoir disparu avant de pouvoir être repiloté.</AsuNib_Voyage_NoFileChosen>
 
   <!-- EN: Arriving aboard a ship you will choose. -->
@@ -201,12 +207,10 @@
   <!-- Limite: ~23 car. (EN: 16) max=23 -->
   <AsuNib_Voyage_PreservedTitle>Félicitations !</AsuNib_Voyage_PreservedTitle>
 
-  <!-- EN: {SHIP} is out among the stars now, carrying everything you gave it.\n\nSomewhere far ahead, someone will find it and wonder who built it. -->
+  <!-- EN: {SHIP} has left with everything aboard. It has been saved to your collection. -->
   <!-- Conserver tels quels : {SHIP} -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: {SHIP} is out among the stars now, carrying everything you gave it.\n\nSomewhere far ahead, someone will find it and wonder who built it. -->
   <AsuNib_Voyage_PreservedBody>{SHIP} est désormais parmi les étoiles, emportant tout ce que vous lui avez donné.\n\nQuelque part, très loin devant, quelqu'un le trouvera et se demandera qui l'a construit.</AsuNib_Voyage_PreservedBody>
-
-  <!-- EN: Choose where to set the ship down. -->
-  <AsuNib_Voyage_ChooseTouchdown>Choisissez où poser le vaisseau.</AsuNib_Voyage_ChooseTouchdown>
 
   <!-- EN: The ship can only make landfall on this world. -->
   <AsuNib_Voyage_LandOnTheNewWorld>Le vaisseau ne peut se poser que sur ce monde.</AsuNib_Voyage_LandOnTheNewWorld>
@@ -219,22 +223,8 @@
   <!-- Limite: ~25 car. (EN: 17) max=25 -->
   <AsuNib_Voyage_DestinationTitle>Tracer la traversée</AsuNib_Voyage_DestinationTitle>
 
-  <!-- EN: The survey is thin at this range, but it is enough to choose between candidates. Whatever is picked here is what the crew will wake to in {0} years. -->
-  <!-- Conserver tels quels : {0} -->
-  <AsuNib_Voyage_DestinationBlurb>Le relevé est maigre à cette distance, mais il suffit pour choisir entre plusieurs candidats. Ce qui est choisi ici est ce que l'équipage trouvera à son réveil dans {0} ans.</AsuNib_Voyage_DestinationBlurb>
-
-  <!-- EN: Not yet -->
-  <AsuNib_Voyage_DestinationBack>Pas encore</AsuNib_Voyage_DestinationBack>
-
-  <!-- EN: Commit to the crossing -->
-  <AsuNib_Voyage_DestinationGo>S'engager dans la traversée</AsuNib_Voyage_DestinationGo>
-
   <!-- EN: Take bearing -->
   <AsuNib_Voyage_TakeBearing>Faire un relevé</AsuNib_Voyage_TakeBearing>
-
-  <!-- EN: Record this position against the target star. -->
-  <!-- Contexte: Description / infobulle -->
-  <AsuNib_Voyage_TakeBearingDesc>Enregistrer cette position par rapport à l'étoile cible.</AsuNib_Voyage_TakeBearingDesc>
 
   <!-- EN: Bearing available -->
   <AsuNib_Voyage_BearingHere>Relevé possible</AsuNib_Voyage_BearingHere>
@@ -246,7 +236,8 @@
   <!-- Conserver tels quels : {0} {1} -->
   <AsuNib_Voyage_BearingCount>Relevés effectués : {0}/{1}</AsuNib_Voyage_BearingCount>
 
-  <!-- EN: Acquire additional bearings through world map traversal. -->
+  <!-- EN: Fly somewhere new to take another bearing. -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Acquire additional bearings through world map traversal. -->
   <AsuNib_Voyage_BearingFlyOn>Obtenez d'autres relevés en parcourant la carte du monde.</AsuNib_Voyage_BearingFlyOn>
 
   <!-- EN: Crossing plotted -->
@@ -282,16 +273,18 @@
   <!-- EN: Crossings can be interrupted -->
   <AsuNib_Voyage_SetBeltOn>Les traversées peuvent être interrompues</AsuNib_Voyage_SetBeltOn>
 
-  <!-- EN: Turn this off and every voyage arrives. -->
+  <!-- EN: When off, every crossing reaches its destination. -->
   <!-- Contexte: Infobulle -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Turn this off and every voyage arrives. -->
   <AsuNib_Voyage_SetBeltOnTip>Désactivez et chaque voyage arrive à destination.</AsuNib_Voyage_SetBeltOnTip>
 
   <!-- EN: Chance of interruption: {0}% -->
   <!-- Conserver tels quels : {0} -->
   <AsuNib_Voyage_SetBeltChance>Probabilité d'interruption : {0} %</AsuNib_Voyage_SetBeltChance>
 
-  <!-- EN: The chance of being interrupted during a crossing. -->
+  <!-- EN: Rolled once per crossing. -->
   <!-- Contexte: Infobulle -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: The chance of being interrupted during a crossing. -->
   <AsuNib_Voyage_SetBeltChanceTip>La probabilité d'être interrompu pendant une traversée.</AsuNib_Voyage_SetBeltChanceTip>
 
   <!-- EN: Events that can happen -->
@@ -318,11 +311,13 @@
   <!-- EN: Surveying -->
   <AsuNib_Voyage_SetSurvey>Relevés</AsuNib_Voyage_SetSurvey>
 
-  <!-- EN: Disable plotting -->
+  <!-- EN: Skip the survey -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Disable plotting -->
   <AsuNib_Voyage_SetSurveyOn>Désactiver le tracé</AsuNib_Voyage_SetSurveyOn>
 
-  <!-- EN: Turn this on and a ship with a drive can leave whenever it likes. -->
+  <!-- EN: When on, a ship with a Johnson-Tanaka drive can leave without plotting a crossing. -->
   <!-- Contexte: Infobulle -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Turn this on and a ship with a drive can leave whenever it likes. -->
   <AsuNib_Voyage_SetSurveyOnTip>Activez et un vaisseau équipé d'un propulseur peut partir quand il le veut.</AsuNib_Voyage_SetSurveyOnTip>
 
   <!-- EN: Bearings needed: {0} -->
@@ -355,7 +350,8 @@
   <!-- Limite: ~21 car. (EN: 14) max=21 -->
   <AsuNib_Voyage_PlottedLabel>Route tracée</AsuNib_Voyage_PlottedLabel>
 
-  <!-- EN: The sensor cluster has fixed a course to another world. The plot is good for one crossing.\n\nThe ship cannot leave without someone to fly it. A colonist at the pilot console can do it. So can a persona seated in the ship computer core. That is the only way to cross with the whole colony asleep.\n\nBefore you launch:\n  -Seat a persona chip in the ship computer core, or leave a colonist awake to fly.\n  -Build a Johnson-Tanaka drive if the ship has none.\n  -Seal everyone else in cryptosleep caskets. Anyone left standing ages the whole crossing. -->
+  <!-- EN: The sensor cluster has plotted a course to another world. The plot is good for one crossing.\n\nBefore you launch:\n  - Seat a persona chip in the ship computer core, or leave a colonist awake to fly. Only a persona can fly the ship with the whole colony asleep.\n  - Build a Johnson-Tanaka drive if the ship has none.\n  - Seal everyone else in cryptosleep caskets. Anyone left awake ages through the whole crossing. -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: The sensor cluster has fixed a course to another world. The plot is good for one crossing.\n\nThe ship cannot leave without someone to fly it. A colonist at the pilot console can do it. So can a persona seated in the ship computer core. That is the only way to cross with the whole colony asleep.\n\nBefore you launch:\n  -Seat a persona chip in the ship computer core, or leave a colonist awake to fly.\n  -Build a Johnson-Tanaka drive if the ship has none.\n  -Seal everyone else in cryptosleep caskets. Anyone left standing ages the whole crossing. -->
   <AsuNib_Voyage_PlottedText>Le capteur a fixé une route vers un autre monde. Le tracé vaut pour une seule traversée.\n\nLe vaisseau ne peut pas partir sans quelqu'un pour le piloter. Un colon à la console de pilotage le peut. Une IA installée dans le noyau central d'ordinateur de bord aussi. C'est le seul moyen de traverser avec toute la colonie endormie.\n\nAvant de décoller :\n  -Installez une puce de personnalité dans le noyau central d'ordinateur de bord, ou laissez un colon éveillé pour piloter.\n  -Construisez un propulseur Johnson-Tanaka si le vaisseau n'en a pas.\n  -Scellez tous les autres dans des caissons d'hypersommeil. Quiconque reste debout vieillit pendant toute la traversée.</AsuNib_Voyage_PlottedText>
 
   <!-- EN: {SHIP} can finish the voyage. {REMAINING} years remain. -->
@@ -366,30 +362,39 @@
   <!-- EN: Lift -->
   <AsuNib_Voyage_ResumeGo>Décoller</AsuNib_Voyage_ResumeGo>
 
-  <!-- EN: {0}: seated -->
+  <!-- EN: the persona -->
+  <AsuNib_Voyage_PersonaUnnamed>la personnalité</AsuNib_Voyage_PersonaUnnamed>
+
+  <!-- EN: Persona: {0} -->
   <!-- Conserver tels quels : {0} -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: {0}: seated -->
   <AsuNib_Voyage_ChipSeatedLine>{0} : en place</AsuNib_Voyage_ChipSeatedLine>
 
-  <!-- EN: {0}: housed on {1} -->
+  <!-- EN: Persona: {0} (implanted in {1}) -->
   <!-- Conserver tels quels : {0} {1} -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: {0}: housed on {1} -->
   <AsuNib_Voyage_ChipHoused>{0} : hébergé sur {1}</AsuNib_Voyage_ChipHoused>
 
-  <!-- EN: {0}: not aboard -->
+  <!-- EN: Persona: {0} (chip loose) -->
   <!-- Conserver tels quels : {0} -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: {0}: not aboard -->
   <AsuNib_Voyage_ChipLoose>{0} : pas à bord</AsuNib_Voyage_ChipLoose>
 
-  <!-- EN: {0}, Persona -->
+  <!-- EN: {0} (persona) -->
   <!-- Conserver tels quels : {0} -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: {0}, Persona -->
   <AsuNib_Voyage_PilotAI>{0}, IA</AsuNib_Voyage_PilotAI>
 
-  <!-- EN: No persona bound -->
+  <!-- EN: Persona: none -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: No persona bound -->
   <AsuNib_Voyage_ChipNone>Aucune IA liée</AsuNib_Voyage_ChipNone>
 
   <!-- EN: Autopilot launch -->
   <AsuNib_Voyage_Autopilot>Lancement en pilotage automatique</AsuNib_Voyage_Autopilot>
 
-  <!-- EN: The persona core takes the ship up on its own. -->
+  <!-- EN: Launch the ship with its persona at the controls. No launch ritual is held. -->
   <!-- Contexte: Description / infobulle -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: The persona core takes the ship up on its own. -->
   <AsuNib_Voyage_AutopilotDesc>Le noyau d'IA fait décoller le vaisseau seul.</AsuNib_Voyage_AutopilotDesc>
 
   <!-- EN: There is no ship here. -->
@@ -398,7 +403,8 @@
   <!-- EN: No Johnson-Tanaka drive aboard. -->
   <AsuNib_Voyage_NotReadyNoDrive>Aucun propulseur Johnson-Tanaka à bord.</AsuNib_Voyage_NotReadyNoDrive>
 
-  <!-- EN: Sensor cluster has not plotted the crossing. -->
+  <!-- EN: No crossing has been plotted. -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Sensor cluster has not plotted the crossing. -->
   <AsuNib_Voyage_NotReadyNoPlot>Le capteur n'a pas tracé la traversée.</AsuNib_Voyage_NotReadyNoPlot>
 
   <!-- EN: Nothing aboard can fly a crossing. -->
@@ -408,28 +414,33 @@
   <!-- Conserver tels quels : {0} -->
   <AsuNib_Voyage_ChipMechs>Mécanoïdes : {0}</AsuNib_Voyage_ChipMechs>
 
-  <!-- EN: Seat {0} in {1} -->
+  <!-- EN: Implant {0} in {1} -->
   <!-- Conserver tels quels : {0} {1} -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Seat {0} in {1} -->
   <AsuNib_Voyage_ChipToSelf>Installer {0} dans {1}</AsuNib_Voyage_ChipToSelf>
 
-  <!-- EN: Seat {0} in the ship computer core -->
+  <!-- EN: Seat {0} in the core -->
   <!-- Conserver tels quels : {0} -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Seat {0} in the ship computer core -->
   <AsuNib_Voyage_ChipToCore>Installer {0} dans le noyau central d'ordinateur de bord</AsuNib_Voyage_ChipToCore>
 
   <!-- EN: Cannot reach {0} -->
   <!-- Conserver tels quels : {0} -->
   <AsuNib_Voyage_ChipUnreachable>Impossible d'atteindre {0}</AsuNib_Voyage_ChipUnreachable>
 
-  <!-- EN: Unseat {0} -->
+  <!-- EN: Extract {0} -->
   <!-- Conserver tels quels : {0} -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Unseat {0} -->
   <AsuNib_Voyage_ChipUnseatSelf>Retirer {0}</AsuNib_Voyage_ChipUnseatSelf>
 
-  <!-- EN: Take {0} out of {1} -->
+  <!-- EN: Extract {0} from {1} -->
   <!-- Conserver tels quels : {0} {1} -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Take {0} out of {1} -->
   <AsuNib_Voyage_ChipExtract>Retirer {0} chez {1}</AsuNib_Voyage_ChipExtract>
 
-  <!-- EN: {0} is still in {1}'s body. -->
+  <!-- EN: {0} is still implanted in {1}'s body. -->
   <!-- Conserver tels quels : {0} {1} -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: {0} is still in {1}'s body. -->
   <AsuNib_Voyage_ChipInCorpse>{0} est toujours dans le corps ({1}).</AsuNib_Voyage_ChipInCorpse>
 
   <!-- EN: Extract {0} -->
@@ -443,50 +454,38 @@
   <!-- Conserver tels quels : {0} -->
   <AsuNib_Voyage_Locate>Localiser {0}</AsuNib_Voyage_Locate>
 
-  <!-- EN: {0} is not in anything. The chip is lying where it was left. -->
+  <!-- EN: {0}'s chip is lying loose. -->
   <!-- Conserver tels quels : {0} -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: {0} is not in anything. The chip is lying where it was left. -->
   <AsuNib_Voyage_LocateLoose>{0} n'est dans rien. La puce traîne là où elle a été laissée.</AsuNib_Voyage_LocateLoose>
 
-  <!-- EN: {0} is housed on {1}. -->
+  <!-- EN: {0} is implanted in {1}. -->
   <!-- Contexte: Description / infobulle -->
   <!-- Conserver tels quels : {0} {1} -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: {0} is housed on {1}. -->
   <AsuNib_Voyage_LocateDesc>{0} est logée dans {1}.</AsuNib_Voyage_LocateDesc>
 
   <!-- EN: Connect mechanoid -->
   <AsuNib_Voyage_Connect>Connecter un mécanoïde</AsuNib_Voyage_Connect>
 
-  <!-- EN: Hand a colony mechanoid over to {0}. -->
+  <!-- EN: Put a colony mechanoid under {0}'s control. -->
   <!-- Contexte: Description / infobulle -->
   <!-- Conserver tels quels : {0} -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Hand a colony mechanoid over to {0}. -->
   <AsuNib_Voyage_ConnectDesc>Confier un mécanoïde de la colonie à {0}.</AsuNib_Voyage_ConnectDesc>
-
-  <!-- EN: {0} answers to {1}. -->
-  <!-- Conserver tels quels : {0} {1} -->
-  <AsuNib_Voyage_Connected>{0} répond à {1}.</AsuNib_Voyage_Connected>
 
   <!-- EN: Take {0} out of the core -->
   <!-- Conserver tels quels : {0} -->
   <AsuNib_Voyage_ChipTake>Retirer {0} du noyau</AsuNib_Voyage_ChipTake>
 
-  <!-- EN: Seat {0} back in the core -->
+  <!-- EN: Seat {0} in the core -->
   <!-- Conserver tels quels : {0} -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Seat {0} back in the core -->
   <AsuNib_Voyage_ChipReturn>Réinstaller {0} dans le noyau</AsuNib_Voyage_ChipReturn>
 
   <!-- EN: {0} is seated in the core. -->
   <!-- Conserver tels quels : {0} -->
   <AsuNib_Voyage_ChipSeated>{0} est en place dans le noyau.</AsuNib_Voyage_ChipSeated>
-
-  <!-- EN: {0} mechanoids answer to the persona core again. -->
-  <!-- Conserver tels quels : {0} -->
-  <AsuNib_Voyage_ChipMechsReturned>{0} mécanoïdes répondent de nouveau au noyau d'IA.</AsuNib_Voyage_ChipMechsReturned>
-
-  <!-- EN: {0} mechanoids now answer to {1}. -->
-  <!-- Conserver tels quels : {0} {1} -->
-  <AsuNib_Voyage_ChipMechsLent>{0} mécanoïdes répondent désormais à {1}.</AsuNib_Voyage_ChipMechsLent>
-
-  <!-- EN: Bandwidth: {0} / {1} -->
-  <!-- Conserver tels quels : {0} {1} -->
-  <AsuNib_Voyage_CoreBandwidth>Bande passante : {0} / {1}</AsuNib_Voyage_CoreBandwidth>
 
   <!-- EN: {0} was not loaded: {1}. -->
   <!-- Conserver tels quels : {0} {1} -->
@@ -500,34 +499,13 @@
   <!-- EN: Ship malfunction has disabled auto-eject. -->
   <AsuNib_Voyage_CasketLocked>Une panne du vaisseau a désactivé l'éjection automatique.</AsuNib_Voyage_CasketLocked>
 
-  <!-- EN: The ship is not finished here. -->
+  <!-- EN: The work here is not done. -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: The ship is not finished here. -->
   <AsuNib_Voyage_LiftBlockedQuest>Le vaisseau n'en a pas fini ici.</AsuNib_Voyage_LiftBlockedQuest>
 
-  <!-- EN: Hostiles are still on this rock. -->
+  <!-- EN: Hostiles remain here. -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Hostiles are still on this rock. -->
   <AsuNib_Voyage_LiftBlockedHostiles>Des hostiles sont encore sur ce rocher.</AsuNib_Voyage_LiftBlockedHostiles>
-
-  <!-- EN: Maintained in transit -->
-  <AsuNib_Voyage_Maintained>Entretenu pendant la traversée</AsuNib_Voyage_Maintained>
-
-  <!-- EN: The persona core flew the ship while the crew slept. It has no memory of the years and no opinion about them. Every system aboard is in the condition it was handed. -->
-  <AsuNib_Voyage_MaintainedByCore>Le noyau d'IA a piloté le vaisseau pendant que l'équipage dormait. Il ne garde aucun souvenir de ces années ni aucune opinion à leur sujet. Chaque système à bord est dans l'état où il lui a été confié.</AsuNib_Voyage_MaintainedByCore>
-
-  <!-- EN: {PAWN} never went under. Somewhere in the decades they learned every panel on this ship by touch. All of it is in working order. -->
-  <!-- Conserver tels quels : {PAWN} -->
-  <AsuNib_Voyage_MaintainedByPawn>{PAWN} n'a jamais été mis en hypersommeil. Au fil des décennies, cette personne a appris chaque panneau du vaisseau au toucher. Tout est en état de marche.</AsuNib_Voyage_MaintainedByPawn>
-
-  <!-- EN: Nothing aboard was awake to keep the ship running. It came through anyway, this time. -->
-  <AsuNib_Voyage_MaintainedByNobody>Personne à bord n'était éveillé pour faire tourner le vaisseau. Il est tout de même arrivé, cette fois.</AsuNib_Voyage_MaintainedByNobody>
-
-  <!-- EN: {COUNT} systems were brought back on line before landfall. -->
-  <!-- Conserver tels quels : {COUNT} -->
-  <AsuNib_Voyage_MaintainedRepairs>{COUNT} systèmes ont été remis en ligne avant l'atterrissage.</AsuNib_Voyage_MaintainedRepairs>
-
-  <!-- EN: Woken: -->
-  <AsuNib_Voyage_BeltAwake>Réveillés :</AsuNib_Voyage_BeltAwake>
-
-  <!-- EN: Another crew was out here before the ship arrived. They have seen it. The ship is not lifting while they are alive. -->
-  <AsuNib_Voyage_BeltTaskMarauders>Un autre équipage était déjà là avant l'arrivée du vaisseau. Il l'a vu. Le vaisseau ne décollera pas tant qu'ils seront en vie.</AsuNib_Voyage_BeltTaskMarauders>
 
   <!-- EN: There is nothing down there. The ship is a long way from any world. -->
   <AsuNib_Voyage_NothingDownThere>Il n'y a rien là-dessous. Le vaisseau est très loin de tout monde.</AsuNib_Voyage_NothingDownThere>
@@ -535,8 +513,9 @@
   <!-- EN: Voyage -->
   <AsuNib_Voyage_Depart>Voyage</AsuNib_Voyage_Depart>
 
-  <!-- EN: Leave this world for another one. The crossing can take decades and there is no coming back. -->
+  <!-- EN: Leave this world for another. The crossing can take decades. There is no way back. -->
   <!-- Contexte: Description / infobulle -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Leave this world for another one. The crossing can take decades and there is no coming back. -->
   <AsuNib_Voyage_DepartDesc>Quitter ce monde pour un autre. La traversée peut durer des décennies et il n'y a pas de retour possible.</AsuNib_Voyage_DepartDesc>
 
   <!-- EN: Continue voyage -->
@@ -599,14 +578,16 @@
   <!-- EN: Emergency systems -->
   <AsuNib_Voyage_CaretakerAuto>Systèmes de secours</AsuNib_Voyage_CaretakerAuto>
 
-  <!-- EN: The voyage was cut short {ELAPSED} years into the crossing.\n\n{CARETAKER} brought {SHIP} down on {ROCK}, the nearest thing out here solid enough to stand on.\n\nThe ship's emergency systems woke who it could before malfunctioning. Repair the damaged systems with the hands and the materials aboard.\n\nThe heading has not changed. {REMAINING} years of it remain. The pilot console will hold that course for as long as it takes. -->
+  <!-- EN: The voyage was cut short {ELAPSED} years into the crossing. {CARETAKER} set {SHIP} down on {ROCK}. The emergency systems woke as many of the crew as they could before they failed.\n\nThe course is unchanged. {REMAINING} years of the crossing remain.\n\nRepair the damaged systems with the materials aboard, then continue the voyage from the pilot console. -->
   <!-- Contexte: Description / infobulle -->
   <!-- Conserver tels quels : {ELAPSED} {CARETAKER} {SHIP} {ROCK} {REMAINING} -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: The voyage was cut short {ELAPSED} years into the crossing.\n\n{CARETAKER} brought {SHIP} down on {ROCK}, the nearest thing out here solid enough to stand on.\n\nThe ship's emergency systems woke who it could before malfunctioning. Repair the damaged systems with the hands and the materials aboard.\n\nThe heading has not changed. {REMAINING} years of it remain. The pilot console will hold that course for as long as it takes. -->
   <AsuNib_Voyage_BeltDescBreakdown>Le voyage a été interrompu {ELAPSED} ans après le début de la traversée.\n\n{CARETAKER} a posé {SHIP} sur {ROCK}, la chose la plus proche, par ici, assez solide pour s'y tenir debout.\n\nLes systèmes de secours du vaisseau ont réveillé qui ils ont pu avant de tomber en panne. Réparez les systèmes endommagés avec les mains et les matériaux à bord.\n\nLe cap n'a pas changé. Il reste {REMAINING} ans à parcourir. La console de pilotage maintiendra ce cap aussi longtemps qu'il le faudra.</AsuNib_Voyage_BeltDescBreakdown>
 
-  <!-- EN: The voyage was cut short {ELAPSED} years into the crossing.\n\n{CARETAKER} brought {SHIP} down on {ROCK}, the nearest thing out here solid enough to stand on. Another crew was already among these rocks. They saw the ship come in.\n\nThe ship's emergency systems woke who it could before malfunctioning. Kill the other crew before the ship lifts.\n\nThe heading has not changed. {REMAINING} years of it remain. The pilot console will hold that course for as long as it takes. -->
+  <!-- EN: The voyage was cut short {ELAPSED} years into the crossing. {CARETAKER} set {SHIP} down on {ROCK}. Another crew was already among these rocks and saw the ship come in. The emergency systems woke as many of the crew as they could before they failed.\n\nThe course is unchanged. {REMAINING} years of the crossing remain.\n\nKill the other crew, then continue the voyage from the pilot console. -->
   <!-- Contexte: Description / infobulle -->
   <!-- Conserver tels quels : {ELAPSED} {CARETAKER} {SHIP} {ROCK} {REMAINING} -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: The voyage was cut short {ELAPSED} years into the crossing.\n\n{CARETAKER} brought {SHIP} down on {ROCK}, the nearest thing out here solid enough to stand on. Another crew was already among these rocks. They saw the ship come in.\n\nThe ship's emergency systems woke who it could before malfunctioning. Kill the other crew before the ship lifts.\n\nThe heading has not changed. {REMAINING} years of it remain. The pilot console will hold that course for as long as it takes. -->
   <AsuNib_Voyage_BeltDescHijackers>Le voyage a été interrompu {ELAPSED} ans après le début de la traversée.\n\n{CARETAKER} a posé {SHIP} sur {ROCK}, la chose la plus proche, par ici, assez solide pour s'y tenir debout. Un autre équipage se trouvait déjà parmi ces rochers. Il a vu le vaisseau arriver.\n\nLes systèmes de secours du vaisseau ont réveillé qui ils ont pu avant de tomber en panne. Tuez l'autre équipage avant que le vaisseau ne décolle.\n\nLe cap n'a pas changé. Il reste {REMAINING} ans à parcourir. La console de pilotage maintiendra ce cap aussi longtemps qu'il le faudra.</AsuNib_Voyage_BeltDescHijackers>
 
   <!-- EN: Browse gravships -->
@@ -714,9 +695,10 @@
   <!-- EN: You have no saved ships to share. -->
   <AsuNib_Voyage_RepoNothingToUpload>Vous n'avez aucun vaisseau enregistré à partager.</AsuNib_Voyage_RepoNothingToUpload>
 
-  <!-- EN: Share {SHIP} as {AUTHOR}?\n\nThe whole hull goes with it: the crew, their names, their histories and who they knew. Your mod list goes too, so other people can tell whether they can load it. -->
+  <!-- EN: Share {SHIP} as {AUTHOR}?\n\nThe whole hull is shared, including its crew, their histories and their relationships. Your mod list is shared too, so others can tell whether they can load it. -->
   <!-- Contexte: Dialogue de confirmation -->
   <!-- Conserver tels quels : {SHIP} {AUTHOR} -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Share {SHIP} as {AUTHOR}?\n\nThe whole hull goes with it: the crew, their names, their histories and who they knew. Your mod list goes too, so other people can tell whether they can load it. -->
   <AsuNib_Voyage_RepoUploadConfirm>Partager {SHIP} sous le nom {AUTHOR} ?\n\nToute la coque est incluse : l'équipage, leurs noms, leurs histoires et ceux qu'ils connaissaient. Votre liste de mods l'est aussi, pour que les autres puissent savoir s'ils peuvent le charger.</AsuNib_Voyage_RepoUploadConfirm>
 
   <!-- EN: Sharing {0}... -->
@@ -743,7 +725,8 @@
   <!-- EN: Use the default repository -->
   <AsuNib_Voyage_RepoUrlReset>Utiliser le dépôt par défaut</AsuNib_Voyage_RepoUrlReset>
 
-  <!-- EN: Browse gravships from any repository you like. Good for modpacks. -->
+  <!-- EN: Browse gravships from another repository, such as a modpack's. -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Browse gravships from any repository you like. Good for modpacks. -->
   <AsuNib_Voyage_RepoUrlNote>Parcourez les vaisseaux de n'importe quel dépôt. Pratique pour les packs de mods.</AsuNib_Voyage_RepoUrlNote>
 
   <!-- EN: Open folder -->
@@ -776,32 +759,98 @@
   <!-- EN: Ticked ships turn up as potential enemy gravships. -->
   <AsuNib_Voyage_RaidShipsNote>Les vaisseaux cochés peuvent apparaître comme vaisseaux ennemis.</AsuNib_Voyage_RaidShipsNote>
 
-  <!-- EN: The voyage was cut short {ELAPSED} years into the crossing.\n\n{CARETAKER} brought {SHIP} down on {ROCK}, the nearest thing out here solid enough to stand on. A mechanoid hive was already dormant under the surface. The landing woke it.\n\nThe ship's emergency systems woke who it could before malfunctioning. Destroy the mechanoids before the ship lifts.\n\nThe heading has not changed. {REMAINING} years of it remain. The pilot console will hold that course for as long as it takes. -->
+  <!-- EN: The voyage was cut short {ELAPSED} years into the crossing. {CARETAKER} set {SHIP} down on {ROCK}. A dormant mechanoid hive lay under the surface. The landing woke it. The emergency systems woke as many of the crew as they could before they failed.\n\nThe course is unchanged. {REMAINING} years of the crossing remain.\n\nDestroy the mechanoids, then continue the voyage from the pilot console. -->
   <!-- Contexte: Description / infobulle -->
   <!-- Conserver tels quels : {ELAPSED} {CARETAKER} {SHIP} {ROCK} {REMAINING} -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: The voyage was cut short {ELAPSED} years into the crossing.\n\n{CARETAKER} brought {SHIP} down on {ROCK}, the nearest thing out here solid enough to stand on. A mechanoid hive was already dormant under the surface. The landing woke it.\n\nThe ship's emergency systems woke who it could before malfunctioning. Destroy the mechanoids before the ship lifts.\n\nThe heading has not changed. {REMAINING} years of it remain. The pilot console will hold that course for as long as it takes. -->
   <AsuNib_Voyage_BeltDescHive>Le voyage a été interrompu {ELAPSED} ans après le début de la traversée.\n\n{CARETAKER} a posé {SHIP} sur {ROCK}, la chose la plus proche, par ici, assez solide pour s'y tenir debout. Une ruche mécanoïde dormait déjà sous la surface. L'atterrissage l'a réveillée.\n\nLes systèmes de secours du vaisseau ont réveillé qui ils ont pu avant de tomber en panne. Détruisez les mécanoïdes avant que le vaisseau ne décolle.\n\nLe cap n'a pas changé. Il reste {REMAINING} ans à parcourir. La console de pilotage maintiendra ce cap aussi longtemps qu'il le faudra.</AsuNib_Voyage_BeltDescHive>
 
-  <!-- EN: The voyage was cut short {ELAPSED} years into the crossing.\n\n{CARETAKER} brought {SHIP} down on {ROCK}, the nearest thing out here solid enough to stand on. Another vessel came to the same conclusion a long time ago and never left.\n\nThe ship's emergency systems woke who it could before malfunctioning. The hold does not carry the parts to put right what the failure took with it. Strip the wreck for them and repair the ship.\n\nThe heading has not changed. {REMAINING} years of it remain. The pilot console will hold that course for as long as it takes. -->
+  <!-- EN: The voyage was cut short {ELAPSED} years into the crossing. {CARETAKER} set {SHIP} down on {ROCK}. Another vessel crashed here long ago. The emergency systems woke as many of the crew as they could before they failed. The hold lacks the parts needed for repairs.\n\nThe course is unchanged. {REMAINING} years of the crossing remain.\n\nStrip the wreck for parts and repair the ship. Then continue the voyage from the pilot console. -->
   <!-- Contexte: Description / infobulle -->
   <!-- Conserver tels quels : {ELAPSED} {CARETAKER} {SHIP} {ROCK} {REMAINING} -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: The voyage was cut short {ELAPSED} years into the crossing.\n\n{CARETAKER} brought {SHIP} down on {ROCK}, the nearest thing out here solid enough to stand on. Another vessel came to the same conclusion a long time ago and never left.\n\nThe ship's emergency systems woke who it could before malfunctioning. The hold does not carry the parts to put right what the failure took with it. Strip the wreck for them and repair the ship.\n\nThe heading has not changed. {REMAINING} years of it remain. The pilot console will hold that course for as long as it takes. -->
   <AsuNib_Voyage_BeltDescSalvage>Le voyage a été interrompu {ELAPSED} ans après le début de la traversée.\n\n{CARETAKER} a posé {SHIP} sur {ROCK}, la chose la plus proche, par ici, assez solide pour s'y tenir debout. Un autre vaisseau était arrivé à la même conclusion il y a longtemps et n'en est jamais reparti.\n\nLes systèmes de secours du vaisseau ont réveillé qui ils ont pu avant de tomber en panne. La soute ne contient pas les pièces pour réparer ce que la panne a emporté. Dépouillez l'épave pour les obtenir et réparez le vaisseau.\n\nLe cap n'a pas changé. Il reste {REMAINING} ans à parcourir. La console de pilotage maintiendra ce cap aussi longtemps qu'il le faudra.</AsuNib_Voyage_BeltDescSalvage>
 
   <!-- EN: Start with a fresh crew -->
   <AsuNib_Voyage_FreshCrew>Repartir avec un nouvel équipage</AsuNib_Voyage_FreshCrew>
 
-  <!-- EN: Start with a new crew and ideology. Research will be saved. -->
+  <!-- EN: Start with a new crew and ideology. Research is kept. -->
   <!-- Contexte: Description / infobulle -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Start with a new crew and ideology. Research will be saved. -->
   <AsuNib_Voyage_FreshCrewDesc>Repartir avec un nouvel équipage et une nouvelle idéologie. La recherche est conservée.</AsuNib_Voyage_FreshCrewDesc>
 
   <!-- EN: An enemy ship -->
   <AsuNib_Voyage_TheirShip>Un vaisseau ennemi</AsuNib_Voyage_TheirShip>
 
-  <!-- EN: Somebody else is out here. They will not let the ship leave. -->
+  <!-- EN: Another ship is out here. It will not let yours leave. -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Somebody else is out here. They will not let the ship leave. -->
   <AsuNib_Voyage_HunterUnknown>Quelqu'un d'autre est là. Ils ne laisseront pas le vaisseau partir.</AsuNib_Voyage_HunterUnknown>
 
-  <!-- EN: The voyage was cut short {ELAPSED} years into the crossing.\n\n{CARETAKER} brought {SHIP} down on {ROCK}, the nearest thing out here solid enough to stand on. {HUNTER}\n\nThe ship cannot lift while they hold a lock on it. Destroy whatever is holding it.\n\nThe heading has not changed. {REMAINING} years of it remain. The pilot console will hold that course for as long as it takes. -->
+  <!-- EN: The voyage was cut short {ELAPSED} years into the crossing. {CARETAKER} set {SHIP} down on {ROCK}. {HUNTER} The ship cannot lift while it is locked on.\n\nThe course is unchanged. {REMAINING} years of the crossing remain.\n\nDestroy whatever holds the lock, then continue the voyage from the pilot console. -->
   <!-- Contexte: Description / infobulle -->
   <!-- Conserver tels quels : {ELAPSED} {CARETAKER} {SHIP} {ROCK} {HUNTER} {REMAINING} -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: The voyage was cut short {ELAPSED} years into the crossing.\n\n{CARETAKER} brought {SHIP} down on {ROCK}, the nearest thing out here solid enough to stand on. {HUNTER}\n\nThe ship cannot lift while they hold a lock on it. Destroy whatever is holding it.\n\nThe heading has not changed. {REMAINING} years of it remain. The pilot console will hold that course for as long as it takes. -->
   <AsuNib_Voyage_BeltDescInterception>Le voyage a été interrompu {ELAPSED} ans après le début de la traversée.\n\n{CARETAKER} a posé {SHIP} sur {ROCK}, la chose la plus proche, par ici, assez solide pour s'y tenir debout. {HUNTER}\n\nLe vaisseau ne peut pas décoller tant qu'ils le tiennent en joue. Détruisez ce qui le retient.\n\nLe cap n'a pas changé. Il reste {REMAINING} ans à parcourir. La console de pilotage maintiendra ce cap aussi longtemps qu'il le faudra.</AsuNib_Voyage_BeltDescInterception>
+
+  <!-- EN: bearings taken: {0}/{1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <AsuNib_Voyage_ReqBearings>relèvements effectués : {0}/{1}</AsuNib_Voyage_ReqBearings>
+
+  <!-- EN: pilot -->
+  <AsuNib_Voyage_ReqPilot>pilote</AsuNib_Voyage_ReqPilot>
+
+  <!-- EN: pilot: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <AsuNib_Voyage_ReqPilotWho>pilote : {0}</AsuNib_Voyage_ReqPilotWho>
+
+  <!-- EN: pilot: a running computer core with its persona chip, a colonist carrying the chip, or a colonist who can survive the crossing awake -->
+  <AsuNib_Voyage_ReqPilotHow>pilote : un noyau informatique en marche avec sa puce de personnalité, un colon portant la puce, ou un colon capable de survivre éveillé à la traversée</AsuNib_Voyage_ReqPilotHow>
+
+  <!-- EN: crew: everyone aboard is in a casket or can survive the crossing awake -->
+  <AsuNib_Voyage_ReqCrewSafe>équipage : tout le monde à bord est dans un caisson ou peut survivre éveillé à la traversée</AsuNib_Voyage_ReqCrewSafe>
+
+  <!-- EN: crew: {0} aboard will not survive the crossing outside a casket -->
+  <!-- Conserver tels quels : {0} -->
+  <AsuNib_Voyage_ReqCrewLost>équipage : {0} à bord ne survivra pas à la traversée hors d'un caisson</AsuNib_Voyage_ReqCrewLost>
+
+  <!-- EN: crossing cooldown: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <AsuNib_Voyage_ReqCooldown>délai entre traversées : {0}</AsuNib_Voyage_ReqCooldown>
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <AsuNib_Voyage_Waking>Réveil de l'équipage...</AsuNib_Voyage_Waking> EN: Waking the crew... -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <AsuNib_Voyage_FleetHullOf>{0} sur {1}</AsuNib_Voyage_FleetHullOf> EN: {0} of {1} -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <AsuNib_Voyage_ChooseTouchdown>Choisissez où poser le vaisseau.</AsuNib_Voyage_ChooseTouchdown> EN: Choose where to set the ship down. -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <AsuNib_Voyage_DestinationBlurb>Le relevé est maigre à cette distance, mais il suffit pour choisir entre plusieurs candidats. Ce qui est choisi ici est ce que l'équipage trouvera à son réveil dans {0} ans.</AsuNib_Voyage_DestinationBlurb> EN: The survey is thin at this range, but it is enough to choose between candidates. Whatever is picked here is what the crew will wake to in {0} years. -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <AsuNib_Voyage_DestinationBack>Pas encore</AsuNib_Voyage_DestinationBack> EN: Not yet -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <AsuNib_Voyage_DestinationGo>S'engager dans la traversée</AsuNib_Voyage_DestinationGo> EN: Commit to the crossing -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <AsuNib_Voyage_TakeBearingDesc>Enregistrer cette position par rapport à l'étoile cible.</AsuNib_Voyage_TakeBearingDesc> EN: Record this position against the target star. -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <AsuNib_Voyage_Connected>{0} répond à {1}.</AsuNib_Voyage_Connected> EN: {0} answers to {1}. -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <AsuNib_Voyage_ChipMechsReturned>{0} mécanoïdes répondent de nouveau au noyau d'IA.</AsuNib_Voyage_ChipMechsReturned> EN: {0} mechanoids answer to the persona core again. -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <AsuNib_Voyage_ChipMechsLent>{0} mécanoïdes répondent désormais à {1}.</AsuNib_Voyage_ChipMechsLent> EN: {0} mechanoids now answer to {1}. -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <AsuNib_Voyage_CoreBandwidth>Bande passante : {0} / {1}</AsuNib_Voyage_CoreBandwidth> EN: Bandwidth: {0} / {1} -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <AsuNib_Voyage_Maintained>Entretenu pendant la traversée</AsuNib_Voyage_Maintained> EN: Maintained in transit -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <AsuNib_Voyage_MaintainedByCore>Le noyau d'IA a piloté le vaisseau pendant que l'équipage dormait. Il ne garde aucun souvenir de ces années ni aucune opinion à leur sujet. Chaque système à bord est dans l'état où il lui a été confié.</AsuNib_Voyage_MaintainedByCore> EN: The persona core flew the ship while the crew slept. It has no memory of the years and no opinion about them. Every system aboard is in the condition it was handed. -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <AsuNib_Voyage_MaintainedByPawn>{PAWN} n'a jamais été mis en hypersommeil. Au fil des décennies, cette personne a appris chaque panneau du vaisseau au toucher. Tout est en état de marche.</AsuNib_Voyage_MaintainedByPawn> EN: {PAWN} never went under. Somewhere in the decades they learned every panel on this ship by touch. All of it is in working order. -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <AsuNib_Voyage_MaintainedByNobody>Personne à bord n'était éveillé pour faire tourner le vaisseau. Il est tout de même arrivé, cette fois.</AsuNib_Voyage_MaintainedByNobody> EN: Nothing aboard was awake to keep the ship running. It came through anyway, this time. -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <AsuNib_Voyage_MaintainedRepairs>{COUNT} systèmes ont été remis en ligne avant l'atterrissage.</AsuNib_Voyage_MaintainedRepairs> EN: {COUNT} systems were brought back on line before landfall. -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <AsuNib_Voyage_BeltAwake>Réveillés :</AsuNib_Voyage_BeltAwake> EN: Woken: -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <AsuNib_Voyage_BeltTaskMarauders>Un autre équipage était déjà là avant l'arrivée du vaisseau. Il l'a vu. Le vaisseau ne décollera pas tant qu'ils seront en vie.</AsuNib_Voyage_BeltTaskMarauders> EN: Another crew was out here before the ship arrived. They have seen it. The ship is not lifting while they are alive. -->
 
 </LanguageData>

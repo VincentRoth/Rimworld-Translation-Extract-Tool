@@ -486,4 +486,12 @@
   <!-- EN: Reset service traffic -->
   <JDB_SpaceServices_Panel_ResetTraffic>Réinitialiser le trafic des services</JDB_SpaceServices_Panel_ResetTraffic>
 
+  <!-- EN: Hospitality bed ownership workaround (experimental, exact 1.7 build only) -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <JDB_SpaceServices_Settings_HospitalityOwnershipWorkaround>Contournement de l'attribution des lits de Hospitality (expérimental, uniquement la version 1.7 exacte)</JDB_SpaceServices_Settings_HospitalityOwnershipWorkaround>
+
+  <!-- EN: Off by default. Corrects the inspected Hospitality unclaim ordering and clears narrowly identified stale former-guest bed references before ownership PostLoadInit. Applies to ordinary Hospitality guests as well as service guests. Enable before loading an affected save; enabling during play only prevents future unclaim failures. Only the approved Hospitality and RimWorld binaries are supported. Preference is retained when incompatible; runtime stays inactive. Build validation runs once at startup: restart after any mod or game update. -->
+  <!-- Contexte: Description / infobulle -->
+  <JDB_SpaceServices_Settings_HospitalityOwnershipWorkaroundDesc>Désactivé par défaut. Corrige l'ordre de libération des lits de Hospitality examiné et efface les références de lits périmées, précisément identifiées, d'anciens invités avant le PostLoadInit de l'attribution. S'applique aux invités ordinaires de Hospitality comme aux invités de service. Activez-le avant de charger une sauvegarde touchée ; l'activer en cours de partie empêche seulement les échecs de libération futurs. Seuls les binaires approuvés de Hospitality et de RimWorld sont pris en charge. Le réglage est conservé en cas d'incompatibilité, mais reste inactif. La validation de la version a lieu une fois au démarrage : redémarrez après toute mise à jour d'un mod ou du jeu.</JDB_SpaceServices_Settings_HospitalityOwnershipWorkaroundDesc>
+
 </LanguageData>

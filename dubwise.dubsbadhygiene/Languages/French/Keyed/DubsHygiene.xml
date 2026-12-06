@@ -91,7 +91,8 @@
   <!-- EN: In a vacuum -->
   <DBHVacuum>Dans le vide</DBHVacuum>
 
-  <!-- EN: Low cooling capacity. You can increase the power of outdoor units. -->
+  <!-- EN: Low cooling capacity. Build more outdoor units. -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Low cooling capacity. You can increase the power of outdoor units. -->
   <LowCoolingCap>Refroidissement insuffisant. Vous pouvez augmenter la puissance des unités extérieures.</LowCoolingCap>
 
   <!-- EN: Access restricted -->
@@ -312,6 +313,10 @@
   <!-- EN: Cooling units/power: {0} U / {1} W -->
   <!-- Conserver tels quels : {0} {1} -->
   <CoolingMode>Refroidissement/puissance : {0} U / {1} W</CoolingMode>
+
+  <!-- EN: Compressor load: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <AirconLoad>Charge du compresseur : {0}</AirconLoad>
 
   <!-- EN: Efficiency: {0} -->
   <!-- Conserver tels quels : {0} -->
@@ -558,8 +563,9 @@
   <!-- Conserver tels quels : {0} {1} -->
   <ContainsCompost>Compost : {0}/{1} L</ContainsCompost>
 
-  <!-- EN: Contains fecal sludge: {0}/{1} L -->
+  <!-- EN: Contains fecal sludge: {0}/{1} drums -->
   <!-- Conserver tels quels : {0} {1} -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Contains fecal sludge: {0}/{1} L -->
   <ContainsFecalSludge>Boues fécales : {0}/{1} L</ContainsFecalSludge>
 
   <!-- EN: Composted -->
@@ -587,6 +593,13 @@
   <!-- EN: Designate areas to fertilize with biosolids. -->
   <!-- Contexte: Description / infobulle -->
   <AreaPlaceFertilizerDesc>Désigne les zones à fertiliser avec des biosolides.</AreaPlaceFertilizerDesc>
+
+  <!-- EN: Fertilize (Bad Hygiene) -->
+  <DBH.FertilizeZone>Fertiliser (Bad Hygiene)</DBH.FertilizeZone>
+
+  <!-- EN: Bad Hygiene: growers spread biosolids over this whole growing zone, as they do on the fertilizer area. To fertilize only part of a zone, use the fertilizer area instead. -->
+  <!-- Contexte: Description / infobulle -->
+  <DBH.FertilizeZoneDesc>Bad Hygiene : les cultivateurs épandent des biosolides sur toute cette zone de culture, comme sur la zone de fertilisation. Pour ne fertiliser qu'une partie d'une zone, utilisez plutôt la zone de fertilisation.</DBH.FertilizeZoneDesc>
 
   <!-- EN: Add area -->
   <AddFertilizerArea>Ajouter une zone</AddFertilizerArea>
@@ -630,6 +643,13 @@
   <!-- Contexte: Infobulle -->
   <PetsGetThirstTip>Les animaux de compagnie ont soif</PetsGetThirstTip>
 
+  <!-- EN: Child thirst -->
+  <ChildrenGetThirst>Soif des enfants</ChildrenGetThirst>
+
+  <!-- EN: Children get the thirst need. Babies never do. -->
+  <!-- Contexte: Infobulle -->
+  <ChildrenGetThirstTip>Les enfants ont le besoin de soif. Jamais les bébés.</ChildrenGetThirstTip>
+
   <!-- EN: A restart is required to add quality and art comps back in.\n\n restart now? -->
   <fixtureQualityRequiresRestart>Un redémarrage est nécessaire pour rétablir la qualité et l'art.\n\nRedémarrer maintenant ?</fixtureQualityRequiresRestart>
 
@@ -658,8 +678,9 @@
   <!-- Contexte: Infobulle -->
   <RimatomicsLinkTip>Les tours de refroidissement de Rimatomics utilisent de l'eau.</RimatomicsLinkTip>
 
-  <!-- EN: Manually disable needs by body type, race, or active hediff. -->
+  <!-- EN: Manually disable needs by body type, race, active hediff, gene or trait. -->
   <!-- Contexte: Infobulle -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Manually disable needs by body type, race, or active hediff. -->
   <OverrideNeedSettingsTip>Désactive des besoins à la main selon la morphologie, la race ou un état de santé actif.</OverrideNeedSettingsTip>
 
   <!-- EN: Needs filter -->
@@ -687,6 +708,13 @@
   <!-- EN: Set if prisoners should have needs -->
   <!-- Contexte: Infobulle -->
   <PrisonersGetNeedsTip>Détermine si les prisonniers ont ces besoins</PrisonersGetNeedsTip>
+
+  <!-- EN: Children -->
+  <ChildrenGetNeeds>Enfants</ChildrenGetNeeds>
+
+  <!-- EN: Set if children should have needs. Babies never have a bladder need. -->
+  <!-- Contexte: Infobulle -->
+  <ChildrenGetNeedsTip>Indique si les enfants ont des besoins. Les bébés n'ont jamais de besoin de vessie.</ChildrenGetNeedsTip>
 
   <!-- EN: Guests -->
   <!-- Auto (mémoire de traduction, autre mod : telardo.romanceontherim) : à relire -->
@@ -837,5 +865,15 @@
 
   <!-- EN: A restart is required to add and remove thirst-related items.\n\nRestart now? -->
   <ThirstRequiresRestart>Un redémarrage est nécessaire pour ajouter ou retirer les objets liés à la soif.\n\nRedémarrer maintenant ?</ThirstRequiresRestart>
+
+  <!-- EN: Must face fresh surface water: a river, lake or marsh. -->
+  <DBH.NeedsSurfaceWater>Doit être tourné vers une eau douce de surface : rivière, lac ou marais.</DBH.NeedsSurfaceWater>
+
+  <!-- EN: Surface water cells: river {0}, lake {1}, marsh {2} -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <DBH.SurfaceWaterCells>Cases d'eau de surface : rivière {0}, lac {1}, marais {2}</DBH.SurfaceWaterCells>
+
+  <!-- EN: Stagnant marsh water: contaminates the water supply unless filtered. -->
+  <DBH.SurfaceWaterStagnant>Eau de marais stagnante : contamine l'alimentation en eau si elle n'est pas filtrée.</DBH.SurfaceWaterStagnant>
 
 </LanguageData>

@@ -1,8 +1,13 @@
-﻿Mod : Vanilla Gravship Expanded - Chapter 2 [vanillaexpanded.gravship2]  — version jeu 1.6
-Entrées defs : 1037, Keyed : 114
+﻿Mod : Vanilla Gravship Expanded - Chapter 2 [vanillaexpanded.gravship2]  — version jeu 1.7
+Entrées defs : 1040, Keyed : 114
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Factions Expanded - Insectoids 2, Vanilla Races Expanded - Insector
-Note : Defs du mod : 1035 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 2
+Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 1
+Note :   touché : [FSF] Better Exploration Loot [frozensnowfox.betterexplorationloot] (1 def(s), xpath : Reward_AncientSealedContainer)
+Note : Defs du mod : 1038 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 2
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 73 entrées en plus du mod seul
+Note : Clés hors listes au texte différent selon une condition (le texte « mod seul » est gardé) : 1
+Note : Variante « avec Vanilla Factions Expanded - Insectoids 2 (oskarpotocki.vfe.insectoid2) » : 1 clés au texte différent, 0 propres à cette variante -> Variantes\oskarpotocki.vfe.insectoid2
+Note :   aucune clé modifiée sur les defs des mods touchés
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
@@ -11,8 +16,8 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
     70  VanillaGravshipExpanded2.GravshipThreatDef
     40  BodyDef
     35  HediffDef
+    25  QuestScriptDef
     24  GeneDef
-    22  QuestScriptDef
     22  WorldObjectDef
     14  VanillaGravshipExpanded.StartingGravshipDef
     14  TerrainDef
@@ -73,6 +78,3 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
        2  HistoryAutoRecorderDef.valueFormat
        2  ScenPart_ChooseStartingGravship.tag
        2  CompProperties_PointDefence.blacklistedProjectileDefs
-
-== Avertissements ==
-  Fichier plus produit par l'extraction, supprimé (aucune traduction) : DefInjected\VEF.Storyteller.StructureSetDef\StructureSets.xml

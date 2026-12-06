@@ -18,18 +18,18 @@
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [persona] [gone] -->
   <AsuNib_Voyage_ReplacementChip.questNameRules.rulesStrings>
-    <li>questName->[persona] [gone]</li>
-    <li>persona->Fantôme</li>
-    <li>persona->Éclat</li>
-    <li>persona->Intellect</li>
-    <li>persona->Esprit</li>
-    <li>persona->Cerveau</li>
-    <li>gone->isolé</li>
-    <li>gone->perdu</li>
-    <li>gone->délaissé</li>
-    <li>gone->abandonné</li>
-    <li>gone->à la dérive</li>
-    <li>gone->échoué</li>
+    <li>questName-&gt;[persona] [gone]</li>
+    <li>persona-&gt;Fantôme</li>
+    <li>persona-&gt;Éclat</li>
+    <li>persona-&gt;Intellect</li>
+    <li>persona-&gt;Esprit</li>
+    <li>persona-&gt;Cerveau</li>
+    <li>gone-&gt;isolé</li>
+    <li>gone-&gt;perdu</li>
+    <li>gone-&gt;délaissé</li>
+    <li>gone-&gt;abandonné</li>
+    <li>gone-&gt;à la dérive</li>
+    <li>gone-&gt;échoué</li>
   </AsuNib_Voyage_ReplacementChip.questNameRules.rulesStrings>
 
   <!-- EN: 
@@ -39,8 +39,8 @@
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [map_definite] [allSitePartsDescriptionsExceptFirst] [asker_nameDef] [asker_faction_leaderTitle] [asker_faction_name] [asker_label] -->
   <AsuNib_Voyage_ReplacementChip.questDescriptionRules.rulesStrings>
-    <li>questDescription(askerIsNull==true)->Nous avons intercepté des messages à propos d'une puce de personnalité détenue non loin de [map_definite]. Celui qui la détient ne semble pas savoir ce que c'est.\n\nIl semble que [allSitePartsDescriptionsExceptFirst]</li>
-    <li>questDescription(asker_factionLeader==True)->[asker_nameDef], [asker_faction_leaderTitle] de [asker_faction_name], a fait passer le mot d'une puce de personnalité détenue non loin de chez nous. Celui qui la détient ne semble pas savoir ce que c'est.\n\n[asker_label] dit que [allSitePartsDescriptionsExceptFirst]</li>
+    <li>questDescription(askerIsNull==true)-&gt;Nous avons intercepté des messages à propos d'une puce de personnalité détenue non loin de [map_definite]. Celui qui la détient ne semble pas savoir ce que c'est.\n\nIl semble que [allSitePartsDescriptionsExceptFirst]</li>
+    <li>questDescription(asker_factionLeader==True)-&gt;[asker_nameDef], [asker_faction_leaderTitle] de [asker_faction_name], a fait passer le mot d'une puce de personnalité détenue non loin de chez nous. Celui qui la détient ne semble pas savoir ce que c'est.\n\n[asker_label] dit que [allSitePartsDescriptionsExceptFirst]</li>
   </AsuNib_Voyage_ReplacementChip.questDescriptionRules.rulesStrings>
 
   <!-- EN: Quest expired: [resolvedQuestName] -->
@@ -48,9 +48,10 @@
   <!-- Conserver tels quels : [resolvedQuestName] -->
   <AsuNib_Voyage_ReplacementChip.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>Quête expirée : [resolvedQuestName]</AsuNib_Voyage_ReplacementChip.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>
 
-  <!-- EN: The chip has been moved on and the trail is cold. The quest [resolvedQuestName] has expired. -->
+  <!-- EN: The chip has been moved somewhere else. The quest [resolvedQuestName] has expired. -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [resolvedQuestName] -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: The chip has been moved on and the trail is cold. The quest [resolvedQuestName] has expired. -->
   <AsuNib_Voyage_ReplacementChip.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>La puce a été déplacée et la piste est refroidie. La quête [resolvedQuestName] a expiré.</AsuNib_Voyage_ReplacementChip.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
 
 </LanguageData>

@@ -1,18 +1,20 @@
-﻿Mod : VPE - Umbra [vpe.umbra.sentinel]  — version jeu 1.6
-Entrées defs : 67, Keyed : 27
-Note : Defs du mod : 67 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+﻿Mod : VPE - Umbra [vpe.umbra.sentinel]  — version jeu 1.7
+Entrées defs : 71, Keyed : 27
+Note : Defs du mod : 71 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
-    30  VEF.Abilities.AbilityDef
+    33  VEF.Abilities.AbilityDef
     28  HediffDef
      4  GameConditionDef
      3  VanillaPsycastsExpanded.PsycasterPathDef
      2  WeatherDef
+     1  ThingDef
 
 == Champs texte non marqués ignorés (top 40) ==
-      20  AbilityDef.iconPath
+      22  AbilityDef.iconPath
+       2  CompProperties_DestroyGizmo.secTexPath
        2  PsycasterPathDef.background
        2  PsycasterPathDef.altBackground
        2  PsycasterPathDef.tab

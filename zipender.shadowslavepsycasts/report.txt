@@ -1,0 +1,35 @@
+﻿Mod : Shadow Slave Psycasts [zipender.shadowslavepsycasts]  — version jeu 1.7
+Entrées defs : 521, Keyed : 553
+Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 1
+Note :   touché : ProgressionLESS: Education [cruesoe.progressionlesseducation] (1 def(s), xpath : PE_LowTechTier)
+Note : Defs du mod : 521 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
+Note :   aucune clé modifiée sur les defs des mods touchés
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+   237  VEF.Abilities.AbilityDef
+   161  HediffDef
+    34  ThingDef
+    32  VanillaPsycastsExpanded.PsycasterPathDef
+    15  BackstoryDef
+    12  MutantDef
+    12  PawnKindDef
+     8  DamageDef
+     3  PawnColumnDef
+     2  MainButtonDef
+     2  WorldObjectDef
+     1  BodyPartDef
+     1  BodyDef
+     1  ToolCapacityDef
+
+== Champs texte non marqués ignorés (top 40) ==
+     700  VfxLayerEntry.tex
+     222  VfxSoundEntry.def
+     186  VfxParticleDef.texPath
+     158  AbilityDef.iconPath
+      90  AbilityExtension_Autocast.when
+      16  PsycasterPathDef.background
+      16  PsycasterPathDef.altBackground
+       8  VfxParticleDef.underlay
+       6  VfxParticleDef.texVariants

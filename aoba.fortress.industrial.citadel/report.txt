@@ -1,5 +1,5 @@
-﻿Mod : Fortification Industrial - Citadel [aoba.fortress.industrial.citadel]  — version jeu 1.6
-Entrées defs : 238, Keyed : 1
+﻿Mod : Fortification Industrial - Citadel [aoba.fortress.industrial.citadel]  — version jeu 1.7
+Entrées defs : 233, Keyed : 1
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Alpha Animals, Vanilla Genetics Expanded, Vanilla Events Expanded, [SR]Raid Extension (fork), Vanilla Factions Expanded - Vikings, Vanilla Cooking Expanded, Vanilla Expanded Framework, Vanilla Furniture Expanded - Security, Fortification Industrial -Nuclear Dawn
 Note : Defs du mod : 284 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 48 entrées en plus du mod seul
@@ -14,12 +14,13 @@ Note : Variante « avec Vanilla Cooking Expanded (vanillaexpanded.vcooke) » : 4
 Note : Variante « avec Vanilla Expanded Framework (oskarpotocki.vanillafactionsexpanded.core) » : 4 clés au texte différent, 0 propres à cette variante -> Variantes\oskarpotocki.vanillafactionsexpanded.core
 Note : Variante « avec Vanilla Furniture Expanded - Security (vanillaexpanded.vfesecurity) » : 4 clés au texte différent, 0 propres à cette variante -> Variantes\vanillaexpanded.vfesecurity
 Note : Variante « avec Fortification Industrial -Nuclear Dawn (aoba.fortress.industrial.nucleardawn) » : 4 clés au texte différent, 0 propres à cette variante -> Variantes\aoba.fortress.industrial.nucleardawn
+Note : Variante « avec ceteam.combatextended [non installé] » (defs propres aux conditions, base = toutes conditions sauf ceteam.combatextended [non installé]) : 5 clés -> Variantes\ceteam.combatextended
 Note : Textes pris dans la traduction anglaise du mod (absents du XML des defs) : 2
 Note : Textes du XML remplacés par ceux de la traduction anglaise du mod (le jeu affiche ces derniers en anglais) : 28
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
-   182  ThingDef
+   177  ThingDef
     18  RecipeDef
     12  ResearchProjectDef
      9  WorkGiverDef
@@ -30,6 +31,14 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
      1  DesignationCategoryDef
 
 == Types de def introuvables (DLL absente ?) ==
+  Fortified.AirDefenseTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.AirDefenseAlertTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.InterceptDebrisProfileDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.MissilePartCategoryDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.MissileSizeClassDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.HoldFireClassDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.CombatDomainDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.TransferFlightTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
   CombatExtended.AmmoSetDef (mod aoba.fortress.industrial) : type introuvable, repli sur les champs usuels
   CombatExtended.AmmoDef (mod aoba.fortress.industrial) : type introuvable, repli sur les champs usuels
   CombatExtended.AmmoCategoryDef (mod aoba.fortress.industrial) : type introuvable, repli sur les champs usuels
@@ -50,17 +59,17 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   VanillaRacesExpandedInsector.GenelineGeneDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
 
 == Champs texte non marqués ignorés (top 40) ==
-     689  SymbolDef.thing
-     174  SymbolDef.stuff
-      49  StructureLayoutDef.roofGrid
-      49  StructureLayoutDef.terrainGrid
-      49  StructureLayoutDef.modRequirements
-      47  StructureLayoutDef.tags
-      24  ThingDef.replaceTags
-      18  ScenPart_PlanetLayer.tag
-      10  SymbolDef.pawnKindDef
-       9  ExpandableGraphicData.texPath
-       9  ExpandableGraphicData.texPathFadeOut
+     145  SymbolDef.thing
+      38  SymbolDef.stuff
+       9  StructureLayoutDef.roofGrid
+       9  StructureLayoutDef.terrainGrid
+       9  StructureLayoutDef.modRequirements
+       7  StructureLayoutDef.tags
+       2  ThingDef.replaceTags
+       2  ScenPart_PlanetLayer.tag
+       2  SymbolDef.pawnKindDef
+       1  ExpandableGraphicData.texPath
+       1  ExpandableGraphicData.texPathFadeOut
 
 == Avertissements ==
   ParentName introuvable : BaseExplosiveBullet (def ThingDef/BaseFT105mmHowitzerShell)
@@ -156,7 +165,6 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : VFEI2_BaseInsect (def ThingDef/VFEI2_BlackEmpress)
   ParentName introuvable : VFEI2_BaseInsect (def ThingDef/VFEI2_BlackQueen)
   ParentName introuvable : VFEI2_BaseInsect (def ThingDef/VFEI2_BlackSwarmling)
-  ParentName introuvable : ROM_RawCHFoodBase (def ThingDef/GR_ROM_RawCHFood_FormlessMeat)
   ParentName introuvable : RB_ResearchPapersBase (def ThingDef/RB_ResearchPapersBaseGenetic)
   ParentName introuvable : RB_BeeBase (def ThingDef/RB_OrganicBeeBase)
   ParentName introuvable : RB_BeeBase (def ThingDef/RB_CattleBeeBase)
@@ -200,3 +208,6 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : VRE_EvolutionGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_MechanoidRendingClaws)
   ParentName introuvable : VRE_MutationGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_EcholocativeFeedbackLoop)
   ParentName introuvable : VRE_MutationGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_PhotosensitiveExoskeleton)
+  Def FTC_Wall_Flame modifiée par plusieurs mods conditionnels : variante « avec Vanilla Expanded Framework (oskarpotocki.vanillafactionsexpanded.core) » non écrite (base = sans le premier), à vérifier
+  Def FTC_Wall_Flame_Gun modifiée par plusieurs mods conditionnels : variante « avec Vanilla Expanded Framework (oskarpotocki.vanillafactionsexpanded.core) » non écrite (base = sans le premier), à vérifier
+  Passes « toutes conditions sauf » limitées à 12 : Vanilla Furniture Expanded - Security (vanillaexpanded.vfesecurity) et les suivants non essayés

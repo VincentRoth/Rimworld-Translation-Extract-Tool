@@ -1,49 +1,69 @@
-﻿Mod : The Dead Man's Switch - Control Spine [riko.controlspine]  — version jeu 1.6
-Entrées defs : 343, Keyed : 113
+﻿Mod : The Dead Man's Switch - Control Spine [riko.controlspine]  — version jeu 1.7
+Entrées defs : 394, Keyed : 157
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : [NL] Facial Animation - WIP, The Dead Man's Switch
-Note : Defs du mod : 343 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
-Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 214 entrées en plus du mod seul
+Note : Defs du mod : 394 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 228 entrées en plus du mod seul
 Note : Textes du XML remplacés par ceux de la traduction anglaise du mod (le jeu affiche ces derniers en anglais) : 16
 Note : Clés de la traduction anglaise du mod placées sous un champ texte (chemin impossible, clés ignorées) : 2
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
-   246  PawnKindDef
+   258  PawnKindDef
+    42  ThingDef
     28  HediffDef
-    26  ThingDef
     22  RecipeDef
+    10  SitePartDef
+    10  QuestScriptDef
      8  FactionDef
      6  ThoughtDef
      4  ResearchProjectDef
+     2  JobDef
      2  AbilityDef
+     1  IncidentDef
      1  FacialAnimation.FaceTypeDef
 
 == Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  The Dead Man's Switch/DeployableTurret_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   The Dead Man's Switch/Security_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  The Dead Man's Switch/BullHound_Mounted_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   The Dead Man's Switch/CiviGuns_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   The Dead Man's Switch/MiliGunsGatling_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   The Dead Man's Switch/MiliGunsHeavy_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   The Dead Man's Switch/MiliGunsLight_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   The Dead Man's Switch/MiliGunsMounted_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  The Dead Man's Switch/MiliGunsOneUse_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   The Dead Man's Switch/MiliGuns_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
 
 == Types de def introuvables (DLL absente ?) ==
-  VEF.Planet.HireableFactionDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
+  Fortified.AirDefenseTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.AirDefenseAlertTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.InterceptDebrisProfileDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.MissilePartCategoryDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.MissileSizeClassDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.HoldFireClassDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.CombatDomainDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.TransferFlightTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
   CombatExtended.AmmoSetDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
   CombatExtended.AmmoDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
   VREAndroids.AndroidGeneDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
   FactionLanguages.DialectDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
+  FactionTerritories2.BuildingDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
+  FactionTerritories2.FactionDispositionDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
+  FacialAnimation.EyeballTypeDef (mod riko.controlspine) : type introuvable, repli sur les champs usuels
 
 == Champs texte non marqués ignorés (top 40) ==
-     108  BackstoryCategoryFilter.categories
+     109  BackstoryCategoryFilter.categories
+      11  FFF_SatelliteScatter.tag
        6  TagChance.tag
        6  SubSoundDef.name
        5  FaceTypeDef.texPath
        5  FaceTypeDef.shader
+       4  GenStep_FFFStructureGen.useTag
+       4  GenStep_FFFStructureGen.filthTypes
        3  FaceTypeDef.altMaskPath
+       3  CompProperties_GlowLayer.glowPath
        2  PylaPresetDef.presetData
        2  SkyfallerProperties.shadow
-       2  CompProperties_GlowLayer.glowPath
        1  CompProperties_PandoraDawnblade.ceProjectileDefName
        1  CompProperties_PandoraShield.blockedProjectiles
        1  FaceTypeDef.raceName
@@ -56,6 +76,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : BaseFlamethrowerBullet (def ThingDef/Bullet_DMS_Flamethrower_Napalm)
   ParentName introuvable : BaseFlamethrowerBullet (def ThingDef/Bullet_DMS_Flamethrower_Prometheum)
   ParentName introuvable : BaseFlamethrowerBullet (def ThingDef/Bullet_DMS_Flamethrower_Bioferrite)
+  ParentName introuvable : BaseExplosiveBullet (def ThingDef/DMS_Bullet_GravekeeperStugna_CE)
   ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_Gecko_FlameTurret)
   ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_Iguana_SubMachineGun)
   ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_SubTurret_127Gatling)
@@ -68,6 +89,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : PolarisblocApparelMakeableBase (def ThingDef/Polarisbloc_NibelungTacticalGoggles)
   ParentName introuvable : Milira_OnSkinBase (def ThingDef/RKCS_PandoraArmor)
   ParentName introuvable : Milira_OverheadBase (def ThingDef/RKCS_PandoraMask)
+  ParentName introuvable : Milira_PawnBase (def PawnKindDef/RKCS_Hollow_MiliraPandoraCombatUnit)
   Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\HediffDefs\ControlSpine.xml
   Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\HediffDefs\RKCS_PandoraArmRestraint.xml
   Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\HediffDefs\RKCS_PandoraCatEar.xml

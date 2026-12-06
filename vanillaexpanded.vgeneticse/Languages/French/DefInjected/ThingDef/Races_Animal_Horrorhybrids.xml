@@ -11,16 +11,25 @@
   <!-- Conserver tels quels : <color=#E5E54C> </color> -->
   <GR_EldritchBear.description>Cet ours d'un autre monde a des tentacules violets répugnants qui sortent de sa gueule. Sa peau a un étrange aspect de bois. Seule une grande quantité de viande peut assouvir son appétit vorace, viande que la créature dissout avec la bave verte et acide qui coule de ses nombreuses gueules béantes.\n\n&lt;color=#E5E54C&gt;Effet en jeu :&lt;/color&gt; tous les hybrides d'ours ont des attaques étourdissantes. Comme la créature se régénère sans cesse, on peut tailler ses tentacules tous les quelques jours et s'en servir comme substitut du bois.</GR_EldritchBear.description>
 
-  <!-- EN: hooves -->
-  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
-  <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <GR_EldritchBear.tools.hooves.label>sabots</GR_EldritchBear.tools.hooves.label>
-
-  <!-- EN: tentacles -->
+  <!-- EN: left claw -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~14 car. (EN: 9) max=14 -->
-  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaanimals) : à relire -->
-  <GR_EldritchBear.tools.tentacles.label>tentacules</GR_EldritchBear.tools.tentacles.label>
+  <GR_EldritchBear.tools.left_claw.label>griffe gauche</GR_EldritchBear.tools.left_claw.label>
+
+  <!-- EN: claw -->
+  <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <GR_EldritchBear.tools.left_claw.labelNoLocation>griffe</GR_EldritchBear.tools.left_claw.labelNoLocation>
+
+  <!-- EN: right claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <GR_EldritchBear.tools.right_claw.label>griffe droite</GR_EldritchBear.tools.right_claw.label>
+
+  <!-- EN: claw -->
+  <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <GR_EldritchBear.tools.right_claw.labelNoLocation>griffe</GR_EldritchBear.tools.right_claw.labelNoLocation>
 
   <!-- EN: head -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
@@ -32,9 +41,10 @@
   <!-- Limite souple (nom d'objet, indicative) : ~44 car. (EN: 32) max=44 soft -->
   <GR_EldritchBoomalope.label>boomalope informe de Tsathoggua</GR_EldritchBoomalope.label>
 
-  <!-- EN: This polymorphic entity is made of light brown ichor and looks like amorphous goo. It seems to be extremely resilient and very difficult to dispatch. Its pelt seems to be powerfully acidic in substance and can dissolve human flesh with even a slight touch.\n\n<color=#E5E54C>Gameplay effect:</color> Explodes on death with a very powerful psionic blast. This explosion can also be triggered on command, though it will damage the creature too! -->
+  <!-- EN: This polymorphic entity is made of light brown ichor and looks like amorphous goo. It seems to be extremely resilient and very difficult to dispatch. Its pelt seems to be powerfully acidic in substance and can dissolve human flesh with even a slight touch.\n\n<color=#E5E54C>Gameplay effect:</color> Explodes on death with a very powerful psionic blast. This explosion can also be triggered on command, though it will damage the creature too! Slowly regenerates its health. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
   <!-- Conserver tels quels : <color=#E5E54C> </color> -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: This polymorphic entity is made of light brown ichor and looks like amorphous goo. It seems to be extremely resilient and very difficult to dispatch. Its pelt seems to be powerfully acidic in substance and can dissolve human flesh with even a slight touch.\n\n<color=#E5E54C>Gameplay effect:</color> Explodes on death with a very powerful psionic blast. This explosion can also be triggered on command, though it will damage the creature too! -->
   <GR_EldritchBoomalope.description>Cette entité polymorphe est faite d'un ichor brun clair et ressemble à une bave amorphe. Elle semble extrêmement résistante et très difficile à abattre. Sa peau semble faite d'une substance puissamment acide, capable de dissoudre la chair humaine au moindre contact.\n\n&lt;color=#E5E54C&gt;Effet en jeu :&lt;/color&gt; explose à sa mort dans une très puissante déflagration psionique. On peut aussi déclencher cette explosion sur ordre, mais elle blessera aussi la créature !</GR_EldritchBoomalope.description>
 
   <!-- EN: amoebic tentacle -->
@@ -52,47 +62,47 @@
   <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
   <GR_EldritchChicken.label>poulet de Mi-go</GR_EldritchChicken.label>
 
-  <!-- EN: An unholy amalgamation of fungus, crustacean, insect and... chicken. Can this creature even be considered to be truly alive?\n\n<color=#E5E54C>Gameplay effect:</color> This psionic chicken lays A LOT of purple eggs that erode your sanity. What's not to love? -->
+  <!-- EN: An unholy amalgamation of fungus, crustacean, insect and... chicken. Can this creature even be considered to be truly alive?\n\n<color=#E5E54C>Gameplay effect:</color> This psionic chicken lays A LOT of purple eggs. What's not to love? -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
   <!-- Conserver tels quels : <color=#E5E54C> </color> -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: An unholy amalgamation of fungus, crustacean, insect and... chicken. Can this creature even be considered to be truly alive?\n\n<color=#E5E54C>Gameplay effect:</color> This psionic chicken lays A LOT of purple eggs that erode your sanity. What's not to love? -->
   <GR_EldritchChicken.description>Un amalgame impie de champignon, de crustacé, d'insecte et... de poulet. Peut-on même considérer cette créature comme vraiment vivante ?\n\n&lt;color=#E5E54C&gt;Effet en jeu :&lt;/color&gt; ce poulet psionique pond BEAUCOUP d'œufs violets qui érodent votre santé mentale. Que demander de plus ?</GR_EldritchChicken.description>
+
+  <!-- EN: claws -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <GR_EldritchChicken.tools.claws.label>griffes</GR_EldritchChicken.tools.claws.label>
 
   <!-- EN: overwhelming mind -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~25 car. (EN: 17) max=25 -->
   <GR_EldritchChicken.tools.overwhelming_mind.label>esprit écrasant</GR_EldritchChicken.tools.overwhelming_mind.label>
 
-  <!-- EN: body -->
+  <!-- EN: head -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
-  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaanimals) : à relire -->
-  <GR_EldritchChicken.tools.body.label>corps</GR_EldritchChicken.tools.body.label>
+  <GR_EldritchChicken.tools.head.label>tête</GR_EldritchChicken.tools.head.label>
 
   <!-- EN: armoured chthonian larva -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
   <GR_EldritchInsectoid.label>larve chthonienne cuirassée</GR_EldritchInsectoid.label>
 
-  <!-- EN: This engorged, tick-like creature has a writhing mass of tentacles where its head would normally be, sensing their surroundings by a combination of touch and echolocation. They have lost their capacity to burrow underground, but they are capable of powerful psionic attacks.\n\n<color=#E5E54C>Gameplay effect:</color> All insectoid hybrids have good armor and no toxic sensitivity, but they are always sterile and can't reproduce, even if a fertility booster is used to create them. Produces eldritch insect jelly, a very nutritive and enjoyable food that quickly erodes your sanity. -->
+  <!-- EN: This engorged, tick-like creature has a writhing mass of tentacles where its head would normally be, sensing their surroundings by a combination of touch and echolocation. They have lost their capacity to burrow underground, but they are capable of powerful psionic attacks.\n\n<color=#E5E54C>Gameplay effect:</color> All insectoid hybrids have good armor and no toxic sensitivity, but they are always sterile and can't reproduce, even if a fertility booster is used to create them. Produces eldritch insect jelly, a very nutritive and enjoyable food. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
   <!-- Conserver tels quels : <color=#E5E54C> </color> -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: This engorged, tick-like creature has a writhing mass of tentacles where its head would normally be, sensing their surroundings by a combination of touch and echolocation. They have lost their capacity to burrow underground, but they are capable of powerful psionic attacks.\n\n<color=#E5E54C>Gameplay effect:</color> All insectoid hybrids have good armor and no toxic sensitivity, but they are always sterile and can't reproduce, even if a fertility booster is used to create them. Produces eldritch insect jelly, a very nutritive and enjoyable food that quickly erodes your sanity. -->
   <GR_EldritchInsectoid.description>Cette créature gorgée, semblable à une tique, a une masse grouillante de tentacules à la place de la tête et perçoit son environnement en combinant toucher et écholocation. Elle a perdu la capacité de s'enfouir sous terre, mais peut lancer de puissantes attaques psioniques.\n\n&lt;color=#E5E54C&gt;Effet en jeu :&lt;/color&gt; tous les hybrides insectoïdes ont une bonne armure et aucune sensibilité aux toxines, mais ils sont toujours stériles et ne peuvent pas se reproduire, même si un débloqueur de fertilité a servi à les créer. Produit de la gelée d'insecte indicible, une nourriture très nourrissante et agréable qui érode rapidement votre santé mentale.</GR_EldritchInsectoid.description>
 
-  <!-- EN: grasping tentacles -->
+  <!-- EN: mandibles -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
-  <!-- Limite: ~26 car. (EN: 18) max=26 -->
-  <GR_EldritchInsectoid.tools.grasping_tentacles.label>tentacules préhensiles</GR_EldritchInsectoid.tools.grasping_tentacles.label>
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_EldritchInsectoid.tools.mandibles.label>mandibules</GR_EldritchInsectoid.tools.mandibles.label>
 
   <!-- EN: overwhelming mind -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~25 car. (EN: 17) max=25 -->
   <GR_EldritchInsectoid.tools.overwhelming_mind.label>esprit écrasant</GR_EldritchInsectoid.tools.overwhelming_mind.label>
-
-  <!-- EN: mandibles -->
-  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
-  <!-- Limite: ~14 car. (EN: 9) max=14 -->
-  <!-- Auto (officiel) : à relire -->
-  <GR_EldritchInsectoid.tools.mandibles.label>mandibules</GR_EldritchInsectoid.tools.mandibles.label>
 
   <!-- EN: star vampire muffalo -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -129,30 +139,31 @@
   <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
   <GR_EldritchThrumbo.label>cthrumbo</GR_EldritchThrumbo.label>
 
-  <!-- EN: Iä! Iä! Cthrumbo fhtagn! Ph'nglui mglw'nfah Cthrumbo Rimworld wgah'nagl fhtagn! A gigantic, squid-like creature that feeds on fear and nightmares. Legends say that an Eldritch Cthrumbo is really the wisest creature in the universe - it simply would melt the minds of everyone near it should it choose to speak.\n\n<color=#E5E54C>Gameplay effect:</color> All colossal hybrids have very slow attacks, but hit very hard, and possess natural armor. Invoke insanity ability: twice a day, the Cthrumbo can release a cloud of insanity that erodes its prey's mind. -->
+  <!-- EN: Iä! Iä! Cthrumbo fhtagn! Ph'nglui mglw'nfah Cthrumbo Rimworld wgah'nagl fhtagn! A gigantic, squid-like creature that feeds on fear and nightmares. Legends say that an Eldritch Cthrumbo is really the wisest creature in the universe - it simply would melt the minds of everyone near it should it choose to speak.\n\n<color=#E5E54C>Gameplay effect:</color> All colossal hybrids have very slow attacks, but hit very hard, and possess natural armor. Invoke hell blast: twice a day, the Cthrumbo can fire a devastating hellsphere blast. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
   <!-- Conserver tels quels : <color=#E5E54C> </color> -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Iä! Iä! Cthrumbo fhtagn! Ph'nglui mglw'nfah Cthrumbo Rimworld wgah'nagl fhtagn! A gigantic, squid-like creature that feeds on fear and nightmares. Legends say that an Eldritch Cthrumbo is really the wisest creature in the universe - it simply would melt the minds of everyone near it should it choose to speak.\n\n<color=#E5E54C>Gameplay effect:</color> All colossal hybrids have very slow attacks, but hit very hard, and possess natural armor. Invoke insanity ability: twice a day, the Cthrumbo can release a cloud of insanity that erodes its prey's mind. -->
   <GR_EldritchThrumbo.description>Iä ! Iä ! Cthrumbo fhtagn ! Ph'nglui mglw'nfah Cthrumbo Rimworld wgah'nagl fhtagn ! Une créature gigantesque semblable à un calmar, qui se nourrit de peur et de cauchemars. La légende dit que le cthrumbo indicible est en réalité la créature la plus sage de l'univers : s'il choisissait de parler, il ferait simplement fondre l'esprit de tous ceux qui l'entourent.\n\n&lt;color=#E5E54C&gt;Effet en jeu :&lt;/color&gt; tous les hybrides colossaux attaquent très lentement, mais frappent très fort et possèdent une armure naturelle. Capacité « invoquer la folie » : deux fois par jour, le cthrumbo peut libérer un nuage de folie qui érode l'esprit de ses proies.</GR_EldritchThrumbo.description>
 
   <!-- EN: rending claws -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~19 car. (EN: 13) max=19 -->
-  <GR_EldritchThrumbo.tools.rending_claws.label>griffes déchirantes</GR_EldritchThrumbo.tools.rending_claws.label>
+  <GR_EldritchThrumbo.tools.rending_claws-0.label>griffes déchirantes</GR_EldritchThrumbo.tools.rending_claws-0.label>
 
-  <!-- EN: mandibles -->
+  <!-- EN: rending claws -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
-  <!-- Limite: ~14 car. (EN: 9) max=14 -->
-  <!-- Auto (officiel) : à relire -->
-  <GR_EldritchThrumbo.tools.mandibles.label>mandibules</GR_EldritchThrumbo.tools.mandibles.label>
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <GR_EldritchThrumbo.tools.rending_claws-1.label>griffes déchirantes</GR_EldritchThrumbo.tools.rending_claws-1.label>
 
   <!-- EN: wolf-Sothoth -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
   <GR_EldritchWolf.label>loup-Sothoth</GR_EldritchWolf.label>
 
-  <!-- EN: The back of this feral looking wolf is an indistinct mass of tentacles and malign eyes, constantly shifting in place and being reabsorbed into its pelt again.\n\n<color=#E5E54C>Gameplay effect:</color> All canine hybrids get the Adrenaline rush ability, which allows them to move at 200% speed for a short time, but be tired and move slower for half a day afterwards. This creature doesn't have a huge health pool, but it is nearly impervious to damage. -->
+  <!-- EN: The back of this feral looking wolf is an indistinct mass of tentacles and malign eyes, constantly shifting in place and being reabsorbed into its pelt again.\n\n<color=#E5E54C>Gameplay effect:</color> All canine hybrids get the Adrenaline rush ability, which allows them to move at 200% speed for a short time, but be tired and move slower for half a day afterwards. This creature doesn't have a huge health pool, but it is nearly impervious to damage and will slowly regenerate health. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
   <!-- Conserver tels quels : <color=#E5E54C> </color> -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: The back of this feral looking wolf is an indistinct mass of tentacles and malign eyes, constantly shifting in place and being reabsorbed into its pelt again.\n\n<color=#E5E54C>Gameplay effect:</color> All canine hybrids get the Adrenaline rush ability, which allows them to move at 200% speed for a short time, but be tired and move slower for half a day afterwards. This creature doesn't have a huge health pool, but it is nearly impervious to damage. -->
   <GR_EldritchWolf.description>Le dos de ce loup à l'air sauvage est une masse indistincte de tentacules et d'yeux malveillants, qui se déplacent sans cesse avant d'être réabsorbés dans sa peau.\n\n&lt;color=#E5E54C&gt;Effet en jeu :&lt;/color&gt; tous les hybrides canins ont la capacité « poussée d'adrénaline », qui leur permet de se déplacer à 200 % de leur vitesse pendant un court moment, avant d'être fatigués et plus lents pendant une demi-journée. Cette créature n'a pas beaucoup de santé, mais elle est presque insensible aux dégâts.</GR_EldritchWolf.description>
 
   <!-- EN: venomous fangs -->
@@ -165,9 +176,10 @@
   <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
   <GR_Cathulhu.label>cathulhu</GR_Cathulhu.label>
 
-  <!-- EN: You seriously have to wonder who comes up with ideas to play with things beyond their understanding. Have you ever had an octopus attach itself to your face and try to climb down your throat? Well now you can find out, with an extra helping of teeth, claws and furballs.\n\nA feline hybrid with recessive Eldritch genes. Comparable to a regular big cat, such as a panther, however its bite not only causes blindness but also inflicts bouts of insanity from the lingering touch of the tentacles. Oddly enough it also enjoys fondling its master with those same tentacles, notably without its teeth out. Oh, did I not mention the fact it has teeth along those tentacles?\n\n<color=#E5E54C>Gameplay effect:</color> Like all cat hybrids, they have an improved melee dodge ability and a short nuzzle period. Its bites cause suffocation and sanity loss. -->
+  <!-- EN: You seriously have to wonder who comes up with ideas to play with things beyond their understanding. Have you ever had an octopus attach itself to your face and try to climb down your throat? Well now you can find out, with an extra helping of teeth, claws and furballs.\n\nA feline hybrid with recessive Eldritch genes. Comparable to a regular big cat, such as a panther, however its bite not only causes blindness but also inflicts bouts of insanity from the lingering touch of the tentacles. Oddly enough it also enjoys fondling its master with those same tentacles, notably without its teeth out. Oh, did I not mention the fact it has teeth along those tentacles?\n\n<color=#E5E54C>Gameplay effect:</color> Like all cat hybrids, they have an improved melee dodge ability and a short nuzzle period. Its bites cause suffocation and it slowly regenerates health. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
   <!-- Conserver tels quels : <color=#E5E54C> </color> -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: You seriously have to wonder who comes up with ideas to play with things beyond their understanding. Have you ever had an octopus attach itself to your face and try to climb down your throat? Well now you can find out, with an extra helping of teeth, claws and furballs.\n\nA feline hybrid with recessive Eldritch genes. Comparable to a regular big cat, such as a panther, however its bite not only causes blindness but also inflicts bouts of insanity from the lingering touch of the tentacles. Oddly enough it also enjoys fondling its master with those same tentacles, notably without its teeth out. Oh, did I not mention the fact it has teeth along those tentacles?\n\n<color=#E5E54C>Gameplay effect:</color> Like all cat hybrids, they have an improved melee dodge ability and a short nuzzle period. Its bites cause suffocation and sanity loss. -->
   <GR_Cathulhu.description>On se demande sérieusement qui a l'idée de jouer avec des choses qui dépassent l'entendement. Un poulpe s'est-il déjà accroché à votre visage pour essayer de descendre dans votre gorge ? Eh bien, vous allez pouvoir le découvrir, avec une bonne dose de dents, de griffes et de boules de poils en prime.\n\nUn hybride félin aux gènes indicibles récessifs. Comparable à un grand félin ordinaire, comme une panthère, mais sa morsure ne se contente pas d'aveugler : le contact persistant de ses tentacules provoque aussi des accès de folie. Curieusement, il adore aussi caresser son maître avec ces mêmes tentacules, sans sortir les dents. Oh, je n'ai pas précisé qu'il a des dents le long de ces tentacules ?\n\n&lt;color=#E5E54C&gt;Effet en jeu :&lt;/color&gt; comme tous les hybrides de chat, il esquive mieux au corps à corps et ses câlins sont plus fréquents. Ses morsures provoquent l'asphyxie et une perte de santé mentale.</GR_Cathulhu.description>
 
   <!-- EN: rending tentacles -->
@@ -186,5 +198,15 @@
   <!-- Limite: ~15 car. (EN: 10) max=15 -->
   <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
   <GR_Cathulhu.tools.right_claw.label>griffe droite</GR_Cathulhu.tools.right_claw.label>
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <GR_EldritchBear.tools.hooves.label>sabots</GR_EldritchBear.tools.hooves.label> EN: hooves -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <GR_EldritchBear.tools.tentacles.label>tentacules</GR_EldritchBear.tools.tentacles.label> EN: tentacles -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <GR_EldritchChicken.tools.body.label>corps</GR_EldritchChicken.tools.body.label> EN: body -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <GR_EldritchInsectoid.tools.grasping_tentacles.label>tentacules préhensiles</GR_EldritchInsectoid.tools.grasping_tentacles.label> EN: grasping tentacles -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <GR_EldritchThrumbo.tools.mandibles.label>mandibules</GR_EldritchThrumbo.tools.mandibles.label> EN: mandibles -->
 
 </LanguageData>

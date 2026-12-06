@@ -61,20 +61,22 @@
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
   <VPE_Neurophage_NeuralInfiltration_STNL.jobReportString>Utilise la capacité : {0}</VPE_Neurophage_NeuralInfiltration_STNL.jobReportString>
 
-  <!-- EN: Psychic takeover -->
+  <!-- EN: Passive: Neural engine -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
-  <!-- Limite: ~22 car. (EN: 16) max=22 -->
-  <VPE_Neurophage_PsychicTakeover_STNL.label>prise de contrôle psychique</VPE_Neurophage_PsychicTakeover_STNL.label>
+  <!-- Limite: ~22 car. (EN: 22) max=22 -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Psychic mimicry -->
+  <VPE_Neurophage_PsychicMimicry_STNL.label>mimétisme psychique</VPE_Neurophage_PsychicMimicry_STNL.label>
 
-  <!-- EN: Hack the target's psylink in order to force them to self cast every psycast they currently own.\n\nThis action will cause the target to spend their psyfocus, will succeed regardless of the target's psyfocus level. -->
+  <!-- EN: Passive upgrade: Unlocking this ability will automatically apply its effects.\n\nNeural heat no longer triggers psychic breakdowns and now increases this creature's consciousness and movement speed as it ramps up.\n\nExceeding safe levels of neural heat will cause this creature to sustain burns that scale with neural heat until downed or death.\n\nNeural heat will return to safe levels once this creature is downed. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
-  <VPE_Neurophage_PsychicTakeover_STNL.description>Pirate le lien psychique de la cible pour la forcer à lancer sur elle-même tous les pouvoirs psychiques qu'elle possède.\n\nLa cible dépense sa concentration psychique ; réussit quel que soit le niveau de concentration psychique de la cible.</VPE_Neurophage_PsychicTakeover_STNL.description>
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Hack the target's psylink in order to learn all of their currently owned psycasts, this ability does not raise the psylink level of the user. -->
+  <VPE_Neurophage_PsychicMimicry_STNL.description>Pirate le lien psychique de la cible pour apprendre tous les pouvoirs psychiques qu'elle possède ; cette capacité n'augmente pas le niveau de lien psychique du lanceur.</VPE_Neurophage_PsychicMimicry_STNL.description>
 
   <!-- EN: Using ability: {0} -->
   <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
   <!-- Conserver tels quels : {0} -->
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
-  <VPE_Neurophage_PsychicTakeover_STNL.jobReportString>Utilise la capacité : {0}</VPE_Neurophage_PsychicTakeover_STNL.jobReportString>
+  <VPE_Neurophage_PsychicMimicry_STNL.jobReportString>Utilise la capacité : {0}</VPE_Neurophage_PsychicMimicry_STNL.jobReportString>
 
   <!-- EN: Alter psyfocus -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
@@ -111,8 +113,9 @@
   <!-- Limite: ~22 car. (EN: 13) max=22 -->
   <VPE_Neurophage_NeuralString_STNL.label>fil neuronal</VPE_Neurophage_NeuralString_STNL.label>
 
-  <!-- EN: Assume control over another psycaster of a psylink level equal or under the caster's own level to turn them into a Neuro-Drone.\n\nThe neuro-controller will receive the neural heat of their neuro-drones and will share the following with them:\n\n-Skill Levels\n-All needs except food, sleep and Luciferium need\n-Traits\n-Ideology\n-Faction\n\nNeuro-drones will have a minimum neural heat cost to upkeep, which increases with the Drone's own psychic sensitivity and cannot go lower than 50 neural heat.\n\nThis ability will consume an amount of Neurophagy levels equal to the target's psylink level to convert the target. -->
+  <!-- EN: Assume control over another psycaster of a psylink level equal or under the caster's own level to turn them into a Neuro-Drone.\n\nThe neuro-controller will share the following with their drones:\n\n-Skill Levels\n-All needs except food, sleep and Luciferium need\n-Traits\n-Ideology\n-Faction\n\nNeuro-drones will have a minimum neural heat cost to upkeep, which increases with the Drone's own psychic sensitivity and cannot go lower than 50 neural heat.\n\nThis ability will consume an amount of Neurophagy levels equal to the target's psylink level to convert the target.\n\nEvolution: Psionic proxy\nEvolution requirement: Neuro-controller reaches psylink level 20\n\nAllows the neuro-controller to use their drones as a range/line of sight extension for their ranged psycasts.\nThe extra range granted by this passive depends on the ability's base range. Touch abilities aren't affected by this passive. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Assume control over another psycaster of a psylink level equal or under the caster's own level to turn them into a Neuro-Drone.\n\nThe neuro-controller will receive the neural heat of their neuro-drones and will share the following with them:\n\n-Skill Levels\n-All needs except food, sleep and Luciferium need\n-Traits\n-Ideology\n-Faction\n\nNeuro-drones will have a minimum neural heat cost to upkeep, which increases with the Drone's own psychic sensitivity and cannot go lower than 50 neural heat.\n\nThis ability will consume an amount of Neurophagy levels equal to the target's psylink level to convert the target. -->
   <VPE_Neurophage_NeuralString_STNL.description>Prend le contrôle d'un autre psycho-sensible de niveau de lien psychique inférieur ou égal à celui du lanceur pour en faire un neuro-drone.\n\nLe neuro-contrôleur reçoit l'échauffement neuronal de ses neuro-drones et partage ceci avec eux :\n\n- niveaux de compétence\n- tous les besoins sauf nourriture, sommeil et luciferium\n- traits\n- idéologie\n- faction\n\nLes neuro-drones ont un coût d'entretien minimal en échauffement neuronal, qui augmente avec leur propre sensibilité psychique et ne peut pas descendre sous 50.\n\nCette capacité consomme un nombre de niveaux de neurophagie égal au niveau de lien psychique de la cible pour la convertir.</VPE_Neurophage_NeuralString_STNL.description>
 
   <!-- EN: Using ability: {0} -->
@@ -166,20 +169,22 @@
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
   <VPE_Neurophage_Transference_STNL.jobReportString>Utilise la capacité : {0}</VPE_Neurophage_Transference_STNL.jobReportString>
 
-  <!-- EN: Psychic mimicry -->
+  <!-- EN: Psionic disruption -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
-  <!-- Limite: ~22 car. (EN: 15) max=22 -->
-  <VPE_Neurophage_PsychicMimicry_STNL.label>mimétisme psychique</VPE_Neurophage_PsychicMimicry_STNL.label>
+  <!-- Limite: ~22 car. (EN: 18) max=22 -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Psychic takeover -->
+  <VPE_Neurophage_PsychicTakeover_STNL.label>prise de contrôle psychique</VPE_Neurophage_PsychicTakeover_STNL.label>
 
-  <!-- EN: Hack the target's psylink in order to learn all of their currently owned psycasts, this ability does not raise the psylink level of the user. -->
+  <!-- EN: Unleash a large concentration of psionic radiation, causing nearby enemies to be stunned and to take increased damage scaling with their psylink level.\n\nInvisible entities will be forced visible and won't be able to turn invisible for the duration of this ability. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
-  <VPE_Neurophage_PsychicMimicry_STNL.description>Pirate le lien psychique de la cible pour apprendre tous les pouvoirs psychiques qu'elle possède ; cette capacité n'augmente pas le niveau de lien psychique du lanceur.</VPE_Neurophage_PsychicMimicry_STNL.description>
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Hack the target's psylink in order to force them to self cast every psycast they currently own.\n\nThis action will cause the target to spend their psyfocus, will succeed regardless of the target's psyfocus level. -->
+  <VPE_Neurophage_PsychicTakeover_STNL.description>Pirate le lien psychique de la cible pour la forcer à lancer sur elle-même tous les pouvoirs psychiques qu'elle possède.\n\nLa cible dépense sa concentration psychique ; réussit quel que soit le niveau de concentration psychique de la cible.</VPE_Neurophage_PsychicTakeover_STNL.description>
 
   <!-- EN: Using ability: {0} -->
   <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
   <!-- Conserver tels quels : {0} -->
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
-  <VPE_Neurophage_PsychicMimicry_STNL.jobReportString>Utilise la capacité : {0}</VPE_Neurophage_PsychicMimicry_STNL.jobReportString>
+  <VPE_Neurophage_PsychicTakeover_STNL.jobReportString>Utilise la capacité : {0}</VPE_Neurophage_PsychicTakeover_STNL.jobReportString>
 
   <!-- EN: Apex neurophagy -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->

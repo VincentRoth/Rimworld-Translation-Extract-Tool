@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Pawn Draw Order Correction -->
+  <DM_Enabled>Correction de l'ordre d'affichage des personnages</DM_Enabled>
+
+  <!-- EN: Automatically adjusts the draw order of overlapping pawns so that pawns behind others are drawn behind them. Weapons, hands, and shields are also sorted together with their respective pawns. -->
+  <!-- Contexte: Infobulle -->
+  <DM_EnabledTip>Ajuste automatiquement l'ordre d'affichage des personnages qui se chevauchent, pour que ceux qui se trouvent derrière les autres soient dessinés derrière eux. Les armes, les mains et les boucliers sont triés avec leur personnage.</DM_EnabledTip>
+
+  <!-- EN: Sort objects -->
+  <DM_SortThings>Trier les objets</DM_SortThings>
+
+  <!-- EN: Furniture, rocks, corpses and other large objects use the same order. Walls, fences and other linked graphics are left alone. Small items in stockpiles are left alone so they do not crush the pawn order. -->
+  <!-- Contexte: Infobulle -->
+  <DM_SortThingsTip>Les meubles, les rochers, les cadavres et les autres gros objets utilisent le même ordre. Les murs, les clôtures et les autres graphismes liés ne sont pas touchés. Les petits objets des zones de stockage ne sont pas touchés, pour ne pas écraser l'ordre des personnages.</DM_SortThingsTip>
+
+  <!-- EN: Spacing Between Pawns -->
+  <DM_BandHeight>Espacement entre les personnages</DM_BandHeight>
+
+  <!-- EN: Maximum Downward Placement Range -->
+  <DM_RangeDown>Plage de placement maximale vers le bas</DM_RangeDown>
+
+  <!-- EN: Maximum Upward Placement Range -->
+  <DM_RangeUp>Plage de placement maximale vers le haut</DM_RangeUp>
+
+  <!-- EN: Reset to Defaults -->
+  <!-- Auto (mémoire de traduction, autre mod : riko.controlspine) : à relire -->
+  <DM_Reset>Valeurs par défaut</DM_Reset>
+
+  <!-- EN: A pawn is not a single image. It consists of multiple overlapping parts, including the body, clothing, head, hair, hat, weapon, and hands. Each part occupies a different height, with a total depth of approximately 0.04. Simply adding a small gap between rows is not enough to account for this depth, which can cause weapons and hands belonging to pawns in the back row to appear in front of the heads of pawns in the front row.\n\nThis mod assigns each pawn its own space based on the depth occupied by its graphics, then arranges these spaces according to their front-to-back order. It does not change the pawn's actual graphics or the relative positions of its clothing, weapons, and hands.\n\nThe spacing between pawns must be greater than the depth occupied by their graphics. A minimum value of 0.045 is recommended. Increase it if you use mods that allow hands to extend significantly above weapons.\n\nThe downward placement range is limited to avoid overlapping with projectile layers, while the upward range is restricted to unused layers. A very deep stack (a long line of pawns and trees) makes the bands thinner, and the order can fail once a band is under 0.04. -->
+  <DM_Hint>Un personnage n'est pas une image unique. Il se compose de plusieurs parties superposées : le corps, les vêtements, la tête, les cheveux, le chapeau, l'arme et les mains. Chaque partie occupe une hauteur différente, pour une profondeur totale d'environ 0,04. Ajouter un petit écart entre les rangées ne suffit pas à couvrir cette profondeur : les armes et les mains des personnages de la rangée arrière peuvent alors apparaître devant la tête de ceux de la rangée avant.\n\nCe mod attribue à chaque personnage son propre espace selon la profondeur occupée par ses graphismes, puis range ces espaces d'avant en arrière. Il ne modifie ni les graphismes réels du personnage, ni la position relative de ses vêtements, de ses armes et de ses mains.\n\nL'espacement entre les personnages doit être supérieur à la profondeur occupée par leurs graphismes. Une valeur minimale de 0,045 est recommandée. Augmentez-la si vous utilisez des mods qui permettent aux mains de dépasser nettement au-dessus des armes.\n\nLa plage de placement vers le bas est limitée pour ne pas empiéter sur les couches des projectiles, et la plage vers le haut se limite aux couches inutilisées. Un empilement très profond (une longue file de personnages et d'arbres) rend les bandes plus fines, et l'ordre peut échouer quand une bande descend sous 0,04.</DM_Hint>
+
+</LanguageData>

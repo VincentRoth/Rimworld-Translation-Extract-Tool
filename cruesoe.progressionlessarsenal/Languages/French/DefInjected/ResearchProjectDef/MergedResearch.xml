@@ -91,6 +91,24 @@
   <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
   <Ferny_SpacerIEDs.description>Vous permet de piéger des ogives à antimatière, des mines électriques et d'autres charges spatiales en pièges dissimulés.</Ferny_SpacerIEDs.description>
 
+  <!-- EN: primitive weapons -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 17) max=26 -->
+  <Ferny_Knife.label>armes primitives</Ferny_Knife.label>
+
+  <!-- EN: Craft knives, hatchets and tomahawks for close fighting and throwing. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <Ferny_Knife.description>Vous permet de fabriquer des couteaux, des hachettes et des tomahawks pour le combat rapproché et le lancer.</Ferny_Knife.description>
+
+  <!-- EN: medieval weapons -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 16) max=26 -->
+  <Ferny_Mace.label>armes médiévales</Ferny_Mace.label>
+
+  <!-- EN: Forge maces, batons, gladii, battle axes and pikes for the line of battle. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <Ferny_Mace.description>Vous permet de forger des masses, des matraques, des glaives, des haches de bataille et des piques pour la ligne de bataille.</Ferny_Mace.description>
+
   <!-- EN: heavy tribal weapons -->
   <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
   <!-- Limite: ~26 car. (EN: 20) max=26 -->
@@ -99,15 +117,6 @@
   <!-- EN: Craft heavy clubs, warmauls, hammers, sabers and daggers from dense wood and megafauna bone. -->
   <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
   <Ferny_HeavyClub.description>Vous permet de fabriquer massues lourdes, maillets de guerre, marteaux, sabres et dagues en bois dense et en os de mégafaune.</Ferny_HeavyClub.description>
-
-  <!-- EN: hatchets -->
-  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
-  <!-- Limite: ~26 car. (EN: 8) max=26 -->
-  <Ferny_Hatchet.label>hachettes</Ferny_Hatchet.label>
-
-  <!-- EN: Craft light hatchets and tomahawks for chopping and throwing. -->
-  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
-  <Ferny_Hatchet.description>Vous permet de fabriquer des hachettes légères et des tomahawks pour couper et lancer.</Ferny_Hatchet.description>
 
   <!-- EN: string instruments -->
   <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
@@ -126,15 +135,6 @@
   <!-- EN: Forge bastard swords, claymores, rapiers and other masterwork blades. -->
   <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
   <Ferny_MOLongsword.description>Vous permet de forger épées bâtardes, claymores, rapières et autres lames de maître.</Ferny_MOLongsword.description>
-
-  <!-- EN: battle axes and pikes -->
-  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
-  <!-- Limite: ~26 car. (EN: 21) max=26 -->
-  <Ferny_BattleAxe.label>haches de bataille et piques</Ferny_BattleAxe.label>
-
-  <!-- EN: Forge battle axes, handaxes, longaxes and pikes for the line of battle. -->
-  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
-  <Ferny_BattleAxe.description>Vous permet de forger haches de bataille, haches à main, haches longues et piques pour la ligne de bataille.</Ferny_BattleAxe.description>
 
   <!-- EN: great axes -->
   <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
@@ -414,15 +414,6 @@
   <!-- EN: Build recon and cataphract warcaskets. -->
   <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
   <Ferny_ReconWarcaskets.description>Vous permet de construire des sarcophages de guerre d'éclaireur et de cataphracte.</Ferny_ReconWarcaskets.description>
-
-  <!-- EN: heavy warcasket sets -->
-  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
-  <!-- Limite: ~26 car. (EN: 20) max=26 -->
-  <Ferny_HazardWarcaskets.label>sarcophages de guerre lourds</Ferny_HazardWarcaskets.label>
-
-  <!-- EN: Build hazard, barrage and toxin warcaskets. -->
-  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
-  <Ferny_HazardWarcaskets.description>Vous permet de construire des sarcophages de guerre de danger, de barrage et toxines.</Ferny_HazardWarcaskets.description>
 
   <!-- EN: warcasket melee weapons -->
   <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
@@ -738,5 +729,23 @@
   <!-- EN: Craft rocketswarm launchers, including gas missile launchers and shoulder rocket pods. -->
   <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
   <Ferny_ForsakenBlackHydra.description>Vous permet de fabriquer des lance-roquettes en essaim, dont des lance-missiles à gaz et des lance-roquettes d'épaule.</Ferny_ForsakenBlackHydra.description>
+
+  <!-- EN: heavy warcasket sets -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 20) max=26 -->
+  <Ferny_HazardWarcaskets.label>sarcophages de guerre lourds</Ferny_HazardWarcaskets.label>
+
+  <!-- EN: Build hazard and barrage warcaskets. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Build hazard, barrage and toxin warcaskets. -->
+  <Ferny_HazardWarcaskets.description>Vous permet de construire des sarcophages de guerre de danger, de barrage et toxines.</Ferny_HazardWarcaskets.description>
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <Ferny_Hatchet.label>hachettes</Ferny_Hatchet.label> EN: hatchets -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <Ferny_Hatchet.description>Vous permet de fabriquer des hachettes légères et des tomahawks pour couper et lancer.</Ferny_Hatchet.description> EN: Craft light hatchets and tomahawks for chopping and throwing. -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <Ferny_BattleAxe.label>haches de bataille et piques</Ferny_BattleAxe.label> EN: battle axes and pikes -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <Ferny_BattleAxe.description>Vous permet de forger haches de bataille, haches à main, haches longues et piques pour la ligne de bataille.</Ferny_BattleAxe.description> EN: Forge battle axes, handaxes, longaxes and pikes for the line of battle. -->
 
 </LanguageData>

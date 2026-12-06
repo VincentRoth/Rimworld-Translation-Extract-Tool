@@ -1,8 +1,22 @@
-﻿Mod : Alpha Memes [sarg.alphamemes]  — version jeu 1.6
+﻿Mod : Alpha Memes [sarg.alphamemes]  — version jeu 1.7
 Entrées defs : 2866, Keyed : 132
-Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Alpha Biomes, Vanilla Furniture Expanded - Power, Vanilla Helixien Gas Expanded, Dubs Bad Hygiene, Vanilla Genetics Expanded, Vanilla Factions Expanded - Pirates, Vanilla Ideology Expanded - Memes and Structures, Alpha Prefabs, Vanilla Factions Expanded - Insectoids 2, Vanilla Cooking Expanded, Vanilla Brewing Expanded, Vanilla Ideology Expanded - Dryads, Dryads & Gauranlen Trees Rework + Vanilla Ideology Expanded - Dryads: Compatibility - Greater Dryads, Alpha Animals, Vanilla Furniture Expanded, Vanilla Weapons Expanded, Vanilla Weapons Expanded - Tribal, Vanilla Factions Expanded - Medieval 2, Style Revised - Animalist, Vanilla Factions Expanded - Classical, Vanilla Ideology Expanded - Anima Theme, Vanilla Races Expanded - Sanguophage, Alpha Genes
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Alpha Biomes, Vanilla Furniture Expanded - Power, Vanilla Helixien Gas Expanded, Dubs Bad Hygiene, Vanilla Genetics Expanded, Vanilla Factions Expanded - Pirates, Vanilla Ideology Expanded - Memes and Structures, Alpha Prefabs, Vanilla Factions Expanded - Insectoids 2, Vanilla Cooking Expanded, Vanilla Brewing Expanded, Vanilla Ideology Expanded - Dryads, Dryads & Gauranlen Trees Rework + Vanilla Ideology Expanded - Dryads: Compatibility - Greater Dryads, Alpha Animals, Vanilla Furniture Expanded, Vanilla Weapons Expanded, Vanilla Weapons Expanded - Tribal, Vanilla Factions Expanded - Medieval 2, Style Revised - Animalist, Vanilla Factions Expanded - Classical, Vanilla Factions Expanded - Mechanoids, Vanilla Factions Expanded - Vikings, Vanilla Ideology Expanded - Anima Theme, Vanilla Races Expanded - Sanguophage, Alpha Genes
+Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 10
+Note :   touché : [WG] RimPacts - Diplomacy Overhaul [wowgag.rimpacts] (17 def(s), xpath : Rpt_Puppet_Neolithic)
+Note :   touché : ReSplice: Charmweavers [resplice.xotr.charmweavers] (7 def(s), xpath : RS_MyThrallDied)
+Note :   touché : Genderbending Corrupted Obelisk [abraxas.genderbending.corrupted.obelisk] (5 def(s), xpath : GCO_MyDuplicateDied)
+Note :   touché : Vanilla Social Interactions Expanded [vanillaexpanded.vanillasocialinteractionsexpanded] (4 def(s), xpath : VSIE_MyBestFriendLost)
+Note :   touché : Vanilla Animals Expanded — Royal Animals [vanillaexpanded.vaeroy] (2 def(s), xpath : VAERoy_TutorDied)
+Note :   touché : Vanilla Traits Expanded [vanillaexpanded.vanillatraitsexpanded] (2 def(s), xpath : VTE_BondedAnimalDiedHater)
+Note :   touché : Vanilla Races Expanded - Lycanthrope [vanillaracesexpanded.lycanthrope] (2 def(s), xpath : PackMemberDied)
+Note :   touché : FriendRivalPatch [side1iner.friendrivalpatch] (2 def(s), xpath : PawnWithGoodOpinionDied)
+Note :   touché : VRE Android Factions [rince.vreafaction.coolmodru] (2 def(s), xpath : R_OutlanderAndroid)
+Note :   touché : Spite the Sky: Fer'Liebor Xenotype [sinner.xenotype.bun] (2 def(s), xpath : CivilWarren)
 Note : Defs du mod : 2857 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 9
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 439 entrées en plus du mod seul
+Note : Clés hors listes au texte différent selon une condition (le texte « mod seul » est gardé) : 2
+Note : Variante « avec Vanilla Ideology Expanded - Anima Theme (vanillaexpanded.vieat) » : 2 clés au texte différent, 0 propres à cette variante -> Variantes\vanillaexpanded.vieat
+Note :   aucune clé modifiée sur les defs des mods touchés
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
@@ -54,10 +68,23 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   AchievementsExpanded.Reward_EnemyRaid (mod vanillaexpanded.vwe) : type introuvable, repli sur les champs usuels
   AchievementsExpanded.Reward_RandomEvent (mod vanillaexpanded.vwe) : type introuvable, repli sur les champs usuels
   AchievementsExpanded.Reward_RandomQuestItem (mod vanillaexpanded.vwe) : type introuvable, repli sur les champs usuels
+  ItemProcessor.CombinationDef (mod oskarpotocki.vfe.mechanoid) : type introuvable, repli sur les champs usuels
+  VanillaFurnitureExpanded.ConfigurableSpawnerDef (mod oskarpotocki.vfe.mechanoid) : type introuvable, repli sur les champs usuels
+  VFECore.ExpandableProjectileDef (mod oskarpotocki.vfe.mechanoid) : type introuvable, repli sur les champs usuels
+  VFEV.Facepaint.ColourPresetDef (mod oskarpotocki.vfe.vikings) : type introuvable, repli sur les champs usuels
+  ItemProcessor.ItemAcceptedDef (mod oskarpotocki.vfe.vikings) : type introuvable, repli sur les champs usuels
   VREAndroids.AndroidConvertableGenesDef (mod sarg.alphagenes) : type introuvable, repli sur les champs usuels
   VREAndroids.AndroidGeneDef (mod sarg.alphagenes) : type introuvable, repli sur les champs usuels
   VanillaRacesExpandedInsector.GenelineGeneDef (mod sarg.alphagenes) : type introuvable, repli sur les champs usuels
   FactionColonies.BiomeResourceDef (mod sarg.alphabiomes) : type introuvable, repli sur les champs usuels
+  RimWar.RimWarDef (mod oskarpotocki.vfe.mechanoid) : type introuvable, repli sur les champs usuels
+  ItemProcessor.CombinationDef (mod oskarpotocki.vfe.vikings) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementTabDef (mod vanillaexpanded.vcooke) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementDef (mod vanillaexpanded.vcooke) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementTabDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.Reward_MapIncident (mod vanillaexpanded.vwe) : type introuvable, repli sur les champs usuels
+  VanillaRacesExpandedInsector.GenelineGeneDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
 
 == Champs texte non marqués ignorés (top 40) ==
      128  DeityNameType.name
@@ -102,6 +129,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
        1  CoffeesDef.normalCoffees
 
 == Avertissements ==
+  Mods actifs touchés par les patchs : 14, seuls les 10 plus touchés sont chargés (xpath trop général ?)
   ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_VenomSpit)
   ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SummonBlackScarab)
   ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SummonBlackSpelopede)
@@ -138,7 +166,6 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_Electrify)
   ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_Regeneration)
   ParentName introuvable : BiomesCore_SaltWaterAnimal (def ThingDef/AA_Fangsquid)
-  ParentName introuvable : ROM_RawCHFoodBase (def ThingDef/GR_ROM_RawCHFood_FormlessMeat)
   ParentName introuvable : RB_ResearchPapersBase (def ThingDef/RB_ResearchPapersBaseGenetic)
   ParentName introuvable : RB_BeeBase (def ThingDef/RB_OrganicBeeBase)
   ParentName introuvable : RB_BeeBase (def ThingDef/RB_CattleBeeBase)
@@ -166,6 +193,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : RB_BeesWaxBase (def ThingDef/RB_Genewax)
   ParentName introuvable : VWEL_Bullet_LaserGeneric (def ThingDef/VWEP_Bullet_WarcasketSalvagedLaserEradicator)
   ParentName introuvable : VWEL_Bullet_LaserGeneric (def ThingDef/VWEL_Bullet_LaserRifle)
+  ParentName introuvable : LWM_DeepStorage (def ThingDef/VFE_MechanoidLiquidFreezer)
   ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AG_WorkerDroidHead)
   ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AG_ServantDroidHead)
   ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AG_KillerDroidHead)

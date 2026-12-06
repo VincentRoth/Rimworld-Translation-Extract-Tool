@@ -1,0 +1,342 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>questName->[faction_leader_nameDef]'s [requestName]</li>
+    <li>questName->[requestName] of [faction_name]</li>
+    <li>questName->The [requestName]</li>
+    <li>requestName->Research Request</li>
+    <li>requestName->Research Roadblock</li>
+    <li>requestName->Artifact Study</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [faction_leader_nameDef] [requestName] [faction_name] -->
+  <LGE_ResearchRequest.questNameRules.rulesStrings>
+    <li>questName-&gt;[requestName] de [faction_leader_nameDef]</li>
+    <li>questName-&gt;[requestName] de [faction_name]</li>
+    <li>questName-&gt;[requestName]</li>
+    <li>requestName-&gt;Demande de recherche</li>
+    <li>requestName-&gt;Impasse de recherche</li>
+    <li>requestName-&gt;Étude d'artefact</li>
+  </LGE_ResearchRequest.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription->[faction_leader_nameFull], [faction_leaderTitle] of [faction_name], has sent us a message. They are studying an artifact but have hit a roadblock. They ask for the help of our best researcher and are willing to share some of the insights if the research goes well.\n\nIt could also be an opportunity to improve relations with their faction, but beware - a poor researcher can cause more harm than good. Setting back their research might anger their faction.\n\nThe offer will expire after [timeoutTicks_duration].</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [faction_leader_nameFull] [faction_leaderTitle] [faction_name] [timeoutTicks_duration] -->
+  <LGE_ResearchRequest.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;[faction_leader_nameFull], [faction_leaderTitle] de [faction_name], nous a envoyé un message. Ses chercheurs étudient un artefact mais sont dans une impasse. Ils demandent l'aide de notre meilleur chercheur et sont prêts à partager certaines découvertes si la recherche se passe bien.\n\nCe pourrait aussi être l'occasion d'améliorer nos relations avec leur faction, mais attention : un mauvais chercheur peut faire plus de mal que de bien. Faire reculer leurs recherches pourrait mettre leur faction en colère.\n\nL'offre expirera dans [timeoutTicks_duration].</li>
+  </LGE_ResearchRequest.questDescriptionRules.rulesStrings>
+
+  <!-- EN: Quest expired: [resolvedQuestName] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <!-- Auto (mémoire de traduction, autre mod : arquebus.morepersonatraits) : à relire -->
+  <LGE_ResearchRequest.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>Quête expirée : [resolvedQuestName]</LGE_ResearchRequest.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: The research request of [faction_name] has expired. You have failed the quest [resolvedQuestName]. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [faction_name] [resolvedQuestName] -->
+  <LGE_ResearchRequest.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>La demande de recherche de [faction_name] a expiré. Vous avez échoué à la quête [resolvedQuestName].</LGE_ResearchRequest.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
+
+  <!-- EN: 
+    <li>questName->Intercepted Message</li>
+    <li>questName->The [adjective] Message</li>
+    <li>questName->The [adjective] Transmission</li>
+    <li>questName->Loot or Trap?</li>
+    <li>adjective->Unencrypted</li>
+    <li>adjective->Overheard</li>
+    <li>adjective->Mysterious</li>
+    <li>adjective->Suspicious</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [adjective] -->
+  <LGE_InterceptedMessage.questNameRules.rulesStrings>
+    <li>questName-&gt;Message intercepté</li>
+    <li>questName-&gt;Le message [adjM]</li>
+    <li>questName-&gt;La transmission [adjF]</li>
+    <li>questName-&gt;Butin ou piège ?</li>
+    <li>adjM-&gt;non chiffré</li>
+    <li>adjM-&gt;surpris</li>
+    <li>adjM-&gt;mystérieux</li>
+    <li>adjM-&gt;suspect</li>
+    <li>adjF-&gt;non chiffrée</li>
+    <li>adjF-&gt;surprise</li>
+    <li>adjF-&gt;mystérieuse</li>
+    <li>adjF-&gt;suspecte</li>
+  </LGE_InterceptedMessage.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription->Your comm unit intercepted an unencrypted message. It indicates a nearby location where some loot is stored.\nThe message was unspecific about the exact items stored.\nYou suspect it could also be a trap to lure your colonists into an ambush.\n\nThe information will be outdated after [timeoutTicks_duration].</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [timeoutTicks_duration] -->
+  <LGE_InterceptedMessage.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;Votre unité de communication a intercepté un message non chiffré. Il indique un lieu proche où du butin est entreposé.\nLe message ne précisait pas la nature exacte des objets entreposés.\nVous soupçonnez aussi un piège destiné à attirer vos colons dans une embuscade.\n\nL'information sera périmée dans [timeoutTicks_duration].</li>
+  </LGE_InterceptedMessage.questDescriptionRules.rulesStrings>
+
+  <!-- EN: Quest expired: [resolvedQuestName] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <!-- Auto (mémoire de traduction, autre mod : arquebus.morepersonatraits) : à relire -->
+  <LGE_InterceptedMessage.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>Quête expirée : [resolvedQuestName]</LGE_InterceptedMessage.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: The information from the intercepted message is outdated. The quest [resolvedQuestName] has expired. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <LGE_InterceptedMessage.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>L'information du message intercepté est périmée. La quête [resolvedQuestName] a expiré.</LGE_InterceptedMessage.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
+
+  <!-- EN: 
+    <li>questName(cityKind==Toxic,priority=1)->The [toxic] [city]</li>
+    <li>questName(cityKind==Infested,priority=1)->The [infested] [city]</li>
+    <li>questName(cityKind==Bombarded,priority=1)->The [bombarded] [city]</li>
+    <li>questName->The Lost [city]</li>
+    <li>city->City</li>
+    <li>city->Ruins</li>
+    <li>city->Metropolis</li>
+    <li>toxic->Toxic</li>
+    <li>toxic->Poisoned</li>
+    <li>toxic->Fallout</li>
+    <li>infested->Infested</li>
+    <li>infested->Crawling</li>
+    <li>infested->Hive</li>
+    <li>bombarded->Bombarded</li>
+    <li>bombarded->Burning</li>
+    <li>bombarded->Shattered</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [toxic] [city] [infested] [bombarded] -->
+  <LGE_LostCity.questNameRules.rulesStrings>
+    <li>questName(cityKind==Toxic,priority=1)-&gt;La [city] [toxic]</li>
+    <li>questName(cityKind==Infested,priority=1)-&gt;La [city] [infested]</li>
+    <li>questName(cityKind==Bombarded,priority=1)-&gt;La [city] [bombarded]</li>
+    <li>questName-&gt;La [city] perdue</li>
+    <li>city-&gt;Cité</li>
+    <li>city-&gt;Ville</li>
+    <li>city-&gt;Métropole</li>
+    <li>toxic-&gt;toxique</li>
+    <li>toxic-&gt;empoisonnée</li>
+    <li>toxic-&gt;irradiée</li>
+    <li>infested-&gt;infestée</li>
+    <li>infested-&gt;grouillante</li>
+    <li>infested-&gt;de la ruche</li>
+    <li>bombarded-&gt;bombardée</li>
+    <li>bombarded-&gt;en flammes</li>
+    <li>bombarded-&gt;brisée</li>
+  </LGE_LostCity.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription(cityKind==Toxic)->You heard rumors of a long-lost city hidden under a plume of toxic fallout.\nMaybe something of value survived among the ruins. [toxicDanger]</li>
+    <li>toxicDanger(toxicCityDanger==Mechanoids)->Rumor has it that mechanoids guard its fallout shelters and roam its streets.</li>
+    <li>toxicDanger(toxicCityDanger==Insects)->Rumor has it that insects have nested in its fallout shelters.</li>
+    <li>questDescription(cityKind==Infested)->You heard rumors of insect-infested city ruins nearby.\nSome loot has probably survived, but one would have to sneak past the insects or exterminate them.</li>
+    <li>questDescription(cityKind==Bombarded)->You notice some strange lights in the sky. A network of orbital beams has started bombarding a nearby area that looks like an ancient city. Maybe there is something left to loot before the bombardment destroys it all.</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [toxicDanger] -->
+  <LGE_LostCity.questDescriptionRules.rulesStrings>
+    <li>questDescription(cityKind==Toxic)-&gt;Vous avez entendu parler d'une cité perdue depuis longtemps, cachée sous un panache de retombées toxiques.\nPeut-être que quelque chose de valeur a survécu parmi les ruines. [toxicDanger]</li>
+    <li>toxicDanger(toxicCityDanger==Mechanoids)-&gt;La rumeur dit que des mécanoïdes gardent ses abris antiretombées et rôdent dans ses rues.</li>
+    <li>toxicDanger(toxicCityDanger==Insects)-&gt;La rumeur dit que des insectes ont fait leur nid dans ses abris antiretombées.</li>
+    <li>questDescription(cityKind==Infested)-&gt;Vous avez entendu parler de ruines d'une cité infestées d'insectes, non loin d'ici.\nUn peu de butin a sans doute survécu, mais il faudrait se faufiler entre les insectes ou les exterminer.</li>
+    <li>questDescription(cityKind==Bombarded)-&gt;Vous remarquez d'étranges lumières dans le ciel. Un réseau de rayons orbitaux a commencé à bombarder une zone proche qui ressemble à une cité antique. Il reste peut-être quelque chose à piller avant que le bombardement ne détruise tout.</li>
+  </LGE_LostCity.questDescriptionRules.rulesStrings>
+
+  <!-- EN: Quest expired: [resolvedQuestName] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <!-- Auto (mémoire de traduction, autre mod : arquebus.morepersonatraits) : à relire -->
+  <LGE_LostCity.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>Quête expirée : [resolvedQuestName]</LGE_LostCity.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: The trail to the lost city has gone cold. The quest [resolvedQuestName] has expired. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <LGE_LostCity.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>La piste de la cité perdue s'est refroidie. La quête [resolvedQuestName] a expiré.</LGE_LostCity.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
+
+  <!-- EN: 
+    <li>questName->The [guarded] Ambrosia</li>
+    <li>questName->Ambrosia [grove]</li>
+    <li>questName->The Addicted [herd]</li>
+    <li>guarded->Guarded</li>
+    <li>guarded->Defended</li>
+    <li>guarded->Wild</li>
+    <li>grove->Grove</li>
+    <li>grove->Sprout</li>
+    <li>grove->Thicket</li>
+    <li>herd->Herd</li>
+    <li>herd->Pack</li>
+    <li>herd->Guardians</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [guarded] [grove] [herd] -->
+  <LGE_AmbrosiaAnimals.questNameRules.rulesStrings>
+    <li>questName-&gt;L'ambroisie [guarded]</li>
+    <li>questName-&gt;[grove] d'ambroisie</li>
+    <li>questName-&gt;[herd]</li>
+    <li>guarded-&gt;gardée</li>
+    <li>guarded-&gt;défendue</li>
+    <li>guarded-&gt;sauvage</li>
+    <li>grove-&gt;Bosquet</li>
+    <li>grove-&gt;Pousse</li>
+    <li>grove-&gt;Fourré</li>
+    <li>herd-&gt;La harde accro</li>
+    <li>herd-&gt;La meute accro</li>
+    <li>herd-&gt;Les gardiens accros</li>
+  </LGE_AmbrosiaAnimals.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription->A large ambrosia grove has sprouted nearby. You heard that it is guarded by [count] [kindLabel], addicted to its fruit and hostile to any intruder.</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [count] [kindLabel] -->
+  <LGE_AmbrosiaAnimals.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;Un grand bosquet d'ambroisie a poussé non loin d'ici. On dit qu'il est gardé par [count] [kindLabel], accros à ses fruits et hostiles à tout intrus.</li>
+  </LGE_AmbrosiaAnimals.questDescriptionRules.rulesStrings>
+
+  <!-- EN: Quest expired: [resolvedQuestName] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <!-- Auto (mémoire de traduction, autre mod : arquebus.morepersonatraits) : à relire -->
+  <LGE_AmbrosiaAnimals.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>Quête expirée : [resolvedQuestName]</LGE_AmbrosiaAnimals.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: Someone else has harvested the ambrosia sprout. The quest [resolvedQuestName] has expired. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <LGE_AmbrosiaAnimals.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>Quelqu'un d'autre a récolté la pousse d'ambroisie. La quête [resolvedQuestName] a expiré.</LGE_AmbrosiaAnimals.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
+
+  <!-- EN: 
+    <li>questName->Ship Reactor Startup</li>
+    <li>questName->The [adjective] Starship</li>
+    <li>questName->[siteFaction_name]'s Starship</li>
+    <li>adjective->Waking</li>
+    <li>adjective->Humming</li>
+    <li>adjective->Guarded</li>
+    <li>adjective->Fortified</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [adjective] [siteFaction_name] -->
+  <LGE_ShipCoreStartup.questNameRules.rulesStrings>
+    <li>questName-&gt;Démarrage d'un réacteur de vaisseau</li>
+    <li>questName-&gt;Le vaisseau [adjective]</li>
+    <li>questName-&gt;Le vaisseau de [siteFaction_name]</li>
+    <li>adjective-&gt;en éveil</li>
+    <li>adjective-&gt;vrombissant</li>
+    <li>adjective-&gt;gardé</li>
+    <li>adjective-&gt;fortifié</li>
+  </LGE_ShipCoreStartup.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription->You detect a massive energy signature. It seems like a ship reactor is starting up somewhere nearby, guarded by [siteFaction_name]. It might attract other enemies too.\n\nThe ship will be defended by at least 30 defenders, 6 mortars and some turrets!</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [siteFaction_name] -->
+  <LGE_ShipCoreStartup.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;Vous détectez une énorme signature énergétique. On dirait qu'un réacteur de vaisseau démarre quelque part non loin, gardé par [siteFaction_name]. Il pourrait aussi attirer d'autres ennemis.\n\nLe vaisseau sera défendu par au moins 30 défenseurs, 6 mortiers et quelques tourelles !</li>
+  </LGE_ShipCoreStartup.questDescriptionRules.rulesStrings>
+
+  <!-- EN: Quest expired: [resolvedQuestName] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <!-- Auto (mémoire de traduction, autre mod : arquebus.morepersonatraits) : à relire -->
+  <LGE_ShipCoreStartup.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>Quête expirée : [resolvedQuestName]</LGE_ShipCoreStartup.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: The ship has left the planet. The quest [resolvedQuestName] has expired. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <LGE_ShipCoreStartup.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>Le vaisseau a quitté la planète. La quête [resolvedQuestName] a expiré.</LGE_ShipCoreStartup.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
+
+  <!-- EN: 
+    <li>questName->The [camp]</li>
+    <li>questName->[asker_nameDef] and the [camp]</li>
+    <li>questName->[breakout] at the [camp]</li>
+    <li>questName->[breakout]</li>
+    <li>camp->Prison Camp</li>
+    <li>camp->Labor Camp</li>
+    <li>camp->Stockade</li>
+    <li>camp->Holding Pen</li>
+    <li>breakout->Jailbreak</li>
+    <li>breakout->Breakout</li>
+    <li>breakout->Rescue Mission</li>
+    <li>breakout->Prison Break</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [camp] [asker_nameDef] [breakout] -->
+  <LGE_PrisonCamp.questNameRules.rulesStrings>
+    <li>questName-&gt;[camp]</li>
+    <li>questName-&gt;[breakout]</li>
+    <li>questName-&gt;[breakout] : [camp]</li>
+    <li>camp-&gt;Le camp de prisonniers</li>
+    <li>camp-&gt;Le camp de travail</li>
+    <li>camp-&gt;La palissade</li>
+    <li>camp-&gt;L'enclos de détention</li>
+    <li>breakout-&gt;Évasion</li>
+    <li>breakout-&gt;Grande évasion</li>
+    <li>breakout-&gt;Mission de sauvetage</li>
+    <li>breakout-&gt;Évasion de prison</li>
+  </LGE_PrisonCamp.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription->[asker_nameFull], [asker_faction_leaderTitle] of [asker_faction_name], has sent us a message. [prisoners_count] of their people are held in a nearby prison camp controlled by [siteFaction_name]:\n\n[prisoners]\n\nThe camp is guarded by [enemiesCount] [enemiesLabel]. [asker_nameDef] is asking us to free them. Break into their cell and free them, or defeat all guards and they will be set free. Freeing them will also improve our relations with [asker_faction_name] by [goodwillReward].[prisonersRelationInfo]</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [asker_nameFull] [asker_faction_leaderTitle] [asker_faction_name] [prisoners_count] [siteFaction_name] [prisoners] [enemiesCount] [enemiesLabel] [asker_nameDef] [goodwillReward] [prisonersRelationInfo] -->
+  <LGE_PrisonCamp.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;[asker_nameFull], [asker_faction_leaderTitle] de [asker_faction_name], nous a envoyé un message. [prisoners_count] des siens sont détenus dans un camp de prisonniers proche, contrôlé par [siteFaction_name] :\n\n[prisoners]\n\nLe camp est gardé par [enemiesCount] [enemiesLabel]. [asker_nameDef] nous demande de les libérer. Entrez dans leur cellule pour les libérer, ou battez tous les gardes et ils seront libérés. Les libérer améliorera aussi nos relations avec [asker_faction_name] de [goodwillReward].[prisonersRelationInfo]</li>
+  </LGE_PrisonCamp.questDescriptionRules.rulesStrings>
+
+  <!-- EN: Quest expired: [resolvedQuestName] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <!-- Auto (mémoire de traduction, autre mod : arquebus.morepersonatraits) : à relire -->
+  <LGE_PrisonCamp.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>Quête expirée : [resolvedQuestName]</LGE_PrisonCamp.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: [siteFaction_name] has taken the prisoners elsewhere. The quest [resolvedQuestName] has expired. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [siteFaction_name] [resolvedQuestName] -->
+  <LGE_PrisonCamp.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>[siteFaction_name] a emmené les prisonniers ailleurs. La quête [resolvedQuestName] a expiré.</LGE_PrisonCamp.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
+
+  <!-- EN: Payment arrived -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <LGE_PrisonCamp.root.nodes.GiveRewards.customLetterLabel.slateRef>Paiement arrivé</LGE_PrisonCamp.root.nodes.GiveRewards.customLetterLabel.slateRef>
+
+  <!-- EN: You have freed the prisoners!\n\nThe payment from [asker_faction_name] has arrived. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [asker_faction_name] -->
+  <LGE_PrisonCamp.root.nodes.GiveRewards.customLetterText.slateRef>Vous avez libéré les prisonniers !\n\nLe paiement de [asker_faction_name] est arrivé.</LGE_PrisonCamp.root.nodes.GiveRewards.customLetterText.slateRef>
+
+  <!-- EN: [asker_faction_royalFavorLabel] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [asker_faction_royalFavorLabel] -->
+  <!-- Auto (mémoire de traduction, autre mod : shunter.bettertradersguild) : à relire -->
+  <LGE_PrisonCamp.root.nodes.GiveRewards.nodeIfChosenPawnSignalUsed.label.slateRef>[asker_faction_royalFavorLabel]</LGE_PrisonCamp.root.nodes.GiveRewards.nodeIfChosenPawnSignalUsed.label.slateRef>
+
+  <!-- EN: These colonists took part in freeing the prisoners for the quest [resolvedQuestName]. [asker_definite] wants to know who should receive the [royalFavorReward_amount] [asker_faction_royalFavorLabel] for this service. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] [asker_definite] [royalFavorReward_amount] [asker_faction_royalFavorLabel] -->
+  <LGE_PrisonCamp.root.nodes.GiveRewards.nodeIfChosenPawnSignalUsed.text.slateRef>Ces colons ont participé à la libération des prisonniers pour la quête [resolvedQuestName]. [asker_definite] veut savoir qui doit recevoir les [royalFavorReward_amount] [asker_faction_royalFavorLabel] pour ce service.</LGE_PrisonCamp.root.nodes.GiveRewards.nodeIfChosenPawnSignalUsed.text.slateRef>
+
+  <!-- EN: Quest failed: [resolvedQuestName] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <!-- Auto (mémoire de traduction, autre mod : shunter.bettertradersguild) : à relire -->
+  <LGE_PrisonCamp.root.nodes.PrisonersLost.node.nodes.Letter.label.slateRef>Quête échouée : [resolvedQuestName]</LGE_PrisonCamp.root.nodes.PrisonersLost.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: None of the prisoners of [asker_faction_name] could be saved. The quest [resolvedQuestName] has ended. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [asker_faction_name] [resolvedQuestName] -->
+  <LGE_PrisonCamp.root.nodes.PrisonersLost.node.nodes.Letter.text.slateRef>Aucun des prisonniers de [asker_faction_name] n'a pu être sauvé. La quête [resolvedQuestName] est terminée.</LGE_PrisonCamp.root.nodes.PrisonersLost.node.nodes.Letter.text.slateRef>
+
+  <!-- EN: Quest failed: [resolvedQuestName] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <!-- Auto (mémoire de traduction, autre mod : shunter.bettertradersguild) : à relire -->
+  <LGE_PrisonCamp.root.nodes.Letter.label.slateRef>Quête échouée : [resolvedQuestName]</LGE_PrisonCamp.root.nodes.Letter.label.slateRef>
+
+  <!-- EN: [askerFaction_name] became hostile to you. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [askerFaction_name] -->
+  <LGE_PrisonCamp.root.nodes.Letter.text.slateRef>[askerFaction_name] vous est devenue hostile.</LGE_PrisonCamp.root.nodes.Letter.text.slateRef>
+
+</LanguageData>

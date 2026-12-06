@@ -1,8 +1,14 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <!-- EN: An ultratech staff threaded with psychic focusing materials. Not only it can fire a powerful magic charge, it can also enhance the wielder's psychic sensitivity and neural heat dissipation, allowing more use of psychic powers. -->
+  <!-- EN: An ultratech staff threaded with psychic focusing materials. Not only it can fire a powerful magic charge, it can also enhance the wielder's psychic sensitivity and neural heat dissipation, allowing more use of psychic powers. \nThis weapon has an onboard persona that can bond to only a single person. The wielder and intelligent weapon can synchronize their reflexes and attack with frightening speed, accuracy, and creativity. Once bonded to a wielder, the weapon's persona will refuse to be wielded by anyone else. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: An ultratech staff threaded with psychic focusing materials. Not only it can fire a powerful magic charge, it can also enhance the wielder's psychic sensitivity and neural heat dissipation, allowing more use of psychic powers. -->
   <VPWE_MeleeWeapon_PsyfocusStaffBladelink.description>Un bâton ultratech parcouru de matériaux de concentration psychique. Il peut non seulement tirer une puissante charge magique, mais aussi accroître la sensibilité psychique et la dissipation de l'échauffement neuronal de son porteur, qui peut ainsi utiliser davantage ses pouvoirs psychiques.</VPWE_MeleeWeapon_PsyfocusStaffBladelink.description>
+
+  <!-- EN: persona eltex staff -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <VPWE_MeleeWeapon_PsyfocusStaffBladelink.verbs.Verb_Shoot.label>bâton d'eltex conscient</VPWE_MeleeWeapon_PsyfocusStaffBladelink.verbs.Verb_Shoot.label>
 
 </LanguageData>
