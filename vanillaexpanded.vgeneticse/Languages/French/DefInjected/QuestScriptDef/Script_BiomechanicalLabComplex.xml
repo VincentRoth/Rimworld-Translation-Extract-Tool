@@ -19,19 +19,19 @@
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [journey] [adjectiveLab] [ruins] -->
   <GR_OpportunitySite_BiomechanicalLab.questNameRules.rulesStrings>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
-    <li>TODO</li>
+    <li>questName(priority=1)-&gt;[journey] [ruins] [adjectiveLab]</li>
+    <li>journey-&gt;Mission au</li>
+    <li>journey-&gt;Exploration du</li>
+    <li>journey-&gt;Enquête sur le</li>
+    <li>journey-&gt;Recherches au</li>
+    <li>adjectiveLab-&gt;mystérieux</li>
+    <li>adjectiveLab-&gt;caché</li>
+    <li>adjectiveLab-&gt;dissimulé</li>
+    <li>adjectiveLab-&gt;secret</li>
+    <li>adjectiveLab-&gt;camouflé</li>
+    <li>ruins-&gt;labo biomécanique</li>
+    <li>ruins-&gt;complexe biomécanique</li>
+    <li>ruins-&gt;site mécanoïde</li>
   </GR_OpportunitySite_BiomechanicalLab.questNameRules.rulesStrings>
 
   <!-- EN: 
@@ -40,7 +40,7 @@
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [map_definite] -->
   <GR_OpportunitySite_BiomechanicalLab.questDescriptionRules.rulesStrings>
-    <li>TODO</li>
+    <li>questDescription(askerIsNull==true)-&gt;La balise de laboratoire biomécanique a réussi à décoder les étranges signaux radio émis par l'étrange puce mécanoïde, révélant les coordonnées d'un complexe de laboratoires non loin de [map_definite]. Ce site semble avoir été mieux caché que les laboratoires abandonnés que nous avons explorés récemment.\n\nLa balise a aussi révélé la fonction d'origine du complexe : infuser aux hybrides parangons des mécanites reconstructrices pour accroître d'une manière ou d'une autre leur puissance. Nous devrions peut-être nous rendre sur le site avec quelques-uns de ces hybrides.</li>
   </GR_OpportunitySite_BiomechanicalLab.questDescriptionRules.rulesStrings>
 
   <!-- EN: Quest expired: [resolvedQuestName] -->
@@ -51,6 +51,6 @@
   <!-- EN: Intercepted communications indicate the biomechanical lab has been scavenged by others. The quest [resolvedQuestName] has expired. -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [resolvedQuestName] -->
-  <GR_OpportunitySite_BiomechanicalLab.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>TODO</GR_OpportunitySite_BiomechanicalLab.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
+  <GR_OpportunitySite_BiomechanicalLab.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>Des communications interceptées indiquent que le laboratoire biomécanique a été pillé par d'autres. La quête [resolvedQuestName] a expiré.</GR_OpportunitySite_BiomechanicalLab.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
 
 </LanguageData>
