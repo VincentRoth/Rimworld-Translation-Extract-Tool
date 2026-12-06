@@ -6,9 +6,9 @@
   <!-- Limite: ~21 car. (EN: 14) max=21 -->
   <DMS_CeramicsPlating.label>plaques de céramique</DMS_CeramicsPlating.label>
 
-  <!-- EN: Disposable ceramic armor that effectively protects the wearer from small arms fire and shrapnel.\n\nAlthough it is an excellent protective armor, it must be completely replaced once damaged. -->
-  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
-  <DMS_CeramicsPlating.description>Un blindage de céramique jetable qui protège efficacement celui qui le porte des tirs d'armes légères et des éclats.\n\nBien qu'excellent, il doit être entièrement remplacé une fois endommagé.</DMS_CeramicsPlating.description>
+  <!-- EN: A disposable armor module whose array of ballistic ceramic plates effectively suppresses the kinetic and thermal erosion damage of bullets and shaped-charge jets, keeping the frame intact.\n\nExcellent protection, but strictly single-use: once damaged, a fresh plate has to be installed. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <DMS_CeramicsPlating.description>Un module de blindage jetable dont l'ensemble de plaques de céramique balistique neutralise efficacement l'énergie cinétique et l'érosion thermique des balles et des jets de charges creuses, préservant l'intégrité du châssis.\n\nUne excellente protection, mais strictement à usage unique : une fois endommagée, il faut installer une plaque neuve.</DMS_CeramicsPlating.description>
 
   <!-- EN: Ceramic Plates -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
@@ -20,9 +20,9 @@
   <!-- Limite: ~23 car. (EN: 16) max=23 -->
   <DMS_ReinforcedFrame.label>châssis renforcé</DMS_ReinforcedFrame.label>
 
-  <!-- EN: A set of tungsteel parts made to replace those prone to wearing down, effectively improving reliability and durability during high-intensity combat. These heavy-duty replacement parts will significantly increase the weight of the mech and affect its speed. -->
-  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
-  <DMS_ReinforcedFrame.description>Un ensemble de pièces en tungsteel destiné à remplacer celles sujettes à l'usure, ce qui améliore efficacement la fiabilité et la durabilité lors de combats intenses. Ces pièces de remplacement renforcées augmentent nettement le poids du mécha et affectent sa vitesse.</DMS_ReinforcedFrame.description>
+  <!-- EN: A highly versatile internal structural reinforcement kit that replaces the wear-prone parts of a mech's skeleton with tungsteel alloy. It effectively improves durability in high-intensity combat and lets the mech keep moving unhindered under suppressing fire, at the cost of a significant increase in weight and a reduction in movement speed. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <DMS_ReinforcedFrame.description>Un kit de renfort structurel interne très polyvalent qui remplace par de l'acier au tungstène les pièces du squelette d'un mécha sujettes à l'usure. Il améliore efficacement la durabilité lors de combats intenses et permet au mécha de continuer à se déplacer sans entrave sous un tir de suppression, au prix d'une forte hausse de poids et d'une vitesse de déplacement réduite.</DMS_ReinforcedFrame.description>
 
   <!-- EN: Reinforced Frame -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
@@ -34,9 +34,9 @@
   <!-- Limite: ~22 car. (EN: 15) max=22 -->
   <DMS_NuclearBattery.label>batterie nucléaire</DMS_NuclearBattery.label>
 
-  <!-- EN: The abundant output of installed nuclear-powered quantum batteries eliminates the need to recharge. The reactor can be overloaded to produce a chain reaction meltdown comparable to an anti-grain warhead. -->
-  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
-  <DMS_NuclearBattery.description>La production abondante des batteries quantiques à propulsion nucléaire installées élimine tout besoin de recharge. Le réacteur peut être surchargé pour produire une fusion en chaîne comparable à une ogive à antimatière.</DMS_NuclearBattery.description>
+  <!-- EN: A simple nuclear fission battery, common in unmanned signal stations and in mechs garrisoning beacons. Six near-critical columns of high-density uranium-235 are integrated with thermocouples and sealed inside a high-strength casing. Its output is enough to keep most models of mech running for hundreds of years, and in an emergency the unit itself can be turned into a one-shot nuclear bomb. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <DMS_NuclearBattery.description>Une simple batterie à fission nucléaire, courante dans les stations de signal sans équipage et chez les méchas qui gardent les balises. Six colonnes quasi critiques d'uranium 235 haute densité sont intégrées à des thermocouples et scellées dans un boîtier haute résistance. Sa puissance suffit à faire fonctionner la plupart des modèles de méchas pendant des centaines d'années, et en cas d'urgence, l'unité elle-même peut être transformée en bombe nucléaire à usage unique.</DMS_NuclearBattery.description>
 
   <!-- EN: Nuclear Battery -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
@@ -48,37 +48,65 @@
   <!-- Limite: ~23 car. (EN: 16) max=23 -->
   <DMS_SyntheticTendon.label>tendon synthétique</DMS_SyntheticTendon.label>
 
-  <!-- EN: Biosynthetic muscles attached on the outer layer of mechanical limbs. Synthetic tendons effectively increase output at the cost of additional energy consumption. -->
-  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
-  <DMS_SyntheticTendon.description>Des muscles biosynthétiques fixés sur la couche externe des membres mécaniques. Les tendons synthétiques augmentent efficacement la puissance, au prix d'une consommation d'énergie supplémentaire.</DMS_SyntheticTendon.description>
+  <!-- EN: Artificial biosynthetic tendons installed at the load-bearing points of a mech's legs, drawing power from the mech's energy supply through an external interface. They effectively increase joint output, but also increase energy consumption. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <DMS_SyntheticTendon.description>Des tendons artificiels biosynthétiques installés aux points porteurs des jambes d'un mécha, alimentés par la source d'énergie du mécha via une interface externe. Ils augmentent efficacement la puissance des articulations, mais aussi la consommation d'énergie.</DMS_SyntheticTendon.description>
 
   <!-- EN: Synthetic Tendon -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
   <!-- Limite: ~23 car. (EN: 16) max=23 -->
   <DMS_SyntheticTendon.labelNoun>Tendon synthétique</DMS_SyntheticTendon.labelNoun>
 
+  <!-- EN: Command Coprocessor -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <DMS_CommandCoprocessor.label>coprocesseur de commandement</DMS_CommandCoprocessor.label>
+
+  <!-- EN: An auxiliary processing board wired into the core processor. It offloads signal multiplexing and unit bookkeeping from the main processor, increasing the automatroid's control bandwidth at the cost of slightly higher energy consumption. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <DMS_CommandCoprocessor.description>Une carte de traitement auxiliaire reliée au processeur central. Elle décharge le processeur principal du multiplexage des signaux et de la gestion des unités, ce qui augmente la bande passante de contrôle de l'automatroïde au prix d'une consommation d'énergie un peu plus élevée.</DMS_CommandCoprocessor.description>
+
+  <!-- EN: Command Coprocessor -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <DMS_CommandCoprocessor.labelNoun>coprocesseur de commandement</DMS_CommandCoprocessor.labelNoun>
+
   <!-- EN: Heavy Hydraulic Frame -->
   <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
   <!-- Limite: ~30 car. (EN: 21) max=30 -->
   <DMS_TB_HeavyHydraulicFrame.label>châssis hydraulique lourd</DMS_TB_HeavyHydraulicFrame.label>
 
-  <!-- EN: A heavy hydraulic module and power pack for bipedal mechs to gain the capability to lift heavier objects or mount heavy weapons. -->
-  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
-  <DMS_TB_HeavyHydraulicFrame.description>Un module hydraulique lourd et un bloc d'alimentation permettant aux méchas bipèdes de soulever des objets plus lourds ou de monter des armes lourdes.</DMS_TB_HeavyHydraulicFrame.description>
+  <!-- EN: An external hydraulic skeleton and power pack for heavy bipedal mechs - essentially an exoskeleton system built for mechs. It gives a heavy mech a much larger combat load capacity and allows superheavy weapons to be mounted, at the cost of a significant increase in weight and a reduction in movement speed. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <DMS_TB_HeavyHydraulicFrame.description>Un squelette hydraulique externe et un bloc d'alimentation pour méchas bipèdes lourds : en somme, un système d'exosquelette conçu pour les méchas. Il donne à un mécha lourd une capacité de charge de combat bien plus grande et permet de monter des armes superlourdes, au prix d'une forte hausse de poids et d'une vitesse de déplacement réduite.</DMS_TB_HeavyHydraulicFrame.description>
 
   <!-- EN: Heavy Hydraulic Frame -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
   <!-- Limite: ~30 car. (EN: 21) max=30 -->
   <DMS_TB_HeavyHydraulicFrame.labelNoun>Châssis hydraulique lourd</DMS_TB_HeavyHydraulicFrame.labelNoun>
 
+  <!-- EN: Recoilless Rifle Rack -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <DMS_BF_RecoillessRifle.label>râtelier de canons sans recul</DMS_BF_RecoillessRifle.label>
+
+  <!-- EN: A pair of 65mm recoilless tubes mounted on the side pylons and tied into the frame's fire control chain, reloaded from the frame's carried stores between engagements.\n\nThe shaped-charge warhead punches through armor and fortification that the frame's own weapon cannot touch, though the jet goes into a single narrow channel and anything standing beside the point of impact walks away. The mass hanging on the pylons costs the frame walking pace, dodging room and cargo allowance. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <DMS_BF_RecoillessRifle.description>Une paire de tubes sans recul de 65 mm montés sur les pylônes latéraux et reliés à la chaîne de conduite de tir du châssis, rechargés entre les engagements à partir des réserves portées par le châssis.\n\nL'ogive à charge creuse perce les blindages et les fortifications que l'arme du châssis ne peut entamer, mais le jet se concentre dans un seul canal étroit et ce qui se trouve à côté du point d'impact s'en sort indemne. La masse accrochée aux pylônes coûte au châssis en vitesse de marche, en esquive et en capacité de charge.</DMS_BF_RecoillessRifle.description>
+
+  <!-- EN: Recoilless Rifle Rack -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <DMS_BF_RecoillessRifle.labelNoun>râtelier de canons sans recul</DMS_BF_RecoillessRifle.labelNoun>
+
   <!-- EN: Extended Cargo Rack -->
   <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
   <!-- Limite: ~27 car. (EN: 19) max=27 -->
   <DMS_BF_ExtendCargo.label>rack de fret étendu</DMS_BF_ExtendCargo.label>
 
-  <!-- EN: Side mounted cargo racks suitable for battle frame pylons. The racks increase the carrying capacity of battle frame and their variants. -->
-  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
-  <DMS_BF_ExtendCargo.description>Des racks de fret montés sur le côté, adaptés aux pylônes de l'Ami de bataille. Les racks augmentent la capacité de charge de l'Ami de bataille et de ses variantes.</DMS_BF_ExtendCargo.description>
+  <!-- EN: A metal cargo box mounted on the battle frame's side pylons, commonly used for long-range transport in mountainous terrain and by frontline supply squads to improve hauling efficiency. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <DMS_BF_ExtendCargo.description>Une caisse de fret métallique montée sur les pylônes latéraux du châssis de combat, couramment utilisée pour le transport longue distance en terrain montagneux et par les escouades de ravitaillement de première ligne pour améliorer l'efficacité du transport.</DMS_BF_ExtendCargo.description>
 
   <!-- EN: Extended Cargo Rack -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->

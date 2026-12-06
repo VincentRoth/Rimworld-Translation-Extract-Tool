@@ -24,8 +24,8 @@
   <!-- Limite: ~32 car. (EN: 23) max=32 -->
   <DMS_Call_TributeCollector.label>appeler l'agence de recrutement</DMS_Call_TributeCollector.label>
 
-  <!-- EN: Call for a group of recruitment agency to transfer prisoners of war to the Colonial fleet. -->
-  <!-- Contexte: Description / infobulle - longueur libre -->
+  <!-- EN: Call for a recruitment agency team to transfer prisoners of war to the Colonial Fleet. -->
+  <!-- Contexte: Description / infobulle - longueur libre | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
   <DMS_Call_TributeCollector.description>Appelle une équipe de l'agence de recrutement pour transférer des prisonniers de guerre à la flotte coloniale.</DMS_Call_TributeCollector.description>
 
   <!-- EN: Combat Supply Drop -->
@@ -33,13 +33,13 @@
   <!-- Limite: ~26 car. (EN: 18) max=26 -->
   <DMS_CombatDrop.label>largage de combat</DMS_CombatDrop.label>
 
-  <!-- EN: Call for a drop of combat supplies. -->
-  <!-- Contexte: Description / infobulle - longueur libre -->
-  <DMS_CombatDrop.description>Demande un largage de matériel de combat.</DMS_CombatDrop.description>
+  <!-- EN: Call for a drop of standard combat supplies to your current area. -->
+  <!-- Contexte: Description / infobulle - longueur libre | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <DMS_CombatDrop.description>Demande un largage de matériel de combat standard dans votre zone actuelle.</DMS_CombatDrop.description>
 
-  <!-- EN: Logistic Supply Drop -->
-  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
-  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <!-- EN: Logistics Supply Drop -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
   <DMS_LogiDrop.label>largage de ravitaillement</DMS_LogiDrop.label>
 
   <!-- EN: Call for a drop of 20 survival packs, 8 medicine and 4 components. -->
@@ -60,9 +60,9 @@
   <!-- Limite: ~25 car. (EN: 17) max=25 -->
   <DMS_Bandwidth.label>soutien en bande passante</DMS_Bandwidth.label>
 
-  <!-- EN: Apply for access to the orbital bandwidth support network, increasing the amount of mechanoid bandwidth available to the user based on their applicant's title. This support will be available unless death or defection occurs. -->
-  <!-- Contexte: Description / infobulle - longueur libre -->
-  <DMS_Bandwidth.description>Demande l'accès au réseau orbital de soutien en bande passante, ce qui augmente la bande passante mécanoïde disponible pour l'utilisateur selon son titre de demandeur. Ce soutien reste disponible jusqu'à la mort ou la défection.</DMS_Bandwidth.description>
+  <!-- EN: Apply for the access of orbital bandwidth support, the amount of bandwidth is dependent on the applicant's current title. This support will be valid unless death or defection occurs on the applicant. -->
+  <!-- Contexte: Description / infobulle - longueur libre | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <DMS_Bandwidth.description>Demande l'accès au soutien orbital en bande passante ; la quantité de bande passante dépend du titre actuel du demandeur. Ce soutien reste valable jusqu'à la mort ou la défection du demandeur.</DMS_Bandwidth.description>
 
   <!-- EN: Construction Material Drop -->
   <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
@@ -78,17 +78,17 @@
   <!-- Limite: ~30 car. (EN: 21) max=30 -->
   <DMS_GearDrop.label>largage d'équipement de combat</DMS_GearDrop.label>
 
-  <!-- EN: Call for a  set of combat supplies and emergency equipment. -->
-  <!-- Contexte: Description / infobulle - longueur libre -->
-  <DMS_GearDrop.description>Demande un ensemble de fournitures de combat et d'équipement d'urgence.</DMS_GearDrop.description>
+  <!-- EN: Call for a combat supply drop for a combatant, including a set of tactical armor and some emergency gear. -->
+  <!-- Contexte: Description / infobulle - longueur libre | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <DMS_GearDrop.description>Demande un largage de fournitures de combat pour un combattant, avec un ensemble d'armure tactique et du matériel d'urgence.</DMS_GearDrop.description>
 
   <!-- EN: Components Drop -->
   <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
   <!-- Limite: ~22 car. (EN: 15) max=22 -->
   <DMS_CompDrop.label>largage de composants</DMS_CompDrop.label>
 
-  <!-- EN: Call for a drop of stamped components and wetware computers. -->
-  <!-- Contexte: Description / infobulle - longueur libre -->
+  <!-- EN: Call for a drop of stamp components and wetware computer. -->
+  <!-- Contexte: Description / infobulle - longueur libre | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
   <DMS_CompDrop.description>Demande un largage de composants emboutis et d'ordinateurs wetware.</DMS_CompDrop.description>
 
   <!-- EN: Call Worker Team -->
@@ -96,54 +96,63 @@
   <!-- Limite: ~23 car. (EN: 16) max=23 -->
   <DMS_WorkerTeam.label>équipe d'ouvriers</DMS_WorkerTeam.label>
 
-  <!-- EN: Call for a group of 4 workers to assist you for 6 days. These workers can only do general labor tasks and can be controlled as though they were your own colonists. You are required to keep them safe. -->
-  <!-- Contexte: Description / infobulle - longueur libre -->
-  <DMS_WorkerTeam.description>Appelle un groupe de 4 ouvriers pour vous aider pendant 6 jours. Ces ouvriers ne peuvent faire que des tâches générales et peuvent être commandés comme vos propres colons. Vous devez veiller à leur sécurité.</DMS_WorkerTeam.description>
+  <!-- EN: Call for a group of 4 workers to assist you for 6 days. These workers can only do general labor tasks. You can control them as though they were your own colonists. You are required to keep them safe. -->
+  <!-- Contexte: Description / infobulle - longueur libre | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <DMS_WorkerTeam.description>Appelle un groupe de 4 ouvriers pour vous aider pendant 6 jours. Ces ouvriers ne peuvent faire que des tâches générales. Vous pouvez les commander comme vos propres colons. Vous devez veiller à leur sécurité.</DMS_WorkerTeam.description>
 
-  <!-- EN: Call a Large Worker Group -->
-  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
-  <!-- Limite: ~35 car. (EN: 25) max=35 -->
-  <DMS_WorkerGroup.label>appeler un grand groupe d'ouvriers</DMS_WorkerGroup.label>
+  <!-- EN: Call Worker Group -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <DMS_WorkerGroup.label>appeler un groupe d'ouvriers</DMS_WorkerGroup.label>
 
-  <!-- EN: Call for a group of 8 workers to assist you for 6 days. These workers can only do general labor tasks and can be controlled as though they were your own colonists. You are required to keep them safe. -->
-  <!-- Contexte: Description / infobulle - longueur libre -->
-  <DMS_WorkerGroup.description>Appelle un groupe de 8 ouvriers pour vous aider pendant 6 jours. Ces ouvriers ne peuvent faire que des tâches générales et peuvent être commandés comme vos propres colons. Vous devez veiller à leur sécurité.</DMS_WorkerGroup.description>
+  <!-- EN: Call for a group of 8 workers to assist you for 6 days. These workers can only do general labor tasks. You can control them as though they were your own colonists. You are required to keep them safe. -->
+  <!-- Contexte: Description / infobulle - longueur libre | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <DMS_WorkerGroup.description>Appelle un groupe de 8 ouvriers pour vous aider pendant 6 jours. Ces ouvriers ne peuvent faire que des tâches générales. Vous pouvez les commander comme vos propres colons. Vous devez veiller à leur sécurité.</DMS_WorkerGroup.description>
 
   <!-- EN: Supply Cargo Mech -->
   <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
   <!-- Limite: ~25 car. (EN: 17) max=25 -->
   <DMS_CargoMech.label>fournir un mécha cargo</DMS_CargoMech.label>
 
-  <!-- EN: Request a cargo lifter mech be sent to your location. -->
-  <!-- Contexte: Description / infobulle - longueur libre -->
-  <DMS_CargoMech.description>Demande l'envoi d'un mécha élévateur de fret à votre position.</DMS_CargoMech.description>
+  <!-- EN: Apply for a Cargo Lifter mech that will belong to your side. -->
+  <!-- Contexte: Description / infobulle - longueur libre | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <DMS_CargoMech.description>Demande un mécha élévateur de fret qui rejoindra votre camp.</DMS_CargoMech.description>
 
-  <!-- EN: Call for a Logistic Recruit -->
-  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
-  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <!-- EN: Call Logistics Recruit -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
   <DMS_Join_Logistic.label>appeler une recrue logistique</DMS_Join_Logistic.label>
 
-  <!-- EN: Request a worker whose life is now yours. -->
-  <!-- Contexte: Description / infobulle - longueur libre -->
-  <DMS_Join_Logistic.description>Demande un ouvrier dont la vie vous appartient désormais.</DMS_Join_Logistic.description>
+  <!-- EN: Apply for a worker whose life is yours to command from here on out. -->
+  <!-- Contexte: Description / infobulle - longueur libre | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <DMS_Join_Logistic.description>Demande un ouvrier dont la vie est désormais à vos ordres.</DMS_Join_Logistic.description>
 
-  <!-- EN: Combat Supply Mech -->
-  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- EN: Supply Combat Mech -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
   <!-- Limite: ~26 car. (EN: 18) max=26 -->
-  <DMS_CombatMech.label>mécha de soutien de combat</DMS_CombatMech.label>
+  <DMS_CombatMech.label>mécha de combat de soutien</DMS_CombatMech.label>
 
-  <!-- EN: Request a battle friend mech. -->
-  <!-- Contexte: Description / infobulle - longueur libre -->
-  <DMS_CombatMech.description>Demande un mécha ami de bataille.</DMS_CombatMech.description>
+  <!-- EN: Apply for a Battle Friend mech to belong to your side. -->
+  <!-- Contexte: Description / infobulle - longueur libre | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <DMS_CombatMech.description>Demande un mécha ami de bataille qui rejoindra votre camp.</DMS_CombatMech.description>
 
   <!-- EN: Call Combatant Recruit -->
   <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
   <!-- Limite: ~31 car. (EN: 22) max=31 -->
   <DMS_Join_Combat.label>appeler une recrue combattante</DMS_Join_Combat.label>
 
-  <!-- EN: Request a solider who will join your colony. -->
+  <!-- EN: Apply for a combatant whose life is yours to command from here on out. -->
+  <!-- Contexte: Description / infobulle - longueur libre | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <DMS_Join_Combat.description>Demande un combattant dont la vie est désormais à vos ordres.</DMS_Join_Combat.description>
+
+  <!-- EN: Request mobile crew lifter -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <DMS_Call_MobileLifter.label>demander un lanceur d'équipage mobile</DMS_Call_MobileLifter.label>
+
+  <!-- EN: Request a fully fuelled mobile crew lifter to be dropped at a chosen spot and owned directly by your colony. It can fly out once with its platform and once more as a return pod. -->
   <!-- Contexte: Description / infobulle - longueur libre -->
-  <DMS_Join_Combat.description>Demande un soldat qui rejoindra votre colonie.</DMS_Join_Combat.description>
+  <DMS_Call_MobileLifter.description>Demande le largage, à l'endroit choisi, d'un lanceur d'équipage mobile au plein de carburant, appartenant directement à votre colonie. Il peut décoller une fois avec sa plateforme, puis une fois encore comme capsule de retour.</DMS_Call_MobileLifter.description>
 
   <!-- EN: Request shuttle reward -->
   <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
@@ -159,9 +168,9 @@
   <!-- Limite: ~28 car. (EN: 20) max=28 -->
   <DMS_Squad_RC.label>soutien antiémeute</DMS_Squad_RC.label>
 
-  <!-- EN: Call for a group of 4 riot control units to aid you in quelling a prison outbreak or raid. -->
-  <!-- Contexte: Description / infobulle - longueur libre -->
-  <DMS_Squad_RC.description>Appelle un groupe de 4 unités antiémeute pour vous aider à mater une évasion ou un raid de prison.</DMS_Squad_RC.description>
+  <!-- EN: Call for a group of 4 riot control units to aid you in stopping a prison outbreak. -->
+  <!-- Contexte: Description / infobulle - longueur libre | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <DMS_Squad_RC.description>Appelle un groupe de 4 unités antiémeute pour vous aider à mater une évasion de prisonniers.</DMS_Squad_RC.description>
 
   <!-- EN: Urban Combat Support -->
   <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
@@ -172,58 +181,58 @@
   <!-- Contexte: Description / infobulle - longueur libre -->
   <DMS_Squad_UC.description>Appelle un groupe de 4 unités de combat urbain pour vous aider lors d'un raid ou de la défense de la colonie.</DMS_Squad_UC.description>
 
-  <!-- EN: Request Combat Support -->
-  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
-  <!-- Limite: ~31 car. (EN: 22) max=31 -->
-  <DMS_Platoon_MT.label>demander un soutien de combat</DMS_Platoon_MT.label>
+  <!-- EN: Call Squad Support -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <DMS_Platoon_MT.label>appeler un soutien d'escouade</DMS_Platoon_MT.label>
 
   <!-- EN: Call for a squad of soldiers to aid you in battle. -->
   <!-- Contexte: Description / infobulle - longueur libre -->
   <DMS_Platoon_MT.description>Appelle une escouade de soldats pour vous aider au combat.</DMS_Platoon_MT.description>
 
-  <!-- EN: Request Heavy Unit Reinforcement -->
-  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
-  <!-- Limite: ~44 car. (EN: 32) max=44 -->
-  <DMS_Platoon_AC.label>demander des renforts lourds</DMS_Platoon_AC.label>
+  <!-- EN: Call Heavy Unit Support -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <DMS_Platoon_AC.label>appeler un soutien d'unités lourdes</DMS_Platoon_AC.label>
 
-  <!-- EN: Request 4 heavy Automatroids to aid you in battle. -->
-  <!-- Contexte: Description / infobulle - longueur libre -->
-  <DMS_Platoon_AC.description>Demande 4 automatroïdes lourds pour vous aider au combat.</DMS_Platoon_AC.description>
+  <!-- EN: Call down 4 Heavy Automatroids to aid you in battle. -->
+  <!-- Contexte: Description / infobulle - longueur libre | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <DMS_Platoon_AC.description>Fait venir 4 automatroïdes lourds pour vous aider au combat.</DMS_Platoon_AC.description>
 
   <!-- EN: Call Aerodrone Strike -->
   <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
   <!-- Limite: ~30 car. (EN: 21) max=30 -->
   <DMS_CallOrbitalStrike.label>appeler une frappe d'aérodrone</DMS_CallOrbitalStrike.label>
 
-  <!-- EN: Request a precision single-impact aerodrone strike at a targeted position. -->
-  <!-- Contexte: Description / infobulle - longueur libre -->
-  <DMS_CallOrbitalStrike.description>Demande une frappe de précision à impact unique d'un aérodrone sur une position ciblée.</DMS_CallOrbitalStrike.description>
+  <!-- EN: Call a single-impact aerodrone strike on a target position. -->
+  <!-- Contexte: Description / infobulle - longueur libre | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <DMS_CallOrbitalStrike.description>Appelle une frappe d'aérodrone à impact unique sur une position ciblée.</DMS_CallOrbitalStrike.description>
 
   <!-- EN: Call Aerodrone Salvo -->
   <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
   <!-- Limite: ~28 car. (EN: 20) max=28 -->
   <DMS_CallOrbitalSalvo.label>salve d'aérodrones</DMS_CallOrbitalSalvo.label>
 
-  <!-- EN: Request a salvo of aerodrone strikes around a target position. -->
-  <!-- Contexte: Description / infobulle - longueur libre -->
-  <DMS_CallOrbitalSalvo.description>Demande une salve de frappes d'aérodrones autour d'une position ciblée.</DMS_CallOrbitalSalvo.description>
+  <!-- EN: Call a salvo of aerodrone strikes around a target position. -->
+  <!-- Contexte: Description / infobulle - longueur libre | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <DMS_CallOrbitalSalvo.description>Appelle une salve de frappes d'aérodrones autour d'une position ciblée.</DMS_CallOrbitalSalvo.description>
 
   <!-- EN: Call Transport Shuttle -->
   <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
   <!-- Limite: ~31 car. (EN: 22) max=31 -->
   <DMS_CallTransportShuttle.label>appeler une navette</DMS_CallTransportShuttle.label>
 
-  <!-- EN: Request a shuttle for your own use. It will transport colonists, items, and animals anywhere you'd like within 70 world tiles. -->
-  <!-- Contexte: Description / infobulle - longueur libre -->
-  <DMS_CallTransportShuttle.description>Demande une navette pour votre usage personnel. Elle transportera colons, objets et animaux où vous le souhaitez, dans un rayon de 70 cases du monde.</DMS_CallTransportShuttle.description>
+  <!-- EN: Call a shuttle for your own use. It will transport colonists, items, and animals anywhere you like within 70 world tiles. -->
+  <!-- Contexte: Description / infobulle - longueur libre | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <DMS_CallTransportShuttle.description>Appelle une navette pour votre usage personnel. Elle transportera colons, objets et animaux où vous le souhaitez, dans un rayon de 70 cases du monde.</DMS_CallTransportShuttle.description>
 
-  <!-- EN: call dragoon support -->
-  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- EN: Call dragoon support -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
   <!-- Limite: ~28 car. (EN: 20) max=28 -->
-  <DMS_Platoon_MD.label>appui de dragoons</DMS_Platoon_MD.label>
+  <DMS_Platoon_MD.label>appeler un soutien de dragoons</DMS_Platoon_MD.label>
 
-  <!-- EN: Call a squad of mobile dragoons to aid you in battle. -->
-  <!-- Contexte: Description / infobulle - longueur libre -->
-  <DMS_Platoon_MD.description>Appelle une escouade de dragoons mobiles en renfort au combat.</DMS_Platoon_MD.description>
+  <!-- EN: Call three PV-8 "Cyclops" dragoons of the colonial army to aid you in a raid or colony defense. -->
+  <!-- Contexte: Description / infobulle - longueur libre | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <DMS_Platoon_MD.description>Appelle trois dragoons PV-8 « Cyclope » de l'armée coloniale pour vous aider lors d'un raid ou pour défendre la colonie.</DMS_Platoon_MD.description>
 
 </LanguageData>

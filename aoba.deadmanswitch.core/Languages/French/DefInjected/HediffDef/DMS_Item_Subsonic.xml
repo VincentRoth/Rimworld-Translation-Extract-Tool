@@ -1,0 +1,87 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: infrasonic trauma -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <DMS_SubsonicTrauma.label>traumatisme infrasonore</DMS_SubsonicTrauma.label>
+
+  <!-- EN: Tuned infrasound has set this creature's inner ear and viscera resonating. It causes nausea, disorientation and deep, diffuse pain that no wound explains. The keener a creature's hearing, the harder it is hit; a deaf creature is unaffected. Repeated exposure stacks up quickly, and at its worst the pain alone is enough to cause shock.\n\nThe effect fades on its own within a couple of hours. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <DMS_SubsonicTrauma.description>Des infrasons accordés font résonner l'oreille interne et les viscères de cette créature. Ils provoquent nausées, désorientation et une douleur profonde et diffuse qu'aucune blessure n'explique. Plus l'ouïe d'une créature est fine, plus elle est touchée ; une créature sourde n'est pas affectée. Les expositions répétées s'accumulent vite et, au pire, la douleur suffit à elle seule à provoquer un choc.\n\nL'effet se dissipe de lui-même en quelques heures.</DMS_SubsonicTrauma.description>
+
+  <!-- EN: discomfort -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <DMS_SubsonicTrauma.stages.discomfort.label>inconfort</DMS_SubsonicTrauma.stages.discomfort.label>
+
+  <!-- EN: disoriented -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <DMS_SubsonicTrauma.stages.disoriented.label>désorientation</DMS_SubsonicTrauma.stages.disoriented.label>
+
+  <!-- EN: agonizing -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <DMS_SubsonicTrauma.stages.agonizing.label>atroce</DMS_SubsonicTrauma.stages.agonizing.label>
+
+  <!-- EN: infrasonic trauma -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <DMS_SubsonicTrauma.labelNoun>traumatisme infrasonore</DMS_SubsonicTrauma.labelNoun>
+
+  <!-- EN: {0} in the {1} -->
+  <!-- Contexte: HediffDef : nom joli (journal de soins) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <DMS_InfrasoundRupture.labelNounPretty>{0} dans {1}</DMS_InfrasoundRupture.labelNounPretty>
+
+  <!-- EN: infrasonic rupture -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <DMS_InfrasoundRupture.label>rupture infrasonore</DMS_InfrasoundRupture.label>
+
+  <!-- EN: an infrasonic rupture -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <DMS_InfrasoundRupture.labelNoun>une rupture infrasonore</DMS_InfrasoundRupture.labelNoun>
+
+  <!-- EN: Tissue torn apart from the inside by resonating infrasound. Left untreated, it can scar into permanent hearing loss. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <DMS_InfrasoundRupture.description>Des tissus déchirés de l'intérieur par des infrasons en résonance. Sans soins, la blessure peut cicatriser en perte auditive permanente.</DMS_InfrasoundRupture.description>
+
+  <!-- EN: treated -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <DMS_InfrasoundRupture.comps.HediffComp_TendDuration.labelTendedWell>soignée</DMS_InfrasoundRupture.comps.HediffComp_TendDuration.labelTendedWell>
+
+  <!-- EN: treated -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <DMS_InfrasoundRupture.comps.HediffComp_TendDuration.labelTendedWellInner>soignée</DMS_InfrasoundRupture.comps.HediffComp_TendDuration.labelTendedWellInner>
+
+  <!-- EN: repaired -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <DMS_InfrasoundRupture.comps.HediffComp_TendDuration.labelSolidTendedWell>réparée</DMS_InfrasoundRupture.comps.HediffComp_TendDuration.labelSolidTendedWell>
+
+  <!-- EN: infrasonic scarring -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <DMS_InfrasoundRupture.comps.HediffComp_GetsPermanent.permanentLabel>cicatrice infrasonore</DMS_InfrasoundRupture.comps.HediffComp_GetsPermanent.permanentLabel>
+
+  <!-- EN: Ruptured -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <DMS_InfrasoundRupture.injuryProps.destroyedLabel>Rompu</DMS_InfrasoundRupture.injuryProps.destroyedLabel>
+
+  <!-- EN: infrasonic module -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <DMS_SubsonicModule.label>module infrasonore</DMS_SubsonicModule.label>
+
+  <!-- EN: A tuned infrasound emitter array mounted on the hull. It lets the mech release a burst of infrasound that wracks nearby living enemies with pain and panic. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <DMS_SubsonicModule.description>Un réseau d'émetteurs d'infrasons accordés monté sur la coque. Il permet au mécha de libérer une salve d'infrasons qui accable de douleur et de panique les ennemis vivants proches.</DMS_SubsonicModule.description>
+
+  <!-- EN: infrasonic module -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <DMS_SubsonicModule.labelNoun>module infrasonore</DMS_SubsonicModule.labelNoun>
+
+</LanguageData>

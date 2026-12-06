@@ -10,6 +10,15 @@
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
   <DMSE_MicrogravityFacility.description>Une machine de fabrication additive extrêmement sophistiquée conçue pour l'usinage à l'échelle nanométrique tout en répondant aux exigences d'environnements de production extrêmes. Elle peut produire avec une précision exceptionnelle même en microgravité, dans le vide, sous ultra-haute pression et à des températures extrêmes.</DMSE_MicrogravityFacility.description>
 
+  <!-- EN: grav isolator -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <DMSE_GravIsolator.label>isolateur gravitationnel</DMSE_GravIsolator.label>
+
+  <!-- EN: An ultratech device built around a gravcore. It wraps the work area of a linked production building in a sealed graviton null-field, holding the workpiece in simulated microgravity and hard vacuum regardless of the surrounding environment.\n\nWhile powered, linked production buildings ignore the vacuum and microgravity requirements of their recipes and gain +10% work speed. Each production building can link to one grav isolator. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMSE_GravIsolator.description>Un appareil ultratechnologique construit autour d'un cœur à graviton. Il enveloppe la zone de travail d'un bâtiment de production relié dans un champ nul de gravitons étanche, qui maintient la pièce travaillée en microgravité simulée et dans un vide poussé, quel que soit l'environnement.\n\nTant qu'il est alimenté, les bâtiments de production reliés ignorent les exigences de vide et de microgravité de leurs recettes et gagnent +10 % de vitesse de travail. Chaque bâtiment de production peut être relié à un seul isolateur gravitationnel.</DMSE_GravIsolator.description>
+
   <!-- EN: Graphene bio-reactor -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->

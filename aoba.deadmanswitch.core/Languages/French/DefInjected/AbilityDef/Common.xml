@@ -6,9 +6,9 @@
   <!-- Limite: ~22 car. (EN: 17) max=22 -->
   <DMS_FlashLauncher.label>barrage de flashbangs</DMS_FlashLauncher.label>
 
-  <!-- EN: Launch an indirect-fired flashbang to stun the enemy. -->
-  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
-  <DMS_FlashLauncher.description>Lance une grenade flash-bang à tir indirect pour étourdir l'ennemi.</DMS_FlashLauncher.description>
+  <!-- EN: Fires a flashbang grenade from a launcher tube, briefly blinding every enemy in the target area. A very useful active module for covering a safe withdrawal or letting squadmates push an assault. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <DMS_FlashLauncher.description>Tire une grenade flash-bang depuis un tube lanceur, aveuglant brièvement tous les ennemis de la zone visée. Un module actif très utile pour couvrir un repli en sécurité ou permettre aux équipiers de pousser un assaut.</DMS_FlashLauncher.description>
 
   <!-- EN: Particle Smoke Barrage -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
@@ -19,14 +19,14 @@
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
   <DMS_SmokeLauncher.description>Lance un écran de fumée antiparticules pour brouiller les munitions chargées entrantes.</DMS_SmokeLauncher.description>
 
-  <!-- EN: Launch Missile -->
-  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
-  <!-- Limite: ~22 car. (EN: 14) max=22 -->
-  <DMS_MissileLauncher.label>lancer un missile</DMS_MissileLauncher.label>
+  <!-- EN: Top-Attack Missile -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <!-- Limite: ~22 car. (EN: 18) max=22 -->
+  <DMS_MissileLauncher.label>missile à attaque par le haut</DMS_MissileLauncher.label>
 
-  <!-- EN: Launch a long range guided missile with a high explosive payload. -->
-  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
-  <DMS_MissileLauncher.description>Lance un missile guidé longue portée à charge hautement explosive.</DMS_MissileLauncher.description>
+  <!-- EN: Launch a guided missile that arcs in from long range and strikes the target from above. Extremely lethal, but it takes some time to reload. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <DMS_MissileLauncher.description>Lance un missile guidé qui arrive en cloche depuis une longue distance et frappe la cible par le dessus. Extrêmement meurtrier, mais long à recharger.</DMS_MissileLauncher.description>
 
   <!-- EN: Bionic Longjump -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
@@ -46,9 +46,9 @@
   <!-- Limite: ~22 car. (EN: 11) max=22 -->
   <DMS_RepairMode.label>autoréparation</DMS_RepairMode.label>
 
-  <!-- EN: Initialize self-repair mode to rebuild missing parts, all sensors will temporarily be disabled to prevent electrical damage. -->
-  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
-  <DMS_RepairMode.description>Lance le mode d'autoréparation pour reconstruire les pièces manquantes ; tous les capteurs sont temporairement désactivés pour éviter des dommages électriques.</DMS_RepairMode.description>
+  <!-- EN: Initiates a self-repair protocol that uses electro-responsive memory alloy to rebuild damaged mechanical parts. All sensors are temporarily disabled to prevent secondary damage during the repair process.\n\nNote that for a badly damaged unit, initiating this protocol carries some risk of shutdown. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <DMS_RepairMode.description>Lance un protocole d'autoréparation qui utilise un alliage à mémoire électroréactif pour reconstruire les pièces mécaniques endommagées. Tous les capteurs sont temporairement désactivés pour éviter des dégâts secondaires pendant la réparation.\n\nPour une unité gravement endommagée, lancer ce protocole comporte un certain risque d'arrêt.</DMS_RepairMode.description>
 
   <!-- EN: initialize self-repair mode -->
   <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) -->
@@ -59,9 +59,9 @@
   <!-- Limite: ~22 car. (EN: 16) max=22 -->
   <DMS_NuclearOverload.label>surcharge de fission</DMS_NuclearOverload.label>
 
-  <!-- EN: In order to avoid catastrophic environmental pollution or capture by the enemy, the fission battery can be manually forced into a meltdown. \n\nA meltdown will cause all unreacted nuclear material to atomize instantly, causing a violent explosive reaction. -->
-  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
-  <DMS_NuclearOverload.description>Pour éviter une pollution environnementale catastrophique ou une capture par l'ennemi, la batterie à fission peut être forcée manuellement en fusion du cœur. \n\nUne fusion fait atomiser instantanément toute la matière nucléaire n'ayant pas réagi, ce qui provoque une violente réaction explosive.</DMS_NuclearOverload.description>
+  <!-- EN: To prevent environmental contamination from a leaking nuclear battery after the unit is badly damaged, the fission battery can be manually overloaded to react its nuclear fuel in an instant - which, from the outside, looks exactly like a nuclear detonation. The blast is enough to sweep away the unreacted nuclear material along with everything around it. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <DMS_NuclearOverload.description>Pour éviter qu'une batterie nucléaire qui fuit ne contamine l'environnement quand l'unité est gravement endommagée, la batterie à fission peut être surchargée manuellement pour faire réagir son combustible en un instant, ce qui, vu de l'extérieur, ressemble exactement à une détonation nucléaire. L'explosion suffit à balayer la matière nucléaire n'ayant pas réagi, ainsi que tout ce qui l'entoure.</DMS_NuclearOverload.description>
 
   <!-- EN: Overloading the fission battery will create a devastating explosion and destroy this unit. \n\nAre you sure to do this? -->
   <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) -->
@@ -79,5 +79,31 @@
   <!-- EN: Concentrate firepower to conduct a strafing attack in a specific direction. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
   <DMS_Strafing.description>Concentre la puissance de feu pour mener une attaque de mitraillage dans une direction précise.</DMS_Strafing.description>
+
+  <!-- EN: field mothball -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 14) max=22 -->
+  <DMS_Mothball.label>mise en sommeil</DMS_Mothball.label>
+
+  <!-- EN: Disable system activity on the spot. The unit becomes a dormant storage structure that costs no bandwidth and takes no upkeep, and can be brought back online later by a mechanitor.\n\nStandard practice for garrison units between deployments. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <DMS_Mothball.description>Désactive sur place l'activité des systèmes. L'unité devient une structure de stockage inactive qui ne coûte ni bande passante ni entretien, et un méchanitor peut la remettre en service plus tard.\n\nPratique courante pour les unités de garnison entre deux déploiements.</DMS_Mothball.description>
+
+  <!-- EN: fold into transport frame -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) -->
+  <DMS_Mothball.verbProperties.label>replier en cadre de transport</DMS_Mothball.verbProperties.label>
+
+  <!-- EN: Recoilless Rifle Shot -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 21) max=22 -->
+  <DMS_BF_RecoillessShot.label>tir sans recul</DMS_BF_RecoillessShot.label>
+
+  <!-- EN: Fire one of the rack's 65mm shaped-charge rockets. The jet defeats armor and fortification that the frame's own weapon cannot touch, but it goes into a single narrow channel and does little to anything standing beside the point of impact.\n\nSpent tubes are reloaded from the frame's carried stores between engagements. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <DMS_BF_RecoillessShot.description>Tire l'une des roquettes à charge creuse de 65 mm du râtelier. Le jet perce le blindage et les fortifications que l'arme du châssis ne peut entamer, mais il se concentre dans un seul canal étroit et ne fait guère de mal à ce qui se trouve à côté du point d'impact.\n\nLes tubes vides sont rechargés entre les engagements à partir des réserves portées par le châssis.</DMS_BF_RecoillessShot.description>
+
+  <!-- EN: fire recoilless rifle -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) -->
+  <DMS_BF_RecoillessShot.verbProperties.label>tirer au canon sans recul</DMS_BF_RecoillessShot.verbProperties.label>
 
 </LanguageData>

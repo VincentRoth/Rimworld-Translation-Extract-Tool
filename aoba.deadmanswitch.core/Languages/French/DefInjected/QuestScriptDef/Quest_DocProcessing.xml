@@ -2,44 +2,65 @@
 <LanguageData>
 
   <!-- EN: 
-    <li>questName->Fleet Document Processing</li>
+    <li>questName->Document processing: [docType]</li>
+    <li>questName->Records backlog: [docType]</li>
+    <li>questName->Filing contract: [docType]</li>
+    <li>docType->supply ledgers</li>
+    <li>docType->casualty reports</li>
+    <li>docType->maintenance logs</li>
+    <li>docType->audit files</li>
+    <li>docType->intel digests</li>
+    <li>docType->requisition forms</li>
    -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [docType] -->
   <DMS_ProcessDocumentQuest.questNameRules.rulesStrings>
-    <li>questName-&gt;Traitement de documents de la flotte</li>
+    <li>questName-&gt;Traitement de documents : [docType]</li>
+    <li>questName-&gt;Retard d'archives : [docType]</li>
+    <li>questName-&gt;Contrat de classement : [docType]</li>
+    <li>docType-&gt;registres de ravitaillement</li>
+    <li>docType-&gt;rapports de pertes</li>
+    <li>docType-&gt;journaux de maintenance</li>
+    <li>docType-&gt;dossiers d'audit</li>
+    <li>docType-&gt;synthèses de renseignement</li>
+    <li>docType-&gt;bons de réquisition</li>
   </DMS_ProcessDocumentQuest.questNameRules.rulesStrings>
 
   <!-- EN: 
-    <li>questDescription->The Colonial Fleet has contacted you and plans to drop off a batch of complex, backlogged documents. You must assign personnel with suitable research capabilities to process them.\n\nIf any document is destroyed, the quest will immediately fail. Keep them safe.</li>
+    <li>questDescription->[asker_nameFull], an adjutant of the Colonial Fleet, has forwarded us a batch of backlogged paperwork for processing. Their clerical division is [docReason], and the overflow is being contracted out to frontier settlements. The batch consists mostly of [docContents].\n\nIf we accept, the documents will arrive by drop pod near our trade beacons or colony center. Personnel with suitable research capabilities must verify and file each one.\n\n[asker_nameDef] was explicit about one condition: the fleet expects every document back intact. If any document is destroyed, the contract ends immediately. Payment will follow once the entire batch is processed.</li>
+    <li>docReason->short-handed after the latest personnel rotation</li>
+    <li>docReason->months behind following an archive system failure</li>
+    <li>docReason->buried under a season's worth of frontline reporting</li>
+    <li>docReason->scrambling to close the books before a fleet audit</li>
+    <li>docContents->supply manifests, ammunition expenditure records and drone maintenance logs</li>
+    <li>docContents->casualty notices and after-action reports, some still smelling of gun smoke</li>
+    <li>docContents->classified files we are expected to process without reading</li>
+    <li>docContents->requisition forms, repair orders and letters that were never sent</li>
    -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [asker_nameFull] [docReason] [docContents] [asker_nameDef] -->
   <DMS_ProcessDocumentQuest.questDescriptionRules.rulesStrings>
-    <li>questDescription-&gt;La flotte coloniale vous a contacté et prévoit de larguer un lot de documents complexes en retard. Vous devez affecter du personnel doté de compétences de recherche adaptées pour les traiter.\n\nSi un document est détruit, la quête échoue immédiatement. Veillez à leur sécurité.</li>
+    <li>questDescription-&gt;[asker_nameFull], adjudant de la flotte coloniale, nous a transmis un lot de paperasse en retard à traiter. Son service administratif est [docReason], et le surplus est confié par contrat aux colonies de la frontière. Le lot se compose surtout de [docContents].\n\nSi nous acceptons, les documents arriveront par module de largage près de nos balises commerciales ou du centre de la colonie. Du personnel doté de compétences de recherche adaptées devra vérifier et classer chacun d'eux.\n\n[asker_nameDef] a été clair sur une condition : la flotte attend que chaque document lui revienne intact. Si un seul document est détruit, le contrat prend fin immédiatement. Le paiement suivra une fois le lot entièrement traité.</li>
+    <li>docReason-&gt;en sous-effectif depuis la dernière rotation du personnel</li>
+    <li>docReason-&gt;en retard de plusieurs mois après une panne du système d'archives</li>
+    <li>docReason-&gt;submergé par une saison entière de rapports du front</li>
+    <li>docReason-&gt;pressé de boucler ses comptes avant un audit de la flotte</li>
+    <li>docContents-&gt;manifestes de ravitaillement, relevés de consommation de munitions et journaux de maintenance de drones</li>
+    <li>docContents-&gt;avis de pertes et comptes rendus d'opérations, dont certains sentent encore la poudre</li>
+    <li>docContents-&gt;dossiers classifiés que nous sommes censés traiter sans les lire</li>
+    <li>docContents-&gt;bons de réquisition, ordres de réparation et lettres jamais envoyées</li>
   </DMS_ProcessDocumentQuest.questDescriptionRules.rulesStrings>
 
-  <!-- EN: Documents arrived -->
-  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
-  <DMS_ProcessDocumentQuest.root.nodes.Letter.label.slateRef>Documents arrivés</DMS_ProcessDocumentQuest.root.nodes.Letter.label.slateRef>
+  <!-- OBSOLETE (clé disparue de l'extraction) : <DMS_ProcessDocumentQuest.root.nodes.Letter.label.slateRef>Documents arrivés</DMS_ProcessDocumentQuest.root.nodes.Letter.label.slateRef> EN: Documents arrived -->
 
-  <!-- EN: Classified documents from [asker_nameFull] have arrived. They have been dropped near your trade beacons or colony center. -->
-  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
-  <!-- Conserver tels quels : [asker_nameFull] -->
-  <DMS_ProcessDocumentQuest.root.nodes.Letter.text.slateRef>Les documents classifiés de [asker_nameFull] sont arrivés. Ils ont été largués près de vos balises commerciales ou au centre de la colonie.</DMS_ProcessDocumentQuest.root.nodes.Letter.text.slateRef>
+  <!-- OBSOLETE (clé disparue de l'extraction) : <DMS_ProcessDocumentQuest.root.nodes.Letter.text.slateRef>Les documents classifiés de [asker_nameFull] sont arrivés. Ils ont été largués près de vos balises commerciales ou au centre de la colonie.</DMS_ProcessDocumentQuest.root.nodes.Letter.text.slateRef> EN: Classified documents from [asker_nameFull] have arrived. They have been dropped near your trade beacons or colony center. -->
 
-  <!-- EN: Documents destroyed -->
-  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
-  <DMS_ProcessDocumentQuest.root.nodes.DMS_DocTargetDestroyed.node.nodes.Letter.label.slateRef>Documents détruits</DMS_ProcessDocumentQuest.root.nodes.DMS_DocTargetDestroyed.node.nodes.Letter.label.slateRef>
+  <!-- OBSOLETE (clé disparue de l'extraction) : <DMS_ProcessDocumentQuest.root.nodes.DMS_DocTargetDestroyed.node.nodes.Letter.label.slateRef>Documents détruits</DMS_ProcessDocumentQuest.root.nodes.DMS_DocTargetDestroyed.node.nodes.Letter.label.slateRef> EN: Documents destroyed -->
 
-  <!-- EN: Because the documents were destroyed, the quest has failed. -->
-  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
-  <DMS_ProcessDocumentQuest.root.nodes.DMS_DocTargetDestroyed.node.nodes.Letter.text.slateRef>Les documents ayant été détruits, la quête a échoué.</DMS_ProcessDocumentQuest.root.nodes.DMS_DocTargetDestroyed.node.nodes.Letter.text.slateRef>
+  <!-- OBSOLETE (clé disparue de l'extraction) : <DMS_ProcessDocumentQuest.root.nodes.DMS_DocTargetDestroyed.node.nodes.Letter.text.slateRef>Les documents ayant été détruits, la quête a échoué.</DMS_ProcessDocumentQuest.root.nodes.DMS_DocTargetDestroyed.node.nodes.Letter.text.slateRef> EN: Because the documents were destroyed, the quest has failed. -->
 
-  <!-- EN: Documents processed -->
-  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
-  <DMS_ProcessDocumentQuest.root.nodes.AllDocsProcessed.node.nodes.Letter.label.slateRef>Documents traités</DMS_ProcessDocumentQuest.root.nodes.AllDocsProcessed.node.nodes.Letter.label.slateRef>
+  <!-- OBSOLETE (clé disparue de l'extraction) : <DMS_ProcessDocumentQuest.root.nodes.AllDocsProcessed.node.nodes.Letter.label.slateRef>Documents traités</DMS_ProcessDocumentQuest.root.nodes.AllDocsProcessed.node.nodes.Letter.label.slateRef> EN: Documents processed -->
 
-  <!-- EN: You have successfully processed all the fleet documents. -->
-  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
-  <DMS_ProcessDocumentQuest.root.nodes.AllDocsProcessed.node.nodes.Letter.text.slateRef>Vous avez traité tous les documents de la flotte.</DMS_ProcessDocumentQuest.root.nodes.AllDocsProcessed.node.nodes.Letter.text.slateRef>
+  <!-- OBSOLETE (clé disparue de l'extraction) : <DMS_ProcessDocumentQuest.root.nodes.AllDocsProcessed.node.nodes.Letter.text.slateRef>Vous avez traité tous les documents de la flotte.</DMS_ProcessDocumentQuest.root.nodes.AllDocsProcessed.node.nodes.Letter.text.slateRef> EN: You have successfully processed all the fleet documents. -->
 
 </LanguageData>

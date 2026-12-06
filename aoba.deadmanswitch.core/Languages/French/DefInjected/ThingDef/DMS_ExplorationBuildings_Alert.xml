@@ -1,0 +1,126 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: FPV nest -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <DMS_Building_FPVNest.label>nid FPV</DMS_Building_FPVNest.label>
+
+  <!-- EN: An automated drone nest used for facility defense. When alerted by the facility's other sensors, it automatically launches FPV drones to drive off or kill intruders, and it will also release drones to fight back when attacked. It is connected to the facility's underground logistics system below, so its expended drone stock is automatically replenished over time. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMS_Building_FPVNest.description>Un nid de drones automatisé servant à la défense des installations. Alerté par les autres capteurs de l'installation, il lance automatiquement des drones FPV pour repousser ou tuer les intrus, et il libère aussi des drones pour riposter quand il est attaqué. Il est relié au système logistique souterrain de l'installation : son stock de drones consommés se reconstitue automatiquement au fil du temps.</DMS_Building_FPVNest.description>
+
+  <!-- EN: FPV hangar -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <DMS_Building_FPVHanger.label>hangar FPV</DMS_Building_FPVHanger.label>
+
+  <!-- EN: An automated drone hangar used for facility defense. When alerted by the facility's other sensors, it automatically launches FPV drones to drive off or kill intruders, and it will also release drones to fight back when attacked. It is connected to the facility's underground logistics system below, so its expended drone stock is automatically replenished over time. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMS_Building_FPVHanger.description>Un hangar de drones automatisé servant à la défense des installations. Alerté par les autres capteurs de l'installation, il lance automatiquement des drones FPV pour repousser ou tuer les intrus, et il libère aussi des drones pour riposter quand il est attaqué. Il est relié au système logistique souterrain de l'installation : son stock de drones consommés se reconstitue automatiquement au fil du temps.</DMS_Building_FPVHanger.description>
+
+  <!-- EN: camera -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~10 car. (EN: 6) max=10 soft -->
+  <DMS_Building_Camera.label>caméra</DMS_Building_Camera.label>
+
+  <!-- EN: A surveillance camera that monitors a long, narrow corridor for intruders. Connected to the local alert counter. It cannot see through smoke or spot camouflaged intruders. Cut power or hit it with an EMP to disable it safely before dismantling. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMS_Building_Camera.description>Une caméra de surveillance qui guette les intrus dans un long couloir étroit. Reliée au compteur d'alerte local. Elle ne voit pas à travers la fumée et ne repère pas les intrus camouflés. Coupez le courant ou frappez-la d'une IEM pour la neutraliser sans risque avant de la démonter.</DMS_Building_Camera.description>
+
+  <!-- EN: seismic sensor -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <DMS_Building_Sensor.label>capteur sismique</DMS_Building_Sensor.label>
+
+  <!-- EN: A passive sensor installed along pipes and secondary passageways. The larger the thing entering its range, the more likely it is to trip the alarm. It feels footsteps rather than seeing them, so smoke and camouflage won't fool it, but anything flying overhead goes unnoticed. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMS_Building_Sensor.description>Un capteur passif installé le long des conduites et des passages secondaires. Plus ce qui entre dans sa portée est gros, plus il risque de déclencher l'alarme. Il sent les pas plutôt qu'il ne les voit : la fumée et le camouflage ne le trompent pas, mais tout ce qui vole au-dessus passe inaperçu.</DMS_Building_Sensor.description>
+
+  <!-- EN: large sentry tower -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <DMS_Building_Scanner_Large.label>grande tour de garde</DMS_Building_Scanner_Large.label>
+
+  <!-- EN: A long-endurance self-sustaining unmanned sentry platform, fitted with multiple types of sensors to monitor a wide area for suspicious activity. Once alerted, it broadcasts an alarm signal that activates the surrounding automated defenses to engage. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <DMS_Building_Scanner_Large.description>Une plateforme de garde sans pilote autonome et de grande endurance, équipée de plusieurs types de capteurs pour surveiller une vaste zone à la recherche d'activités suspectes. Une fois alertée, elle diffuse un signal d'alarme qui active les défenses automatisées environnantes.</DMS_Building_Scanner_Large.description>
+
+  <!-- EN: small sentry tower -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <DMS_Building_Scanner_Small.label>petite tour de garde</DMS_Building_Scanner_Small.label>
+
+  <!-- EN: An unmanned sentry platform built for long-term unattended operation, fitted with multiple types of sensors to monitor a wide area for suspicious activity. Once an intruder enters its range, it broadcasts an alert that activates the automated defenses to engage. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMS_Building_Scanner_Small.description>Une plateforme de garde sans pilote conçue pour fonctionner longtemps sans surveillance, équipée de plusieurs types de capteurs pour surveiller une vaste zone à la recherche d'activités suspectes. Dès qu'un intrus entre dans sa portée, elle diffuse une alerte qui active les défenses automatisées.</DMS_Building_Scanner_Small.description>
+
+  <!-- EN: reinforcement uplink -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <DMS_Building_AlertCaller_BattleGroup.label>liaison de renforts</DMS_Building_AlertCaller_BattleGroup.label>
+
+  <!-- EN: An armored uplink terminal tied into the facility's alert network. When the sensors trip, it transmits the intruders' position to the nearest quick-reaction force, which arrives by drop pod shortly after to sweep the area. The transmitter burns out after a single call. Cut power or hit it with an EMP to disable it before dismantling. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMS_Building_AlertCaller_BattleGroup.description>Un terminal de liaison blindé relié au réseau d'alerte de l'installation. Quand les capteurs se déclenchent, il transmet la position des intrus à la force de réaction rapide la plus proche, qui arrive peu après par capsule de largage pour ratisser la zone. L'émetteur grille après un seul appel. Coupez le courant ou frappez-le d'une IEM pour le neutraliser avant de le démonter.</DMS_Building_AlertCaller_BattleGroup.description>
+
+  <!-- EN: fire support uplink -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <DMS_Building_AlertCaller_Mortar.label>liaison d'appui-feu</DMS_Building_AlertCaller_Mortar.label>
+
+  <!-- EN: A ranging dome tied into the facility's alert network. When the sensors trip, it fixes the intruders' position and relays fire missions to an off-map mortar battery, which walks high-explosive shells onto anything hostile nearby. It has no ammunition of its own and keeps calling as long as it has power and a target. Cut power or hit it with an EMP to disable it before dismantling. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMS_Building_AlertCaller_Mortar.description>Un dôme de télémétrie relié au réseau d'alerte de l'installation. Quand les capteurs se déclenchent, il localise les intrus et transmet des missions de tir à une batterie de mortiers hors carte, qui fait progresser ses obus explosifs sur tout ce qui est hostile à proximité. Il n'a pas de munitions propres et continue d'appeler tant qu'il a du courant et une cible. Coupez le courant ou frappez-le d'une IEM pour le neutraliser avant de le démonter.</DMS_Building_AlertCaller_Mortar.description>
+
+  <!-- EN: launcher case -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <DMS_Building_LauncherCase.label>caisson à lanceur</DMS_Building_LauncherCase.label>
+
+  <!-- EN: A wall-mounted emergency case holding a single light recoilless rifle, ready to be grabbed when the facility comes under attack. Anyone can pull the rifle out and shoulder it; the case then sits empty until someone loads a fresh one into it. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMS_Building_LauncherCase.description>Un caisson d'urgence mural contenant un unique canon sans recul léger, prêt à être saisi quand l'installation est attaquée. N'importe qui peut en sortir le canon et l'épauler ; le caisson reste ensuite vide jusqu'à ce que quelqu'un y range un nouveau canon.</DMS_Building_LauncherCase.description>
+
+  <!-- EN: Recoilless rifle -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <DMS_Building_LauncherCase.comps.CompRefuelable.fuelLabel>canon sans recul</DMS_Building_LauncherCase.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Recoilless rifle -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <DMS_Building_LauncherCase.comps.CompRefuelable.fuelGizmoLabel>Canon sans recul</DMS_Building_LauncherCase.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: No recoilless rifle loaded -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <DMS_Building_LauncherCase.comps.CompRefuelable.outOfFuelMessage>Aucun canon sans recul chargé</DMS_Building_LauncherCase.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: gas vent -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <DMS_Building_GasVent.label>bouche à gaz</DMS_Building_GasVent.label>
+
+  <!-- EN: A floor grate wired into the facility's alert network. When the alarm sounds, it hisses for a moment and then floods the area with toxic gas. The facility's mechanical garrison doesn't breathe; anyone else had better have a gas mask. It holds enough for a few releases and slowly refills from a tank below. Cut its power or hit it with an EMP to shut it down, even in the middle of a release. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMS_Building_GasVent.description>Une grille au sol reliée au réseau d'alerte de l'installation. Quand l'alarme retentit, elle siffle un instant puis inonde la zone de gaz toxique. La garnison mécanique de l'installation ne respire pas ; les autres ont intérêt à porter un masque à gaz. Elle contient de quoi faire quelques émissions et se remplit lentement depuis un réservoir situé dessous. Coupez son alimentation ou frappez-la d'une IEM pour l'arrêter, même en pleine émission.</DMS_Building_GasVent.description>
+
+  <!-- EN: security infrasonic emitter -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <DMS_Building_SubsonicEmitter_Security.label>émetteur infrasonore de sécurité</DMS_Building_SubsonicEmitter_Security.label>
+
+  <!-- EN: A tower-mounted infrasound array wired into the facility's alert network. It stays silent until the alarm sounds, then for about an hour releases burst after burst of infrasound through the walls at every intruder within range, wracking them with nausea and pain and sending many into a panic. The facility's mechanical garrison is unaffected. Cut its power or hit it with an EMP to silence it. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMS_Building_SubsonicEmitter_Security.description>Un réseau d'infrasons monté sur une tour et relié au réseau d'alerte de l'installation. Il reste silencieux jusqu'à ce que l'alarme retentisse, puis pendant environ une heure, il envoie à travers les murs salve après salve d'infrasons sur chaque intrus à portée, les accablant de nausées et de douleur et en faisant paniquer beaucoup. La garnison mécanique de l'installation n'est pas affectée. Coupez son alimentation ou frappez-le d'une IEM pour le faire taire.</DMS_Building_SubsonicEmitter_Security.description>
+
+  <!-- EN: lockdown controller -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <DMS_Building_LockdownController.label>contrôleur de confinement</DMS_Building_LockdownController.label>
+
+  <!-- EN: An emergency control unit that coordinates the blast gates at a buried facility's entrances. Once it completes a lockdown, the lifts in and out stop working. The unit is built to fail safe: if it is destroyed, the facility seals itself completely, and the doors can then only be opened with help from outside.\n\nIt engages when the facility's alert level reaches its maximum and seals the exits one minute later. Hacking it lifts the lockdown, and it can be hacked ahead of time. It runs on the facility's radioisotope cells, so cutting power does nothing; an EMP will only pause the countdown. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMS_Building_LockdownController.description>Une unité de contrôle d'urgence qui coordonne les portes blindées aux entrées d'une installation enterrée. Une fois le confinement terminé, les ascenseurs d'entrée et de sortie cessent de fonctionner. L'unité est conçue pour se mettre en sécurité en cas de défaillance : si elle est détruite, l'installation se scelle complètement, et les portes ne peuvent alors être ouvertes qu'avec une aide extérieure.\n\nElle s'enclenche quand le niveau d'alerte de l'installation atteint son maximum et scelle les sorties une minute plus tard. La pirater lève le confinement, et elle peut être piratée à l'avance. Elle fonctionne sur les piles à radio-isotopes de l'installation : couper le courant ne sert à rien, et une IEM ne fait que suspendre le compte à rebours.</DMS_Building_LockdownController.description>
+
+</LanguageData>

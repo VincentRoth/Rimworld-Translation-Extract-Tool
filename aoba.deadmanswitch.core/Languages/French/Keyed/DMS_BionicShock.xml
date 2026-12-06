@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: {PAWN_labelShort}'s condition has worsened: {1}. -->
+  <!-- Conserver tels quels : {PAWN_labelShort} {1} -->
+  <DMS_BionicShock_LevelUp>L'état de {PAWN_labelShort} s'est aggravé : {1}.</DMS_BionicShock_LevelUp>
+
+  <!-- EN: {PAWN_labelShort}'s condition has eased: {1}. -->
+  <!-- Conserver tels quels : {PAWN_labelShort} {1} -->
+  <DMS_BionicShock_LevelDown>L'état de {PAWN_labelShort} s'est amélioré : {1}.</DMS_BionicShock_LevelDown>
+
+  <!-- EN: {PAWN_labelShort}'s {1} has been cured. -->
+  <!-- Conserver tels quels : {PAWN_labelShort} {1} -->
+  <DMS_BionicShock_Cured>{PAWN_labelShort} est guéri{PAWN_gender ? : e} : {1}.</DMS_BionicShock_Cured>
+
+  <!-- EN: {0} level -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <DMS_BionicShock_StatLabel>niveau : {0}</DMS_BionicShock_StatLabel>
+
+  <!-- EN: Each dose changes the level of {0} by {1}. At level 0 the condition is removed. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <DMS_BionicShock_StatDesc>Chaque dose modifie le niveau de {0} de {1}. Au niveau 0, l'affection disparaît.</DMS_BionicShock_StatDesc>
+
+  <!-- EN: {PAWN_labelShort}'s {1} has grown back. -->
+  <!-- Conserver tels quels : {PAWN_labelShort} {1} -->
+  <DMS_CombatRegen_PartRegrown>Une partie du corps de {PAWN_labelShort} a repoussé : {1}.</DMS_CombatRegen_PartRegrown>
+
+  <!-- EN: {PAWN_labelShort} is rejecting the regeneration serum: {1}. -->
+  <!-- Conserver tels quels : {PAWN_labelShort} {1} -->
+  <DMS_CombatRegen_Rejection>{PAWN_labelShort} rejette le sérum de régénération : {1}.</DMS_CombatRegen_Rejection>
+
+  <!-- EN: {0} chance -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <DMS_SetHediffLevel_StatLabel>{0} de chances</DMS_SetHediffLevel_StatLabel>
+
+  <!-- EN: {1} (level {0}) -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Conserver tels quels : {1} {0} -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <DMS_SetHediffLevel_StatValue>{1} (niveau {0})</DMS_SetHediffLevel_StatValue>
+
+  <!-- EN: Each dose has a {2} chance to bring {0} to level {1}. A higher level is left unchanged. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {2} {0} {1} -->
+  <DMS_SetHediffLevel_StatDesc>Chaque dose a {2} de chances de porter {0} au niveau {1}. Un niveau plus élevé reste inchangé.</DMS_SetHediffLevel_StatDesc>
+
+</LanguageData>

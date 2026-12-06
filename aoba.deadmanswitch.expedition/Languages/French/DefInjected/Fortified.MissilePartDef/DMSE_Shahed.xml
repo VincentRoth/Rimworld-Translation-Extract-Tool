@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: inertial guidance -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <DMSE_Shahed_Guidance_Inertial.label>guidage inertiel</DMSE_Shahed_Guidance_Inertial.label>
+
+  <!-- EN: Standard inertial guidance with no target recognition or terminal guidance. Uses one fire-control channel. Impacts scatter around the center of the target map. It does not lock onto buildings or creatures. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <DMSE_Shahed_Guidance_Inertial.description>Un guidage inertiel standard, sans reconnaissance de cible ni guidage terminal. Utilise un canal de conduite de tir. Les impacts se dispersent autour du centre de la carte visée. Il ne se verrouille ni sur les bâtiments ni sur les créatures.</DMSE_Shahed_Guidance_Inertial.description>
+
+  <!-- EN: TV guidance -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <DMSE_Shahed_Guidance_TV.label>guidage TV</DMSE_Shahed_Guidance_TV.label>
+
+  <!-- EN: An optional TV guidance module. When the drone reaches the target map, you choose the impact point. Uses two fire-control channels instead of one. Enemy drones with this module use inertial guidance instead. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <DMSE_Shahed_Guidance_TV.description>Un module de guidage TV facultatif. Quand le drone atteint la carte visée, vous choisissez le point d'impact. Utilise deux canaux de conduite de tir au lieu d'un. Les drones ennemis équipés de ce module utilisent un guidage inertiel à la place.</DMSE_Shahed_Guidance_TV.description>
+
+  <!-- EN: radar-homing seeker -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <DMSE_Shahed_Guidance_RadarHoming.label>autodirecteur à guidage radar</DMSE_Shahed_Guidance_RadarHoming.label>
+
+  <!-- EN: A passive seeker that homes on radar emissions only. It locks onto the most powerful enemy radar that is switched on; if there is no radar to lock, it reports no target instead of falling back to a power grid. Combine it with a loiter flight control to keep the drone waiting overhead until a radar comes on. Passive acoustic mirrors are invisible to it. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <DMSE_Shahed_Guidance_RadarHoming.description>Un autodirecteur passif qui se guide uniquement sur les émissions radar. Il se verrouille sur le radar ennemi allumé le plus puissant ; s'il n'y a aucun radar à verrouiller, il signale l'absence de cible au lieu de se rabattre sur un réseau électrique. À combiner avec un contrôle de vol rôdeur pour que le drone attende au-dessus de la zone jusqu'à ce qu'un radar s'allume. Les miroirs acoustiques passifs lui sont invisibles.</DMSE_Shahed_Guidance_RadarHoming.description>
+
+  <!-- EN: loiter flight control -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <DMSE_Payload_Loiter.label>contrôle de vol rôdeur</DMSE_Payload_Loiter.label>
+
+  <!-- EN: Flight-control software and an extra fuel reserve for loitering munitions. When the seeker finds nothing on arrival, the drone does not fall back to inertial guidance: it holds over the target area for about an in-game hour, re-running its seeker every few seconds, and only dives on an inertial impact point once that time runs out.\n\nA loitering drone still sits in the interception wave: terminal defences can shoot it down the whole time it waits. Requires a loitering munition airframe. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <DMSE_Payload_Loiter.description>Un logiciel de contrôle de vol et une réserve de carburant supplémentaire pour les munitions rôdeuses. Quand l'autodirecteur ne trouve rien à l'arrivée, le drone ne repasse pas au guidage inertiel : il tourne au-dessus de la zone visée pendant environ une heure de jeu, relance son autodirecteur toutes les quelques secondes, et ne pique sur un point d'impact inertiel qu'une fois ce délai écoulé.\n\nUn drone en attente reste dans la vague d'interception : les défenses rapprochées peuvent l'abattre pendant toute son attente. Nécessite une cellule de munition rôdeuse.</DMSE_Payload_Loiter.description>
+
+</LanguageData>

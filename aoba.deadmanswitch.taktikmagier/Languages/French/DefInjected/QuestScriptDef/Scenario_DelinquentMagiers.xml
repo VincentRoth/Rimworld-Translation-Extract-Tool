@@ -1,0 +1,50 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>questName->Operation [opName]</li>
+    <li>questName->[asker_nameDef]'s [strike]</li>
+    <li>opName->Broomstick</li>
+    <li>opName->Hailstone</li>
+    <li>opName->Nightjar</li>
+    <li>opName->Lantern</li>
+    <li>opName->Sickle</li>
+    <li>opName->Kestrel</li>
+    <li>opName->Cinder</li>
+    <li>opName->Gauntlet</li>
+    <li>strike->Strike</li>
+    <li>strike->Shuttle Strike</li>
+    <li>strike->Air Assault</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [opName] [asker_nameDef] [strike] -->
+  <DMST_FleetMission_Strike.questNameRules.rulesStrings>
+    <li>questName->Opération [opName]</li>
+    <li>questName->[strike] de [asker_nameDef]</li>
+    <li>opName->Balai</li>
+    <li>opName->Grêlon</li>
+    <li>opName->Engoulevent</li>
+    <li>opName->Lanterne</li>
+    <li>opName->Faucille</li>
+    <li>opName->Crécerelle</li>
+    <li>opName->Braise</li>
+    <li>opName->Gantelet</li>
+    <li>strike->Frappe</li>
+    <li>strike->Frappe héliportée</li>
+    <li>strike->Assaut aérien</li>
+  </DMST_FleetMission_Strike.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription->Orders from [asker_nameFull], [asker_faction_leaderTitle] of [asker_faction_name].\n\n[enemiesLabel] have dug into a camp in our sector and are raiding the fleet's supply drops. The fleet is mounting a shuttle strike on the camp, which is held by [enemiesCount] [enemiesLabel], and it wants [soldiers] from us.\n\nA fleet shuttle will pick our people up, fly them to the camp and bring them home afterward. They will be fed and their wounds tended on the way.\n\nOnce the attack begins, every enemy and turret in the camp must be destroyed within [timeoutTicks_duration].</li>
+    <li>soldiers(requiredPawnCount>1)->[requiredPawnCount] fighters</li>
+    <li>soldiers(requiredPawnCount==1)->[requiredPawnCount] fighter</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [asker_nameFull] [asker_faction_leaderTitle] [asker_faction_name] [enemiesLabel] [enemiesCount] [soldiers] [timeoutTicks_duration] [requiredPawnCount] -->
+  <DMST_FleetMission_Strike.questDescriptionRules.rulesStrings>
+    <li>questDescription->Ordres de [asker_nameFull], [asker_faction_leaderTitle] de [asker_faction_name].\n\nDes [enemiesLabel] se sont retranchés dans un camp de notre secteur et pillent les largages de ravitaillement de la flotte. La flotte prépare une frappe par navette contre ce camp, tenu par [enemiesCount] [enemiesLabel], et nous demande [soldiers].\n\nUne navette de la flotte viendra chercher nos gens, les conduira au camp et les ramènera ensuite. Ils seront nourris et soignés pendant le trajet.\n\nUne fois l'attaque lancée, tous les ennemis et toutes les tourelles du camp devront être détruits dans un délai de [timeoutTicks_duration].</li>
+    <li>soldiers(requiredPawnCount>1)->[requiredPawnCount] combattants</li>
+    <li>soldiers(requiredPawnCount==1)->[requiredPawnCount] combattant</li>
+  </DMST_FleetMission_Strike.questDescriptionRules.rulesStrings>
+
+</LanguageData>

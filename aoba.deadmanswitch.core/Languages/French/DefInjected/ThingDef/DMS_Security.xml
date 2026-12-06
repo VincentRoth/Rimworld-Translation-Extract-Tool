@@ -1,22 +1,19 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <!-- EN: Battery power -->
+  <!-- EN: Pick up {0_label} -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <DMS_Turret_Sentry.comps.CompMechPowerCell.labelOverride>Énergie de la batterie</DMS_Turret_Sentry.comps.CompMechPowerCell.labelOverride>
+  <!-- Conserver tels quels : {0_label} -->
+  <DMS_Turret_Sentry.comps.CompUsable.useLabel>Ramasser {0_label}</DMS_Turret_Sentry.comps.CompUsable.useLabel>
 
-  <!-- EN: This turret has a limited battery life. Once it runs out, it will stop working entirely. -->
-  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <DMS_Turret_Sentry.comps.CompMechPowerCell.tooltipOverride>Cette tourelle a une autonomie limitée. Une fois la batterie vide, elle cessera complètement de fonctionner.</DMS_Turret_Sentry.comps.CompMechPowerCell.tooltipOverride>
-
-  <!-- EN: Sentry turret -->
+  <!-- EN: Sentry gun -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
-  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
   <DMS_Turret_Sentry.label>tourelle sentinelle</DMS_Turret_Sentry.label>
 
-  <!-- EN: A quick-deployed, disposable remote-controlled turret that can be used continuously for about 12 hours after being deployed. It will automatically shut down after the energy is used up. These type of equipments are usually deployed in urban combat environments to ambush enemies. -->
+  <!-- EN: A light automatic turret with a built-in battery, designed to be carried and set up wherever the line needs a gun. On the power grid it charges its internal cell; cut off from the grid it draws on that reserve and keeps firing until the cell runs dry. Switching it off puts it on standby: it stops watching and pours the saved power into the cell instead, charging twice as fast.\n\nIts tripod folds flat, so a drafted operator can pick it up, carry it forward and drop it into position on the spot. A cell charged before departure will keep it standing watch for days. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <DMS_Turret_Sentry.description>Une tourelle télécommandée jetable à déploiement rapide, utilisable en continu pendant environ 12 heures après son déploiement. Elle s'arrête automatiquement une fois l'énergie épuisée. Ce type d'équipement est généralement déployé en environnement de combat urbain pour tendre des embuscades.</DMS_Turret_Sentry.description>
+  <DMS_Turret_Sentry.description>Une tourelle automatique légère à batterie intégrée, conçue pour être portée et installée partout où la ligne a besoin d'une arme. Sur le réseau électrique, elle charge sa cellule interne ; coupée du réseau, elle puise dans cette réserve et continue de tirer jusqu'à ce que la cellule soit vide. L'éteindre la met en veille : elle cesse de surveiller et verse l'énergie économisée dans la cellule, qui se charge deux fois plus vite.\n\nSon trépied se replie à plat : un opérateur mobilisé peut la ramasser, la porter en avant et la mettre en position sur place. Une cellule chargée avant le départ lui permet de monter la garde pendant des jours.</DMS_Turret_Sentry.description>
 
   <!-- EN: Shots until barrel change -->
   <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
@@ -37,28 +34,33 @@
   <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
   <DMS_Turret_GateKeeper.label>Gardien</DMS_Turret_GateKeeper.label>
 
-  <!-- EN: A large-caliber multi-barreled machine gun turret typically used on spacecraft and maritime ships. It has an extremely high rates of fire and devastating suppression capabilities. -->
-  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <DMS_Turret_GateKeeper.description>Une tourelle de mitrailleuse à canons multiples de gros calibre, généralement utilisée sur les vaisseaux spatiaux et les navires. Sa cadence de tir est extrêmement élevée et sa capacité de suppression dévastatrice.</DMS_Turret_GateKeeper.description>
+  <!-- EN: A heavy close-in defense turret fitted with a 30mm multi-barrel autocannon, whose extremely high rate of fire creates a dense, lethal wall of metal in a very short time. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <DMS_Turret_GateKeeper.description>Une lourde tourelle de défense rapprochée équipée d'un canon automatique multitube de 30 mm, dont la cadence de tir extrêmement élevée dresse en très peu de temps un mur de métal dense et mortel.</DMS_Turret_GateKeeper.description>
 
   <!-- EN: Gatekeeper -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
   <DMS_Gun_GateKeeper.label>Gardien</DMS_Gun_GateKeeper.label>
 
-  <!-- EN: A large-caliber multi-barreled autocannon, also known as the GAU-8 "Avenger". It's an ancient practical design with an extremely high rate of fire and a devastating effect on anything unfortunate enough to stand infront of it. -->
-  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <DMS_Gun_GateKeeper.description>Un canon automatique à canons multiples de gros calibre, aussi appelé GAU-8 « Avenger ». C'est une conception pratique ancienne, d'une cadence de tir extrêmement élevée et d'un effet dévastateur sur tout ce qui a le malheur de se tenir devant.</DMS_Gun_GateKeeper.description>
+  <!-- EN: A heavy Gatling autocannon whose extremely high rate of fire and devastating suppression capability led the colonial fleet to adopt it as the close-in defense system for spacecraft and surface vessels. It is also frequently installed in colonies as part of their defenses. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <DMS_Gun_GateKeeper.description>Un lourd canon automatique Gatling dont la cadence de tir extrêmement élevée et la capacité de suppression dévastatrice ont conduit la flotte coloniale à l'adopter comme système de défense rapprochée des vaisseaux spatiaux et des navires de surface. Il est aussi souvent installé dans les colonies, dans le cadre de leurs défenses.</DMS_Gun_GateKeeper.description>
 
   <!-- EN: Gatekeeper -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~15 car. (EN: 10) max=15 -->
-  <DMS_Gun_GateKeeper.verbs.Verb_Shoot.label>Gardien</DMS_Gun_GateKeeper.verbs.Verb_Shoot.label>
+  <DMS_Gun_GateKeeper.verbs.Verb_ArcSprayProjectile.label>Gardien</DMS_Gun_GateKeeper.verbs.Verb_ArcSprayProjectile.label>
 
   <!-- EN: APT shell -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
   <DMS_Bullet_CIWS.label>obus APT</DMS_Bullet_CIWS.label>
+
+  <!-- EN: APT tracer -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <DMS_Bullet_GateKeeper_CIWS.label>traçante APT</DMS_Bullet_GateKeeper_CIWS.label>
 
   <!-- EN: Shots until barrel change -->
   <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
@@ -79,9 +81,9 @@
   <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
   <DMS_Turret_MK44_Navy.label>MK44 BushMaster-II</DMS_Turret_MK44_Navy.label>
 
-  <!-- EN: The 30x173mm MK44 Bushmaster II autocannon, despite its modest 200 RPM rate of fire, achieves reliable defensive performance through good accuracy and adequate lethality. -->
-  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <DMS_Turret_MK44_Navy.description>Le canon automatique MK44 Bushmaster II de 30x173 mm, malgré sa cadence modeste de 200 coups par minute, obtient des performances défensives fiables grâce à une bonne précision et à une létalité suffisante.</DMS_Turret_MK44_Navy.description>
+  <!-- EN: The Bushmaster II autocannon, firing 30x173mm NATO ammunition. Despite its modest 200 RPM rate of fire, it achieves reliable defensive performance through good accuracy and adequate lethality, effectively serving as a precision point-fire autocannon. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <DMS_Turret_MK44_Navy.description>Le canon automatique Bushmaster II, qui tire des munitions OTAN de 30x173 mm. Malgré sa cadence modeste de 200 coups par minute, il obtient des performances défensives fiables grâce à une bonne précision et une létalité suffisante, et sert en pratique de canon automatique de tir ponctuel de précision.</DMS_Turret_MK44_Navy.description>
 
   <!-- EN: MK44 BushMaster-II -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -120,19 +122,19 @@
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
   <DMS_Turret_Okhotnik.description>Un ancien modèle de tourelle télécommandée largement utilisé sur les véhicules blindés et les plateformes de blindage de méchas.</DMS_Turret_Okhotnik.description>
 
-  <!-- EN: kord -->
-  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- EN: Kord -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
   <!-- Limite souple (nom d'objet, indicative) : ~8 car. (EN: 4) max=8 soft -->
-  <DMS_Gun_Kord.label>kord</DMS_Gun_Kord.label>
+  <DMS_Gun_Kord.label>Kord</DMS_Gun_Kord.label>
 
-  <!-- EN: kord -->
-  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <DMS_Gun_Kord.description>kord</DMS_Gun_Kord.description>
+  <!-- EN: A modern heavy machine gun with considerable reliability. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <DMS_Gun_Kord.description>Une mitrailleuse lourde moderne d'une fiabilité remarquable.</DMS_Gun_Kord.description>
 
-  <!-- EN: kord -->
-  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- EN: Kord -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
-  <DMS_Gun_Kord.verbs.Verb_Shoot.label>kord</DMS_Gun_Kord.verbs.Verb_Shoot.label>
+  <DMS_Gun_Kord.verbs.Verb_Shoot.label>Kord</DMS_Gun_Kord.verbs.Verb_Shoot.label>
 
   <!-- EN: uranium APT shell -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -167,9 +169,9 @@
   <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
   <DMS_Gun_Vasilek.label>2B9M Vasilek</DMS_Gun_Vasilek.label>
 
-  <!-- EN: An ancient design of rapid fire indirect artillery piece capabler of firing four mortar rounds in one burst. -->
-  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <DMS_Gun_Vasilek.description>Un ancien modèle de pièce d'artillerie indirecte à tir rapide capable de tirer quatre obus de mortier en une rafale.</DMS_Gun_Vasilek.description>
+  <!-- EN: An ancient but effective rapid-fire mortar design, capable of firing four mortar rounds in one burst to blanket the target area. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <DMS_Gun_Vasilek.description>Un modèle de mortier à tir rapide ancien mais efficace, capable de tirer quatre obus de mortier en une rafale pour couvrir la zone visée.</DMS_Gun_Vasilek.description>
 
   <!-- EN: 2B9M vasilek -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
@@ -195,47 +197,53 @@
   <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
   <DMS_Turret_Dawnblade.label>Dawnblade</DMS_Turret_Dawnblade.label>
 
-  <!-- EN: MPQFS-85 "Dawnblade" is an onboard multirole quick-firing cannon system. It uses drum magazines and an automatic revolver loader to permit a high rate of sustained fire.\n\nThe armor plating has been removed to allow emplacement to be redeployed as needed for heavy fire support. -->
-  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <DMS_Turret_Dawnblade.description>Le MPQFS-85 « Dawnblade » est un système de canon embarqué multirôle à tir rapide. Il utilise des chargeurs à tambour et un chargeur automatique à revolver pour permettre une cadence de tir soutenue élevée.\n\nLe blindage a été retiré pour que l'emplacement puisse être redéployé selon les besoins comme soutien de feu lourd.</DMS_Turret_Dawnblade.description>
+  <!-- EN: A multi-purpose quick-firing cannon system widely fielded by the colonial fleet, using drum magazines and a revolver loader to intercept and engage small and medium high-speed targets. It provides ferocious large-caliber direct fire support for colony defense. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <DMS_Turret_Dawnblade.description>Un système de canon à tir rapide polyvalent largement déployé par la flotte coloniale, qui utilise des chargeurs à tambour et un chargeur à revolver pour intercepter et engager des cibles rapides de petite et moyenne taille. Il fournit un appui-feu direct de gros calibre redoutable pour la défense des colonies.</DMS_Turret_Dawnblade.description>
 
-  <!-- EN: Type 85 Multi-Purpose-Quick-Firing System -->
-  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
-  <!-- Limite souple (nom d'objet, indicative) : ~56 car. (EN: 41) max=56 soft -->
-  <DMS_Gun_Dawnblade.label>système multirôle à tir rapide Type 85</DMS_Gun_Dawnblade.label>
+  <!-- EN: Dawnblade -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <DMS_Gun_Dawnblade.label>Dawnblade</DMS_Gun_Dawnblade.label>
 
-  <!-- EN: An automated artillery system widely used on small to medium-sized frigates and corvettes in colonial fleets. -->
-  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <DMS_Gun_Dawnblade.description>Un système d'artillerie automatisé largement utilisé sur les petites et moyennes frégates et corvettes des flottes coloniales.</DMS_Gun_Dawnblade.description>
+  <!-- EN: Full designation: Type 85 Multi-Purpose Quick-Firing Cannon System "Dawnblade", a highly automated revolver-type quick-firing cannon system widely used on the colonial fleet's small and medium ships and in colonies' ground-based defense systems. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <DMS_Gun_Dawnblade.description>Désignation complète : système de canon à tir rapide polyvalent Type 85 « Dawnblade », un système de canon à tir rapide de type revolver hautement automatisé, largement utilisé sur les petits et moyens navires de la flotte coloniale et dans les systèmes de défense au sol des colonies.</DMS_Gun_Dawnblade.description>
 
-  <!-- EN: Type 85 Multi-Purpose-Quick-Firing System -->
-  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
-  <!-- Limite: ~56 car. (EN: 41) max=56 -->
-  <DMS_Gun_Dawnblade.verbs.Verb_Shoot.label>système multirôle à tir rapide Type 85</DMS_Gun_Dawnblade.verbs.Verb_Shoot.label>
+  <!-- EN: Dawnblade -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <DMS_Gun_Dawnblade.verbs.Verb_Shoot.label>Dawnblade</DMS_Gun_Dawnblade.verbs.Verb_Shoot.label>
 
   <!-- EN: armor piercing shell -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
   <DMS_Bullet_Dawnblade.label>obus perforant</DMS_Bullet_Dawnblade.label>
 
-  <!-- EN: Type 85 Multi-Purposed Quick-Firing System -->
+  <!-- EN: Dawnblade -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
-  <!-- Limite: ~57 car. (EN: 42) max=57 -->
-  <DMS_Gun_Dawnblade.verbs.Verb_ShootCE.label>système de tir rapide polyvalent Type 85</DMS_Gun_Dawnblade.verbs.Verb_ShootCE.label>
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <DMS_Gun_Dawnblade.verbs.Verb_ShootCE.label>Dawnblade</DMS_Gun_Dawnblade.verbs.Verb_ShootCE.label>
 
-  <!-- EN: GateKeeper -->
+  <!-- EN: Gatekeeper -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
   <!-- Limite: ~15 car. (EN: 10) max=15 -->
-  <DMS_Gun_GateKeeper.verbs.Verb_ShootCE.label>Gardien</DMS_Gun_GateKeeper.verbs.Verb_ShootCE.label>
+  <DMS_Gun_GateKeeper.verbs.Verb_ArcSprayProjectileCE.label>Gardien</DMS_Gun_GateKeeper.verbs.Verb_ArcSprayProjectileCE.label>
 
-  <!-- EN: kord -->
+  <!-- EN: Kord -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
-  <DMS_Gun_Kord.verbs.Verb_ShootCE.label>kord</DMS_Gun_Kord.verbs.Verb_ShootCE.label>
+  <DMS_Gun_Kord.verbs.Verb_ShootCE.label>Kord</DMS_Gun_Kord.verbs.Verb_ShootCE.label>
 
   <!-- EN: 2B9M vasilek -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
   <!-- Limite: ~18 car. (EN: 12) max=18 -->
   <DMS_Gun_Vasilek.verbs.Verb_ShootMortarCE.label>2B9M Vasilek</DMS_Gun_Vasilek.verbs.Verb_ShootMortarCE.label>
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <DMS_Turret_Sentry.comps.CompMechPowerCell.labelOverride>Énergie de la batterie</DMS_Turret_Sentry.comps.CompMechPowerCell.labelOverride> EN: Battery power -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <DMS_Turret_Sentry.comps.CompMechPowerCell.tooltipOverride>Cette tourelle a une autonomie limitée. Une fois la batterie vide, elle cessera complètement de fonctionner.</DMS_Turret_Sentry.comps.CompMechPowerCell.tooltipOverride> EN: This turret has a limited battery life. Once it runs out, it will stop working entirely. -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <DMS_Gun_GateKeeper.verbs.Verb_ShootCE.label>Gardien</DMS_Gun_GateKeeper.verbs.Verb_ShootCE.label> EN: GateKeeper -->
 
 </LanguageData>

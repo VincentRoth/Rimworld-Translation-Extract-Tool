@@ -1,9 +1,10 @@
-﻿Mod : Ascension Megacorp [aoba.usac.core]  — version jeu 1.6
+﻿Mod : Ascension Megacorp [aoba.usac.core]  — version jeu 1.7
 Entrées defs : 1030, Keyed : 392
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : The Dead Man's Switch, Fortifications - Industrial, Fortification Industrial - Citadel, Vanilla Weapons Expanded - Heavy Weapons, Hospitality (Continued), Ancient urban ruins, Fortification Industrial -Nuclear Dawn
 Note : Defs du mod : 994 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 36 entrées en plus du mod seul
 Note : Textes pris dans la traduction anglaise du mod (absents du XML des defs) : 35
+Note : Textes du XML remplacés par ceux de la traduction anglaise du mod (le jeu affiche ces derniers en anglais) : 9
 Note : Defs de la traduction anglaise du mod introuvables (retirées du mod, clés ignorées) : 5 : RecipeDef/USAC_MakeAmmo_20x102mmNATO_DU, RecipeDef/USAC_MakeAmmo_277Fury_DU, RecipeDef/USAC_MakeAmmo_338Lapua_DU, RecipeDef/USAC_MakeAmmo_35x228mmNATO_DU, RecipeDef/USAC_MakeAmmo_762x51mmNATO_DU
 Note : Clés de la traduction anglaise du mod placées sous un champ texte (chemin impossible, clés ignorées) : 17
 Note : Clés de la traduction anglaise du mod dont l'élément de liste n'existe plus dans la def (clés ignorées) : 5
@@ -52,12 +53,15 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
      1  StyleCategoryDef
 
 == Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  The Dead Man's Switch/DeployableTurret_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   The Dead Man's Switch/Security_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  The Dead Man's Switch/BullHound_Mounted_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   The Dead Man's Switch/CiviGuns_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   The Dead Man's Switch/MiliGunsGatling_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   The Dead Man's Switch/MiliGunsHeavy_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   The Dead Man's Switch/MiliGunsLight_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   The Dead Man's Switch/MiliGunsMounted_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  The Dead Man's Switch/MiliGunsOneUse_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   The Dead Man's Switch/MiliGuns_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Ancient urban ruins/InventoryStockGroup.xml: AncientMarket_Libraray.PatchOperationConditionModSetting
   Ancient urban ruins/PatchesReplace.xml: AncientMarket_Libraray.PatchOperationConditionModSetting
@@ -68,10 +72,20 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   Ascension Megacorp/Weapon_RangeMedium_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
 
 == Types de def introuvables (DLL absente ?) ==
+  Fortified.AirDefenseTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.AirDefenseAlertTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.InterceptDebrisProfileDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.MissilePartCategoryDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.MissileSizeClassDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.HoldFireClassDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.CombatDomainDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.TransferFlightTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
   CombatExtended.AmmoSetDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
   CombatExtended.AmmoDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
   VREAndroids.AndroidGeneDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
   FactionLanguages.DialectDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
+  FactionTerritories2.BuildingDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
+  FactionTerritories2.FactionDispositionDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
   CombatExtended.AmmoCategoryDef (mod aoba.fortress.industrial) : type introuvable, repli sur les champs usuels
   XmlExtensions.SettingsMenuDef (mod aoba.fortress.industrial) : type introuvable, repli sur les champs usuels
 
@@ -105,6 +119,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : BaseFlamethrowerBullet (def ThingDef/Bullet_DMS_Flamethrower_Napalm)
   ParentName introuvable : BaseFlamethrowerBullet (def ThingDef/Bullet_DMS_Flamethrower_Prometheum)
   ParentName introuvable : BaseFlamethrowerBullet (def ThingDef/Bullet_DMS_Flamethrower_Bioferrite)
+  ParentName introuvable : BaseExplosiveBullet (def ThingDef/DMS_Bullet_GravekeeperStugna_CE)
   ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_Gecko_FlameTurret)
   ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_Iguana_SubMachineGun)
   ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_SubTurret_127Gatling)

@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: archive freight elevator -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <DMS_ArchiveElevator.label>monte-charge des archives</DMS_ArchiveElevator.label>
+
+  <!-- EN: The surface lift of a buried facility data archive. The colony fleet kept its records hosts underground, away from temperature swings, tremors and interference, and left only this lift up top. The car still has power, but its controls are locked. Hack it to bring the car up. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMS_ArchiveElevator.description>L'ascenseur de surface d'archives de données enterrées d'une installation. La flotte coloniale gardait ses hôtes d'archives sous terre, à l'abri des variations de température, des secousses et des interférences, et ne laissait que cet ascenseur en surface. La cabine est toujours alimentée, mais ses commandes sont verrouillées. Piratez-le pour faire remonter la cabine.</DMS_ArchiveElevator.description>
+
+  <!-- EN: Hack to open. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <DMS_ArchiveElevator.comps.CompHackable.notHackedInspectString>Pirater pour ouvrir.</DMS_ArchiveElevator.comps.CompHackable.notHackedInspectString>
+
+  <!-- EN: {HACKER_labelShort} has finished hacking {SUBJECT_labelNoParenthesisDef}. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {HACKER_labelShort} {SUBJECT_labelNoParenthesisDef} -->
+  <DMS_ArchiveElevator.comps.CompHackable.hackedMessage>{HACKER_labelShort} a terminé de pirater {SUBJECT_labelNoParenthesisDef}.</DMS_ArchiveElevator.comps.CompHackable.hackedMessage>
+
+  <!-- EN: Seal shaft -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <DMS_ArchiveElevator.comps.CompSealable.sealCommandLabel>Sceller le puits</DMS_ArchiveElevator.comps.CompSealable.sealCommandLabel>
+
+  <!-- EN: Choose a colonist to permanently seal the lift shaft. Anything or anyone left below will be lost forever. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <DMS_ArchiveElevator.comps.CompSealable.sealCommandDesc>Choisissez un colon pour sceller définitivement le puits de l'ascenseur. Tout ce qui ou tous ceux qui resteront en bas seront perdus à jamais.</DMS_ArchiveElevator.comps.CompSealable.sealCommandDesc>
+
+  <!-- EN: Cannot seal -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <DMS_ArchiveElevator.comps.CompSealable.cannotSealLabel>Impossible à sceller</DMS_ArchiveElevator.comps.CompSealable.cannotSealLabel>
+
+  <!-- EN: Sealing the lift shaft is permanent. Anything or anyone left below will be lost forever.{0}\n\nAre you sure you want to continue? -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0} -->
+  <DMS_ArchiveElevator.comps.CompSealable.confirmSealText>Le scellement du puits de l'ascenseur est définitif. Tout ce qui ou tous ceux qui resteront en bas seront perdus à jamais.{0}\n\nVoulez-vous vraiment continuer ?</DMS_ArchiveElevator.comps.CompSealable.confirmSealText>
+
+  <!-- EN: Permanently sealed. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <DMS_ArchiveElevator.comps.CompSealable.sealedInspectString>Scellé définitivement.</DMS_ArchiveElevator.comps.CompSealable.sealedInspectString>
+
+  <!-- EN: Sealed -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <DMS_ArchiveElevator.comps.CompSealable.cannotEnterLabel>Scellé</DMS_ArchiveElevator.comps.CompSealable.cannotEnterLabel>
+
+</LanguageData>

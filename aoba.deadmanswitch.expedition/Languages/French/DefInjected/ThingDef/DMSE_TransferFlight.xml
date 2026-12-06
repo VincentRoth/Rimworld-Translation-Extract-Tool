@@ -1,0 +1,58 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: large structural pile -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <DMSE_StructuralPile.label>grand pieu structurel</DMSE_StructuralPile.label>
+
+  <!-- EN: A large reinforced metal structure that keeps the platform structure within its range, together with its linked structural piles, moving as one ship when pushed by thrusters. Small structural piles can be built within its link range. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMSE_StructuralPile.description>Une grande structure métallique renforcée qui maintient la structure de plateforme dans sa portée, avec les pieux structurels qui lui sont reliés, pour qu'elle se déplace comme un seul vaisseau sous la poussée des propulseurs. De petits pieux structurels peuvent être construits dans sa portée de liaison.</DMSE_StructuralPile.description>
+
+  <!-- EN: small structural pile -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <DMSE_StructuralPileSmall.label>petit pieu structurel</DMSE_StructuralPileSmall.label>
+
+  <!-- EN: A load-bearing pile that marks out a smaller section. It has no link range of its own: it must be built within the link range of a large structural pile or a structural anchor pile. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMSE_StructuralPileSmall.description>Un pieu porteur qui délimite une section plus petite. Il n'a pas de portée de liaison propre : il doit être construit dans la portée de liaison d'un grand pieu structurel ou d'un pieu d'ancrage structurel.</DMSE_StructuralPileSmall.description>
+
+  <!-- EN: structural anchor pile -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <DMSE_StructuralPileVacuum.label>pieu d'ancrage structurel</DMSE_StructuralPileVacuum.label>
+
+  <!-- EN: A large reinforced metal structure that keeps celestial structures such as asteroids and orbital platforms from collapsing on a massive scale under shifting loads while they are being moved. Each anchor pile secures the floor structure within its radius, and can be joined to anchor piles in neighboring ranges by steel framework to form a structural network that large thrusters can move. This allows asteroids and orbital platforms to be redeployed to new positions effectively and safely, or even used as a mobile base in orbit.\n\nCan only be built in space. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMSE_StructuralPileVacuum.description>Une grande structure métallique renforcée qui empêche les structures célestes, comme les astéroïdes et les plateformes orbitales, de s'effondrer massivement sous les variations de charge pendant leur déplacement. Chaque pieu d'ancrage fixe la structure du sol dans son rayon et peut être relié aux pieux d'ancrage des zones voisines par une charpente d'acier pour former un réseau structurel que de gros propulseurs peuvent déplacer. Les astéroïdes et plateformes orbitales peuvent ainsi être redéployés efficacement et sans danger, voire servir de base mobile en orbite.\n\nNe peut être construit que dans l'espace.</DMSE_StructuralPileVacuum.description>
+
+  <!-- EN: aerospike engine -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <DMSE_ChemicalTransferEngine.label>moteur aérospike</DMSE_ChemicalTransferEngine.label>
+
+  <!-- EN: A chemfuel rocket engine for transfer flights. It only fires at departure and arrival. Keep the area behind the nozzle clear. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMSE_ChemicalTransferEngine.description>Un moteur-fusée au chemfuel pour les vols de transfert. Il ne s'allume qu'au départ et à l'arrivée. Gardez dégagée la zone derrière la tuyère.</DMSE_ChemicalTransferEngine.description>
+
+  <!-- EN: transfer flight console -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <DMSE_TransferConsole.label>console de vol de transfert</DMSE_TransferConsole.label>
+
+  <!-- EN: A flight control terminal that controls transfer flights for the ship it stands on: plan a destination and check fuel and readiness. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMSE_TransferConsole.description>Un terminal de contrôle qui commande les vols de transfert du vaisseau sur lequel il se trouve : planifier une destination, vérifier le carburant et l'état de préparation.</DMSE_TransferConsole.description>
+
+  <!-- EN: docking clamp -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <DMSE_DockingClamp.label>pince d'amarrage</DMSE_DockingClamp.label>
+
+  <!-- EN: A powered clamp that locks a gravship onto a transfer ship. Build it fully inside the structural pile hull, on or next to the gravship's substructure. While engaged and powered, the whole gravship transfers with the ship and adds to its mass. Release the clamp to let the gravship fly on its own again. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMSE_DockingClamp.description>Une pince alimentée qui verrouille un vaisseau gravitationnel sur un vaisseau de transfert. Construisez-la entièrement à l'intérieur de la coque délimitée par les pieux structurels, sur la sous-structure du vaisseau gravitationnel ou à côté. Engagée et alimentée, elle fait transférer tout le vaisseau gravitationnel avec le vaisseau, dont il augmente la masse. Relâchez la pince pour que le vaisseau gravitationnel puisse de nouveau voler seul.</DMSE_DockingClamp.description>
+
+</LanguageData>

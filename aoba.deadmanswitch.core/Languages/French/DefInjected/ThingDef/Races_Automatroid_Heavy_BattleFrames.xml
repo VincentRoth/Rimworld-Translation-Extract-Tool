@@ -21,9 +21,9 @@
   <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
   <DMS_Mech_BattleFrame.label>ami de bataille</DMS_Mech_BattleFrame.label>
 
-  <!-- EN: Designed as a light infantry fighting unit, the battle friend has a considerable load capacity and ability to use most human equipment. -->
-  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <DMS_Mech_BattleFrame.description>Conçu comme unité de combat d'infanterie légère, l'Ami de bataille a une capacité de charge considérable et sait utiliser la plupart des équipements humains.</DMS_Mech_BattleFrame.description>
+  <!-- EN: A bipedal combat mech designed as a light infantry support platform, typically fitted with a top sensor head for all-round observation and a forward sensor head for aiming firearms. Historically it was mass-produced for combat in hilly and mountainous terrain. The battle frame has a considerable load capacity for carrying its ammunition and weapons, and can operate most firearms that humans can use.\nBattle friends can carry large amounts of ammunition and be equipped with powerful support weapons, so they were adopted by the armies of many nations in the past, spawning many derivative models developed for local environments and roles. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <DMS_Mech_BattleFrame.description>Un mécha de combat bipède conçu comme plateforme d'appui d'infanterie légère, généralement équipé d'une tête de capteurs supérieure pour l'observation tous azimuts et d'une tête de capteurs avant pour viser avec les armes à feu. Historiquement, il a été produit en série pour combattre en terrain vallonné et montagneux. Le châssis de combat a une capacité de charge considérable pour porter ses munitions et ses armes, et peut utiliser la plupart des armes à feu qu'un humain peut manier.\nLes amis de bataille peuvent emporter de grandes quantités de munitions et être équipés de puissantes armes d'appui : ils ont donc été adoptés par les armées de nombreuses nations par le passé, donnant naissance à de nombreux modèles dérivés développés pour des environnements et des rôles locaux.</DMS_Mech_BattleFrame.description>
 
   <!-- EN: head -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
@@ -45,9 +45,9 @@
   <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
   <DMS_Mech_FieldCommand.label>poste de commande</DMS_Mech_FieldCommand.label>
 
-  <!-- EN: A battle friend subvariant. It functions as a mechanitor command relay, however due to the weight of the relay equipment it can only use a light weapon. -->
-  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <DMS_Mech_FieldCommand.description>Une sous-variante de l'Ami de bataille. Elle fait office de relais de commandement de méchanitor, mais en raison du poids de l'équipement du relais elle ne peut utiliser qu'une arme légère.</DMS_Mech_FieldCommand.description>
+  <!-- EN: A battle frame derivative for frontline relay command. The three-faced phased array radar mounted on top of the frame continuously provides accurate, clear wide-area terrain scanning and directional shortwave communication with friendly units in line of sight, letting a commander use it as a command relay to issue precise orders to other mechs.\nSince so much of its space and weight goes to supporting the radar system, its limited weapon system can only carry light weapons for self-defense. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <DMS_Mech_FieldCommand.description>Un dérivé du châssis de combat pour le commandement relais en première ligne. Le radar à antenne réseau à commande de phase à trois faces monté au sommet du châssis fournit en continu un balayage précis et net du terrain sur une large zone et des communications ondes courtes directionnelles avec les unités alliées en vue, ce qui permet à un commandant de s'en servir comme relais de commandement pour donner des ordres précis aux autres méchas.\nUne si grande part de son volume et de son poids étant consacrée au système radar, son système d'armes limité ne peut porter que des armes légères d'autodéfense.</DMS_Mech_FieldCommand.description>
 
   <!-- EN: head -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
@@ -69,9 +69,9 @@
   <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
   <DMS_Mech_EscortLifter.label>manutoïde d'escorte</DMS_Mech_EscortLifter.label>
 
-  <!-- EN: An early stage mass-production automatroid. It's no longer in regular service but there are still plenty of them modified for transport purposes. -->
-  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <DMS_Mech_EscortLifter.description>Un automatroïde produit en masse à un stade précoce. Il n'est plus en service régulier, mais il en reste beaucoup de modifiés pour le transport.</DMS_Mech_EscortLifter.description>
+  <!-- EN: A second-line transport mech for logistics loading and armed escort, one of the derivatives of the battle frame series. Extra cargo boxes and handling tools give it the ability to load cargo on its own, and it has the highest payload of the entire battle frame series; in the colonial fleet's army, many early-batch battle frames were converted and given a second life hauling caravans between colonies.\nWith the top sensor head and much of the military-grade hardware removed, its operating system supports few weapons - only light weapons for self-defense. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <DMS_Mech_EscortLifter.description>Un mécha de transport de seconde ligne pour le chargement logistique et l'escorte armée, l'un des dérivés de la série des châssis de combat. Des caisses de fret et des outils de manutention supplémentaires lui permettent de charger seul des marchandises, et il a la plus forte charge utile de toute la série ; dans l'armée de la flotte coloniale, de nombreux châssis de combat des premiers lots ont été convertis et ont trouvé une seconde vie en convoyant des caravanes entre les colonies.\nSans la tête de capteurs supérieure et une grande partie du matériel de qualité militaire, son système d'exploitation ne prend en charge que peu d'armes : seulement des armes légères d'autodéfense.</DMS_Mech_EscortLifter.description>
 
   <!-- EN: head -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
@@ -93,8 +93,8 @@
   <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
   <DMS_Mech_ShaftWorker.label>mineur de puits</DMS_Mech_ShaftWorker.label>
 
-  <!-- EN: An early stage mass-produced automatroid. It's no longer in regular service but there are still lots of them modified to used for mining and construct purpose. -->
-  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <DMS_Mech_ShaftWorker.description>Un automatroïde produit en masse à un stade précoce. Il n'est plus en service régulier, mais il en reste beaucoup de modifiés pour l'exploitation minière et la construction.</DMS_Mech_ShaftWorker.description>
+  <!-- EN: A colonial work-pattern battle frame derivative for building colonial outposts and extracting resources... which is not entirely accurate. The shaft worker's bipedal walking design differs from the battle frame's, but the high interchangeability of parts means most people never notice the difference. Compared with the battle frame it is taller, carries thicker work-protection plating and an external power pack module, and the computing demands of its terrain-mapping and excavation systems make it occupy more control bandwidth than a frontline combat unit. Its weapon system, simplified to cut costs, can only carry light weapons for self-defense. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <DMS_Mech_ShaftWorker.description>Un dérivé du châssis de combat de modèle de travail colonial, destiné à construire des avant-postes coloniaux et à extraire des ressources... ce qui n'est pas tout à fait exact. La conception bipède du mineur de puits diffère de celle du châssis de combat, mais la grande interchangeabilité des pièces fait que la plupart des gens ne remarquent jamais la différence. Comparé au châssis de combat, il est plus grand, porte un blindage de protection de travail plus épais et un module d'alimentation externe, et les besoins de calcul de ses systèmes de cartographie du terrain et d'excavation lui font occuper plus de bande passante de contrôle qu'une unité de combat de première ligne. Son système d'armes, simplifié pour réduire les coûts, ne peut porter que des armes légères d'autodéfense.</DMS_Mech_ShaftWorker.description>
 
 </LanguageData>

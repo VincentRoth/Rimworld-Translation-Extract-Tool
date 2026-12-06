@@ -1,0 +1,65 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: freight elevator -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <DMS_VaultElevator.label>monte-charge</DMS_VaultElevator.label>
+
+  <!-- EN: The entrance to a buried military storage vault. The lift still has power, but its controls are locked. Hack it to bring the car up. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMS_VaultElevator.description>L'entrée d'un dépôt militaire fortifié enterré. L'ascenseur est toujours alimenté, mais ses commandes sont verrouillées. Piratez-le pour faire remonter la cabine.</DMS_VaultElevator.description>
+
+  <!-- EN: Hack to open. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <DMS_VaultElevator.comps.CompHackable.notHackedInspectString>Pirater pour ouvrir.</DMS_VaultElevator.comps.CompHackable.notHackedInspectString>
+
+  <!-- EN: {HACKER_labelShort} has finished hacking {SUBJECT_labelNoParenthesisDef}. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {HACKER_labelShort} {SUBJECT_labelNoParenthesisDef} -->
+  <DMS_VaultElevator.comps.CompHackable.hackedMessage>{HACKER_labelShort} a terminé de pirater {SUBJECT_labelNoParenthesisDef}.</DMS_VaultElevator.comps.CompHackable.hackedMessage>
+
+  <!-- EN: Seal shaft -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <DMS_VaultElevator.comps.CompSealable.sealCommandLabel>Sceller le puits</DMS_VaultElevator.comps.CompSealable.sealCommandLabel>
+
+  <!-- EN: Choose a colonist to permanently seal the lift shaft. Anything or anyone left below will be lost forever. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <DMS_VaultElevator.comps.CompSealable.sealCommandDesc>Choisissez un colon pour sceller définitivement le puits de l'ascenseur. Tout ce qui ou tous ceux qui resteront en bas seront perdus à jamais.</DMS_VaultElevator.comps.CompSealable.sealCommandDesc>
+
+  <!-- EN: Cannot seal -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <DMS_VaultElevator.comps.CompSealable.cannotSealLabel>Impossible à sceller</DMS_VaultElevator.comps.CompSealable.cannotSealLabel>
+
+  <!-- EN: Sealing the lift shaft is permanent. Anything or anyone left below will be lost forever.{0}\n\nAre you sure you want to continue? -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0} -->
+  <DMS_VaultElevator.comps.CompSealable.confirmSealText>Le scellement du puits de l'ascenseur est définitif. Tout ce qui ou tous ceux qui resteront en bas seront perdus à jamais.{0}\n\nVoulez-vous vraiment continuer ?</DMS_VaultElevator.comps.CompSealable.confirmSealText>
+
+  <!-- EN: Permanently sealed. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <DMS_VaultElevator.comps.CompSealable.sealedInspectString>Scellé définitivement.</DMS_VaultElevator.comps.CompSealable.sealedInspectString>
+
+  <!-- EN: Sealed -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <DMS_VaultElevator.comps.CompSealable.cannotEnterLabel>Scellé</DMS_VaultElevator.comps.CompSealable.cannotEnterLabel>
+
+  <!-- EN: sealed freight elevator -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <DMS_VaultElevator_Sealed.label>monte-charge scellé</DMS_VaultElevator_Sealed.label>
+
+  <!-- EN: The surface pad of a buried freight elevator, locked down under an armored cover plate. The shaft controls are tied to a nearby access console; swipe a key-card there to retract the cover and bring the car up. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMS_VaultElevator_Sealed.description>L'aire de surface d'un monte-charge enterré, verrouillée sous une plaque de protection blindée. Les commandes du puits sont reliées à une console d'accès voisine ; passez-y une carte-clé pour rétracter la plaque et faire remonter la cabine.</DMS_VaultElevator_Sealed.description>
+
+  <!-- EN: freight elevator car -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <DMS_VaultElevatorExit.label>cabine du monte-charge</DMS_VaultElevatorExit.label>
+
+  <!-- EN: A lift car which links to the surface pad above. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMS_VaultElevatorExit.description>Une cabine d'ascenseur reliée à l'aire de surface au-dessus.</DMS_VaultElevatorExit.description>
+
+</LanguageData>

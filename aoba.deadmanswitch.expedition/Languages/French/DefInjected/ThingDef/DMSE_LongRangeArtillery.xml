@@ -1,0 +1,55 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: long-range cannon -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <DMSE_Turret_Empero.label>canon à longue portée</DMSE_Turret_Empero.label>
+
+  <!-- EN: The NK-30 "Empero" is a heavy long-range cannon with an extremely high muzzle velocity. It shells distant targets with precision, heavily suppressing enemy fire and destroying installations. At close range it fires reduced charges at low velocity for plunging fire, still with very high accuracy. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMSE_Turret_Empero.description>Le NK-30 « Empero » est un canon lourd à longue portée à vitesse initiale extrêmement élevée. Il pilonne avec précision des cibles lointaines, neutralise fortement le feu ennemi et détruit les installations. À courte portée, il tire des charges réduites à faible vitesse pour un tir plongeant, toujours très précis.</DMSE_Turret_Empero.description>
+
+  <!-- EN: Shots until barrel change -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <DMSE_Turret_Empero.comps.CompRefuelable.fuelLabel>Tirs avant changement de canon</DMSE_Turret_Empero.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Barrel durability -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <DMSE_Turret_Empero.comps.CompRefuelable.fuelGizmoLabel>Durabilité du canon</DMSE_Turret_Empero.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Needs new reinforced barrel -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <DMSE_Turret_Empero.comps.CompRefuelable.outOfFuelMessage>Nécessite un nouveau canon renforcé</DMSE_Turret_Empero.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: NK-30 cannon (reduced charge) -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <DMSE_Gun_Empero.label>canon NK-30 (charge réduite)</DMSE_Gun_Empero.label>
+
+  <!-- EN: The main gun of the NK-30 Empero, firing reduced charges at low muzzle velocity for plunging fire on targets close by. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMSE_Gun_Empero.description>Le canon principal du NK-30 Empero, tirant des charges réduites à faible vitesse initiale pour un tir plongeant sur les cibles proches.</DMSE_Gun_Empero.description>
+
+  <!-- EN: NK-30 cannon (reduced charge) -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~40 car. (EN: 29) max=40 -->
+  <DMSE_Gun_Empero.verbs.Verb_Shoot.label>canon NK-30 (charge réduite)</DMSE_Gun_Empero.verbs.Verb_Shoot.label>
+
+  <!-- EN: shell autoloader -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <DMSE_ShellAutoloader.label>chargeur automatique d'obus</DMSE_ShellAutoloader.label>
+
+  <!-- EN: A powered autoloader that loads mortar shells automatically. Whenever a linked gun is empty, it loads one shell of a type that gun allows from its rack. It stops loading without power. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMSE_ShellAutoloader.description>Un chargeur automatique alimenté qui charge les obus de mortier tout seul. Dès qu'une pièce reliée est vide, il charge depuis son râtelier un obus d'un type autorisé par cette pièce. Il cesse de charger sans énergie.</DMSE_ShellAutoloader.description>
+
+  <!-- EN: departing long-range shell -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <DMSE_ArtilleryDeparture_Empero.label>obus à longue portée au départ</DMSE_ArtilleryDeparture_Empero.label>
+
+</LanguageData>

@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Shots until barrel change -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <DMSE_Turret_HeavyMortar.comps.CompRefuelable.fuelLabel>Tirs avant changement de canon</DMSE_Turret_HeavyMortar.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Barrel durability -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <DMSE_Turret_HeavyMortar.comps.CompRefuelable.fuelGizmoLabel>Durabilité du canon</DMSE_Turret_HeavyMortar.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Needs new reinforced barrel -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <DMSE_Turret_HeavyMortar.comps.CompRefuelable.outOfFuelMessage>Nécessite un nouveau canon renforcé</DMSE_Turret_HeavyMortar.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: heavy mortar -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <DMSE_Turret_HeavyMortar.label>mortier lourd</DMSE_Turret_HeavyMortar.label>
+
+  <!-- EN: A towed heavy mortar on a wheeled carriage. A gunner loads any mortar shell from the stockpile and the crew can also shell targets on the world map: whatever shell is loaded becomes the long-range round. Switch the stockpile filter to change shell types. While a world mission is running the tube stays on the world bearing and the crew does not engage local targets. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMSE_Turret_HeavyMortar.description>Un mortier lourd tracté sur affût à roues. Un pointeur charge n'importe quel obus de mortier du stock, et l'équipe peut aussi pilonner des cibles sur la carte du monde : l'obus chargé, quel qu'il soit, devient le projectile à longue portée. Modifiez le filtre du stock pour changer de type d'obus. Pendant une mission sur la carte du monde, le tube reste pointé dans cette direction et l'équipe n'engage pas les cibles locales.</DMSE_Turret_HeavyMortar.description>
+
+  <!-- EN: heavy mortar tube -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <DMSE_Gun_HeavyMortar.label>tube de mortier lourd</DMSE_Gun_HeavyMortar.label>
+
+  <!-- EN: The tube of a heavy mortar. It fires whatever shell the gunner has loaded, at local targets or - through the fire-control crew - across the world map. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMSE_Gun_HeavyMortar.description>Le tube d'un mortier lourd. Il tire l'obus chargé par le pointeur, sur des cibles locales ou, grâce à l'équipe de conduite de tir, à travers la carte du monde.</DMSE_Gun_HeavyMortar.description>
+
+  <!-- EN: heavy mortar tube -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <DMSE_Gun_HeavyMortar.verbs.Verb_Shoot.label>tube de mortier lourd</DMSE_Gun_HeavyMortar.verbs.Verb_Shoot.label>
+
+  <!-- EN: departing mortar shell -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <DMSE_ArtilleryDeparture_HeavyMortar.label>obus de mortier au départ</DMSE_ArtilleryDeparture_HeavyMortar.label>
+
+</LanguageData>

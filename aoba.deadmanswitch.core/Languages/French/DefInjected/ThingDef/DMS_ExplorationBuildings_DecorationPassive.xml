@@ -1,0 +1,57 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: substation cabinet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <DMS_SubstationCabinet.label>armoire de sous-station</DMS_SubstationCabinet.label>
+
+  <!-- EN: A ruggedised metal cabinet that taps an underground power conduit and distributes electricity to surface equipment. The high-voltage internals make shut-down hazardous - only an operator with solid technical knowledge (Intellectual 8+) can safely cut power; anyone less experienced risks a serious electrical burn. An EMP strike will temporarily disable the cabinet without ongoing danger. Once shut down it cannot be restarted, and the nearest facility security device loses power along with it. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <DMS_SubstationCabinet.description>Une armoire métallique renforcée qui se branche sur une conduite électrique souterraine et distribue le courant aux équipements de surface. Ses composants à haute tension rendent la coupure dangereuse : seul un opérateur aux solides connaissances techniques (Intellect 8+) peut couper le courant sans risque ; une personne moins expérimentée risque une grave brûlure électrique. Une IEM neutralise temporairement l'armoire sans danger durable. Une fois coupée, elle ne peut pas être redémarrée, et le dispositif de sécurité le plus proche de l'installation perd son alimentation avec elle.</DMS_SubstationCabinet.description>
+
+  <!-- EN: Hack to shut down -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <DMS_SubstationCabinet.comps.CompHackable.notHackedInspectString>Pirater pour couper</DMS_SubstationCabinet.comps.CompHackable.notHackedInspectString>
+
+  <!-- EN: Offline (shut down) -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <DMS_SubstationCabinet.comps.CompHackable.hackedInspectString>Hors ligne (coupée)</DMS_SubstationCabinet.comps.CompHackable.hackedInspectString>
+
+  <!-- EN: {HACKER_labelShort} shut down {SUBJECT_label}. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {HACKER_labelShort} {SUBJECT_label} -->
+  <DMS_SubstationCabinet.comps.CompHackable.hackedMessage>{HACKER_labelShort} a coupé {SUBJECT_label}.</DMS_SubstationCabinet.comps.CompHackable.hackedMessage>
+
+  <!-- EN: wall substation panel -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <DMS_SubstationCabinet_Wall.label>panneau de sous-station mural</DMS_SubstationCabinet_Wall.label>
+
+  <!-- EN: A compact substation panel mounted flush against a wall, routing underground power to surface equipment. Like its cabinet counterpart, shutting it down safely requires real technical skill - anyone less experienced risks a severe electrical burn from the exposed high-voltage contacts. Vulnerable to EMP. Once shut down it cannot be restarted, and the nearest facility security device loses power along with it. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <DMS_SubstationCabinet_Wall.description>Un panneau de sous-station compact encastré dans un mur, qui achemine le courant souterrain vers les équipements de surface. Comme l'armoire équivalente, le couper sans risque exige de vraies compétences techniques : une personne moins expérimentée risque une grave brûlure électrique au contact des bornes à haute tension exposées. Vulnérable aux IEM. Une fois coupé, il ne peut pas être redémarré, et le dispositif de sécurité le plus proche de l'installation perd son alimentation avec lui.</DMS_SubstationCabinet_Wall.description>
+
+  <!-- EN: Hack to shut down -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <DMS_SubstationCabinet_Wall.comps.CompHackable.notHackedInspectString>Pirater pour couper</DMS_SubstationCabinet_Wall.comps.CompHackable.notHackedInspectString>
+
+  <!-- EN: Offline (shut down) -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <DMS_SubstationCabinet_Wall.comps.CompHackable.hackedInspectString>Hors ligne (coupé)</DMS_SubstationCabinet_Wall.comps.CompHackable.hackedInspectString>
+
+  <!-- EN: {HACKER_labelShort} shut down {SUBJECT_label}. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {HACKER_labelShort} {SUBJECT_label} -->
+  <DMS_SubstationCabinet_Wall.comps.CompHackable.hackedMessage>{HACKER_labelShort} a coupé {SUBJECT_label}.</DMS_SubstationCabinet_Wall.comps.CompHackable.hackedMessage>
+
+  <!-- EN: emergency lighting -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <DMS_EmergencyLamp.label>éclairage de secours</DMS_EmergencyLamp.label>
+
+  <!-- EN: An emergency lighting system that automatically switches to its internal battery only when grid power is lost, glowing red for extended periods to maintain a minimum level of illumination even during an outage. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMS_EmergencyLamp.description>Un système d'éclairage de secours qui bascule automatiquement sur sa batterie interne en cas de coupure du réseau, et brille en rouge longtemps pour maintenir un éclairage minimal même pendant une panne.</DMS_EmergencyLamp.description>
+
+</LanguageData>

@@ -1,0 +1,250 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Deviant arrived -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <DMS_DeviantRefuge_ArrivedLabel>Arrivée d'un déviant</DMS_DeviantRefuge_ArrivedLabel>
+
+  <!-- EN: {DEVIANT_nameFull} has arrived and joined the colony.\n\n{DEVIANT_pronoun} has begun restoring the encrypted archive, which should take {DAYS} days. Until then, {FLEET} does not know {DEVIANT_nameDef} is here. -->
+  <!-- Conserver tels quels : {DEVIANT_nameFull} {DEVIANT_pronoun} {DAYS} {FLEET} {DEVIANT_nameDef} -->
+  <DMS_DeviantRefuge_ArrivedText>{DEVIANT_nameFull} est arrivé{DEVIANT_gender ? : e} et a rejoint la colonie.\n\n{DEVIANT_pronoun} a commencé à restaurer l'archive chiffrée, ce qui devrait prendre {DAYS} jours. D'ici là, {FLEET} ignore que {DEVIANT_nameDef} se trouve ici.</DMS_DeviantRefuge_ArrivedText>
+
+  <!-- EN: Archive restoration: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <DMS_DeviantRefuge_HandoverInfo>Restauration de l'archive : {0}</DMS_DeviantRefuge_HandoverInfo>
+
+  <!-- EN: The encrypted archive will be restored on {0}, and the colonial fleet will then demand the deviant's extradition. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <DMS_DeviantRefuge_HandoverInfoTip>L'archive chiffrée sera restaurée le {0}, et la flotte coloniale exigera alors l'extradition du déviant.</DMS_DeviantRefuge_HandoverInfoTip>
+
+  <!-- EN: Sealed files restored -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <DMS_DeviantRefuge_HandoverLabel>Dossiers scellés restaurés</DMS_DeviantRefuge_HandoverLabel>
+
+  <!-- EN: {DEVIANT_nameFull} has kept {DEVIANT_possessive} word and handed over the restored encrypted files:\n\n{GRANTED}\n\nAt the same moment, {FLEET} has come to regard us as harboring a defector, and has turned hostile.\n\nThe fleet will not let it go. As long as {DEVIANT_nameDef} stays with the colony, hunting parties will keep coming. -->
+  <!-- Conserver tels quels : {DEVIANT_nameFull} {DEVIANT_possessive} {GRANTED} {FLEET} {DEVIANT_nameDef} -->
+  <DMS_DeviantRefuge_HandoverText>{DEVIANT_nameFull} a tenu parole et nous a remis les dossiers chiffrés restaurés :\n\n{GRANTED}\n\nAu même moment, {FLEET} nous a jugés coupables d'abriter un transfuge et est devenue hostile.\n\nLa flotte n'en restera pas là. Tant que {DEVIANT_nameDef} restera dans la colonie, des groupes de traque continueront de venir.</DMS_DeviantRefuge_HandoverText>
+
+  <!-- EN: {DEVIANT_nameFull} has kept {DEVIANT_possessive} word and handed over the restored encrypted files:\n\n{GRANTED}\n\n{FLEET} has learned that we are sheltering {DEVIANT_nameDef}, but a court-martial is still in session and the fleet is holding its guns during the truce. The moment the trial ends, relations will turn hostile, and the hunting parties will follow. -->
+  <!-- Conserver tels quels : {DEVIANT_nameFull} {DEVIANT_possessive} {GRANTED} {FLEET} {DEVIANT_nameDef} -->
+  <DMS_DeviantRefuge_HandoverTextDeferred>{DEVIANT_nameFull} a tenu parole et nous a remis les dossiers chiffrés restaurés :\n\n{GRANTED}\n\n{FLEET} a appris que nous abritons {DEVIANT_nameDef}, mais une cour martiale siège encore et la flotte retient ses tirs pendant la trêve. Dès la fin du procès, les relations deviendront hostiles, et les groupes de traque suivront.</DMS_DeviantRefuge_HandoverTextDeferred>
+
+  <!-- EN: Hostility takes effect once the court-martial ends -->
+  <DMS_DeviantRefuge_DeferredInfo>L'hostilité prendra effet à la fin de la cour martiale</DMS_DeviantRefuge_DeferredInfo>
+
+  <!-- EN: Fleet turns hostile -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <DMS_DeviantRefuge_HostilityLabel>La flotte devient hostile</DMS_DeviantRefuge_HostilityLabel>
+
+  <!-- EN: The court-martial is over, and the truce with it. {FLEET} has turned hostile, citing our harboring of a defector.\n\nThe fleet will not let it go. As long as {DEVIANT_nameDef} stays with the colony, hunting parties will keep coming. -->
+  <!-- Conserver tels quels : {FLEET} {DEVIANT_nameDef} -->
+  <DMS_DeviantRefuge_HostilityText>La cour martiale est terminée, et la trêve avec elle. {FLEET} est devenue hostile, au motif que nous abritons un transfuge.\n\nLa flotte n'en restera pas là. Tant que {DEVIANT_nameDef} restera dans la colonie, des groupes de traque continueront de venir.</DMS_DeviantRefuge_HostilityText>
+
+  <!-- EN: Extradition demand: {DEVIANT_nameDef} -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {DEVIANT_nameDef} -->
+  <!-- Limite: ~51 car. (EN: 37) max=51 -->
+  <DMS_DeviantExtradition_LetterLabel>Demande d'extradition : {DEVIANT_nameDef}</DMS_DeviantExtradition_LetterLabel>
+
+  <!-- EN: {DEVIANT_nameFull} has finished restoring the archive, but at the same moment {FLEET} has learned that we are sheltering {DEVIANT_nameDef}. The military police command has served us a formal extradition demand.\n\nHand {DEVIANT_objective} over:\n{REWARDS}\nThe fleet will confiscate the encrypted archive.\n\nRefuse: {DEVIANT_nameDef} hands the restored files over to us, and {FLEET} turns hostile and keeps sending hunters after {DEVIANT_objective} until {DEVIANT_pronoun} dies or is banished from the colony.\n\nIf we give no answer within {DAYS}, the fleet will take it as a refusal. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {DEVIANT_nameFull} {FLEET} {DEVIANT_nameDef} {DEVIANT_objective} {REWARDS} {DEVIANT_pronoun} {DAYS} -->
+  <DMS_DeviantExtradition_LetterText>{DEVIANT_nameFull} a fini de restaurer l'archive, mais au même moment, {FLEET} a appris que nous abritons {DEVIANT_nameDef}. Le commandement de la police militaire nous a signifié une demande d'extradition officielle.\n\nLivrer {DEVIANT_nameDef} :\n{REWARDS}\nLa flotte confisquera l'archive chiffrée.\n\nRefuser : {DEVIANT_nameDef} nous remet les dossiers restaurés, et {FLEET} devient hostile et continuera d'envoyer des chasseurs à sa poursuite jusqu'à ce qu'{DEVIANT_gender ? il meure ou soit banni : elle meure ou soit bannie} de la colonie.\n\nSans réponse de notre part sous {DAYS}, la flotte considérera qu'il s'agit d'un refus.</DMS_DeviantExtradition_LetterText>
+
+  <!-- EN: - {FLEET} will release one of the restored files to us, chosen at random -->
+  <!-- Conserver tels quels : {FLEET} -->
+  <DMS_DeviantExtradition_RewardKept>- {FLEET} nous cédera l'un des dossiers restaurés, choisi au hasard</DMS_DeviantExtradition_RewardKept>
+
+  <!-- EN: - +{AMOUNT} goodwill with {FLEET} -->
+  <!-- Conserver tels quels : {AMOUNT} {FLEET} -->
+  <DMS_DeviantExtradition_RewardGoodwill>- +{AMOUNT} de bonne volonté avec {FLEET}</DMS_DeviantExtradition_RewardGoodwill>
+
+  <!-- EN: - {AMOUNT} {HONOR} for a colonist of our choosing, toward a fleet rank -->
+  <!-- Conserver tels quels : {AMOUNT} {HONOR} -->
+  <DMS_DeviantExtradition_RewardHonor>- {HONOR} : {AMOUNT}, pour un colon de notre choix, en vue d'un grade dans la flotte</DMS_DeviantExtradition_RewardHonor>
+
+  <!-- EN: - Our colonists will be upset at having handed over one of their own -->
+  <DMS_DeviantExtradition_RewardMood>- Nos colons seront contrariés d'avoir livré l'un des leurs</DMS_DeviantExtradition_RewardMood>
+
+  <!-- EN: Hand over {DEVIANT_nameDef} -->
+  <!-- Conserver tels quels : {DEVIANT_nameDef} -->
+  <DMS_DeviantExtradition_Extradite>Livrer {DEVIANT_nameDef}</DMS_DeviantExtradition_Extradite>
+
+  <!-- EN: Refuse extradition -->
+  <DMS_DeviantExtradition_Refuse>Refuser l'extradition</DMS_DeviantExtradition_Refuse>
+
+  <!-- EN: Extradition answer due: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <DMS_DeviantExtradition_DeadlineInfo>Réponse d'extradition attendue : {0}</DMS_DeviantExtradition_DeadlineInfo>
+
+  <!-- EN: If we give no answer in time, the fleet will take it as a refusal. -->
+  <!-- Contexte: Infobulle -->
+  <DMS_DeviantExtradition_DeadlineInfoTip>Sans réponse de notre part à temps, la flotte considérera qu'il s'agit d'un refus.</DMS_DeviantExtradition_DeadlineInfoTip>
+
+  <!-- EN: We never answered {FLEET}'s extradition demand. The fleet has taken it as a refusal. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {FLEET} -->
+  <DMS_DeviantExtradition_SilenceMessage>Nous n'avons jamais répondu à la demande d'extradition de {FLEET}. La flotte a considéré qu'il s'agissait d'un refus.</DMS_DeviantExtradition_SilenceMessage>
+
+  <!-- EN: Extradited: {DEVIANT_nameDef} -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {DEVIANT_nameDef} -->
+  <!-- Limite: ~40 car. (EN: 29) max=40 -->
+  <DMS_DeviantExtradition_DoneLabel>Extradition : {DEVIANT_nameDef}</DMS_DeviantExtradition_DoneLabel>
+
+  <!-- EN: A fleet orbital transport has taken {DEVIANT_nameFull} away, along with the encrypted archive. {FLEET} has acknowledged our cooperation.\n\nNo one knows what awaits {DEVIANT_objective} now. -->
+  <!-- Conserver tels quels : {DEVIANT_nameFull} {FLEET} {DEVIANT_objective} -->
+  <DMS_DeviantExtradition_DoneText>Un transport orbital de la flotte a emmené {DEVIANT_nameFull}, avec l'archive chiffrée. {FLEET} a pris acte de notre coopération.\n\nNul ne sait ce qui l'attend désormais.</DMS_DeviantExtradition_DoneText>
+
+  <!-- EN: A fleet orbital transport has taken {DEVIANT_nameFull} away, along with the encrypted archive. {FLEET} has acknowledged our cooperation.\n\nIn return, the fleet has released one of the restored files to us:\n\n{GRANTED}\n\nNo one knows what awaits {DEVIANT_objective} now. -->
+  <!-- Conserver tels quels : {DEVIANT_nameFull} {FLEET} {GRANTED} {DEVIANT_objective} -->
+  <DMS_DeviantExtradition_DoneTextKept>Un transport orbital de la flotte a emmené {DEVIANT_nameFull}, avec l'archive chiffrée. {FLEET} a pris acte de notre coopération.\n\nEn échange, la flotte nous a cédé l'un des dossiers restaurés :\n\n{GRANTED}\n\nNul ne sait ce qui l'attend désormais.</DMS_DeviantExtradition_DoneTextKept>
+
+  <!-- EN: Who receives the {HONOR}? -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {HONOR} -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <DMS_DeviantExtradition_HonorLabel>Attribution : {HONOR}</DMS_DeviantExtradition_HonorLabel>
+
+  <!-- EN: {FLEET} credits us with the extradition and offers {AMOUNT} {HONOR}. Who should receive it? -->
+  <!-- Conserver tels quels : {FLEET} {AMOUNT} {HONOR} -->
+  <DMS_DeviantExtradition_HonorText>{FLEET} nous crédite de l'extradition et offre {HONOR} : {AMOUNT}. Qui doit en bénéficier ?</DMS_DeviantExtradition_HonorText>
+
+  <!-- EN: - {PROJECT} -->
+  <!-- Conserver tels quels : {PROJECT} -->
+  <DMS_DeviantRefuge_GrantedLine>- {PROJECT}</DMS_DeviantRefuge_GrantedLine>
+
+  <!-- EN: - {PROJECT} (data received; decoded automatically once {PREREQS} is researched) -->
+  <!-- Conserver tels quels : {PROJECT} {PREREQS} -->
+  <DMS_DeviantRefuge_PendingLine>- {PROJECT} (données reçues ; décodées automatiquement une fois {PREREQS} recherché)</DMS_DeviantRefuge_PendingLine>
+
+  <!-- EN: - {PROJECT} (already known to the colony) -->
+  <!-- Conserver tels quels : {PROJECT} -->
+  <DMS_DeviantRefuge_AlreadyHeldLine>- {PROJECT} (déjà connu de la colonie)</DMS_DeviantRefuge_AlreadyHeldLine>
+
+  <!-- EN: (nothing in the archive was new to the colony) -->
+  <DMS_DeviantRefuge_NothingGranted>(rien dans l'archive n'était nouveau pour la colonie)</DMS_DeviantRefuge_NothingGranted>
+
+  <!-- EN: Archive decoded: {PROJECT} -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {PROJECT} -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <DMS_DeviantRefuge_PendingDecodedLabel>Archive décodée : {PROJECT}</DMS_DeviantRefuge_PendingDecodedLabel>
+
+  <!-- EN: With the prerequisite research complete, our researchers can finally read the {PROJECT} file the deviant left behind. -->
+  <!-- Conserver tels quels : {PROJECT} -->
+  <DMS_DeviantRefuge_PendingDecodedText>La recherche préalable étant terminée, nos chercheurs peuvent enfin lire le dossier {PROJECT} laissé par le déviant.</DMS_DeviantRefuge_PendingDecodedText>
+
+  <!-- EN: Deviant died -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <DMS_DeviantRefuge_FailedDiedLabel>Mort du déviant</DMS_DeviantRefuge_FailedDiedLabel>
+
+  <!-- EN: {DEVIANT_nameFull} died before the restoration was finished, and the encrypted archive lost the only key that could read it.\n\nThe fleet never learned {DEVIANT_pronoun} had been here. -->
+  <!-- Conserver tels quels : {DEVIANT_nameFull} {DEVIANT_pronoun} -->
+  <DMS_DeviantRefuge_FailedDiedText>{DEVIANT_nameFull} est mort{DEVIANT_gender ? : e} avant la fin de la restauration, et l'archive chiffrée a perdu la seule clé capable de la lire.\n\nLa flotte n'a jamais su que {DEVIANT_pronoun} était venu{DEVIANT_gender ? : e} ici.</DMS_DeviantRefuge_FailedDiedText>
+
+  <!-- EN: Deviant left -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <DMS_DeviantRefuge_FailedLeftLabel>Départ du déviant</DMS_DeviantRefuge_FailedLeftLabel>
+
+  <!-- EN: {DEVIANT_nameFull} left the colony before the restoration was finished, taking the encrypted archive along. -->
+  <!-- Conserver tels quels : {DEVIANT_nameFull} -->
+  <DMS_DeviantRefuge_FailedLeftText>{DEVIANT_nameFull} a quitté la colonie avant la fin de la restauration, en emportant l'archive chiffrée.</DMS_DeviantRefuge_FailedLeftText>
+
+  <!-- EN: Deviant kidnapped -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <DMS_DeviantRefuge_FailedKidnappedLabel>Déviant enlevé</DMS_DeviantRefuge_FailedKidnappedLabel>
+
+  <!-- EN: {DEVIANT_nameFull} was carried off before the restoration was finished, and the encrypted archive went missing along with {DEVIANT_objective}. -->
+  <!-- Conserver tels quels : {DEVIANT_nameFull} {DEVIANT_objective} -->
+  <DMS_DeviantRefuge_FailedKidnappedText>{DEVIANT_nameFull} a été enlevé{DEVIANT_gender ? : e} avant la fin de la restauration, et l'archive chiffrée a disparu avec {DEVIANT_gender ? lui : elle}.</DMS_DeviantRefuge_FailedKidnappedText>
+
+  <!-- EN: Deviant never arrived -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <DMS_DeviantRefuge_FailedNoArrivalLabel>Le déviant n'est jamais venu</DMS_DeviantRefuge_FailedNoArrivalLabel>
+
+  <!-- EN: {DEVIANT_nameFull} never made it to the colony, and we have heard nothing from {DEVIANT_objective} since. -->
+  <!-- Conserver tels quels : {DEVIANT_nameFull} {DEVIANT_objective} -->
+  <DMS_DeviantRefuge_FailedNoArrivalText>{DEVIANT_nameFull} n'est jamais arrivé{DEVIANT_gender ? : e} à la colonie, et nous n'avons plus eu de nouvelles depuis.</DMS_DeviantRefuge_FailedNoArrivalText>
+
+  <!-- EN: Hunt over -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <DMS_DeviantHunt_EndedDiedLabel>Fin de la traque</DMS_DeviantHunt_EndedDiedLabel>
+
+  <!-- EN: {DEVIANT_nameFull} is dead. {FLEET} has struck the defector from its rolls, and no more hunters will come.\n\nThe hostility with the fleet does not end with it.\n\nShould {DEVIANT_nameDef} ever be brought back to life, the hunt begins again. -->
+  <!-- Conserver tels quels : {DEVIANT_nameFull} {FLEET} {DEVIANT_nameDef} -->
+  <DMS_DeviantHunt_EndedDiedText>{DEVIANT_nameFull} est mort{DEVIANT_gender ? : e}. {FLEET} a rayé le transfuge de ses registres, et plus aucun chasseur ne viendra.\n\nL'hostilité de la flotte, elle, ne prend pas fin.\n\nSi {DEVIANT_nameDef} revenait un jour à la vie, la traque recommencerait.</DMS_DeviantHunt_EndedDiedText>
+
+  <!-- EN: Hunt over -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <DMS_DeviantHunt_EndedLeftLabel>Fin de la traque</DMS_DeviantHunt_EndedLeftLabel>
+
+  <!-- EN: {DEVIANT_nameFull} is no longer with the colony. {FLEET} has moved its hunt elsewhere and will stop sending hunters after us.\n\nThe hostility with the fleet does not end with it. -->
+  <!-- Conserver tels quels : {DEVIANT_nameFull} {FLEET} -->
+  <DMS_DeviantHunt_EndedLeftText>{DEVIANT_nameFull} n'est plus dans la colonie. {FLEET} poursuit sa traque ailleurs et cessera de nous envoyer des chasseurs.\n\nL'hostilité de la flotte, elle, ne prend pas fin.</DMS_DeviantHunt_EndedLeftText>
+
+  <!-- EN: Hunt on hold: {DEVIANT_nameDef} -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {DEVIANT_nameDef} -->
+  <!-- Limite: ~43 car. (EN: 31) max=43 -->
+  <DMS_DeviantHunt_AwayLabel>Traque suspendue : {DEVIANT_nameDef}</DMS_DeviantHunt_AwayLabel>
+
+  <!-- EN: {DEVIANT_nameFull} is no longer in the colony's hands. {FLEET} has stopped sending hunters after us for now, but the defector has not been struck from its rolls: alive, {DEVIANT_pronoun} is still wanted.\n\nShould {DEVIANT_nameDef} return to the colony, the hunt resumes. Once {DEVIANT_pronoun} leaves the map, the fleet will take {DEVIANT_objective} off-map. -->
+  <!-- Conserver tels quels : {DEVIANT_nameFull} {FLEET} {DEVIANT_pronoun} {DEVIANT_nameDef} {DEVIANT_objective} -->
+  <DMS_DeviantHunt_AwayText>{DEVIANT_nameFull} n'est plus entre les mains de la colonie. {FLEET} a cessé de nous envoyer des chasseurs pour l'instant, mais le transfuge n'a pas été rayé de ses registres : {DEVIANT_pronoun} est toujours recherché{DEVIANT_gender ? : e} vivant{DEVIANT_gender ? : e}.\n\nSi {DEVIANT_nameDef} revient dans la colonie, la traque reprendra. Dès qu'{DEVIANT_pronoun} quittera la carte, la flotte s'en chargera hors carte.</DMS_DeviantHunt_AwayText>
+
+  <!-- EN: Hunt resumed: {DEVIANT_nameDef} -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {DEVIANT_nameDef} -->
+  <!-- Limite: ~43 car. (EN: 31) max=43 -->
+  <DMS_DeviantHunt_ReturnedLabel>Reprise de la traque : {DEVIANT_nameDef}</DMS_DeviantHunt_ReturnedLabel>
+
+  <!-- EN: {DEVIANT_nameFull} is back with the colony, and {FLEET} knows it. The hunt resumes: expect hunters again.\n\nRelations with the fleet are locked hostile for as long as we shelter {DEVIANT_objective}. -->
+  <!-- Conserver tels quels : {DEVIANT_nameFull} {FLEET} {DEVIANT_objective} -->
+  <DMS_DeviantHunt_ReturnedText>{DEVIANT_nameFull} est de retour dans la colonie, et {FLEET} le sait. La traque reprend : attendez-vous au retour des chasseurs.\n\nLes relations avec la flotte resteront hostiles tant que nous l'abriterons.</DMS_DeviantHunt_ReturnedText>
+
+  <!-- EN: Deviant apprehended: {DEVIANT_nameDef} -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {DEVIANT_nameDef} -->
+  <!-- Limite: ~52 car. (EN: 38) max=52 -->
+  <DMS_DeviantHunt_CapturedLabel>Déviant appréhendé : {DEVIANT_nameDef}</DMS_DeviantHunt_CapturedLabel>
+
+  <!-- EN: {FLEET} reports that {DEVIANT_nameFull} has been apprehended. Out of our hands and out of our sight, {DEVIANT_pronoun} was easy prey for the fleet's trackers; {DEVIANT_nameDef} is now in fleet custody and will answer to a military tribunal.\n\nThe hunt is over. The hostility with the fleet does not end with it. -->
+  <!-- Conserver tels quels : {FLEET} {DEVIANT_nameFull} {DEVIANT_pronoun} {DEVIANT_nameDef} -->
+  <DMS_DeviantHunt_CapturedText>{FLEET} annonce que {DEVIANT_nameFull} a été appréhendé{DEVIANT_gender ? : e}. Hors de notre protection et de notre vue, {DEVIANT_pronoun} était une proie facile pour les pisteurs de la flotte ; {DEVIANT_nameDef} est désormais détenu{DEVIANT_gender ? : e} par la flotte et répondra devant un tribunal militaire.\n\nLa traque est terminée. L'hostilité de la flotte, elle, ne prend pas fin.</DMS_DeviantHunt_CapturedText>
+
+  <!-- EN: Hunt reopened: {DEVIANT_nameDef} -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {DEVIANT_nameDef} -->
+  <!-- Limite: ~44 car. (EN: 32) max=44 -->
+  <DMS_DeviantHunt_RevivedLabel>Traque rouverte : {DEVIANT_nameDef}</DMS_DeviantHunt_RevivedLabel>
+
+  <!-- EN: {DEVIANT_nameFull} has come back from the dead. {FLEET} wanted proof of a body, and it no longer has one: the defector is back on its rolls and the hunt begins again. -->
+  <!-- Conserver tels quels : {DEVIANT_nameFull} {FLEET} -->
+  <DMS_DeviantHunt_RevivedText>{DEVIANT_nameFull} est revenu{DEVIANT_gender ? : e} d'entre les morts. {FLEET} voulait la preuve d'un corps, et elle ne l'a plus : le transfuge est de nouveau inscrit dans ses registres et la traque recommence.</DMS_DeviantHunt_RevivedText>
+
+  <!-- EN: The colony still harbors a deviant hunted by {FLEET}. Relations with the fleet cannot improve. -->
+  <!-- Conserver tels quels : {FLEET} -->
+  <DMS_DeviantHunt_GoodwillBlocked>La colonie abrite encore un déviant traqué par {FLEET}. Les relations avec la flotte ne peuvent pas s'améliorer.</DMS_DeviantHunt_GoodwillBlocked>
+
+  <!-- EN: We are still sheltering a deviant the fleet is hunting. They will not accept any declaration from us. -->
+  <DMS_Occultech_RenounceBlockedDeviant>Nous abritons encore un déviant que la flotte traque. Elle n'acceptera aucune déclaration de notre part.</DMS_Occultech_RenounceBlockedDeviant>
+
+  <!-- EN: {NODE_definite} has been destroyed.\n\nWithout it, {FLEET}'s radar tracking and navigation network on this planet has a gaping hole in it. They have lost track of the deviant, and the hunt has been called off.\n\nThis will not last. Another computer on the SAGE network will take over the node's work sooner or later; the hunt should start again in about {DURATION}.\n\nNote: as long as we shelter the deviant, our hostility with the fleet will not be lifted. -->
+  <!-- Conserver tels quels : {NODE_definite} {FLEET} {DURATION} -->
+  <DMS_HuntBreaker_SuspendedTextDeviant>Nous avons détruit {NODE_definite}.\n\nSans lui, le réseau de poursuite radar et de navigation de {FLEET} sur cette planète présente une brèche béante. La flotte a perdu la trace du déviant, et la traque a été suspendue.\n\nCela ne durera pas. Un autre ordinateur du réseau SAGE reprendra tôt ou tard le travail du nœud ; la traque devrait reprendre dans environ {DURATION}.\n\nRemarque : tant que nous abritons le déviant, l'hostilité de la flotte ne sera pas levée.</DMS_HuntBreaker_SuspendedTextDeviant>
+
+  <!-- EN: The hunt we brought on ourselves by sheltering the deviant has been broken off as well, and will resume at the same time. -->
+  <DMS_HuntBreaker_SuspendedDeviantLine>La traque que nous nous sommes attirée en abritant le déviant est elle aussi suspendue, et reprendra en même temps.</DMS_HuntBreaker_SuspendedDeviantLine>
+
+</LanguageData>

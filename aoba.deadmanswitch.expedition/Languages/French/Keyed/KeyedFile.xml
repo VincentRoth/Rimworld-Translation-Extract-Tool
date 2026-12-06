@@ -1,12 +1,24 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <!-- EN: Launch Missile -->
-  <ScorerLaunch>Lancer le missile</ScorerLaunch>
+  <!-- EN: Next missile strike in: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <DMSE.MissileBase.NextFireIn>Prochaine frappe de missiles dans : {0}</DMSE.MissileBase.NextFireIn>
 
-  <!-- EN: Launches the loaded tactical missile. The missile will be able to strike targets outside the large map at long range and retain map visibility for 3 days to assess the strike's effectiveness. Re-launching resets this time. -->
+  <!-- EN: Position detected (under observation) -->
+  <DMSE.MissileBase.LocalMonitoring>Position repérée (sous surveillance)</DMSE.MissileBase.LocalMonitoring>
+
+  <!-- EN: Position relocating in: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <DMSE.MissileBase.RelocationIn>Déplacement de la position dans : {0}</DMSE.MissileBase.RelocationIn>
+
+  <!-- EN: Ground access denied: enemy regrouping ({0}) -->
+  <!-- Conserver tels quels : {0} -->
+  <DMSE.MissileBase.ReentryBlockedIn>Accès au sol refusé : l'ennemi se regroupe ({0})</DMSE.MissileBase.ReentryBlockedIn>
+
+  <!-- EN: A mobile tactical ballistic missile launch position equipped with fire control radar and missile launchers. The position will relocate after completing its mission. -->
   <!-- Contexte: Description / infobulle -->
-  <ScorerLaunchDesc>Lance le missile tactique chargé. Le missile pourra frapper des cibles hors de la grande carte à longue portée et conservera la visibilité de la carte pendant 3 jours pour évaluer l'efficacité de la frappe. Un nouveau lancement remet ce délai à zéro.</ScorerLaunchDesc>
+  <DMSE.MissileBase.SiteDesc>Une position mobile de lancement de missiles balistiques tactiques, équipée d'un radar de conduite de tir et de lance-missiles. La position se déplacera une fois sa mission accomplie.</DMSE.MissileBase.SiteDesc>
 
   <!-- EN: Huntdown -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
@@ -34,29 +46,6 @@
   <!-- Contexte: Description / infobulle -->
   <DMSE.Alert.HuntdownThreatCritical.Desc>la position de la Stele a été repérée, une escouade de traque et peut-être une frappe aérienne arriveront sous peu ; transférez-vous avant qu'il ne soit trop tard.</DMSE.Alert.HuntdownThreatCritical.Desc>
 
-  <!-- EN: {0} drop pods will breach in {1} -->
-  <!-- Contexte: Alerte (à gauche, sous l'écran) -->
-  <!-- Conserver tels quels : {0} {1} -->
-  <DMSE.Alert.Pods>{0} capsules de largage perceront dans {1}</DMSE.Alert.Pods>
-
-  <!-- EN: Select flight mode -->
-  <DMSE.Flight.Select>Choisir le mode de vol</DMSE.Flight.Select>
-
-  <!-- EN: Regular flight -->
-  <DMSE.Flight.Regular>Vol normal</DMSE.Flight.Regular>
-
-  <!-- EN: Transfer flight -->
-  <DMSE.Flight.Transfer>Vol de transfert</DMSE.Flight.Transfer>
-
-  <!-- EN: Show advanced options -->
-  <DMSE.Flight.ShowAdvanced>Afficher les options avancées</DMSE.Flight.ShowAdvanced>
-
-  <!-- EN: Impact flight -->
-  <DMSE.Flight.Impact>Vol d'impact</DMSE.Flight.Impact>
-
-  <!-- EN: Hard impact flight -->
-  <DMSE.Flight.ImpactHard>Vol d'impact violent</DMSE.Flight.ImpactHard>
-
   <!-- EN: Cannot transfer: ship state invalid. -->
   <DMSE.Cannot.Reason.Null>Transfert impossible : état du vaisseau invalide.</DMSE.Cannot.Reason.Null>
 
@@ -79,25 +68,8 @@
   <!-- EN: Cannot transfer: destination must be in space. -->
   <DMSE.Disabled.TargetedSurface>Transfert impossible : la destination doit être dans l'espace.</DMSE.Disabled.TargetedSurface>
 
-  <!-- EN: A valid flight module is installed on this ship. Please choose a flight mode: -->
-  <!-- Contexte: Description / infobulle -->
-  <DMSE.Flight.Select.Desc>Un module de vol valide est installé sur ce vaisseau. Veuillez choisir un mode de vol :</DMSE.Flight.Select.Desc>
-
-  <!-- EN: Your colonists know this is a real option, but not a wise one. -->
-  <!-- Contexte: En-tête de section -->
-  <!-- Limite: ~83 car. (EN: 62) max=83 -->
-  <DMSE.Flight.Impact.Header>Vos colons savent que c'est une vraie option, mais pas une sage.</DMSE.Flight.Impact.Header>
-
-  <!-- EN: Even while the navigation console flashes crimson warnings, it still shows a feasible acceleration profile.\n\nBy activating the hard impact protocol, the fusion core will output full power under overload conditions, allowing the nuclear-thermal engines to accelerate this ship toward the planet at maximum thrust and collide with the surface.\n\nThis will turn both the ship and its momentum into an effective high-yield kinetic weapon, causing irreversible damage to the planet.\n\n\n\nAre you sure you want to proceed? -->
-  <!-- Contexte: Dialogue de confirmation -->
-  <DMSE.Flight.Impact.Confirm>Même quand la console de navigation clignote d'avertissements cramoisis, elle affiche toujours un profil d'accélération réalisable.\n\nEn activant le protocole d'impact violent, le noyau de fusion fournira toute sa puissance en surcharge, permettant aux moteurs nucléothermiques d'accélérer ce vaisseau vers la planète à poussée maximale et de percuter la surface.\n\nCela transformera le vaisseau et son élan en une arme cinétique efficace de forte puissance, causant des dégâts irréversibles à la planète.\n\n\n\nÊtes-vous sûr de vouloir continuer ?</DMSE.Flight.Impact.Confirm>
-
   <!-- EN: Fusion core heating up. Launching procedure in 6... -->
   <DMSE_ShipWarmUpBegin>Le noyau de fusion chauffe. Procédure de lancement dans 6...</DMSE_ShipWarmUpBegin>
-
-  <!-- EN: Launching procedure in {0} -->
-  <!-- Conserver tels quels : {0} -->
-  <DMSE_ShipWarmUpCountdown>Procédure de lancement dans {0}</DMSE_ShipWarmUpCountdown>
 
   <!-- EN: The gravship streaked across the sky with a blazing trail, carrying immense mass into the ground. The horizon turned to light, and violent shockwaves followed, becoming storms and earthquakes that swept across the planet's surface. In a short span, countless lives and landscapes were erased in this world-shattering impact. -->
   <DMSE.Impact.Ending.Intro>Le vaisseau gravitationnel a traversé le ciel en laissant une traînée flamboyante, emportant une masse immense vers le sol. L'horizon s'est changé en lumière, et de violentes ondes de choc ont suivi, devenues tempêtes et séismes qui ont balayé la surface de la planète. En peu de temps, d'innombrables vies et paysages ont été effacés par cet impact à l'échelle du monde.</DMSE.Impact.Ending.Intro>
@@ -107,9 +79,6 @@
 
   <!-- EN: We may never know whether the crew aboard the gravship escaped at the last moment, or vanished entirely in the impact. -->
   <DMSE.Impact.Ending.Aboard>Nous ne saurons peut-être jamais si l'équipage du vaisseau gravitationnel s'est échappé à la dernière seconde ou s'il a totalement disparu dans l'impact.</DMSE.Impact.Ending.Aboard>
-
-  <!-- EN: The gravship streaked across the sky with a blazing trail, carrying immense mass into the ground. The horizon turned to light, and violent shockwaves followed, becoming storms and earthquakes that swept across the planet's surface. In a short span, countless lives and landscapes were erased in this world-shattering impact. -->
-  <DMSE.Impact.Ending.FleetFailed.Intro>Le vaisseau gravitationnel a traversé le ciel en laissant une traînée flamboyante, emportant une masse immense vers le sol. L'horizon s'est changé en lumière, et de violentes ondes de choc ont suivi, devenues tempêtes et séismes qui ont balayé la surface de la planète. En peu de temps, d'innombrables vies et paysages ont été effacés par cet impact à l'échelle du monde.</DMSE.Impact.Ending.FleetFailed.Intro>
 
   <!-- EN: After assessing the damage, colonial fleet command could only evacuate surface survivors. The projected terraforming cost forced the fleet to abandon development of this planet. Whatever the purpose behind it, both the fleet and this world will remember this impact forever. -->
   <DMSE.Impact.Ending.FleetFailed.Outro>Après avoir évalué les dégâts, le commandement de la flotte coloniale n'a pu qu'évacuer les survivants de la surface. Le coût prévu de la terraformation a contraint la flotte à renoncer au développement de cette planète. Quelle qu'en soit la raison, la flotte comme ce monde se souviendront à jamais de cet impact.</DMSE.Impact.Ending.FleetFailed.Outro>
@@ -127,8 +96,70 @@
   <!-- Conserver tels quels : {0} -->
   <DMSE_Crater>Cratère {0}</DMSE_Crater>
 
+  <!-- EN: Records speak of {0}, but in this timeline that impact never happened. -->
+  <!-- Conserver tels quels : {0} -->
+  <DMSE.Impact.TimelineDisturbed>Les archives parlent de {0}, mais dans cette ligne temporelle, cet impact n'a jamais eu lieu.</DMSE.Impact.TimelineDisturbed>
+
   <!-- EN: Map visible countdown:{0} -->
   <!-- Conserver tels quels : {0} -->
   <DMS_Exist>Compte à rebours de visibilité de la carte : {0}</DMS_Exist>
+
+  <!-- EN: Low -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <DMSE.BVR.Settings.InterceptFxDensity0>Faible</DMSE.BVR.Settings.InterceptFxDensity0>
+
+  <!-- EN: Medium -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <DMSE.BVR.Settings.InterceptFxDensity1>Moyenne</DMSE.BVR.Settings.InterceptFxDensity1>
+
+  <!-- EN: High -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <DMSE.BVR.Settings.InterceptFxDensity2>Élevé</DMSE.BVR.Settings.InterceptFxDensity2>
+
+  <!-- EN: assembly pending -->
+  <DMSE.MissileInventory.Pending>assemblage en attente</DMSE.MissileInventory.Pending>
+
+  <!-- EN: Target is too close: minimum range is {0} cells. -->
+  <!-- Conserver tels quels : {0} -->
+  <DMSE.Artillery.TooClose>Cible trop proche : la portée minimale est de {0} cases.</DMSE.Artillery.TooClose>
+
+  <!-- EN: No fire control radar with a free guidance channel available. -->
+  <DMSE.Artillery.NoFireControl>Aucun radar de conduite de tir avec un canal de guidage libre.</DMSE.Artillery.NoFireControl>
+
+  <!-- EN: Artillery: ready to fire -->
+  <DMSE.Artillery.Ready>Artillerie : prête à tirer</DMSE.Artillery.Ready>
+
+  <!-- EN: {0} has established a ballistic launch site {3} tiles {2} of {1}. Its strategic missiles can reach your colony from far beyond the range of ordinary launch positions, and it will stay there, firing every few days, until it is destroyed.\n\nDestroy every fire-control radar to neutralize it. The stronger your air defense, the more penetration aids it will mix into its strike missiles. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {0} {3} {2} {1} -->
+  <DMSE.BallisticLaunchSite.SpawnedLetter>{0} a établi un site de lancement balistique à {3} cases de {1}, direction {2}. Ses missiles stratégiques peuvent atteindre votre colonie bien au-delà de la portée des positions de lancement ordinaires, et il restera là, tirant tous les quelques jours, jusqu'à sa destruction.\n\nDétruisez tous les radars de conduite de tir pour le neutraliser. Plus votre défense antiaérienne est forte, plus il mêlera d'aides à la pénétration à ses missiles de frappe.</DMSE.BallisticLaunchSite.SpawnedLetter>
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <ScorerLaunch>Lancer le missile</ScorerLaunch> EN: Launch Missile -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <ScorerLaunchDesc>Lance le missile tactique chargé. Le missile pourra frapper des cibles hors de la grande carte à longue portée et conservera la visibilité de la carte pendant 3 jours pour évaluer l'efficacité de la frappe. Un nouveau lancement remet ce délai à zéro.</ScorerLaunchDesc> EN: Launches the loaded tactical missile. The missile will be able to strike targets outside the large map at long range and retain map visibility for 3 days to assess the strike's effectiveness. Re-launching resets this time. -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <DMSE.Alert.Pods>{0} capsules de largage perceront dans {1}</DMSE.Alert.Pods> EN: {0} drop pods will breach in {1} -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <DMSE.Flight.Select>Choisir le mode de vol</DMSE.Flight.Select> EN: Select flight mode -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <DMSE.Flight.Regular>Vol normal</DMSE.Flight.Regular> EN: Regular flight -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <DMSE.Flight.Transfer>Vol de transfert</DMSE.Flight.Transfer> EN: Transfer flight -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <DMSE.Flight.ShowAdvanced>Afficher les options avancées</DMSE.Flight.ShowAdvanced> EN: Show advanced options -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <DMSE.Flight.Impact>Vol d'impact</DMSE.Flight.Impact> EN: Impact flight -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <DMSE.Flight.ImpactHard>Vol d'impact violent</DMSE.Flight.ImpactHard> EN: Hard impact flight -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <DMSE.Flight.Select.Desc>Un module de vol valide est installé sur ce vaisseau. Veuillez choisir un mode de vol :</DMSE.Flight.Select.Desc> EN: A valid flight module is installed on this ship. Please choose a flight mode: -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <DMSE.Flight.Impact.Header>Vos colons savent que c'est une vraie option, mais pas une sage.</DMSE.Flight.Impact.Header> EN: Your colonists know this is a real option, but not a wise one. -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <DMSE.Flight.Impact.Confirm>Même quand la console de navigation clignote d'avertissements cramoisis, elle affiche toujours un profil d'accélération réalisable.\n\nEn activant le protocole d'impact violent, le noyau de fusion fournira toute sa puissance en surcharge, permettant aux moteurs nucléothermiques d'accélérer ce vaisseau vers la planète à poussée maximale et de percuter la surface.\n\nCela transformera le vaisseau et son élan en une arme cinétique efficace de forte puissance, causant des dégâts irréversibles à la planète.\n\n\n\nÊtes-vous sûr de vouloir continuer ?</DMSE.Flight.Impact.Confirm> EN: Even while the navigation console flashes crimson warnings, it still shows a feasible acceleration profile.\n\nBy activating the hard impact protocol, the fusion core will output full power under overload conditions, allowing the nuclear-thermal engines to accelerate this ship toward the planet at maximum thrust and collide with the surface.\n\nThis will turn both the ship and its momentum into an effective high-yield kinetic weapon, causing irreversible damage to the planet.\n\n\n\nAre you sure you want to proceed? -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <DMSE_ShipWarmUpCountdown>Procédure de lancement dans {0}</DMSE_ShipWarmUpCountdown> EN: Launching procedure in {0} -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <DMSE.Impact.Ending.FleetFailed.Intro>Le vaisseau gravitationnel a traversé le ciel en laissant une traînée flamboyante, emportant une masse immense vers le sol. L'horizon s'est changé en lumière, et de violentes ondes de choc ont suivi, devenues tempêtes et séismes qui ont balayé la surface de la planète. En peu de temps, d'innombrables vies et paysages ont été effacés par cet impact à l'échelle du monde.</DMSE.Impact.Ending.FleetFailed.Intro> EN: The gravship streaked across the sky with a blazing trail, carrying immense mass into the ground. The horizon turned to light, and violent shockwaves followed, becoming storms and earthquakes that swept across the planet's surface. In a short span, countless lives and landscapes were erased in this world-shattering impact. -->
 
 </LanguageData>

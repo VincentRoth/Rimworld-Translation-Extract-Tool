@@ -1,24 +1,24 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <!-- EN: Take {0} -->
-  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- EN: Inject {0} -->
+  <!-- Contexte: ThingDef : texte associé à l'objet | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
   <!-- Conserver tels quels : {0} -->
-  <Neuroglue.ingestible.ingestCommandString>Prendre {0}</Neuroglue.ingestible.ingestCommandString>
+  <Neuroglue.ingestible.ingestCommandString>Injecter : {0}</Neuroglue.ingestible.ingestCommandString>
 
-  <!-- EN: Taking {0}. -->
-  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- EN: Injecting {0}. -->
+  <!-- Contexte: ThingDef : texte associé à l'objet | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
   <!-- Conserver tels quels : {0} -->
-  <Neuroglue.ingestible.ingestReportString>Prend {0}.</Neuroglue.ingestible.ingestReportString>
+  <Neuroglue.ingestible.ingestReportString>S'injecte : {0}.</Neuroglue.ingestible.ingestReportString>
 
   <!-- EN: Neuroglue -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
   <Neuroglue.label>neurocolle</Neuroglue.label>
 
-  <!-- EN: A protein-like receptor gel which connects biological tissues and neural machinery. Neuroglue can effectively block phantom limb syndrome and synthetic rejections.\n\nSuch products have been circulating Rimworld and Midworld for many decades, but any organization claiming to have produced this product has been sanctioned by agents from the Coreworld. They Declare that such a product will increase the bionic level of pirates which isn't safe for regional balance. -->
-  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <Neuroglue.description>Un gel récepteur de type protéique qui relie les tissus biologiques et les mécanismes neuraux. La neurocolle peut bloquer efficacement le syndrome du membre fantôme et les rejets de synthétiques.\n\nDes produits de ce type circulent dans les mondes périphériques et intermédiaires depuis de nombreuses décennies, mais toute organisation prétendant avoir produit ce produit a été sanctionnée par des agents des mondes du noyau. Ils déclarent qu'un tel produit augmenterait le niveau bionique des pirates, ce qui n'est pas sûr pour l'équilibre régional.</Neuroglue.description>
+  <!-- EN: A protein-like receptor gel that mediates between biological tissue and neural machinery. Injected intravenously into the circulatory system, it effectively blocks synthetic rejection and phantom limb syndrome, and each dose lowers xeno limb syndrome by one level. It can also render nanite infections benign.\n\nProducts like this have circulated on rimworlds and midworlds for decades, but every organization claiming to produce it has been sanctioned by the core worlds, who declare that such a product would raise the bionic level of pirates and seriously disrupt regional balance. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <Neuroglue.description>Un gel récepteur de type protéique qui fait le lien entre les tissus biologiques et les mécanismes neuraux. Injecté par voie intraveineuse dans le système circulatoire, il bloque efficacement le rejet des synthétiques et le syndrome du membre fantôme, et chaque dose réduit d'un niveau le syndrome du membre xénogène. Il peut aussi rendre bénignes les infections par nanites.\n\nDes produits de ce type circulent dans les mondes périphériques et intermédiaires depuis des décennies, mais toute organisation prétendant les produire a été sanctionnée par les mondes du noyau, qui déclarent qu'un tel produit élèverait le niveau bionique des pirates et perturberait gravement l'équilibre régional.</Neuroglue.description>
 
   <!-- EN: Take {0} -->
   <!-- Contexte: ThingDef : texte associé à l'objet -->
@@ -35,8 +35,46 @@
   <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
   <DMS_CombatRation.label>ration C</DMS_CombatRation.label>
 
-  <!-- EN: A high energy organic polymer ration, invented during World War III as a nutritional supplement for augmented human troops during combat. For soldiers equipped with nutritional interfaces, it provides enough calories for internal organs to function for a long. But for normal humans, it might cause some slight gastrointestinal discomfort. -->
+  <!-- EN: A block of high-energy organic polymer ration, invented during the Third World War as a nutritional supplement for augmented human troops in combat and as an additive for artificial muscle culture media. For soldiers fitted with a nutrition port, a single ration provides enough calories and vitamins to keep their organs running for a long time.\n\nFor an ordinary person it works just as well, but may cause some mild gastrointestinal discomfort. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <DMS_CombatRation.description>Un bloc de ration de polymère organique à haute énergie, inventé pendant la troisième guerre mondiale comme complément nutritionnel pour les troupes humaines augmentées au combat et comme additif des milieux de culture de muscles artificiels. Pour les soldats équipés d'un port nutritif, une seule ration fournit assez de calories et de vitamines pour faire fonctionner leurs organes longtemps.\n\nPour une personne ordinaire, elle fonctionne tout aussi bien, mais peut causer de légers troubles gastro-intestinaux.</DMS_CombatRation.description>
+
+  <!-- EN: Inject {0} -->
+  <!-- Contexte: ThingDef : texte associé à l'objet | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <!-- Conserver tels quels : {0} -->
+  <DMS_CombatRegenSerum.ingestible.ingestCommandString>S'injecter du {0}</DMS_CombatRegenSerum.ingestible.ingestCommandString>
+
+  <!-- EN: Injecting {0}. -->
+  <!-- Contexte: ThingDef : texte associé à l'objet | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <!-- Conserver tels quels : {0} -->
+  <DMS_CombatRegenSerum.ingestible.ingestReportString>S'injecte du {0}.</DMS_CombatRegenSerum.ingestible.ingestReportString>
+
+  <!-- EN: combat regeneration serum -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <DMS_CombatRegenSerum.label>sérum de régénération de combat</DMS_CombatRegenSerum.label>
+
+  <!-- EN: A highly concentrated neuro-targeted agent laden with stem cells. It lets the body regrow missing parts to their original state within two to three days, but the process burns through enormous amounts of energy, so the patient must eat far more than usual to keep up. The pain of regrowth and the risk of rejection take a heavy toll on the subject's mental health, which is why agents of this kind are rarely seen on the rim.\n\nNon-addictive. Each dose carries a chance of triggering level 3 xeno limb syndrome. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <DMS_CombatRation.description>Une ration de polymère organique à haute énergie, inventée pendant la troisième guerre mondiale comme complément nutritionnel pour les troupes humaines augmentées au combat. Pour les soldats équipés d'interfaces nutritionnelles, elle fournit assez de calories pour que les organes internes fonctionnent longtemps. Mais pour les humains normaux, elle peut causer de légers troubles gastro-intestinaux.</DMS_CombatRation.description>
+  <DMS_CombatRegenSerum.description>Un agent neurociblé très concentré, chargé de cellules souches. Il permet au corps de faire repousser les parties manquantes à leur état d'origine en deux à trois jours, mais le processus consomme énormément d'énergie : le patient doit manger bien plus que d'habitude pour suivre. La douleur de la repousse et le risque de rejet pèsent lourdement sur la santé mentale du sujet, c'est pourquoi les agents de ce type sont rares sur la bordure.\n\nNon addictif. Chaque dose peut déclencher un syndrome du membre étranger de niveau 3.</DMS_CombatRegenSerum.description>
+
+  <!-- EN: Inject {0} -->
+  <!-- Contexte: ThingDef : texte associé à l'objet | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <!-- Conserver tels quels : {0} -->
+  <DMS_SensibilityBlocker.ingestible.ingestCommandString>S'injecter du {0}</DMS_SensibilityBlocker.ingestible.ingestCommandString>
+
+  <!-- EN: Injecting {0}. -->
+  <!-- Contexte: ThingDef : texte associé à l'objet | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <!-- Conserver tels quels : {0} -->
+  <DMS_SensibilityBlocker.ingestible.ingestReportString>S'injecte du {0}.</DMS_SensibilityBlocker.ingestible.ingestReportString>
+
+  <!-- EN: sensibility blocker -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <DMS_SensibilityBlocker.label>bloqueur de sensibilité</DMS_SensibilityBlocker.label>
+
+  <!-- EN: A highly concentrated neuro-targeted agent that suppresses the receptors behind affective thought. Outwardly, the subject's aversion to their surroundings all but vanishes for as long as it lasts, which once made it a standard combat drug for exoskeleton pilots on long missions. Subjects keep a complete memory of the experience after it wears off, however, and once it was found to cause possible sensory loss its use was gradually banned.\n\nTemporarily suspends secondary needs such as beauty, comfort, outdoors, indoors and space, and negates the mood penalties of environment-related thoughts. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMS_SensibilityBlocker.description>Un agent neurociblé très concentré qui inhibe les récepteurs à l'origine des pensées affectives. En apparence, l'aversion du sujet pour son environnement disparaît presque entièrement tant que dure l'effet, ce qui en a fait jadis une drogue de combat courante chez les pilotes d'exosquelette en mission longue. Les sujets gardent toutefois un souvenir complet de l'expérience une fois l'effet dissipé, et quand on a découvert qu'il pouvait entraîner une perte sensorielle, son usage a été progressivement interdit.\n\nSuspend temporairement les besoins secondaires comme la beauté, le confort, l'extérieur, l'intérieur et l'espace, et annule les malus d'humeur des pensées liées à l'environnement.</DMS_SensibilityBlocker.description>
 
 </LanguageData>

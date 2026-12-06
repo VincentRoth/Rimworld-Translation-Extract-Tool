@@ -6,18 +6,18 @@
   <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
   <DMS_TrashBin_Base.label>station Trashpan</DMS_TrashBin_Base.label>
 
-  <!-- EN: A station for storaging and recharging trashpan units. -->
-  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <DMS_TrashBin_Base.description>Une station pour stocker et recharger les unités Trashpan.</DMS_TrashBin_Base.description>
+  <!-- EN: A control station for assembling and recharging trashpan units. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <DMS_TrashBin_Base.description>Une station de contrôle pour assembler et recharger les unités Trashpan.</DMS_TrashBin_Base.description>
 
   <!-- EN: Hound Station -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
   <DMS_Hound_Base.label>station de limiers</DMS_Hound_Base.label>
 
-  <!-- EN: A station for storaging and recharging hound units. -->
-  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <DMS_Hound_Base.description>Une station pour stocker et recharger les unités Limier.</DMS_Hound_Base.description>
+  <!-- EN: A control station for assembling and recharging hound units. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <DMS_Hound_Base.description>Une station de contrôle pour assembler et recharger les unités Limier.</DMS_Hound_Base.description>
 
   <!-- EN: Automatroid Recharger -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -27,5 +27,14 @@
   <!-- EN: Automatroids can recharge here. During the charging cycle, toxic wastepacks are produced and stored internally. Haulers must remove the wastepacks from time to time. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
   <DMS_Recharger.description>Les automatroïdes peuvent se recharger ici. Pendant le cycle de charge, des paquets de déchets toxiques sont produits et stockés à l'intérieur. Les transporteurs doivent évacuer les paquets de déchets de temps à autre.</DMS_Recharger.description>
+
+  <!-- EN: engineering drone bay -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <DMS_EngineeringBay.label>baie de drones d'ingénierie</DMS_EngineeringBay.label>
+
+  <!-- EN: A drone base station for facility maintenance and basic production work. The compute provided by its installed cluster control chipset lets simple drones carry out complex tasks. Commonly found in unmanned facilities and lights-out factories.\n\nCan deploy uca (maintenance and machinery operation) or erima (farming and plant care) drones. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMS_EngineeringBay.description>Une station de base de drones pour l'entretien des installations et les travaux de production de base. La puissance de calcul fournie par son jeu de puces de contrôle en grappe permet à de simples drones d'accomplir des tâches complexes. Courante dans les installations sans personnel et les usines entièrement automatisées.\n\nPeut déployer des drones uca (entretien et conduite de machines) ou erima (agriculture et soin des plantes).</DMS_EngineeringBay.description>
 
 </LanguageData>

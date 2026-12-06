@@ -1,76 +1,107 @@
-﻿Mod : The Dead Man's Switch [aoba.deadmanswitch.core]  — version jeu 1.6
-Entrées defs : 2890, Keyed : 0
-Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Races Expanded - Android, WVC - Work Modes, Vanilla Factions Expanded - Pirates, Ancient urban ruins, Save Our Ship 2, Cinders of the Embergarden, The Dead Man's Switch - AncientCorps, Vanilla Expanded Framework, The Dead Man's Switch - MobileDragoon, Vanilla Psycasts Expanded, Fortification Industrial - Citadel, Elite Bionics Framework, Fortification Industrial -Nuclear Dawn, Fortifications - Industrial, The Dead Man's Switch - Expedition, Vanilla Weapons Expanded - Heavy Weapons, Fortification Industrial - Frontier, Hospitality (Continued)
-Note : Defs du mod : 2751 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 48
-Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 215 entrées en plus du mod seul
-Note : Clés hors listes au texte différent selon une condition (le texte « mod seul » est gardé) : 1
-Note : Variante « avec ceteam.combatextended [non installé] » : 1 clés au texte différent, 0 propres à cette variante -> Variantes\ceteam.combatextended
-Note : Textes pris dans la traduction anglaise du mod (absents du XML des defs) : 50
-Note : Textes du XML remplacés par ceux de la traduction anglaise du mod (le jeu affiche ces derniers en anglais) : 94
-Note : Defs de la traduction anglaise du mod introuvables (retirées du mod, clés ignorées) : 5 : AmmoSetDef/AmmoSet_SurvivalRifle_UB, StatDef/DMS_HeavyGears, StatDef/DMS_UsableWeapons, ThingDef/DMS_Fragment_Flame, ThingDef/DMS_Fragment_Prometheum
-Note : Clés de la traduction anglaise du mod sur un champ absent de la classe de la def (clés ignorées) : 26
-Note : Clés de la traduction anglaise du mod dont l'élément de liste n'existe plus dans la def (clés ignorées) : 18
-Note : Aucun dossier Languages/English/Keyed dans le mod.
+﻿Mod : The Dead Man's Switch [aoba.deadmanswitch.core]  — version jeu 1.7
+Entrées defs : 4435, Keyed : 358
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Races Expanded - Android, Vanilla Factions Expanded - Pirates, Ancient urban ruins, The Dead Man's Switch - AncientCorps, The Dead Man's Switch - Expedition, Hegemony - Faction Territories and Vassalage 2, Cinders of the Embergarden, The Dead Man's Switch - MobileDragoon, Vanilla Psycasts Expanded, Fortification Industrial - Citadel, Elite Bionics Framework, Fortification Industrial -Nuclear Dawn, Fortifications - Industrial, Vanilla Weapons Expanded - Heavy Weapons, Fortification Industrial - Frontier, Hospitality (Continued)
+Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 10
+Note :   touché : Vanilla Factions Expanded - Settlers [oskarpotocki.vanillafactionsexpanded.settlersmodule] (2 def(s), xpath : VFES_DD)
+Note :   touché : Vanilla Weapons Expanded [vanillaexpanded.vwe] (2 def(s), xpath : VWE_SmokeGrenade)
+Note :   touché : Vanilla Factions Expanded - Insectoids 2 [oskarpotocki.vfe.insectoid2] (2 def(s), xpath : VFEI_EmpressEvil)
+Note :   touché : Vanilla Storytellers Expanded - Perry Persistent [vse.perrypersistent] (1 def(s), xpath : VSE_PerryPersistent)
+Note :   touché : Vanilla Weapons Expanded - Non-Lethal [vanillaexpanded.vwenl] (1 def(s), xpath : VWE_TearGasGrenade)
+Note :   touché : Vanilla Weapons Expanded - Tribal [vanillaexpanded.vwetb] (1 def(s), xpath : VWE_Weapon_FireBomb)
+Note :   touché : Vanilla Factions Expanded - Classical [oskarpotocki.vfe.classical] (1 def(s), xpath : VFEC_NeronNeolithic)
+Note :   touché : Vanilla Factions Expanded - Medieval 2 [oskarpotocki.vfe.medieval2] (1 def(s), xpath : VFEM_MaynardMedieval)
+Note :   touché : Vanilla Factions Expanded - Empire [oskarpotocki.vfe.empire] (1 def(s), xpath : VFEE_AriadneArchduchess)
+Note :   touché : Vanilla Factions Expanded - Deserters [oskarpotocki.vfe.deserters] (1 def(s), xpath : VFED_Damocles)
+Note : Defs du mod : 4160 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 49
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 269 entrées en plus du mod seul
+Note : Clés hors listes au texte différent selon une condition (le texte « mod seul » est gardé) : 4
+Note : Variante « avec ceteam.combatextended [non installé] » : 4 clés au texte différent, 0 propres à cette variante -> Variantes\ceteam.combatextended
+Note :   aucune clé modifiée sur les defs des mods touchés
+Note : Textes pris dans la traduction anglaise du mod (absents du XML des defs) : 119
+Note : Textes du XML remplacés par ceux de la traduction anglaise du mod (le jeu affiche ces derniers en anglais) : 408
+Note : Defs de la traduction anglaise du mod introuvables (retirées du mod, clés ignorées) : 4 : AmmoSetDef/AmmoSet_SurvivalRifle_UB, PawnKindDef/DMS_Machine_VerlingBird_LAWS, ThingDef/DMS_Fragment_Flame, ThingDef/DMS_Fragment_Prometheum
+Note : Clés de la traduction anglaise du mod sur un champ absent de la classe de la def (clés ignorées) : 1
+Note : Clés de la traduction anglaise du mod dont l'élément de liste n'existe plus dans la def (clés ignorées) : 4
+Note : Éléments de liste sans handle ajoutés par patch, textes plus profonds non convertis (index instable) : 4 (ex. DMS_HumanlikeMech.thinkRoot.subNodes.7.subNodes.0.subNodes.2.subNodes.4.subNodes.1.subNodes.0.reportStringOverride)
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
-   896  ThingDef
-   846  PawnKindDef
-   303  BodyDef
-   186  RecipeDef
-   151  HediffDef
-   145  BackstoryDef
-    61  ResearchProjectDef
-    52  RoyalTitlePermitDef
-    39  AbilityDef
+  1512  ThingDef
+  1086  PawnKindDef
+   390  BodyDef
+   273  RecipeDef
+   203  HediffDef
+   175  BackstoryDef
+   103  ResearchProjectDef
+    63  SitePartDef
+    55  QuestScriptDef
+    54  RoyalTitlePermitDef
+    52  AbilityDef
+    46  ThoughtDef
+    45  FactionTerritories2.BuildingDef
     33  RoyalTitleDef
-    23  QuestScriptDef
-    19  BodyPartDef
-    15  FactionDef
-    12  RulePackDef
-    12  WorkGiverDef
-    11  PawnRenderTreeDef
+    29  FactionDef
+    24  PreceptDef
+    21  DesignatorDropdownGroupDef
+    21  BodyPartDef
+    17  RulePackDef
+    15  HistoryEventDef
+    15  WorkGiverDef
+    14  TaleDef
+    14  GeneDef
+    13  SongDef
+    12  PawnRenderTreeDef
     10  ConceptDef
+     9  BodyPartGroupDef
+     8  WorldObjectDef
+     8  ThinkTreeDef
      7  ScenarioDef
-     7  GeneDef
-     6  ThoughtDef
-     5  Fortified.AirSupportDef
-     5  BodyPartGroupDef
+     6  Fortified.AirSupportDef
+     6  Fortified.FFF_InfoDef
+     6  Fortified.HuntdownDef
+     6  ResearchTabDef
+     6  XenotypeDef
+     5  JobDef
+     5  Fortified.Structures.FFF_StructureDef
+     4  DamageDef
+     4  BossgroupDef
      4  TraderKindDef
+     4  Fortified.RaidWaveDef
+     4  ThingCategoryDef
+     4  MapGeneratorDef
+     4  IssueDef
      4  CombatExtended.AmmoSetDef
      4  AmmoSetDef
-     3  ResearchTabDef
-     3  BossgroupDef
-     3  ThingCategoryDef
-     3  XenotypeDef
+     3  KnowledgeCategoryDef
+     3  MemeDef
+     2  InteractionDef
      2  TransportShipDef
-     2  WorldObjectDef
-     2  ThinkTreeDef
+     2  IncidentDef
+     2  StorytellerDef
      2  LifeStageDef
      2  CultureDef
      2  StyleCategoryDef
-     2  VEF.Planet.HireableFactionDef
      2  CombatExtended.AmmoDef
      2  FactionLanguages.DialectDef
+     2  FactionTerritories2.SettlementEffectDef
+     2  VFECore.Misc.HireableFactionDef
+     2  AndroidGeneDef
      1  DesignationCategoryDef
      1  ToolCapacityDef
-     1  JobDef
-     1  DesignatorDropdownGroupDef
 
 == Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
-  WVC - Work Modes/00_Patches_Zones.xml: WVC_WorkModes.PatchOperation_Settings
-  WVC - Work Modes/01_Patches_WorkModes_Main.xml: WVC_WorkModes.PatchOperation_Settings
-  WVC - Work Modes/05_Patches_WorkModes_Bonus.xml: WVC_WorkModes.PatchOperation_Settings
-  WVC - Work Modes/09_Patches_Misc.xml: WVC_WorkModes.PatchOperation_Settings
   Ancient urban ruins/InventoryStockGroup.xml: AncientMarket_Libraray.PatchOperationConditionModSetting
   Ancient urban ruins/PatchesReplace.xml: AncientMarket_Libraray.PatchOperationConditionModSetting
   Ancient urban ruins/Weapons_Guns.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  The Dead Man's Switch/DeployableTurret_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   The Dead Man's Switch/Security_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  The Dead Man's Switch/BullHound_Mounted_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   The Dead Man's Switch/CiviGuns_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   The Dead Man's Switch/MiliGunsGatling_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   The Dead Man's Switch/MiliGunsHeavy_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   The Dead Man's Switch/MiliGunsLight_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   The Dead Man's Switch/MiliGunsMounted_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  The Dead Man's Switch/MiliGunsOneUse_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   The Dead Man's Switch/MiliGuns_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Cinders of the Embergarden/BiomeDef.xml: Embergarden.PatchOperationAddSafe  xpath=Defs/BiomeDef
   Cinders of the Embergarden/Apparel_Various.xml: Embergarden.PatchOperationAddSafe  xpath=Defs/ThingDef[defName="Cinder_Apparel_ScavHeavyCoat"]
@@ -83,12 +114,24 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   Cinders of the Embergarden/Weapons_Mech.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Cinders of the Embergarden/Weapons_Mounted.xml: CombatExtended.PatchOperationMakeGunCECompatible
   The Dead Man's Switch - AncientCorps/Guns_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  The Dead Man's Switch - Expedition/GenerationTurrets_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  The Dead Man's Switch - Expedition/LongRangeArty_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  The Dead Man's Switch - Expedition/Security_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  The Dead Man's Switch - Expedition/EarlyTurrets_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  The Dead Man's Switch - Expedition/HeavyMortar_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  The Dead Man's Switch - Expedition/Weapons_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   Exosuit Framework/PatchBackCompat.xml: Exosuit.XmlBackCompat
   The Dead Man's Switch - MobileDragoon/ModuleWeapon_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
-  The Dead Man's Switch - Expedition/Security_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
-  The Dead Man's Switch - Expedition/Weapons_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
 
 == Types de def introuvables (DLL absente ?) ==
+  Fortified.AirDefenseTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.AirDefenseAlertTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.InterceptDebrisProfileDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.MissilePartCategoryDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.MissileSizeClassDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.HoldFireClassDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.CombatDomainDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
+  Fortified.TransferFlightTuningDef (mod aoba.framework) : type introuvable, repli sur les champs usuels
   VanillaMemesExpanded.SupportedDrinksForPreceptDefs (mod oskarpotocki.vfe.pirates) : type introuvable, repli sur les champs usuels
   CombatExtended.AmmoCategoryDef (mod xmb.ancienturbanruins.mo) : type introuvable, repli sur les champs usuels
   CombatExtended.AmmoSetDef (mod xmb.ancienturbanruins.mo) : type introuvable, repli sur les champs usuels
@@ -111,47 +154,71 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   AlienRace.RaceSettings (mod breadmo.cinders) : type introuvable, repli sur les champs usuels
   AlienRace.ThingDef_AlienRace (mod breadmo.cinders) : type introuvable, repli sur les champs usuels
   rjw.RaceGroupDef (mod breadmo.cinders) : type introuvable, repli sur les champs usuels
+  Fortified.MissileDoctrineDef (mod aoba.deadmanswitch.expedition) : type introuvable, repli sur les champs usuels
+  Fortified.LaunchFxProfileDef (mod aoba.deadmanswitch.expedition) : type introuvable, repli sur les champs usuels
+  Fortified.MissilePartDef (mod aoba.deadmanswitch.expedition) : type introuvable, repli sur les champs usuels
+  Fortified.MissileBodyDef (mod aoba.deadmanswitch.expedition) : type introuvable, repli sur les champs usuels
+  Fortified.MissileNamerDef (mod aoba.deadmanswitch.expedition) : type introuvable, repli sur les champs usuels
+  Exosuit.CE.NPCAmmoPresetDef (mod aoba.deadmanswitch.mobiledragoon) : type introuvable, repli sur les champs usuels
   XmlExtensions.SettingsMenuDef (mod aoba.fortress.industrial) : type introuvable, repli sur les champs usuels
   CombatExtended.AmmoSetDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
   CombatExtended.AmmoDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
+  AlienRace.ThingDef_AlienRace (mod aoba.exosuit.framework) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementDef (mod vanillaexpanded.vwe) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementTabDef (mod vanillaexpanded.vwe) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.Reward_EnemyRaid (mod vanillaexpanded.vwe) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.Reward_MapIncident (mod vanillaexpanded.vwe) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.Reward_RandomEvent (mod vanillaexpanded.vwe) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.Reward_RandomQuestItem (mod vanillaexpanded.vwe) : type introuvable, repli sur les champs usuels
 
 == Champs ignorés : utilisés comme identifiant par le code (comparés, clé de dictionnaire, clé Keyed...) ==
    Une traduction casserait la recherche (cas Facial Animation RightEyeLabel). Une traduction déjà saisie passe en OBSOLETE.
-      36  RimWorld.ScenPart_GameStartDialog.textKey  [nom en *Key, valeur d'un mot (clé Keyed)]  ex. scenario.parts.GameStartDialog.textKey = GameStartDialog
+      46  RimWorld.ScenPart_GameStartDialog.textKey  [nom en *Key, valeur d'un mot (clé Keyed)]  ex. scenario.parts.GameStartDialog.textKey = GameStartDialog
 
 == Champs texte non marqués ignorés (top 40) ==
-    1124  StockGenerator_BuyTradeTag.tag
-     936  MechWeaponExtension.UsableWeaponTags
-     828  SubSoundDef.name
-     504  ApparelRequirement.allowedTags
-     432  RoomRequirement_ForbiddenBuildings.buildingTags
-     216  ApparelRequirement.requiredTags
-     216  RoomRequirement_TerrainWithTags.tags
-     180  SkyfallerProperties.shadow
-     106  VerbProperties.commandIcon
-     104  MechWeaponExtension.BypassUsableWeapons
-      82  TurretMannableExtension.BypassMannable
-      72  ScenPart_PlanetLayer.tag
-      72  CompProperties_AntiBlasterSmoke.interceptThings
-      72  CompProperties_AntiBlasterSmoke.ignoreThings
-      36  BackstoryCategoryFilter.categories
-      36  FactionDef.royalTitleTags
-      36  ScenPart_AddStartingStructure.chooseFrom
-      36  StructureLayoutDef.roofGrid
-      36  StructureLayoutDef.terrainGrid
-      36  StructureLayoutDef.tags
-      36  StructureLayoutDef.modRequirements
-      36  TraderKindDef.category
-      36  CostListForDifficulty.difficultyVar
-      36  CultureDef.iconPath
-       8  HeadTypeDef.graphicPath
-       7  HireableFactionDef.texPath
-       2  GeneExtension.backgroundPathXenogenes
-       2  GeneExtension.backgroundPathEndogenes
-       2  GeneDef.exclusionTags
-       2  TagFilter.tags
+     120  FFF_StructureDef.tags
+      68  StockGenerator_BuyTradeTag.tag
+      64  MechWeaponExtension.UsableWeaponTags
+      52  FFF_SatelliteScatter.tag
+      48  SubSoundDef.name
+      30  CompProperties_AlertEffector.listenSignal
+      28  FFF_Element_PawnGroup.lordTag
+      28  StorytellerCompProperties.enableIfAnyModActive
+      28  ApparelRequirement.allowedTags
+      26  AmmoOption.iconPath
+      24  GenStep_FFFStructureGen.useTag
+      24  GenStep_FFFStructureGen.filthTypes
+      24  RoomRequirement_ForbiddenBuildings.buildingTags
+      22  SkyfallerProperties.shadow
+      22  HediffGiver_RandomSilent.levelUpMessageKey
+      20  MechWeaponExtension.BypassUsableWeapons
+      14  DMS_GenStep_ScatterStructures.tag
+      12  HediffStatRule.stat
+      12  ApparelRequirement.requiredTags
+      12  RoomRequirement_TerrainWithTags.tags
+       8  CompProperties_AlertScanner.signalString
+       8  AlternateGraphic.texPath
+       8  IssueDef.iconPath
+       7  BuildingTagInfluence.tag
+       6  BackstoryCategoryFilter.categories
+       6  ShaderProgramDefinition.vertexShaderFileName
+       6  ShaderProgramDefinition.fragmentShaderFileName
+       6  ThingDef.replaceTags
+       6  RaidGroupOption.labelKey
+       6  TurretMannableExtension.BypassMannable
+       5  VerbProperties.commandIcon
+       5  BuildingDef.tags
+       4  ScenPart_PlanetLayer.tag
+       4  SceneGrabDeclaration.name
+       4  CompProperties_BuildingMover.listenSignalTag
+       4  CompProperties_SubstationPower.flickOffBuildingTag
+       4  CompProperties_AntiBlasterSmoke.interceptThings
+       4  CompProperties_AntiBlasterSmoke.ignoreThings
+       4  HeadTypeDef.graphicPath
+       4  SiteGoods.thing
 
 == Avertissements ==
+  Mods actifs touchés par les patchs : 17, seuls les 10 plus touchés sont chargés (xpath trop général ?)
   ParentName introuvable : VWEL_Bullet_LaserGeneric (def ThingDef/VWEP_Bullet_WarcasketSalvagedLaserEradicator)
   ParentName introuvable : VWEL_Bullet_LaserGeneric (def ThingDef/VWEL_Bullet_LaserRifle)
   ParentName introuvable : 556x45mmNATOBase (def ThingDef/Ammo_556x45mmNATO_SSAAP)
@@ -164,6 +231,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : BaseFlamethrowerBullet (def ThingDef/Bullet_DMS_Flamethrower_Napalm)
   ParentName introuvable : BaseFlamethrowerBullet (def ThingDef/Bullet_DMS_Flamethrower_Prometheum)
   ParentName introuvable : BaseFlamethrowerBullet (def ThingDef/Bullet_DMS_Flamethrower_Bioferrite)
+  ParentName introuvable : BaseExplosiveBullet (def ThingDef/DMS_Bullet_GravekeeperStugna_CE)
   ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_Gecko_FlameTurret)
   ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_Iguana_SubMachineGun)
   ParentName introuvable : BaseAutoTurretGun (def ThingDef/DMS_SubTurret_127Gatling)
@@ -262,6 +330,32 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeAmmo_Ru125mmTCADV_Sabot)
   ParentName introuvable : BaseExplosiveBullet (def ThingDef/DMSAC_Bullet_StugnaATGM)
   ParentName introuvable : BaseExplosiveBullet (def ThingDef/DMSAC_Bullet_80mmS8DF_Thermobaric)
+  ParentName introuvable : BaseBulletCE (def ThingDef/DMSE_Base5x50mmCaselessBullet)
+  ParentName introuvable : 155mmHowitzerShellBase (def ThingDef/Ammo_155mmHowitzerShell_Cluster)
+  ParentName introuvable : Base155mmHowitzerShell (def ThingDef/Bullet_155mmHowitzerShell_Cluster)
+  ParentName introuvable : BaseExplosiveBullet (def ThingDef/Bullet_Bomblet_I)
+  ParentName introuvable : BaseExplosiveBullet (def ThingDef/Bullet_Bomblet_II)
+  ParentName introuvable : ArtilleryAmmoRecipeBase (def RecipeDef/MakeAmmo_155mmHowitzerShell_Cluster)
+  ParentName introuvable : Base20x102mmNATOBullet (def ThingDef/DMSE_Bullet_20x102mmNATO_AP_HV)
+  ParentName introuvable : Base20x102mmNATOBullet (def ThingDef/DMSE_Bullet_20x102mmNATO_Incendiary_HV)
+  ParentName introuvable : Base20x102mmNATOBullet (def ThingDef/DMSE_Bullet_20x102mmNATO_HE_HV)
+  ParentName introuvable : Base20x102mmNATOBullet (def ThingDef/DMSE_Bullet_20x102mmNATO_Sabot_HV)
+  ParentName introuvable : MediumAmmoBase (def ThingDef/DMSE_Ammo37x250mmFlakBase)
+  ParentName introuvable : BaseBulletCE (def ThingDef/DMSE_Base37x250mmFlakBullet)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeDMSE_Ammo_37x250mmFlak_AP)
+  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeDMSE_Ammo_37x250mmFlak_Incendiary)
+  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeDMSE_Ammo_37x250mmFlak_HE)
+  ParentName introuvable : 762x385mmRCannonShellBase (def ThingDef/DMSE_Ammo_762x385mmRCannonShell_PELE)
+  ParentName introuvable : Base762x385mmRCannonShell (def ThingDef/DMSE_Bullet_762x385mmRCannonShell_PELE_HV)
+  ParentName introuvable : BaseFragment (def ThingDef/DMSE_Fragment_Large)
+  ParentName introuvable : BaseFragment (def ThingDef/DMSE_Fragment_Medium)
+  ParentName introuvable : BaseFragment (def ThingDef/DMSE_Fragment_Small)
+  ParentName introuvable : Base762x385mmRCannonShell (def ThingDef/DMSE_Bullet_762x385mmRCannonShell_HEAT_HV)
+  ParentName introuvable : Base40x365mmBoforsBullet (def ThingDef/DMSE_Bullet_762x385mmRCannonShell_AP_HV)
+  ParentName introuvable : Base762x385mmRCannonShell (def ThingDef/DMSE_Bullet_762x385mmRCannonShell_HE_HV)
+  ParentName introuvable : Base40x365mmBoforsBullet (def ThingDef/DMSE_Bullet_762x385mmRCannonShell_APCR_HV)
+  ParentName introuvable : Base762x385mmRCannonShell (def ThingDef/DMSE_Bullet_762x385mmRCannonShell_EMP_HV)
+  ParentName introuvable : CannonAmmoRecipeBase (def RecipeDef/MakeDMSE_Ammo_762x385mmRCannonShell_PELE)
   ParentName introuvable : AmmoBase (def ThingDef/40x102mmBase)
   ParentName introuvable : BaseBulletCE (def ThingDef/Base40x102mmBullet)
   ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_40x102mm_Buck)
@@ -324,21 +418,3 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : 105x607mmRShellBase (def ThingDef/Ammo_105x607mmRCannonShell_FT_Nuke)
   ParentName introuvable : Base105x607mmRShell (def ThingDef/Projectile_105x607mmRCannonShell_FT_Nuke)
   ParentName introuvable : BaseRPG7Grenade (def ThingDef/Projectile_Rocket_FT_Nuke)
-  ParentName introuvable : Base20x102mmNATOBullet (def ThingDef/DMSE_Bullet_20x102mmNATO_AP_HV)
-  ParentName introuvable : Base20x102mmNATOBullet (def ThingDef/DMSE_Bullet_20x102mmNATO_Incendiary_HV)
-  ParentName introuvable : Base20x102mmNATOBullet (def ThingDef/DMSE_Bullet_20x102mmNATO_HE_HV)
-  ParentName introuvable : Base20x102mmNATOBullet (def ThingDef/DMSE_Bullet_20x102mmNATO_Sabot_HV)
-  ParentName introuvable : 762x385mmRCannonShellBase (def ThingDef/DMSE_Ammo_762x385mmRCannonShell_PELE)
-  ParentName introuvable : Base762x385mmRCannonShell (def ThingDef/DMSE_Bullet_762x385mmRCannonShell_PELE_HV)
-  ParentName introuvable : BaseFragment (def ThingDef/DMSE_Fragment_Large)
-  ParentName introuvable : BaseFragment (def ThingDef/DMSE_Fragment_Medium)
-  ParentName introuvable : BaseFragment (def ThingDef/DMSE_Fragment_Small)
-  ParentName introuvable : Base762x385mmRCannonShell (def ThingDef/DMSE_Bullet_762x385mmRCannonShell_HEAT_HV)
-  ParentName introuvable : Base40x365mmBoforsBullet (def ThingDef/DMSE_Bullet_762x385mmRCannonShell_AP_HV)
-  ParentName introuvable : Base762x385mmRCannonShell (def ThingDef/DMSE_Bullet_762x385mmRCannonShell_HE_HV)
-  ParentName introuvable : Base40x365mmBoforsBullet (def ThingDef/DMSE_Bullet_762x385mmRCannonShell_APCR_HV)
-  ParentName introuvable : Base762x385mmRCannonShell (def ThingDef/DMSE_Bullet_762x385mmRCannonShell_EMP_HV)
-  ParentName introuvable : CannonAmmoRecipeBase (def RecipeDef/MakeDMSE_Ammo_762x385mmRCannonShell_PELE)
-  ParentName introuvable : BiomesCore_FloatingGarden (def TerrainDef/FloatinggardenConcrete)
-  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\BodyDef\BodyParts_Machines.xml
-  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\StatDef\Stat.xml

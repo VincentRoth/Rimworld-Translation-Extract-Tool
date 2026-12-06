@@ -10,26 +10,138 @@
   <DMS_DeposableRocketLauncher.comps.CompApparelReloadable.cooldownGerund>en recharge</DMS_DeposableRocketLauncher.comps.CompApparelReloadable.cooldownGerund>
 
   <!-- EN: Disposable Launcher -->
-  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
   <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
   <DMS_DeposableRocketLauncher.label>lanceur jetable</DMS_DeposableRocketLauncher.label>
 
-  <!-- EN: A single use recoilless rifle designed to be fired and discarded. It's light-weight and effective against bunkers and heavy mechs. It has a long fire range and requires line of sight. -->
-  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <DMS_DeposableRocketLauncher.description>Un canon sans recul à usage unique conçu pour être tiré puis jeté. Léger et efficace contre les bunkers et les méchas lourds. Il a une longue portée de tir et demande une ligne de vue.</DMS_DeposableRocketLauncher.description>
+  <!-- EN: A counterweighted recoilless rocket-propelled grenade launcher, designed by the colonial fleet as an anti-armor weapon for issue to guerrillas and mech squads. Lighter than reloadable models, it is effective against bunkers and armored vehicles. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <DMS_DeposableRocketLauncher.description>Un lance-roquettes antichar sans recul à contrepoids, conçu par la flotte coloniale comme arme antiblindage à distribuer aux guérilleros et aux escouades de méchas. Plus léger que les modèles rechargeables, il est efficace contre les bunkers et les véhicules blindés.</DMS_DeposableRocketLauncher.description>
 
   <!-- EN: Disposable Launcher -->
-  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
   <!-- Limite: ~27 car. (EN: 19) max=27 -->
   <DMS_DeposableRocketLauncher.verbs.Verb_LaunchProjectile.label>lanceur jetable</DMS_DeposableRocketLauncher.verbs.Verb_LaunchProjectile.label>
 
-  <!-- EN: Demolisher rocket round -->
-  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- EN: Demolisher Rocket Round -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
   <DMS_Bullet_DR.label>roquette Demolisher</DMS_Bullet_DR.label>
 
-  <!-- EN: Disposable Launcher -->
+  <!-- EN: HE-frag round -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <DMS_Gun_RecoillessLight.comps.CompAmmoSwitch.ammos.0.label>explosif-fragmentation</DMS_Gun_RecoillessLight.comps.CompAmmoSwitch.ammos.0.label>
+
+  <!-- EN: A high-explosive round with a wide blast but ordinary penetration. Best used against groups of unarmored targets. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <DMS_Gun_RecoillessLight.comps.CompAmmoSwitch.ammos.0.description>Une munition explosive à large souffle, avec une pénétration ordinaire. Idéale contre des groupes de cibles sans armure.</DMS_Gun_RecoillessLight.comps.CompAmmoSwitch.ammos.0.description>
+
+  <!-- EN: shaped-charge round -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <DMS_Gun_RecoillessLight.comps.CompAmmoSwitch.ammos.1.label>charge creuse</DMS_Gun_RecoillessLight.comps.CompAmmoSwitch.ammos.1.label>
+
+  <!-- EN: A chemical-energy penetrator with a small blast but very high armor penetration. Best used against heavily armored targets. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <DMS_Gun_RecoillessLight.comps.CompAmmoSwitch.ammos.1.description>Un pénétrateur à énergie chimique au souffle réduit mais à très forte pénétration d'armure. Idéal contre les cibles lourdement blindées.</DMS_Gun_RecoillessLight.comps.CompAmmoSwitch.ammos.1.description>
+
+  <!-- EN: demolition round -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <DMS_Gun_RecoillessLight.comps.CompAmmoSwitch.ammos.2.label>démolition</DMS_Gun_RecoillessLight.comps.CompAmmoSwitch.ammos.2.label>
+
+  <!-- EN: A high-explosive round specialized against structures, able to tear down turrets, walls and other high-durability targets. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <DMS_Gun_RecoillessLight.comps.CompAmmoSwitch.ammos.2.description>Une munition explosive spécialisée contre les structures, capable d'abattre tourelles, murs et autres cibles très résistantes.</DMS_Gun_RecoillessLight.comps.CompAmmoSwitch.ammos.2.description>
+
+  <!-- EN: airburst smoke round -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <DMS_Gun_RecoillessLight.comps.CompAmmoSwitch.ammos.3.label>fumigène aérien</DMS_Gun_RecoillessLight.comps.CompAmmoSwitch.ammos.3.label>
+
+  <!-- EN: A support warhead that bursts into a smoke screen over the point of impact. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <DMS_Gun_RecoillessLight.comps.CompAmmoSwitch.ammos.3.description>Une ogive de soutien qui libère un écran de fumée au-dessus du point d'impact.</DMS_Gun_RecoillessLight.comps.CompAmmoSwitch.ammos.3.description>
+
+  <!-- EN: firefoam -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <DMS_Gun_RecoillessLight.comps.CompAmmoSwitch.ammos.4.label>mousse anti-incendie</DMS_Gun_RecoillessLight.comps.CompAmmoSwitch.ammos.4.label>
+
+  <!-- EN: A firefighting round that bursts into a spray of fire-retardant foam, smothering flames across a wide area and leaving a layer of foam that keeps them from catching again. It does no damage. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <DMS_Gun_RecoillessLight.comps.CompAmmoSwitch.ammos.4.description>Une munition anti-incendie qui éclate en une gerbe de mousse ignifuge, étouffant les flammes sur une large zone et laissant une couche de mousse qui les empêche de reprendre. Elle n'inflige aucun dégât.</DMS_Gun_RecoillessLight.comps.CompAmmoSwitch.ammos.4.description>
+
+  <!-- EN: charge -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <DMS_Gun_RecoillessLight.comps.CompApparelReloadable.chargeNoun>charge</DMS_Gun_RecoillessLight.comps.CompApparelReloadable.chargeNoun>
+
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <DMS_Gun_RecoillessLight.comps.CompApparelReloadable.cooldownGerund>en recharge</DMS_Gun_RecoillessLight.comps.CompApparelReloadable.cooldownGerund>
+
+  <!-- EN: tube -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <DMS_Gun_RecoillessLight.tools.tube.label>tube</DMS_Gun_RecoillessLight.tools.tube.label>
+
+  <!-- EN: light recoilless rifle -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <DMS_Gun_RecoillessLight.label>canon sans recul léger</DMS_Gun_RecoillessLight.label>
+
+  <!-- EN: A four-kilogram disposable recoilless launcher, issued down to squad level as a throwaway answer to armor, bunkers and doorways. The fibre-wound tube is discarded once fired, and its fire control unit accepts four interchangeable warheads, so the operator picks the effect before the tube ever reaches the shoulder.\n\nIt is light enough for a scout drone to carry, and its shaped-charge warhead defeats plating far above its own weight class, while the demolition and screening rounds let a single trooper open a wall or cover a withdrawal. The cost is that everything is spent in one shot: no reload, a short effective range, and a backblast signature that tells every gun on the field where the operator is standing. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMS_Gun_RecoillessLight.description>Un lanceur sans recul jetable de quatre kilos, distribué jusqu'à l'échelon du groupe comme réponse à usage unique aux blindages, aux bunkers et aux portes. Le tube en fibre enroulée est jeté après le tir, et sa conduite de tir accepte quatre ogives interchangeables : le tireur choisit l'effet avant même d'épauler.\n\nIl est assez léger pour qu'un drone de reconnaissance le porte, son ogive à charge creuse vient à bout de blindages bien au-dessus de sa catégorie de poids, et les munitions de démolition et d'aveuglement permettent à un seul soldat d'ouvrir un mur ou de couvrir un repli. En contrepartie, tout se joue en un seul tir : pas de rechargement, une courte portée utile, et un souffle arrière qui signale à toutes les armes du champ de bataille où se tient le tireur.</DMS_Gun_RecoillessLight.description>
+
+  <!-- EN: light recoilless rifle -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <DMS_Gun_RecoillessLight.verbs.Verb_Shoot_AmmoSwitch.label>canon sans recul léger</DMS_Gun_RecoillessLight.verbs.Verb_Shoot_AmmoSwitch.label>
+
+  <!-- EN: 65mm HE-frag rocket -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <DMS_Bullet_LRR_HE.label>roquette 65 mm explosive-frag.</DMS_Bullet_LRR_HE.label>
+
+  <!-- EN: A thin-cased fragmentation warhead loaded with a light bursting charge. The wide fragment pattern strips infantry out of the open and clears trench lines, but the soft case flattens against plating instead of punching through it. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMS_Bullet_LRR_HE.description>Une ogive à fragmentation à enveloppe mince et légère charge d'éclatement. Sa large gerbe d'éclats chasse l'infanterie à découvert et nettoie les tranchées, mais l'enveloppe tendre s'écrase contre les blindages au lieu de les percer.</DMS_Bullet_LRR_HE.description>
+
+  <!-- EN: 65mm shaped-charge rocket -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <DMS_Bullet_LRR_HEAT.label>roquette 65 mm à charge creuse</DMS_Bullet_LRR_HEAT.label>
+
+  <!-- EN: A copper-lined shaped charge that collapses into a hypervelocity jet on impact. The jet defeats armor no other warhead in this weight class can touch, but everything it carries goes into a single narrow channel, so anything standing beside the point of impact walks away. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMS_Bullet_LRR_HEAT.description>Une charge creuse à revêtement de cuivre qui se transforme en jet hypervéloce à l'impact. Le jet vient à bout de blindages qu'aucune autre ogive de cette catégorie ne peut entamer, mais toute son énergie passe dans un seul canal étroit : ce qui se tient à côté du point d'impact s'en sort indemne.</DMS_Bullet_LRR_HEAT.description>
+
+  <!-- EN: 65mm demolition warhead -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <DMS_Bullet_LRR_Demolition.label>ogive de démolition 65 mm</DMS_Bullet_LRR_Demolition.label>
+
+  <!-- EN: A blunt-nosed warhead packed with a slow, heaving explosive filler. It is tuned to shear walls, doors and support structures rather than to injure, and does far more to a building than the same charge fired as a fragmentation round. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMS_Bullet_LRR_Demolition.description>Une ogive à nez émoussé remplie d'un explosif lent et puissant. Elle est conçue pour abattre murs, portes et structures porteuses plutôt que pour blesser, et fait bien plus de dégâts à un bâtiment que la même charge tirée en munition à fragmentation.</DMS_Bullet_LRR_Demolition.description>
+
+  <!-- EN: 65mm airburst smoke round -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <DMS_Bullet_LRR_Smoke.label>fumigène aérien 65 mm</DMS_Bullet_LRR_Smoke.label>
+
+  <!-- EN: A screening round with a proximity fuze that bursts short of the ground, spreading its obscurant over a wider area than a ground-burst canister. It does no damage at all; it exists to break line of sight so a squad can cross open ground or drag its casualties back. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMS_Bullet_LRR_Smoke.description>Une munition d'aveuglement à fusée de proximité qui éclate avant de toucher le sol, étalant son écran sur une zone plus large qu'un fumigène au sol. Elle n'inflige aucun dégât ; elle sert à couper les lignes de vue pour qu'un groupe traverse un terrain découvert ou ramène ses blessés.</DMS_Bullet_LRR_Smoke.description>
+
+  <!-- EN: 65mm firefoam round -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <DMS_Bullet_LRR_Firefoam.label>mousse anti-incendie 65 mm</DMS_Bullet_LRR_Firefoam.label>
+
+  <!-- EN: A firefighting round carrying a pressurised charge of fire-retardant foam. On impact it bursts and blankets the surrounding area, smothering any flames and leaving a layer of foam that keeps them from catching again. It does no damage; it is meant for putting out a burning building from outside without sending anyone into it. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMS_Bullet_LRR_Firefoam.description>Une munition anti-incendie contenant une charge pressurisée de mousse ignifuge. À l'impact, elle éclate et recouvre la zone alentour, étouffant les flammes et laissant une couche de mousse qui les empêche de reprendre. Elle n'inflige aucun dégât ; elle sert à éteindre un bâtiment en feu depuis l'extérieur sans envoyer personne à l'intérieur.</DMS_Bullet_LRR_Firefoam.description>
+
+  <!-- EN: Disposable Launcher -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
   <!-- Limite: ~27 car. (EN: 19) max=27 -->
   <DMS_DeposableRocketLauncher.verbs.Verb_LaunchProjectileStaticCE.label>lanceur jetable</DMS_DeposableRocketLauncher.verbs.Verb_LaunchProjectileStaticCE.label>
 

@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>questName->The Deviant</li>
+    <li>questName->Deviant refuge: [deviant_nameFull]</li>
+    <li>questName->A defector from the fleet</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [deviant_nameFull] -->
+  <DMS_DeviantRefuge.questNameRules.rulesStrings>
+    <li>questName-&gt;Le déviant</li>
+    <li>questName-&gt;Refuge d'un déviant : [deviant_nameFull]</li>
+    <li>questName-&gt;Un transfuge de la flotte</li>
+  </DMS_DeviantRefuge.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription->Someone calling [deviant_objective]self [deviant_nameFull] is hailing us on a private band. [deviant_pronoun] served on the rolls of [fleetName] until [deviant_pronoun] watched the fleet let a war that could have been avoided run its course in the name of its rules, and walked away. Now [deviant_pronoun] is wanted by the fleet and asks to settle at [map_definite].\n\n[deviant_nameDef] carries an encrypted archive copied out of the fleet's databanks. Given a few days, [deviant_pronoun] says, [deviant_pronoun] can restore its contents for us.\n\nBeware: the moment the archive is restored, [fleetName] will learn that we are sheltering [deviant_nameDef] and demand [deviant_objective] back. If we refuse, the fleet will turn hostile and keep sending hunters after [deviant_objective] until [deviant_pronoun] dies or is banished from the colony.\n\nOnly accept if you are ready to make an enemy of [fleetName].</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [deviant_objective] [deviant_nameFull] [deviant_pronoun] [fleetName] [map_definite] [deviant_nameDef] -->
+  <DMS_DeviantRefuge.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;Une personne qui se fait appeler [deviant_nameFull] nous contacte sur une bande privée. [deviant_pronoun] figurait sur les registres de [fleetName] jusqu'au jour où [deviant_pronoun] a vu la flotte laisser suivre son cours, au nom de ses règles, une guerre qui aurait pu être évitée, et [deviant_pronoun] est parti{deviant_gender ? : e}. Désormais recherché{deviant_gender ? : e} par la flotte, [deviant_pronoun] demande à s'installer à [map_definite].\n\n[deviant_nameDef] transporte une archive chiffrée copiée depuis les banques de données de la flotte. En quelques jours, dit-[deviant_pronoun], [deviant_pronoun] peut en restaurer le contenu pour nous.\n\nAttention : dès que l'archive sera restaurée, [fleetName] apprendra que nous abritons [deviant_nameDef] et exigera qu'on le{deviant_gender ? : la} lui rende. Si nous refusons, la flotte deviendra hostile et continuera d'envoyer des chasseurs jusqu'à ce que [deviant_nameDef] meure ou soit banni{deviant_gender ? : e} de la colonie.\n\nN'acceptez que si vous êtes prêt à faire de [fleetName] un ennemi.</li>
+  </DMS_DeviantRefuge.questDescriptionRules.rulesStrings>
+
+</LanguageData>

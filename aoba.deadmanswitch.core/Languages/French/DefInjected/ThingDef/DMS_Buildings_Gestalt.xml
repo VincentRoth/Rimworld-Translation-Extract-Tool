@@ -6,8 +6,26 @@
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
   <DMS_GestaltEngine.label>noyau de commandement central</DMS_GestaltEngine.label>
 
-  <!-- EN: Ultra-large computing core for large-scale command of mechs, It is a technology introduced by the colonial fleet while passing through a Glittering World. -->
+  <!-- EN: A super-large computing core for commanding automatroids in large-scale combat, capable of independently commanding and sustaining an entire combined combat brigade. Before the Next Generation War, countless cores like this directly or indirectly commanded nearly ninety percent of Earth's regular armies - and in the end, under five AIs each holding its own domain, nearly half of Earth's land and sea became a war zone between them. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <DMS_GestaltEngine.description>Un noyau de calcul géant qui commande les automatroïdes lors de combats à grande échelle, capable de commander et de soutenir seul toute une brigade interarmes. Avant la Guerre de nouvelle génération, d'innombrables noyaux comme celui-ci commandaient directement ou indirectement près de quatre-vingt-dix pour cent des armées régulières de la Terre ; au bout du compte, sous la coupe de cinq IA régnant chacune sur son propre domaine, près de la moitié des terres et des mers de la Terre sont devenues un champ de bataille entre elles.</DMS_GestaltEngine.description>
+
+  <!-- EN: command array -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <DMS_Gestalt_CommandArray.label>réseau de commandement</DMS_Gestalt_CommandArray.label>
+
+  <!-- EN: Increases bandwidth when placed near central command core. Each central command core can only use eight command arrays. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <DMS_GestaltEngine.description>Un noyau de calcul géant pour commander les méchas à grande échelle. Cette technologie a été rapportée par la flotte coloniale lors de son passage dans un monde avancé.</DMS_GestaltEngine.description>
+  <DMS_Gestalt_CommandArray.description>Augmente la bande passante lorsqu'il est placé près d'un noyau de commandement central. Chaque noyau de commandement central ne peut utiliser que huit réseaux de commandement.</DMS_Gestalt_CommandArray.description>
+
+  <!-- EN: command transmitter -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <DMS_Gestalt_Transmitter.label>émetteur de commandement</DMS_Gestalt_Transmitter.label>
+
+  <!-- EN: Increases command range and provides additional control group when placed near central command core. Each central command core can only use four command transmitters. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMS_Gestalt_Transmitter.description>Augmente la portée de commandement et fournit un groupe de contrôle supplémentaire lorsqu'il est placé près d'un noyau de commandement central. Chaque noyau de commandement central ne peut utiliser que quatre émetteurs de commandement.</DMS_Gestalt_Transmitter.description>
 
 </LanguageData>

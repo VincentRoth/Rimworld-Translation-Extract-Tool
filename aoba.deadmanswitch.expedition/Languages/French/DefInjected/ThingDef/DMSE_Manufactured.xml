@@ -22,7 +22,6 @@
   <!-- EN: Tantasteel -->
   <!-- Contexte: Adjectif de matériau placé devant le nom (ex. « en bois ») - très court | Texte absent du XML : forme absente du XML (repris de ^label) -->
   <!-- Limite: ~15 car. (EN: 10) max=15 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMSE_TantastenAlloy.stuffProps.stuffAdjective>Tantacier</DMSE_TantastenAlloy.stuffProps.stuffAdjective>
 
   <!-- EN: Graphene -->
@@ -48,13 +47,35 @@
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
   <DMSE_Nitrogallium.description>Un matériau semi-conducteur à l'excellente conductivité thermique. Ce composé monocristallin semblable à du verre est largement utilisé dans la plupart des mondes spatiaux pour remplacer les semi-conducteurs à base de silicium dans diverses applications électroniques, et il peut aussi empêcher les prothèses bioniques d'être rejetées par les tissus biologiques. Sa production exige un environnement sous vide pour éviter la contamination chimique par l'air : il « fait croître » une structure cristalline sur un substrat par dépôt en phase vapeur. Les mondes qui l'utilisent à grande échelle disposent donc généralement d'installations de production sous vide spécialisées pour le fabriquer et le traiter dans un environnement de vide scellé.</DMSE_Nitrogallium.description>
 
-  <!-- EN: cruise missile -->
+  <!-- EN: supersonic anti-ship missile -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
-  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
-  <DMSE_CruiseMissile.label>missile de croisière</DMSE_CruiseMissile.label>
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <DMSE_Missile_Moskit.label>missile antinavire supersonique</DMSE_Missile_Moskit.label>
 
-  <!-- EN: A tactical cruise missile awaiting loading. -->
+  <!-- EN: A large ramjet-powered supersonic anti-ship missile. It skims the sea on its final approach to penetrate defenses at low altitude. It is expensive, but one hit can take a warship out of the fight. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <DMSE_CruiseMissile.description>Un missile de croisière tactique en attente de chargement.</DMSE_CruiseMissile.description>
+  <DMSE_Missile_Moskit.description>Un gros missile antinavire supersonique à statoréacteur. Il rase la mer à l'approche finale pour percer les défenses à basse altitude. Il est cher, mais un seul impact peut mettre un navire de guerre hors de combat.</DMSE_Missile_Moskit.description>
+
+  <!-- EN: interceptor missile -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <DMSE_InterceptorMissile.label>missile d'interception</DMSE_InterceptorMissile.label>
+
+  <!-- EN: A surface-to-air interceptor missile. Loaded into a SAM launcher and expended in engagements, it destroys incoming threats during the midcourse phase of beyond-visual-range combat. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMSE_InterceptorMissile.description>Un missile d'interception sol-air. Chargé dans un lanceur sol-air et consommé lors des engagements, il détruit les menaces en approche pendant la phase intermédiaire du combat hors portée visuelle.</DMSE_InterceptorMissile.description>
+
+  <!-- EN: field air-defence missile -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <DMSE_Missile_Grison.label>missile de DCA de campagne</DMSE_Missile_Grison.label>
+
+  <!-- EN: A short-range anti-air missile for field air-defense turrets, steered onto its target by radio command. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMSE_Missile_Grison.description>Un missile antiaérien à courte portée pour les tourelles de DCA de campagne, dirigé sur sa cible par commande radio.</DMSE_Missile_Grison.description>
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <DMSE_CruiseMissile.label>missile de croisière</DMSE_CruiseMissile.label> EN: cruise missile -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <DMSE_CruiseMissile.description>Un missile de croisière tactique en attente de chargement.</DMSE_CruiseMissile.description> EN: A tactical cruise missile awaiting loading. -->
 
 </LanguageData>

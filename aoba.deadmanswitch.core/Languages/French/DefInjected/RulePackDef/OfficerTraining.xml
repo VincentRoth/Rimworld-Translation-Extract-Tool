@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>arrivedLetterLabel->Personnel transport arrived</li>
+    <li>arrivedLetterLabel->Personnel transport landed</li>
+    <li>arrivedLetterText->The orbital transport requisitioned by [askerName] has landed. [traineeName] must board it for the [courseName] at the [issuerFactionName] training centre.</li>
+    <li>graduateLetterLabel->Graduated: [traineeName]</li>
+    <li>graduateLetterLabel->[traineeName] commissioned [newTitle]</li>
+    <li>graduateLetterText->[traineeName] has completed the [courseName] and is being returned by drop pod, promoted from [oldTitle] to [newTitle] by order of [issuerFactionName].\n\nThe course record notes a marked improvement in [skillName].</li>
+    <li>graduateNoTraitLetterLabel->Graduated: [traineeName]</li>
+    <li>graduateNoTraitLetterLabel->[traineeName] commissioned [newTitle]</li>
+    <li>graduateNoTraitLetterText->[traineeName] has completed the [courseName] and is being returned by drop pod, promoted from [oldTitle] to [newTitle] by order of [issuerFactionName].\n\nThe instructors found nothing in [traineeName]'s discipline worth correcting, so they spent the time on the syllabus instead. The [skillName] instruction on record runs well past the standard for the grade.</li>
+    <li>capturedLetterLabel->[traineeName] detained by [issuerFactionName]</li>
+    <li>capturedLetterLabel->Trainee detained</li>
+    <li>capturedLetterText->[issuerFactionName] went to war with [playerFactionName] while [traineeName] was still at the training establishment. The service education command has handed [traineeName] over to the provost.\n\n[traineeName] is not coming back on a transport. Getting [traineeName] out is our problem now.</li>
+    <li>abortLetterLabel->Course allocation withdrawn</li>
+    <li>abortLetterText->Hostilities with [issuerFactionName] have voided the course allocation for [traineeName]. The transport has been recalled.</li>
+    <li>missedLetterLabel->Transport left empty</li>
+    <li>missedLetterText->The transport requisitioned by [askerName] has departed. [issuerFactionName] has struck [traineeName] from the roll for this run of the officer training course; the promotion will have to wait for another opportunity.</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [askerName] [traineeName] [courseName] [issuerFactionName] [newTitle] [oldTitle] [skillName] [playerFactionName] -->
+  <DMS_OfficerTrainingLetters.rulePack.rulesStrings>
+    <li>arrivedLetterLabel-&gt;Transport de personnel arrivé</li>
+    <li>arrivedLetterLabel-&gt;Transport de personnel posé</li>
+    <li>arrivedLetterText-&gt;Le transport orbital réquisitionné par [askerName] s'est posé. [traineeName] doit embarquer pour suivre [courseName] au centre de formation de [issuerFactionName].</li>
+    <li>graduateLetterLabel-&gt;Formation terminée : [traineeName]</li>
+    <li>graduateLetterLabel-&gt;[traineeName] : nomination au grade de [newTitle]</li>
+    <li>graduateLetterText-&gt;[traineeName] a terminé [courseName] et revient parmi nous par capsule de largage, promu de [oldTitle] à [newTitle] sur ordre de [issuerFactionName].\n\nLe dossier de stage note une nette amélioration en [skillName].</li>
+    <li>graduateNoTraitLetterLabel-&gt;Formation terminée : [traineeName]</li>
+    <li>graduateNoTraitLetterLabel-&gt;[traineeName] : nomination au grade de [newTitle]</li>
+    <li>graduateNoTraitLetterText-&gt;[traineeName] a terminé [courseName] et revient parmi nous par capsule de largage, promu de [oldTitle] à [newTitle] sur ordre de [issuerFactionName].\n\nLes instructeurs n'ont rien trouvé à corriger dans la discipline de [traineeName] et ont donc consacré le temps au programme. L'instruction en [skillName] consignée dépasse largement la norme du grade.</li>
+    <li>capturedLetterLabel-&gt;[traineeName] : détention par [issuerFactionName]</li>
+    <li>capturedLetterLabel-&gt;Stagiaire en détention</li>
+    <li>capturedLetterText-&gt;[issuerFactionName] a déclaré la guerre à [playerFactionName] alors que [traineeName] se trouvait encore à l'établissement de formation. Le commandement de la formation militaire a remis [traineeName] à la prévôté.\n\n[traineeName] ne reviendra pas par transport. Le faire sortir est désormais notre affaire.</li>
+    <li>abortLetterLabel-&gt;Place de stage retirée</li>
+    <li>abortLetterText-&gt;Les hostilités avec [issuerFactionName] ont annulé la place de stage de [traineeName]. Le transport a été rappelé.</li>
+    <li>missedLetterLabel-&gt;Transport reparti à vide</li>
+    <li>missedLetterText-&gt;Le transport réquisitionné par [askerName] est reparti. [issuerFactionName] a rayé [traineeName] de la liste de cette session de formation d'officier ; la promotion devra attendre une autre occasion.</li>
+  </DMS_OfficerTrainingLetters.rulePack.rulesStrings>
+
+</LanguageData>

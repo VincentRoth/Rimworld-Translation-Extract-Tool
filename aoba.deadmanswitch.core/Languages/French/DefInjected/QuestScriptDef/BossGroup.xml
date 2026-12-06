@@ -2,62 +2,67 @@
 <LanguageData>
 
   <!-- EN: 
-    <li>questName->bossgroup</li>
+    <li>questName->boss group</li>
    -->
-  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
   <DMS_Boss.questNameRules.rulesStrings>
-    <li>questName-&gt;bossgroup</li>
+    <li>questName-&gt;groupe de boss</li>
   </DMS_Boss.questNameRules.rulesStrings>
 
   <!-- EN: 
-    <li>questDescription->bossgroup</li>
+    <li>questDescription->boss group</li>
    -->
-  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
   <DMS_Boss.questDescriptionRules.rulesStrings>
-    <li>questDescription-&gt;bossgroup</li>
+    <li>questDescription-&gt;groupe de boss</li>
   </DMS_Boss.questDescriptionRules.rulesStrings>
 
   <!-- EN: 
-    <li>bossDefeatedLetterLabel->[escortees0_label] defeated</li>
+    <li>bossDefeatedLetterLabel->[escortees0_label] defeated: [reward_label]</li>
     <li>bossDefeatedStudyChipLetterText->[defeated][study][manufacture]</li>
     <li>bossDefeatedLetterText->[defeated][manufacture]</li>
     <li>defeated->The wandering [escortees0_label] has been defeated and has dropped a [reward_label]!</li>
-    <li>manufacture->\n\nIf it wasn't get destroyed during the neutralization process, you should be able to find that [reward_label] among the wreckage.</li>
-    <li>study->\n\nYou can unlock subsequent technologies by studying [reward_label].</li>
+    <li>manufacture->\n\nIf it was not destroyed in the fighting, you should be able to find the [reward_label] among the wreckage and put it to use in some advanced technical work.</li>
+    <li>study->\n\nStudying the [reward_label] lets you unlock more advanced technology research.</li>
    -->
-  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
-  <!-- Conserver tels quels : [escortees0_label] [defeated] [study] [manufacture] [reward_label] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <!-- Conserver tels quels : [escortees0_label] [reward_label] [defeated] [study] [manufacture] -->
   <DMS_Boss.questContentRules.rulesStrings>
-    <li>bossDefeatedLetterLabel-&gt;[escortees0_label] vaincu</li>
+    <li>bossDefeatedLetterLabel-&gt;[escortees0_label] vaincu : [reward_label]</li>
     <li>bossDefeatedStudyChipLetterText-&gt;[defeated][study][manufacture]</li>
     <li>bossDefeatedLetterText-&gt;[defeated][manufacture]</li>
-    <li>defeated-&gt;Le [escortees0_label] errant a été vaincu et a laissé tomber un [reward_label] !</li>
-    <li>manufacture-&gt;\n\nS'il n'a pas été détruit durant la neutralisation, vous devriez retrouver ce [reward_label] parmi les débris.</li>
-    <li>study-&gt;\n\nVous pouvez débloquer les technologies suivantes en étudiant le [reward_label].</li>
+    <li>defeated-&gt;L'unité errante [escortees0_label] a été vaincue et a laissé tomber : [reward_label] !</li>
+    <li>manufacture-&gt;\n\nS'il n'a pas été détruit pendant le combat, vous devriez retrouver l'objet [reward_label] parmi les débris et pouvoir l'utiliser pour des travaux techniques avancés.</li>
+    <li>study-&gt;\n\nÉtudier l'objet [reward_label] vous permet de débloquer des recherches technologiques plus avancées.</li>
   </DMS_Boss.questContentRules.rulesStrings>
 
-  <!-- EN: The wandering remnants has been attracted -->
-  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
-  <DMS_Boss.root.LetterLabelBossgroupSummoned>Les vestiges errants ont été attirés</DMS_Boss.root.LetterLabelBossgroupSummoned>
+  <!-- EN: Remnant mechs attracted -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <DMS_Boss.root.LetterLabelBossgroupSummoned>Méchas vestiges attirés</DMS_Boss.root.LetterLabelBossgroupSummoned>
 
-  <!-- EN: Your signal has been sent out, and the attracted Automatroids will arriving in no time. Prepare to engage. -->
-  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
-  <DMS_Boss.root.LetterBossgroupSummoned>Votre signal a été émis, et les automatroïdes attirés arriveront sous peu. Préparez-vous au combat.</DMS_Boss.root.LetterBossgroupSummoned>
+  <!-- EN: Your signal has gone out. [escortees0_label] and the remnant mechs accompanying it have picked up the threat signal and may arrive at any moment. Prepare for engagement. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <!-- Conserver tels quels : [escortees0_label] -->
+  <DMS_Boss.root.LetterBossgroupSummoned>Votre signal a été émis. L'unité [escortees0_label] et les méchas vestiges qui l'accompagnent ont capté le signal de menace et peuvent arriver d'un instant à l'autre. Préparez-vous au combat.</DMS_Boss.root.LetterBossgroupSummoned>
 
-  <!-- EN: Wandering remnants -->
-  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
-  <DMS_Boss.root.LetterLabelBossgroupArrived>Vestiges errants</DMS_Boss.root.LetterLabelBossgroupArrived>
+  <!-- EN: Wandering [escortees0_label] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <!-- Conserver tels quels : [escortees0_label] -->
+  <DMS_Boss.root.LetterLabelBossgroupArrived>Unité errante : [escortees0_label]</DMS_Boss.root.LetterLabelBossgroupArrived>
 
-  <!-- EN: wandering remnants have arrived！ -->
-  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
-  <DMS_Boss.root.LetterBossgroupArrived>Les vestiges errants sont arrivés !</DMS_Boss.root.LetterBossgroupArrived>
+  <!-- EN: [escortees0_label] has arrived. These broken weapons are [escortees0_faction_name], and their mission now should come to an end.\n\n {LEADERDESC}\n\nThis unit consists of the following mechs\n{WAVEDESC} -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <!-- Conserver tels quels : [escortees0_label] [escortees0_faction_name] {LEADERDESC} {WAVEDESC} -->
+  <DMS_Boss.root.LetterBossgroupArrived>L'unité [escortees0_label] est arrivée. Ces armes brisées appartiennent à [escortees0_faction_name], et leur mission devrait maintenant prendre fin.\n\n{LEADERDESC}\n\nCette unité se compose des méchas suivants :\n{WAVEDESC}</DMS_Boss.root.LetterBossgroupArrived>
 
-  <!-- EN: Wandering remnants approaching. -->
-  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
-  <DMS_Boss.root.AlertBossgroupIncoming>Vestiges errants en approche.</DMS_Boss.root.AlertBossgroupIncoming>
+  <!-- EN: [escortees0_label] approaching. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <!-- Conserver tels quels : [escortees0_label] -->
+  <DMS_Boss.root.AlertBossgroupIncoming>Unité en approche : [escortees0_label]</DMS_Boss.root.AlertBossgroupIncoming>
 
-  <!-- EN: unmanned units of automatroid remnants are still following their protocols, attracted by the signal you sent and approaching. -->
-  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
-  <DMS_Boss.root.AlertBossgroupIncomingDesc>Des unités automatroïdes sans pilote, vestiges qui suivent encore leurs protocoles, ont été attirées par votre signal et approchent.</DMS_Boss.root.AlertBossgroupIncomingDesc>
+  <!-- EN: Automatroid Units are following established protocols, attracted by the signal you sent and approaching.\n\nLeading the charge is a [escortees0_label]. These mechs are well-armed and of considerable size, so the intensity of the battle will be extraordinary. \n\nIt should be noted that they are still allies of the Colonial Fleet in the chain of command, so in principle the Colonial Fleet will not provide any direct assistance in this battle. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <!-- Conserver tels quels : [escortees0_label] -->
+  <DMS_Boss.root.AlertBossgroupIncomingDesc>Des unités automatroïdes suivent les protocoles établis : attirées par le signal que vous avez émis, elles approchent.\n\nEn tête de la charge : [escortees0_label]. Ces méchas sont bien armés et de taille considérable, le combat sera donc d'une intensité exceptionnelle.\n\nÀ noter : ils font toujours partie de la chaîne de commandement alliée de la flotte coloniale, qui n'apportera donc en principe aucune aide directe dans ce combat.</DMS_Boss.root.AlertBossgroupIncomingDesc>
 
 </LanguageData>

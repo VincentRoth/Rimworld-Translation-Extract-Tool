@@ -1,0 +1,56 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: security console -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <DMS_VaultConsole.label>console de sécurité</DMS_VaultConsole.label>
+
+  <!-- EN: The vault's access-control terminal. The sealed storage doors answer only to this console, and its credentials expired along with the unit that owned the place. Hack it to release the doors. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMS_VaultConsole.description>Le terminal de contrôle d'accès du dépôt. Les portes scellées des réserves ne répondent qu'à cette console, et ses identifiants ont expiré avec l'unité qui occupait les lieux. Piratez-la pour déverrouiller les portes.</DMS_VaultConsole.description>
+
+  <!-- EN: Hack to release the sealed storage doors. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <DMS_VaultConsole.comps.CompVaultConsole.notHackedInspectString>Pirater pour déverrouiller les portes scellées des réserves.</DMS_VaultConsole.comps.CompVaultConsole.notHackedInspectString>
+
+  <!-- EN: Storage doors released. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <DMS_VaultConsole.comps.CompVaultConsole.hackedInspectString>Portes des réserves déverrouillées.</DMS_VaultConsole.comps.CompVaultConsole.hackedInspectString>
+
+  <!-- EN: {HACKER_labelShort} has finished hacking {SUBJECT_labelNoParenthesisDef}. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {HACKER_labelShort} {SUBJECT_labelNoParenthesisDef} -->
+  <DMS_VaultConsole.comps.CompVaultConsole.hackedMessage>{HACKER_labelShort} a terminé de pirater {SUBJECT_labelNoParenthesisDef}.</DMS_VaultConsole.comps.CompVaultConsole.hackedMessage>
+
+  <!-- EN: Storage doors released -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <DMS_VaultConsole.comps.CompVaultConsole.hackedLetterLabel>Portes des réserves déverrouillées</DMS_VaultConsole.comps.CompVaultConsole.hackedLetterLabel>
+
+  <!-- EN: Someone has broken into the vault's access-control system. The sealed storage doors are open. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <DMS_VaultConsole.comps.CompVaultConsole.hackedLetterText>Quelqu'un s'est introduit dans le système de contrôle d'accès du dépôt. Les portes scellées des réserves sont ouvertes.</DMS_VaultConsole.comps.CompVaultConsole.hackedLetterText>
+
+  <!-- EN: gate console -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <DMS_VaultGateConsole.label>console de portail</DMS_VaultGateConsole.label>
+
+  <!-- EN: The control terminal for a sector gate. The gate's sealed doors answer only to this console, and its credentials expired along with the unit that owned the place. Hack it to open the gate. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMS_VaultGateConsole.description>Le terminal de commande d'un portail de secteur. Les portes scellées du portail ne répondent qu'à cette console, et ses identifiants ont expiré avec l'unité qui occupait les lieux. Piratez-la pour ouvrir le portail.</DMS_VaultGateConsole.description>
+
+  <!-- EN: Hack to open the sector gate. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <DMS_VaultGateConsole.comps.CompVaultConsole.notHackedInspectString>Pirater pour ouvrir le portail de secteur.</DMS_VaultGateConsole.comps.CompVaultConsole.notHackedInspectString>
+
+  <!-- EN: Sector gate open. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <DMS_VaultGateConsole.comps.CompVaultConsole.hackedInspectString>Portail de secteur ouvert.</DMS_VaultGateConsole.comps.CompVaultConsole.hackedInspectString>
+
+  <!-- EN: {HACKER_labelShort} has opened the sector gate. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {HACKER_labelShort} -->
+  <DMS_VaultGateConsole.comps.CompVaultConsole.hackedMessage>{HACKER_labelShort} a ouvert le portail de secteur.</DMS_VaultGateConsole.comps.CompVaultConsole.hackedMessage>
+
+</LanguageData>

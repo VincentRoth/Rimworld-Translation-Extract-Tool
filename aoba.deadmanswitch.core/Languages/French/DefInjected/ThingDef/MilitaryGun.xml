@@ -1,6 +1,38 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: buckshot -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <DMS_AssaultShotgun.comps.CompAmmoSwitch.ammos.0.label>chevrotine</DMS_AssaultShotgun.comps.CompAmmoSwitch.ammos.0.label>
+
+  <!-- EN: The standard three round burst of pellets. Nothing clever about it, and nothing unarmored enjoys standing in front of it. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <DMS_AssaultShotgun.comps.CompAmmoSwitch.ammos.0.description>La rafale standard de trois cartouches de plombs. Rien de subtil, et rien de non blindé n'aime se trouver devant.</DMS_AssaultShotgun.comps.CompAmmoSwitch.ammos.0.description>
+
+  <!-- EN: slug -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <DMS_AssaultShotgun.comps.CompAmmoSwitch.ammos.1.label>balle pleine</DMS_AssaultShotgun.comps.CompAmmoSwitch.ammos.1.label>
+
+  <!-- EN: A single rifled slug in place of the pellet spread. It reaches far further and punches through light plating, at the cost of one projectile per trigger pull. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <DMS_AssaultShotgun.comps.CompAmmoSwitch.ammos.1.description>Une balle pleine rayée à la place de la gerbe de plombs. Elle porte bien plus loin et perce les blindages légers, au prix d'un seul projectile par pression sur la détente.</DMS_AssaultShotgun.comps.CompAmmoSwitch.ammos.1.description>
+
+  <!-- EN: tungsten flechette -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <DMS_AssaultShotgun.comps.CompAmmoSwitch.ammos.2.label>fléchettes en tungstène</DMS_AssaultShotgun.comps.CompAmmoSwitch.ammos.2.label>
+
+  <!-- EN: A sabot load of tungsten-cored darts. Each one carries almost no mass, so flesh barely notices them, but five of them per pull will find their way through plating that shrugs off buckshot outright. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <DMS_AssaultShotgun.comps.CompAmmoSwitch.ammos.2.description>Une charge sabotée de fléchettes à noyau de tungstène. Chacune n'a presque aucune masse, si bien que la chair les remarque à peine, mais cinq par pression sur la détente trouvent leur chemin à travers des blindages qui arrêtent net la chevrotine.</DMS_AssaultShotgun.comps.CompAmmoSwitch.ammos.2.description>
+
+  <!-- EN: dragon's breath -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <DMS_AssaultShotgun.comps.CompAmmoSwitch.ammos.3.label>souffle du dragon</DMS_AssaultShotgun.comps.CompAmmoSwitch.ammos.3.label>
+
+  <!-- EN: Zirconium pellets that ignite as they leave the barrel. The burning cloud carries only a few paces and does little damage by itself, but four shells of it will set a corridor alight and keep anything from walking down it. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <DMS_AssaultShotgun.comps.CompAmmoSwitch.ammos.3.description>Des billes de zirconium qui s'enflamment en quittant le canon. Le nuage ardent ne porte qu'à quelques pas et inflige peu de dégâts par lui-même, mais quatre cartouches suffisent à embraser un couloir et à empêcher quiconque de s'y engager.</DMS_AssaultShotgun.comps.CompAmmoSwitch.ammos.3.description>
+
   <!-- EN: stock -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
@@ -16,14 +48,41 @@
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
   <DMS_AssaultShotgun.label>fusil à pompe d'assaut de mécha</DMS_AssaultShotgun.label>
 
-  <!-- EN: A fully automatic shotgun able to be mass produced with stamped components.\n\nThis weapon is specially designed for automatroid use, normal humans will struggle to use it without external equipment or augmentations. -->
-  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <DMS_AssaultShotgun.description>Un fusil à pompe entièrement automatique pouvant être produit en masse avec des composants emboutis.\n\nCette arme est spécialement conçue pour les automatroïdes ; les humains normaux auront du mal à l'utiliser sans équipement externe ni augmentations.</DMS_AssaultShotgun.description>
+  <!-- EN: A fully automatic shotgun able to be mass-produced with stamped components.\n\nThis weapon is designed specifically for automatroid use; without external equipment or augmented strength, an ordinary human will struggle to use it properly. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <DMS_AssaultShotgun.description>Un fusil à pompe entièrement automatique pouvant être produit en masse avec des composants emboutis.\n\nCette arme est conçue spécifiquement pour les automatroïdes ; sans équipement externe ni force augmentée, un humain ordinaire aura du mal à l'utiliser correctement.</DMS_AssaultShotgun.description>
 
   <!-- EN: Mech Assault Shotgun -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~28 car. (EN: 20) max=28 -->
-  <DMS_AssaultShotgun.verbs.Verb_Shoot.label>fusil à pompe d'assaut de mécha</DMS_AssaultShotgun.verbs.Verb_Shoot.label>
+  <DMS_AssaultShotgun.verbs.Verb_LaunchProjectile_AmmoSwitch.label>fusil à pompe d'assaut de mécha</DMS_AssaultShotgun.verbs.Verb_LaunchProjectile_AmmoSwitch.label>
+
+  <!-- EN: 12 gauge slug -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <DMS_Bullet_AssaultShotgun_Slug.label>balle pleine de calibre 12</DMS_Bullet_AssaultShotgun_Slug.label>
+
+  <!-- EN: A single rifled lead slug instead of a spread of pellets. It reaches much further and punches through light plating, but only one projectile leaves the barrel per trigger pull. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMS_Bullet_AssaultShotgun_Slug.description>Une balle de plomb pleine et rayée à la place d'une gerbe de plombs. Elle porte bien plus loin et perce les blindages légers, mais un seul projectile quitte le canon par pression sur la détente.</DMS_Bullet_AssaultShotgun_Slug.description>
+
+  <!-- EN: 12 gauge tungsten flechette -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <DMS_Bullet_AssaultShotgun_Flechette.label>fléchettes en tungstène de calibre 12</DMS_Bullet_AssaultShotgun_Flechette.label>
+
+  <!-- EN: A sabot shell holding a bundle of tungsten-cored darts. Each dart carries almost no mass and does little to soft tissue, but the cores hold together against plating that stops a lead pellet cold. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMS_Bullet_AssaultShotgun_Flechette.description>Une cartouche sabotée contenant un faisceau de fléchettes à noyau de tungstène. Chaque fléchette n'a presque aucune masse et fait peu de dégâts aux tissus mous, mais les noyaux tiennent bon contre les blindages qui arrêtent net un plomb.</DMS_Bullet_AssaultShotgun_Flechette.description>
+
+  <!-- EN: 12 gauge dragon's breath -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <DMS_Bullet_AssaultShotgun_Dragon.label>souffle du dragon de calibre 12</DMS_Bullet_AssaultShotgun_Dragon.label>
+
+  <!-- EN: A shell packed with zirconium pellets that ignite the moment they clear the muzzle. The burning cloud spends itself within a few paces, which is exactly the distance the loader cares about. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMS_Bullet_AssaultShotgun_Dragon.description>Une cartouche remplie de billes de zirconium qui s'enflamment dès qu'elles quittent le canon. Le nuage ardent s'épuise en quelques pas, ce qui correspond exactement à la distance qui intéresse le tireur.</DMS_Bullet_AssaultShotgun_Dragon.description>
 
   <!-- EN: stock -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
@@ -40,9 +99,9 @@
   <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
   <DMS_AssaultRifle.label>fusil d'assaut de mécha</DMS_AssaultRifle.label>
 
-  <!-- EN: An easily mass produced assault rifle designed for mech soldiers equipped with an extra long picatinny rail for all tacticool needs.\n\nThis weapon is specially designed for automatroid use, normal humans will struggle to use it without external equipment or augmentations. -->
-  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <DMS_AssaultRifle.description>Un fusil d'assaut facile à produire en masse, conçu pour les soldats mécha, équipé d'un rail picatinny extra-long pour tous les besoins tacticool.\n\nCette arme est spécialement conçue pour les automatroïdes ; les humains normaux auront du mal à l'utiliser sans équipement externe ni augmentations.</DMS_AssaultRifle.description>
+  <!-- EN: An all-metal assault rifle designed specifically for mechs, with a Picatinny rail as long as the gun itself to meet every tactical need.\n\nThis weapon is designed specifically for automatroid use; without external equipment or augmented strength, an ordinary human will struggle to use it properly. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <DMS_AssaultRifle.description>Un fusil d'assaut entièrement métallique conçu spécialement pour les méchas, avec un rail Picatinny aussi long que l'arme elle-même pour répondre à tous les besoins tactiques.\n\nCette arme est conçue spécifiquement pour les automatroïdes ; sans équipement externe ni force augmentée, un humain ordinaire aura du mal à l'utiliser correctement.</DMS_AssaultRifle.description>
 
   <!-- EN: Mech Assault Rifle -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
@@ -59,19 +118,28 @@
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
   <DMS_SemiAutoRifle.tools.barrel.label>canon</DMS_SemiAutoRifle.tools.barrel.label>
 
-  <!-- EN: Mech Semiauto Rifle -->
+  <!-- EN: Mech Semi-auto Rifle -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <DMS_SemiAutoRifle.label>fusil semi-auto de mécha</DMS_SemiAutoRifle.label>
+
+  <!-- EN: A gas-operated semi-automatic rifle used by mechs. Reliable, but probably too heavy for a human.\n\nThis weapon is designed specifically for automatroid use; without external equipment or augmented strength, an ordinary human will struggle to use it properly. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <DMS_SemiAutoRifle.description>Un fusil semi-automatique à emprunt de gaz utilisé par les méchas. Fiable, mais sans doute trop lourd pour un humain.\n\nCette arme est conçue spécifiquement pour les automatroïdes ; sans équipement externe ni force augmentée, un humain ordinaire aura du mal à l'utiliser correctement.</DMS_SemiAutoRifle.description>
+
+  <!-- EN: Mech Semi-auto Rifle -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <DMS_SemiAutoRifle.verbs.Verb_Shoot.label>fusil semi-auto de mécha</DMS_SemiAutoRifle.verbs.Verb_Shoot.label>
+
+  <!-- EN: .338 magnum bullet -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
-  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
-  <DMS_SemiAutoRifle.label>fusil semi-automatique de mécha</DMS_SemiAutoRifle.label>
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <DMS_Bullet_338Magnum.label>balle .338 Magnum</DMS_Bullet_338Magnum.label>
 
-  <!-- EN: A gas blowback semi-automatic rifle used by mech soldiers. \n\nThis weapon is specially designed for automatroid use, normal humans will struggle to use it without external equipment or augmentations. -->
+  <!-- EN: A .338 magnum rifle cartridge. It carries far more energy downrange than a full-power battle rifle round while remaining light enough to be fired from a semi-automatic action without a mech-grade recoil buffer. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <DMS_SemiAutoRifle.description>Un fusil semi-automatique à culasse non calée au gaz, utilisé par les soldats mécha. \n\nCette arme est spécialement conçue pour les automatroïdes ; les humains normaux auront du mal à l'utiliser sans équipement externe ni augmentations.</DMS_SemiAutoRifle.description>
-
-  <!-- EN: Mech Semiauto Rifle -->
-  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
-  <!-- Limite: ~27 car. (EN: 19) max=27 -->
-  <DMS_SemiAutoRifle.verbs.Verb_Shoot.label>fusil semi-automatique de mécha</DMS_SemiAutoRifle.verbs.Verb_Shoot.label>
+  <DMS_Bullet_338Magnum.description>Une cartouche de fusil .338 Magnum. Elle porte bien plus d'énergie à distance qu'une munition de fusil de combat pleine puissance, tout en restant assez légère pour être tirée par une arme semi-automatique sans amortisseur de recul de mécha.</DMS_Bullet_338Magnum.description>
 
   <!-- EN: stock -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
@@ -88,9 +156,9 @@
   <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
   <DMS_BattleRifle.label>fusil de combat de mécha</DMS_BattleRifle.label>
 
-  <!-- EN: A battle rifle built for mech soldiers intended for mech to mech combat.\n\nThis weapon is specially designed for automatroid use, normal humans will struggle to use it without external equipment or augmentations. -->
-  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <DMS_BattleRifle.description>Un fusil de combat conçu pour les soldats mécha, destiné au combat de mécha contre mécha.\n\nCette arme est spécialement conçue pour les automatroïdes ; les humains normaux auront du mal à l'utiliser sans équipement externe ni augmentations.</DMS_BattleRifle.description>
+  <!-- EN: An all-metal battle rifle for mechs. Lighter than a heavy machine gun and with an excellent rate of fire, it is used in dangerous mech-versus-mech combat.\n\nThis weapon is designed specifically for automatroid use; without external equipment or augmented strength, an ordinary human will struggle to use it properly. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <DMS_BattleRifle.description>Un fusil de combat entièrement métallique pour méchas. Plus léger qu'une mitrailleuse lourde et doté d'une excellente cadence de tir, il sert dans les dangereux combats entre méchas.\n\nCette arme est conçue spécifiquement pour les automatroïdes ; sans équipement externe ni force augmentée, un humain ordinaire aura du mal à l'utiliser correctement.</DMS_BattleRifle.description>
 
   <!-- EN: Mech Battle Rifle -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
@@ -112,9 +180,9 @@
   <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
   <DMS_MarksmanRifle.label>fusil de précision de mécha</DMS_MarksmanRifle.label>
 
-  <!-- EN: An automatic rifle with a free floating barrel to improve accuracy over a distance. Comes equipped from the factory with a three-round-burst option.\n\nThis weapon is specially designed for automatroid use, normal humans will struggle to use it without external equipment or augmentations. -->
-  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <DMS_MarksmanRifle.description>Un fusil automatique à canon flottant pour améliorer la précision à distance. Livré d'usine avec une option de rafale de trois coups.\n\nCette arme est spécialement conçue pour les automatroïdes ; les humains normaux auront du mal à l'utiliser sans équipement externe ni augmentations.</DMS_MarksmanRifle.description>
+  <!-- EN: A semi-automatic sniper rifle with high accuracy and a fast rate of fire. Its excellent stability and muzzle brake design mean that even a human can handle it. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <DMS_MarksmanRifle.description>Un fusil de précision semi-automatique, très précis et à cadence de tir élevée. Grâce à son excellente stabilité et à son frein de bouche, même un humain peut le manier.</DMS_MarksmanRifle.description>
 
   <!-- EN: Mech Marksman Rifle -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
@@ -131,19 +199,19 @@
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
   <DMS_AntiMaterialRifle.tools.barrel.label>canon</DMS_AntiMaterialRifle.tools.barrel.label>
 
-  <!-- EN: anti-material rifle -->
-  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
-  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
-  <DMS_AntiMaterialRifle.label>fusil antimatériel</DMS_AntiMaterialRifle.label>
+  <!-- EN: Mech AMR -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <DMS_AntiMaterialRifle.label>fusil antimatériel de mécha</DMS_AntiMaterialRifle.label>
 
-  <!-- EN: A high caliber sniper rifle made to be used by MS-4E Jadger automatroids to destroy armored target at long ranges.\n\nThis weapon is specially designed for automatroid use, normal humans will struggle to use it without external equipment or augmentations. -->
-  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <DMS_AntiMaterialRifle.description>Un fusil de précision de gros calibre conçu pour être utilisé par les automatroïdes MS-4E Jadger afin de détruire des cibles blindées à longue portée.\n\nCette arme est spécialement conçue pour les automatroïdes ; les humains normaux auront du mal à l'utiliser sans équipement externe ni augmentations.</DMS_AntiMaterialRifle.description>
+  <!-- EN: A heavy sniper rifle firing large-caliber machine gun rounds, used to snipe targets at long range in engagements against heavily armored units.\n\nThis weapon is designed specifically for automatroid use; without external equipment or augmented strength, an ordinary human will struggle to use it properly. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <DMS_AntiMaterialRifle.description>Un lourd fusil de précision tirant des munitions de mitrailleuse de gros calibre, utilisé pour abattre des cibles à longue portée lors d'engagements contre des unités lourdement blindées.\n\nCette arme est conçue spécifiquement pour les automatroïdes ; sans équipement externe ni force augmentée, un humain ordinaire aura du mal à l'utiliser correctement.</DMS_AntiMaterialRifle.description>
 
-  <!-- EN: anti-material rifle -->
-  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
-  <!-- Limite: ~27 car. (EN: 19) max=27 -->
-  <DMS_AntiMaterialRifle.verbs.Verb_Shoot.label>fusil antimatériel</DMS_AntiMaterialRifle.verbs.Verb_Shoot.label>
+  <!-- EN: Mech AMR -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <DMS_AntiMaterialRifle.verbs.Verb_Shoot.label>fusil antimatériel de mécha</DMS_AntiMaterialRifle.verbs.Verb_Shoot.label>
 
   <!-- EN: stock -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
@@ -155,72 +223,42 @@
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
   <DMS_SniperGrenadeLauncher.tools.barrel.label>canon</DMS_SniperGrenadeLauncher.tools.barrel.label>
 
-  <!-- EN: Sniper grenade launcher -->
-  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- EN: Sniper Grenade Launcher -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <DMS_SniperGrenadeLauncher.label>lance-grenades de sniper</DMS_SniperGrenadeLauncher.label>
+  <DMS_SniperGrenadeLauncher.label>lance-grenades de précision</DMS_SniperGrenadeLauncher.label>
 
-  <!-- EN: A precision grenade launcher designed to serve as a counter-sniper.\n\nThis weapon is specially designed for automatroid use, normal humans will struggle to use it without external equipment or augmentations. -->
-  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <DMS_SniperGrenadeLauncher.description>Un lance-grenades de précision conçu pour servir de contre-sniper.\n\nCette arme est spécialement conçue pour les automatroïdes ; les humains normaux auront du mal à l'utiliser sans équipement externe ni augmentations.</DMS_SniperGrenadeLauncher.description>
+  <!-- EN: A precision grenade launcher designed to serve as a counter-sniper.\n\nThis weapon is designed specifically for automatroid use; without external equipment or augmented strength, an ordinary human will struggle to use it properly. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <DMS_SniperGrenadeLauncher.description>Un lance-grenades de précision conçu pour servir d'arme de contre-sniping.\n\nCette arme est conçue spécifiquement pour les automatroïdes ; sans équipement externe ni force augmentée, un humain ordinaire aura du mal à l'utiliser correctement.</DMS_SniperGrenadeLauncher.description>
 
-  <!-- EN: Sniper grenade launcher -->
-  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- EN: Sniper Grenade Launcher -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
   <!-- Limite: ~32 car. (EN: 23) max=32 -->
-  <DMS_SniperGrenadeLauncher.verbs.Verb_Shoot.label>lance-grenades de sniper</DMS_SniperGrenadeLauncher.verbs.Verb_Shoot.label>
-
-  <!-- EN: stock -->
-  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
-  <!-- Limite: ~9 car. (EN: 5) max=9 -->
-  <DMS_AutomaticGrenadeLauncher.tools.stock.label>crosse</DMS_AutomaticGrenadeLauncher.tools.stock.label>
-
-  <!-- EN: barrel -->
-  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
-  <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <DMS_AutomaticGrenadeLauncher.tools.barrel.label>canon</DMS_AutomaticGrenadeLauncher.tools.barrel.label>
-
-  <!-- EN: Mech Grenade Launcher -->
-  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
-  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <DMS_AutomaticGrenadeLauncher.label>lance-grenades de mécha</DMS_AutomaticGrenadeLauncher.label>
-
-  <!-- EN: A handheld automatic grenade launcher for clearing out clustered targets.\n\nThis weapon is specially designed for automatroid use, normal humans will struggle to use it without external equipment or augmentations. -->
-  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <DMS_AutomaticGrenadeLauncher.description>Un lance-grenades automatique portable pour nettoyer les cibles regroupées.\n\nCette arme est spécialement conçue pour les automatroïdes ; les humains normaux auront du mal à l'utiliser sans équipement externe ni augmentations.</DMS_AutomaticGrenadeLauncher.description>
-
-  <!-- EN: Mech Grenade Launcher -->
-  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
-  <!-- Limite: ~30 car. (EN: 21) max=30 -->
-  <DMS_AutomaticGrenadeLauncher.verbs.Verb_Shoot.label>lance-grenades de mécha</DMS_AutomaticGrenadeLauncher.verbs.Verb_Shoot.label>
+  <DMS_SniperGrenadeLauncher.verbs.Verb_Shoot.label>lance-grenades de précision</DMS_SniperGrenadeLauncher.verbs.Verb_Shoot.label>
 
   <!-- EN: grenade round -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
   <Bullet_DMS_GrenadeLauncher.label>grenade</Bullet_DMS_GrenadeLauncher.label>
 
-  <!-- EN: stock -->
-  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
-  <!-- Limite: ~9 car. (EN: 5) max=9 -->
-  <DMS_LightMachineGun.tools.stock.label>crosse</DMS_LightMachineGun.tools.stock.label>
-
-  <!-- EN: barrel -->
-  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
-  <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <DMS_LightMachineGun.tools.barrel.label>canon</DMS_LightMachineGun.tools.barrel.label>
-
-  <!-- EN: Mech LMG -->
+  <!-- EN: EMP grenade round -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
-  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
-  <DMS_LightMachineGun.label>FM de mécha</DMS_LightMachineGun.label>
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <DMS_Bullet_AGL_EMP.label>grenade IEM</DMS_Bullet_AGL_EMP.label>
 
-  <!-- EN: A weapon specializing in supression chambered in a large caliber rifle round.\n\nThis weapon is specially designed for automatroid use, normal humans will struggle to use it without external equipment or augmentations. -->
+  <!-- EN: A grenade round carrying a discharge capacitor in place of explosive filler. On impact it dumps its charge into everything nearby, seizing up mechanoid systems and turrets without leaving a mark on flesh. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <DMS_LightMachineGun.description>Une arme spécialisée dans la suppression, chambrée pour une munition de fusil de gros calibre.\n\nCette arme est spécialement conçue pour les automatroïdes ; les humains normaux auront du mal à l'utiliser sans équipement externe ni augmentations.</DMS_LightMachineGun.description>
+  <DMS_Bullet_AGL_EMP.description>Une grenade qui porte un condensateur de décharge à la place de la charge explosive. À l'impact, elle libère sa charge dans tout ce qui l'entoure, bloquant les systèmes des mécanoïdes et les tourelles sans laisser de trace sur la chair.</DMS_Bullet_AGL_EMP.description>
 
-  <!-- EN: Mech LMG -->
-  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
-  <!-- Limite: ~13 car. (EN: 8) max=13 -->
-  <DMS_LightMachineGun.verbs.Verb_Shoot.label>FM de mécha</DMS_LightMachineGun.verbs.Verb_Shoot.label>
+  <!-- EN: smoke grenade round -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <DMS_Bullet_AGL_Smoke.label>grenade fumigène</DMS_Bullet_AGL_Smoke.label>
+
+  <!-- EN: A screening round that bursts into a bank of obscurant smoke where it lands. It does no damage at all; a few of them in quick succession will blind a firing line long enough for an assault or a withdrawal. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMS_Bullet_AGL_Smoke.description>Une grenade d'aveuglement qui libère un rideau de fumée opaque là où elle tombe. Elle n'inflige aucun dégât ; quelques-unes tirées coup sur coup aveuglent une ligne de tir assez longtemps pour un assaut ou un repli.</DMS_Bullet_AGL_Smoke.description>
 
   <!-- EN: full-power rifle bullet -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -262,14 +300,65 @@
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
   <DMS_SniperGrenadeLauncher.tools.muzzle.label>bouche</DMS_SniperGrenadeLauncher.tools.muzzle.label>
 
-  <!-- EN: muzzle -->
-  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
-  <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <DMS_AutomaticGrenadeLauncher.tools.muzzle.label>bouche</DMS_AutomaticGrenadeLauncher.tools.muzzle.label>
+  <!-- EN: Mech AMR -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <DMS_AntiMaterialRifle.verbs.Verb_ShootCE.label>fusil antimatériel de mécha</DMS_AntiMaterialRifle.verbs.Verb_ShootCE.label>
 
-  <!-- EN: muzzle -->
-  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
-  <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <DMS_LightMachineGun.tools.muzzle.label>bouche</DMS_LightMachineGun.tools.muzzle.label>
+  <!-- EN: Mech Assault Rifle -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <DMS_AssaultRifle.verbs.Verb_ShootCE.label>fusil d'assaut de mécha</DMS_AssaultRifle.verbs.Verb_ShootCE.label>
+
+  <!-- EN: Mech Assault Shotgun -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <DMS_AssaultShotgun.verbs.Verb_ShootCE.label>fusil à pompe d'assaut de mécha</DMS_AssaultShotgun.verbs.Verb_ShootCE.label>
+
+  <!-- EN: Mech Grenade Launcher -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <DMS_AutomaticGrenadeLauncher.verbs.Verb_ShootCE.label>lance-grenades de mécha</DMS_AutomaticGrenadeLauncher.verbs.Verb_ShootCE.label>
+
+  <!-- EN: Mech Battle Rifle -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <DMS_BattleRifle.verbs.Verb_ShootCE.label>fusil de combat de mécha</DMS_BattleRifle.verbs.Verb_ShootCE.label>
+
+  <!-- EN: Mech LMG -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <DMS_LightMachineGun.verbs.Verb_ShootCE.label>FM de mécha</DMS_LightMachineGun.verbs.Verb_ShootCE.label>
+
+  <!-- EN: Mech Marksman Rifle -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <DMS_MarksmanRifle.verbs.Verb_ShootCE.label>fusil de précision de mécha</DMS_MarksmanRifle.verbs.Verb_ShootCE.label>
+
+  <!-- EN: Mech Semi-auto Rifle -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <DMS_SemiAutoRifle.verbs.Verb_ShootCE.label>fusil semi-auto de mécha</DMS_SemiAutoRifle.verbs.Verb_ShootCE.label>
+
+  <!-- EN: Sniper Grenade Launcher -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <DMS_SniperGrenadeLauncher.verbs.Verb_ShootCE.label>lance-grenades de précision</DMS_SniperGrenadeLauncher.verbs.Verb_ShootCE.label>
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <DMS_AutomaticGrenadeLauncher.tools.stock.label>crosse</DMS_AutomaticGrenadeLauncher.tools.stock.label> EN: stock -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <DMS_AutomaticGrenadeLauncher.tools.barrel.label>canon</DMS_AutomaticGrenadeLauncher.tools.barrel.label> EN: barrel -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <DMS_AutomaticGrenadeLauncher.description>Un lance-grenades automatique portable pour nettoyer les cibles regroupées.\n\nCette arme est spécialement conçue pour les automatroïdes ; les humains normaux auront du mal à l'utiliser sans équipement externe ni augmentations.</DMS_AutomaticGrenadeLauncher.description> EN: A handheld automatic grenade launcher for clearing out clustered targets.\n\nThis weapon is specially designed for automatroid use, normal humans will struggle to use it without external equipment or augmentations. -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <DMS_LightMachineGun.tools.stock.label>crosse</DMS_LightMachineGun.tools.stock.label> EN: stock -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <DMS_LightMachineGun.tools.barrel.label>canon</DMS_LightMachineGun.tools.barrel.label> EN: barrel -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <DMS_LightMachineGun.description>Une arme spécialisée dans la suppression, chambrée pour une munition de fusil de gros calibre.\n\nCette arme est spécialement conçue pour les automatroïdes ; les humains normaux auront du mal à l'utiliser sans équipement externe ni augmentations.</DMS_LightMachineGun.description> EN: A weapon specializing in supression chambered in a large caliber rifle round.\n\nThis weapon is specially designed for automatroid use, normal humans will struggle to use it without external equipment or augmentations. -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <DMS_AutomaticGrenadeLauncher.tools.muzzle.label>bouche</DMS_AutomaticGrenadeLauncher.tools.muzzle.label> EN: muzzle -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <DMS_LightMachineGun.tools.muzzle.label>bouche</DMS_LightMachineGun.tools.muzzle.label> EN: muzzle -->
 
 </LanguageData>

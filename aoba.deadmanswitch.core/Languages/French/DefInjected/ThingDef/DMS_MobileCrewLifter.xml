@@ -1,0 +1,71 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: lifter platform -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <DMS_LifterPlatform.label>plateforme de lanceur</DMS_LifterPlatform.label>
+
+  <!-- EN: The landing platform of a mobile lifter, left behind after the pod lifted off. It is of no further use to its owners and can be deconstructed for materials. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMS_LifterPlatform.description>La plateforme d'atterrissage d'un lanceur mobile, abandonnée après le décollage de la capsule. Elle n'est plus d'aucune utilité à ses propriétaires et peut être démontée pour récupérer des matériaux.</DMS_LifterPlatform.description>
+
+  <!-- EN: mobile crew lifter -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <DMS_MobileCrewLifter.label>lanceur d'équipage mobile</DMS_MobileCrewLifter.label>
+
+  <!-- EN: A self-fuelled crew lifter built on a detachable landing platform. It needs no launch pad and its tank is filled with the chemfuel used in construction: load it and launch it anywhere within range. After landing, the pod can lift off once more for a return flight, leaving the platform behind. Carry spare chemfuel if the destination has no way to refuel. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMS_MobileCrewLifter.description>Un lanceur d'équipage autonome en carburant, construit sur une plateforme d'atterrissage détachable. Il n'a pas besoin d'aire de lancement et son réservoir est rempli avec le chemfuel utilisé pour sa construction : chargez-le et lancez-le n'importe où dans son rayon d'action. Après l'atterrissage, la capsule peut décoller une fois de plus pour un vol retour, en laissant la plateforme derrière elle. Emportez du chemfuel de réserve si la destination n'offre aucun moyen de faire le plein.</DMS_MobileCrewLifter.description>
+
+  <!-- EN: Chemfuel -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <DMS_MobileCrewLifter.comps.CompRefuelable.fuelLabel>Chemfuel</DMS_MobileCrewLifter.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Chemfuel -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <DMS_MobileCrewLifter.comps.CompRefuelable.fuelGizmoLabel>Chemfuel</DMS_MobileCrewLifter.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: spent crew pod -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <DMS_LifterCrewPod.label>capsule d'équipage usagée</DMS_LifterCrewPod.label>
+
+  <!-- EN: The crew pod of a mobile crew lifter, spent after its return flight. Without its platform it cannot launch again, but it can be deconstructed for materials, and any chemfuel left in its tank is recovered along with them. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMS_LifterCrewPod.description>La capsule d'équipage d'un lanceur d'équipage mobile, usagée après son vol retour. Sans sa plateforme, elle ne peut plus décoller, mais elle peut être démontée pour récupérer des matériaux, ainsi que le chemfuel restant dans son réservoir.</DMS_LifterCrewPod.description>
+
+  <!-- EN: mobile crew lifter -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <DMS_ActiveCrewLifter.label>lanceur d'équipage mobile</DMS_ActiveCrewLifter.label>
+
+  <!-- EN: crew pod -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <DMS_ActiveCrewPod.label>capsule d'équipage</DMS_ActiveCrewPod.label>
+
+  <!-- EN: mobile crew lifter (incoming) -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <DMS_CrewLifterIncoming.label>lanceur d'équipage mobile (arrivée)</DMS_CrewLifterIncoming.label>
+
+  <!-- EN: mobile crew lifter (leaving) -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <DMS_CrewLifterLeaving.label>lanceur d'équipage mobile (départ)</DMS_CrewLifterLeaving.label>
+
+  <!-- EN: crew pod (incoming) -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <DMS_CrewPodIncoming.label>capsule d'équipage (arrivée)</DMS_CrewPodIncoming.label>
+
+  <!-- EN: crew pod (leaving) -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <DMS_CrewPodLeaving.label>capsule d'équipage (départ)</DMS_CrewPodLeaving.label>
+
+</LanguageData>

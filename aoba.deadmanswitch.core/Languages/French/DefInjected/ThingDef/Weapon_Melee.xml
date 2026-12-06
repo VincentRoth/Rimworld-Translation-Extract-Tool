@@ -6,9 +6,9 @@
   <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
   <DMS_StunBaton.label>matraque étourdissante</DMS_StunBaton.label>
 
-  <!-- EN: An electric stun baton designed for non-lethal riot control and to Subdue out-of-control machines. It's commonly used by automatroid protectors to secure occupied areas safely without casualties. -->
-  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <DMS_StunBaton.description>Une matraque électrique étourdissante conçue pour le contrôle non létal des émeutes et pour maîtriser les machines devenues incontrôlables. Elle est couramment utilisée par les protecteurs automatroïdes pour sécuriser sans pertes des zones occupées.</DMS_StunBaton.description>
+  <!-- EN: An electric stun baton designed for non-lethal riot control and for subduing out-of-control mechs. It is commonly used by protectors on security duty to secure occupied areas without causing casualties. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <DMS_StunBaton.description>Une matraque électrique étourdissante conçue pour le contrôle non létal des émeutes et pour maîtriser les méchas devenus incontrôlables. Elle est couramment utilisée par les protecteurs en mission de sécurité pour sécuriser les zones occupées sans faire de victimes.</DMS_StunBaton.description>
 
   <!-- EN: handle -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
@@ -30,9 +30,9 @@
   <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
   <DMS_Machete.label>machette</DMS_Machete.label>
 
-  <!-- EN: It May look like a normal machete, but this weapon is purpose built for a mech melee combat capability.\n\nWith its high frequency vibrating edge, it can cut through most things with ease. -->
-  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <DMS_Machete.description>Elle peut ressembler à une machette ordinaire, mais cette arme est conçue pour la capacité de combat au corps à corps des méchas.\n\nAvec son tranchant vibrant à haute fréquence, elle coupe sans peine presque tout.</DMS_Machete.description>
+  <!-- EN: A heavy machete purpose-built for cutting a path in jungle combat. With its blade and weight it cuts through most things with ease. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <DMS_Machete.description>Une lourde machette conçue spécialement pour se frayer un chemin lors des combats dans la jungle. Avec sa lame et son poids, elle tranche sans peine presque tout.</DMS_Machete.description>
 
   <!-- EN: handle -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
@@ -64,13 +64,18 @@
   <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
   <DMS_DoorBreaker.label>brise-porte</DMS_DoorBreaker.label>
 
-  <!-- EN: A specially design battering ram for mech breachers which has a built-in launcher and explosive ram head. -->
-  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <DMS_DoorBreaker.description>Un bélier spécialement conçu pour les méchas de brèche, doté d'un lanceur intégré et d'une tête de bélier explosive.</DMS_DoorBreaker.description>
+  <!-- EN: A specially designed grenade launcher that fires shaped-charge warheads with armor-piercing capability using reduced propellant charges. It can also be used as an actual battering ram to smash open weak points in a structure. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <DMS_DoorBreaker.description>Un lance-grenades spécialement conçu qui tire des ogives à charge creuse perforantes avec des charges propulsives réduites. Il peut aussi servir de véritable bélier pour défoncer les points faibles d'une structure.</DMS_DoorBreaker.description>
 
   <!-- EN: Door Buster -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~17 car. (EN: 11) max=17 -->
   <DMS_DoorBreaker.verbs.Verb_Shoot.label>brise-porte</DMS_DoorBreaker.verbs.Verb_Shoot.label>
+
+  <!-- EN: Door Buster -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <DMS_DoorBreaker.verbs.Verb_ShootCE.label>brise-porte</DMS_DoorBreaker.verbs.Verb_ShootCE.label>
 
 </LanguageData>

@@ -1,0 +1,121 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: high-explosive warhead -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <DMSE_Warhead_HE.label>ogive explosive</DMSE_Warhead_HE.label>
+
+  <!-- EN: A large high-explosive warhead with a wide blast radius. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <DMSE_Warhead_HE.description>Une grosse ogive explosive au large rayon de souffle.</DMSE_Warhead_HE.description>
+
+  <!-- EN: armor-piercing warhead -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <DMSE_Warhead_AP.label>ogive perforante</DMSE_Warhead_AP.label>
+
+  <!-- EN: A focused penetrating warhead. Its blast radius is smaller, but it does far more damage. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <DMSE_Warhead_AP.description>Une ogive pénétrante concentrée. Son rayon de souffle est plus petit, mais elle inflige bien plus de dégâts.</DMSE_Warhead_AP.description>
+
+  <!-- EN: EMP warhead -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <DMSE_Warhead_EMP.label>ogive IEM</DMSE_Warhead_EMP.label>
+
+  <!-- EN: An EMP warhead that disables mechanoids and electronics over a wide area without a lethal blast. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <DMSE_Warhead_EMP.description>Une ogive IEM qui neutralise mécanoïdes et appareils électroniques sur une large zone, sans souffle mortel.</DMSE_Warhead_EMP.description>
+
+  <!-- EN: inertial guidance -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <DMSE_Guidance_Inertial.label>guidage inertiel</DMSE_Guidance_Inertial.label>
+
+  <!-- EN: Inertial guidance with no target recognition and no terminal guidance. Impacts scatter around the center of the target map. It does not lock onto buildings or creatures. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <DMSE_Guidance_Inertial.description>Un guidage inertiel sans reconnaissance de cible ni guidage terminal. Les impacts se dispersent autour du centre de la carte visée. Il ne se verrouille ni sur les bâtiments ni sur les créatures.</DMSE_Guidance_Inertial.description>
+
+  <!-- EN: active radar seeker -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <DMSE_Guidance_ActiveRadar.label>autodirecteur radar actif</DMSE_Guidance_ActiveRadar.label>
+
+  <!-- EN: A fire-and-forget active radar seeker. It targets the largest enemy building, or the largest enemy creature if there are no buildings, and falls back to inertial guidance if it finds nothing. Provides terminal guidance. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <DMSE_Guidance_ActiveRadar.description>Un autodirecteur radar actif « tire et oublie ». Il vise le plus grand bâtiment ennemi, ou la plus grande créature ennemie s'il n'y a pas de bâtiment, et repasse au guidage inertiel s'il ne trouve rien. Assure le guidage terminal.</DMSE_Guidance_ActiveRadar.description>
+
+  <!-- EN: TV guidance -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <DMSE_Guidance_Precision.label>guidage TV</DMSE_Guidance_Precision.label>
+
+  <!-- EN: An operator-guided TV seeker linked by datalink. When the missile reaches the target map, the game pauses so you can choose the impact point, and dispersion is greatly tightened. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <DMSE_Guidance_Precision.description>Un autodirecteur TV guidé par un opérateur via une liaison de données. Quand le missile atteint la carte visée, le jeu se met en pause pour vous laisser choisir le point d'impact, et la dispersion est fortement réduite.</DMSE_Guidance_Precision.description>
+
+  <!-- EN: electromagnetic-signal seeker -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~40 car. (EN: 29) max=40 -->
+  <DMSE_Guidance_EMSignal.label>autodirecteur électromagnétique</DMSE_Guidance_EMSignal.label>
+
+  <!-- EN: A passive seeker that homes on electrical activity. It targets the powered enemy building drawing the most electricity, and falls on inertial guidance if there is no valid target. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <DMSE_Guidance_EMSignal.description>Un autodirecteur passif qui se guide sur l'activité électrique. Il vise le bâtiment ennemi alimenté qui consomme le plus d'électricité, et passe au guidage inertiel faute de cible valable.</DMSE_Guidance_EMSignal.description>
+
+  <!-- EN: anti-ship radar seeker -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <DMSE_Guidance_AntiShip.label>autodirecteur radar antinavire</DMSE_Guidance_AntiShip.label>
+
+  <!-- EN: An active radar seeker built for moving targets, such as ships and other mobile bases on the world map. It updates its aim more often than a normal seeker, but the missile still misses if the target moves out of its remaining range. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <DMSE_Guidance_AntiShip.description>Un autodirecteur radar actif conçu pour les cibles mobiles, comme les navires et autres bases mobiles de la carte du monde. Il met sa visée à jour plus souvent qu'un autodirecteur normal, mais le missile manque quand même sa cible si celle-ci sort de sa portée restante.</DMSE_Guidance_AntiShip.description>
+
+  <!-- EN: laser seeker -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <DMSE_Guidance_Laser.label>autodirecteur laser</DMSE_Guidance_Laser.label>
+
+  <!-- EN: A semi-active laser seeker. It homes on the point marked on the target map by a laser designator, and falls on inertial guidance if there is no valid target. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <DMSE_Guidance_Laser.description>Un autodirecteur laser semi-actif. Il se guide sur le point marqué sur la carte visée par un désignateur laser, et passe au guidage inertiel faute de cible valable.</DMSE_Guidance_Laser.description>
+
+  <!-- EN: standard motor -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <DMSE_Propulsion_Standard.label>moteur standard</DMSE_Propulsion_Standard.label>
+
+  <!-- EN: A standard solid-fuel rocket motor. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <DMSE_Propulsion_Standard.description>Un moteur-fusée standard à propergol solide.</DMSE_Propulsion_Standard.description>
+
+  <!-- EN: boosted motor -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <DMSE_Propulsion_Booster.label>moteur renforcé</DMSE_Propulsion_Booster.label>
+
+  <!-- EN: A more powerful motor that reaches the target faster and flies farther. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <DMSE_Propulsion_Booster.description>Un moteur plus puissant qui atteint la cible plus vite et vole plus loin.</DMSE_Propulsion_Booster.description>
+
+  <!-- EN: cluster submunitions -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <DMSE_Payload_Cluster.label>sous-munitions</DMSE_Payload_Cluster.label>
+
+  <!-- EN: Opens over the target and releases a cloud of dual-purpose bomblets that fall and detonate one by one around the impact point. Bomblets punch through thin roofs but are stopped by thick rock. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <DMSE_Payload_Cluster.description>S'ouvre au-dessus de la cible et libère une nuée de bombettes à double effet qui tombent et explosent une à une autour du point d'impact. Les bombettes percent les toits minces mais sont arrêtées par la roche épaisse.</DMSE_Payload_Cluster.description>
+
+  <!-- EN: EMP submunitions -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <DMSE_Payload_EMP.label>sous-munitions IEM</DMSE_Payload_EMP.label>
+
+  <!-- EN: Releases a second electromagnetic pulse around the impact point that can disable electronics. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <DMSE_Payload_EMP.description>Libère une seconde impulsion électromagnétique autour du point d'impact, qui peut neutraliser l'électronique.</DMSE_Payload_EMP.description>
+
+</LanguageData>

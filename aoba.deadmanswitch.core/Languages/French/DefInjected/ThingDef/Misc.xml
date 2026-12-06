@@ -14,14 +14,14 @@
   <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
   <DMS_Apparel_PackHound.label>sac de drones limiers</DMS_Apparel_PackHound.label>
 
-  <!-- EN: A container and assembly kit for carrying and deploying remote-controlled hound drones, capable of quickly deploying a Hound drone in combat and acting as a remote-controlled base station to control and recover the drone. -->
-  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <DMS_Apparel_PackHound.description>Un conteneur et un kit d'assemblage pour transporter et déployer des drones limiers télécommandés, capable de déployer rapidement un drone Limier au combat et servant de station de base télécommandée pour contrôler et récupérer le drone.</DMS_Apparel_PackHound.description>
+  <!-- EN: A large pack for carrying and deploying hound drones in combat, which also serves as a remote base station to command and recover the drones. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <DMS_Apparel_PackHound.description>Un grand sac pour transporter et déployer des drones limiers au combat, qui sert aussi de station de base à distance pour commander et récupérer les drones.</DMS_Apparel_PackHound.description>
 
-  <!-- EN: hound drone pack -->
-  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
-  <!-- Limite: ~23 car. (EN: 16) max=23 -->
-  <DMS_Apparel_PackHound.verbs.Verb_Deploy.label>sac de drones limiers</DMS_Apparel_PackHound.verbs.Verb_Deploy.label>
+  <!-- EN: Deploy hound -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <DMS_Apparel_PackHound.verbs.Verb_Deploy.label>déployer un limier</DMS_Apparel_PackHound.verbs.Verb_Deploy.label>
 
   <!-- EN: drone -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
@@ -31,19 +31,19 @@
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
   <DMS_Apparel_PackVerling.comps.CompApparelReloadable.cooldownGerund>en recharge</DMS_Apparel_PackVerling.comps.CompApparelReloadable.cooldownGerund>
 
-  <!-- EN: verlingbrid drone belt -->
-  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
-  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <DMS_Apparel_PackVerling.label>ceinture de drones verlingbrid</DMS_Apparel_PackVerling.label>
+  <!-- EN: Verling bird drone belt -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <DMS_Apparel_PackVerling.label>ceinture de drones oiseaux Verling</DMS_Apparel_PackVerling.label>
 
-  <!-- EN: A remote controller and assembly module for deploying verlingbrid drones, capable deploying drones in combat and acting as a remote-controlled base station to control the drones. -->
-  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <DMS_Apparel_PackVerling.description>Une télécommande et un module d'assemblage pour déployer des drones verlingbrid, capable de déployer des drones au combat et servant de station de base télécommandée pour les contrôler.</DMS_Apparel_PackVerling.description>
+  <!-- EN: A remote controller and assembly module for carrying and deploying Verling bird drones in combat, which also serves as a remote base station to command and recover the drones. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <DMS_Apparel_PackVerling.description>Une télécommande et un module d'assemblage pour transporter et déployer au combat des drones oiseaux Verling, qui sert aussi de station de base à distance pour commander et récupérer les drones.</DMS_Apparel_PackVerling.description>
 
-  <!-- EN: verlingbrid drone belt -->
-  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
-  <!-- Limite: ~31 car. (EN: 22) max=31 -->
-  <DMS_Apparel_PackVerling.verbs.Verb_Deploy.label>ceinture de drones verlingbrid</DMS_Apparel_PackVerling.verbs.Verb_Deploy.label>
+  <!-- EN: Deploy Verling bird -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <DMS_Apparel_PackVerling.verbs.Verb_Deploy.label>déployer un oiseau Verling</DMS_Apparel_PackVerling.verbs.Verb_Deploy.label>
 
   <!-- EN: charge -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->

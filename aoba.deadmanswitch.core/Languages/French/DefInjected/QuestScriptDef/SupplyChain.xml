@@ -1,0 +1,70 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>questName->Supply contract: [categoryLabel]</li>
+    <li>questName->Supply request: [categoryLabel]</li>
+    <li>questName->Staged deliveries: [categoryLabel]</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [categoryLabel] -->
+  <DMS_SupplyChain.questNameRules.rulesStrings>
+    <li>questName-&gt;Contrat de ravitaillement : [categoryLabel]</li>
+    <li>questName-&gt;Demande de ravitaillement : [categoryLabel]</li>
+    <li>questName-&gt;Livraisons échelonnées : [categoryLabel]</li>
+  </DMS_SupplyChain.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription->A logistics coordinator of [issuerFactionName], [asker_nameFull], has forwarded us a long-term supply request for [categoryLabel]. They need roughly [totalStages] shipments of [categoryLabel], around [approxTotalCount] units in total, to [supplyPurpose].\n\nAccording to [asker_possessive] figures, the first shipment calls for about [firstCount]x [categoryLabel]. If we agree to supply them, [asker_pronoun] will [deployMethod] to deploy a mobile cargo pod at [map_definite]. The first shipment must be loaded and launched within [deadlineDays] days to catch [freightWindow].\n\n[asker_nameDef] assures us that if the first shipment is delivered on schedule, follow-up [categoryLabel] contracts will continue to be offered to us first, and once every shipment is complete, we will be compensated for the price difference of the goods at market rates.</li>
+    <li>supplyPurpose->keep their forward garrisons provisioned through the coming quadrums</li>
+    <li>supplyPurpose->cover a shortfall in their planetside stockpiles</li>
+    <li>supplyPurpose->provision the outposts scattered along their perimeter</li>
+    <li>supplyPurpose->replace stores lost when a supply convoy was ambushed</li>
+    <li>deployMethod->coordinate an orbital platform</li>
+    <li>deployMethod->divert a dropship from its patrol route</li>
+    <li>deployMethod->requisition a drop slot from the fleet's supply hub</li>
+    <li>freightWindow->the bulk freighter's departure window</li>
+    <li>freightWindow->the next orbital convoy assembly</li>
+    <li>freightWindow->the fleet's scheduled logistics uplift</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [issuerFactionName] [asker_nameFull] [categoryLabel] [totalStages] [approxTotalCount] [supplyPurpose] [asker_possessive] [firstCount] [asker_pronoun] [deployMethod] [map_definite] [deadlineDays] [freightWindow] [asker_nameDef] -->
+  <DMS_SupplyChain.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;[asker_nameFull], coordinateur{asker_gender ? : rice} logistique de [issuerFactionName], nous a transmis une demande de ravitaillement à long terme : [categoryLabel]. Il lui faut environ [totalStages] livraisons, soit quelque [approxTotalCount] unités au total, pour [supplyPurpose].\n\nD'après ses chiffres, la première livraison demande environ [firstCount] × [categoryLabel]. Si nous acceptons, [asker_pronoun] va [deployMethod] pour déployer une capsule de fret mobile à [map_definite]. La première livraison doit être chargée et lancée sous [deadlineDays] jours pour ne pas manquer [freightWindow].\n\n[asker_nameDef] nous assure que si la première livraison arrive à temps, les contrats suivants de ce type nous seront proposés en priorité, et qu'une fois toutes les livraisons effectuées, nous serons dédommagés de la différence de prix des marchandises au cours du marché.</li>
+    <li>supplyPurpose-&gt;ravitailler ses garnisons avancées au cours des prochains trimestres</li>
+    <li>supplyPurpose-&gt;combler un déficit de ses stocks planétaires</li>
+    <li>supplyPurpose-&gt;ravitailler les avant-postes dispersés le long de son périmètre</li>
+    <li>supplyPurpose-&gt;remplacer les réserves perdues lors de l'embuscade d'un convoi</li>
+    <li>deployMethod-&gt;coordonner une plateforme orbitale</li>
+    <li>deployMethod-&gt;détourner un vaisseau de débarquement de sa patrouille</li>
+    <li>deployMethod-&gt;réquisitionner un créneau de largage auprès du centre de ravitaillement de la flotte</li>
+    <li>freightWindow-&gt;la fenêtre de départ du cargo</li>
+    <li>freightWindow-&gt;le prochain rassemblement du convoi orbital</li>
+    <li>freightWindow-&gt;le transfert logistique programmé de la flotte</li>
+  </DMS_SupplyChain.questDescriptionRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questName->Delivery [stage]/[totalStages]: [categoryLabel]</li>
+    <li>questName->Delivery [stage]/[totalStages]: [targetCount]x [categoryLabel]</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [stage] [totalStages] [categoryLabel] [targetCount] -->
+  <DMS_SupplyChain_Delivery.questNameRules.rulesStrings>
+    <li>questName-&gt;Livraison [stage]/[totalStages] : [categoryLabel]</li>
+    <li>questName-&gt;Livraison [stage]/[totalStages] : [targetCount] × [categoryLabel]</li>
+  </DMS_SupplyChain_Delivery.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription->[subOpening]\n\nLoad [targetCount]x [categoryLabel] into the cargo pod and launch it before the deadline to catch the bulk freighter's departure window. Payment will arrive by drop pod once the shipment is confirmed.\n\nIf the deadline is missed, the contract will end. Payments already received are ours to keep.</li>
+    <li>subOpening->This is shipment [stage] of [totalStages] under the supply contract with [issuerFactionName].</li>
+    <li>subOpening->[issuerUnit] has scheduled shipment [stage] of [totalStages]: [targetCount]x [categoryLabel].</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [subOpening] [targetCount] [categoryLabel] [stage] [totalStages] [issuerFactionName] [issuerUnit] -->
+  <DMS_SupplyChain_Delivery.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;[subOpening]\n\nChargez [targetCount] × [categoryLabel] dans la capsule de fret et lancez-la avant l'échéance pour ne pas manquer la fenêtre de départ du cargo. Le paiement arrivera par capsule de largage une fois la livraison confirmée.\n\nSi l'échéance est dépassée, le contrat prendra fin. Les paiements déjà reçus nous restent acquis.</li>
+    <li>subOpening-&gt;Voici la livraison [stage] sur [totalStages] du contrat de ravitaillement avec [issuerFactionName].</li>
+    <li>subOpening-&gt;[issuerUnit] a programmé la livraison [stage] sur [totalStages] : [targetCount] × [categoryLabel].</li>
+  </DMS_SupplyChain_Delivery.questDescriptionRules.rulesStrings>
+
+</LanguageData>

@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: broom voyage -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <DMST_MagierBroom.comps.CompWorldFlight.commandLabel>voyage en balai</DMST_MagierBroom.comps.CompWorldFlight.commandLabel>
+
+  <!-- EN: Ride the broom's repulsion sigils across the world map to another location. The wielder must take off in the open. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <DMST_MagierBroom.comps.CompWorldFlight.commandDesc>Se laisser porter par les sceaux de répulsion du balai à travers la carte du monde jusqu'à un autre lieu. Le porteur doit décoller à découvert.</DMST_MagierBroom.comps.CompWorldFlight.commandDesc>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <DMST_MagierBroom.tools.stock.label>crosse</DMST_MagierBroom.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <DMST_MagierBroom.tools.barrel.label>canon</DMST_MagierBroom.tools.barrel.label>
+
+  <!-- EN: broom -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~9 car. (EN: 5) max=9 soft -->
+  <DMST_MagierBroom.label>balai</DMST_MagierBroom.label>
+
+  <!-- EN: An anti-materiel rifle converted from the standard-issue Mech Semiauto Rifle. It is more practical than the tactical brooms magiers use in training; its one shortcoming is that it cannot sweep the floor. Forged from tungsteel alloy and psychic matter, it is engraved with precise sigils that turn psychic power into repulsion. Passively they use psychic power to lighten the rifle, and when actively triggered they can even carry the wielder on a long flight.\n\n<color=#E5E54C>Gameplay effect:</color> only psycasters (a psylink and psychic sensitivity) can wield it. In a psycaster's hands its mass and movement penalty are divided by 1 + their psychic sensitivity. The wielder gains the psycast "broom flight", and can fly to another location on the world map, paying in neural heat for each tile flown. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Conserver tels quels : <color=#E5E54C> </color> -->
+  <DMST_MagierBroom.description>Un fusil antimatériel converti à partir du fusil semi-automatique de mécha réglementaire. Il est plus pratique que les balais tactiques qu'utilisent les magiers à l'entraînement ; son seul défaut est de ne pas pouvoir balayer le sol. Forgé dans un alliage d'acier au tungstène et de matière psychique, il porte des sceaux gravés avec précision qui changent la puissance psychique en répulsion. Passivement, ils allègent le fusil par la puissance psychique ; activés, ils peuvent même porter son porteur sur un long vol.\n\n&lt;color=#E5E54C&gt;Effet en jeu :&lt;/color&gt; seuls les lanceurs psychiques (lien psychique et sensibilité psychique) peuvent le manier. Entre leurs mains, sa masse et sa pénalité de déplacement sont divisées par 1 + leur sensibilité psychique. Le porteur obtient la capacité psychique « vol de balai » et peut voler vers un autre lieu de la carte du monde, en payant en échauffement neuronal chaque case parcourue.</DMST_MagierBroom.description>
+
+  <!-- EN: broom -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <DMST_MagierBroom.verbs.Verb_Shoot.label>balai</DMST_MagierBroom.verbs.Verb_Shoot.label>
+
+  <!-- EN: broom flier (leaving) -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <DMST_BroomFlightLeaving.label>balai volant (départ)</DMST_BroomFlightLeaving.label>
+
+  <!-- EN: broom flier (incoming) -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <DMST_BroomFlightIncoming.label>balai volant (arrivée)</DMST_BroomFlightIncoming.label>
+
+  <!-- EN: muzzle -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <DMST_MagierBroom.tools.muzzle.label>bouche</DMST_MagierBroom.tools.muzzle.label>
+
+</LanguageData>

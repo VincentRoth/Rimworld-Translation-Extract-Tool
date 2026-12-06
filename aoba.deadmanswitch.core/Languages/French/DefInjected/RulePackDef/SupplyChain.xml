@@ -1,0 +1,140 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>r_name->[ordinal] [UnitAdj] [UnitType] [Scale]</li>
+    <li>r_name->Fleet [UnitAdj] [UnitType] [Scale] [numHead][numTail]</li>
+    <li>ordinal->1st</li>
+    <li>ordinal->2nd</li>
+    <li>ordinal->3rd</li>
+    <li>ordinal->4th</li>
+    <li>ordinal->6th</li>
+    <li>ordinal->8th</li>
+    <li>ordinal->11th</li>
+    <li>ordinal->12th</li>
+    <li>ordinal->13th</li>
+    <li>ordinal->21st</li>
+    <li>ordinal->22nd</li>
+    <li>ordinal->33rd</li>
+    <li>ordinal->42nd</li>
+    <li>ordinal->51st</li>
+    <li>ordinal->73rd</li>
+    <li>ordinal->98th</li>
+    <li>ordinal->101st</li>
+    <li>ordinal->104th</li>
+    <li>ordinal->156th</li>
+    <li>numHead-></li>
+    <li>numHead->1</li>
+    <li>numHead->2</li>
+    <li>numHead->3</li>
+    <li>numHead->4</li>
+    <li>numHead->5</li>
+    <li>numHead->7</li>
+    <li>numHead->9</li>
+    <li>numHead->10</li>
+    <li>numHead->15</li>
+    <li>numTail->1</li>
+    <li>numTail->2</li>
+    <li>numTail->3</li>
+    <li>numTail->5</li>
+    <li>numTail->8</li>
+    <li>UnitAdj->Forward</li>
+    <li>UnitAdj->Orbital</li>
+    <li>UnitAdj->Vanguard</li>
+    <li>UnitAdj->Expeditionary</li>
+    <li>UnitAdj->Frontier</li>
+    <li>UnitType->Logistics</li>
+    <li>UnitType->Quartermaster</li>
+    <li>UnitType->Sustainment</li>
+    <li>UnitType->Provisioning</li>
+    <li>Scale->Platoon</li>
+    <li>Scale->Detachment</li>
+    <li>Scale->Company</li>
+    <li>Scale->Section</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [ordinal] [UnitAdj] [UnitType] [Scale] [numHead] [numTail] -->
+  <DMS_SupplyChainIssuer.rulePack.rulesStrings>
+    <li>r_name-&gt;[ordinal] [Scale] [UnitAdj] [UnitType]</li>
+    <li>r_name-&gt;[Scale] [UnitAdj] [UnitType] de la flotte [numHead][numTail]</li>
+    <li>ordinal-&gt;1er</li>
+    <li>ordinal-&gt;2e</li>
+    <li>ordinal-&gt;3e</li>
+    <li>ordinal-&gt;4e</li>
+    <li>ordinal-&gt;6e</li>
+    <li>ordinal-&gt;8e</li>
+    <li>ordinal-&gt;11e</li>
+    <li>ordinal-&gt;12e</li>
+    <li>ordinal-&gt;13e</li>
+    <li>ordinal-&gt;21e</li>
+    <li>ordinal-&gt;22e</li>
+    <li>ordinal-&gt;33e</li>
+    <li>ordinal-&gt;42e</li>
+    <li>ordinal-&gt;51e</li>
+    <li>ordinal-&gt;73e</li>
+    <li>ordinal-&gt;98e</li>
+    <li>ordinal-&gt;101e</li>
+    <li>ordinal-&gt;104e</li>
+    <li>ordinal-&gt;156e</li>
+    <li>numHead-&gt;</li>
+    <li>numHead-&gt;1</li>
+    <li>numHead-&gt;2</li>
+    <li>numHead-&gt;3</li>
+    <li>numHead-&gt;4</li>
+    <li>numHead-&gt;5</li>
+    <li>numHead-&gt;7</li>
+    <li>numHead-&gt;9</li>
+    <li>numHead-&gt;10</li>
+    <li>numHead-&gt;15</li>
+    <li>numTail-&gt;1</li>
+    <li>numTail-&gt;2</li>
+    <li>numTail-&gt;3</li>
+    <li>numTail-&gt;5</li>
+    <li>numTail-&gt;8</li>
+    <li>UnitAdj-&gt;avancé</li>
+    <li>UnitAdj-&gt;orbital</li>
+    <li>UnitAdj-&gt;d'avant-garde</li>
+    <li>UnitAdj-&gt;expéditionnaire</li>
+    <li>UnitAdj-&gt;frontalier</li>
+    <li>UnitType-&gt;de logistique</li>
+    <li>UnitType-&gt;d'intendance</li>
+    <li>UnitType-&gt;de soutien</li>
+    <li>UnitType-&gt;de ravitaillement</li>
+    <li>Scale-&gt;peloton</li>
+    <li>Scale-&gt;détachement</li>
+    <li>Scale-&gt;bataillon</li>
+    <li>Scale-&gt;groupe</li>
+  </DMS_SupplyChainIssuer.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>stageLetterLabel->Supply delivery [stage]/[totalStages]</li>
+    <li>stageLetterLabel->Delivery requested: [categoryLabel]</li>
+    <li>stageLetterText->[stageOpen]\n\nLoad [count]x [categoryLabel] into the pod and confirm the delivery before the deadline. Payment will arrive by drop pod once the delivery is confirmed.</li>
+    <li>stageOpen->[issuerUnit] has requested the next delivery of your supply contract. A cargo pod is inbound.</li>
+    <li>stageOpen->The next delivery of your supply contract with [issuerUnit] has begun. A cargo pod will land near your colony shortly.</li>
+    <li>paymentLetterLabel->Payment arrived</li>
+    <li>paymentLetterLabel->Delivery payment</li>
+    <li>paymentLetterText->[payOpen]</li>
+    <li>payOpen->The delivery has been confirmed by [issuerUnit]. Payment has arrived by drop pod.</li>
+    <li>payOpen->[issuerUnit] has confirmed your delivery. Payment has arrived by drop pod, as agreed.</li>
+    <li>intervalMessage->Delivery confirmed. [issuerUnit] will request the next delivery in about [days] days.</li>
+    <li>intervalMessage->Delivery confirmed. The next cargo pod from [issuerUnit] will arrive in about [days] days.</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [stage] [totalStages] [categoryLabel] [stageOpen] [count] [issuerUnit] [payOpen] [days] -->
+  <DMS_SupplyChainLetters.rulePack.rulesStrings>
+    <li>stageLetterLabel-&gt;Livraison [stage]/[totalStages]</li>
+    <li>stageLetterLabel-&gt;Livraison demandée : [categoryLabel]</li>
+    <li>stageLetterText-&gt;[stageOpen]\n\nChargez [count] × [categoryLabel] dans la capsule et confirmez la livraison avant l'échéance. Le paiement arrivera par capsule de largage une fois la livraison confirmée.</li>
+    <li>stageOpen-&gt;[issuerUnit] a demandé la livraison suivante de votre contrat de ravitaillement. Une capsule de fret est en approche.</li>
+    <li>stageOpen-&gt;La livraison suivante de votre contrat de ravitaillement avec [issuerUnit] a commencé. Une capsule de fret se posera bientôt près de votre colonie.</li>
+    <li>paymentLetterLabel-&gt;Paiement arrivé</li>
+    <li>paymentLetterLabel-&gt;Paiement de livraison</li>
+    <li>paymentLetterText-&gt;[payOpen]</li>
+    <li>payOpen-&gt;[issuerUnit] a confirmé la livraison. Le paiement est arrivé par capsule de largage.</li>
+    <li>payOpen-&gt;[issuerUnit] a confirmé votre livraison. Le paiement est arrivé par capsule de largage, comme convenu.</li>
+    <li>intervalMessage-&gt;Livraison confirmée. [issuerUnit] demandera la livraison suivante dans environ [days] jours.</li>
+    <li>intervalMessage-&gt;Livraison confirmée. La prochaine capsule de fret de [issuerUnit] arrivera dans environ [days] jours.</li>
+  </DMS_SupplyChainLetters.rulePack.rulesStrings>
+
+</LanguageData>

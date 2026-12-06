@@ -16,19 +16,19 @@
   <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
   <DMS_TacticalPistol.label>pistolet de mécha</DMS_TacticalPistol.label>
 
-  <!-- EN: A sidearm designed for Automatroid or exoskeleton use. \n\nThis weapon is designed specially for Automatroid use, a normal human will be unable to use it without external equipment or augmentation. -->
-  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <DMS_TacticalPistol.description>Une arme de poing conçue pour les Automatroïdes ou les exosquelettes. \n\nCette arme est conçue spécialement pour les Automatroïdes ; un humain normal ne pourra pas l'utiliser sans équipement externe ni augmentation.</DMS_TacticalPistol.description>
+  <!-- EN: A large-caliber pistol with fine craftsmanship and extra tactical attachments. Too heavy for a human, but well suited to mechs.\n\nThis weapon is designed specifically for automatroid use; without external equipment or augmented strength, an ordinary human will struggle to use it properly. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <DMS_TacticalPistol.description>Un pistolet de gros calibre finement fabriqué, doté d'accessoires tactiques supplémentaires. Trop lourd pour un humain, mais bien adapté aux méchas.\n\nCette arme est conçue spécifiquement pour les automatroïdes ; sans équipement externe ni force augmentée, un humain ordinaire aura du mal à l'utiliser correctement.</DMS_TacticalPistol.description>
 
   <!-- EN: Mech pistol -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~17 car. (EN: 11) max=17 -->
   <DMS_TacticalPistol.verbs.Verb_Shoot.label>pistolet de mécha</DMS_TacticalPistol.verbs.Verb_Shoot.label>
 
-  <!-- EN: tactical autopistol bullet -->
-  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
-  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
-  <DMS_Bullet_Pistol.label>balle de pistolet automatique tactique</DMS_Bullet_Pistol.label>
+  <!-- EN: large-caliber pistol bullet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <DMS_Bullet_Pistol.label>balle de pistolet de gros calibre</DMS_Bullet_Pistol.label>
 
   <!-- EN: stock -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
@@ -45,9 +45,9 @@
   <!-- Limite souple (nom d'objet, indicative) : ~6 car. (EN: 3) max=6 soft -->
   <DMS_PDW.label>PDW</DMS_PDW.label>
 
-  <!-- EN: A mass-producible submachine gun which was designed to be used as a "Point Shooting" weapon. It's inaccurate at range but its caliber and draw speed it the ideal weapon for urban combat against milltors. -->
-  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <DMS_PDW.description>Un pistolet-mitrailleur produisible en masse, conçu pour servir d'arme de « tir instinctif ». Il est imprécis à distance, mais son calibre et sa vitesse de dégainage en font l'arme idéale pour le combat urbain contre des adversaires.</DMS_PDW.description>
+  <!-- EN: A mass-produced personal defense weapon, widely issued from starship security to rear-area police forces. Designed from the outset to be fired from the hip, it is not accurate overall, but its powerful pistol caliber and rapid fire let it effectively suppress enemies in corridors, making it an excellent defensive weapon against mechanoids or pirates in boarding actions and urban combat. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <DMS_PDW.description>Une arme de défense personnelle produite en série, largement distribuée, de la sécurité des vaisseaux aux forces de police de l'arrière. Conçue dès le départ pour le tir à la hanche, elle est globalement peu précise, mais son puissant calibre de pistolet et sa cadence élevée lui permettent de neutraliser efficacement l'ennemi dans les couloirs : une excellente arme défensive contre les mécanoïdes ou les pirates lors d'abordages et de combats urbains.</DMS_PDW.description>
 
   <!-- EN: PDW -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
@@ -69,9 +69,9 @@
   <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
   <DMS_AssaultPiercer.label>perforateur d'assaut</DMS_AssaultPiercer.label>
 
-  <!-- EN: A submachine gun chambered in a higher caliber round, the Piercer was made for quick drawing ability so its heavy round can penetrate the armor of its targets at short range.\n\nThis weapon is designed specially for Automatroid use, a normal human will be unable to use it without external equipment or augmentation. -->
-  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <DMS_AssaultPiercer.description>Un pistolet-mitrailleur chambré dans un calibre supérieur : le Perforateur a été conçu pour dégainer vite afin que sa lourde munition perce le blindage de ses cibles à courte portée.\n\nCette arme est conçue spécialement pour les Automatroïdes ; un humain normal ne pourra pas l'utiliser sans équipement externe ni augmentation.</DMS_AssaultPiercer.description>
+  <!-- EN: A heavy submachine gun chambered in large-caliber machine gun rounds, able to fire rapidly and penetrate most armored targets at short range. It is classed as a submachine gun only because the human arsenal has nothing comparable.\n\nThis weapon is designed specifically for automatroid use; without external equipment or augmented strength, an ordinary human will struggle to use it properly. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <DMS_AssaultPiercer.description>Un pistolet-mitrailleur lourd chambré en munitions de mitrailleuse de gros calibre, capable de tirer rapidement et de percer la plupart des cibles blindées à courte portée. S'il est classé parmi les pistolets-mitrailleurs, c'est seulement parce que l'arsenal humain n'a rien de comparable.\n\nCette arme est conçue spécifiquement pour les automatroïdes ; sans équipement externe ni force augmentée, un humain ordinaire aura du mal à l'utiliser correctement.</DMS_AssaultPiercer.description>
 
   <!-- EN: Assault Piercer -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
@@ -102,5 +102,20 @@
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
   <DMS_AssaultPiercer.tools.muzzle.label>bouche</DMS_AssaultPiercer.tools.muzzle.label>
+
+  <!-- EN: Assault Piercer -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <DMS_AssaultPiercer.verbs.Verb_ShootCE.label>perforateur d'assaut</DMS_AssaultPiercer.verbs.Verb_ShootCE.label>
+
+  <!-- EN: PDW -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
+  <!-- Limite: ~6 car. (EN: 3) max=6 -->
+  <DMS_PDW.verbs.Verb_ShootCE.label>PDW</DMS_PDW.verbs.Verb_ShootCE.label>
+
+  <!-- EN: Mech pistol -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <DMS_TacticalPistol.verbs.Verb_ShootCE.label>pistolet de mécha</DMS_TacticalPistol.verbs.Verb_ShootCE.label>
 
 </LanguageData>

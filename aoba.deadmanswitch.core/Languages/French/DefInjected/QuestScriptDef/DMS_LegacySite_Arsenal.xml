@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>questName->The old arsenal</li>
+    <li>questName->[arsenal]</li>
+    <li>arsenal->Abandoned arsenal</li>
+    <li>arsenal->Buried bunkers</li>
+    <li>arsenal->Guarded stores</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [arsenal] -->
+  <DMS_ArsenalAssault.questNameRules.rulesStrings>
+    <li>questName-&gt;Le vieil arsenal</li>
+    <li>questName-&gt;[arsenal]</li>
+    <li>arsenal-&gt;Arsenal abandonné</li>
+    <li>arsenal-&gt;Bunkers enterrés</li>
+    <li>arsenal-&gt;Réserves gardées</li>
+  </DMS_ArsenalAssault.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription->Old survey records point to a semi-underground arsenal abandoned by the vanguard colonists, with equipment too awkward to move or past its service life still inside. Its unmanned security still runs, now answering to [siteFactionName].\n\n(*Threat)[guardCount] [guardLabel](/Threat) patrol the site. The bunker seals answer to a tarbosaurus's life signs: call one in with the decoy radar on the central pad and destroy it, then hack each bunker's console to get inside.\n\nThe position holds for [siteTimeout]. Once you enter, the site will summon reinforcements after a countdown.</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [siteFactionName] [guardCount] [guardLabel] [siteTimeout] -->
+  <DMS_ArsenalAssault.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;D'anciens relevés désignent un arsenal semi-enterré abandonné par les colons d'avant-garde, qui contient encore de l'équipement trop encombrant à déplacer ou arrivé en fin de service. Sa sécurité automatique fonctionne toujours, désormais aux ordres de [siteFactionName].\n\n(*Threat)[guardCount] [guardLabel](/Threat) patrouillent sur le site. Les scellés des bunkers sont asservis aux signes vitaux d'un tarbosaure : attirez-en un avec le radar leurre de l'aire centrale et détruisez-le, puis piratez la console de chaque bunker pour y entrer.\n\nLa position reste valable [siteTimeout]. Une fois entrés, le site appellera des renforts après un compte à rebours.</li>
+  </DMS_ArsenalAssault.questDescriptionRules.rulesStrings>
+
+</LanguageData>

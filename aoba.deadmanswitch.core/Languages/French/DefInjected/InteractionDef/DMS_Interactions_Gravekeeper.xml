@@ -1,0 +1,77 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: challenge -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <DMS_GravekeeperChallengeTalk.label>sommation</DMS_GravekeeperChallengeTalk.label>
+
+  <!-- EN: 
+    <li>r_logentry(p=3)->[INITIATOR_nameDef] [challenged] [RECIPIENT_nameDef].</li>
+    <li>r_logentry->[INITIATOR_nameDef] [demanded] [RECIPIENT_nameDef]'s [credential].</li>
+    <li>r_logentry->[INITIATOR_nameDef] ordered [RECIPIENT_nameDef] to [order].</li>
+    <li>r_logentry->[INITIATOR_nameDef] [scanned] [RECIPIENT_nameDef] and found no [credential].</li>
+    <li>r_logentry->[INITIATOR_nameDef] blocked [RECIPIENT_nameDef]'s path and [challenged] [RECIPIENT_objective].</li>
+    <li>r_logentry->[INITIATOR_nameDef] recited a centuries-old security protocol to [RECIPIENT_nameDef].</li>
+    <li>challenged(p=3)->challenged</li>
+    <li>challenged->stopped and questioned</li>
+    <li>challenged->interrogated</li>
+    <li>challenged->halted</li>
+    <li>challenged->sternly questioned</li>
+    <li>challenged->ran a security check on</li>
+    <li>demanded(p=3)->demanded</li>
+    <li>demanded->asked for</li>
+    <li>demanded->insisted on seeing</li>
+    <li>demanded->requested</li>
+    <li>credential->clearance</li>
+    <li>credential->access code</li>
+    <li>credential->identification</li>
+    <li>credential->security pass</li>
+    <li>credential->unit designation</li>
+    <li>credential->authorization</li>
+    <li>scanned->scanned</li>
+    <li>scanned->swept a sensor over</li>
+    <li>scanned->checked</li>
+    <li>order->halt</li>
+    <li>order->stand still</li>
+    <li>order->withdraw</li>
+    <li>order->state [RECIPIENT_possessive] business</li>
+    <li>order->identify [RECIPIENT_objective]self</li>
+    <li>order->leave the installation</li>
+   -->
+  <!-- Conserver tels quels : [INITIATOR_nameDef] [challenged] [RECIPIENT_nameDef] [demanded] [credential] [order] [scanned] [RECIPIENT_objective] [RECIPIENT_possessive] -->
+  <DMS_GravekeeperChallengeTalk.logRulesInitiator.rulesStrings>
+    <li>r_logentry(p=3)->[INITIATOR_nameDef] [challenged] [RECIPIENT_nameDef].</li>
+    <li>r_logentry->[INITIATOR_nameDef] [demanded] [credential] de [RECIPIENT_nameDef].</li>
+    <li>r_logentry->[INITIATOR_nameDef] a ordonné à [RECIPIENT_nameDef] de [order].</li>
+    <li>r_logentry->[INITIATOR_nameDef] [scanned] [RECIPIENT_nameDef] sans trouver [credential].</li>
+    <li>r_logentry->[INITIATOR_nameDef] a barré la route à [RECIPIENT_nameDef] et l'a [challenged].</li>
+    <li>r_logentry->[INITIATOR_nameDef] a récité à [RECIPIENT_nameDef] un protocole de sécurité vieux de plusieurs siècles.</li>
+    <li>challenged(p=3)->interpellé</li>
+    <li>challenged->arrêté et questionné</li>
+    <li>challenged->interrogé</li>
+    <li>challenged->stoppé</li>
+    <li>challenged->sévèrement questionné</li>
+    <li>challenged->soumis à un contrôle de sécurité</li>
+    <li>demanded(p=3)->a exigé</li>
+    <li>demanded->a demandé</li>
+    <li>demanded->a insisté pour voir</li>
+    <li>demanded->a réclamé</li>
+    <li>credential->l'habilitation</li>
+    <li>credential->le code d'accès</li>
+    <li>credential->les papiers d'identité</li>
+    <li>credential->le laissez-passer</li>
+    <li>credential->le matricule d'unité</li>
+    <li>credential->l'autorisation</li>
+    <li>scanned->a scanné</li>
+    <li>scanned->a passé un capteur sur</li>
+    <li>scanned->a contrôlé</li>
+    <li>order->s'arrêter</li>
+    <li>order->ne plus bouger</li>
+    <li>order->se retirer</li>
+    <li>order->décliner l'objet de sa présence</li>
+    <li>order->s'identifier</li>
+    <li>order->quitter l'installation</li>
+  </DMS_GravekeeperChallengeTalk.logRulesInitiator.rulesStrings>
+
+</LanguageData>

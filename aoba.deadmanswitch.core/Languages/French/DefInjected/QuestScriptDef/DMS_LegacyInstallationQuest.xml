@@ -1,0 +1,78 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>questName(installation==DMS_VaultStationSite)->Buried arsenal</li>
+    <li>questName(installation==DMS_VaultStationSite)->The [vault]</li>
+    <li>vault->Sealed vault</li>
+    <li>vault->Storage vault</li>
+    <li>vault->Deep store</li>
+    <li>questName(installation==DMS_RepairStationSite)->Depot raid</li>
+    <li>questName(installation==DMS_RepairStationSite)->The [depot]</li>
+    <li>depot->Repair depot</li>
+    <li>depot->Maintenance yard</li>
+    <li>depot->Cradle yard</li>
+    <li>questName(installation==DMS_OperationBaseSite)->Forward base</li>
+    <li>questName(installation==DMS_OperationBaseSite)->The [base]</li>
+    <li>base->Remnant FOB</li>
+    <li>base->Wire perimeter</li>
+    <li>base->Supply dump</li>
+    <li>questName(installation==DMS_SiteStationSite)->Derelict station</li>
+    <li>questName(installation==DMS_SiteStationSite)->The [station]</li>
+    <li>station->Dead station</li>
+    <li>station->Old station</li>
+    <li>station->Rusted station</li>
+    <li>questName(installation==DMS_LaunchSiteSite)->Launch site salvage</li>
+    <li>questName(installation==DMS_LaunchSiteSite)->The [site]</li>
+    <li>site->Dead launch site</li>
+    <li>site->Silo field</li>
+    <li>site->Wrecked pad</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [vault] [depot] [base] [station] [site] -->
+  <DMS_LegacyInstallationAssault.questNameRules.rulesStrings>
+    <li>questName(installation==DMS_VaultStationSite)-&gt;Arsenal enterré</li>
+    <li>questName(installation==DMS_VaultStationSite)-&gt;[vault]</li>
+    <li>vault-&gt;Le caveau scellé</li>
+    <li>vault-&gt;Le dépôt fortifié</li>
+    <li>vault-&gt;La réserve profonde</li>
+    <li>questName(installation==DMS_RepairStationSite)-&gt;Raid sur le dépôt</li>
+    <li>questName(installation==DMS_RepairStationSite)-&gt;[depot]</li>
+    <li>depot-&gt;Le dépôt de réparation</li>
+    <li>depot-&gt;L'atelier de maintenance</li>
+    <li>depot-&gt;Le parc des berceaux</li>
+    <li>questName(installation==DMS_OperationBaseSite)-&gt;Base avancée</li>
+    <li>questName(installation==DMS_OperationBaseSite)-&gt;[base]</li>
+    <li>base-&gt;La base avancée des vestiges</li>
+    <li>base-&gt;Le périmètre barbelé</li>
+    <li>base-&gt;Le dépôt de ravitaillement</li>
+    <li>questName(installation==DMS_SiteStationSite)-&gt;Station abandonnée</li>
+    <li>questName(installation==DMS_SiteStationSite)-&gt;[station]</li>
+    <li>station-&gt;La station morte</li>
+    <li>station-&gt;La vieille station</li>
+    <li>station-&gt;La station rouillée</li>
+    <li>questName(installation==DMS_LaunchSiteSite)-&gt;Récupération sur le site de lancement</li>
+    <li>questName(installation==DMS_LaunchSiteSite)-&gt;[site]</li>
+    <li>site-&gt;Le site de lancement mort</li>
+    <li>site-&gt;Le champ de silos</li>
+    <li>site-&gt;Le pas de tir détruit</li>
+  </DMS_LegacyInstallationAssault.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription(installation==DMS_VaultStationSite)->A supply manifest recovered from remnant traffic lists a [siteFactionName] storage vault, and the surface station that sits on top of it. The station is still manned by (*Threat)[enemiesCount] [enemiesLabel](/Threat), and heavy units are among them.\n\nThe freight elevator into the vault is locked under an armored cover plate, slaved to the access console beside it. The console takes a key-card, not a hack: swipe one and the plate retracts. The car still has power, so what is below was never collected.\n\nThe manifest's location fix expires in [siteTimeout]. After that the station will relocate and its position will be lost.\n\nThe installation also runs a site server: a small records host that can be hacked once for blueprints or access keys, at the cost of setting off the alarm.\n\nCaution: it is a hostile installation. Once you enter, its monitoring protocol will summon enemy reinforcements after a countdown. Get the shaft open, then decide whether to hold the surface or go down.</li>
+    <li>questDescription(installation==DMS_RepairStationSite)->A maintenance request on the remnant network leads to a [siteFactionName] field repair depot. The depot is guarded by (*Threat)[enemiesCount] [enemiesLabel](/Threat): engineers, riflemen and a drone screen.\n\nTwo units are still clamped in the depot's cradles, in hibernation, behind a sealed maintenance door. They were never re-authenticated after servicing, so a mechanitor with spare bandwidth can hack one and take it. The depot's security console releases the door. There is also a mobile crew lifter on the pad and a stock of tungsteel in the stores.\n\nThe request's location fix expires in [siteTimeout]. After that the depot will relocate and its position will be lost.\n\nThe installation also runs a site server: a small records host that can be hacked once for blueprints or access keys, at the cost of setting off the alarm.\n\nCaution: it is a hostile installation. Once you enter, its monitoring protocol will summon enemy reinforcements after a countdown.</li>
+    <li>questDescription(installation==DMS_OperationBaseSite)->Remnant traffic has given away a [siteFactionName] forward operating base. It is held by (*Threat)[enemiesCount] [enemiesLabel](/Threat): line infantry behind the wire, with heavy support and night-capable units in reserve.\n\nThe base is a supply hub. Crates of rations, small arms, spare parts and prosthetics sit in the open, and a freight elevator at the back of the compound leads down into a buried store. The blast doors in front of it answer to two security consoles; hack both to open the way, then hack the lift itself.\n\nThe position fix holds for [siteTimeout]. After that the base will strike camp and its position will be lost.\n\nThe installation also runs a site server: a small records host that can be hacked once for blueprints or access keys, at the cost of setting off the alarm.\n\nCaution: it is a hostile installation. Once you enter, its monitoring protocol will summon enemy reinforcements after a countdown.</li>
+    <li>questDescription(installation==DMS_SiteStationSite)->A pre-war station, half of it collapsed, has been located nearby. A [siteFactionName] detachment has dug into the ruins: (*Threat)[enemiesCount] [enemiesLabel](/Threat), shield-bearers and infantry with drone and lifter support, spread across the station's halls.\n\nThe station was abandoned in a hurry. Ancient supply crates, industrial shelving and the wrecks of the old security systems are still scattered through it, along with a working pod launcher pair. Everything the detachment has not already stripped is yours.\n\nThe detachment is expected to move on in [siteTimeout]. After that the station will be picked clean and no longer worth the trip.\n\nThe installation also runs a site server: a small records host that can be hacked once for blueprints or access keys, at the cost of setting off the alarm.\n\nOne of the station's freight elevators still runs down to a data archive the fleet buried beneath it. A facility server core sits in the sealed server hall at the bottom; it can be hacked several times, and every attempt will bring the archive's defences up from below. The corridors are fitted with gas vents, and a lockdown controller will seal the lift a minute after the alert level maxes out.\n\nCaution: it is a hostile installation. Once you enter, its monitoring protocol will summon enemy reinforcements after a countdown, and the station is large enough to get lost in.</li>
+    <li>questDescription(installation==DMS_LaunchSiteSite)->An old missile launch complex has turned up on the scanners. The launchers were destroyed long ago and the compound is falling apart, but a [siteFactionName] patrol of (*Threat)[enemiesCount] [enemiesLabel](/Threat) still sweeps the wreckage.\n\nNobody ever salvaged the place. Wrecked automatroids, a logistics container, sensor and radar mounts and the remains of the launch crews' equipment are all still where they fell.\n\nThe patrol's schedule puts it there for another [siteTimeout]. After that it moves on and the site's position is lost.\n\nThe installation also runs a site server: a small records host that can be hacked once for blueprints or access keys, at the cost of setting off the alarm.\n\nCaution: it is a hostile installation. Once you enter, the patrol's monitoring protocol will summon enemy reinforcements after a countdown.</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [siteFactionName] [enemiesCount] [enemiesLabel] [siteTimeout] -->
+  <DMS_LegacyInstallationAssault.questDescriptionRules.rulesStrings>
+    <li>questDescription(installation==DMS_VaultStationSite)-&gt;Un manifeste de ravitaillement récupéré dans les communications des vestiges mentionne un dépôt fortifié de [siteFactionName], ainsi que la station de surface qui le surmonte. La station est toujours tenue par (*Threat)[enemiesCount] [enemiesLabel](/Threat), dont des unités lourdes.\n\nLe monte-charge qui descend au dépôt est verrouillé sous une plaque de protection blindée, asservie à la console d'accès voisine. La console demande une carte-clé, pas un piratage : passez-en une et la plaque se rétracte. La cabine est toujours alimentée, donc ce qui se trouve en bas n'a jamais été récupéré.\n\nLa position indiquée par le manifeste expire dans [siteTimeout]. Passé ce délai, la station se déplacera et sa position sera perdue.\n\nL'installation dispose aussi d'un serveur de site : un petit hôte d'archives qui peut être piraté une fois pour obtenir des plans ou des clés d'accès, au prix du déclenchement de l'alarme.\n\nAttention : c'est une installation hostile. Une fois entrés, son protocole de surveillance appellera des renforts ennemis après un compte à rebours. Ouvrez le puits, puis décidez s'il faut tenir la surface ou descendre.</li>
+    <li>questDescription(installation==DMS_RepairStationSite)-&gt;Une demande de maintenance sur le réseau des vestiges mène à un dépôt de réparation de campagne de [siteFactionName]. Le dépôt est gardé par (*Threat)[enemiesCount] [enemiesLabel](/Threat) : ingénieurs, fusiliers et écran de drones.\n\nDeux unités sont encore arrimées dans les berceaux du dépôt, en hibernation, derrière une porte de maintenance scellée. Elles n'ont jamais été réauthentifiées après leur entretien : un méchanitor disposant de bande passante libre peut en pirater une et la prendre. La console de sécurité du dépôt déverrouille la porte. Il y a aussi un lanceur d'équipage mobile sur l'aire et une réserve d'acier au tungstène dans les magasins.\n\nLa position indiquée par la demande expire dans [siteTimeout]. Passé ce délai, le dépôt se déplacera et sa position sera perdue.\n\nL'installation dispose aussi d'un serveur de site : un petit hôte d'archives qui peut être piraté une fois pour obtenir des plans ou des clés d'accès, au prix du déclenchement de l'alarme.\n\nAttention : c'est une installation hostile. Une fois entrés, son protocole de surveillance appellera des renforts ennemis après un compte à rebours.</li>
+    <li>questDescription(installation==DMS_OperationBaseSite)-&gt;Les communications des vestiges ont trahi une base d'opérations avancée de [siteFactionName]. Elle est tenue par (*Threat)[enemiesCount] [enemiesLabel](/Threat) : de l'infanterie de ligne derrière les barbelés, avec en réserve un appui lourd et des unités capables d'opérer de nuit.\n\nLa base est un centre de ravitaillement. Des caisses de rations, d'armes légères, de pièces détachées et de prothèses sont entreposées à découvert, et un monte-charge au fond de l'enceinte descend vers une réserve enterrée. Les portes blindées qui le protègent répondent à deux consoles de sécurité : piratez-les toutes les deux pour ouvrir le passage, puis piratez le monte-charge lui-même.\n\nLa position reste valable [siteTimeout]. Passé ce délai, la base lèvera le camp et sa position sera perdue.\n\nL'installation dispose aussi d'un serveur de site : un petit hôte d'archives qui peut être piraté une fois pour obtenir des plans ou des clés d'accès, au prix du déclenchement de l'alarme.\n\nAttention : c'est une installation hostile. Une fois entrés, son protocole de surveillance appellera des renforts ennemis après un compte à rebours.</li>
+    <li>questDescription(installation==DMS_SiteStationSite)-&gt;Une station d'avant-guerre, à moitié effondrée, a été repérée à proximité. Un détachement de [siteFactionName] s'est retranché dans les ruines : (*Threat)[enemiesCount] [enemiesLabel](/Threat), porteurs de boucliers et fantassins appuyés par des drones et des manutoïdes, répartis dans les salles de la station.\n\nLa station a été abandonnée à la hâte. D'anciennes caisses de fournitures, des étagères industrielles et les épaves des vieux systèmes de sécurité y traînent encore, ainsi qu'une paire de lanceurs de capsules en état de marche. Tout ce que le détachement n'a pas encore pillé est à vous.\n\nLe détachement devrait repartir dans [siteTimeout]. Passé ce délai, la station aura été vidée et ne vaudra plus le déplacement.\n\nL'installation dispose aussi d'un serveur de site : un petit hôte d'archives qui peut être piraté une fois pour obtenir des plans ou des clés d'accès, au prix du déclenchement de l'alarme.\n\nL'un des monte-charges de la station descend encore vers des archives de données que la flotte a enfouies dessous. Un cœur de serveur d'installation se trouve dans la salle des serveurs scellée, tout en bas ; il peut être piraté plusieurs fois, et chaque tentative fera monter les défenses des archives depuis les profondeurs. Les couloirs sont équipés de bouches à gaz, et un contrôleur de confinement scellera le monte-charge une minute après que le niveau d'alerte aura atteint son maximum.\n\nAttention : c'est une installation hostile. Une fois entrés, son protocole de surveillance appellera des renforts ennemis après un compte à rebours, et la station est assez grande pour qu'on s'y perde.</li>
+    <li>questDescription(installation==DMS_LaunchSiteSite)-&gt;Un ancien complexe de lancement de missiles est apparu sur les scanners. Les lanceurs ont été détruits il y a longtemps et l'enceinte tombe en ruine, mais une patrouille de [siteFactionName] de (*Threat)[enemiesCount] [enemiesLabel](/Threat) ratisse toujours les décombres.\n\nPersonne n'a jamais récupéré quoi que ce soit ici. Des épaves d'automatroïdes, un conteneur logistique, des supports de capteurs et de radars et les restes de l'équipement des équipes de lancement gisent toujours là où ils sont tombés.\n\nD'après son programme, la patrouille y restera encore [siteTimeout]. Ensuite, elle partira et la position du site sera perdue.\n\nL'installation dispose aussi d'un serveur de site : un petit hôte d'archives qui peut être piraté une fois pour obtenir des plans ou des clés d'accès, au prix du déclenchement de l'alarme.\n\nAttention : c'est une installation hostile. Une fois entrés, le protocole de surveillance de la patrouille appellera des renforts ennemis après un compte à rebours.</li>
+  </DMS_LegacyInstallationAssault.questDescriptionRules.rulesStrings>
+
+</LanguageData>

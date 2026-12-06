@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: infrasonic emitter -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <DMS_Building_SubsonicEmitter.label>émetteur infrasonore</DMS_Building_SubsonicEmitter.label>
+
+  <!-- EN: A tower-mounted array of tuned infrasound emitters. While powered, it periodically releases a burst of infrasound that passes through walls and reaches every hostile living creature within range, wracking them with nausea and pain and sending many into a panic. It only fires when enemies are in range. Mechs are unaffected. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMS_Building_SubsonicEmitter.description>Un réseau d'émetteurs d'infrasons accordés monté sur une tour. Tant qu'il est alimenté, il libère périodiquement une salve d'infrasons qui traverse les murs et atteint toutes les créatures vivantes hostiles à portée, les accablant de nausées et de douleur et en faisant paniquer beaucoup. Il ne se déclenche qu'en présence d'ennemis à portée. Les méchas ne sont pas affectés.</DMS_Building_SubsonicEmitter.description>
+
+  <!-- EN: blast scanner -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <DMS_Building_BlastScanner.label>scanner à explosion</DMS_Building_BlastScanner.label>
+
+  <!-- EN: A precision geological survey device. A mortar shell loaded into its charge chamber drives a seismic shockwave deep into the ground, and the device reads the returning echoes to map ore deposits far below the surface. One charge maps several deep deposits at once.\n\nSurveying this way is never quiet. The shockwave all but inevitably wakes insect colonies dormant underground, and they tend to dig their way out close to whatever disturbed them.\n\nLoad a high-explosive shell, then light the fuse. The device needs time to recalibrate between charges. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMS_Building_BlastScanner.description>Un appareil de prospection géologique de précision. Un obus de mortier chargé dans sa chambre envoie une onde de choc sismique au plus profond du sol, et l'appareil lit les échos en retour pour cartographier les gisements de minerai loin sous la surface. Une seule charge cartographie plusieurs gisements profonds à la fois.\n\nCette méthode de prospection n'est jamais discrète. L'onde de choc réveille presque immanquablement les colonies d'insectes endormies sous terre, qui ont tendance à creuser leur sortie près de ce qui les a dérangées.\n\nChargez un obus explosif, puis allumez la mèche. L'appareil a besoin de temps pour se recalibrer entre deux charges.</DMS_Building_BlastScanner.description>
+
+  <!-- EN: charge -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <DMS_Building_BlastScanner.comps.CompRefuelable.fuelLabel>charge</DMS_Building_BlastScanner.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Charge -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <DMS_Building_BlastScanner.comps.CompRefuelable.fuelGizmoLabel>Charge</DMS_Building_BlastScanner.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: No charge loaded -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <DMS_Building_BlastScanner.comps.CompRefuelable.outOfFuelMessage>Aucune charge chargée</DMS_Building_BlastScanner.comps.CompRefuelable.outOfFuelMessage>
+
+</LanguageData>

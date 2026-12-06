@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Use {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <DMS_SubsonicModule.comps.CompUsable.useLabel>Utiliser {0_label}</DMS_SubsonicModule.comps.CompUsable.useLabel>
+
+  <!-- EN: infrasonic module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <DMS_SubsonicModule.label>module infrasonore</DMS_SubsonicModule.label>
+
+  <!-- EN: A tuned infrasound emitter array packaged to bolt onto a mech's hull and draw from its power cell. On command it releases a single burst of infrasound around the mech. Living enemies caught in it are wracked with nausea and pain, and many break and flee outright. Mechs are unaffected.\n\nThe emitter draws power continuously, slightly increasing the mech's energy consumption. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMS_SubsonicModule.description>Un réseau d'émetteurs d'infrasons accordés conditionné pour être boulonné sur la coque d'un mécha et alimenté par sa cellule d'énergie. Sur ordre, il libère une unique salve d'infrasons autour du mécha. Les ennemis vivants pris dedans sont accablés de nausées et de douleur, et beaucoup craquent et s'enfuient. Les méchas ne sont pas affectés.\n\nL'émetteur consomme de l'énergie en permanence, ce qui augmente légèrement la consommation du mécha.</DMS_SubsonicModule.description>
+
+  <!-- EN: infrasonic grenades -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <DMS_Weapon_GrenadeSubsonic.label>grenades infrasonores</DMS_Weapon_GrenadeSubsonic.label>
+
+  <!-- EN: Grenades that release a single burst of tuned infrasound instead of shrapnel. Infrasound passes through walls and cover alike, so the burst reaches every living creature in its radius, friend or foe, wracking them with nausea and pain and sending many into a panic. Buildings and mechs are unaffected. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMS_Weapon_GrenadeSubsonic.description>Des grenades qui libèrent une unique salve d'infrasons accordés au lieu d'éclats. Les infrasons traversent murs et couverts : la salve atteint toutes les créatures vivantes dans son rayon, alliées comme ennemies, les accablant de nausées et de douleur et en faisant paniquer beaucoup. Les bâtiments et les méchas ne sont pas affectés.</DMS_Weapon_GrenadeSubsonic.description>
+
+  <!-- EN: throw infrasonic grenade -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <DMS_Weapon_GrenadeSubsonic.verbs.throw_infrasonic_grenade.label>lancer une grenade infrasonore</DMS_Weapon_GrenadeSubsonic.verbs.throw_infrasonic_grenade.label>
+
+  <!-- EN: infrasonic grenade -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <DMS_Proj_GrenadeSubsonic.label>grenade infrasonore</DMS_Proj_GrenadeSubsonic.label>
+
+</LanguageData>

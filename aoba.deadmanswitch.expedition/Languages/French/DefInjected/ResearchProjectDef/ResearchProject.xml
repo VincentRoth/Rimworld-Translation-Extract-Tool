@@ -10,6 +10,15 @@
   <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
   <DMSE_VacuumMaterial.description>La production de matériaux sous vide évite efficacement l'interférence de gaz courants comme l'azote et l'oxygène lors des réactions chimiques. La recherche en science des matériaux hors atmosphère est particulièrement précieuse pour des matériaux spéciaux comme le tantacier, sujets à l'oxydation lorsqu'on les traite en conditions atmosphériques.\n\nCette recherche débloque la production de tantacier dans des fours à caisson et des fours de frittage compatibles avec le vide.</DMSE_VacuumMaterial.description>
 
+  <!-- EN: basic missile engineering -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 25) max=26 -->
+  <DMSE_LoiteringMunitions.label>génie des missiles de base</DMSE_LoiteringMunitions.label>
+
+  <!-- EN: Unlocks first-generation loitering munitions, the V2 ballistic missile, launch rails and towers, missile storage racks, missile assembly, the strike planning table, and the basic high-explosive payload for light missiles. Advanced guidance and long-range variants require further research. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <DMSE_LoiteringMunitions.description>Débloque les munitions rôdeuses de première génération, le missile balistique V2, les rampes et tours de lancement, les râteliers de stockage de missiles, l'assemblage des missiles, la table de planification des frappes et la charge explosive de base des missiles légers. Les guidages avancés et les variantes à longue portée nécessitent d'autres recherches.</DMSE_LoiteringMunitions.description>
+
   <!-- EN: orbital dynamics -->
   <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
   <!-- Limite: ~26 car. (EN: 16) max=26 -->
@@ -45,5 +54,95 @@
   <!-- EN: By scaling up Tantasteel and graphene production and exploring the key applications of these specialty materials in aerospace and microelectronics, this research unlocks nuclear thermal propulsion engines and orbital electronic-warfare stealth equipment for gravships and orbital starships. -->
   <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
   <DMSE_Aerospace.description>En augmentant la production de tantacier et de graphène et en explorant les applications clés de ces matériaux spéciaux dans l'aérospatiale et la microélectronique, cette recherche débloque les moteurs de propulsion nucléothermique et l'équipement furtif de guerre électronique orbitale pour les vaisseaux gravitationnels et les vaisseaux stellaires orbitaux.</DMSE_Aerospace.description>
+
+  <!-- EN: ballistic platform research -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 27) max=26 -->
+  <DMSE_Ballistics.label>plateformes balistiques</DMSE_Ballistics.label>
+
+  <!-- EN: Unlocks the Minuteman III-class advanced ballistic missile body and its dedicated parts: low-yield and stellar-guided packages, penetration aids, and decoy warheads. Assembled directly in strategic silos and launch towers. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <DMSE_Ballistics.description>Débloque le corps de missile balistique avancé de classe Minuteman III et ses pièces dédiées : ogive de faible puissance et guidage astro-inertiel, aides à la pénétration et ogives leurres. Assemblé directement dans les silos stratégiques et sur les tours de lancement.</DMSE_Ballistics.description>
+
+  <!-- EN: multiple independent re-entry vehicles -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 38) max=26 -->
+  <DMSE_MIRV.label>corps de rentrée multiples indépendants</DMSE_MIRV.label>
+
+  <!-- EN: Unlocks post-boost buses for the Minuteman III-class missile: one releases three re-entry vehicles in mid-flight, the other two re-entry vehicles mixed in with heavy decoys. Every warhead flies its own track and must be shot down on its own, but all of them strike the same target. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <DMSE_MIRV.description>Débloque les bus post-propulsion du missile de classe Minuteman III : l'un libère trois corps de rentrée en plein vol, l'autre deux corps de rentrée mêlés à des leurres lourds. Chaque ogive suit sa propre trajectoire et doit être abattue séparément, mais toutes frappent la même cible.</DMSE_MIRV.description>
+
+  <!-- EN: radar detection network -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 23) max=26 -->
+  <DMSE_RadarNetwork.label>réseau de détection radar</DMSE_RadarNetwork.label>
+
+  <!-- EN: Unlocks the active search radar, active-radar and millimetre-wave missile seekers, radar decoy payloads, and the shared early-warning network. Completing this research enables NPC world-map detection, interception, alert escalation, and blockade circles; local map air defence remains available independently. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <DMSE_RadarNetwork.description>Débloque le radar de veille actif, les autodirecteurs radar actifs et millimétriques, les charges leurres radar et le réseau d'alerte précoce partagé. Cette recherche active la détection, l'interception, l'escalade des alertes et les cercles de blocus des factions sur la carte du monde ; la défense antiaérienne sur la carte locale reste disponible indépendamment.</DMSE_RadarNetwork.description>
+
+  <!-- EN: fire control and interceptor guidance -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 37) max=26 -->
+  <DMSE_FireControlNetwork.label>conduite de tir et guidage d'interception</DMSE_FireControlNetwork.label>
+
+  <!-- EN: Unlocks independent fire-control radar, multi-channel surface-to-air launchers, modern interceptor missiles, laser designators and seekers, and missile chaff countermeasures. Search and fire-control radars serve separate roles: a search radar finds and tracks; a fire-control radar locks targets and guides supported interceptors. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <DMSE_FireControlNetwork.description>Débloque le radar de conduite de tir indépendant, les lanceurs sol-air multicanaux, les missiles d'interception modernes, les désignateurs et autodirecteurs laser et les contre-mesures à paillettes. Radars de veille et de conduite de tir ont des rôles distincts : le radar de veille détecte et suit ; le radar de conduite de tir verrouille les cibles et guide les intercepteurs compatibles.</DMSE_FireControlNetwork.description>
+
+  <!-- EN: advanced missile engineering -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 28) max=26 -->
+  <DMSE_IntegratedCircuits.label>génie des missiles avancé</DMSE_IntegratedCircuits.label>
+
+  <!-- EN: Unlocks core precision guidance, light and tactical missiles, compact launchers, the Scorer cruise-missile system, and the strike command center. Specialized seekers, cruise payloads, and countermeasures are unlocked through their corresponding radar, fire-control, integrated air-defence, strategic, and anti-ship research. Autonomous seekers do not need a fire-control channel; command-guided and semi-active missiles do. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <DMSE_IntegratedCircuits.description>Débloque le guidage de précision de base, les missiles légers et tactiques, les lanceurs compacts, le système de missiles de croisière Scorer et le centre de commandement des frappes. Les autodirecteurs spécialisés, les charges de croisière et les contre-mesures se débloquent par les recherches correspondantes : radar, conduite de tir, défense antiaérienne intégrée, stratégique et antinavire. Les autodirecteurs autonomes n'ont pas besoin de canal de conduite de tir ; les missiles téléguidés et semi-actifs, si.</DMSE_IntegratedCircuits.description>
+
+  <!-- EN: cutting-edge missile engineering -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 32) max=26 -->
+  <DMSE_StrategicSystems.label>génie des missiles de pointe</DMSE_StrategicSystems.label>
+
+  <!-- EN: Unlocks strategic launch silos and vertical launch systems, advanced cruise missiles with terrain-matching and two-way datalink guidance, submunition and bunker-buster payloads, hypersonic anti-ship weapons, advanced interceptors, and thermonuclear warheads. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <DMSE_StrategicSystems.description>Débloque les silos de lancement stratégiques et les systèmes de lancement vertical, les missiles de croisière avancés à guidage par corrélation de terrain et liaison de données bidirectionnelle, les charges à sous-munitions et antibunker, les armes antinavires hypersoniques, les intercepteurs avancés et les ogives thermonucléaires.</DMSE_StrategicSystems.description>
+
+  <!-- EN: phased-array and integrated air defence -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 39) max=26 -->
+  <DMSE_IntegratedAirDefense.label>réseau phasé et DCA intégrée</DMSE_IntegratedAirDefense.label>
+
+  <!-- EN: Unlocks the phased-array radar, the highest-capacity integrated air-defence systems, imaging infrared and electromagnetic-signal seekers, and graphite-filament payloads for electrical attacks. This military electronics branch requires a radar detection network and fire-control network; Aerospace is only needed by equipment that actually consumes its specialist materials. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <DMSE_IntegratedAirDefense.description>Débloque le radar à antenne réseau à commande de phase, les systèmes de défense antiaérienne intégrée de plus grande capacité, les autodirecteurs infrarouges imageurs et électromagnétiques et les charges à filaments de graphite pour les attaques électriques. Cette branche d'électronique militaire nécessite un réseau de détection radar et un réseau de conduite de tir ; l'aérospatiale n'est requise que pour les équipements qui consomment réellement ses matériaux spécialisés.</DMSE_IntegratedAirDefense.description>
+
+  <!-- EN: anti-ship missiles -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <DMSE_AntishipMissiles.label>missiles antinavires</DMSE_AntishipMissiles.label>
+
+  <!-- EN: Unlocks the anti-ship loitering munition and active-radar seekers for tracking moving world-map targets. Supersonic anti-ship missiles also require advanced missile engineering; advanced anti-ship cruise missiles require advanced missile engineering and phased-array and integrated air defence; hypersonic anti-ship missiles require cutting-edge missile engineering. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <DMSE_AntishipMissiles.description>Débloque la munition rôdeuse antinavire et les autodirecteurs radar actifs capables de suivre des cibles mobiles sur la carte du monde. Les missiles antinavires supersoniques nécessitent aussi le génie des missiles avancé ; les missiles de croisière antinavires avancés, le génie des missiles avancé ainsi que le réseau phasé et la DCA intégrée ; les missiles antinavires hypersoniques, le génie des missiles de pointe.</DMSE_AntishipMissiles.description>
+
+  <!-- EN: electronic warfare -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <DMSE_ElectronicWarfare.label>guerre électronique</DMSE_ElectronicWarfare.label>
+
+  <!-- EN: Unlocks the war room console, which sets rules of engagement and remotely controls radars and jammers, and the long-range warning radar, which trades resolution and all fire-control channels for 40 tiles of early warning. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <DMSE_ElectronicWarfare.description>Débloque la console de salle de guerre, qui fixe les règles d'engagement et commande à distance radars et brouilleurs, ainsi que le radar d'alerte à longue portée, qui sacrifie la résolution et tous ses canaux de conduite de tir pour 40 cases d'alerte précoce.</DMSE_ElectronicWarfare.description>
+
+  <!-- EN: electronic attack -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 17) max=26 -->
+  <DMSE_ElectronicAttack.label>attaque électronique</DMSE_ElectronicAttack.label>
+
+  <!-- EN: Unlocks the electronic jammer station. It knocks out the seekers of hostile missiles inside an 8-tile ring on the world map and suppresses enemy radars, at the price of 6000 W at full power and a silenced comms console on its map. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <DMSE_ElectronicAttack.description>Débloque la station de brouillage électronique. Elle neutralise les autodirecteurs des missiles hostiles dans un anneau de 8 cases sur la carte du monde et brouille les radars ennemis, au prix de 6000 W à pleine puissance et d'une console de communication muette sur sa carte.</DMSE_ElectronicAttack.description>
 
 </LanguageData>

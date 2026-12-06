@@ -1,0 +1,64 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: solidified zero-point energy -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <DMS_SolitaryZPM.label>énergie du point zéro solidifiée</DMS_SolitaryZPM.label>
+
+  <!-- EN: Physical energy solidified into a stable material state by a confinement field - one of the transcendent technologies whose working principles humanity has managed to decipher, and the power source of most transcendent artifacts. Most existing human technology, however, cannot make direct use of the energy inside it. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMS_SolitaryZPM.description>De l'énergie physique solidifiée en un état matériel stable par un champ de confinement : l'une des technologies transcendantes dont l'humanité est parvenue à déchiffrer le fonctionnement, et la source d'énergie de la plupart des artefacts transcendants. La plupart des technologies humaines existantes ne peuvent toutefois pas utiliser directement l'énergie qu'elle renferme.</DMS_SolitaryZPM.description>
+
+  <!-- EN: occultech glyph -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <DMS_OccultechKey.label>glyphe occultech</DMS_OccultechKey.label>
+
+  <!-- EN: A palm-sized cipher plate in a sealed casing. Each glyph carries one fragment of the authentication key for a stele buried beneath this world. The colonial fleets split every stele's key across several glyphs and scatter them, so no single find can open one.\n\nRead as a full set with qubit decryption, the glyphs resolve where their stele lies and how to break its seal. The reading collapses their quantum states, and the glyphs are spent. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMS_OccultechKey.description>Une plaque de chiffrement de la taille d'une paume, dans un boîtier scellé. Chaque glyphe porte un fragment de la clé d'authentification d'une stèle enfouie sous ce monde. Les flottes coloniales répartissent la clé de chaque stèle sur plusieurs glyphes et les dispersent, pour qu'aucune trouvaille isolée ne permette d'en ouvrir une.\n\nLus en jeu complet grâce au décryptage par qubits, les glyphes révèlent où se trouve leur stèle et comment briser son sceau. La lecture fait s'effondrer leurs états quantiques, et les glyphes sont épuisés.</DMS_OccultechKey.description>
+
+  <!-- EN: Decrypt {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <DMS_DataCache_Restricted.comps.CompUsable.useLabel>Décrypter {0_label}</DMS_DataCache_Restricted.comps.CompUsable.useLabel>
+
+  <!-- EN: restricted technical data cache -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
+  <DMS_DataCache_Restricted.label>cache de données techniques restreintes</DMS_DataCache_Restricted.label>
+
+  <!-- EN: An encrypted record module holding a technical file that was never cleared for local circulation, kept by colonial army units as a reference for technical signatures. A colonist can spend a few hours decrypting it to reveal a restricted-class occultech research project and make a little progress on it. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMS_DataCache_Restricted.description>Un module d'enregistrement chiffré contenant un dossier technique jamais autorisé à la circulation locale, conservé par les unités de l'armée coloniale comme référence de signatures techniques. Un colon peut passer quelques heures à le décrypter pour révéler un projet de recherche occultech de classe restreinte et y progresser un peu.</DMS_DataCache_Restricted.description>
+
+  <!-- EN: Decrypt {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <DMS_DataCache_Sealed.comps.CompUsable.useLabel>Décrypter {0_label}</DMS_DataCache_Sealed.comps.CompUsable.useLabel>
+
+  <!-- EN: sealed data cache -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <DMS_DataCache_Sealed.label>cache de données scellées</DMS_DataCache_Sealed.label>
+
+  <!-- EN: A record module with its seal intact. Files at this classification rarely leave the archives the fleets keep watch over. A colonist can decrypt it to reveal a sealed-class occultech research project and make some progress on it. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMS_DataCache_Sealed.description>Un module d'enregistrement au sceau intact. Les dossiers de ce niveau de classification quittent rarement les archives que surveillent les flottes. Un colon peut le décrypter pour révéler un projet de recherche occultech de classe scellée et y progresser quelque peu.</DMS_DataCache_Sealed.description>
+
+  <!-- EN: Decrypt {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <DMS_DataCache_Occulted.comps.CompUsable.useLabel>Décrypter {0_label}</DMS_DataCache_Occulted.comps.CompUsable.useLabel>
+
+  <!-- EN: occulted data cache -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <DMS_DataCache_Occulted.label>cache de données occultées</DMS_DataCache_Occulted.label>
+
+  <!-- EN: An unmarked composite record module with no ports and no seams. A colonist can decrypt it to reveal an occulted-class occultech research project and make some progress on it. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMS_DataCache_Occulted.description>Un module d'enregistrement composite sans marquage, sans ports ni jointures. Un colon peut le décrypter pour révéler un projet de recherche occultech de classe occultée et y progresser quelque peu.</DMS_DataCache_Occulted.description>
+
+</LanguageData>

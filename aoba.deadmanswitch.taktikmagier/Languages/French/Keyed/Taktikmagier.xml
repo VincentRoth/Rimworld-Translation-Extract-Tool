@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
   <!-- EN: Must target {0} to assemble a construct. -->
@@ -49,6 +49,18 @@
   <!-- Conserver tels quels : {SPELL} {LEVEL} {HOURS} -->
   <DMST_ManualTeaches>Enseigne {SPELL} (lien psychique de niveau {LEVEL} requis). Environ {HOURS} heures de lecture.</DMST_ManualTeaches>
 
+  <!-- EN: {PAWN_labelShort}: {PERCENT} read -->
+  <!-- Conserver tels quels : {PAWN_labelShort} {PERCENT} -->
+  <DMST_ManualProgress>{PAWN_labelShort} : {PERCENT} lu</DMST_ManualProgress>
+
+  <!-- EN: {PAWN_labelShort} cannot learn {SPELL} from this manual: it needs psylink level {LEVEL}, and {PAWN_pronoun} has level {CURRENT}. -->
+  <!-- Conserver tels quels : {PAWN_labelShort} {SPELL} {LEVEL} {PAWN_pronoun} {CURRENT} -->
+  <DMST_ManualPsylinkTooLow>{PAWN_labelShort} ne peut pas apprendre {SPELL} avec ce manuel : il faut un lien psychique de niveau {LEVEL}, et son niveau est {CURRENT}.</DMST_ManualPsylinkTooLow>
+
+  <!-- EN: {PAWN_labelShort} already knows {SPELL}; this manual has nothing more to teach {PAWN_objective}. -->
+  <!-- Conserver tels quels : {PAWN_labelShort} {SPELL} {PAWN_objective} -->
+  <DMST_ManualAlreadyKnown>{PAWN_labelShort} connaît déjà {SPELL} ; ce manuel n'a plus rien à lui apprendre.</DMST_ManualAlreadyKnown>
+
   <!-- EN: {PAWN_labelShort}'s magier sigil folded space and carried {PAWN_objective} back to the colony. -->
   <!-- Conserver tels quels : {PAWN_labelShort} {PAWN_objective} -->
   <DMST_SigilRecalled>Le sceau de magier de {PAWN_labelShort} a replié l'espace et l'a ramené{PAWN_gender ? : e} à la colonie.</DMST_SigilRecalled>
@@ -89,5 +101,24 @@
   <!-- Contexte: Description / infobulle -->
   <!-- Conserver tels quels : {0} {1} -->
   <DMST_CamouflageHeatDesc>D'autres vêtements sur le torse font monter l'échauffement neuronal de {0} par seconde pendant le camouflage. Il échoue à {1} de la limite.</DMST_CamouflageHeatDesc>
+
+  <!-- EN: Every {MIN}-{MAX} days the {FLEET} assign a mission, as long as they are not hostile and no earlier mission is still outstanding. Declining a mission costs {DECLINED} goodwill with them; failing an accepted one costs {FAILED}. -->
+  <!-- Conserver tels quels : {MIN} {MAX} {FLEET} {DECLINED} {FAILED} -->
+  <DMST_FleetMissionsSummary>Tous les {MIN} à {MAX} jours, la faction {FLEET} confie une mission, tant qu'elle n'est pas hostile et qu'aucune mission précédente n'est en cours. Refuser une mission coûte {DECLINED} de bienveillance auprès d'elle ; échouer une mission acceptée coûte {FAILED}.</DMST_FleetMissionsSummary>
+
+  <!-- EN: Fleet orders: declining this mission costs {DECLINED} goodwill with {FLEET_name}, and failing it once accepted costs {FAILED}. Dismissing the offer or letting it lapse counts as declining. -->
+  <!-- Conserver tels quels : {DECLINED} {FLEET_name} {FAILED} -->
+  <DMST_FleetMissionTerms>Ordres de la flotte : refuser cette mission coûte {DECLINED} de bienveillance auprès de {FLEET_name}, et l'échouer une fois acceptée coûte {FAILED}. Ignorer l'offre ou la laisser expirer compte comme un refus.</DMST_FleetMissionTerms>
+
+  <!-- EN: Fleet orders: {QUEST} -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {QUEST} -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <DMST_FleetMissionLetterLabel>Ordres de la flotte : {QUEST}</DMST_FleetMissionLetterLabel>
+
+  <!-- EN: {FLEET_name} has sent down new orders: {QUEST}. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {FLEET_name} {QUEST} -->
+  <DMST_FleetMissionLetterText>{FLEET_name} a transmis de nouveaux ordres : {QUEST}.</DMST_FleetMissionLetterText>
 
 </LanguageData>

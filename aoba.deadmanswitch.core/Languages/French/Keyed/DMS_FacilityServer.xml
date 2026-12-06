@@ -1,0 +1,107 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Hack stage: {0} / {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <DMS_ServerHack_Stage>Étape de piratage : {0} / {1}</DMS_ServerHack_Stage>
+
+  <!-- EN: All data extracted -->
+  <DMS_ServerHack_Depleted>Toutes les données ont été extraites</DMS_ServerHack_Depleted>
+
+  <!-- EN: Every hacking attempt sets off the facility alarm -->
+  <DMS_ServerHack_AlarmWarning>Chaque tentative de piratage déclenche l'alarme de l'installation</DMS_ServerHack_AlarmWarning>
+
+  <!-- EN: {HACKER_nameDef} has started hacking {SERVER_definite}. The facility alarm has been tripped! -->
+  <!-- Conserver tels quels : {HACKER_nameDef} {SERVER_definite} -->
+  <DMS_ServerHack_AlarmTripped>{HACKER_nameDef} a commencé à pirater {SERVER_definite}. L'alarme de l'installation s'est déclenchée !</DMS_ServerHack_AlarmTripped>
+
+  <!-- EN: Someone is hacking {SERVER_definite}. The facility alarm has been tripped! -->
+  <!-- Conserver tels quels : {SERVER_definite} -->
+  <DMS_ServerHack_AlarmTrippedNoHacker>Quelqu'un pirate {SERVER_definite}. L'alarme de l'installation s'est déclenchée !</DMS_ServerHack_AlarmTrippedNoHacker>
+
+  <!-- EN: Data extracted: {SERVER_label} -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {SERVER_label} -->
+  <!-- Limite: ~41 car. (EN: 30) max=41 -->
+  <DMS_ServerHack_StageLetterLabel>Données extraites : {SERVER_label}</DMS_ServerHack_StageLetterLabel>
+
+  <!-- EN: We pulled {REWARD_labelShort} out of the lower storage of {SERVER_definite}.\n\nHack progress: {DONE} / {TOTAL}. Extracting more means starting the hack again, which will set off the facility alarm again. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {REWARD_labelShort} {SERVER_definite} {DONE} {TOTAL} -->
+  <DMS_ServerHack_StageLetterText>Nous avons extrait {REWARD_labelShort} du stockage inférieur. Serveur : {SERVER_label}.\n\nProgression du piratage : {DONE} / {TOTAL}. Pour en extraire davantage, il faut relancer le piratage, ce qui déclenchera de nouveau l'alarme de l'installation.</DMS_ServerHack_StageLetterText>
+
+  <!-- EN: Destroying this node will break off the colony fleet's hunt for a while -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
+  <DMS_HuntBreaker_InspectActive>Détruire ce nœud interrompra la traque de la flotte coloniale pour un temps</DMS_HuntBreaker_InspectActive>
+
+  <!-- EN: Hunt broken off; expected to resume in {0} -->
+  <!-- Contexte: Texte d'inspection (panneau d'info du bas) -->
+  <!-- Conserver tels quels : {0} -->
+  <DMS_HuntBreaker_InspectSuspended>Traque interrompue ; reprise prévue dans {0}</DMS_HuntBreaker_InspectSuspended>
+
+  <!-- EN: {NODE_definite} has been destroyed. The tracking network it fed has gone quiet, but the colony fleet is not hunting us right now. -->
+  <!-- Conserver tels quels : {NODE_definite} -->
+  <DMS_HuntBreaker_NoHunt>Nous avons détruit {NODE_definite}. Le réseau de poursuite qu'il alimentait s'est tu, mais la flotte coloniale ne nous traque pas en ce moment.</DMS_HuntBreaker_NoHunt>
+
+  <!-- EN: {NODE_definite} has been destroyed, pushing the tracking network's recovery back even further: the hunt should resume in about {DURATION}. -->
+  <!-- Conserver tels quels : {NODE_definite} {DURATION} -->
+  <DMS_HuntBreaker_Extended>Nous avons détruit {NODE_definite}, ce qui retarde encore le rétablissement du réseau de poursuite : la traque devrait reprendre dans environ {DURATION}.</DMS_HuntBreaker_Extended>
+
+  <!-- EN: Hunt broken off -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <DMS_HuntBreaker_SuspendedLabel>Traque interrompue</DMS_HuntBreaker_SuspendedLabel>
+
+  <!-- EN: {NODE_definite} has been destroyed.\n\nWithout it, {FLEET}'s radar tracking and navigation network on this planet has a gaping hole in it. They have lost track of us, and the hunt has been called off.\n\nThis will not last. Another computer on the SAGE network will take over the node's work sooner or later; the hunt should start again in about {DURATION}.\n\nNote: our permanent hostility with the fleet has not been lifted. -->
+  <!-- Conserver tels quels : {NODE_definite} {FLEET} {DURATION} -->
+  <DMS_HuntBreaker_SuspendedText>Nous avons détruit {NODE_definite}.\n\nSans lui, le réseau de poursuite radar et de navigation de {FLEET} sur cette planète présente une brèche béante. La flotte a perdu notre trace, et la traque a été suspendue.\n\nCela ne durera pas. Un autre ordinateur du réseau SAGE reprendra tôt ou tard le travail du nœud ; la traque devrait reprendre dans environ {DURATION}.\n\nRemarque : notre hostilité permanente avec la flotte n'a pas été levée.</DMS_HuntBreaker_SuspendedText>
+
+  <!-- EN: Tracking network restored -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <DMS_HuntBreaker_ResumedLabel>Réseau de poursuite rétabli</DMS_HuntBreaker_ResumedLabel>
+
+  <!-- EN: Another computer on the SAGE network has been promoted to host, and {FLEET}'s tracking network is back online.\n\nThey know where we are again. The hunt is about to resume. -->
+  <!-- Conserver tels quels : {FLEET} -->
+  <DMS_HuntBreaker_ResumedText>Un autre ordinateur du réseau SAGE a été promu hôte, et le réseau de poursuite de {FLEET} est de nouveau en ligne.\n\nLa flotte sait de nouveau où nous sommes. La traque va reprendre.</DMS_HuntBreaker_ResumedText>
+
+  <!-- EN: {VENT_definite} is hissing: toxic gas incoming! -->
+  <!-- Conserver tels quels : {VENT_definite} -->
+  <DMS_GasVent_Warning>Attention, {VENT_definite} siffle : gaz toxique imminent !</DMS_GasVent_Warning>
+
+  <!-- EN: Gas charges: {0} / {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <DMS_GasVent_Charges>Charges de gaz : {0} / {1}</DMS_GasVent_Charges>
+
+  <!-- EN: Pressurizing -->
+  <DMS_GasVent_Arming>Mise en pression</DMS_GasVent_Arming>
+
+  <!-- EN: Releasing gas -->
+  <DMS_GasVent_Releasing>Libération de gaz</DMS_GasVent_Releasing>
+
+  <!-- EN: SAGE node: reinforcements inbound -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~45 car. (EN: 33) max=45 -->
+  <DMS_SageNode_EntryCountdownLabel>Nœud SAGE : renforts en approche</DMS_SageNode_EntryCountdownLabel>
+
+  <!-- EN: The SAGE node's strategic air-defense grid has locked onto our position. In {0}, the fleet's quick-reaction force will arrive. -->
+  <!-- Conserver tels quels : {0} -->
+  <DMS_SageNode_EntryCountdownText>La grille de défense aérienne stratégique du nœud SAGE a verrouillé notre position. La force de réaction rapide de la flotte arrivera dans {0}.</DMS_SageNode_EntryCountdownText>
+
+  <!-- EN: SAGE node lost -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <DMS_SageNode_ExpiredLabel>Nœud SAGE perdu</DMS_SageNode_ExpiredLabel>
+
+  <!-- EN: The SAGE network has completed a routine node rotation. The coordinates we had are no longer valid. -->
+  <DMS_SageNode_ExpiredText>Le réseau SAGE a effectué une rotation de nœuds de routine. Les coordonnées dont nous disposions ne sont plus valables.</DMS_SageNode_ExpiredText>
+
+  <!-- EN: SAGE node cleared -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <DMS_SageNode_ClearedLabel>Nœud SAGE nettoyé</DMS_SageNode_ClearedLabel>
+
+  <!-- EN: The machines guarding the SAGE node have been wiped out. The SAGE core itself is still running: hack it to pull what you can from its strategic database, then destroy it for good. -->
+  <DMS_SageNode_ClearedText>Les machines qui gardaient le nœud SAGE ont été anéanties. Le cœur SAGE lui-même fonctionne toujours : piratez-le pour tirer ce que vous pourrez de sa base de données stratégique, puis détruisez-le pour de bon.</DMS_SageNode_ClearedText>
+
+</LanguageData>
