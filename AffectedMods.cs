@@ -212,7 +212,7 @@ static class AffectedMods
                 var lines = File.ReadAllLines(file);
                 if (lines.Length > 0 && lines[0] == stamp) return Parse(lines, m.PackageId);
             }
-            catch (IOException) { }
+            catch (Exception ex) when (ex is IOException or UnauthorizedAccessException) { }
         }
         var idx = Build(env, m);
         var sb = new StringBuilder(); sb.AppendLine(stamp);
@@ -223,9 +223,11 @@ static class AffectedMods
             Directory.CreateDirectory(dir);
             var tmp = file + "." + Environment.ProcessId + ".tmp";
             File.WriteAllText(tmp, sb.ToString(), new UTF8Encoding(false));
-            try { File.Move(tmp, file, true); } catch (IOException) { File.Delete(tmp); }
+            // several extractions in parallel can replace the same cache file at once: File.Move then throws
+            // UnauthorizedAccessException, not only IOException (crash seen on 06/12/2026, 3 extractions at once)
+            try { File.Move(tmp, file, true); } catch (Exception ex) when (ex is IOException or UnauthorizedAccessException) { try { File.Delete(tmp); } catch (Exception) { } }
         }
-        catch (IOException) { }
+        catch (Exception ex) when (ex is IOException or UnauthorizedAccessException) { }
         return idx;
     }
 

@@ -55,6 +55,7 @@ public static class StringsFiles
             }
 
         var seen = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+        var todo = new List<(string src, string rel)>();
         foreach (var folder in mod.Folders)
         {
             var sdir = Path.Combine(folder, "Languages", "English", "Strings");
@@ -66,9 +67,14 @@ public static class StringsFiles
                 {
                     var rel = Path.GetRelativePath(sdir, f);
                     if (!seen.Add(rel)) continue;   // même chemin dans plusieurs dossiers de chargement : le premier
-                    WriteOne(f, rel, Path.Combine(langDir, "Strings", rel), placeholder, fresh, users, mod, r, rep);
+                    todo.Add((f, rel));
                 }
         }
+        // English words already placed by the translator anywhere in the mod's French Strings (files split for
+        // agreement, e.g. AnimalsNordic_Feminine.txt), read once: "// EN: word" lines, notes included
+        var placed = PlacedWords(Path.Combine(langDir, "Strings"));
+        foreach (var (f, rel) in todo)
+            WriteOne(f, rel, Path.Combine(langDir, "Strings", rel), placeholder, fresh, users, mod, r, rep, placed);
         if (r.Shipped > 0) rep.Warn("Le mod embarque déjà des fichiers de mots français (Languages/French/Strings) : comparer avant de traduire.");
         if (r.Files > 0)
             rep.Notes.Add($"Fichiers de mots (Strings) : {r.Files} fichiers, {r.Lines} lignes, {r.Preserved} traductions reprises" +
@@ -77,7 +83,7 @@ public static class StringsFiles
     }
 
     static void WriteOne(string src, string rel, string dst, string placeholder, bool fresh, Dictionary<string, List<string>> users,
-        ModMeta mod, Result r, Report rep)
+        ModMeta mod, Result r, Report rep, HashSet<string> placed)
     {
         var en = GameLines(File.ReadAllText(src));
         var key = Path.ChangeExtension(rel, null)!.Replace('\\', '/');
@@ -90,10 +96,14 @@ public static class StringsFiles
             bool manual = false;
             foreach (var raw in File.ReadAllLines(dst))
             {
-                var t = raw.Trim();
-                if (t.Length == 0 || t.StartsWith("//")) continue;
+                var t = raw.Trim().TrimStart('﻿');
+                if (t.Length == 0) continue;
+                // a comment the tool does not write is a translator's note (file split, entries moved or dropped on
+                // purpose): rewriting would drop the note and bring the moved entries back as TODO (06/12/2026,
+                // VFE Medieval 2 AnimalsNordic, VFE Settlers WantedAdj / WantedNoun)
+                if (t.StartsWith("//")) { if (!GeneratedComment(t)) manual = true; continue; }
                 var m = EnComment.Match(t);
-                if (!m.Success) { manual = true; break; }
+                if (!m.Success) { manual = true; continue; }
                 var val = t[..t.IndexOf("//")].Trim();
                 var e = m.Groups[1].Value.Trim();
                 if (val == placeholder || val == "") continue;
@@ -102,9 +112,12 @@ public static class StringsFiles
             }
             if (manual)
             {
-                // fichier restructuré par le traducteur (lignes sans "// EN:") : ne pas l'écraser
+                // fichier restructuré par le traducteur (ligne sans "// EN:" ou note) : ne pas l'écraser ; signaler les
+                // mots anglais placés nulle part (nouveaux mots du mod, ou retirés sans note "// EN: mot")
                 r.Manual++;
-                rep.Warn($"Fichier de mots modifié à la main, non réécrit : Strings/{rel.Replace('\\', '/')}");
+                var missing = en.Where(w => !placed.Contains(w)).Distinct().ToList();
+                rep.Warn($"Fichier de mots modifié à la main, non réécrit : Strings/{rel.Replace('\\', '/')}" +
+                    (missing.Count > 0 ? $" ; mots anglais placés dans aucun fichier français ({missing.Count}) : {string.Join(", ", missing.Take(20))}" : ""));
                 return;
             }
         }
@@ -126,6 +139,32 @@ public static class StringsFiles
         }
         Directory.CreateDirectory(Path.GetDirectoryName(dst)!);
         File.WriteAllText(dst, sb.ToString(), new UTF8Encoding(true));
+    }
+
+    static readonly string[] GeneratedPrefixes =
+    {
+        "// Fichier de mots :", "// Utilisé par :", "// Une ligne = une entrée", "// Fichier copié dans le pack",
+        "// Noms inventés", "// Accord (genre, élision)",
+    };
+    static bool GeneratedComment(string t) => GeneratedPrefixes.Any(p => t.StartsWith(p, StringComparison.Ordinal));
+
+    /// <summary>English words named by "// EN: word" in the French Strings of a mod (entry lines and notes).</summary>
+    static HashSet<string> PlacedWords(string dir)
+    {
+        var set = new HashSet<string>(StringComparer.Ordinal);
+        if (!Directory.Exists(dir)) return set;
+        foreach (var f in Directory.EnumerateFiles(dir, "*.txt", SearchOption.AllDirectories))
+            foreach (var raw in File.ReadAllLines(f))
+            {
+                var m = EnComment.Match(raw);
+                if (!m.Success) continue;
+                var w = m.Groups[1].Value.Trim();
+                set.Add(w);
+                // note "// EN: The (remplacé par …)"
+                var p = w.IndexOf(" (", StringComparison.Ordinal);
+                if (p > 0) set.Add(w[..p].Trim());
+            }
+        return set;
     }
 
     /// <summary>Pour --check : lignes encore à traduire dans les .txt d'un dossier.</summary>
