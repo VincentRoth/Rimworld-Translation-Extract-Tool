@@ -44,7 +44,8 @@ public sealed class TypeIndex : IDisposable
             paths[n] = f; modPaths.Add(f);
         }
         var resolver = new PathAssemblyResolver(paths.Values);
-        mlc = new MetadataLoadContext(resolver, "mscorlib");
+        // 1.7 runs on .NET 10: mscorlib.dll is only a facade there, the core types live in System.Private.CoreLib
+        mlc = new MetadataLoadContext(resolver, paths.ContainsKey("System.Private.CoreLib.dll") ? "System.Private.CoreLib" : "mscorlib");
 
         var toIndex = new List<string>
         {

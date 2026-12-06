@@ -22,6 +22,8 @@ Options : `--version 1.6`, `--with id1,id2` (mods optionnels actifs), `--out`, `
 `--fresh` (sans fusion), `--strict` (champs [MustTranslate] seulement), `--scan-dll` (où sont utilisées les clés Keyed).
 `--skip-shipped` (ne pas extraire les entrées que le mod traduit déjà lui-même), `--no-implicit`, `--respect-conditions`, `--dump-def <defName>` (affiche le XML fusionné).
 
+Version du jeu : lue dans `Version.txt` du jeu installé (elle choisit les dossiers de chaque mod). DLL du jeu : `RimWorldWin64_Data\Managed` en 1.6, racine du dossier du jeu en 1.7 (.NET 10, cœur `System.Private.CoreLib`) ; les deux sont gérés depuis le 05/12/2026. Vérifier la version installée avant une extraction en série : ne pas mélanger des extractions 1.6 et 1.7 dans `out\`.
+
 ## Réextraction et fusion
 
 - Relancer fusionne : les traductions déjà saisies sont conservées, les EN modifiés sont signalés ; la marque « Auto (…) : à relire » au-dessus d'une traduction conservée est gardée (effacée avant le 27/11/2026)

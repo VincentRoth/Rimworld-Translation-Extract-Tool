@@ -203,17 +203,29 @@ static class AffectedMods
             stamp = $"v4|{env.Version}|{m.Root}|{t}";
         }
         catch { return new ModIndex(); }
+        // several extractors may run at once (New-Inventaire.ps1 measures 4 mods in parallel): a cache file being
+        // written by another process is rebuilt in memory, and the cache is written to a temporary file then moved
         if (File.Exists(file))
         {
-            var lines = File.ReadAllLines(file);
-            if (lines.Length > 0 && lines[0] == stamp) return Parse(lines, m.PackageId);
+            try
+            {
+                var lines = File.ReadAllLines(file);
+                if (lines.Length > 0 && lines[0] == stamp) return Parse(lines, m.PackageId);
+            }
+            catch (IOException) { }
         }
         var idx = Build(env, m);
         var sb = new StringBuilder(); sb.AppendLine(stamp);
         foreach (var r in idx.Refs) sb.Append("R\t").AppendLine(r);
         foreach (var d in idx.Defs) sb.Append("D\t").Append(d.Type).Append('\t').Append(d.DefName).Append('\t').Append(d.Name).Append('\t').Append(d.Parent).Append('\t').AppendLine(string.Join(" ", d.Tokens));
-        Directory.CreateDirectory(dir);
-        File.WriteAllText(file, sb.ToString(), new UTF8Encoding(false));
+        try
+        {
+            Directory.CreateDirectory(dir);
+            var tmp = file + "." + Environment.ProcessId + ".tmp";
+            File.WriteAllText(tmp, sb.ToString(), new UTF8Encoding(false));
+            try { File.Move(tmp, file, true); } catch (IOException) { File.Delete(tmp); }
+        }
+        catch (IOException) { }
         return idx;
     }
 

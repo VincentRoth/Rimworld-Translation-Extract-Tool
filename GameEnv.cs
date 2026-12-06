@@ -43,7 +43,15 @@ public sealed class GameEnv
     static readonly HashSet<string> SkipDirs = new(StringComparer.OrdinalIgnoreCase)
         { ".git", "Languages", "Textures", "Defs", "Sounds", "Assemblies", "Patches", "Source", "obj", "bin", "Common", "Presets" };
 
-    public string ManagedDir => Path.Combine(GameDir, "RimWorldWin64_Data", "Managed");
+    // 1.6 (Unity): RimWorldWin64_Data\Managed ; 1.7 (.NET 10): game DLLs at the root of the game folder
+    public string ManagedDir
+    {
+        get
+        {
+            var unity = Path.Combine(GameDir, "RimWorldWin64_Data", "Managed");
+            return Directory.Exists(unity) ? unity : GameDir;
+        }
+    }
 
     public static string NormId(string id)
     {
