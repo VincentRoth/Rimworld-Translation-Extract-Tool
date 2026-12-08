@@ -33,14 +33,14 @@
     { "type": "InspirationDef", "field": "beginLetterLabel", "from": "label" },
     { "type": "ThingDef", "path": "stuffProps", "field": "stuffAdjective", "from": "^label" },
 
-    // ScenarioDef.PostLoad copie label et description dans scenario.name / scenario.description avant l'injection des
+    // ScenarioDef.PostLoad copie label et description dans scenario.name / scenario.description, s'ils sont vides, avant l'injection des
     // traductions : la liste des scénarios affiche scenario.name, une traduction de label seule n'y apparaît pas (forme officielle).
     { "type": "ScenarioDef", "path": "scenario", "field": "name", "from": "^label",
       "sameText": true,
-      "note": "nom affiché dans la liste des scénarios (ScenarioDef.PostLoad copie label avant l'injection)" },
+      "note": "nom affiché dans la liste des scénarios (ScenarioDef.PostLoad copie label si scenario.name est vide, avant l'injection)" },
     { "type": "ScenarioDef", "path": "scenario", "field": "description", "from": "^description",
       "sameText": true,
-      "note": "description affichée dans la liste des scénarios (ScenarioDef.PostLoad copie description avant l'injection)" },
+      "note": "description affichée dans la liste des scénarios (ScenarioDef.PostLoad copie description si scenario.description est vide, avant l'injection)" },
     // SkillDef.PostLoad : label = skillLabel si absent, avant l'injection (forme officielle : les deux clés).
     { "type": "SkillDef", "field": "label", "from": "skillLabel",
       "sameText": true,
