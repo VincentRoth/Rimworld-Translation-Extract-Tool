@@ -8,8 +8,7 @@
 
   <!-- EN: Mutate the target to grant them the ability to spew out tox gas from themselves. The target will retain its toxic environemnt resistance. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
-  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Mutate the target to grant them the ability to spew out tox gas from themselves. Doesn't make them immune to toxic gas. -->
-  <VPE_ToxglandsSTNL.description>Fait muter la cible pour lui donner la capacité de cracher du gaz tox. Ne l'immunise pas contre le gaz toxique.</VPE_ToxglandsSTNL.description>
+  <VPE_ToxglandsSTNL.description>Fait muter la cible pour lui donner la capacité de cracher du gaz tox. La cible garde sa résistance à l'environnement toxique.</VPE_ToxglandsSTNL.description>
 
   <!-- EN: Using ability: {0} -->
   <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
@@ -80,13 +79,11 @@
   <!-- EN: Toxic wasteland -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 15) max=22 -->
-  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Manifest Acidic Smog -->
-  <VPE_AcidSmogSTNL.label>matérialiser une brume acide</VPE_AcidSmogSTNL.label>
+  <VPE_AcidSmogSTNL.label>désolation toxique</VPE_AcidSmogSTNL.label>
 
   <!-- EN: Provoke a toxic storm in the region, this condition will fully pollute unroofed areas over the span of a few days, creatures exposed to this condition will suffer from toxic buildup. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
-  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Manifest a cloud of acidic smog in the area for a day. -->
-  <VPE_AcidSmogSTNL.description>Fait apparaître une brume acide sur la zone pendant une journée.</VPE_AcidSmogSTNL.description>
+  <VPE_AcidSmogSTNL.description>Provoque une tempête toxique dans la région : en quelques jours, elle pollue entièrement les zones sans toit, et les créatures exposées subissent une accumulation toxique.</VPE_AcidSmogSTNL.description>
 
   <!-- EN: Using ability: {0} -->
   <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
@@ -131,8 +128,7 @@
 
   <!-- EN: Skip a toxic shell directly onto the target area to quickly fill it with toxic gasses. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
-  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Steal a shell of toxic gas from a distant laboratory, the shell will break upon arrival, causing toxic fumes to spread around the target area. -->
-  <VPE_ToxShellSTNL.description>Vole un obus de gaz toxique dans un lointain laboratoire ; l'obus se brise à l'arrivée et répand des fumées toxiques autour de la zone ciblée.</VPE_ToxShellSTNL.description>
+  <VPE_ToxShellSTNL.description>Téléporte un obus tox directement sur la zone ciblée pour la remplir vite de gaz toxique.</VPE_ToxShellSTNL.description>
 
   <!-- EN: Using ability: {0} -->
   <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
@@ -147,8 +143,7 @@
 
   <!-- EN: Skip a leaking nuclear reactor from a distant ruin to the target area, it will quickly pollute the local area and cause toxic fallout in the region. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
-  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Skip a leaking nuclear reactor from a distant ruin to your base, it will quickly pollute the local area and cause toxic fallout in the region. -->
-  <VPE_DeadreactorSTNL.description>Téléporte dans votre base un réacteur nucléaire qui fuit, pris dans une ruine lointaine ; il pollue vite les environs et provoque une pluie toxique dans la région.</VPE_DeadreactorSTNL.description>
+  <VPE_DeadreactorSTNL.description>Téléporte sur la zone ciblée un réacteur nucléaire qui fuit, pris dans une ruine lointaine ; il pollue vite les environs et provoque une pluie toxique dans la région.</VPE_DeadreactorSTNL.description>
 
   <!-- EN: Using ability: {0} -->
   <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
@@ -235,8 +230,7 @@
 
   <!-- EN: Mutate the target's lungs into organic toxin filters, making it immune to environmental toxins while decreasing breathing efficiency. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
-  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Mutate the target to grant them immunity to toxic buildup at the cost of slight breathing reduction. -->
-  <VPE_ToxImmuneSTNL.description>Fait muter la cible pour l'immuniser contre l'accumulation toxique, au prix d'une légère baisse de la respiration.</VPE_ToxImmuneSTNL.description>
+  <VPE_ToxImmuneSTNL.description>Fait muter les poumons de la cible en filtres à toxines organiques, ce qui l'immunise contre les toxines de l'environnement mais réduit l'efficacité de sa respiration.</VPE_ToxImmuneSTNL.description>
 
   <!-- EN: Using ability: {0} -->
   <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
@@ -247,13 +241,11 @@
   <!-- EN: Proto-pollution pump -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 20) max=22 -->
-  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Skip Massive Pollution Pump -->
-  <VPE_PollutionPumpSTNL.label>téléporter une pompe à pollution massive</VPE_PollutionPumpSTNL.label>
+  <VPE_PollutionPumpSTNL.label>proto-pompe à pollution</VPE_PollutionPumpSTNL.label>
 
   <!-- EN: Warp a prototype pollution pump to the target area. \n\nThis pollution pump breaks down and uses part of the harvested materials to power itself.\n\nThis model is quite large in size, requiring a 7x7 area to place down. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
-  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Skip a distant pollution pump from local ruins to help you in the fight against pollution. -->
-  <VPE_PollutionPumpSTNL.description>Téléporte une pompe à pollution lointaine, prise dans des ruines locales, pour vous aider à lutter contre la pollution.</VPE_PollutionPumpSTNL.description>
+  <VPE_PollutionPumpSTNL.description>Téléporte un prototype de pompe à pollution sur la zone ciblée.\n\nCette pompe décompose la pollution et utilise une partie des matériaux récoltés pour s'alimenter.\n\nCe modèle est assez grand : il faut une zone de 7x7 pour le poser.</VPE_PollutionPumpSTNL.description>
 
   <!-- EN: Using ability: {0} -->
   <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
@@ -264,13 +256,11 @@
   <!-- EN: Pollution breakdown -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 19) max=22 -->
-  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Clear skies -->
-  <VPE_ClearweatherSTNL.label>ciel dégagé</VPE_ClearweatherSTNL.label>
+  <VPE_ClearweatherSTNL.label>décomposition de la pollution</VPE_ClearweatherSTNL.label>
 
   <!-- EN: Induce an orbital satelitte to neutralize pollution particules in the region over the span of a few days, the process requires the polluted area to be exposed to the sky. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
-  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: Provoke a blast high in the clouds, dispersing weathers such as fog and rain for a day. -->
-  <VPE_ClearweatherSTNL.description>Provoque une explosion haut dans les nuages, qui dissipe les conditions comme le brouillard et la pluie pendant une journée.</VPE_ClearweatherSTNL.description>
+  <VPE_ClearweatherSTNL.description>Fait neutraliser par un satellite en orbite les particules de pollution de la région en quelques jours ; les zones polluées doivent être à ciel ouvert.</VPE_ClearweatherSTNL.description>
 
   <!-- EN: Using ability: {0} -->
   <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
