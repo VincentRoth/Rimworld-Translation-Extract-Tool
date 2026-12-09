@@ -4,93 +4,94 @@
   <!-- EN: Analyze mechanoid -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Limite: ~25 car. (EN: 17) max=25 -->
-  <MRP_AnalyzeMechLabel>TODO</MRP_AnalyzeMechLabel>
+  <MRP_AnalyzeMechLabel>Analyser un mécanoïde</MRP_AnalyzeMechLabel>
 
   <!-- EN: Begin resonance analysis of a mechanoid kind.\n\nRequires {0} plasteel and {1} advanced components delivered into the synchronizer, then have the mechanoid enter. The analysis takes {2}x the destructive scan duration. The mechanoid survives and is released afterwards. -->
   <!-- Contexte: Description / infobulle -->
   <!-- Conserver tels quels : {0} {1} {2} -->
-  <MRP_AnalyzeMechDesc>TODO</MRP_AnalyzeMechDesc>
+  <MRP_AnalyzeMechDesc>Lance l'analyse de résonance d'un type de mécanoïde.\n\nNécessite de livrer {0} plastacier et {1} composants avancés au synchroniseur, puis d'y faire entrer le mécanoïde. L'analyse dure {2} fois la durée du scan destructif. Le mécanoïde survit et est relâché ensuite.</MRP_AnalyzeMechDesc>
 
   <!-- EN: Cancel analysis -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Limite: ~22 car. (EN: 15) max=22 -->
-  <MRP_CancelAnalysisLabel>TODO</MRP_CancelAnalysisLabel>
+  <MRP_CancelAnalysisLabel>Annuler l'analyse</MRP_CancelAnalysisLabel>
 
   <!-- EN: Abort the analysis mode. The occupant and any unloaded materials will be ejected and returned. -->
   <!-- Contexte: Description / infobulle -->
-  <MRP_CancelAnalysisDesc>TODO</MRP_CancelAnalysisDesc>
+  <MRP_CancelAnalysisDesc>Abandonne le mode analyse. L'occupant et les matériaux non consommés sont éjectés et rendus.</MRP_CancelAnalysisDesc>
 
   <!-- EN: {0} analysis: {1} remaining -->
   <!-- Conserver tels quels : {0} {1} -->
-  <MRP_AnalysisProgress>TODO</MRP_AnalysisProgress>
+  <MRP_AnalysisProgress>Analyse de {0} : {1} restant</MRP_AnalysisProgress>
 
   <!-- EN: Waiting for {0} to enter -->
   <!-- Conserver tels quels : {0} -->
-  <MRP_AnalysisWaiting>TODO</MRP_AnalysisWaiting>
+  <MRP_AnalysisWaiting>En attente de l'entrée de {0}</MRP_AnalysisWaiting>
 
   <!-- EN: Materials: plasteel {0}/{1}, advanced components {2}/{3} -->
   <!-- Conserver tels quels : {0} {1} {2} {3} -->
-  <MRP_AnalysisIngredients>TODO</MRP_AnalysisIngredients>
+  <MRP_AnalysisIngredients>Matériaux : plastacier {0}/{1}, composants avancés {2}/{3}</MRP_AnalysisIngredients>
 
   <!-- EN: Waiting for analysis materials to be delivered… -->
-  <MRP_WaitingIngredients>TODO</MRP_WaitingIngredients>
+  <MRP_WaitingIngredients>En attente de la livraison des matériaux d'analyse...</MRP_WaitingIngredients>
 
   <!-- EN: Enter synchronizer for analysis ({0}) -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Conserver tels quels : {0} -->
   <!-- Limite: ~51 car. (EN: 37) max=51 -->
-  <MRP_EnterAnalyzerLabel>TODO</MRP_EnterAnalyzerLabel>
+  <MRP_EnterAnalyzerLabel>Entrer dans le synchroniseur pour analyse ({0})</MRP_EnterAnalyzerLabel>
 
   <!-- EN: Analysis in progress -->
-  <MRP_AnalysisInProgress>TODO</MRP_AnalysisInProgress>
+  <MRP_AnalysisInProgress>Analyse en cours</MRP_AnalysisInProgress>
 
   <!-- EN: Analysis mode is being prepared -->
-  <MRP_AnalysisArmed>TODO</MRP_AnalysisArmed>
+  <MRP_AnalysisArmed>Mode analyse en préparation</MRP_AnalysisArmed>
 
   <!-- EN: There are no mechanoids eligible for analysis. -->
-  <MRP_NoAnalyzableMechs>TODO</MRP_NoAnalyzableMechs>
+  <MRP_NoAnalyzableMechs>Aucun mécanoïde ne peut être analysé.</MRP_NoAnalyzableMechs>
 
   <!-- EN: Mechanoids without a gestation recipe cannot use subcore scanners. Analyze this kind in a neural synchronizer instead. -->
-  <MRP_ScannerRequiresRecipe>TODO</MRP_ScannerRequiresRecipe>
+  <MRP_ScannerRequiresRecipe>Les mécanoïdes sans recette de gestation ne peuvent pas utiliser les scanners de sous-noyau. Analysez plutôt ce type dans un synchroniseur neuronal.</MRP_ScannerRequiresRecipe>
 
   <!-- EN: Resonance analysis of the {0}.\n\nThis project cannot be researched at a bench. Deliver the materials to a neural synchronizer and have the mechanoid enter it to complete a non-destructive analysis (about {1} hours). -->
   <!-- Contexte: Description / infobulle -->
   <!-- Conserver tels quels : {0} {1} -->
-  <MRP_AnalysisProjectDesc>TODO</MRP_AnalysisProjectDesc>
+  <MRP_AnalysisProjectDesc>Analyse de résonance : {0}.\n\nCe projet ne peut pas être recherché sur un établi. Livrez les matériaux à un synchroniseur neuronal et faites-y entrer le mécanoïde pour mener une analyse non destructive (environ {1} heures).</MRP_AnalysisProjectDesc>
 
   <!-- EN: {0} analysis record -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Conserver tels quels : {0} -->
   <!-- Limite: ~27 car. (EN: 19) max=27 -->
-  <MRP_AnalysisPlaceholderLabel>TODO</MRP_AnalysisPlaceholderLabel>
+  <!-- Auto (mémoire de traduction, autre mod : mjcg.mechresonance) : à relire -->
+  <MRP_AnalysisPlaceholderLabel>dossier d'analyse : {0}</MRP_AnalysisPlaceholderLabel>
 
   <!-- EN: The analysis record of this mechanoid kind, compiled by the neural synchronizer. -->
   <!-- Contexte: Description / infobulle -->
-  <MRP_AnalysisPlaceholderDesc>TODO</MRP_AnalysisPlaceholderDesc>
+  <MRP_AnalysisPlaceholderDesc>Le dossier d'analyse de ce type de mécanoïde, compilé par le synchroniseur neuronal.</MRP_AnalysisPlaceholderDesc>
 
   <!-- EN: Analysis of {0} was already completed; the mechanoid was released without consuming materials. -->
   <!-- Conserver tels quels : {0} -->
-  <MRP_AlreadyAnalyzed>TODO</MRP_AlreadyAnalyzed>
+  <MRP_AlreadyAnalyzed>L'analyse de {0} était déjà terminée ; le mécanoïde a été relâché sans consommer de matériaux.</MRP_AlreadyAnalyzed>
 
   <!-- EN: Analysis complete: {0} -->
   <!-- Contexte: Titre de fenêtre ou d'en-tête -->
   <!-- Conserver tels quels : {0} -->
   <!-- Limite: ~31 car. (EN: 22) max=31 -->
-  <MRP_AnalysisCompletedTitle>TODO</MRP_AnalysisCompletedTitle>
+  <MRP_AnalysisCompletedTitle>Analyse terminée : {0}</MRP_AnalysisCompletedTitle>
 
   <!-- EN: The {0} was analyzed through the neural synchronizer without harming it. Its analysis research has been completed and deeper resonance enhancements are now available for this mechanoid kind. -->
   <!-- Conserver tels quels : {0} -->
-  <MRP_AnalysisCompletedText>TODO</MRP_AnalysisCompletedText>
+  <MRP_AnalysisCompletedText>Le mécanoïde {0} a été analysé par le synchroniseur neuronal sans dommage. Sa recherche d'analyse est terminée, et des améliorations de résonance plus poussées sont désormais disponibles pour ce type de mécanoïde.</MRP_AnalysisCompletedText>
 
   <!-- EN: Enable diagnostic logs -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Limite: ~31 car. (EN: 22) max=31 -->
-  <MRP_DiagLoggingLabel>TODO</MRP_DiagLoggingLabel>
+  <MRP_DiagLoggingLabel>Activer les journaux de diagnostic</MRP_DiagLoggingLabel>
 
   <!-- EN: Print [MRP诊断] lines to the player log for troubleshooting. Leave off during normal play. -->
   <!-- Contexte: Description / infobulle -->
   <!-- Conserver tels quels : [MRP诊断] -->
   <!-- Texte source en chinois : pas de limite de longueur calculée -->
-  <MRP_DiagLoggingDesc>TODO</MRP_DiagLoggingDesc>
+  <MRP_DiagLoggingDesc>Écrit des lignes [MRP诊断] dans le journal du joueur pour le dépannage. À laisser désactivé en jeu normal.</MRP_DiagLoggingDesc>
 
 </LanguageData>

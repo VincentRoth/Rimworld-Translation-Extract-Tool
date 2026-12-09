@@ -2,237 +2,242 @@
 <LanguageData>
 
   <!-- EN: Enable automatic Search and Destroy -->
-  <SD_AutoSearchAndDestroy>TODO</SD_AutoSearchAndDestroy>
+  <SD_AutoSearchAndDestroy>Activer Chercher et détruire automatique</SD_AutoSearchAndDestroy>
 
   <!-- EN: Opted-in eligible colonists, mechs and ghouls draft and activate Search and Destroy during active threats on their map. Only automatically started drafts are restored afterward. An ordinary order before Search and Destroy is active does not suspend it. Once it is active, or the pawn was automatically drafted, manual orders, manual undrafting or switching it off suspend automatic activation until threats end or the pawn is deliberately drafted again. -->
   <!-- Contexte: Infobulle -->
-  <SD_AutoSearchAndDestroyTooltip>TODO</SD_AutoSearchAndDestroyTooltip>
+  <SD_AutoSearchAndDestroyTooltip>Les colons, mécanoïdes et goules éligibles qui l'ont accepté se mobilisent et activent Chercher et détruire lors des menaces actives sur leur carte. Seules les mobilisations lancées automatiquement sont annulées ensuite. Un ordre ordinaire donné avant que Chercher et détruire soit actif ne le suspend pas. Une fois qu'il est actif, ou si le personnage a été mobilisé automatiquement, les ordres manuels, une démobilisation manuelle ou sa désactivation suspendent l'activation automatique jusqu'à la fin des menaces ou jusqu'à ce que le personnage soit de nouveau mobilisé volontairement.</SD_AutoSearchAndDestroyTooltip>
 
   <!-- EN: Auto Search and Destroy also hunts -->
-  <SD_AutoSearchAndDestroyHunts>TODO</SD_AutoSearchAndDestroyHunts>
+  <SD_AutoSearchAndDestroyHunts>Chercher et détruire auto chasse aussi</SD_AutoSearchAndDestroyHunts>
 
   <!-- EN: On by default. Turned off, Auto Search and Destroy only drafts opted-in pawns during active threats and undrafts them when the threats end, without turning Search and Destroy on, so drafted pawns keep the game's own drafted behavior or another mod's. You can still turn Search and Destroy on for a pawn by hand, and Auto still undrafts it when the threat ends. -->
   <!-- Contexte: Infobulle -->
-  <SD_AutoSearchAndDestroyHuntsTooltip>TODO</SD_AutoSearchAndDestroyHuntsTooltip>
+  <SD_AutoSearchAndDestroyHuntsTooltip>Activé par défaut. Désactivé, Chercher et détruire auto se contente de mobiliser les personnages qui l'ont accepté pendant les menaces actives et de les démobiliser à leur fin, sans activer Chercher et détruire : les personnages mobilisés gardent alors le comportement du jeu ou d'un autre mod. Vous pouvez toujours activer Chercher et détruire à la main pour un personnage, et le mode auto le démobilise quand même à la fin de la menace.</SD_AutoSearchAndDestroyHuntsTooltip>
 
   <!-- EN: Auto Search and Destroy -->
   <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
   <!-- Limite: ~32 car. (EN: 23) max=32 -->
-  <SD_Auto_Gizmo_Label>TODO</SD_Auto_Gizmo_Label>
+  <SD_Auto_Gizmo_Label>Chercher et détruire auto</SD_Auto_Gizmo_Label>
 
   <!-- EN: Allow this pawn to draft and activate Search and Destroy automatically during active threats on this map. Automatically started drafts are restored afterward. An ordinary order while it is off does not block the first automatic activation. Manual orders, manual undrafting and switching Search and Destroy off take precedence once it is active. -->
   <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
   <!-- Limite: ~450 car. (EN: 344) max=450 -->
-  <SD_Auto_Gizmo_Description>TODO</SD_Auto_Gizmo_Description>
+  <SD_Auto_Gizmo_Description>Autorise ce personnage à se mobiliser et à activer Chercher et détruire automatiquement lors des menaces actives sur cette carte. Les mobilisations lancées automatiquement sont annulées ensuite. Un ordre ordinaire donné pendant qu'il est désactivé ne bloque pas la première activation automatique. Une fois actif, les ordres manuels, la démobilisation manuelle et la désactivation de Chercher et détruire ont la priorité.</SD_Auto_Gizmo_Description>
 
   <!-- EN: Automatic search is suspended for the current threat. -->
   <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
   <!-- Limite: ~71 car. (EN: 53) max=71 -->
-  <SD_Auto_Gizmo_Suspended>TODO</SD_Auto_Gizmo_Suspended>
+  <SD_Auto_Gizmo_Suspended>La recherche automatique est suspendue pour la menace en cours.</SD_Auto_Gizmo_Suspended>
 
   <!-- EN: Auto Search and Destroy also hunts is off: Auto only drafts this pawn during threats and undrafts it when they end, without turning Search and Destroy on. -->
-  <SD_Auto_DraftOnlyNote>TODO</SD_Auto_DraftOnlyNote>
+  <SD_Auto_DraftOnlyNote>« Chercher et détruire auto chasse aussi » est désactivé : le mode auto ne fait que mobiliser ce personnage pendant les menaces et le démobiliser à leur fin, sans activer Chercher et détruire.</SD_Auto_DraftOnlyNote>
 
   <!-- EN: Search and Destroy for mechs -->
-  <SD_Mechs>TODO</SD_Mechs>
+  <SD_Mechs>Chercher et détruire pour les mécanoïdes</SD_Mechs>
 
   <!-- EN: Needs Biotech. On by default. Colony mechs you control get the Search and Destroy and Auto Search and Destroy buttons, like colonists, and hunt as far as colonists do. A mech stops hunting as soon as its mechanitor can no longer control it. Turning this off returns mechs to the game's own behavior and hides their buttons. -->
   <!-- Contexte: Infobulle -->
-  <SD_MechsTooltip>TODO</SD_MechsTooltip>
+  <SD_MechsTooltip>Nécessite Biotech. Activé par défaut. Les mécanoïdes de la colonie que vous contrôlez reçoivent les boutons Chercher et détruire et Chercher et détruire auto, comme les colons, et chassent aussi loin qu'eux. Un mécanoïde arrête de chasser dès que son mechanitor ne peut plus le contrôler. Désactiver cette option rend aux mécanoïdes le comportement du jeu et masque leurs boutons.</SD_MechsTooltip>
 
   <!-- EN: Mech low energy for Auto Search and Destroy: {0} -->
   <!-- Conserver tels quels : {0} -->
-  <SD_MechLowEnergy>TODO</SD_MechLowEnergy>
+  <SD_MechLowEnergy>Énergie faible des mécanoïdes pour Chercher et détruire auto : {0}</SD_MechLowEnergy>
 
   <!-- EN: Used only by Auto Search and Destroy, so it is dimmed while that or Search and Destroy for mechs is off; a mech you set hunting yourself keeps hunting. Auto does not draft a mech below this energy, one that is charging or shut down, or one whose control group is set to recharge or dormant self-charge. It undrafts a mech it drafted once its energy falls below this or its group is set to rest, so the mech returns to its control group's work mode. Default 5%, the game's own recharge level for a new control group. -->
   <!-- Contexte: Infobulle -->
-  <SD_MechLowEnergyTooltip>TODO</SD_MechLowEnergyTooltip>
+  <SD_MechLowEnergyTooltip>Utilisé seulement par Chercher et détruire auto : grisé quand celui-ci ou Chercher et détruire pour les mécanoïdes est désactivé ; un mécanoïde que vous avez envoyé chasser vous-même continue. Le mode auto ne mobilise pas un mécanoïde sous ce niveau d'énergie, en recharge ou à l'arrêt, ni un mécanoïde dont le groupe de contrôle est réglé sur recharger ou veille d'auto-recharge. Il démobilise un mécanoïde qu'il a mobilisé dès que son énergie passe sous ce niveau ou que son groupe est mis au repos, pour qu'il reprenne le mode de travail de son groupe de contrôle. Par défaut 5 %, le niveau de recharge du jeu pour un nouveau groupe de contrôle.</SD_MechLowEnergyTooltip>
 
   <!-- EN: Search and Destroy for ghouls -->
-  <SD_Ghouls>TODO</SD_Ghouls>
+  <SD_Ghouls>Chercher et détruire pour les goules</SD_Ghouls>
 
   <!-- EN: Needs Anomaly. On by default. Ghouls get the Search and Destroy and Auto Search and Destroy buttons, like colonists. Turning this off returns ghouls to the game's own behavior and hides their buttons. -->
   <!-- Contexte: Infobulle -->
-  <SD_GhoulsTooltip>TODO</SD_GhoulsTooltip>
+  <SD_GhoulsTooltip>Nécessite Anomaly. Activé par défaut. Les goules reçoivent les boutons Chercher et détruire et Chercher et détruire auto, comme les colons. Désactiver cette option rend aux goules le comportement du jeu et masque leurs boutons.</SD_GhoulsTooltip>
 
   <!-- EN: Hunt insect hives -->
-  <SD_HuntInsectHives>TODO</SD_HuntInsectHives>
+  <SD_HuntInsectHives>Chasser les nids d'insectes</SD_HuntInsectHives>
 
   <!-- EN: On by default. Pawns on Search and Destroy also attack awake insect hives they can see, but only when they find no enemy pawn or turret to fight, and they turn to an enemy pawn or turret as soon as one is found. Turning this off leaves hives to your manual attack orders. -->
   <!-- Contexte: Infobulle -->
-  <SD_HuntInsectHivesTooltip>TODO</SD_HuntInsectHivesTooltip>
+  <SD_HuntInsectHivesTooltip>Activé par défaut. Les personnages en Chercher et détruire attaquent aussi les nids d'insectes éveillés qu'ils voient, mais seulement s'ils ne trouvent ni personnage ennemi ni tourelle à combattre, et ils se tournent vers un personnage ou une tourelle ennemis dès qu'ils en trouvent un. Désactivé, les nids sont laissés à vos ordres d'attaque manuels.</SD_HuntInsectHivesTooltip>
 
   <!-- EN: Finish off downed enemies -->
-  <SD_FinishOffDownedEnemies>TODO</SD_FinishOffDownedEnemies>
+  <SD_FinishOffDownedEnemies>Achever les ennemis à terre</SD_FinishOffDownedEnemies>
 
   <!-- EN: Off by default. Pawns on Search and Destroy also attack downed enemies until they are dead, but only when they find no standing enemy, turret or hive to fight. Downed enemies one of your pawns is ordered to capture or arrest are left alone. Auto Search and Destroy keeps its hunting pawns drafted after a threat until those downed enemies are dead. An enemy finished off can no longer be captured or recruited. -->
   <!-- Contexte: Infobulle -->
-  <SD_FinishOffDownedEnemiesTooltip>TODO</SD_FinishOffDownedEnemiesTooltip>
+  <SD_FinishOffDownedEnemiesTooltip>Désactivé par défaut. Les personnages en Chercher et détruire attaquent aussi les ennemis à terre jusqu'à leur mort, mais seulement s'ils ne trouvent aucun ennemi debout, tourelle ou nid à combattre. Les ennemis à terre qu'un de vos personnages a reçu l'ordre de capturer ou d'arrêter sont épargnés. Chercher et détruire auto garde ses chasseurs mobilisés après une menace jusqu'à la mort de ces ennemis à terre. Un ennemi achevé ne peut plus être capturé ni recruté.</SD_FinishOffDownedEnemiesTooltip>
 
   <!-- EN: Hunt designated animals -->
-  <SD_HuntDesignatedAnimals>TODO</SD_HuntDesignatedAnimals>
+  <SD_HuntDesignatedAnimals>Chasser les animaux désignés</SD_HuntDesignatedAnimals>
 
   <!-- EN: Off by default. Pawns on Search and Destroy also hunt wild animals you marked for hunting, after every enemy, turret, hive and downed enemy, and turn to an enemy as soon as one is found. Tame and unmarked animals are never hunted, and animals never make Auto Search and Destroy draft a pawn. Hunted animals can turn manhunter. -->
   <!-- Contexte: Infobulle -->
-  <SD_HuntDesignatedAnimalsTooltip>TODO</SD_HuntDesignatedAnimalsTooltip>
+  <SD_HuntDesignatedAnimalsTooltip>Désactivé par défaut. Les personnages en Chercher et détruire chassent aussi les animaux sauvages que vous avez désignés pour la chasse, après tous les ennemis, tourelles, nids et ennemis à terre, et se tournent vers un ennemi dès qu'ils en trouvent un. Les animaux apprivoisés ou non désignés ne sont jamais chassés, et les animaux ne déclenchent jamais la mobilisation par Chercher et détruire auto. Les animaux chassés peuvent passer en chasse à l'homme.</SD_HuntDesignatedAnimalsTooltip>
 
   <!-- EN: Adapt weapons during automatic combat -->
-  <SD_AdaptiveWeapons>TODO</SD_AdaptiveWeapons>
+  <SD_AdaptiveWeapons>Adapter les armes en combat automatique</SD_AdaptiveWeapons>
 
   <!-- EN: Requires the updated Simple Sidearms - Reworked. Reconsider carried weapons for the target while respecting pawn preferences and manual choices. -->
   <!-- Contexte: Infobulle -->
-  <SD_AdaptiveWeaponsTooltip>TODO</SD_AdaptiveWeaponsTooltip>
+  <SD_AdaptiveWeaponsTooltip>Nécessite la version à jour de Simple Sidearms - Reworked. Réévalue les armes portées selon la cible, en respectant les préférences du personnage et les choix manuels.</SD_AdaptiveWeaponsTooltip>
 
   <!-- EN: Let ranged pawns move away to shoot -->
-  <SD_RangedDisengagement>TODO</SD_RangedDisengagement>
+  <SD_RangedDisengagement>Laisser les tireurs s'écarter pour tirer</SD_RangedDisengagement>
 
   <!-- EN: Requires adaptive weapons. Ranged-preferring pawns can make a short move to a reachable firing position away from nearby enemies. If none is available, normal combat continues. -->
   <!-- Contexte: Infobulle -->
-  <SD_RangedDisengagementTooltip>TODO</SD_RangedDisengagementTooltip>
+  <SD_RangedDisengagementTooltip>Nécessite l'adaptation des armes. Les personnages qui préfèrent le tir peuvent se déplacer un peu vers une position de tir accessible, à l'écart des ennemis proches. S'il n'y en a aucune, le combat continue normalement.</SD_RangedDisengagementTooltip>
 
   <!-- EN: Ranged pawns shoot from where they stand -->
-  <SD_ShootFromPosition>TODO</SD_ShootFromPosition>
+  <SD_ShootFromPosition>Les tireurs tirent depuis leur position</SD_ShootFromPosition>
 
   <!-- EN: Off by default. Once a ranged pawn on Search and Destroy can hit its target, it shoots from where it stands instead of walking to cover. Out of range, it still moves until it can hit, to the nearest firing spot, without looking for cover. Ranged disengagement still works. Melee pawns and manual orders are not affected. -->
   <!-- Contexte: Infobulle -->
-  <SD_ShootFromPositionTooltip>TODO</SD_ShootFromPositionTooltip>
+  <SD_ShootFromPositionTooltip>Désactivé par défaut. Dès qu'un tireur en Chercher et détruire peut toucher sa cible, il tire depuis sa position au lieu d'aller se mettre à couvert. Hors de portée, il se déplace toujours jusqu'à pouvoir toucher, vers la position de tir la plus proche, sans chercher de couvert. Le désengagement des tireurs fonctionne toujours. Les combattants au corps à corps et les ordres manuels ne sont pas concernés.</SD_ShootFromPositionTooltip>
 
   <!-- EN: Cannot activate Search and Destroy for a downed pawn. -->
-  <SD_Reason_Downed>TODO</SD_Reason_Downed>
+  <SD_Reason_Downed>Impossible d'activer Chercher et détruire pour un personnage à terre.</SD_Reason_Downed>
 
   <!-- EN: Search and Destroy (m) -->
   <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
   <!-- Limite: ~31 car. (EN: 22) max=31 -->
-  <SD_Gizmo_Melee_Label>TODO</SD_Gizmo_Melee_Label>
+  <SD_Gizmo_Melee_Label>Chercher et détruire (m)</SD_Gizmo_Melee_Label>
 
   <!-- EN: Activate search and destroy for a melee pawn. -->
   <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
   <!-- Limite: ~61 car. (EN: 45) max=61 -->
-  <SD_Gizmo_Melee_Description>TODO</SD_Gizmo_Melee_Description>
+  <SD_Gizmo_Melee_Description>Active Chercher et détruire pour un combattant au corps à corps.</SD_Gizmo_Melee_Description>
 
   <!-- EN: Search and Destroy (r) -->
   <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
   <!-- Limite: ~31 car. (EN: 22) max=31 -->
-  <SD_Gizmo_Ranged_Label>TODO</SD_Gizmo_Ranged_Label>
+  <SD_Gizmo_Ranged_Label>Chercher et détruire (d)</SD_Gizmo_Ranged_Label>
 
   <!-- EN: Activate search and destroy for a ranged pawn. -->
   <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
   <!-- Limite: ~62 car. (EN: 46) max=62 -->
-  <SD_Gizmo_Ranged_Description>TODO</SD_Gizmo_Ranged_Description>
+  <SD_Gizmo_Ranged_Description>Active Chercher et détruire pour un combattant à distance.</SD_Gizmo_Ranged_Description>
 
   <!-- EN: Use carried Go-juice on engagement -->
-  <SD_UseGoJuiceOnEngagement>TODO</SD_UseGoJuiceOnEngagement>
+  <SD_UseGoJuiceOnEngagement>Utiliser le Go-Juice porté en engageant le combat</SD_UseGoJuiceOnEngagement>
 
   <!-- EN: Off by default. Active Search and Destroy colonists may inject one carried Go-juice after starting a hostile attack; ranged warmup counts, but a threat arriving does not. Active bursts finish first. No drug fetching or restocking. Skips teetotalers, native-ineligible doses and an existing Go-juice high. One attempt until 2,500 ticks pass without another attack start; interrupted attempts are not retried in that engagement. Normal drug risks apply. Manual orders take priority. -->
   <!-- Contexte: Infobulle -->
-  <SD_UseGoJuiceOnEngagementTooltip>TODO</SD_UseGoJuiceOnEngagementTooltip>
+  <SD_UseGoJuiceOnEngagementTooltip>Désactivé par défaut. Les colons en Chercher et détruire peuvent s'injecter un Go-Juice porté après avoir lancé une attaque hostile ; la préparation d'un tir compte, mais pas l'arrivée d'une menace. Les rafales en cours se terminent d'abord. Pas de recherche ni de réapprovisionnement de drogue. Exclut les révulsés des produits stupéfiants, les doses interdites à leur peuple et un effet de Go-Juice déjà actif. Une seule tentative tant que 2 500 ticks ne se sont pas écoulés sans nouvelle attaque ; une tentative interrompue n'est pas retentée dans cet engagement. Les risques habituels des drogues s'appliquent. Les ordres manuels ont la priorité.</SD_UseGoJuiceOnEngagementTooltip>
 
   <!-- EN: Re-enable after manual orders -->
-  <SD_ReEnableAfterManualOrders>TODO</SD_ReEnableAfterManualOrders>
+  <SD_ReEnableAfterManualOrders>Réactiver après les ordres manuels</SD_ReEnableAfterManualOrders>
 
   <!-- EN: Off by default. When a pawn whose auto-tracking was on receives an accepted manual order, auto-tracking turns back on automatically once that manual order and any queued orders have finished. Does not turn it on for pawns that had it switched off with the toggle. -->
   <!-- Contexte: Infobulle -->
-  <SD_ReEnableAfterManualOrdersTooltip>TODO</SD_ReEnableAfterManualOrdersTooltip>
+  <SD_ReEnableAfterManualOrdersTooltip>Désactivé par défaut. Quand un personnage dont le suivi automatique était actif reçoit un ordre manuel accepté, le suivi automatique se réactive tout seul une fois cet ordre et les ordres en file terminés. Ne le réactive pas pour les personnages pour qui il a été désactivé avec le bouton.</SD_ReEnableAfterManualOrdersTooltip>
 
   <!-- EN: Keep auto-tracking during manual attack orders -->
-  <SD_KeepAutoTrackingDuringManualAttackOrders>TODO</SD_KeepAutoTrackingDuringManualAttackOrders>
+  <SD_KeepAutoTrackingDuringManualAttackOrders>Garder le suivi automatique pendant les ordres d'attaque manuels</SD_KeepAutoTrackingDuringManualAttackOrders>
 
   <!-- EN: Off by default. Manual melee and ranged attack orders, including force-attacking doors and other buildings, leave auto-tracking enabled. The manual attack order runs first, and automatic combat resumes after it finishes. Other manual orders still turn auto-tracking off. -->
   <!-- Contexte: Infobulle -->
-  <SD_KeepAutoTrackingDuringManualAttackOrdersTooltip>TODO</SD_KeepAutoTrackingDuringManualAttackOrdersTooltip>
+  <SD_KeepAutoTrackingDuringManualAttackOrdersTooltip>Désactivé par défaut. Les ordres d'attaque manuels au corps à corps et à distance, y compris les attaques forcées sur les portes et autres bâtiments, laissent le suivi automatique actif. L'ordre d'attaque manuel s'exécute d'abord, puis le combat automatique reprend. Les autres ordres manuels désactivent toujours le suivi automatique.</SD_KeepAutoTrackingDuringManualAttackOrdersTooltip>
 
   <!-- EN: Run and Gun -->
-  <SD_RunAndGun>TODO</SD_RunAndGun>
+  <!-- Auto (mémoire de traduction, autre mod : memegoddess.runandgun) : à relire -->
+  <SD_RunAndGun>Tir en mouvement</SD_RunAndGun>
 
   <!-- EN: On by default. Drafted pawns with a gun get a Run and Gun button, off for each pawn until you turn it on. With it and Fire at will on, the pawn shoots at enemies it sees while it walks where you sent it, instead of stopping to aim. A manual attack order still stops to shoot. Turning this off hides the button and stops all Run and Gun behavior. -->
   <!-- Contexte: Infobulle -->
-  <SD_RunAndGunTooltip>TODO</SD_RunAndGunTooltip>
+  <SD_RunAndGunTooltip>Activé par défaut. Les personnages mobilisés équipés d'une arme à feu reçoivent un bouton Tir en mouvement, désactivé pour chacun jusqu'à ce que vous l'activiez. Avec ce bouton et « Autoriser le tir » activés, le personnage tire sur les ennemis qu'il voit tout en marchant là où vous l'avez envoyé, au lieu de s'arrêter pour viser. Un ordre d'attaque manuel s'arrête toujours pour tirer. Désactiver cette option masque le bouton et arrête tout tir en mouvement.</SD_RunAndGunTooltip>
 
   <!-- EN: Accuracy penalty while moving: {0} -->
   <!-- Conserver tels quels : {0} -->
-  <SD_RunAndGun_Accuracy>TODO</SD_RunAndGun_Accuracy>
+  <SD_RunAndGun_Accuracy>Malus de précision en mouvement : {0}</SD_RunAndGun_Accuracy>
 
   <!-- EN: How much hit chance a shot fired on the move loses. Default 10%. -->
   <!-- Contexte: Infobulle -->
-  <SD_RunAndGun_AccuracyTooltip>TODO</SD_RunAndGun_AccuracyTooltip>
+  <SD_RunAndGun_AccuracyTooltip>Chance de toucher perdue par un tir en mouvement. Par défaut 10 %.</SD_RunAndGun_AccuracyTooltip>
 
   <!-- EN: Heavy weapon movement penalty: {0} -->
   <!-- Conserver tels quels : {0} -->
-  <SD_RunAndGun_HeavyMove>TODO</SD_RunAndGun_HeavyMove>
+  <SD_RunAndGun_HeavyMove>Malus de déplacement des armes lourdes : {0}</SD_RunAndGun_HeavyMove>
 
   <!-- EN: Light weapon movement penalty: {0} -->
   <!-- Conserver tels quels : {0} -->
-  <SD_RunAndGun_LightMove>TODO</SD_RunAndGun_LightMove>
+  <SD_RunAndGun_LightMove>Malus de déplacement des armes légères : {0}</SD_RunAndGun_LightMove>
 
   <!-- EN: How much slower a pawn walks while it fires or cools down after a shot on the move. Defaults: 40% for heavy weapons, 10% for light ones. -->
   <!-- Contexte: Infobulle -->
-  <SD_RunAndGun_MoveTooltip>TODO</SD_RunAndGun_MoveTooltip>
+  <SD_RunAndGun_MoveTooltip>De combien un personnage ralentit quand il tire ou recharge après un tir en mouvement. Par défaut : 40 % pour les armes lourdes, 10 % pour les légères.</SD_RunAndGun_MoveTooltip>
 
   <!-- EN: Heavy weapons weigh at least: {0} kg -->
   <!-- Conserver tels quels : {0} -->
-  <SD_RunAndGun_HeavyMass>TODO</SD_RunAndGun_HeavyMass>
+  <SD_RunAndGun_HeavyMass>Les armes lourdes pèsent au moins : {0} kg</SD_RunAndGun_HeavyMass>
 
   <!-- EN: Weapons this heavy or heavier use the heavy movement penalty. Weapons you set yourself in the weapon list keep your choice. Default 3.4 kg. -->
   <!-- Contexte: Infobulle -->
-  <SD_RunAndGun_HeavyMassTooltip>TODO</SD_RunAndGun_HeavyMassTooltip>
+  <SD_RunAndGun_HeavyMassTooltip>Les armes de ce poids ou plus subissent le malus de déplacement des armes lourdes. Les armes que vous avez réglées vous-même dans la liste gardent votre choix. Par défaut 3,4 kg.</SD_RunAndGun_HeavyMassTooltip>
 
   <!-- EN: Other factions run and gun -->
-  <SD_RunAndGun_Npcs>TODO</SD_RunAndGun_Npcs>
+  <SD_RunAndGun_Npcs>Les autres factions tirent en mouvement</SD_RunAndGun_Npcs>
 
   <!-- EN: On by default. Humanlike guests, allies and enemies shoot while moving from the start. Your own pawns, colony mechs included, follow their own buttons either way. -->
   <!-- Contexte: Infobulle -->
-  <SD_RunAndGun_NpcsTooltip>TODO</SD_RunAndGun_NpcsTooltip>
+  <SD_RunAndGun_NpcsTooltip>Activé par défaut. Les invités, alliés et ennemis humanoïdes tirent en mouvement dès le départ. Vos propres personnages, mécanoïdes de la colonie compris, suivent leurs propres boutons dans tous les cas.</SD_RunAndGun_NpcsTooltip>
 
   <!-- EN: Fleeing enemies run and gun: {0} -->
   <!-- Conserver tels quels : {0} -->
-  <SD_RunAndGun_FleeChance>TODO</SD_RunAndGun_FleeChance>
+  <SD_RunAndGun_FleeChance>Ennemis en fuite qui tirent en mouvement : {0}</SD_RunAndGun_FleeChance>
 
   <!-- EN: The chance, rolled once each time an enemy starts to flee in panic, that it keeps shooting while it runs. Default 100%. -->
   <!-- Contexte: Infobulle -->
-  <SD_RunAndGun_FleeChanceTooltip>TODO</SD_RunAndGun_FleeChanceTooltip>
+  <SD_RunAndGun_FleeChanceTooltip>La chance, tirée une fois chaque fois qu'un ennemi se met à fuir en panique, qu'il continue de tirer en courant. Par défaut 100 %.</SD_RunAndGun_FleeChanceTooltip>
 
   <!-- EN: Off -->
-  <SD_RunAndGun_Off>TODO</SD_RunAndGun_Off>
+  <!-- Auto (mémoire de traduction, autre mod : tot.celetech.mkiii) : à relire -->
+  <SD_RunAndGun_Off>Désactivé</SD_RunAndGun_Off>
 
   <!-- EN: Run and Gun weapons -->
-  <SD_RunAndGun_Weapons>TODO</SD_RunAndGun_Weapons>
+  <SD_RunAndGun_Weapons>Armes du tir en mouvement</SD_RunAndGun_Weapons>
 
   <!-- EN: Heavy -->
-  <SD_RunAndGun_Heavy>TODO</SD_RunAndGun_Heavy>
+  <SD_RunAndGun_Heavy>Lourde</SD_RunAndGun_Heavy>
 
   <!-- EN: Forbid -->
-  <SD_RunAndGun_Forbid>TODO</SD_RunAndGun_Forbid>
+  <!-- Auto (mémoire de traduction, autre mod : memegoddess.runandgun) : à relire -->
+  <SD_RunAndGun_Forbid>Interdire</SD_RunAndGun_Forbid>
 
   <!-- EN: Reset -->
-  <SD_RunAndGun_Reset>TODO</SD_RunAndGun_Reset>
+  <!-- Auto (mémoire de traduction, autre mod : nightmare.aquariums) : à relire -->
+  <SD_RunAndGun_Reset>Réinitialiser</SD_RunAndGun_Reset>
 
   <!-- EN: {0} ({1}) -->
   <!-- Conserver tels quels : {0} {1} -->
-  <SD_RunAndGun_WeaponRow>TODO</SD_RunAndGun_WeaponRow>
+  <!-- Auto (mémoire de traduction, autre mod : tot.celetech.mkiii) : à relire -->
+  <SD_RunAndGun_WeaponRow>{0} ({1})</SD_RunAndGun_WeaponRow>
 
   <!-- EN: Run and gun -->
   <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
   <!-- Limite: ~17 car. (EN: 11) max=17 -->
-  <SD_RunAndGun_Gizmo_Label>TODO</SD_RunAndGun_Gizmo_Label>
+  <SD_RunAndGun_Gizmo_Label>Tir en mouvement</SD_RunAndGun_Gizmo_Label>
 
   <!-- EN: Shoot at enemies in sight while walking where you send this pawn, instead of stopping to aim. Needs Fire at will. Shots are less accurate, and walking slows while firing. -->
   <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
   <!-- Limite: ~223 car. (EN: 170) max=223 -->
-  <SD_RunAndGun_Gizmo_Description>TODO</SD_RunAndGun_Gizmo_Description>
+  <SD_RunAndGun_Gizmo_Description>Tire sur les ennemis visibles tout en marchant là où vous envoyez ce personnage, au lieu de s'arrêter pour viser. Nécessite « Autoriser le tir ». Les tirs sont moins précis et la marche ralentit pendant le tir.</SD_RunAndGun_Gizmo_Description>
 
   <!-- EN: This weapon is forbidden from Run and Gun in the mod settings. -->
-  <SD_RunAndGun_Forbidden>TODO</SD_RunAndGun_Forbidden>
+  <SD_RunAndGun_Forbidden>Cette arme est exclue du tir en mouvement dans les options du mod.</SD_RunAndGun_Forbidden>
 
   <!-- EN: Running and gunning: x{0} -->
   <!-- Contexte: Statistique affichée avec une valeur - court -->
   <!-- Conserver tels quels : {0} -->
   <!-- Limite: ~35 car. (EN: 25) max=35 -->
-  <SD_RunAndGun_MoveStat>TODO</SD_RunAndGun_MoveStat>
+  <SD_RunAndGun_MoveStat>Tir en mouvement : x{0}</SD_RunAndGun_MoveStat>
 
   <!-- EN: Running and gunning: x{0} -->
   <!-- Contexte: Statistique affichée avec une valeur - court -->
   <!-- Conserver tels quels : {0} -->
   <!-- Limite: ~35 car. (EN: 25) max=35 -->
-  <SD_RunAndGun_AccuracyStat>TODO</SD_RunAndGun_AccuracyStat>
+  <SD_RunAndGun_AccuracyStat>Tir en mouvement : x{0}</SD_RunAndGun_AccuracyStat>
 
 </LanguageData>
