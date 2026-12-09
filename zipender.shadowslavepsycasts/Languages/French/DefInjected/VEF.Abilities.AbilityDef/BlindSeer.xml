@@ -4,12 +4,12 @@
   <!-- EN: foresight -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 9) max=22 -->
-  <SSP_Foresight.label>TODO</SSP_Foresight.label>
+  <SSP_Foresight.label>prescience</SSP_Foresight.label>
 
   <!-- EN: For {duration}, a pawn of the caster's side, the caster included, gets melee dodge +{dodge} and shooting accuracy +{aim}. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
   <!-- Conserver tels quels : {duration} {dodge} {aim} -->
-  <SSP_Foresight.description>TODO</SSP_Foresight.description>
+  <SSP_Foresight.description>Pendant {duration}, un personnage du camp du lanceur, lanceur compris, gagne +{dodge} d'esquive en mêlée et +{aim} de précision de tir.</SSP_Foresight.description>
 
   <!-- EN: Using ability: {0} -->
   <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
@@ -20,12 +20,12 @@
   <!-- EN: shared sight -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 12) max=22 -->
-  <SSP_SharedSight.label>TODO</SSP_SharedSight.label>
+  <SSP_SharedSight.label>vue partagée</SSP_SharedSight.label>
 
   <!-- EN: Touch a humanlike of the caster's side. For {duration} each sees through the other's eyes, so neither one's sight falls under {sight:num}%, blind or not, and neither is hindered by darkness. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
   <!-- Conserver tels quels : {duration} {sight:num} -->
-  <SSP_SharedSight.description>TODO</SSP_SharedSight.description>
+  <SSP_SharedSight.description>Toucher un humanoïde du camp du lanceur. Pendant {duration}, chacun voit par les yeux de l'autre : la vue d'aucun des deux ne descend sous {sight:num} %, aveugle ou non, et l'obscurité ne gêne ni l'un ni l'autre.</SSP_SharedSight.description>
 
   <!-- EN: Using ability: {0} -->
   <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
@@ -36,12 +36,12 @@
   <!-- EN: guiding voice -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 13) max=22 -->
-  <SSP_GuidingVoice.label>TODO</SSP_GuidingVoice.label>
+  <SSP_GuidingVoice.label>voix qui guide</SSP_GuidingVoice.label>
 
   <!-- EN: For {duration}, every pawn of the caster's side within {radius} cells of them, except the caster, gets melee hit chance +{hit} and shooting accuracy +{aim}. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
   <!-- Conserver tels quels : {duration} {radius} {hit} {aim} -->
-  <SSP_GuidingVoice.description>TODO</SSP_GuidingVoice.description>
+  <SSP_GuidingVoice.description>Pendant {duration}, chaque personnage du camp du lanceur à {radius} cases ou moins de lui, sauf le lanceur, gagne +{hit} de probabilité de toucher en mêlée et +{aim} de précision de tir.</SSP_GuidingVoice.description>
 
   <!-- EN: Using ability: {0} -->
   <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
@@ -52,12 +52,12 @@
   <!-- EN: glimpse -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 7) max=22 -->
-  <SSP_Glimpse.label>TODO</SSP_Glimpse.label>
+  <SSP_Glimpse.label>coup d'œil</SSP_Glimpse.label>
 
   <!-- EN: Look at a place up to {range} tiles away. A letter tells what the seer saw. For a settlement, its faction, defenders and the goods it sells; for a site, its dangers and threat; otherwise, the land. {cooldown:once.} -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
   <!-- Conserver tels quels : {range} {cooldown:once.} -->
-  <SSP_Glimpse.description>TODO</SSP_Glimpse.description>
+  <SSP_Glimpse.description>Observer un lieu jusqu'à {range} cases de distance. Une lettre rapporte ce que le voyant a vu : pour une base, sa faction, ses défenseurs et les marchandises qu'elle vend ; pour un site, ses dangers et sa menace ; sinon, le terrain. {cooldown:once.}</SSP_Glimpse.description>
 
   <!-- EN: Using ability: {0} -->
   <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
@@ -68,12 +68,12 @@
   <!-- EN: thread of fate -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 14) max=22 -->
-  <SSP_ThreadOfFate.label>TODO</SSP_ThreadOfFate.label>
+  <SSP_ThreadOfFate.label>fil du destin</SSP_ThreadOfFate.label>
 
   <!-- EN: Tie a pawn of the caster's side to a thread of fate for {duration}. The first hit that would down or kill them misses instead, and the thread snaps. The caster holds one thread at a time; tying a new one cuts the old. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
   <!-- Conserver tels quels : {duration} -->
-  <SSP_ThreadOfFate.description>TODO</SSP_ThreadOfFate.description>
+  <SSP_ThreadOfFate.description>Lier un personnage du camp du lanceur à un fil du destin pendant {duration}. Le premier coup qui devrait le mettre à terre ou le tuer le manque, et le fil se rompt. Le lanceur ne tient qu'un fil à la fois ; en nouer un nouveau tranche l'ancien.</SSP_ThreadOfFate.description>
 
   <!-- EN: Using ability: {0} -->
   <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
@@ -84,12 +84,12 @@
   <!-- EN: unseen path -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 11) max=22 -->
-  <SSP_UnseenPath.label>TODO</SSP_UnseenPath.label>
+  <SSP_UnseenPath.label>chemin invisible</SSP_UnseenPath.label>
 
   <!-- EN: For {duration}, pawns of the caster's side within {radius} cells of a spot are hidden from the enemy: {miss} of the shots that hit them miss. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
   <!-- Conserver tels quels : {duration} {radius} {miss} -->
-  <SSP_UnseenPath.description>TODO</SSP_UnseenPath.description>
+  <SSP_UnseenPath.description>Pendant {duration}, les personnages du camp du lanceur à {radius} cases ou moins d'un point sont cachés à l'ennemi : {miss} des tirs qui les touchent les manquent.</SSP_UnseenPath.description>
 
   <!-- EN: Using ability: {0} -->
   <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
@@ -100,12 +100,12 @@
   <!-- EN: avert calamity -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 14) max=22 -->
-  <SSP_AvertCalamity.label>TODO</SSP_AvertCalamity.label>
+  <SSP_AvertCalamity.label>conjurer la calamité</SSP_AvertCalamity.label>
 
   <!-- EN: Within {duration}, the next enemy raid on the caster's map comes with {weaker:num}% fewer raid points. {cooldown:once.} -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
   <!-- Conserver tels quels : {duration} {weaker:num} {cooldown:once.} -->
-  <SSP_AvertCalamity.description>TODO</SSP_AvertCalamity.description>
+  <SSP_AvertCalamity.description>Dans les {duration} à venir, le prochain raid ennemi sur la carte du lanceur arrive avec {weaker:num} % de points de raid en moins. {cooldown:once.}</SSP_AvertCalamity.description>
 
   <!-- EN: Using ability: {0} -->
   <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
@@ -116,12 +116,12 @@
   <!-- EN: prophet's eyes -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 14) max=22 -->
-  <SSP_ProphetsEyes.label>TODO</SSP_ProphetsEyes.label>
+  <SSP_ProphetsEyes.label>yeux du prophète</SSP_ProphetsEyes.label>
 
   <!-- EN: Every pawn of the caster's faction on the map gets melee dodge +{dodge} and shooting accuracy +{aim} for {duration}. {cooldown:once.} -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
   <!-- Conserver tels quels : {dodge} {aim} {duration} {cooldown:once.} -->
-  <SSP_ProphetsEyes.description>TODO</SSP_ProphetsEyes.description>
+  <SSP_ProphetsEyes.description>Chaque personnage de la faction du lanceur sur la carte gagne +{dodge} d'esquive en mêlée et +{aim} de précision de tir pendant {duration}. {cooldown:once.}</SSP_ProphetsEyes.description>
 
   <!-- EN: Using ability: {0} -->
   <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->

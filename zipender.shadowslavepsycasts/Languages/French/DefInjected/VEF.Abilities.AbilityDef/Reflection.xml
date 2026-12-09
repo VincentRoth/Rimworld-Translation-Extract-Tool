@@ -4,12 +4,12 @@
   <!-- EN: mirror step -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 11) max=22 -->
-  <SSP_MirrorStep.label>TODO</SSP_MirrorStep.label>
+  <SSP_MirrorStep.label>pas du miroir</SSP_MirrorStep.label>
 
   <!-- EN: Teleport the caster to a reflective spot within {reach} cells (water, ice, a fine floor or smoothed stone), or beside one of their reflections or vessels anywhere on the map. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
   <!-- Conserver tels quels : {reach} -->
-  <SSP_MirrorStep.description>TODO</SSP_MirrorStep.description>
+  <SSP_MirrorStep.description>Téléporter le lanceur vers un point réfléchissant à {reach} cases ou moins (eau, glace, sol raffiné ou pierre polie), ou à côté de l'un de ses reflets ou réceptacles, n'importe où sur la carte.</SSP_MirrorStep.description>
 
   <!-- EN: Using ability: {0} -->
   <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
@@ -20,12 +20,12 @@
   <!-- EN: reflect -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 7) max=22 -->
-  <SSP_Reflect.label>TODO</SSP_Reflect.label>
+  <SSP_Reflect.label>renvoi</SSP_Reflect.label>
 
   <!-- EN: For {duration}, the next shot that hits the caster flies back at the shooter instead; two shots from {twoAt}, three from {threeAt:num}, four from {fourAt:num}. Explosions are not turned. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
   <!-- Conserver tels quels : {duration} {twoAt} {threeAt:num} {fourAt:num} -->
-  <SSP_Reflect.description>TODO</SSP_Reflect.description>
+  <SSP_Reflect.description>Pendant {duration}, le prochain tir qui touche le lanceur repart vers le tireur ; deux tirs à partir de {twoAt}, trois à partir de {threeAt:num}, quatre à partir de {fourAt:num}. Les explosions ne sont pas renvoyées.</SSP_Reflect.description>
 
   <!-- EN: Using ability: {0} -->
   <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
@@ -36,12 +36,12 @@
   <!-- EN: mirror image -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 12) max=22 -->
-  <SSP_MirrorImage.label>TODO</SSP_MirrorImage.label>
+  <SSP_MirrorImage.label>image miroir</SSP_MirrorImage.label>
 
   <!-- EN: Summon {count} glass reflections of the caster beside them, with their look, skills and copies of their weapon and clothes. Glass takes {glass} damage, and a reflection struck down shatters. Each takes a core; with one core free, only one comes. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
   <!-- Conserver tels quels : {count} {glass} -->
-  <SSP_MirrorImage.description>TODO</SSP_MirrorImage.description>
+  <SSP_MirrorImage.description>Invoquer {count} reflets de verre du lanceur à ses côtés, avec son apparence, ses compétences et des copies de son arme et de ses vêtements. Le verre subit {glass} des dégâts, et un reflet abattu vole en éclats. Chacun occupe un noyau ; avec un seul noyau libre, un seul vient.</SSP_MirrorImage.description>
 
   <!-- EN: Using ability: {0} -->
   <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
@@ -52,12 +52,12 @@
   <!-- EN: glass shards -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 12) max=22 -->
-  <SSP_GlassShards.label>TODO</SSP_GlassShards.label>
+  <SSP_GlassShards.label>éclats de verre</SSP_GlassShards.label>
 
   <!-- EN: Shatter one of the caster's reflections, anywhere on the map. Every enemy within {radius} cells of it takes {damage} cut damage with 30% armour penetration. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
   <!-- Conserver tels quels : {radius} {damage} -->
-  <SSP_GlassShards.description>TODO</SSP_GlassShards.description>
+  <SSP_GlassShards.description>Briser l'un des reflets du lanceur, n'importe où sur la carte. Chaque ennemi à {radius} cases ou moins subit {damage} dégâts tranchants avec 30 % de pénétration d'armure.</SSP_GlassShards.description>
 
   <!-- EN: Using ability: {0} -->
   <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
@@ -68,11 +68,11 @@
   <!-- EN: hostile reflection -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 18) max=22 -->
-  <SSP_HostileReflection.label>TODO</SSP_HostileReflection.label>
+  <SSP_HostileReflection.label>reflet hostile</SSP_HostileReflection.label>
 
   <!-- EN: A glass reflection of an enemy of flesh steps out beside it and fights for the caster, with its race, look, skills and copies of its weapon and clothes. It takes a core and lasts until dismissed or struck down, when it shatters. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
-  <SSP_HostileReflection.description>TODO</SSP_HostileReflection.description>
+  <SSP_HostileReflection.description>Un reflet de verre d'un ennemi de chair surgit à ses côtés et combat pour le lanceur, avec sa race, son apparence, ses compétences et des copies de son arme et de ses vêtements. Il occupe un noyau et dure jusqu'à ce qu'il soit renvoyé ou abattu ; il vole alors en éclats.</SSP_HostileReflection.description>
 
   <!-- EN: Using ability: {0} -->
   <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
@@ -83,12 +83,12 @@
   <!-- EN: steal reflection -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 16) max=22 -->
-  <SSP_StealReflection.label>TODO</SSP_StealReflection.label>
+  <SSP_StealReflection.label>vol de reflet</SSP_StealReflection.label>
 
   <!-- EN: Take one ability from a pawn for {duration}, chosen at random among those the caster lacks (a psycast, a gene's ability or any other). A psycast of a path the caster has opened can't be stolen; it is theirs to learn. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
   <!-- Conserver tels quels : {duration} -->
-  <SSP_StealReflection.description>TODO</SSP_StealReflection.description>
+  <SSP_StealReflection.description>Prendre une capacité à un personnage pendant {duration}, choisie au hasard parmi celles que le lanceur n'a pas (un pouvoir psychique, la capacité d'un gène ou toute autre). Un pouvoir psychique d'une voie que le lanceur a ouverte ne peut pas être volé : c'est à lui de l'apprendre.</SSP_StealReflection.description>
 
   <!-- EN: Using ability: {0} -->
   <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
@@ -99,12 +99,12 @@
   <!-- EN: vessel -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 6) max=22 -->
-  <SSP_Vessel.label>TODO</SSP_Vessel.label>
+  <SSP_Vessel.label>réceptacle</SSP_Vessel.label>
 
   <!-- EN: A downed enemy within {range} cells becomes the caster's vessel, its will replaced by the caster's reflection. It rises, keeps its gear and fights and follows, but does no work. It takes a core. Let go or struck down, it shatters into glass and its gear falls. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
   <!-- Conserver tels quels : {range} -->
-  <SSP_Vessel.description>TODO</SSP_Vessel.description>
+  <SSP_Vessel.description>Un ennemi à terre à {range} cases ou moins devient le réceptacle du lanceur, sa volonté remplacée par le reflet du lanceur. Il se relève, garde son équipement, combat et suit, mais ne travaille pas. Il occupe un noyau. Relâché ou abattu, il vole en éclats de verre et son équipement tombe au sol.</SSP_Vessel.description>
 
   <!-- EN: Using ability: {0} -->
   <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
@@ -115,12 +115,12 @@
   <!-- EN: mirror prison -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 13) max=22 -->
-  <SSP_MirrorPrison.label>TODO</SSP_MirrorPrison.label>
+  <SSP_MirrorPrison.label>prison de miroir</SSP_MirrorPrison.label>
 
   <!-- EN: A pawn is drawn into a pane of mirror glass for {duration} and held there as a reflection. Then it steps out, stunned for {stun}. Breaking the glass ({hitPoints} hit points) frees it sooner. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
   <!-- Conserver tels quels : {duration} {stun} {hitPoints} -->
-  <SSP_MirrorPrison.description>TODO</SSP_MirrorPrison.description>
+  <SSP_MirrorPrison.description>Un personnage est aspiré dans un panneau de verre de miroir pendant {duration} et y est retenu sous forme de reflet. Il en sort ensuite, étourdi pendant {stun}. Briser le verre ({hitPoints} points de vie) le libère plus tôt.</SSP_MirrorPrison.description>
 
   <!-- EN: Using ability: {0} -->
   <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
@@ -131,12 +131,12 @@
   <!-- EN: shatter -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 7) max=22 -->
-  <SSP_Shatter.label>TODO</SSP_Shatter.label>
+  <SSP_Shatter.label>voler en éclats</SSP_Shatter.label>
 
   <!-- EN: Every reflection and vessel of the caster on the map bursts into glass blades. Every enemy within {radius} cells of each takes {damage} cut damage with 30% armour penetration. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
   <!-- Conserver tels quels : {radius} {damage} -->
-  <SSP_Shatter.description>TODO</SSP_Shatter.description>
+  <SSP_Shatter.description>Chaque reflet et réceptacle du lanceur sur la carte éclate en lames de verre. Chaque ennemi à {radius} cases ou moins de l'un d'eux subit {damage} dégâts tranchants avec 30 % de pénétration d'armure.</SSP_Shatter.description>
 
   <!-- EN: Using ability: {0} -->
   <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
@@ -147,12 +147,12 @@
   <!-- EN: hall of mirrors -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 15) max=22 -->
-  <SSP_HallOfMirrors.label>TODO</SSP_HallOfMirrors.label>
+  <SSP_HallOfMirrors.label>galerie des glaces</SSP_HallOfMirrors.label>
 
   <!-- EN: Every enemy within {radius} cells of a spot goes berserk for {duration}, attacking whoever is near. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
   <!-- Conserver tels quels : {radius} {duration} -->
-  <SSP_HallOfMirrors.description>TODO</SSP_HallOfMirrors.description>
+  <SSP_HallOfMirrors.description>Chaque ennemi à {radius} cases ou moins d'un point est pris de folie furieuse pendant {duration} et attaque quiconque est proche.</SSP_HallOfMirrors.description>
 
   <!-- EN: Using ability: {0} -->
   <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->

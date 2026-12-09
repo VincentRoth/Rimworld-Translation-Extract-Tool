@@ -4,12 +4,12 @@
   <!-- EN: take wing -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 9) max=22 -->
-  <SSP_TakeWing.label>TODO</SSP_TakeWing.label>
+  <SSP_TakeWing.label>prendre son envol</SSP_TakeWing.label>
 
   <!-- EN: The caster flies to any spot of the map they can stand on, over walls, water and pawns, at {speed} cells a second. No one can reach them in flight. They can't land under a thick roof. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
   <!-- Conserver tels quels : {speed} -->
-  <SSP_TakeWing.description>TODO</SSP_TakeWing.description>
+  <SSP_TakeWing.description>Le lanceur vole vers n'importe quel point de la carte où il peut se tenir, par-dessus murs, eau et personnages, à {speed} cases par seconde. Personne ne peut l'atteindre en vol. Il ne peut pas atterrir sous un toit épais.</SSP_TakeWing.description>
 
   <!-- EN: Using ability: {0} -->
   <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
@@ -20,12 +20,12 @@
   <!-- EN: command -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 7) max=22 -->
-  <SSP_Command.label>TODO</SSP_Command.label>
+  <SSP_Command.label>commandement</SSP_Command.label>
 
   <!-- EN: An enemy within {range} cells drops its weapon on a {chance} chance, +{perLevel} per psylink level the caster has over it, times its psychic sensitivity ({max} at most). Regardless, it aims {aim:share} slower, deals {melee:share} less melee damage and moves {move:share} slower for {shaken}. The psychically deaf are immune. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
   <!-- Conserver tels quels : {range} {chance} {perLevel} {max} {aim:share} {melee:share} {move:share} {shaken} -->
-  <SSP_Command.description>TODO</SSP_Command.description>
+  <SSP_Command.description>Un ennemi à {range} cases ou moins lâche son arme avec une probabilité de {chance}, +{perLevel} par niveau de lien psychique du lanceur au-dessus du sien, multipliée par sa sensibilité psychique ({max} au plus). Dans tous les cas, il vise {aim:share} plus lentement, inflige {melee:share} de dégâts en moins au corps à corps et se déplace {move:share} plus lentement pendant {shaken}. Les personnages psychiquement hermétiques sont immunisés.</SSP_Command.description>
 
   <!-- EN: Using ability: {0} -->
   <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
@@ -36,12 +36,12 @@
   <!-- EN: far sight -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 9) max=22 -->
-  <SSP_FarSight.label>TODO</SSP_FarSight.label>
+  <SSP_FarSight.label>vue lointaine</SSP_FarSight.label>
 
   <!-- EN: The caster looks at any spot of the map, through walls and rock. Every cell within {radius} cells of it is revealed, the inside of mountains included, and invisible entities there are seen for 1.5 seconds. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
   <!-- Conserver tels quels : {radius} -->
-  <SSP_FarSight.description>TODO</SSP_FarSight.description>
+  <SSP_FarSight.description>Le lanceur observe n'importe quel point de la carte, à travers murs et roche. Chaque case à {radius} cases ou moins de ce point est révélée, intérieur des montagnes compris, et les entités invisibles qui s'y trouvent sont vues pendant 1,5 seconde.</SSP_FarSight.description>
 
   <!-- EN: Using ability: {0} -->
   <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
@@ -52,12 +52,12 @@
   <!-- EN: hold the line -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 13) max=22 -->
-  <SSP_HoldTheLine.label>TODO</SSP_HoldTheLine.label>
+  <SSP_HoldTheLine.label>tenir bon</SSP_HoldTheLine.label>
 
   <!-- EN: For {duration}, every ally of flesh within {radius} cells of the caster, the caster included, shoots as if {aim} skill levels higher and hits in melee as if {hit} higher, with pain shock threshold +{pain} and mental break threshold -{break}. The psychically deaf are immune. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
   <!-- Conserver tels quels : {duration} {radius} {aim} {hit} {pain} {break} -->
-  <SSP_HoldTheLine.description>TODO</SSP_HoldTheLine.description>
+  <SSP_HoldTheLine.description>Pendant {duration}, chaque allié de chair à {radius} cases ou moins du lanceur, lanceur compris, tire comme s'il avait {aim} niveaux de compétence de plus et frappe au corps à corps comme s'il en avait {hit} de plus, avec un seuil de choc à la douleur de +{pain} et un seuil de crise de nerfs de -{break}. Les personnages psychiquement hermétiques sont immunisés.</SSP_HoldTheLine.description>
 
   <!-- EN: Using ability: {0} -->
   <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
@@ -68,12 +68,12 @@
   <!-- EN: weak scale -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 10) max=22 -->
-  <SSP_WeakScale.label>TODO</SSP_WeakScale.label>
+  <SSP_WeakScale.label>écaille fragile</SSP_WeakScale.label>
 
   <!-- EN: Mark the weak spot of an enemy within {range} cells, seen or not, for {duration}. Every hit on it, from anyone, counts its armour at half and deals {perSize} more damage for each body size above 1, at most {max}. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
   <!-- Conserver tels quels : {range} {duration} {perSize} {max} -->
-  <SSP_WeakScale.description>TODO</SSP_WeakScale.description>
+  <SSP_WeakScale.description>Marquer le point faible d'un ennemi à {range} cases ou moins, visible ou non, pendant {duration}. Chaque coup qu'il reçoit, de qui que ce soit, ne compte son armure qu'à moitié et inflige {perSize} de dégâts en plus par point de taille du corps au-delà de 1, {max} au plus.</SSP_WeakScale.description>
 
   <!-- EN: Using ability: {0} -->
   <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
@@ -84,12 +84,12 @@
   <!-- EN: honest voice -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 12) max=22 -->
-  <SSP_HonestVoice.label>TODO</SSP_HonestVoice.label>
+  <SSP_HonestVoice.label>voix sincère</SSP_HonestVoice.label>
 
   <!-- EN: For {duration}, no one can lie to the caster. Their negotiation ability is +{negotiation}, their trade prices +{trade} better and their social impact +{social}. {cooldown:once.} -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
   <!-- Conserver tels quels : {duration} {negotiation} {trade} {social} {cooldown:once.} -->
-  <SSP_HonestVoice.description>TODO</SSP_HonestVoice.description>
+  <SSP_HonestVoice.description>Pendant {duration}, personne ne peut mentir au lanceur. Ses talents de diplomate augmentent de +{negotiation}, ses prix commerciaux s'améliorent de +{trade} et son impact des discussions de +{social}. {cooldown:once.}</SSP_HonestVoice.description>
 
   <!-- EN: Using ability: {0} -->
   <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
@@ -100,12 +100,12 @@
   <!-- EN: night flight -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 12) max=22 -->
-  <SSP_NightFlight.label>TODO</SSP_NightFlight.label>
+  <SSP_NightFlight.label>vol nocturne</SSP_NightFlight.label>
 
   <!-- EN: The caster flies to a world tile within {tiles} tiles, +{perLevel} per psylink level, at transport pod speed, and lands, visits, trades, attacks or forms a caravan there. They may carry one adjacent ally of body size {size:num} or less, and take off from a caravan. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
   <!-- Conserver tels quels : {tiles} {perLevel} {size:num} -->
-  <SSP_NightFlight.description>TODO</SSP_NightFlight.description>
+  <SSP_NightFlight.description>Le lanceur vole vers une case du monde à {tiles} cases ou moins, +{perLevel} par niveau de lien psychique, à la vitesse d'une capsule de transport, et y atterrit, visite, commerce, attaque ou forme une caravane. Il peut emporter un allié adjacent d'une taille de corps de {size:num} ou moins, et décoller d'une caravane.</SSP_NightFlight.description>
 
   <!-- EN: Using ability: {0} -->
   <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
@@ -116,12 +116,12 @@
   <!-- EN: siren's call -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 12) max=22 -->
-  <SSP_SirensCall.label>TODO</SSP_SirensCall.label>
+  <SSP_SirensCall.label>chant de la sirène</SSP_SirensCall.label>
 
   <!-- EN: Every enemy within {radius} cells of a spot follows a song to a second spot up to {reach} cells from the first, for {lure} times its psychic sensitivity, at most {max}. They don't attack and keep walking when hit. The psychically deaf are immune. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
   <!-- Conserver tels quels : {radius} {reach} {lure} {max} -->
-  <SSP_SirensCall.description>TODO</SSP_SirensCall.description>
+  <SSP_SirensCall.description>Chaque ennemi à {radius} cases ou moins d'un point suit un chant jusqu'à un second point situé à {reach} cases au plus du premier, pendant {lure} multiplié par sa sensibilité psychique, {max} au plus. Il n'attaque pas et continue de marcher quand il est touché. Les personnages psychiquement hermétiques sont immunisés.</SSP_SirensCall.description>
 
   <!-- EN: Using ability: {0} -->
   <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
@@ -132,12 +132,12 @@
   <!-- EN: dragon form -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 11) max=22 -->
-  <SSP_DragonForm.label>TODO</SSP_DragonForm.label>
+  <SSP_DragonForm.label>forme de dragon</SSP_DragonForm.label>
 
   <!-- EN: For {duration}, the caster becomes a dragon with move speed {speed}, damage taken {damage}, pain shock threshold +{pain} and toxic resistance +{toxic}. It never burns, is comfortable from -60 to 60°C, fights with teeth and claws only and sings Dragon Song. Downed, it turns back. {cooldown:once.} -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
   <!-- Conserver tels quels : {duration} {speed} {damage} {pain} {toxic} {cooldown:once.} -->
-  <SSP_DragonForm.description>TODO</SSP_DragonForm.description>
+  <SSP_DragonForm.description>Pendant {duration}, le lanceur devient un dragon avec une vitesse de déplacement de {speed}, des dégâts subis de {damage}, un seuil de choc à la douleur de +{pain} et une résistance à la toxicité de +{toxic}. Il ne brûle jamais, est à son aise de -60 à 60 °C, ne combat qu'avec ses crocs et ses griffes et entonne le Chant du dragon. Mis à terre, il reprend sa forme. {cooldown:once.}</SSP_DragonForm.description>
 
   <!-- EN: Using ability: {0} -->
   <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
@@ -148,12 +148,12 @@
   <!-- EN: fall! -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 5) max=22 -->
-  <SSP_Fall.label>TODO</SSP_Fall.label>
+  <SSP_Fall.label>tombe !</SSP_Fall.label>
 
   <!-- EN: Every enemy within {radius} cells is stunned for {stun} times its psychic sensitivity, at most {max}. One of body size above {size:num} or of a higher psylink level than the caster only staggers. Allies and summons are spared, and the psychically deaf are immune. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
   <!-- Conserver tels quels : {radius} {stun} {max} {size:num} -->
-  <SSP_Fall.description>TODO</SSP_Fall.description>
+  <SSP_Fall.description>Chaque ennemi à {radius} cases ou moins est étourdi pendant {stun} multiplié par sa sensibilité psychique, {max} au plus. Celui dont la taille du corps dépasse {size:num} ou dont le niveau de lien psychique dépasse celui du lanceur vacille seulement. Les alliés et les invocations sont épargnés, et les personnages psychiquement hermétiques sont immunisés.</SSP_Fall.description>
 
   <!-- EN: Using ability: {0} -->
   <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
@@ -164,12 +164,12 @@
   <!-- EN: dragon song -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 11) max=22 -->
-  <SSP_DragonSong.label>TODO</SSP_DragonSong.label>
+  <SSP_DragonSong.label>chant du dragon</SSP_DragonSong.label>
 
   <!-- EN: A song tears down a cone {range} cells long and {angle} degrees wide, dealing {damage} damage no armour stops to every enemy in it. It never hurts allies. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
   <!-- Conserver tels quels : {range} {angle} {damage} -->
-  <SSP_DragonSong.description>TODO</SSP_DragonSong.description>
+  <SSP_DragonSong.description>Un chant déchire un cône de {range} cases de long et {angle} degrés d'ouverture, infligeant {damage} dégâts qu'aucune armure n'arrête à chaque ennemi qui s'y trouve. Il ne blesse jamais les alliés.</SSP_DragonSong.description>
 
   <!-- EN: Using ability: {0} -->
   <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->

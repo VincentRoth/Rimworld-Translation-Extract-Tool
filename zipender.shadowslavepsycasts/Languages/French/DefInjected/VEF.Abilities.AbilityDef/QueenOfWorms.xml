@@ -4,12 +4,12 @@
   <!-- EN: puppet the dead -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 15) max=22 -->
-  <SSP_PuppetTheDead.label>TODO</SSP_PuppetTheDead.label>
+  <SSP_PuppetTheDead.label>marionnette des morts</SSP_PuppetTheDead.label>
 
   <!-- EN: Raise a fresh flesh corpse within {range} cells as the caster's puppet, the pawn itself with its gear and dropped weapon. It takes a core (a summon slot), fights and does simple labour, at home too while the caster travels. Dismissed or downed, it falls dead again. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
   <!-- Conserver tels quels : {range} -->
-  <SSP_PuppetTheDead.description>TODO</SSP_PuppetTheDead.description>
+  <SSP_PuppetTheDead.description>Relever un cadavre de chair frais à {range} cases ou moins en marionnette du lanceur : le personnage lui-même, avec son équipement et l'arme qu'il a lâchée. Elle occupe un noyau (un emplacement d'invocation), combat et accomplit des tâches simples, à la colonie aussi pendant que le lanceur voyage. Renvoyée ou mise à terre, elle retombe morte.</SSP_PuppetTheDead.description>
 
   <!-- EN: Using ability: {0} -->
   <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
@@ -20,12 +20,12 @@
   <!-- EN: blood drop -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 10) max=22 -->
-  <SSP_BloodDrop.label>TODO</SSP_BloodDrop.label>
+  <SSP_BloodDrop.label>goutte de sang</SSP_BloodDrop.label>
 
   <!-- EN: A drop of the caster's blood enters a pawn within range. For {duration} it moves {slow:share} slower and carries the caster's blood, which Blood Puppet needs. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
   <!-- Conserver tels quels : {duration} {slow:share} -->
-  <SSP_BloodDrop.description>TODO</SSP_BloodDrop.description>
+  <SSP_BloodDrop.description>Une goutte du sang du lanceur pénètre un personnage à portée. Pendant {duration}, il se déplace {slow:share} plus lentement et porte le sang du lanceur, nécessaire à Marionnette de sang.</SSP_BloodDrop.description>
 
   <!-- EN: Using ability: {0} -->
   <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
@@ -36,11 +36,11 @@
   <!-- EN: animated blade -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 14) max=22 -->
-  <SSP_AnimatedBlade.label>TODO</SSP_AnimatedBlade.label>
+  <SSP_AnimatedBlade.label>lame animée</SSP_AnimatedBlade.label>
 
   <!-- EN: A melee weapon lying within range rises and flies at the caster's enemies, striking with its own damage and speed. It takes a core. Dismissed or destroyed, it falls to the ground as a weapon again. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
-  <SSP_AnimatedBlade.description>TODO</SSP_AnimatedBlade.description>
+  <SSP_AnimatedBlade.description>Une arme de corps à corps posée à portée s'élève et vole vers les ennemis du lanceur, frappant avec ses propres dégâts et sa propre vitesse. Elle occupe un noyau. Renvoyée ou détruite, elle retombe au sol et redevient une simple arme.</SSP_AnimatedBlade.description>
 
   <!-- EN: Using ability: {0} -->
   <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
@@ -51,12 +51,13 @@
   <!-- EN: rot -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 3) max=22 -->
-  <SSP_Rot.label>TODO</SSP_Rot.label>
+  <!-- Auto (mémoire de traduction, même mod) : à relire -->
+  <SSP_Rot.label>pourri</SSP_Rot.label>
 
   <!-- EN: A pawn of flesh within range starts to rot from within: {damage} damage {interval:every} for {duration}, through any armour. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
   <!-- Conserver tels quels : {damage} {interval:every} {duration} -->
-  <SSP_Rot.description>TODO</SSP_Rot.description>
+  <SSP_Rot.description>Un personnage de chair à portée se met à pourrir de l'intérieur : {damage} dégâts {interval:every} pendant {duration}, à travers toute armure.</SSP_Rot.description>
 
   <!-- EN: Using ability: {0} -->
   <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
@@ -67,12 +68,12 @@
   <!-- EN: domain of the dead -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 18) max=22 -->
-  <SSP_DomainOfTheDead.label>TODO</SSP_DomainOfTheDead.label>
+  <SSP_DomainOfTheDead.label>domaine des morts</SSP_DomainOfTheDead.label>
 
   <!-- EN: For {duration}, any enemy of flesh that dies within {radius} cells of a spot rises as the caster's puppet, while a core is free. A new domain ends the old one. {cooldown:once.} -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
   <!-- Conserver tels quels : {duration} {radius} {cooldown:once.} -->
-  <SSP_DomainOfTheDead.description>TODO</SSP_DomainOfTheDead.description>
+  <SSP_DomainOfTheDead.description>Pendant {duration}, tout ennemi de chair qui meurt à {radius} cases ou moins d'un point se relève en marionnette du lanceur, tant qu'un noyau est libre. Un nouveau domaine met fin à l'ancien. {cooldown:once.}</SSP_DomainOfTheDead.description>
 
   <!-- EN: Using ability: {0} -->
   <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
@@ -83,11 +84,11 @@
   <!-- EN: blood puppet -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 12) max=22 -->
-  <SSP_BloodPuppet.label>TODO</SSP_BloodPuppet.label>
+  <SSP_BloodPuppet.label>marionnette de sang</SSP_BloodPuppet.label>
 
   <!-- EN: A downed pawn carrying the caster's blood (from Blood Drop) gets up as the caster's living puppet. It takes a core, fights and does simple labour. Dismissed, it dies. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
-  <SSP_BloodPuppet.description>TODO</SSP_BloodPuppet.description>
+  <SSP_BloodPuppet.description>Un personnage à terre qui porte le sang du lanceur (par Goutte de sang) se relève en marionnette vivante du lanceur. Elle occupe un noyau, combat et accomplit des tâches simples. Renvoyée, elle meurt.</SSP_BloodPuppet.description>
 
   <!-- EN: Using ability: {0} -->
   <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
@@ -98,12 +99,12 @@
   <!-- EN: queen's court -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 13) max=22 -->
-  <SSP_QueensCourt.label>TODO</SSP_QueensCourt.label>
+  <SSP_QueensCourt.label>cour de la reine</SSP_QueensCourt.label>
 
   <!-- EN: Every puppet of the caster on the map heals {heal} of each wound and strikes {melee:share} harder in melee for {duration}. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
   <!-- Conserver tels quels : {heal} {melee:share} {duration} -->
-  <SSP_QueensCourt.description>TODO</SSP_QueensCourt.description>
+  <SSP_QueensCourt.description>Chaque marionnette du lanceur sur la carte guérit {heal} de chaque blessure et frappe {melee:share} plus fort au corps à corps pendant {duration}.</SSP_QueensCourt.description>
 
   <!-- EN: Using ability: {0} -->
   <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
@@ -114,12 +115,12 @@
   <!-- EN: crimson tide -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 12) max=22 -->
-  <SSP_CrimsonTide.label>TODO</SSP_CrimsonTide.label>
+  <SSP_CrimsonTide.label>marée écarlate</SSP_CrimsonTide.label>
 
   <!-- EN: Teleport the caster to a spot within {range} cells, leaving a trail of blood. Every enemy on the line between takes {damage} cut damage. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
   <!-- Conserver tels quels : {range} {damage} -->
-  <SSP_CrimsonTide.description>TODO</SSP_CrimsonTide.description>
+  <SSP_CrimsonTide.description>Téléporter le lanceur vers un point à {range} cases ou moins en laissant une traînée de sang. Chaque ennemi sur la ligne entre les deux subit {damage} dégâts tranchants.</SSP_CrimsonTide.description>
 
   <!-- EN: Using ability: {0} -->
   <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
@@ -130,12 +131,12 @@
   <!-- EN: procession of the dead -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 22) max=22 -->
-  <SSP_ProcessionOfTheDead.label>TODO</SSP_ProcessionOfTheDead.label>
+  <SSP_ProcessionOfTheDead.label>procession des morts</SSP_ProcessionOfTheDead.label>
 
   <!-- EN: Every fresh flesh corpse within {radius} cells of the caster rises as a puppet for {duration}, without taking a core. Then they fall dead again. {cooldown:once.} -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
   <!-- Conserver tels quels : {radius} {duration} {cooldown:once.} -->
-  <SSP_ProcessionOfTheDead.description>TODO</SSP_ProcessionOfTheDead.description>
+  <SSP_ProcessionOfTheDead.description>Chaque cadavre de chair frais à {radius} cases ou moins du lanceur se relève en marionnette pendant {duration}, sans occuper de noyau. Puis ils retombent morts. {cooldown:once.}</SSP_ProcessionOfTheDead.description>
 
   <!-- EN: Using ability: {0} -->
   <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
