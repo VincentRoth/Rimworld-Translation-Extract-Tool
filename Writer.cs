@@ -21,12 +21,53 @@ public sealed class LanguageWriter
     readonly ContextResolver ctx;
     readonly OfficialFr official;
     readonly Report rep;
-    public int Written, Preserved, Changed, Obsolete, Renamed;
+    public int Written, Preserved, Changed, Obsolete, Renamed, Moved;
     readonly HashSet<string> writtenPaths = new(StringComparer.OrdinalIgnoreCase);
+
+    // Keys produced by this run, by scope ("DefInjected/<Folder>" or "Keyed"), and the translations found in all the
+    // existing files of that scope before anything is written: a key the mod moved to another file (Fray, 09/12/2026)
+    // takes its translation from its former file, which no longer keeps it as OBSOLETE.
+    readonly Dictionary<string, HashSet<string>> produced = new(StringComparer.OrdinalIgnoreCase);
+    readonly Dictionary<string, Dictionary<string, (string path, string inner, string? en, string? review)>> pools = new(StringComparer.OrdinalIgnoreCase);
+
+    static string ScopeOf(string sub, string? folder) => folder == null ? sub : sub + "/" + folder;
+
+    void LoadPool(string scope, string dir, SearchOption depth)
+    {
+        var pool = new Dictionary<string, (string path, string inner, string? en, string? review)>();
+        if (Directory.Exists(dir))
+            foreach (var path in Directory.EnumerateFiles(dir, "*.xml", depth))
+            {
+                var ex = LoadExisting(path);
+                foreach (var kv in ex.Map)
+                    if (!IsPlaceholder(kv.Value.inner) && !pool.ContainsKey(kv.Key))
+                        pool[kv.Key] = (Path.GetFullPath(path), kv.Value.inner, kv.Value.en, ex.Review.TryGetValue(kv.Key, out var rv) ? rv : null);
+            }
+        pools[scope] = pool;
+    }
+
+    /// <summary>Key without translation in its file: take the translation it had in another file of the same scope.</summary>
+    void TakeMoved(Existing existing, string scope, string path, string key)
+    {
+        if (existing.Map.TryGetValue(key, out var cur) && !IsPlaceholder(cur.inner)) return;
+        if (!pools.TryGetValue(scope, out var pool) || !pool.TryGetValue(key, out var p)) return;
+        if (string.Equals(p.path, Path.GetFullPath(path), StringComparison.OrdinalIgnoreCase)) return;
+        existing.Map[key] = (p.inner, p.en);
+        if (p.review != null) existing.Review[key] = p.review;
+        Moved++;
+    }
+
+    /// <summary>Keys of an existing file that this run writes in another file of the same scope (not obsolete).</summary>
+    void AddProducedElsewhere(Existing existing, string scope, HashSet<string> used)
+    {
+        if (!produced.TryGetValue(scope, out var keys)) return;
+        foreach (var k in existing.Map.Keys) if (keys.Contains(k)) used.Add(k);
+    }
 
     /// <summary>
     /// Files of a previous run that this run did not produce (all their keys disappeared): deleted when they only hold
     /// placeholders, otherwise rewritten with their translations as OBSOLETE comments (kept for later runs).
+    /// Keys now written in another file of the same scope are not kept (their translation moved there).
     /// </summary>
     public void CleanOrphans()
     {
@@ -39,23 +80,29 @@ public sealed class LanguageWriter
             {
                 if (writtenPaths.Contains(Path.GetFullPath(path))) continue;
                 var existing = LoadExisting(path);
-                if (existing.Map.Values.All(v => IsPlaceholder(v.inner)))
+                var scope = sub == "Keyed" ? ScopeOf(sub, null) : ScopeOf(sub, Path.GetFileName(Path.GetDirectoryName(path)!));
+                var elsewhere = new HashSet<string>();
+                AddProducedElsewhere(existing, scope, elsewhere);
+                if (existing.Map.Where(kv => !elsewhere.Contains(kv.Key)).All(kv => IsPlaceholder(kv.Value.inner)))
                 {
                     File.Delete(path);
                     var d = Path.GetDirectoryName(path)!;
                     if (!Directory.EnumerateFileSystemEntries(d).Any()) Directory.Delete(d);
-                    rep.Warn($"Fichier plus produit par l'extraction, supprimé (aucune traduction) : {Path.GetRelativePath(opt.OutDir, path)}");
+                    rep.Warn(elsewhere.Count > 0
+                        ? $"Fichier plus produit par l'extraction, supprimé (traductions reprises dans les fichiers où le mod a déplacé ses textes) : {Path.GetRelativePath(opt.OutDir, path)}"
+                        : $"Fichier plus produit par l'extraction, supprimé (aucune traduction) : {Path.GetRelativePath(opt.OutDir, path)}");
                 }
                 else
                 {
                     var sb = Header();
-                    EmitObsolete(sb, existing, new HashSet<string>());
+                    EmitObsolete(sb, existing, elsewhere);
                     Footer(sb);
                     File.WriteAllText(path, sb.ToString(), new UTF8Encoding(true));
                     rep.Warn($"Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : {Path.GetRelativePath(opt.OutDir, path)}");
                 }
             }
         }
+        if (Moved > 0) rep.Warn($"{Moved} traductions reprises d'un autre fichier (textes déplacés par le mod d'un fichier à l'autre)");
     }
 
     public LanguageWriter(WriterOptions opt, ContextResolver ctx, OfficialFr official, Report rep)
@@ -124,7 +171,14 @@ public sealed class LanguageWriter
         {
             var file = e.Origin == targetPackageId ? e.File : "Patches_" + e.File.Replace("Patched_", "");
             return (e.Folder, file);
-        });
+        }).ToList();
+        if (!opt.Fresh)
+            foreach (var f in groups.GroupBy(g => g.Key.Folder))
+            {
+                var scope = ScopeOf("DefInjected", f.Key);
+                produced[scope] = f.SelectMany(g => g.Select(e => e.Key)).ToHashSet();
+                LoadPool(scope, Path.Combine(opt.OutDir, "DefInjected", f.Key), SearchOption.TopDirectoryOnly);
+            }
         foreach (var g in groups)
         {
             var path = Path.Combine(opt.OutDir, "DefInjected", g.Key.Folder, g.Key.file);
@@ -145,6 +199,8 @@ public sealed class LanguageWriter
                             if (legacyEx.Review.TryGetValue(kv.Key, out var rv)) existing.Review[kv.Key] = rv;
                         }
                 }
+            var defScope = ScopeOf("DefInjected", g.Key.Folder);
+            if (!opt.Fresh) foreach (var e in g) TakeMoved(existing, defScope, path, e.Key);
             var used = new HashSet<string>();
             var seenKeys = new HashSet<string>();
             var vanished = Vanished(existing, g.Select(e => e.Key));
@@ -160,6 +216,7 @@ public sealed class LanguageWriter
                 EmitEntry(sb, e.Key, e.Value, e.Items, c, max, isShort, e.Marked, fr, existing,
                     $"{e.DefTypeName}.{e.Path}", soft, e.Prefill);
             }
+            AddProducedElsewhere(existing, defScope, used);
             EmitObsolete(sb, existing, used);
             Footer(sb);
             File.WriteAllText(path, sb.ToString(), new UTF8Encoding(true)); writtenPaths.Add(Path.GetFullPath(path));
@@ -183,12 +240,19 @@ public sealed class LanguageWriter
 
     public void WriteKeyed(List<KeyedEntry> entries)
     {
+        var keyedScope = ScopeOf("Keyed", null);
+        if (!opt.Fresh)
+        {
+            produced[keyedScope] = entries.Select(k => k.Key).ToHashSet();
+            LoadPool(keyedScope, Path.Combine(opt.OutDir, "Keyed"), SearchOption.AllDirectories);
+        }
         foreach (var g in entries.GroupBy(k => k.File))
         {
             var path = Path.Combine(opt.OutDir, "Keyed", g.Key);
             Directory.CreateDirectory(Path.GetDirectoryName(path)!);
             var sb = Header();
             var existing = opt.Fresh ? new Existing() : LoadExisting(path);
+            if (!opt.Fresh) foreach (var k in g) TakeMoved(existing, keyedScope, path, k.Key);
             var used = new HashSet<string>();
             var vanished = Vanished(existing, g.Select(k => k.Key));
             foreach (var k in g)
@@ -204,6 +268,7 @@ public sealed class LanguageWriter
                 EmitEntry(sb, k.Key, k.Value, null, ctxText, max, isShort, true, fr, existing,
                     k.Usages.Count > 0 ? string.Join("; ", k.Usages.Take(3)) : null);
             }
+            AddProducedElsewhere(existing, keyedScope, used);
             EmitObsolete(sb, existing, used);
             Footer(sb);
             File.WriteAllText(path, sb.ToString(), new UTF8Encoding(true)); writtenPaths.Add(Path.GetFullPath(path));

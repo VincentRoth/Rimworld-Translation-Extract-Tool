@@ -42,10 +42,10 @@ $rq = [string][char]0x00BB   # closing French quote
 # {symbols}, [symbols], URLs and mod names ending in "!" are replaced by numbered markers (private-use char)
 # while the text is changed. A name written with the space already added ("Aquariums !") is put back as the mod spells it.
 $mark = [string][char]0xE000
-$properNames = @('Aquariums!', 'Biomes!')
+$properNames = @('Aquariums!', 'Biomes!', 'Achtung!', 'Finish It!', 'Open The Windows!')
 $properNamesPattern = ($properNames | ForEach-Object { [regex]::Escape($_.TrimEnd('!')) + '[   ]?!' }) -join '|'
 function Protect([string]$s, [System.Collections.Generic.List[string]]$tokens) {
-    $s = [regex]::Replace($s, $properNamesPattern, { param($m) return ($m.Value -replace '[   ]', '') })
+    $s = [regex]::Replace($s, $properNamesPattern, { param($m) return ($m.Value -replace '[   ]!$', '!') })
     return [regex]::Replace($s, ('\{[^{}]*\}|\[[^\[\]]*\]|https?://\S+|' + $properNamesPattern), {
         param($m) $tokens.Add($m.Value); return $mark + ($tokens.Count - 1) + $mark
     })
