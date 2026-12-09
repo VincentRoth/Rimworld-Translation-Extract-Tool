@@ -1,0 +1,88 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Everyone -->
+  <NJA_Everyone>Tout le monde</NJA_Everyone>
+
+  <!-- EN: No Job Authors -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <NJA_SettingsCategory>No Job Authors</NJA_SettingsCategory>
+
+  <!-- EN: Beta Features -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <NJA_Settings_BetaFeatures>Fonctions en bêta</NJA_Settings_BetaFeatures>
+
+  <!-- EN: Force-finish unfinished items before starting new crafts -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~75 car. (EN: 56) max=75 -->
+  <NJA_Settings_ForceFinishUnfinishedFirst_Label>Finir les objets inachevés avant d'en commencer d'autres</NJA_Settings_ForceFinishUnfinishedFirst_Label>
+
+  <!-- EN: When enabled, pawns will finish any existing unfinished item matching a recipe before starting a brand-new craft of that type. -->
+  <!-- Contexte: Infobulle -->
+  <NJA_Settings_ForceFinishUnfinishedFirst_Tooltip>Si l'option est active, les colons finissent tout objet inachevé d'une recette avant d'en commencer un nouveau du même type.</NJA_Settings_ForceFinishUnfinishedFirst_Tooltip>
+
+  <!-- EN: Enable Finish It! compatibility -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~43 car. (EN: 31) max=43 -->
+  <NJA_Settings_EnableFinishItCompat_Label>Activer la compatibilité avec Finish It!</NJA_Settings_EnableFinishItCompat_Label>
+
+  <!-- EN: When enabled, the Finish It! gizmo is rerouted through a compatibility shim so it can still assign a pawn even though No Job Authors suppresses creator ownership. -->
+  <!-- Contexte: Infobulle -->
+  <NJA_Settings_EnableFinishItCompat_Tooltip>Si l'option est active, le bouton de Finish It! passe par une couche de compatibilité, pour qu'il puisse encore désigner un colon alors que No Job Authors retire l'auteur des objets.</NJA_Settings_EnableFinishItCompat_Tooltip>
+
+  <!-- EN: Enable Achtung! compatibility -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~40 car. (EN: 29) max=40 -->
+  <NJA_Settings_EnableAchtungCompat_Label>Activer la compatibilité avec Achtung!</NJA_Settings_EnableAchtungCompat_Label>
+
+  <!-- EN: When enabled, unfinished items already targeted by another pawn's Achtung! forced job are skipped to reduce forced-job stealing. -->
+  <!-- Contexte: Infobulle -->
+  <NJA_Settings_EnableAchtungCompat_Tooltip>Si l'option est active, les objets inachevés déjà visés par le travail forcé d'Achtung! d'un autre colon sont ignorés, pour éviter qu'on se vole ces travaux.</NJA_Settings_EnableAchtungCompat_Tooltip>
+
+  <!-- EN: Enable Life Lessons compatibility diagnostics -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~61 car. (EN: 45) max=61 -->
+  <NJA_Settings_EnableLifeLessonsCompat_Label>Activer le diagnostic de compatibilité avec Life Lessons</NJA_Settings_EnableLifeLessonsCompat_Label>
+
+  <!-- EN: When enabled, debug builds log Life Lessons proficiency checks on unfinished-bill paths. -->
+  <!-- Contexte: Infobulle -->
+  <NJA_Settings_EnableLifeLessonsCompat_Tooltip>Si l'option est active, les versions de débogage notent dans le journal les contrôles de compétence de Life Lessons sur les tâches à objet inachevé.</NJA_Settings_EnableLifeLessonsCompat_Tooltip>
+
+  <!-- EN: Enable VPE compatibility diagnostics -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~49 car. (EN: 36) max=49 -->
+  <NJA_Settings_EnableVpeCompat_Label>Activer le diagnostic de compatibilité avec VPE</NJA_Settings_EnableVpeCompat_Label>
+
+  <!-- EN: When enabled, debug builds log VPE Craft Timeskip interactions with unfinished items. -->
+  <!-- Contexte: Infobulle -->
+  <NJA_Settings_EnableVpeCompat_Tooltip>Si l'option est active, les versions de débogage notent dans le journal les effets de Craft Timeskip de VPE sur les objets inachevés.</NJA_Settings_EnableVpeCompat_Tooltip>
+
+  <!-- EN: Only apply to non-quality items -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~43 car. (EN: 31) max=43 -->
+  <NJA_Settings_OnlyApplyToNonQualityItems_Label>Seulement pour les objets sans qualité</NJA_Settings_OnlyApplyToNonQualityItems_Label>
+
+  <!-- EN: When enabled, quality-sensitive recipes keep vanilla author/worker behavior. -->
+  <!-- Contexte: Infobulle -->
+  <NJA_Settings_OnlyApplyToNonQualityItems_Tooltip>Si l'option est active, les recettes qui donnent une qualité gardent le comportement d'origine pour l'auteur et l'artisan.</NJA_Settings_OnlyApplyToNonQualityItems_Tooltip>
+
+  <!-- EN: Block unfinished items in storage -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~45 car. (EN: 33) max=45 -->
+  <NJA_Settings_PreventUnfinishedInStockpiles_Label>Refuser les objets inachevés dans le stockage</NJA_Settings_PreventUnfinishedInStockpiles_Label>
+
+  <!-- EN: When enabled, storage buildings reject unfinished items going forward. This does not automatically uncheck any existing storage filter entries; use the button below to clean those up. -->
+  <!-- Contexte: Infobulle -->
+  <NJA_Settings_PreventUnfinishedInStockpiles_Tooltip>Si l'option est active, les zones et bâtiments de stockage refusent désormais les objets inachevés. Les filtres de stockage existants ne sont pas modifiés : le bouton ci-dessous les met à jour.</NJA_Settings_PreventUnfinishedInStockpiles_Tooltip>
+
+  <!-- EN: Clean current storage filters -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~40 car. (EN: 29) max=40 -->
+  <NJA_Settings_RemoveUnfinishedFromStockpileFilters_Button>Nettoyer les filtres de stockage</NJA_Settings_RemoveUnfinishedFromStockpileFilters_Button>
+
+  <!-- EN: Updated {0} storage filters to disallow unfinished items. -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <NJA_Settings_RemoveUnfinishedFromStockpileFilters_Result>{0} filtres de stockage mis à jour pour refuser les objets inachevés.</NJA_Settings_RemoveUnfinishedFromStockpileFilters_Result>
+
+</LanguageData>

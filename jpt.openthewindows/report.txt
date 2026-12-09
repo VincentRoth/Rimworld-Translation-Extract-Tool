@@ -1,0 +1,33 @@
+﻿Mod : [JPT] Open The Windows [jpt.openthewindows]  — version jeu 1.7
+Entrées defs : 14, Keyed : 43
+Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 2
+Note :   touché : ReBuild: Doors and Corners [rebuild.cotr.doorsandcorners] (2 def(s), xpath : RB_Make_GlassFromChunks)
+Note :   touché : Replace Stuff - Continued [memegoddess.replacestuff] (1 def(s), patche aussi Cooler, Vent)
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
+Note : Defs du mod : 14 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
+Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
+Note :   aucune clé modifiée sur les defs des mods touchés
+Note : ATTENTION traduction déjà fournie par le mod. Le mod embarque déjà une traduction (French) : 14 clés defs + 43 Keyed. Couverture des textes extraits : 57/57 (100 %) ; défs probablement couvertes par d'anciennes clés indexées : 0 ; manquantes : 0.
+Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
+
+== Entrées par type de def ==
+    12  ThingDef
+     2  ResearchProjectDef
+
+== Traduction déjà fournie par le mod ==
+  Le mod embarque déjà une traduction (French) : 14 clés defs + 43 Keyed. Couverture des textes extraits : 57/57 (100 %) ; défs probablement couvertes par d'anciennes clés indexées : 0 ; manquantes : 0.
+  Anciennes clés indexées dans la traduction du mod : 0 (le jeu les accepte, mais elles ne suivent pas les noms de handle actuels).
+  Clés du mod ne correspondant à aucune entrée extraite (obsolètes ou noms différents) : 0
+  Entrées extraites sans traduction dans le mod : 0 defs, 0 Keyed
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  ReBuild: Doors and Corners/Options_Patches_Doors.xml: ModSettingsFramework.PatchOperationModOption
+  ReBuild: Doors and Corners/Options_Patches_Floor.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/TerrainDef[@Name="RB_TileGrateMetalBase" or defName="RB_SterileGrateTile"]/pathCost
+  ReBuild: Doors and Corners/Options_Patches_Walls.xml: ModSettingsFramework.PatchOperationRadioButtons
+  ReBuild: Doors and Corners/Options_Patches_Walls.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/ThingDef[defName="RB_OverwallArmor"]/statBases/MaxHitPoints
+  ReBuild: Doors and Corners/Options_Patches_Walls.xml: ReBuildDoorsAndCorners.ReBuild_DiagonalWallToggles
+  ReBuild: Doors and Corners/Anomaly-Toggleable-Patches.xml: ModSettingsFramework.PatchOperationModOption
+
+== Types de def introuvables (DLL absente ?) ==
+  Replace_Stuff.InterchangeableItems (mod memegoddess.replacestuff) : type introuvable, repli sur les champs usuels

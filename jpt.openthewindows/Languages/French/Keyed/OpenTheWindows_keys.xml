@@ -1,0 +1,167 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Closed -->
+  <ClosedWindow>Fermée</ClosedWindow>
+
+  <!-- EN: Closed by emergency -->
+  <EmergencyClosed>Fermée par l'alerte</EmergencyClosed>
+
+  <!-- EN: , but venting. -->
+  <butVenting>, mais aérée.</butVenting>
+
+  <!-- EN: Sealed -->
+  <notVenting>Étanche</notVenting>
+
+  <!-- EN: Facing {0}. -->
+  <!-- Conserver tels quels : {0} -->
+  <Facing>Orientée vers {0}.</Facing>
+
+  <!-- EN: Landscape to the {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <LandscapeToThe>Paysage vers {0}</LandscapeToThe>
+
+  <!-- EN: Cannot determine which side is exterior. -->
+  <cantDetermineSides>Impossible de déterminer quel côté donne sur l'extérieur.</cantDetermineSides>
+
+  <!-- EN: A colonist will come to perform the task. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~56 car. (EN: 41) max=56 -->
+  <ManualCommandNote>Un colon viendra s'en charger.</ManualCommandNote>
+
+  <!-- EN: Designate Open/Close -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <CommandDesignateOpenCloseWindowLabel>Ouvrir ou fermer</CommandDesignateOpenCloseWindowLabel>
+
+  <!-- EN: Designate this window to be open or closed. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~58 car. (EN: 43) max=58 -->
+  <CommandDesignateOpenCloseWindowDesc>Désigner cette fenêtre pour qu'on l'ouvre ou la ferme.</CommandDesignateOpenCloseWindowDesc>
+
+  <!-- EN: Allow Light -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <CommandOpenCloseWindowLightLabel>Lumière</CommandOpenCloseWindowLightLabel>
+
+  <!-- EN: Allow or block light to pass through the window. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~65 car. (EN: 48) max=65 -->
+  <CommandOpenCloseWindowLightDesc>Laisser passer ou bloquer la lumière à travers la fenêtre.</CommandOpenCloseWindowLightDesc>
+
+  <!-- EN: Allow Air -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <CommandOpenCloseWindowVentLabel>Air</CommandOpenCloseWindowVentLabel>
+
+  <!-- EN: Allow or block air to pass through the window. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~62 car. (EN: 46) max=62 -->
+  <CommandOpenCloseWindowVentDesc>Laisser passer ou bloquer l'air à travers la fenêtre.</CommandOpenCloseWindowVentDesc>
+
+  <!-- EN: Automatic ventilation -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <CommandAutoVentilation>Aération automatique</CommandAutoVentilation>
+
+  <!-- EN: Mark the window for opening or closing when room temperature becomes uncomfortable. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~110 car. (EN: 83) max=110 -->
+  <CommandAutoVentilationDesc>Ouvrir ou fermer la fenêtre quand la température de la pièce devient inconfortable.</CommandAutoVentilationDesc>
+
+  <!-- EN: Following automatic ventilation parameters. -->
+  <DisabledForAutoVentilation>Suit les réglages de l'aération automatique.</DisabledForAutoVentilation>
+
+  <!-- EN: Tracking temperature. -->
+  <TrackingTemperature>Surveille la température.</TrackingTemperature>
+
+  <!-- EN: Waiting for temperature to equalize. -->
+  <WaitingTemperatureNormalization>Attend que la température s'équilibre.</WaitingTemperatureNormalization>
+
+  <!-- EN: Adjacent room is unroofed, can't track temperature. -->
+  <CantTrackTemperature>La pièce voisine n'a pas de toit : impossible de surveiller la température.</CantTrackTemperature>
+
+  <!-- EN: Close on emergency -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <CommandCloseOnEmergency>Fermer en cas d'alerte</CommandCloseOnEmergency>
+
+  <!-- EN: Mark the window for closing when the emergency alarm is activated. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~88 car. (EN: 66) max=88 -->
+  <CommandCloseOnEmergencyDesc>Fermer la fenêtre quand l'alarme d'urgence est déclenchée.</CommandCloseOnEmergencyDesc>
+
+  <!-- EN: Normal operation disabled during emergency. -->
+  <DisabledByEmergency>Fonctionnement normal suspendu pendant l'alerte.</DisabledByEmergency>
+
+  <!-- EN: Show natural light. -->
+  <NaturalLightMap>Afficher la lumière naturelle.</NaturalLightMap>
+
+  <!-- EN: Open The Windows! -->
+  <OpenTheWindows>Open The Windows!</OpenTheWindows>
+
+  <!-- EN: Outdoors need acceleration -->
+  <IndoorsNoNaturalLightPenalty>Accélération du besoin d'extérieur</IndoorsNoNaturalLightPenalty>
+
+  <!-- EN: Multiplies the outdoors level degradation when the pawn is indoors but not under a window. -->
+  <!-- Contexte: Description / infobulle -->
+  <IndoorsNoNaturalLightPenaltyDesc>Multiplie la baisse du besoin d'extérieur quand le colon est à l'intérieur sans être sous une fenêtre.</IndoorsNoNaturalLightPenaltyDesc>
+
+  <!-- EN: Light transmission through windows -->
+  <LightTransmission>Lumière transmise par les fenêtres</LightTransmission>
+
+  <!-- EN: including devices on the ceiling -->
+  <LightTransmissionIncludesRoofs>y compris les appareils au plafond</LightTransmissionIncludesRoofs>
+
+  <!-- EN: Amount of exterior light that manages to cross glass and framings. Real world values are around 90%. -->
+  <!-- Contexte: Description / infobulle -->
+  <LightTransmissionDesc>Part de la lumière extérieure qui traverse le verre et les montants. Dans la réalité, elle est d'environ 90 %.</LightTransmissionDesc>
+
+  <!-- EN: Comfortable temperature range (°C) -->
+  <ComfortableTemperature>Plage de température confortable (°C)</ComfortableTemperature>
+
+  <!-- EN: The desired temperature range for the auto-ventilation function. The default is what the game considers the human comfort zone. -->
+  <!-- Contexte: Description / infobulle -->
+  <ComfortableTemperatureDesc>Plage de température visée par l'aération automatique. Par défaut, celle que le jeu considère comme confortable pour un humain.</ComfortableTemperatureDesc>
+
+  <!-- EN: Beauty sensitivity reduction -->
+  <BeautySensitivityReduction>Réduction de la sensibilité à la beauté</BeautySensitivityReduction>
+
+  <!-- EN: Numbs the pawns' sensitivity to beauty to compensate for the amount added by "Nature is Beautiful" and captured by the windows. -->
+  <!-- Contexte: Description / infobulle -->
+  <BeautySensitivityReductionDesc>Atténue la sensibilité des colons à la beauté, pour compenser celle qu'ajoute « Nature is Beautiful » et que captent les fenêtres.</BeautySensitivityReductionDesc>
+
+  <!-- EN: Add beauty from buildings when calculating a window's view. -->
+  <BeautyFromBuildings>Compter la beauté des bâtiments dans la vue d'une fenêtre.</BeautyFromBuildings>
+
+  <!-- EN: If checked, beauty from buildings in view (including sculptures) will also be added to the window beauty stat, alongside plants and other items. -->
+  <!-- Contexte: Description / infobulle -->
+  <BeautyFromBuildingsDesc>Si la case est cochée, la beauté des bâtiments visibles (sculptures comprises) s'ajoute aussi à la beauté de la fenêtre, avec celle des plantes et des autres objets.</BeautyFromBuildingsDesc>
+
+  <!-- EN: Tweak the walls graphics -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <LinkOptionsLabel>Ajuster le dessin des murs</LinkOptionsLabel>
+
+  <!-- EN: requires a restart -->
+  <RequiresRestart>redémarrage nécessaire</RequiresRestart>
+
+  <!-- EN: Link with the windows -->
+  <LinkWindowsAndWalls>Raccorder aux fenêtres</LinkWindowsAndWalls>
+
+  <!-- EN: Link with vents & coolers -->
+  <LinkVentsAndWalls>Raccorder aux ventilations et climatiseurs</LinkVentsAndWalls>
+
+  <!-- EN: Link with vents, coolers & refrigerators -->
+  <LinkFridgesAndWalls>Raccorder aux ventilations, climatiseurs et réfrigérateurs</LinkFridgesAndWalls>
+
+  <!-- EN: <i>Better Pawn Control</i> integration -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : <i> </i> -->
+  <!-- Limite: ~52 car. (EN: 38) max=52 -->
+  <AlarmOptionsLabel>Intégration de &lt;i&gt;Better Pawn Control&lt;/i&gt;</AlarmOptionsLabel>
+
+  <!-- EN: Windows close on emergency by default -->
+  <AlarmReactDefault>Les fenêtres se ferment en cas d'alerte par défaut</AlarmReactDefault>
+
+</LanguageData>
