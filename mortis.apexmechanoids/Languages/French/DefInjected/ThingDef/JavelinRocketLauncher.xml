@@ -4,45 +4,47 @@
   <!-- EN: javelin rocket launcher -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <APM_Gun_JavelinRocketLauncher.label>TODO</APM_Gun_JavelinRocketLauncher.label>
+  <APM_Gun_JavelinRocketLauncher.label>lance-roquettes javelot</APM_Gun_JavelinRocketLauncher.label>
 
   <!-- EN: A mechanoid guided missile rack. Each rocket clears the tube on a fixed heading before its seeker takes over, so the launcher cannot engage anything standing close enough to be overflown before the missile has turned. The seeker logs the damage profile of every creature and machine it opens up, and each rocket that finds the same one again is fused to bite deeper than the last. Structures give it nothing to read, and are hit at a flat rate. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <APM_Gun_JavelinRocketLauncher.description>TODO</APM_Gun_JavelinRocketLauncher.description>
+  <APM_Gun_JavelinRocketLauncher.description>Un lanceur de missiles guidés mécanoïde. Chaque roquette quitte le tube sur un cap fixe avant que son autodirecteur ne prenne le relais : le lanceur ne peut donc pas viser une cible assez proche pour être survolée avant que le missile ait viré. L'autodirecteur enregistre le profil de dégâts de chaque créature et machine qu'il entame, et chaque roquette qui retrouve la même cible frappe plus fort que la précédente. Les structures ne lui apprennent rien et subissent des dégâts fixes.</APM_Gun_JavelinRocketLauncher.description>
 
   <!-- EN: stock -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
-  <APM_Gun_JavelinRocketLauncher.tools.stock.label>TODO</APM_Gun_JavelinRocketLauncher.tools.stock.label>
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <APM_Gun_JavelinRocketLauncher.tools.stock.label>crosse</APM_Gun_JavelinRocketLauncher.tools.stock.label>
 
   <!-- EN: barrel -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <APM_Gun_JavelinRocketLauncher.tools.barrel.label>TODO</APM_Gun_JavelinRocketLauncher.tools.barrel.label>
+  <!-- Auto (officiel) : à relire -->
+  <APM_Gun_JavelinRocketLauncher.tools.barrel.label>canon</APM_Gun_JavelinRocketLauncher.tools.barrel.label>
 
   <!-- EN: javelin rocket launcher -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~32 car. (EN: 23) max=32 -->
-  <APM_Gun_JavelinRocketLauncher.verbs.Verb_ShootJavelin.label>TODO</APM_Gun_JavelinRocketLauncher.verbs.Verb_ShootJavelin.label>
+  <APM_Gun_JavelinRocketLauncher.verbs.Verb_ShootJavelin.label>lance-roquettes javelot</APM_Gun_JavelinRocketLauncher.verbs.Verb_ShootJavelin.label>
 
   <!-- EN: javelin missile -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
-  <APM_Proj_JavelinMissile.label>TODO</APM_Proj_JavelinMissile.label>
+  <APM_Proj_JavelinMissile.label>missile javelot</APM_Proj_JavelinMissile.label>
 
   <!-- EN: javelin incendiary missile -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
-  <APM_Proj_JavelinMissile_Incendiary.label>TODO</APM_Proj_JavelinMissile_Incendiary.label>
+  <APM_Proj_JavelinMissile_Incendiary.label>missile javelot incendiaire</APM_Proj_JavelinMissile_Incendiary.label>
 
   <!-- EN: javelin high-explosive missile -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
-  <APM_Proj_JavelinMissile_HighExplosive.label>TODO</APM_Proj_JavelinMissile_HighExplosive.label>
+  <APM_Proj_JavelinMissile_HighExplosive.label>missile javelot explosif</APM_Proj_JavelinMissile_HighExplosive.label>
 
   <!-- EN: javelin EMP missile -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
-  <APM_Proj_JavelinMissile_EMP.label>TODO</APM_Proj_JavelinMissile_EMP.label>
+  <APM_Proj_JavelinMissile_EMP.label>missile javelot IEM</APM_Proj_JavelinMissile_EMP.label>
 
 </LanguageData>
