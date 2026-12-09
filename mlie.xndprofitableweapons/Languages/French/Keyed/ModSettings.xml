@@ -7,6 +7,7 @@
 
   <!-- EN: Installed mod-version: {0} -->
   <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : mlie.tendingtakestime) : à relire -->
   <xnd.CurrentModVersion>Version du mod installée : {0}</xnd.CurrentModVersion>
 
   <!-- EN: Flag inventory weapons -->
@@ -15,7 +16,7 @@
 
   <!-- EN: If enabled, weapons dropped from non-player pawn inventories (e.g. combat suppliers) will be marked as 'looted'. -->
   <!-- Contexte: Infobulle -->
-  <SettingFlagInventoryWeaponsToolTip>Si activé, les armes lâchées par les inventaires des personnages hors joueur (par ex. les fournisseurs militaires) sont marquées comme « usagées ».</SettingFlagInventoryWeaponsToolTip>
+  <SettingFlagInventoryWeaponsToolTip>Si activé, les armes lâchées par l'inventaire d'un colon qui n'est pas au joueur (fournisseurs de combat, par exemple) sont marquées comme usagées.</SettingFlagInventoryWeaponsToolTip>
 
   <!-- EN: Flag well-used weapons -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
@@ -23,15 +24,15 @@
 
   <!-- EN: If enabled, weapons will be marked as 'looted' after a total of 20 full bursts and melee attacks. -->
   <!-- Contexte: Infobulle -->
-  <SettingFlagWellUsedWeaponsToolTip>Si activé, les armes sont marquées comme « usagées » après un total de 20 rafales complètes et attaques de mêlée.</SettingFlagWellUsedWeaponsToolTip>
+  <SettingFlagWellUsedWeaponsToolTip>Si activé, les armes sont marquées comme usagées après 20 rafales complètes et attaques au corps à corps au total.</SettingFlagWellUsedWeaponsToolTip>
 
   <!-- EN: Non-looted sell price multiplier -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
-  <SettingNonLootedSellMult>Multiplicateur du prix de vente des armes non usagées</SettingNonLootedSellMult>
+  <SettingNonLootedSellMult>Multiplicateur du prix de vente des armes neuves</SettingNonLootedSellMult>
 
   <!-- EN: Note: Requires restart for changes to take effect -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
-  <SettingNonLootedSellMultNote>Remarque : redémarrage nécessaire pour appliquer les changements</SettingNonLootedSellMultNote>
+  <SettingNonLootedSellMultNote>Remarque : un redémarrage est nécessaire pour appliquer les changements</SettingNonLootedSellMultNote>
 
   <!-- EN: Looted sell price multiplier -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
@@ -40,23 +41,23 @@
   <!-- EN: Note: This is applied as a multiplier of the non-looted sell price multiplier. Current looted sell price multiplier: {0} -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
   <!-- Conserver tels quels : {0} -->
-  <SettingLootedSellMultNote>Remarque : il s'applique en plus du multiplicateur des armes non usagées. Multiplicateur actuel des armes usagées : {0}</SettingLootedSellMultNote>
+  <SettingLootedSellMultNote>Remarque : il s'applique en plus du multiplicateur des armes neuves. Multiplicateur actuel du prix de vente des armes usagées : {0}</SettingLootedSellMultNote>
 
   <!-- EN: MendAndRecycle is currently not active. -->
   <MendingIsNotActive>MendAndRecycle n'est pas actif.</MendingIsNotActive>
 
   <!-- EN: Remove 'looted' tag from mended weapons -->
-  <MendingRemoveLootedFlag>Retirer la marque « usagée » des armes réparées</MendingRemoveLootedFlag>
+  <MendingRemoveLootedFlag>Retirer la marque « usagée » des armes raccommodées</MendingRemoveLootedFlag>
 
   <!-- EN: When a weapon gets mended at a mending station, its 'looted' tag will be removed in a similar fashion to tainted apparel. -->
   <!-- Contexte: Infobulle -->
-  <MendingRemoveLootedFlagToolTip>Quand une arme est réparée à un poste de réparation, sa marque « usagée » est retirée, comme pour les vêtements portés par un mort.</MendingRemoveLootedFlagToolTip>
+  <MendingRemoveLootedFlagToolTip>Quand une arme est raccommodée à un poste de raccommodage, sa marque « usagée » est retirée, comme pour les habits souillés.</MendingRemoveLootedFlagToolTip>
 
   <!-- EN: Nano Repair Tech is currently not active. -->
   <NanoRepairTechIsNotActive>Nano Repair Tech n'est pas actif.</NanoRepairTechIsNotActive>
 
   <!-- EN: When a weapon gets mended by nano repairing furniture, its 'looted' tag will be removed in a similar fashion to tainted apparel. -->
   <!-- Contexte: Infobulle -->
-  <NanoRepairTechRemoveLootedFlagToolTip>Quand une arme est réparée par un meuble de nanoréparation, sa marque « usagée » est retirée, comme pour les vêtements portés par un mort.</NanoRepairTechRemoveLootedFlagToolTip>
+  <NanoRepairTechRemoveLootedFlagToolTip>Quand une arme est réparée par un meuble de nanoréparation, sa marque « usagée » est retirée, comme pour les habits souillés.</NanoRepairTechRemoveLootedFlagToolTip>
 
 </LanguageData>

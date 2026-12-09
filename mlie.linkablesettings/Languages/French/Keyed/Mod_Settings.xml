@@ -9,11 +9,11 @@
   <!-- EN: Manual config reset -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Limite: ~27 car. (EN: 19) max=27 -->
-  <LiSe.resetall.label>Réinitialiser</LiSe.resetall.label>
+  <LiSe.resetall.label>Réinitialiser la config.</LiSe.resetall.label>
 
   <!-- EN: Reset all custom settings -->
   <!-- Contexte: Infobulle -->
-  <LiSe.resetall.tooltip>Réinitialise tous les réglages personnalisés</LiSe.resetall.tooltip>
+  <LiSe.resetall.tooltip>Réinitialiser tous les réglages personnalisés</LiSe.resetall.tooltip>
 
   <!-- EN: Reset all -->
   <!-- Contexte: Texte de bouton - TRÈS court -->
@@ -33,7 +33,7 @@
 
   <!-- EN: All custom settings will be removed and replaced with the vanilla settings -->
   <!-- Contexte: Dialogue de confirmation -->
-  <LiSe.resetall.confirm>Tous les réglages personnalisés seront supprimés et remplacés par les réglages du jeu de base</LiSe.resetall.confirm>
+  <LiSe.resetall.confirm>Tous les réglages personnalisés seront supprimés et remplacés par ceux du jeu de base</LiSe.resetall.confirm>
 
   <!-- EN: Enable verbose logging -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
@@ -48,6 +48,7 @@
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Conserver tels quels : {0} -->
   <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <!-- Auto (mémoire de traduction, autre mod : mlie.tendingtakestime) : à relire -->
   <LiSe.version.label>Version du mod installée : {0}</LiSe.version.label>
 
   <!-- EN: Error, could not find {0} in the database -->
@@ -57,11 +58,11 @@
   <!-- EN: Linktype -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Limite: ~13 car. (EN: 8) max=13 -->
-  <LiSe.linktype.label>Type de lien</LiSe.linktype.label>
+  <LiSe.linktype.label>Liaison</LiSe.linktype.label>
 
   <!-- EN: The type of link the facility should use -->
   <!-- Contexte: Description / infobulle -->
-  <LiSe.linktype.description>Le type de lien que l'installation doit utiliser</LiSe.linktype.description>
+  <LiSe.linktype.description>Type de liaison de l'annexe</LiSe.linktype.description>
 
   <!-- EN: Range: {0} -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
@@ -72,7 +73,7 @@
 
   <!-- EN: The range to be used when selecting range or room above -->
   <!-- Contexte: Description / infobulle -->
-  <LiSe.linkrange.description>La portée à utiliser quand « À portée » ou « Même pièce » est choisi ci-dessus</LiSe.linkrange.description>
+  <LiSe.linkrange.description>Portée utilisée par les options de portée ou de pièce ci-dessus</LiSe.linkrange.description>
 
   <!-- EN: Amount: {0} -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
@@ -82,7 +83,7 @@
 
   <!-- EN: The amount that can be linked to the same building -->
   <!-- Contexte: Description / infobulle -->
-  <LiSe.linkamount.description>Le nombre d'installations qui peuvent être liées à un même bâtiment</LiSe.linkamount.description>
+  <LiSe.linkamount.description>Nombre d'annexes qui peuvent être reliées au même bâtiment</LiSe.linkamount.description>
 
   <!-- EN: In range -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
@@ -91,7 +92,7 @@
 
   <!-- EN: Active when in range defined below -->
   <!-- Contexte: Description / infobulle -->
-  <LiSe.range.description>Active quand elle est dans la portée définie ci-dessous</LiSe.range.description>
+  <LiSe.range.description>Active à la portée définie ci-dessous</LiSe.range.description>
 
   <!-- EN: In same room -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
@@ -105,11 +106,11 @@
   <!-- EN: Link through walls -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Limite: ~26 car. (EN: 18) max=26 -->
-  <LiSe.ignorewalls.label>Lier à travers les murs</LiSe.ignorewalls.label>
+  <LiSe.ignorewalls.label>À travers les murs</LiSe.ignorewalls.label>
 
   <!-- EN: Will link when within range regardless of what is in between -->
   <!-- Contexte: Description / infobulle -->
-  <LiSe.ignorewalls.description>Lie l'installation dans la portée, quoi qu'il y ait entre les deux</LiSe.ignorewalls.description>
+  <LiSe.ignorewalls.description>Relie à portée, quoi qu'il y ait entre les deux</LiSe.ignorewalls.description>
 
   <!-- EN: Adjacent -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
@@ -119,7 +120,7 @@
 
   <!-- EN: Active when placed adjacent to the building -->
   <!-- Contexte: Description / infobulle -->
-  <LiSe.mustBePlacedAdjacent.description>Active quand elle est placée à côté du bâtiment</LiSe.mustBePlacedAdjacent.description>
+  <LiSe.mustBePlacedAdjacent.description>Active quand elle est placée contre le bâtiment</LiSe.mustBePlacedAdjacent.description>
 
   <!-- EN: Head of bed -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
@@ -128,7 +129,7 @@
 
   <!-- EN: Active when placed adjacent to the head of a bed -->
   <!-- Contexte: Description / infobulle -->
-  <LiSe.mustBePlacedAdjacentCardinalToBedHead.description>Active quand elle est placée à côté de la tête d'un lit</LiSe.mustBePlacedAdjacentCardinalToBedHead.description>
+  <LiSe.mustBePlacedAdjacentCardinalToBedHead.description>Active quand elle est placée contre la tête d'un lit</LiSe.mustBePlacedAdjacentCardinalToBedHead.description>
 
   <!-- EN: Facing head of bed -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
@@ -137,6 +138,6 @@
 
   <!-- EN: Active when placed adjacent to the head of a bed and also facing the head of the bed -->
   <!-- Contexte: Description / infobulle -->
-  <LiSe.mustBePlacedAdjacentCardinalToAndFacingBedHead.description>Active quand elle est placée à côté de la tête d'un lit et tournée vers elle</LiSe.mustBePlacedAdjacentCardinalToAndFacingBedHead.description>
+  <LiSe.mustBePlacedAdjacentCardinalToAndFacingBedHead.description>Active quand elle est placée contre la tête d'un lit et tournée vers elle</LiSe.mustBePlacedAdjacentCardinalToAndFacingBedHead.description>
 
 </LanguageData>

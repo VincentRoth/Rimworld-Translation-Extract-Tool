@@ -7,47 +7,47 @@
   <!-- EN: Check for roofs while deconstructing buildings? -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Limite: ~64 car. (EN: 47) max=64 -->
-  <SmartDeconstruct.Buildings.Label>Vérifier les plafonds en déconstruisant les bâtiments ?</SmartDeconstruct.Buildings.Label>
+  <SmartDeconstruct.Buildings.Label>Vérifier les toits en déconstruisant les bâtiments ?</SmartDeconstruct.Buildings.Label>
 
   <!-- EN: The base functionality of the mod, turn this and 'Check for roofs while mining' off to disable the mod. -->
   <!-- Contexte: Infobulle -->
-  <SmartDeconstruct.Buildings.Tooltip>La fonction de base du mod. Désactivez cette option et « Vérifier les plafonds en minant » pour désactiver le mod.</SmartDeconstruct.Buildings.Tooltip>
+  <SmartDeconstruct.Buildings.Tooltip>La fonction de base du mod. Désactivez-la avec « Vérifier les toits en minant » pour désactiver le mod.</SmartDeconstruct.Buildings.Tooltip>
 
   <!-- EN: Cancel orders on thick roofs? -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Limite: ~40 car. (EN: 29) max=40 -->
-  <SmartDeconstruct.CancelThick.Label>Annuler les ordres sous plafond épais ?</SmartDeconstruct.CancelThick.Label>
+  <SmartDeconstruct.CancelThick.Label>Annuler les ordres sous un toit épais ?</SmartDeconstruct.CancelThick.Label>
 
   <!-- EN: If true, orders that will cause a mountain roof to collapse will be cancelled, and a warning message shown. Not recommended to turn off. Ignored if 'Remove thick roofs' is true. -->
   <!-- Contexte: Infobulle -->
-  <SmartDeconstruct.CancelThick.Tooltip>Si activé, les ordres qui feraient s'effondrer un plafond rocheux sont annulés et un avertissement s'affiche. Désactivation déconseillée. Ignoré si « Retirer les plafonds épais » est activé.</SmartDeconstruct.CancelThick.Tooltip>
+  <SmartDeconstruct.CancelThick.Tooltip>Si activé, les ordres qui feraient s'effondrer un toit de montagne sont annulés et un avertissement s'affiche. Désactivation déconseillée. Ignoré si « Retirer les toits épais » est activé.</SmartDeconstruct.CancelThick.Tooltip>
 
   <!-- EN: Check for roofs while mining? -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Limite: ~40 car. (EN: 29) max=40 -->
-  <SmartDeconstruct.Mining.Label>Vérifier les plafonds en minant ?</SmartDeconstruct.Mining.Label>
+  <SmartDeconstruct.Mining.Label>Vérifier les toits en minant ?</SmartDeconstruct.Mining.Label>
 
   <!-- EN: Whether or not to extend the functionality to mining. -->
   <!-- Contexte: Infobulle -->
-  <SmartDeconstruct.Mining.Tooltip>Étendre ou non la vérification au minage.</SmartDeconstruct.Mining.Tooltip>
+  <SmartDeconstruct.Mining.Tooltip>Étendre ou non la fonction au minage.</SmartDeconstruct.Mining.Tooltip>
 
   <!-- EN: Remove thick roofs? -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Limite: ~27 car. (EN: 19) max=27 -->
-  <SmartDeconstruct.Thick.Label>Retirer les plafonds épais ?</SmartDeconstruct.Thick.Label>
+  <SmartDeconstruct.Thick.Label>Retirer les toits épais ?</SmartDeconstruct.Thick.Label>
 
   <!-- EN: Can pawns remove thick roofs? Note: This will be true if a mod that allows this is installed, however it does not require one. -->
   <!-- Contexte: Infobulle -->
-  <SmartDeconstruct.Thick.Tooltip>Les colons peuvent-ils retirer les plafonds épais ? Remarque : activé d'office si un mod qui le permet est installé, mais aucun mod n'est requis.</SmartDeconstruct.Thick.Tooltip>
+  <SmartDeconstruct.Thick.Tooltip>Les colons peuvent-ils retirer les toits épais ? Remarque : activé d'office si un mod qui le permet est installé, mais aucun n'est nécessaire.</SmartDeconstruct.Thick.Tooltip>
 
   <!-- EN: Research for removing thick roofs -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Limite: ~45 car. (EN: 33) max=45 -->
-  <SmartDeconstruct.ThickResearch.Label>Recherche pour retirer les plafonds épais</SmartDeconstruct.ThickResearch.Label>
+  <SmartDeconstruct.ThickResearch.Label>Recherche pour retirer les toits épais</SmartDeconstruct.ThickResearch.Label>
 
   <!-- EN: Research project to act as a prereq for removing thick roofs, will be automatically set if 'Extended Roofing' or 'Raise the Roof' are installed. Requires 'Remove Thick Roofs' to be true. -->
   <!-- Contexte: Infobulle -->
-  <SmartDeconstruct.ThickResearch.Tooltip>Projet de recherche requis pour retirer les plafonds épais, choisi automatiquement si « Extended Roofing » ou « Raise the Roof » est installé. Nécessite « Retirer les plafonds épais ».</SmartDeconstruct.ThickResearch.Tooltip>
+  <SmartDeconstruct.ThickResearch.Tooltip>Projet de recherche requis pour retirer les toits épais, choisi automatiquement si « Extended Roofing » ou « Raise the Roof » est installé. Nécessite « Retirer les toits épais ».</SmartDeconstruct.ThickResearch.Tooltip>
 
   <!-- EN: Enable for non-colonists? -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
@@ -56,7 +56,7 @@
 
   <!-- EN: Allow pawns other than your colonists and animals to use run the checks? -->
   <!-- Contexte: Infobulle -->
-  <SmartDeconstruct.NonColonists.Tooltip>Autoriser d'autres personnages que vos colons et animaux à faire ces vérifications ?</SmartDeconstruct.NonColonists.Tooltip>
+  <SmartDeconstruct.NonColonists.Tooltip>Les personnages autres que vos colons et animaux font-ils aussi ces vérifications ?</SmartDeconstruct.NonColonists.Tooltip>
 
   <!-- EN: Enable for animals? -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
@@ -65,12 +65,13 @@
 
   <!-- EN: Allow animals to run these checks? If false, animals will collapse roofs on themselves as in vanilla -->
   <!-- Contexte: Infobulle -->
-  <SmartDeconstruct.Animals.Tooltip>Autoriser les animaux à faire ces vérifications ? Sinon, les animaux font s'effondrer les plafonds sur eux comme dans le jeu de base</SmartDeconstruct.Animals.Tooltip>
+  <SmartDeconstruct.Animals.Tooltip>Les animaux font-ils ces vérifications ? Sinon, ils font s'effondrer les toits sur eux comme dans le jeu de base</SmartDeconstruct.Animals.Tooltip>
 
   <!-- EN: Installed mod-version: {0} -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Conserver tels quels : {0} -->
   <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <!-- Auto (mémoire de traduction, autre mod : mlie.tendingtakestime) : à relire -->
   <SmartDeconstruct.CurrentModVersion.Label>Version du mod installée : {0}</SmartDeconstruct.CurrentModVersion.Label>
 
 </LanguageData>

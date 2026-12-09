@@ -1,8 +1,20 @@
-﻿Mod : Perspective: Buildings (Continued) [mlie.perspectivebuildings]  — version jeu 1.6
+﻿Mod : Perspective: Buildings (Continued) [mlie.perspectivebuildings]  — version jeu 1.7
 Entrées defs : 0, Keyed : 4
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Dubs Bad Hygiene, Vanilla Expanded Framework
+Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 10
+Note :   touché : Alpha Memes [sarg.alphamemes] (30 def(s), xpath : AM_JewishSlab_Medium)
+Note :   touché : Vanilla Ideology Expanded - Memes and Structures [vanillaexpanded.vmemese] (8 def(s), xpath : VME_TaoistSlab_Medium)
+Note :   touché : Amorphous style pack [xmb.amorphousstylepack.mo] (7 def(s), xpath : Amorphous_1x1Rug)
+Note :   touché : ATH's style Gothic and Bloody Gothic [anthitei.athsstylegothic.style] (4 def(s), xpath : BloodyGothicSlab_Broad)
+Note :   touché : Apex Mechanoids [mortis.apexmechanoids] (3 def(s), xpath : SeveringEdge)
+Note :   touché : Vanilla Factions Expanded - Settlers [oskarpotocki.vanillafactionsexpanded.settlersmodule] (2 def(s), xpath : Chemlamp)
+Note :   touché : Gerrymon's Greekcore Style [gerrymon.greekcorestyle] (2 def(s), xpath : Greekcore_Slab_Medium)
+Note :   touché : Vanilla Factions Expanded - Medieval 2 [oskarpotocki.vfe.medieval2] (2 def(s), xpath : VFEM2_Viking_Slab_Medium)
+Note :   touché : Gerrymon's Nautian Style [gm.nautian.style] (2 def(s), xpath : GM_Mer_Slab_Medium)
+Note :   touché : Gerrymon's Erotic Style [gm.erotic.style] (2 def(s), xpath : Erotic_Slab_Medium)
 Note : Defs du mod : 0 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
+Note :   aucune clé modifiée sur les defs des mods touchés
 Note : ATTENTION traduction déjà fournie par le mod. Le mod embarque déjà une traduction (French) : 0 clés defs + 4 Keyed. Couverture des textes extraits : 4/4 (100 %) ; défs probablement couvertes par d'anciennes clés indexées : 0 ; manquantes : 0.
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
@@ -16,3 +28,12 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
 
 == Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
   Dubs Bad Hygiene/HygienePatches.xml: DubsBadHygiene.PatchOperationAddDesignator  xpath=*/DesignationCategoryDef[defName = "Temperature"]/specialDesignatorClasses
+  Apex Mechanoids/SpecialWeapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Apex Mechanoids/WeaponPatches.xml: CombatExtended.PatchOperationMakeGunCECompatible
+
+== Types de def introuvables (DLL absente ?) ==
+  CombatExtended.AmmoSetDef (mod mortis.apexmechanoids) : type introuvable, repli sur les champs usuels
+
+== Avertissements ==
+  Mods actifs touchés par les patchs : 13, seuls les 10 plus touchés sont chargés (xpath trop général ?)
+  ParentName introuvable : Base12x64mmChargedBullet (def ThingDef/APM_CE_Bullet_MaulBlaster)
