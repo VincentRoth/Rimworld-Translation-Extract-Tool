@@ -74,11 +74,11 @@
   <!-- EN: augurer -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
-  <dvd_Mech_Augurer.label>augurer</dvd_Mech_Augurer.label>
+  <dvd_Mech_Augurer.label>augure</dvd_Mech_Augurer.label>
 
   <!-- EN: A heavy combat mech with an elongated body and stilts, trained with a targeting system appropriate for long-range, technical weaponry. Its extra visual sensor array and long-legged overwatch improve target acquisition, but do little to enable combat in close quarters. As such, the mech performs best when supported by frontliners.\n\nAugurer units are said to loathe their appearances in secret, evidenced by their attachment to their maskplates. This mindform quirk is quite baffling, as they all share the same base design. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <dvd_Mech_Augurer.description>Un mécanoïde de combat lourd au corps allongé, monté sur échasses, doté d'un système de visée adapté à l'armement technique à longue portée. Son réseau de capteurs visuels supplémentaire et sa surveillance sur longues jambes améliorent l'acquisition des cibles, mais ne l'aident guère au combat rapproché. Aussi se montre-t-il plus efficace lorsqu'il est soutenu par des combattants de première ligne.\n\nOn dit que les unités augurer détestent en secret leur apparence, comme en témoigne leur attachement à leurs plaques-masques. Cette excentricité d'esprit est assez déroutante, puisqu'elles partagent toutes le même modèle de base.</dvd_Mech_Augurer.description>
+  <dvd_Mech_Augurer.description>Un mécanoïde de combat lourd au corps allongé, monté sur échasses, doté d'un système de visée adapté à l'armement technique à longue portée. Son réseau de capteurs visuels supplémentaire et sa surveillance sur longues jambes améliorent l'acquisition des cibles, mais ne l'aident guère au combat rapproché. Aussi se montre-t-il plus efficace lorsqu'il est soutenu par des combattants de première ligne.\n\nOn dit que les unités augure détestent en secret leur apparence, comme en témoigne leur attachement à leurs plaques-masques. Cette excentricité d'esprit est assez déroutante, puisqu'elles partagent toutes le même modèle de base.</dvd_Mech_Augurer.description>
 
   <!-- EN: head -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
@@ -105,10 +105,48 @@
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
   <dvd_Mech_Augurer.tools.right_stilt.labelNoLocation>échasse</dvd_Mech_Augurer.tools.right_stilt.labelNoLocation>
 
+  <!-- EN: augurer absentia -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <dvd_Mech_AugurerAbsentia.label>augure absentia</dvd_Mech_AugurerAbsentia.label>
+
+  <!-- EN: A heavy combat mech variant with a tall, carefully balanced body gestated to wield upscaled mechtech rifles. It conducts itself best against durable combatants from a safe distance, as each armor-splitting psyspear punctuates a lengthy aiming period that is unsuitable for fighting crowds.\n\nAugurer variants are perpetually anxious, lamenting that their outrageous firepower won’t be enough to meet a supposedly approaching threat from the sky. Their mindforms would undoubtedly destabilize if they were ever disarmed. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <dvd_Mech_AugurerAbsentia.description>Une variante de mécanoïde de combat lourd au corps haut et soigneusement équilibré, gestée pour manier des fusils mechtech surdimensionnés. Elle donne le meilleur d'elle-même contre des adversaires résistants, à distance sûre : chaque psylance qui fend les blindages conclut une longue visée, peu adaptée aux combats contre une foule.\n\nLes variantes d'augure sont perpétuellement anxieuses et se lamentent que leur puissance de feu démesurée ne suffira pas face à une menace censée venir du ciel. Leurs formes mentales se déstabiliseraient sans aucun doute si on les désarmait.</dvd_Mech_AugurerAbsentia.description>
+
+  <!-- EN: head -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <dvd_Mech_AugurerAbsentia.tools.head.label>tête</dvd_Mech_AugurerAbsentia.tools.head.label>
+
+  <!-- EN: left stilt -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, même mod) : à relire -->
+  <dvd_Mech_AugurerAbsentia.tools.left_stilt.label>échasse gauche</dvd_Mech_AugurerAbsentia.tools.left_stilt.label>
+
+  <!-- EN: stilt -->
+  <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, même mod) : à relire -->
+  <dvd_Mech_AugurerAbsentia.tools.left_stilt.labelNoLocation>échasse</dvd_Mech_AugurerAbsentia.tools.left_stilt.labelNoLocation>
+
+  <!-- EN: right stilt -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <!-- Auto (mémoire de traduction, même mod) : à relire -->
+  <dvd_Mech_AugurerAbsentia.tools.right_stilt.label>échasse droite</dvd_Mech_AugurerAbsentia.tools.right_stilt.label>
+
+  <!-- EN: stilt -->
+  <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, même mod) : à relire -->
+  <dvd_Mech_AugurerAbsentia.tools.right_stilt.labelNoLocation>échasse</dvd_Mech_AugurerAbsentia.tools.right_stilt.labelNoLocation>
+
   <!-- EN: eidoloid -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
-  <dvd_Mech_Eidoloid.label>eidoloid</dvd_Mech_Eidoloid.label>
+  <dvd_Mech_Eidoloid.label>éidoloïde</dvd_Mech_Eidoloid.label>
 
   <!-- EN: A robust combat mech with large, dense legs that empower frighteningly swift bursts of movement. Strategically placed frayweld plates and a psybarrier lend much-appreciated durability as the mech weaves between cover or into melee. It can rely upon its ranged weaponry once in position, or wield a stake driver fixed to the left arm when the need to punch through substantial armor arises.\n\nWhile it seems to wear a perpetual scowl, its disposition is unexpectedly warm; the menacing guise is merely a consequence of the shape of its visor.\n\n<color=#fc9c6b>Special:</color> Shield significantly mitigates high-damage attacks.\n<color=#fc9c6b>Damage reduction threshold:</color> 10 -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
@@ -133,12 +171,12 @@
   <!-- EN: eidoloid haunter -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
-  <dvd_Mech_EidoloidHeavy.label>eidoloid hanteur</dvd_Mech_EidoloidHeavy.label>
+  <dvd_Mech_EidoloidHeavy.label>éidoloïde hanteur</dvd_Mech_EidoloidHeavy.label>
 
   <!-- EN: A robust combat mech variant, featuring an evermurk weapons system and stockier armor to the detriment of mobility. A fused, frayweld frame and a psybarrier afford the mech enough durability to dart between firing positions, both on offense and defense. The eidoloid haunter's heavier cannon boasts significant power, particularly against mechanoid threats, without being too cumbersome to demand use of its stake-wielding left arm; it is not without options in melee combat.\n\nEidoloid variants as a whole tend to be lighthearted in contrast with their appearances, sometimes seen skipping or giving piggyback rides.\n\n<color=#fc9c6b>Special:</color> Shield significantly mitigates high-damage attacks.\n<color=#fc9c6b>Damage reduction threshold:</color> 10 -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
   <!-- Conserver tels quels : <color=#fc9c6b> </color> -->
-  <dvd_Mech_EidoloidHeavy.description>Une variante robuste de mécanoïde de combat, dotée d'un système d'armes en evermurk et d'un blindage plus trapu au détriment de la mobilité. Un châssis fusionné en soudure frayenne et une psybarrière offrent au mécanoïde assez de solidité pour filer d'une position de tir à l'autre, en attaque comme en défense. Le canon plus lourd de l'eidoloid hanteur déploie une puissance considérable, surtout contre les menaces mécanoïdes, sans être assez encombrant pour exiger l'usage de son bras gauche porteur de pieu ; il ne manque pas d'options au corps à corps.\n\nLes variantes d'eidoloid ont dans l'ensemble tendance à être enjouées, en contraste avec leur apparence ; on les voit parfois sautiller ou faire monter quelqu'un sur leur dos.\n\n&lt;color=#fc9c6b&gt;Spécial :&lt;/color&gt; Le bouclier atténue fortement les attaques à gros dégâts.\n&lt;color=#fc9c6b&gt;Seuil de réduction des dégâts :&lt;/color&gt; 10</dvd_Mech_EidoloidHeavy.description>
+  <dvd_Mech_EidoloidHeavy.description>Une variante robuste de mécanoïde de combat, dotée d'un système d'armes en éternombre et d'un blindage plus trapu au détriment de la mobilité. Un châssis fusionné en soudure frayenne et une psybarrière offrent au mécanoïde assez de solidité pour filer d'une position de tir à l'autre, en attaque comme en défense. Le canon plus lourd de l'éidoloïde hanteur déploie une puissance considérable, surtout contre les menaces mécanoïdes, sans être assez encombrant pour exiger l'usage de son bras gauche porteur de pieu ; il ne manque pas d'options au corps à corps.\n\nLes variantes d'éidoloïde ont dans l'ensemble tendance à être enjouées, en contraste avec leur apparence ; on les voit parfois sautiller ou faire monter quelqu'un sur leur dos.\n\n&lt;color=#fc9c6b&gt;Spécial :&lt;/color&gt; Le bouclier atténue fortement les attaques à gros dégâts.\n&lt;color=#fc9c6b&gt;Seuil de réduction des dégâts :&lt;/color&gt; 10</dvd_Mech_EidoloidHeavy.description>
 
   <!-- EN: head -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
@@ -154,59 +192,5 @@
   <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
   <!-- Limite: ~21 car. (EN: 14) max=21 -->
   <dvd_Mech_EidoloidHeavy.tools.left_ichorous_stake.labelNoLocation>pieu ichoreux</dvd_Mech_EidoloidHeavy.tools.left_ichorous_stake.labelNoLocation>
-
-  <!-- EN: selenian precursor -->
-  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
-  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
-  <dvd_Mech_SelenianPrecursor.label>précurseur sélénien</dvd_Mech_SelenianPrecursor.label>
-
-  <!-- EN: A former crafting mech variant that has abandoned its workplace and taken up a combat role with a self-conceived weapon. It lacks the overall resilience of contemporary combat mechanoids and has no unique abilities. Still, the prototype it wields has the capacity for significant damage if the supercharged pellets connect with their mark.\n\nIt is unclear where the mech obtains the materials with which to tinker. Laminis units may be somehow involved. -->
-  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <dvd_Mech_SelenianPrecursor.description>Une ancienne variante de mécanoïde artisan qui a abandonné son atelier pour un rôle de combat avec une arme de sa conception. Il n'a pas la robustesse d'ensemble des mécanoïdes de combat contemporains et ne possède aucune capacité unique. Pourtant, le prototype qu'il manie peut infliger des dégâts considérables si ses plombs surchargés atteignent leur cible.\n\nOn ignore où le mécanoïde se procure les matériaux avec lesquels il bricole. Des unités laminis y sont peut-être pour quelque chose.</dvd_Mech_SelenianPrecursor.description>
-
-  <!-- EN: head -->
-  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
-  <!-- Limite: ~8 car. (EN: 4) max=8 -->
-  <dvd_Mech_SelenianPrecursor.tools.head.label>tête</dvd_Mech_SelenianPrecursor.tools.head.label>
-
-  <!-- EN: left antler -->
-  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
-  <!-- Limite: ~17 car. (EN: 11) max=17 -->
-  <dvd_Mech_SelenianPrecursor.tools.left_antler.label>andouiller gauche</dvd_Mech_SelenianPrecursor.tools.left_antler.label>
-
-  <!-- EN: antler -->
-  <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
-  <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <dvd_Mech_SelenianPrecursor.tools.left_antler.labelNoLocation>bois</dvd_Mech_SelenianPrecursor.tools.left_antler.labelNoLocation>
-
-  <!-- EN: right antler -->
-  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
-  <!-- Limite: ~18 car. (EN: 12) max=18 -->
-  <dvd_Mech_SelenianPrecursor.tools.right_antler.label>andouiller droit</dvd_Mech_SelenianPrecursor.tools.right_antler.label>
-
-  <!-- EN: antler -->
-  <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
-  <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <dvd_Mech_SelenianPrecursor.tools.right_antler.labelNoLocation>bois</dvd_Mech_SelenianPrecursor.tools.right_antler.labelNoLocation>
-
-  <!-- EN: left fist -->
-  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
-  <!-- Limite: ~14 car. (EN: 9) max=14 -->
-  <dvd_Mech_SelenianPrecursor.tools.left_fist.label>poing gauche</dvd_Mech_SelenianPrecursor.tools.left_fist.label>
-
-  <!-- EN: fist -->
-  <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
-  <!-- Limite: ~8 car. (EN: 4) max=8 -->
-  <dvd_Mech_SelenianPrecursor.tools.left_fist.labelNoLocation>poing</dvd_Mech_SelenianPrecursor.tools.left_fist.labelNoLocation>
-
-  <!-- EN: right fist -->
-  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
-  <!-- Limite: ~15 car. (EN: 10) max=15 -->
-  <dvd_Mech_SelenianPrecursor.tools.right_fist.label>poing droit</dvd_Mech_SelenianPrecursor.tools.right_fist.label>
-
-  <!-- EN: fist -->
-  <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
-  <!-- Limite: ~8 car. (EN: 4) max=8 -->
-  <dvd_Mech_SelenianPrecursor.tools.right_fist.labelNoLocation>poing</dvd_Mech_SelenianPrecursor.tools.right_fist.labelNoLocation>
 
 </LanguageData>

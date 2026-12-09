@@ -45,6 +45,21 @@
   <!-- Limite: ~21 car. (EN: 14) max=21 -->
   <dvd_PsyfogDebuff.labelNoun>flux resplendissant</dvd_PsyfogDebuff.labelNoun>
 
+  <!-- EN: embedded spireglass -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <dvd_EmbeddedSpireglass.label>verre-flèche incrusté</dvd_EmbeddedSpireglass.label>
+
+  <!-- EN: Chunks of thrumming spireglass stuck into the body. When brought together, the shards energize one another through psychic flows, ultimately exploding if pierced enough times.\n\nShould they not first activate, the impaling shards will crumble over time.\n\n<color=#fc9c6b>We end where we begin?</color> -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <!-- Conserver tels quels : <color=#fc9c6b> </color> -->
+  <dvd_EmbeddedSpireglass.description>Des éclats de verre-flèche vrombissant fichés dans le corps. Réunis, ils se chargent mutuellement par des flux psychiques et finissent par exploser si le corps est transpercé assez de fois.\n\nS'ils ne s'activent pas avant, les éclats plantés s'effritent avec le temps.\n\n&lt;color=#fc9c6b&gt;Nous finissons là où nous commençons ?&lt;/color&gt;</dvd_EmbeddedSpireglass.description>
+
+  <!-- EN: embedded spireglass -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <dvd_EmbeddedSpireglass.labelNoun>verre-flèche incrusté</dvd_EmbeddedSpireglass.labelNoun>
+
   <!-- EN: archite reconstitution -->
   <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
   <!-- Limite: ~31 car. (EN: 22) max=31 -->
@@ -59,14 +74,11 @@
   <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
   <dvd_LaminisConsumeBuff.descriptionShort>Ce mécanoïde retraite les détritus de cadavres pour se réparer progressivement.</dvd_LaminisConsumeBuff.descriptionShort>
 
-  <!-- EN: burdened -->
-  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
-  <!-- Limite: ~13 car. (EN: 8) max=13 -->
-  <dvd_LaminisConsumeBuff.stages.burdened.label>alourdi</dvd_LaminisConsumeBuff.stages.burdened.label>
-
   <!-- EN: archite reconstitution -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
   <!-- Limite: ~31 car. (EN: 22) max=31 -->
   <dvd_LaminisConsumeBuff.labelNoun>reconstitution d'archites</dvd_LaminisConsumeBuff.labelNoun>
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <dvd_LaminisConsumeBuff.stages.burdened.label>alourdi</dvd_LaminisConsumeBuff.stages.burdened.label> EN: burdened -->
 
 </LanguageData>

@@ -1,17 +1,17 @@
 ﻿Mod : Progression: Furniture [ferny.progressionfurniture]  — version jeu 1.7
-Entrées defs : 413, Keyed : 1
-Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Hull Style: NANAME Walls, [DG]More Door Variants, Ponpeco Furnitures : Sci-Fi, Alpha Biomes, Vanilla Factions Expanded - Tribals, Alpha Crafts, Progression: Arsenal, Vanilla Furniture Expanded - Security, Alpha Props - Parks and Gardens, Ancient urban ruins, Dark Ages : Crypts and Tombs, Dune Style Pack, Erin's Decorations, Erin's Japanese Furniture, Polyamory Beds (Vanilla Edition), Gerrymon's Nautian Style, Gulden Biome (Continued), Ponpeco Furnitures : Kids' Room, Museums, More animal beds, Vanilla Furniture Expanded - Art, [MUS]太空基地家具Space Base Furniture, ReBuild: Doors and Corners, ReGrowth 2, Signs and Comments, Steve's Doors, Steve's Walls, Vanilla Furniture Expanded, Vanilla Genetics Expanded, Flooring Floors, Vanilla Furniture Expanded - Architect, Vanilla Factions Expanded - Classical, Vanilla Factions Expanded - Settlers, Vanilla Furniture Expanded - Spacer Module, Vanilla Quests Expanded - Ancients, Mahjong Table, Lanterns (Continued), Vanilla Helixien Gas Expanded, [HRK] Medieval deathrest coffin, Animal Sarcophagus, Bill Doors' Simple Signs, Biomes! Fossils, Roo's Painting Expansion, Progression: Education, Progression: Production, Generally More Research, Vanilla Factions Expanded - Empire, Vanilla Factions Expanded - Medieval 2, Vanilla Ideology Expanded - Sophian Style, Alpha Memes
+Entrées defs : 423, Keyed : 1
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Factions Expanded - Tribals, Vanilla Furniture Expanded, Vanilla Factions Expanded - Medieval 2, Vanilla Furniture Expanded - Spacer Module, Hull Style: NANAME Walls, [DG]More Door Variants, Ponpeco Furnitures : Sci-Fi, Alpha Biomes, Alpha Crafts, Progression: Arsenal, Vanilla Furniture Expanded - Security, Alpha Props - Parks and Gardens, Ancient urban ruins, Dark Ages : Crypts and Tombs, Dune Style Pack, Erin's Decorations, Erin's Japanese Furniture, Polyamory Beds (Vanilla Edition), Gerrymon's Nautian Style, Gulden Biome (Continued), Ponpeco Furnitures : Kids' Room, Museums, More animal beds, Vanilla Furniture Expanded - Art, [MUS]太空基地家具Space Base Furniture, ReBuild: Doors and Corners, ReGrowth 2, Signs and Comments, Steve's Doors, Steve's Walls, Vanilla Genetics Expanded, Flooring Floors, Vanilla Furniture Expanded - Architect, Vanilla Factions Expanded - Classical, Vanilla Factions Expanded - Settlers, Vanilla Quests Expanded - Ancients, Mahjong Table, Lanterns (Continued), Vanilla Helixien Gas Expanded, [HRK] Medieval deathrest coffin, Animal Sarcophagus, Bill Doors' Simple Signs, Biomes! Fossils, Roo's Painting Expansion, Progression: Education, Progression: Production, Generally More Research, Vanilla Factions Expanded - Empire, Vanilla Ideology Expanded - Sophian Style, Alpha Memes
 Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 3
 Note :   touché : Chemfuel Appliances Expanded (Continued) [huxsby.chemfuelappliances] (7 def(s), xpath : CA_Sunlamp)
 Note :   touché : Ultimate Concrete Patcher [daniangione.ultimatepatcher.concrete] (2 def(s), xpath : VFEArch_BridgePC_Concrete)
 Note :   touché : ProgressionLESS: Furniture [cruesoe.progressionlessfurniture] (1 def(s), xpath : Ferny_ClothBeds)
-Note : Defs du mod : 202 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 211
-Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 344 entrées en plus du mod seul
+Note : Defs du mod : 212 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 211
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 352 entrées en plus du mod seul
 Note :   aucune clé modifiée sur les defs des mods touchés
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
-   211  ResearchProjectDef
+   221  ResearchProjectDef
    164  ThingDef
     36  TerrainDef
      2  StyleCategoryDef
@@ -143,7 +143,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : BlanketBase (def ThingDef/TripleRoyalBlanket)
   ParentName introuvable : BlanketBase (def ThingDef/QuadRoyalBlanket)
   ParentName introuvable : BlanketBase (def ThingDef/PentaRoyalBlanket)
-  Passes « toutes conditions sauf » limitées à 12 : Erin's Decorations (erin.decorations) et les suivants non essayés
+  Passes « toutes conditions sauf » limitées à 12 : Vanilla Furniture Expanded - Security (vanillaexpanded.vfesecurity) et les suivants non essayés
   ParentName introuvable : DBHMosaicBase (def TerrainDef/DBHMosaicConcrete)
   ParentName introuvable : MF_SurfaceStonyRoofedFoundation (def TerrainDef/MF_SurfaceStonyRoofedFoundationConcrete)
   ParentName introuvable : LTS_RuralBase (def TerrainDef/LTS_RuralConcrete)
@@ -153,3 +153,5 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : LTS_RoughSquareStraightBase (def TerrainDef/LTS_RoughSquareStraightConcrete)
   ParentName introuvable : LTS_RoughTileBase_H (def TerrainDef/LTS_RoughTileBaseHConcrete)
   ParentName introuvable : LTS_RoughTileBase_V (def TerrainDef/LTS_RoughTileBaseVConcrete)
+  Fichier plus produit par l'extraction, supprimé (traductions reprises dans les fichiers où le mod a déplacé ses textes) : DefInjected\ResearchProjectDef\Patched_Rebuild DAC patch.xml
+  2 traductions reprises d'un autre fichier (textes déplacés par le mod d'un fichier à l'autre)

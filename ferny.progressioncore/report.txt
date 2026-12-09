@@ -1,5 +1,5 @@
 ﻿Mod : Progression: Core [ferny.progressioncore]  — version jeu 1.7
-Entrées defs : 51, Keyed : 12
+Entrées defs : 51, Keyed : 23
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Dragons Descent, Dryads & Gauranlen Trees Reworked, Vanilla Factions Expanded - Classical, Vanilla Furniture Expanded - Architect, ReBuild: Doors and Corners, Vanilla Factions Expanded - Medieval 2, Vanilla Furniture Expanded, Adaptive Primitive Storage, Alpha Biomes, Alpha Vehicles - Neolithic, Ancient mining industry, Vanilla Factions Expanded - Tribals, More animal beds, Biomes! Caverns, Biomes! Core, Biomes! Islands, Camping Tent, Dark Ages : Crypts and Tombs, Dark Ages : Medieval Tools, Dubs Bad Hygiene, Epochs - Incense, Erin's Cottage Collection, Erin's Japanese Furniture, Flooring Floors, Fortifications - Neolithic, Generally More Research, Igloo, Ivory and Jade Carving (Continued), Yaoma Storytellers - Jianghu Jin, Progression: Agriculture, Progression: Warrants, Epochs - Pyrinth, River's Tribal Shoes, River's Tribal Mittens, Stuffed Floors, Tribal Crib, Vanilla Furniture Expanded - Art, Progression: Furniture, Vanilla Furniture Expanded - Farming, Vanilla Factions Expanded - Insectoids 2, War Crimes Expanded 2 Core (Updated), Vanilla Weapons Expanded - Tribal
 Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 10
 Note :   touché : Gerrymon's Nautian Style [gm.nautian.style] (7 def(s), xpath : OceanPavestone_Sandstone)
@@ -37,9 +37,9 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
 
 == Types de def introuvables (DLL absente ?) ==
   VanillaPlantsExpandedMorePlants.AquaticGrowZoneTerrainsDef (mod biomesteam.biomescore) : type introuvable, repli sur les champs usuels
-  BiomeVariantDef (mod biomesteam.biomesislands) : type introuvable, repli sur les champs usuels
   CombatExtended.AmmoSetDef (mod xmb.ancientminingindustry.mo) : type introuvable, repli sur les champs usuels
   CombatExtended.AmmoDef (mod xmb.ancientminingindustry.mo) : type introuvable, repli sur les champs usuels
+  BiomeVariantDef (mod biomesteam.biomescaverns) : type introuvable, repli sur les champs usuels
   BiomesCore.Defs.AvoidTerrainOnGameStartDef (mod biomesteam.biomescaverns) : type introuvable, repli sur les champs usuels
   BiomesCore.PlantSproutIncidentDef (mod biomesteam.biomescaverns) : type introuvable, repli sur les champs usuels
   VBE.BackgroundImageDef (mod biomesteam.biomescaverns) : type introuvable, repli sur les champs usuels
@@ -62,7 +62,6 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   CombatExtended.AmmoCategoryDef (mod aoba.fortress.industrial) : type introuvable, repli sur les champs usuels
 
 == Mods manquants ==
-  Biomes! Islands dépend de pathfinding.framework (introuvable)
   Progression: Warrants dépend de pb3n.simplewarrants (introuvable)
 
 == Avertissements ==
@@ -74,7 +73,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : DankPyon_MakeTimberBase (def RecipeDef/BMT_MushroomLog_Make_Planks)
   ParentName introuvable : DankPyon_MakeTimberBase (def RecipeDef/BMT_MushroomLog_Make_PlanksBulk)
   ParentName introuvable : DankPyon_MakeTimberBase (def RecipeDef/BMT_MushroomLog_Make_PlanksBulkExtra)
-  ParentName introuvable : DankPyon_MineShaftBase (def RecipeDef/BiomesIslands_MakeStoneChunks_Coral)
+  ParentName introuvable : DankPyon_MineShaftBase (def RecipeDef/BMT_MakeStoneChunks_Coral)
   ParentName introuvable : SeedBase (def SeedsPlease.SeedDef/BMT_BrightbellsSeed)
   ParentName introuvable : SeedBase (def SeedsPlease.SeedDef/BMT_GleamcapSeed)
   ParentName introuvable : ExtractSeed (def RecipeDef/BMT_ExtractSeed_Gleamcap)

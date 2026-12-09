@@ -1,17 +1,16 @@
 ﻿Mod : Vanilla Nutrient Paste Expanded: Reimagined Progression [mrhydralisk.vnpereimaginedprogression]  — version jeu 1.7
-Entrées defs : 156, Keyed : 28
+Entrées defs : 175, Keyed : 42
 Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Chemfuel Expanded, Hospitality (Continued)
 Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 1
 Note :   touché : Vanilla Nutrient Paste Expanded: MiniGrinder [zed.0xff.vnpe.minigrinder] (1 def(s), patche aussi VNPE_NutrientPasteGrinder)
-Note : Fichier ignoré, remplacé par celui d'un dossier prioritaire (même chemin relatif, le jeu n'en lit qu'un) : Defs\WorkGivers\WorkGivers.xml
-Note : Defs du mod : 154 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 2
-Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 14 entrées en plus du mod seul
+Note : Defs du mod : 173 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 2
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 16 entrées en plus du mod seul
 Note :   aucune clé modifiée sur les defs des mods touchés
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
-   100  ThingDef
-    34  ResearchProjectDef
+   117  ThingDef
+    36  ResearchProjectDef
     12  ThoughtDef
      3  HediffDef
      3  ResearchTabDef
@@ -28,6 +27,8 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : VNPE_NutrientPasteGrinder (def ThingDef/VNPERP_NutrientPasteGrinderCompact1T)
   ParentName introuvable : VNPE_NutrientPasteGrinder (def ThingDef/VNPERP_NutrientPasteGrinderCompact2T)
   ParentName introuvable : VNPE_NutrientPasteGrinder (def ThingDef/VNPERP_NutrientPasteGrinderCompact3T)
+  ParentName introuvable : VNPE_NutrientPasteGrinder (def ThingDef/VNPERP_NutrientPasteGrinderMini)
+  ParentName introuvable : VNPE_NutrientPasteGrinder (def ThingDef/VNPE_NutrientPasteGrinderShelf)
   ParentName introuvable : VNPE_NutrientPasteDripper (def ThingDef/VNPERP_NutrientPasteFeedingTube0T)
   ParentName introuvable : VNPE_NutrientPasteTap (def ThingDef/VNPERP_NutrientPasteTapDT)
   ParentName introuvable : VNPE_NutrientPasteTap (def ThingDef/VNPERP_NutrientPasteTap1T)
@@ -42,6 +43,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : VNPE_NutrientPasteFeeder (def ThingDef/VNPERP_NutrientPasteFeeder2T)
   ParentName introuvable : VNPE_NutrientPasteFeeder (def ThingDef/VNPERP_NutrientPasteFeeder3T)
   ParentName introuvable : VNPE_NutrientPasteFeeder (def ThingDef/VNPERP_NutrientPasteFeederKT)
+  ParentName introuvable : VNPE_NutrientPasteFeeder (def ThingDef/VNPERP_NutrientPastePrinter)
   ParentName introuvable : VNPE_NutrientPasteVat (def ThingDef/VNPERP_NutrientPasteVat_Small)
   ParentName introuvable : VNPE_NutrientPasteVat (def ThingDef/VNPERP_NutrientPasteVat_Giant)
   ParentName introuvable : VNPE_NutrientPasteVat (def ThingDef/VNPERP_NutrientPasteVat_XL)

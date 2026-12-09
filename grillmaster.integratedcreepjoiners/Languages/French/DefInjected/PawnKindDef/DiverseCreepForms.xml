@@ -11,10 +11,10 @@
   <!-- Limite: ~56 car. (EN: 41) max=56 -->
   <OldSoldier.letterLabel>Un vieux soldat approche de la colonie.</OldSoldier.letterLabel>
 
-  <!-- EN: A man with a bionic eye towers over you. He is full of rage and demands you take him in. His lone biological eye burns red as he stares you down.\n\nYou can tell he'll react poorly if you refuse him. -->
+  <!-- EN: A man with a bionic eye towers over you. He demands you take him in. His lone biological eye burns red as he stares you down.\n\nYou can tell he'll react poorly if you refuse him. -->
   <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) -->
-  <!-- Limite: ~261 car. (EN: 199) max=261 -->
-  <OldSoldier.letterPrompt>Un homme à l'œil bionique vous domine de toute sa hauteur. Plein de rage, il exige que vous l'accueilliez. Son unique œil biologique brûle d'un éclat rouge tandis qu'il vous toise.\n\nVous devinez qu'il réagira mal si vous le refusez.</OldSoldier.letterPrompt>
+  <!-- Limite: ~235 car. (EN: 179) max=235 -->
+  <OldSoldier.letterPrompt>Un homme à l'œil bionique vous domine de toute sa hauteur. Il exige que vous l'accueilliez. Son unique œil biologique brûle d'un éclat rouge tandis qu'il vous toise.\n\nVous devinez qu'il réagira mal si vous le refusez.</OldSoldier.letterPrompt>
 
   <!-- EN: old soldier -->
   <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
@@ -132,11 +132,11 @@
   <!-- Limite: ~62 car. (EN: 46) max=62 -->
   <ExiledNoble.letterLabel>Une silhouette fanfaronne approche de la colonie.</ExiledNoble.letterLabel>
 
-  <!-- EN: A swaggering figure in fancy clothes sidles up to you. While charming, {PAWN_pronoun} exudes an aura of overconfidence that borders on arrogance.\n\n{PAWN_nameDef} is capable of psycasting, a rare ability, and {PAWN_pronoun} is adamant that {PAWN_pronoun} will leave soon. -->
+  <!-- EN: A swaggering figure in fancy clothes sidles up to you. {PAWN_pronoun} exudes an aura of overconfidence that borders on arrogance.\n\n{PAWN_pronoun} is adamant that {PAWN_pronoun} will always leave. When asked what happened to {PAWN_possessive} former homes, {PAWN_pronoun} only laughs. -->
   <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) -->
-  <!-- Conserver tels quels : {PAWN_pronoun} {PAWN_nameDef} -->
-  <!-- Limite: ~356 car. (EN: 272) max=356 -->
-  <ExiledNoble.letterPrompt>Une silhouette fanfaronne en beaux habits s'avance vers vous. Charmeuse, elle dégage pourtant un excès d'assurance qui frise l'arrogance.\n\n{PAWN_nameDef} sait lancer des pouvoirs psychiques, un don rare, et {PAWN_pronoun} affirme haut et fort repartir bientôt.</ExiledNoble.letterPrompt>
+  <!-- Conserver tels quels : {PAWN_pronoun} {PAWN_possessive} -->
+  <!-- Limite: ~373 car. (EN: 285) max=373 -->
+  <ExiledNoble.letterPrompt>Une silhouette fanfaronne en beaux habits s'avance vers vous. Elle dégage un excès d'assurance qui frise l'arrogance.\n\n{PAWN_nameDef} affirme haut et fort qu'{PAWN_pronoun} finira toujours par repartir. Quand on l'interroge sur ses anciens foyers, {PAWN_pronoun} se contente de rire.</ExiledNoble.letterPrompt>
 
   <!-- EN: exiled noble -->
   <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
@@ -168,15 +168,15 @@
   <!-- Limite: ~19 car. (EN: 13) max=19 -->
   <ManOfBlades.label>homme aux lames</ManOfBlades.label>
 
-  <!-- EN: A man with a pained expression approaches. -->
+  <!-- EN: A man with a pained expression is approaching the colony. -->
   <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) -->
-  <!-- Limite: ~57 car. (EN: 42) max=57 -->
-  <ManOfBlades.letterLabel>Un homme au visage crispé de douleur approche.</ManOfBlades.letterLabel>
+  <!-- Limite: ~77 car. (EN: 57) max=77 -->
+  <ManOfBlades.letterLabel>Un homme au visage crispé de douleur approche de la colonie.</ManOfBlades.letterLabel>
 
-  <!-- EN: A man stands before you, clutching his head as if in pain. He explains that he escaped from an unethical laboratory that was trying to turn him into a human weapon.\n\nHe begs for a place to stay. He claims that he's no threat to anyone, despite his modifications. -->
+  <!-- EN: A man stands before you, clutching his head as if in pain. He explains that he escaped from a dark entity that was changing him into a human weapon.\n\nHe begs for a place to stay. He claims that he's no threat to anyone, despite his modifications, but would you be safe from the thing that changed him if it comes looking? -->
   <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) -->
-  <!-- Limite: ~346 car. (EN: 264) max=346 -->
-  <ManOfBlades.letterPrompt>Un homme se tient devant vous, la tête entre les mains comme s'il souffrait. Il explique s'être échappé d'un laboratoire sans scrupules qui cherchait à faire de lui une arme humaine.\n\nIl supplie qu'on lui offre un toit. Il affirme ne représenter aucune menace, malgré ses modifications.</ManOfBlades.letterPrompt>
+  <!-- Limite: ~422 car. (EN: 323) max=422 -->
+  <ManOfBlades.letterPrompt>Un homme se tient devant vous, la tête entre les mains comme s'il souffrait. Il explique s'être échappé d'une sombre entité qui faisait de lui une arme humaine.\n\nIl supplie qu'on lui offre un toit. Il affirme ne représenter aucune menace, malgré ses modifications, mais seriez-vous à l'abri de la chose qui l'a transformé si elle venait le chercher ?</ManOfBlades.letterPrompt>
 
   <!-- EN: man of blades -->
   <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
@@ -203,9 +203,9 @@
   <!-- Limite: ~19 car. (EN: 13) max=19 -->
   <ManOfBlades.labelFemalePlural>femmes aux lames</ManOfBlades.labelFemalePlural>
 
-  <!-- EN: the fanged one -->
+  <!-- EN: fanged one -->
   <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
-  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
   <vampirecreep.label>être aux crocs</vampirecreep.label>
 
   <!-- EN: A stranger with fangs is approaching the colony. -->
@@ -219,29 +219,29 @@
   <!-- Limite: ~450 car. (EN: 344) max=450 -->
   <vampirecreep.letterPrompt>L'être aux crocs parle peu, mais sa voix porte le poids de l'âge et du temps. {PAWN_nameDef} a souffert aux mains d'un archotech noir et cherche un foyer.\n\nSes besoins sont particuliers, mais {PAWN_pronoun} offre tout son savoir et toutes ses capacités en échange de votre protection.</vampirecreep.letterPrompt>
 
-  <!-- EN: the fanged one -->
+  <!-- EN: fanged one -->
   <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
-  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
   <vampirecreep.labelPlural>êtres aux crocs</vampirecreep.labelPlural>
 
-  <!-- EN: the fanged one -->
+  <!-- EN: fanged one -->
   <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
-  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
   <vampirecreep.labelMale>être aux crocs</vampirecreep.labelMale>
 
-  <!-- EN: the fanged one -->
+  <!-- EN: fanged one -->
   <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
-  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
   <vampirecreep.labelMalePlural>êtres aux crocs</vampirecreep.labelMalePlural>
 
-  <!-- EN: the fanged one -->
+  <!-- EN: fanged one -->
   <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
-  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
   <vampirecreep.labelFemale>être aux crocs</vampirecreep.labelFemale>
 
-  <!-- EN: the fanged one -->
+  <!-- EN: fanged one -->
   <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
-  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
   <vampirecreep.labelFemalePlural>êtres aux crocs</vampirecreep.labelFemalePlural>
 
   <!-- EN: the chef -->
@@ -249,10 +249,10 @@
   <!-- Limite: ~13 car. (EN: 8) max=13 -->
   <CannibalGourmand.label>chef cuisinier</CannibalGourmand.label>
 
-  <!-- EN: A figure in white approaches. -->
+  <!-- EN: A figure in white is approaching the colony. -->
   <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) -->
-  <!-- Limite: ~40 car. (EN: 29) max=40 -->
-  <CannibalGourmand.letterLabel>Une silhouette vêtue de blanc approche.</CannibalGourmand.letterLabel>
+  <!-- Limite: ~60 car. (EN: 44) max=60 -->
+  <CannibalGourmand.letterLabel>Une silhouette vêtue de blanc approche de la colonie.</CannibalGourmand.letterLabel>
 
   <!-- EN: {PAWN_nameDef} is all smiles. Fragrant scents seem to emanate from {PAWN_possessive} person. {PAWN_pronoun} explains {PAWN_pronoun} is a highly experienced chef and is more than willing to cook for your colony. -->
   <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) -->

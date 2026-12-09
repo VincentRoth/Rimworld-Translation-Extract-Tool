@@ -9,8 +9,8 @@ Note :   touché : Apex Mechanoids [mortis.apexmechanoids] (25 def(s), xpath : A
 Note :   touché : Vanilla Factions Expanded - Insectoids 2 [oskarpotocki.vfe.insectoid2] (24 def(s), xpath : VFEI2_Acidspitter)
 Note :   touché : Vanilla Quests Expanded - Drone Factory [vanillaquestsexpanded.dronefactory] (17 def(s), xpath : VQE_AutobroadcasterDrone)
 Note :   touché : Vanilla Ideology Expanded - Dryads [vanillaexpanded.ideo.dryads] (14 def(s), xpath : VDE_AwakenedDryad_Carrier)
+Note :   touché : Fray of the Fog [notdvd.fraymod] (12 def(s), xpath : dvd_AnimalFrayhound)
 Note :   touché : ReGrowth 2 [regrowth.botr.core] (12 def(s), xpath : RG_Dodo)
-Note :   touché : The Dead Man's Switch - Synthriada [cephalopod.deadmanswitch.synthriada] (11 def(s), xpath : DMS_Mech_Bullfrog)
 Note : Defs du mod : 14 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 0 entrées en plus du mod seul
 Note :   aucune clé modifiée sur les defs des mods touchés
@@ -43,8 +43,6 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ReGrowth 2/VisualEffects-Patches.xml: ModSettingsFramework.PatchOperationSliderFloat  xpath=Defs/ThingDef[@Name="RG_BaseFilthLeaves"]/statBases/BeautyOutdoors
   ReGrowth 2/VisualEffects-Patches.xml: ReGrowthCore.ReGrowthCore_SnowOnWalls
   ReGrowth 2/VisualEffects-Patches.xml: ReGrowthCore.ReGrowthCore_Puddles
-  The Dead Man's Switch - Synthriada/Hydra70.xml: CombatExtended.PatchOperationMakeGunCECompatible
-  The Dead Man's Switch - Synthriada/Weapons.xml: CombatExtended.PatchOperationMakeGunCECompatible
 
 == Types de def introuvables (DLL absente ?) ==
   AchievementsExpanded.AchievementDef (mod oskarpotocki.vfe.insectoid2) : type introuvable, repli sur les champs usuels
@@ -66,7 +64,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   FactionLanguages.DialectDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
   FactionTerritories2.BuildingDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
   FactionTerritories2.FactionDispositionDef (mod aoba.deadmanswitch.core) : type introuvable, repli sur les champs usuels
-  CombatExtended.AmmoCategoryDef (mod cephalopod.deadmanswitch.synthriada) : type introuvable, repli sur les champs usuels
+  AdaptiveStorage.GraphicsDef (mod notdvd.fraymod) : type introuvable, repli sur les champs usuels
   VanillaRacesExpandedInsector.GenelineGeneDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
   VFEPirates.WarcasketDef (mod sarg.alphamechs) : type introuvable, repli sur les champs usuels
 
@@ -148,57 +146,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : VFE_AdvancedMechanoid (def ThingDef/VFE_Mech_Advanced_Siegebreaker)
   ParentName introuvable : VFE_AdvancedMechanoidKind (def PawnKindDef/VFE_Mech_Advanced_Siegebreaker)
   ParentName introuvable : Base12x64mmChargedBullet (def ThingDef/APM_CE_Bullet_MaulBlaster)
-  ParentName introuvable : DMS_SyntheticRecipe (def RecipeDef/DMS_Make_Hirsch)
-  ParentName introuvable : DMS_SyntheticRecipe (def RecipeDef/DMS_Make_Facedancer)
-  ParentName introuvable : DMS_SyntheticRecipe (def RecipeDef/DMS_Make_Skylark)
-  ParentName introuvable : SmallAmmoBase (def ThingDef/DMSSRCE_Ammo_300CT_FMJ)
-  ParentName introuvable : SmallAmmoBase (def ThingDef/DMSSRCE_Ammo_300CT_AP)
-  ParentName introuvable : SmallAmmoBase (def ThingDef/DMSSRCE_Ammo_300CT_SSHAP)
-  ParentName introuvable : SmallAmmoBase (def ThingDef/DMSSRCE_Ammo_300CT_HEI)
-  ParentName introuvable : Ammo152x169mmBase (def ThingDef/DMSSRCE_Ammo_152x169_APFSDS)
-  ParentName introuvable : Ammo152x169mmBase (def ThingDef/DMSSRCE_Ammo_152x169_SSHAP)
-  ParentName introuvable : Ammo40x311mmRBase (def ThingDef/DMSSRCE_Ammo_40x311mmR_SSHAP)
-  ParentName introuvable : Ammo40x311mmRBase (def ThingDef/DMSSRCE_Ammo_40x311mmR_ClusterHEI)
-  ParentName introuvable : 20x42mmGrenadeBase (def ThingDef/DMSSRCE_Ammo_20x42mm_HEDP)
-  ParentName introuvable : 20x42mmGrenadeBase (def ThingDef/DMSSRCE_Ammo_20x42mm_ClusterHEI)
-  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeDMSSRCE_Ammo_300CT_FMJ)
-  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeDMSSRCE_Ammo_300CT_AP)
-  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeDMSSRCE_Ammo_300CT_SSHAP)
-  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeDMSSRCE_Ammo_300CT_HEI)
-  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeDMSSRCE_Ammo_152x169_APFSDS)
-  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeDMSSRCE_Ammo_152x169_SSHAP)
-  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeDMSSRCE_Ammo_40x311mmR_SSHAP)
-  ParentName introuvable : AdvancedAmmoRecipeBase (def RecipeDef/MakeDMSSRCE_Ammo_40x311mmR_ClusterHEI)
-  ParentName introuvable : LauncherAmmoRecipeBase (def RecipeDef/MakeDMSSRCE_Ammo_20x42mm_HEDP)
-  ParentName introuvable : LauncherAmmoRecipeBase (def RecipeDef/MakeDMSSRCE_Ammo_20x42mm_ClusterHEI)
-  ParentName introuvable : BaseBulletCE (def ThingDef/DMSSRCE_Bullet_Hydra70_HEAT)
-  ParentName introuvable : Base762x51mmNATOBullet (def ThingDef/DMSSRCE_Bullet_300CT_FMJ)
-  ParentName introuvable : Base762x51mmNATOBullet (def ThingDef/DMSSRCE_Bullet_300CT_AP)
-  ParentName introuvable : Base762x51mmNATOBullet (def ThingDef/DMSSRCE_Bullet_300CT_SSHAP)
-  ParentName introuvable : Base762x51mmNATOBullet (def ThingDef/DMSSRCE_Bullet_300CT_HEI)
-  ParentName introuvable : Base152x169mmBullet (def ThingDef/DMSSRCE_Bullet_152x169_Sabot)
-  ParentName introuvable : Base152x169mmBullet (def ThingDef/DMSSRCE_Bullet_152x169_APFSDS)
-  ParentName introuvable : Base152x169mmBullet (def ThingDef/DMSSRCE_Bullet_152x169_SSHAP)
-  ParentName introuvable : Base40x311mmRBullet (def ThingDef/DMSSRCE_Bullet_40x311mmR_AP)
-  ParentName introuvable : Base40x311mmRBullet (def ThingDef/DMSSRCE_Bullet_40x311mmR_Sabot)
-  ParentName introuvable : Base40x311mmRBullet (def ThingDef/DMSSRCE_Bullet_40x311mmR_Incendiary)
-  ParentName introuvable : Base40x311mmRBullet (def ThingDef/DMSSRCE_Bullet_40x311mmR_HE)
-  ParentName introuvable : Base40x311mmRBullet (def ThingDef/DMSSRCE_Bullet_40x311mmR_SSHAP)
-  ParentName introuvable : Base40x311mmRBullet (def ThingDef/DMSSRCE_Bullet_40x311mmR_ClusterHEI)
-  ParentName introuvable : BaseExplosiveBullet (def ThingDef/DMSSRCE_Bullet_40x311mmR_Bomblet)
-  ParentName introuvable : Base20x42mmBullet (def ThingDef/DMSSRCE_Bullet_20x42mm_AP)
-  ParentName introuvable : Base20x42mmBullet (def ThingDef/DMSSRCE_Bullet_20x42mm_Incendiary)
-  ParentName introuvable : Base20x42mmGrenadeBullet (def ThingDef/DMSSRCE_Bullet_20x42mm_HE)
-  ParentName introuvable : Base20x42mmBullet (def ThingDef/DMSSRCE_Bullet_20x42mm_APHE)
-  ParentName introuvable : Base20x42mmGrenadeBullet (def ThingDef/DMSSRCE_Bullet_20x42mm_HEDP)
-  ParentName introuvable : Base20x42mmGrenadeBullet (def ThingDef/DMSSRCE_Bullet_20x42mm_EMP)
-  ParentName introuvable : Base20x42mmGrenadeBullet (def ThingDef/DMSSRCE_Bullet_20x42mm_Smoke)
-  ParentName introuvable : Base20x42mmGrenadeBullet (def ThingDef/DMSSRCE_Bullet_20x42mm_ClusterHEI)
-  ParentName introuvable : BaseExplosiveBullet (def ThingDef/DMSSRCE_Bullet_20x42mm_Bomblet)
-  ParentName introuvable : Base9x19mmParaSDBullet (def ThingDef/DMSSRCE_Bullet_9x19SD_AP)
-  ParentName introuvable : Base9x19mmParaSDBullet (def ThingDef/DMSSRCE_Bullet_9x19SD_FMJ)
-  ParentName introuvable : Base9x19mmParaSDBullet (def ThingDef/DMSSRCE_Bullet_9x19SD_HP)
-  ParentName introuvable : BaseBulletCE (def ThingDef/DMSSRCE_Bullet_66mmThermal_Incendiary)
+  ParentName introuvable : AdaptiveStorageMinifiableBase (def ThingDef/dvd_FrayStorage)
   ParentName introuvable : VG_ResourceBase (def ThingDef/RB_SpunSynthreadSilk)
   ParentName introuvable : VG_ResourceBase (def ThingDef/RB_SpunHyperweaveSilk)
   ParentName introuvable : VRE_EvolutionGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_GreaterVileSpit)

@@ -1,14 +1,13 @@
 ﻿Mod : ProgressionLESS: Kitchen [cruesoe.progressionlesskitchen]  — version jeu 1.7
-Entrées defs : 52, Keyed : 0
-Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Node Research, Vanilla Factions Expanded - Tribals, Vanilla Cooking Expanded - Stews, Vanilla Cooking Expanded - Sushi, Vanilla Brewing Expanded, Vanilla Cooking Expanded, Vanilla Chemfuel Expanded, Vanilla Furniture Expanded - Production, Industrial Hardleather, Concrete and Cheese, Vanilla Factions Expanded - Classical, Vanilla Helixien Gas Expanded, Helixien Gas Production, Dark Ages : Beasts and Monsters, Alpha Crafts, Vanilla Cooking Expanded - Haute, Vanilla Cooking Expanded - Bakery, Erin's Cottage Collection, Vanilla Plants Expanded - More Plants, Vanilla Plants Expanded, Progression: Furniture, ProgressionLESS: Furniture, Progression: Arsenal, ProgressionLESS: Arsenal, Generally More Research, Vanilla Factions Expanded - Medieval 2, Alpha Animals, Vanilla Genetics Expanded, Royal Thrumbos (Continued)
-Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 2
-Note :   touché : Chemfuel Appliances Expanded (Continued) [huxsby.chemfuelappliances] (2 def(s), xpath : CE_ChemfuelStove)
+Entrées defs : 82, Keyed : 0
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Node Research, Medieval Overhaul, Vanilla Factions Expanded - Tribals, Vanilla Cooking Expanded - Stews, Vanilla Cooking Expanded - Sushi, Vanilla Brewing Expanded, Vanilla Cooking Expanded, Chemfuel Appliances Expanded (Continued), Vanilla Chemfuel Expanded, Vanilla Furniture Expanded - Production, Industrial Hardleather, Concrete and Cheese, Vanilla Factions Expanded - Classical, Vanilla Helixien Gas Expanded, Helixien Gas Production, Dark Ages : Beasts and Monsters, Alpha Crafts, Vanilla Cooking Expanded - Haute, Vanilla Cooking Expanded - Bakery, Erin's Cottage Collection, Vanilla Plants Expanded - More Plants, Vanilla Plants Expanded, Progression: Furniture, ProgressionLESS: Furniture, Progression: Arsenal, ProgressionLESS: Arsenal, Generally More Research, Vanilla Factions Expanded - Medieval 2, Alpha Animals, Vanilla Genetics Expanded, Royal Thrumbos (Continued)
+Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 1
 Note :   touché : Simple Immersion - VBE Coffees and Teas [nishe.sicoffeesandteas] (1 def(s), xpath : SI_TeaCounter)
-Note : Defs du mod : 22 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 30
-Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 41 entrées en plus du mod seul
+Note : Defs du mod : 22 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 60
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 71 entrées en plus du mod seul
 Note : Clés hors listes au texte différent selon une condition (le texte « mod seul » est gardé) : 4
 Note : Clés présentes dans plusieurs variantes : 3 (ex. ResearchProjectDef/Ferny_FueledStove.description : vanillaexpanded.vcookestews, vanillaexpanded.vcookesushi, vanillaexpanded.vcooke, vanillaexpanded.vcookehaute, vanillaexpanded.vcookebakery)
-Note : Variante « avec dankpyon.medieval.overhaul [non installé] » : 1 clés au texte différent, 0 propres à cette variante -> Variantes\dankpyon.medieval.overhaul
+Note : Variante « avec Medieval Overhaul (dankpyon.medieval.overhaul) » : 1 clés au texte différent, 0 propres à cette variante -> Variantes\dankpyon.medieval.overhaul
 Note : Variante « avec Vanilla Cooking Expanded - Stews (vanillaexpanded.vcookestews) » : 3 clés au texte différent, 0 propres à cette variante -> Variantes\vanillaexpanded.vcookestews
 Note : Variante « avec Vanilla Cooking Expanded - Sushi (vanillaexpanded.vcookesushi) » : 3 clés au texte différent, 0 propres à cette variante -> Variantes\vanillaexpanded.vcookesushi
 Note : Variante « avec Vanilla Cooking Expanded (vanillaexpanded.vcooke) » : 3 clés au texte différent, 0 propres à cette variante -> Variantes\vanillaexpanded.vcooke
@@ -16,21 +15,41 @@ Note : Variante « avec Vanilla Cooking Expanded - Haute (vanillaexpanded.vcooke
 Note : Variante « avec Vanilla Cooking Expanded - Bakery (vanillaexpanded.vcookebakery) » : 3 clés au texte différent, 0 propres à cette variante -> Variantes\vanillaexpanded.vcookebakery
 Note :   aucune clé modifiée sur les defs des mods touchés
 Note : Aucun dossier Languages/English/Keyed dans le mod.
+Note : Éléments de liste sans handle ajoutés par patch, textes plus profonds non convertis (index instable) : 2 (ex. DankPyon_CookMealRationsVegan.ingredients.0.filter.customSummary)
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
-    25  ResearchProjectDef
-    20  ThingDef
-     7  RecipeDef
+    29  RecipeDef
+    28  ResearchProjectDef
+    25  ThingDef
+
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Medieval Overhaul/Chemfuel_Replace.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/Component_Replace.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_ChemfuelMilkable.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_ClothChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_LeatherChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_MealRetexture.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_MetalChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_NoFuelForTorches.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_RemoveExostrider.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_RemoveHornets.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_RemoveJunk.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_SlopDispenser.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_VanillaMineables.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/MOSetting_WoodChain.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/SetName_Ideology_Buildings.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/Schematics.xml: MedievalOverhaul.PatchOperation_ToggleSettings
+  Medieval Overhaul/Add_Vending_Machine.xml: MedievalOverhaul.PatchOperation_ToggleSettings
 
 == Types de def introuvables (DLL absente ?) ==
+  ProcessorFramework.ProcessDef (mod dankpyon.medieval.overhaul) : type introuvable, repli sur les champs usuels
   AchievementsExpanded.AchievementTabDef (mod vanillaexpanded.vcooke) : type introuvable, repli sur les champs usuels
   AchievementsExpanded.AchievementDef (mod vanillaexpanded.vcooke) : type introuvable, repli sur les champs usuels
   VSE.Expertise.ExpertiseDef (mod vanillaexpanded.vcooke) : type introuvable, repli sur les champs usuels
   VCE_Fishing.BiomeTempDef (mod vanillaexpanded.vcef) : type introuvable, repli sur les champs usuels
   VCE_Fishing.FishableTerrainDef (mod vanillaexpanded.vcef) : type introuvable, repli sur les champs usuels
   VCE_Fishing.FishDef (mod vanillaexpanded.vcef) : type introuvable, repli sur les champs usuels
-  ProcessorFramework.ProcessDef (mod van.beasts) : type introuvable, repli sur les champs usuels
   VanillaCookingExpandedVariety.BlacklistedIngredientDefs (mod sarg.alphacrafts) : type introuvable, repli sur les champs usuels
   VanillaCookingExpandedVariety.BlacklistedFoodDefs (mod sarg.alphacrafts) : type introuvable, repli sur les champs usuels
   VanillaPsycastsExpanded.PsycasterPathDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
@@ -44,16 +63,26 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   VEF.Buildings.HiddenDesignatorsDef (mod cruesoe.progressionlesskitchen) : type introuvable, repli sur les champs usuels
   VCE_Fishing.BiomeTempDef (mod van.beasts) : type introuvable, repli sur les champs usuels
   VCE_Fishing.FishDef (mod van.beasts) : type introuvable, repli sur les champs usuels
-  ProcessorFramework.ProcessDef (mod cruesoe.progressionlesskitchen) : type introuvable, repli sur les champs usuels
+
+== Mods manquants ==
+  Medieval Overhaul dépend de syrchalis.processor.framework (introuvable)
 
 == Champs texte non marqués ignorés (top 40) ==
-       8  ReplaceData.replace
-       8  ReplaceData.with
+      15  ReplaceData.replace
+      15  ReplaceData.with
 
 == Avertissements ==
-  ParentName introuvable : DankPyon_CheeseBase (def ThingDef/DA_MealMufftonCheese)
-  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/DA_PressMufftonCheeseProcess)
-  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/DA_PressGoldfortProcess)
+  ParentName introuvable : DBHMosaicBase (def TerrainDef/DankPyon_DBHMosaicClay)
+  ParentName introuvable : BasedWaterTower (def ThingDef/EEG_WaterTowerS)
+  ParentName introuvable : BasedWaterWell (def ThingDef/EGG_AdvancedWell)
+  ParentName introuvable : BasedHeating (def ThingDef/DankPyon_LogBoiler)
+  ParentName introuvable : BasedHeating (def ThingDef/DankPyon_HotWaterTank)
+  ParentName introuvable : BasedHygieneMom (def ThingDef/DankPyon_BurnPit)
+  ParentName introuvable : BasedHygieneMom (def ThingDef/DankPyon_SewageSepticTank)
+  ParentName introuvable : VFEArch_WoodenParquetBase (def TerrainDef/DankPyon_VFEArch_WoodenParquetDarkWood)
+  ParentName introuvable : CobblestoneBase (def TerrainDef/VFEArch_CobblestoneFloorMarble)
+  ParentName introuvable : PolishedStoneFloorBase (def TerrainDef/DankPyon_VFEArch_PolishedStoneFloorClay)
+  ParentName introuvable : StoneSlabsBase (def TerrainDef/DankPyon_VFEArch_SlabsClay)
   ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_VenomSpit)
   ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SummonBlackScarab)
   ParentName introuvable : VPE_PsycastBase (def VEF.Abilities.AbilityDef/AAVPE_SummonBlackSpelopede)
@@ -132,15 +161,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : RB_CombBase (def ThingDef/RB_Scaly_Honeycomb)
   ParentName introuvable : RB_HoneyBase (def ThingDef/RB_GeneticHoney)
   ParentName introuvable : RB_BeesWaxBase (def ThingDef/RB_Genewax)
-  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressCheeseProcess_Electric)
-  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressGoatCheeseProcess_Electric)
-  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressSheepCheeseProcess_Electric)
-  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressRoxwoodCheeseProcess_Electric)
-  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressGoldfortCheeseProcess_Electric)
-  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressMufftonCheeseProcess_Electric)
-  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressCapryakCheeseProcess_Electric)
-  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressDuskhornCheeseProcess_Electric)
-  ParentName introuvable : DankPyon_CheesePressBase (def ProcessorFramework.ProcessDef/Ferny_Talias_PressAminoxBlueCheeseProcess_Electric)
+  ParentName introuvable : FineMetalTileBase (def TerrainDef/DankPyon_VFEArch_FineIronTile)
   ParentName introuvable : VG_ResourceBase (def ThingDef/RB_SpunSynthreadSilk)
   ParentName introuvable : VG_ResourceBase (def ThingDef/RB_SpunHyperweaveSilk)
   ParentName introuvable : VRE_EvolutionGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_GreaterVileSpit)
@@ -148,5 +169,5 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : VRE_MutationGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_EcholocativeFeedbackLoop)
   ParentName introuvable : VRE_MutationGene (def VanillaRacesExpandedInsector.GenelineGeneDef/AA_Gene_PhotosensitiveExoskeleton)
   ParentName introuvable : VCEF_RawFishBase (def ThingDef/DA_RawTadpole)
-  Passes « toutes conditions sauf » limitées à 12 : Vanilla Cooking Expanded - Haute (vanillaexpanded.vcookehaute) et les suivants non essayés
-  Fichier plus produit par l'extraction, traductions gardées en OBSOLETE : DefInjected\ThingDef\Patches_cheese_buildings.xml
+  Passes « toutes conditions sauf » limitées à 12 : veterano.mythicages.megafaunabestiary [non installé] et les suivants non essayés
+  Fichier plus produit par l'extraction, supprimé (traductions reprises dans les fichiers où le mod a déplacé ses textes) : DefInjected\ThingDef\Patches_cheese_buildings.xml

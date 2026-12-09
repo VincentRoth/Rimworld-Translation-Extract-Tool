@@ -6,26 +6,26 @@
   <!-- Limite: ~23 car. (EN: 16) max=23 -->
   <OldSoldierBenefit.label>encouragement au tir</OldSoldierBenefit.label>
 
-  <!-- EN: {PAWN_nameDef} is an experienced combatant and will likely be valuable for the defense of the colony. However, if {PAWN_pronoun} turns on you, {PAWN_pronoun} would be a dangerous enemy. -->
-  <!-- Conserver tels quels : {PAWN_nameDef} {PAWN_pronoun} -->
-  <OldSoldierBenefit.letterExtra>{PAWN_nameDef} est {PAWN_gender ? un combattant expérimenté : une combattante expérimentée} et sera sans doute précieu{PAWN_gender ? x : se} pour la défense de la colonie. Mais si {PAWN_pronoun} se retourne contre vous, {PAWN_pronoun} sera {PAWN_gender ? un ennemi : une ennemie} redoutable.</OldSoldierBenefit.letterExtra>
+  <!-- EN: {PAWN_nameDef} carries military gear of a legendary nation that no longer exists, but it looks brand new. He has an aura of command. -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <OldSoldierBenefit.letterExtra>{PAWN_nameDef} porte l'équipement militaire d'une nation légendaire qui n'existe plus, et pourtant il semble neuf. {PAWN_gender ? Il : Elle} dégage une aura de commandement.</OldSoldierBenefit.letterExtra>
 
   <!-- EN: craftsmaster -->
   <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
   <!-- Limite: ~18 car. (EN: 12) max=18 -->
   <CraftsmanBenefit.label>maître artisan</CraftsmanBenefit.label>
 
-  <!-- EN: {PAWN_nameDef} is an exceptional craftsman, despite {PAWN_possessive} heavy disability. While {PAWN_possessive} abilities would be useful now, replacing {PAWN_possessive} arms and legs may be necessary eventually. -->
-  <!-- Conserver tels quels : {PAWN_nameDef} {PAWN_possessive} -->
-  <CraftsmanBenefit.letterExtra>{PAWN_nameDef} est {PAWN_gender ? un artisan : une artisane} hors pair, malgré un lourd handicap. Ses capacités seraient utiles dès maintenant, mais il faudra sans doute remplacer un jour ses bras et ses jambes.</CraftsmanBenefit.letterExtra>
+  <!-- EN: {PAWN_nameDef} is an exceptional craftsman, despite {PAWN_possessive} heavy disability. When asked what happened to {PAWN_possessive} limbs, {PAWN_pronoun} says they made for a worthwhile trade. -->
+  <!-- Conserver tels quels : {PAWN_nameDef} {PAWN_possessive} {PAWN_pronoun} -->
+  <CraftsmanBenefit.letterExtra>{PAWN_nameDef} est {PAWN_gender ? un artisan : une artisane} hors pair, malgré un lourd handicap. Quand on lui demande ce qui est arrivé à ses membres, {PAWN_pronoun} répond que l'échange en valait la peine.</CraftsmanBenefit.letterExtra>
 
   <!-- EN: berserk trance -->
   <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
   <!-- Limite: ~21 car. (EN: 14) max=21 -->
   <ManOfBladesBenefit.label>transe berserk</ManOfBladesBenefit.label>
 
-  <!-- EN: {PAWN_nameDef} appears passive for now, but {PAWN_pronoun} could be highly dangerous. There is rage hiding behind his expression. -->
-  <!-- Conserver tels quels : {PAWN_nameDef} {PAWN_pronoun} -->
+  <!-- EN: {PAWN_nameDef} appears passive for now, but {PAWN_pronoun} could be highly dangerous. There is rage hiding behind {PAWN_possessive} expression. -->
+  <!-- Conserver tels quels : {PAWN_nameDef} {PAWN_pronoun} {PAWN_possessive} -->
   <ManOfBladesBenefit.letterExtra>{PAWN_nameDef} semble calme pour l'instant, mais {PAWN_pronoun} pourrait être très dangereu{PAWN_gender ? x : se}. Une rage se cache derrière son expression.</ManOfBladesBenefit.letterExtra>
 
   <!-- EN: the gourmand -->
@@ -45,5 +45,23 @@
   <!-- EN: {PAWN_nameDef} has had multiple body parts replaced. The modifications resemble bionics, but seem to operate through psychic phenomena. It is unlikely these parts can be transplanted to another. -->
   <!-- Conserver tels quels : {PAWN_nameDef} -->
   <BioferriteBodyBenefit.letterExtra>Plusieurs parties du corps de {PAWN_nameDef} ont été remplacées. Ces modifications ressemblent à des bioniques, mais semblent fonctionner grâce à des phénomènes psychiques. Il est peu probable qu'elles puissent être greffées sur quelqu'un d'autre.</BioferriteBodyBenefit.letterExtra>
+
+  <!-- EN: psycaster -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <NoblePsycasterBenefit.label>psycho-sensible</NoblePsycasterBenefit.label>
+
+  <!-- EN: {PAWN_nameDef} is a powerful psycaster, whose abilities have no clear origin. {PAWN_possessive} noble house is clearly fake, but strangely feels real. -->
+  <!-- Conserver tels quels : {PAWN_nameDef} {PAWN_possessive} -->
+  <NoblePsycasterBenefit.letterExtra>{PAWN_nameDef} est {PAWN_gender ? un puissant psycho-sensible : une puissante psycho-sensible}, dont les pouvoirs n'ont pas d'origine claire. Sa maison noble est de toute évidence inventée, mais elle semble étrangement réelle.</NoblePsycasterBenefit.letterExtra>
+
+  <!-- EN: stolen years -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <StolenYearsBenefit.label>années volées</StolenYearsBenefit.label>
+
+  <!-- EN: {PAWN_nameDef} says {PAWN_possessive} dark benefactor granted {PAWN_objective} the ability to manipulate time for a person. It seems ridiculous, but what if it's true? -->
+  <!-- Conserver tels quels : {PAWN_nameDef} {PAWN_possessive} {PAWN_objective} -->
+  <StolenYearsBenefit.letterExtra>{PAWN_nameDef} affirme que son sombre bienfaiteur lui a donné le pouvoir de manipuler le temps d'une personne. Cela paraît ridicule, mais si c'était vrai ?</StolenYearsBenefit.letterExtra>
 
 </LanguageData>

@@ -1,42 +1,43 @@
 ﻿Mod : Fray of the Fog [notdvd.fraymod]  — version jeu 1.7
-Entrées defs : 983, Keyed : 18
-Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Adaptive Storage Framework, Big and Small - Framework, Vanilla Psycasts Expanded, Reel's Expanded Storage
-Note : Defs du mod : 983 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
+Entrées defs : 1200, Keyed : 21
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Adaptive Storage Framework, Big and Small - Framework, Vanilla Psycasts Expanded, Alpha Mechs
+Note : Defs du mod : 1200 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 0
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 19 entrées en plus du mod seul
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
-   281  ThingDef
-   169  HediffDef
-   129  RecipeDef
-   108  PawnKindDef
-   104  BodyDef
-    41  ResearchProjectDef
-    33  AbilityDef
-    16  DamageDef
-    15  BodyPartDef
-    14  BodyPartGroupDef
+   332  ThingDef
+   192  HediffDef
+   156  PawnKindDef
+   138  BodyDef
+   138  RecipeDef
+    46  ResearchProjectDef
+    40  AbilityDef
+    22  BodyPartGroupDef
+    21  BodyPartDef
+    20  DamageDef
+    20  WeaponTraitDef
     14  ThoughtDef
-    10  WeaponTraitDef
-     7  IncidentDef
-     5  TipSetDef
+     9  IncidentDef
+     8  TerrainDef
+     6  TipSetDef
      5  WorkTypeDef
      4  InteractionDef
      3  ResearchTabDef
+     3  RulePackDef
      3  StatDef
      3  ToolCapacityDef
      3  WorkGiverDef
      2  NeedDef
      2  JobDef
-     2  RulePackDef
      2  TaleDef
-     2  TerrainDef
+     2  ColorDef
      1  ChemicalDef
      1  JoyKindDef
      1  LifeStageDef
      1  StatCategoryDef
+     1  DesignatorDropdownGroupDef
      1  ThingCategoryDef
-     1  ColorDef
 
 == Types de def introuvables (DLL absente ?) ==
   FacialAnimation.SkinTypeDef (mod redmattis.betterprerequisites) : type introuvable, repli sur les champs usuels
@@ -45,15 +46,55 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   FacialAnimation.MouthTypeDef (mod redmattis.betterprerequisites) : type introuvable, repli sur les champs usuels
   FacialAnimation.LidTypeDef (mod redmattis.betterprerequisites) : type introuvable, repli sur les champs usuels
   FacialAnimation.BrowTypeDef (mod redmattis.betterprerequisites) : type introuvable, repli sur les champs usuels
+  VFEPirates.WarcasketDef (mod sarg.alphamechs) : type introuvable, repli sur les champs usuels
 
 == Champs texte non marqués ignorés (top 40) ==
-      76  SubSoundDef.name
+      90  SubSoundDef.name
       10  CompProperties_ShieldFraytech.bubbleTexPath
        8  LaserBeamDef.textures
        6  ExpandableGraphicData.texPath
        6  ExpandableGraphicData.texPathFadeOut
        4  SkyfallerProperties.shadow
+       4  WeaponTraitDef.exclusionTags
        2  RecipeDef.incompatibleWithHediffTags
        2  CompProperties_Shield.shieldTags
-       2  WeaponTraitDef.exclusionTags
        1  BuildingProperties.storageGroupTag
+
+== Avertissements ==
+  ParentName introuvable : VFE_MechanoidWalker (def ThingDef/VFE_Mech_Aura)
+  ParentName introuvable : VFE_MechanoidKind (def PawnKindDef/VFE_Mech_Aura)
+  ParentName introuvable : VFE_MechanoidWalker (def ThingDef/VFE_Mech_Daggersnout)
+  ParentName introuvable : VFE_MechanoidKind (def PawnKindDef/VFE_Mech_Daggersnout)
+  ParentName introuvable : VFE_Mechanoid (def ThingDef/VFE_Mech_Fireworm)
+  ParentName introuvable : VFE_MechanoidKind (def PawnKindDef/VFE_Mech_Fireworm)
+  ParentName introuvable : VFE_Mechanoid (def ThingDef/VFE_Mech_Goliath)
+  ParentName introuvable : VFE_MechanoidKind (def PawnKindDef/VFE_Mech_Goliath)
+  ParentName introuvable : VFE_Mechanoid (def ThingDef/VFE_Mech_Phalanx)
+  ParentName introuvable : VFE_MechanoidKind (def PawnKindDef/VFE_Mech_Phalanx)
+  ParentName introuvable : VFE_Mechanoid (def ThingDef/VFE_Mech_Siegebreaker)
+  ParentName introuvable : VFE_MechanoidKind (def PawnKindDef/VFE_Mech_Siegebreaker)
+  ParentName introuvable : VFE_AdvancedMechanoid (def ThingDef/VFE_Mech_Advanced_Goliath)
+  ParentName introuvable : VFE_AdvancedMechanoidKind (def PawnKindDef/VFE_Mech_Advanced_Goliath)
+  ParentName introuvable : VFE_AdvancedMechanoidWalker (def ThingDef/VFE_Mech_Advanced_Aura)
+  ParentName introuvable : VFE_AdvancedMechanoidKind (def PawnKindDef/VFE_Mech_Advanced_Aura)
+  ParentName introuvable : VFE_AdvancedMechanoidWalker (def ThingDef/VFE_Mech_Advanced_Daggersnout)
+  ParentName introuvable : VFE_AdvancedMechanoidKind (def PawnKindDef/VFE_Mech_Advanced_Daggersnout)
+  ParentName introuvable : VFE_AdvancedMechanoid (def ThingDef/VFE_Mech_Advanced_Phalanx)
+  ParentName introuvable : VFE_AdvancedMechanoidKind (def PawnKindDef/VFE_Mech_Advanced_Phalanx)
+  ParentName introuvable : VFE_AdvancedMechanoid (def ThingDef/VFE_Mech_Advanced_Fireworm)
+  ParentName introuvable : VFE_AdvancedMechanoidKind (def PawnKindDef/VFE_Mech_Advanced_Fireworm)
+  ParentName introuvable : VFE_AdvancedMechanoid (def ThingDef/VFE_Mech_Advanced_Siegebreaker)
+  ParentName introuvable : VFE_AdvancedMechanoidKind (def PawnKindDef/VFE_Mech_Advanced_Siegebreaker)
+  ParentName introuvable : VFEP_WarcasketArmorBase (def VFEPirates.WarcasketDef/VFEP_Warcasket_MechController)
+  ParentName introuvable : VFEP_WarcasketShoulderPadBase (def VFEPirates.WarcasketDef/VFEP_Warcasket_Shoulders_MechController)
+  ParentName introuvable : VFEP_WarcasketHelmetBase (def VFEPirates.WarcasketDef/VFEP_Warcasket_Helmet_MechController)
+  Fichier plus produit par l'extraction, supprimé (traductions reprises dans les fichiers où le mod a déplacé ses textes) : DefInjected\AbilityDef\Fray_Hediffs_Bionics_Biotech.xml
+  Fichier plus produit par l'extraction, supprimé (traductions reprises dans les fichiers où le mod a déplacé ses textes) : DefInjected\HediffDef\Fray_Hediffs_Bionics_Biotech.xml
+  Fichier plus produit par l'extraction, supprimé (traductions reprises dans les fichiers où le mod a déplacé ses textes) : DefInjected\ThingDef\Fray_Bionics_Base.xml
+  Fichier plus produit par l'extraction, supprimé (traductions reprises dans les fichiers où le mod a déplacé ses textes) : DefInjected\ThingDef\Fray_Hediffs_Bionics_Biotech.xml
+  Fichier plus produit par l'extraction, supprimé (traductions reprises dans les fichiers où le mod a déplacé ses textes) : DefInjected\BodyDef\Fray_Bodies_Mechanoid.xml
+  Fichier plus produit par l'extraction, supprimé (traductions reprises dans les fichiers où le mod a déplacé ses textes) : DefInjected\BodyPartGroupDef\Fray_BodyParts_Mechanoid.xml
+  Fichier plus produit par l'extraction, supprimé (traductions reprises dans les fichiers où le mod a déplacé ses textes) : DefInjected\DamageDef\Fray_Damages.xml
+  Fichier plus produit par l'extraction, supprimé (traductions reprises dans les fichiers où le mod a déplacé ses textes) : DefInjected\RecipeDef\Fray_Hediffs_Bionics_Biotech.xml
+  Fichier plus produit par l'extraction, supprimé (traductions reprises dans les fichiers où le mod a déplacé ses textes) : Keyed\Fray_Hediffs_Keys.xml
+  210 traductions reprises d'un autre fichier (textes déplacés par le mod d'un fichier à l'autre)

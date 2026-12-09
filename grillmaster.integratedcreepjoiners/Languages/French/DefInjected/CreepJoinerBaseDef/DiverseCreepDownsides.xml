@@ -1,14 +1,29 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <!-- EN: consistent violent breaks -->
+  <!-- EN: violent episodes -->
   <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
-  <!-- Limite: ~35 car. (EN: 25) max=35 -->
-  <ConsistentViolentBreaks.label>crises violentes systématiques</ConsistentViolentBreaks.label>
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <ConsistentViolentBreaks.label>accès de violence</ConsistentViolentBreaks.label>
 
-  <!-- EN: cancerous creep -->
+  <!-- EN: {PAWN_nameDef} snapped -->
+  <!-- Contexte: Titre de lettre (court) -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <ConsistentViolentBreaks.letterLabel>{PAWN_nameDef} a craqué</ConsistentViolentBreaks.letterLabel>
+
+  <!-- EN: {PAWN_nameDef} has suddenly turned violent. -->
+  <!-- Contexte: Description -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <ConsistentViolentBreaks.letterDesc>{PAWN_nameDef} est soudain devenu{PAWN_gender ? : e} violent{PAWN_gender ? : e}.</ConsistentViolentBreaks.letterDesc>
+
+  <!-- EN: {SURGEON_nameDef} couldn't find anything physically wrong, but it's clear something is driving {PAWN_nameDef} mad. -->
+  <!-- Conserver tels quels : {SURGEON_nameDef} {PAWN_nameDef} -->
+  <ConsistentViolentBreaks.surgicalInspectionLetterExtra>{SURGEON_nameDef} n'a trouvé aucun problème physique, mais il est clair que quelque chose rend {PAWN_nameDef} fou{PAWN_gender ? : lle}.</ConsistentViolentBreaks.surgicalInspectionLetterExtra>
+
+  <!-- EN: cancerous reservoir -->
   <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
-  <!-- Limite: ~22 car. (EN: 15) max=22 -->
-  <CreepIsCancerous.label>prolifération cancéreuse</CreepIsCancerous.label>
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <CreepIsCancerous.label>réservoir cancéreux</CreepIsCancerous.label>
 
 </LanguageData>

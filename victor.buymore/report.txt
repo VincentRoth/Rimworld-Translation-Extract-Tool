@@ -1,6 +1,6 @@
 ﻿Mod : Settlements buy more [victor.buymore]  — version jeu 1.7
 Entrées defs : 0, Keyed : 3
-Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Factions Expanded - Classical, Vanilla Factions Expanded - Medieval, Vanilla Factions Expanded - Medieval 2, Anima Gear - Continued, Vanilla Factions Expanded - Pirates, Vanilla Factions Expanded - Vikings, Alpha Animals
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Factions Expanded - Classical, Vanilla Factions Expanded - Medieval, Vanilla Factions Expanded - Medieval 2, Anima Gear - Continued, Vanilla Factions Expanded - Pirates, Alpha Animals
 Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 1
 Note :   touché : Remove All Bodyparts (Continued) [mlie.removeallbodyparts] (1 def(s), xpath : Skull)
 Note : Textes ajoutés par les patchs liés à une option du mod (désactivée par défaut) : 0
@@ -14,6 +14,9 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
 
 == Entrées par type de def ==
 
+== Patchs non exécutés (classes C# personnalisées) : à vérifier à la main ==
+  Settlements buy more/TraderKinds_Base_Empire.xml.xml: XmlExtensions.Log
+
 == Types de def introuvables (DLL absente ?) ==
   ItemProcessor.CombinationDef (mod oskarpotocki.vanillafactionsexpanded.medievalmodule) : type introuvable, repli sur les champs usuels
   ItemProcessor.ItemAcceptedDef (mod oskarpotocki.vanillafactionsexpanded.medievalmodule) : type introuvable, repli sur les champs usuels
@@ -22,7 +25,6 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   VFEMedieval.HeraldicSymbol (mod oskarpotocki.vfe.medieval2) : type introuvable, repli sur les champs usuels
   VFEMedieval.LeatherTerrainTemplateDef (mod oskarpotocki.vfe.medieval2) : type introuvable, repli sur les champs usuels
   VanillaMemesExpanded.SupportedDrinksForPreceptDefs (mod oskarpotocki.vfe.pirates) : type introuvable, repli sur les champs usuels
-  VFEV.Facepaint.ColourPresetDef (mod oskarpotocki.vfe.vikings) : type introuvable, repli sur les champs usuels
   VanillaPsycastsExpanded.PsycasterPathDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
   VFEInsectoids.InsectGenelineDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels
   VFEInsectoids.InsectWaveDef (mod sarg.alphaanimals) : type introuvable, repli sur les champs usuels

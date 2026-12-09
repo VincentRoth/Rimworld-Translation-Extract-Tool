@@ -1,16 +1,16 @@
 ﻿Mod : Progression: Storage [ferny.progressionstorage]  — version jeu 1.7
-Entrées defs : 79, Keyed : 3
-Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Recycling Expanded, Vanilla Furniture Expanded, Vanilla Furniture Expanded - Spacer Module, Hospitality: Vending machines, Alpha Books, Adaptive Primitive Storage, [sbz] Neat Storage, Vanilla Factions Expanded - Mechanoids, Vanilla Factions Expanded - Medieval 2, Vanilla Furniture Expanded - Art, Cargo Holds, [sbz] Gravship Storage, [sbz] Fridge, Reel's Expanded Storage, More Prop Categories, Ponpeco Furnitures : Sci-Fi, ReBuild: Doors and Corners, [sbz] Bookcase, Manipulator Beam Emitter, Gerrymon's Misc Props: Market, Adaptive Storage Framework, Warehouse Storage, Vanilla Factions Expanded - Tribals
+Entrées defs : 81, Keyed : 3
+Note : Mods visés par les conditions, chargés pour la passe « toutes conditions » : Vanilla Recycling Expanded, Vanilla Furniture Expanded, Vanilla Furniture Expanded - Spacer Module, Hospitality: Vending machines, Alpha Books, Adaptive Primitive Storage, [sbz] Neat Storage, Vanilla Factions Expanded - Mechanoids, Vanilla Factions Expanded - Medieval 2, Vanilla Furniture Expanded - Art, Cargo Holds, [sbz] Gravship Storage, [sbz] Fridge, Reel's Expanded Storage, More Prop Categories, Ponpeco Furnitures : Sci-Fi, ReBuild: Doors and Corners, [sbz] Bookcase, Manipulator Beam Emitter, Gerrymon's Misc Props: Market, Adaptive Storage Framework, Warehouse Storage, Vanilla Ranching Expanded, Vanilla Factions Expanded - Tribals
 Note : Mods actifs touchés par les patchs du mod sans être visés (xpath sur leurs defs, defs bâties sur une def qu'il patche), chargés dans une passe à part dont seules les clés de leurs defs sont gardées (--no-touched pour ne pas le faire) : 2
 Note :   touché : VFE Pack for Adaptive Storage Framework [cantaloupetheclown.vanillafurnitureexpandedpack] (1 def(s), xpath : FFE_FridgeContainer)
 Note :   touché : ProgressionLESS: Storage [cruesoe.progressionlessstorage] (1 def(s), xpath : Ferny_Boxes)
-Note : Defs du mod : 51 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 28
-Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 72 entrées en plus du mod seul
+Note : Defs du mod : 53 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 28
+Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 74 entrées en plus du mod seul
 Note :   aucune clé modifiée sur les defs des mods touchés
 Note : Non extraits (générés par le code du jeu) : recettes/terrains implicites, valeurs par défaut non littérales (ex. WorkTypeDef.label), textes ajoutés par des patchs C# (CE...). Les formes absentes du XML listées dans implicit-rules.json sont extraites (sauf --no-implicit).
 
 == Entrées par type de def ==
-    48  ResearchProjectDef
+    50  ResearchProjectDef
     28  ThingDef
      3  StatDef
 
@@ -26,7 +26,11 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ItemProcessor.CombinationDef (mod oskarpotocki.vfe.mechanoid) : type introuvable, repli sur les champs usuels
   VanillaFurnitureExpanded.ConfigurableSpawnerDef (mod oskarpotocki.vfe.mechanoid) : type introuvable, repli sur les champs usuels
   VFECore.ExpandableProjectileDef (mod oskarpotocki.vfe.mechanoid) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementTabDef (mod vanillaexpanded.ranching) : type introuvable, repli sur les champs usuels
+  AchievementsExpanded.AchievementDef (mod vanillaexpanded.ranching) : type introuvable, repli sur les champs usuels
+  AlphaMemes.RanchAnimalsDef (mod vanillaexpanded.ranching) : type introuvable, repli sur les champs usuels
   RimWar.RimWarDef (mod oskarpotocki.vfe.mechanoid) : type introuvable, repli sur les champs usuels
+  GeneticRim.ExtractableAnimalsList (mod vanillaexpanded.ranching) : type introuvable, repli sur les champs usuels
 
 == Avertissements ==
   ParentName introuvable : LWM_DeepStorage (def ThingDef/VFE_MechanoidLiquidFreezer)

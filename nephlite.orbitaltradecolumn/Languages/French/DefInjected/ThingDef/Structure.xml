@@ -77,15 +77,6 @@
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
   <Wall_SunDevice.comps.CompSchedule.offMessage>Éteint pendant la période de repos des plantes</Wall_SunDevice.comps.CompSchedule.offMessage>
 
-  <!-- EN: heat pad -->
-  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
-  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
-  <Wall_HeatDevice.label>panneau chauffant</Wall_HeatDevice.label>
-
-  <!-- EN: A utility wall pad, acts like a heater, keeps the small room temperature. -->
-  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <Wall_HeatDevice.description>Un panneau mural utilitaire qui fait office de radiateur et maintient la température d'une petite pièce.</Wall_HeatDevice.description>
-
   <!-- EN: thermostat column -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
@@ -94,6 +85,15 @@
   <!-- EN: A utility column that works as both a big cooler and a heater. It cools the room down to the target temperature when it is too warm, and heats it up to the target when it is too cold. Perfect for fridges and freezers. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
   <IceColumnMod.description>Une colonne utilitaire qui fait office à la fois de grand climatiseur et de chauffage. Elle refroidit la pièce jusqu'à la température cible quand il fait trop chaud, et la réchauffe jusqu'à cette température quand il fait trop froid. Idéale pour les chambres froides et les congélateurs.</IceColumnMod.description>
+
+  <!-- EN: heat pad -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <Wall_HeatDevice.label>panneau chauffant</Wall_HeatDevice.label>
+
+  <!-- EN: A utility wall pad, acts like a heater, keeps the small room temperature. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Wall_HeatDevice.description>Un panneau mural utilitaire qui fait office de radiateur et maintient la température d'une petite pièce.</Wall_HeatDevice.description>
 
   <!-- EN: frozen pad -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -279,6 +279,15 @@
   <!-- Limite: ~23 car. (EN: 16) max=23 -->
   <Gun_DeadColumn.verbs.Verb_Shoot.label>capsule de résurrection</Gun_DeadColumn.verbs.Verb_Shoot.label>
 
+  <!-- EN: shelter column -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <ShelterColumnMod.label>TODO</ShelterColumnMod.label>
+
+  <!-- EN: A column for base defense. It holds up the roof and provides a one-person shelter to survive emergencies. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ShelterColumnMod.description>TODO</ShelterColumnMod.description>
+
   <!-- EN: sacred column -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
@@ -293,8 +302,9 @@
   <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
   <ArchotechDroneColumn.label>colonne archo</ArchotechDroneColumn.label>
 
-  <!-- EN: An ancient archotech cube platform, repurposed as a column. Consumes plasteel to restores all equipable items in nearby stockpile area. -->
+  <!-- EN: An ancient archotech cube platform, repurposed as a column. Consumes plasteel to repair all damaged items in the nearby stockpile area. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: An ancient archotech cube platform, repurposed as a column. Consumes plasteel to restores all equipable items in nearby stockpile area. -->
   <ArchotechDroneColumn.description>Une ancienne plateforme de cube archotech, reconvertie en colonne. Elle consomme du plastacier pour restaurer tous les objets équipables de la zone de stockage voisine.</ArchotechDroneColumn.description>
 
   <!-- EN: restoration capacity -->

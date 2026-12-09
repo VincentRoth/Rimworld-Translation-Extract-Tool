@@ -1,6 +1,12 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: frame -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <dvd_EidoloidGunFray.tools.frame.label>structure</dvd_EidoloidGunFray.tools.frame.label>
+
   <!-- EN: anathema -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
@@ -10,12 +16,6 @@
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
   <!-- Conserver tels quels : <color=#fc9c6b> </color> -->
   <dvd_EidoloidGunFray.description>Un armement psychique compact conçu pour s'adapter aux fixations de mécanoïdes très mobiles. Le dispositif ichoreux qui forme ses projectiles en lames ne peut fonctionner qu'entre les salves ; il est donc plus efficace lors d'escarmouches à courte portée.\n\n&lt;color=#fc9c6b&gt;Spécial :&lt;/color&gt; Inflige des malus aux cibles psychiquement sensibles.</dvd_EidoloidGunFray.description>
-
-  <!-- EN: frame -->
-  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
-  <!-- Limite: ~9 car. (EN: 5) max=9 -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
-  <dvd_EidoloidGunFray.tools.frame.label>structure</dvd_EidoloidGunFray.tools.frame.label>
 
   <!-- EN: anathema -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
@@ -27,6 +27,12 @@
   <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
   <dvd_Projectile_EidoloidGun.label>psyaiguille</dvd_Projectile_EidoloidGun.label>
 
+  <!-- EN: frame -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <dvd_EidoloidHeavyGunFray.tools.frame.label>structure</dvd_EidoloidHeavyGunFray.tools.frame.label>
+
   <!-- EN: haunter -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
@@ -37,12 +43,6 @@
   <!-- Conserver tels quels : <color=#fb746c> </color> -->
   <dvd_EidoloidHeavyGunFray.description>Une arme volumineuse antimécatechnologie, fixée au châssis de son utilisateur mécanoïde par un bras supplémentaire pour une meilleure prise en main. Elle arrose les cibles de nombreuses balles chargées d'énergie qui se déploient à l'impact en volutes mortelles de fil.\n\n&lt;color=#fb746c&gt;Spécial :&lt;/color&gt; Inflige +35 % de dégâts aux cibles non charnues (n'affecte pas les bâtiments).</dvd_EidoloidHeavyGunFray.description>
 
-  <!-- EN: frame -->
-  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
-  <!-- Limite: ~9 car. (EN: 5) max=9 -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
-  <dvd_EidoloidHeavyGunFray.tools.frame.label>structure</dvd_EidoloidHeavyGunFray.tools.frame.label>
-
   <!-- EN: haunter -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~12 car. (EN: 7) max=12 -->
@@ -51,7 +51,13 @@
   <!-- EN: murkwire bead -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
-  <dvd_Projectile_EidoloidHeavy.label>perle de fil d'evermurk</dvd_Projectile_EidoloidHeavy.label>
+  <dvd_Projectile_EidoloidHeavy.label>perle de fil d'éternombre</dvd_Projectile_EidoloidHeavy.label>
+
+  <!-- EN: frame -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <dvd_AugurerGunFray.tools.frame.label>structure</dvd_AugurerGunFray.tools.frame.label>
 
   <!-- EN: iconoclast -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -63,12 +69,6 @@
   <!-- Conserver tels quels : <color=#fc9c6b> </color> -->
   <dvd_AugurerGunFray.description>Un lanceur archotechnologique surdimensionné, conçu pour les seuls mécanoïdes. Il projette sur de longues distances des paquets condensés de fil de léthé hyperénergétique, libérant à l'atterrissage une onde tranchante sur une petite zone.\n\n&lt;color=#fc9c6b&gt;Spécial :&lt;/color&gt; Inflige des malus aux cibles psychiquement sensibles.</dvd_AugurerGunFray.description>
 
-  <!-- EN: frame -->
-  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
-  <!-- Limite: ~9 car. (EN: 5) max=9 -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
-  <dvd_AugurerGunFray.tools.frame.label>structure</dvd_AugurerGunFray.tools.frame.label>
-
   <!-- EN: iconoclast -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~15 car. (EN: 10) max=15 -->
@@ -79,6 +79,63 @@
   <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
   <dvd_Projectile_AugurerGun.label>psyonde</dvd_Projectile_AugurerGun.label>
 
+  <!-- EN: frame -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, même mod) : à relire -->
+  <dvd_AugurerHeavyGunFray.tools.frame.label>structure</dvd_AugurerHeavyGunFray.tools.frame.label>
+
+  <!-- EN: absentia -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <dvd_AugurerHeavyGunFray.label>absentia</dvd_AugurerHeavyGunFray.label>
+
+  <!-- EN: An oversized, archotechnological sniper rifle that effortlessly defeats armor at great range. It completely lacks external trigger or sighting mechanisms, necessitating a mechanoid wielder.\n\nContrary to the musings of augurer mechs, the weapon is not a railgun and does not propel its coiled darts via electromagnetic forces. This fact is best left unsaid, however, as the users are often irrationally defensive of the rifle’s design.\n\n<color=#fc9c6b>Special:</color> Inflicts debuffs to psychically sensitive targets. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Conserver tels quels : <color=#fc9c6b> </color> -->
+  <dvd_AugurerHeavyGunFray.description>Un fusil de précision archotechnologique surdimensionné, qui perce sans effort les blindages à grande distance. Il n'a ni détente ni organe de visée externes : seul un mécanoïde peut le manier.\n\nContrairement à ce que rêvent les mécanoïdes augures, cette arme n'est pas un canon électrique et ne propulse pas ses dards spiralés par des forces électromagnétiques. Mieux vaut ne pas le dire, car ses utilisateurs défendent souvent la conception de leur fusil de façon irrationnelle.\n\n&lt;color=#fc9c6b&gt;Spécial :&lt;/color&gt; inflige des malus aux cibles psychiquement sensibles.</dvd_AugurerHeavyGunFray.description>
+
+  <!-- EN: absentia -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <dvd_AugurerHeavyGunFray.verbs.Verb_Shoot.label>absentia</dvd_AugurerHeavyGunFray.verbs.Verb_Shoot.label>
+
+  <!-- EN: psyspear -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <dvd_Projectile_AugurerHeavy.label>psylance</dvd_Projectile_AugurerHeavy.label>
+
+  <!-- EN: frame -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, même mod) : à relire -->
+  <dvd_PhylactrylGunFray.tools.frame.label>structure</dvd_PhylactrylGunFray.tools.frame.label>
+
+  <!-- EN: chrysopoeia -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <dvd_PhylactrylGunFray.label>chrysopée</dvd_PhylactrylGunFray.label>
+
+  <!-- EN: A heavy, pulse-charge cannon meant to socket into the multiform arms of vesselkind mechanoids. It volleys extended bursts, each shot so violently overcharged that tails of disintegrating slag illuminate the flight path. The suppressive firepower normally spreads over an area, but larger targets suffer extremely rapid damage from absorbing disproportionately many shots.\n\nHow the weapon retracts into the forearms of phylactryl mechs is beyond human engineering, though it likely relies on hammerspace, much like dark archotechnology.\n\n<color=#fc9c6b>Special:</color> Bypasses wide shield bubbles; personal shield bubbles are still effective. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Conserver tels quels : <color=#fc9c6b> </color> -->
+  <dvd_PhylactrylGunFray.description>Un lourd canon à charge pulsée, conçu pour s'encastrer dans les bras multiformes des mécanoïdes réceptacles. Il tire de longues rafales, chaque tir si violemment surchargé que des traînées de scories en désintégration illuminent sa trajectoire. Ce feu de suppression se disperse d'ordinaire sur une zone, mais les grandes cibles encaissent un nombre disproportionné de tirs et subissent des dégâts extrêmement rapides.\n\nLa façon dont l'arme se rétracte dans l'avant-bras des mécanoïdes phylactryles dépasse l'ingénierie humaine ; elle repose sans doute sur un espace de rangement hors dimension, comme l'archotechnologie occulte.\n\n&lt;color=#fc9c6b&gt;Spécial :&lt;/color&gt; ignore les grandes bulles de bouclier ; les bulles de bouclier personnelles restent efficaces.</dvd_PhylactrylGunFray.description>
+
+  <!-- EN: chrysopoeia -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <dvd_PhylactrylGunFray.verbs.Verb_Shoot.label>chrysopée</dvd_PhylactrylGunFray.verbs.Verb_Shoot.label>
+
+  <!-- EN: ultrafast charge shot -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <dvd_Projectile_PhylactrylGun.label>tir à charge ultrarapide</dvd_Projectile_PhylactrylGun.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <dvd_SelenianPrecursorFray.tools.barrel.label>canon</dvd_SelenianPrecursorFray.tools.barrel.label>
+
   <!-- EN: precursor -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
@@ -87,11 +144,6 @@
   <!-- EN: A strange prototype scattergun, evidently designed by an advanced mechanoid exercising its free will. Internal vanometrics supercharge metallic pellets before propelling them outward in a wild spread. It has significant stopping power, provided it actually hits something. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
   <dvd_SelenianPrecursorFray.description>Un étrange prototype de fusil à dispersion, manifestement conçu par un mécanoïde avancé exerçant son libre arbitre. Des composants vanométriques internes surchargent des plombs métalliques avant de les propulser vers l'extérieur en une gerbe désordonnée. Il a un pouvoir d'arrêt considérable, à condition de toucher quelque chose.</dvd_SelenianPrecursorFray.description>
-
-  <!-- EN: barrel -->
-  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
-  <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <dvd_SelenianPrecursorFray.tools.barrel.label>canon</dvd_SelenianPrecursorFray.tools.barrel.label>
 
   <!-- EN: precursor -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->

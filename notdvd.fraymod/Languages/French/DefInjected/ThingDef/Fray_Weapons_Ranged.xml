@@ -36,7 +36,7 @@
   <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
   <dvd_Silentium.label>silentium</dvd_Silentium.label>
 
-  <!-- EN: A sleek psychic weapon containing a heavy fraytech engine that generates irradiant helices from internal filaments and skips them toward distant targets. These unusual projectiles are effective at range and thwart even stronger armor, but can't target close to the user. As a result, this weapon functions most effectively in the hands of a skilled shooter poised to engage from well outside the effective range of traditional weapons.\n\nThe powerful psychic projector within the rifle uniquely serves another function: to contain the intense electromagnetic surges within the fraytech power core. Intentionally interfering with this system manifests a wicked EMP, ideally to the dismay of mechanoid threats.\n\n<color=#fc9c6b>Unbound by the weight of finity?</color>\n\n<color=#fc9c6b>Special:</color> Inflicts debuffs to psychically sensitive targets. Can fire an EMP missile at a small area. -->
+  <!-- EN: A sleek psychic weapon that projects irradiant, armor-breaking beams at distant targets, powered by a heavy fraytech engine. A skilled shooter can use it to engage targets well outside the effective range of traditional weapons, but the rifle is useless for close-range gunplay, since the projectiles skip forward in a pattern that forms a noticeable dead zone around the user.\n\nThe rifle’s powerful psychic projector can also manifest a wicked EMP, ideally to the dismay of mechanoid threats.\n\n<color=#fc9c6b>Unbound by the weight of finity?</color>\n\n<color=#fc9c6b>Special:</color> Inflicts debuffs to psychically sensitive targets. Can fire an EMP missile at a small area. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
   <!-- Conserver tels quels : <color=#fc9c6b> </color> -->
   <dvd_Silentium.description>Une arme psychique élégante contenant un lourd moteur de technologie frayenne qui génère des hélices irradiantes à partir de filaments internes et les fait ricocher vers des cibles lointaines. Ces projectiles inhabituels sont efficaces à distance et déjouent même les blindages plus solides, mais ne peuvent pas viser près de l'utilisateur. Cette arme est donc plus efficace entre les mains d'un tireur habile, prêt à engager le combat bien au-delà de la portée efficace des armes classiques.\n\nLe puissant projecteur psychique du fusil remplit en outre une autre fonction : contenir les intenses surtensions électromagnétiques du noyau d'énergie frayen. Perturber volontairement ce système déclenche une IEM redoutable, de quoi consterner les menaces mécanoïdes.\n\n&lt;color=#fc9c6b&gt;Libéré du poids de la finitude ?&lt;/color&gt;\n\n&lt;color=#fc9c6b&gt;Spécial :&lt;/color&gt; Inflige des malus aux cibles psychiquement sensibles. Peut tirer un missile IEM sur une petite zone.</dvd_Silentium.description>
@@ -61,12 +61,12 @@
   <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
   <dvd_Projectile_SilentiumEMP.label>onde de surtension psy</dvd_Projectile_SilentiumEMP.label>
 
-  <!-- EN: ichorous staff -->
+  <!-- EN: fractal staff -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
-  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
   <dvd_StaffFray.label>bâton ichoreux</dvd_StaffFray.label>
 
-  <!-- EN: A frayweld staff lined with a spiral of eltex threads that serve as a connection to the psychic field. Passively bolsters the user's psychic sensitivity and neural heat dissipation, making them more effective as a psycaster.\n\nThe head of the weapon shrouds a psychic emitter that provides a middling means to engage in either melee or ranged combat, affording the user more options when without focus.\n\n<color=#fc9c6b>Special:</color> Inflicts debuffs to psychically sensitive targets. -->
+  <!-- EN: An ornate frayweld staff lined with a spiral braid of eltex. It principally enhances psycasting ability, but its bladed head and downscaled psychic emitter function as a middling weapon in both melee and ranged combat.\n\n<color=#fc9c6b>Special:</color> Melee attacks apply debuffs to psychically sensitive targets. Successive ranged attacks against a target cause an explosion. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
   <!-- Conserver tels quels : <color=#fc9c6b> </color> -->
   <dvd_StaffFray.description>Un bâton de soudure frayenne garni d'une spirale de fils d'eltex qui le relient au champ psychique. Il renforce passivement la sensibilité psychique de l'utilisateur et sa dissipation de chaleur neuronale, le rendant plus efficace pour lancer des pouvoirs psychiques.\n\nLa tête de l'arme dissimule un émetteur psychique offrant un moyen médiocre de combattre au corps à corps comme à distance, ce qui donne à l'utilisateur plus d'options lorsqu'il n'a plus de concentration.\n\n&lt;color=#fc9c6b&gt;Spécial :&lt;/color&gt; Inflige des malus aux cibles psychiquement sensibles.</dvd_StaffFray.description>
@@ -81,14 +81,65 @@
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
   <dvd_StaffFray.tools.blade.label>lame</dvd_StaffFray.tools.blade.label>
 
-  <!-- EN: ichorous staff -->
+  <!-- EN: fractal staff -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
-  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
   <dvd_StaffFray.verbs.Verb_Shoot.label>bâton ichoreux</dvd_StaffFray.verbs.Verb_Shoot.label>
 
-  <!-- EN: psyblade -->
+  <!-- EN: spireglass nail -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
-  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
   <dvd_Projectile_Psyblade.label>psylame</dvd_Projectile_Psyblade.label>
+
+  <!-- EN: shadowkey -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <dvd_Shadowkey.label>ombreclef</dvd_Shadowkey.label>
+
+  <!-- EN: A heavy, human-scale spireglass gun that pierces targets with psychic nails. It handles poorly due to its eccentric propulsion mechanism, but the resulting spray of glass is effective for crowd control, without even considering the secondary effects of spireglass munitions.\n\nThough initially stable, activated spireglass is violently responsive to the psychic codes of other pieces, promptly exploding if the same target is hit repeatedly. This weird design is no doubt the intersection of the need for safety features and Fray’s disjointed intellect.\n\n<color=#fb746c>Special:</color> Successive attacks against a target cause an explosion. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Conserver tels quels : <color=#fb746c> </color> -->
+  <dvd_Shadowkey.description>Une lourde arme de verre-flèche à taille humaine, qui transperce ses cibles de pointes psychiques. Son mécanisme de propulsion excentrique la rend peu maniable, mais la gerbe de verre qu'elle projette est efficace contre les foules, sans même compter les effets secondaires des munitions de verre-flèche.\n\nStable au départ, le verre-flèche activé réagit violemment aux codes psychiques des autres éclats et explose aussitôt si la même cible est touchée à plusieurs reprises. Cette conception étrange est sans doute le croisement entre un besoin de sécurité et l'intellect décousu de Fray.\n\n&lt;color=#fb746c&gt;Spécial :&lt;/color&gt; des attaques successives contre une cible provoquent une explosion.</dvd_Shadowkey.description>
+
+  <!-- EN: frame -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, même mod) : à relire -->
+  <dvd_Shadowkey.tools.frame.label>structure</dvd_Shadowkey.tools.frame.label>
+
+  <!-- EN: shadowkey -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <dvd_Shadowkey.verbs.Verb_Shoot.label>ombreclef</dvd_Shadowkey.verbs.Verb_Shoot.label>
+
+  <!-- EN: spireglass pin -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <dvd_Projectile_Shadowkey.label>épingle de verre-flèche</dvd_Projectile_Shadowkey.label>
+
+  <!-- EN: illusionist -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <dvd_Illusionist.label>illusionniste</dvd_Illusionist.label>
+
+  <!-- EN: A heavy, filamentous weapon that superficially resembles an equally strange historical beam rifle design. It adapts psychic evermurk to confine large packets of energy in coiled projectiles that explosively unravel on contact. For reasons unknown, this particular design excels at snaking through weak points on mech-like elements.\n\n<color=#fb746c>Special:</color> Deals +35% damage to non-fleshy targets (does not affect buildings). -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Conserver tels quels : <color=#fb746c> </color> -->
+  <dvd_Illusionist.description>Une arme lourde et filamenteuse qui ressemble superficiellement à un modèle historique de fusil à faisceau tout aussi étrange. Elle adapte l'éternombre psychique pour confiner de gros paquets d'énergie dans des projectiles spiralés qui se déroulent de façon explosive au contact. Pour des raisons inconnues, ce modèle excelle à se faufiler dans les points faibles des éléments de type mécanoïde.\n\n&lt;color=#fb746c&gt;Spécial :&lt;/color&gt; Inflige +35 % de dégâts aux cibles non organiques (n'affecte pas les bâtiments).</dvd_Illusionist.description>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <dvd_Illusionist.tools.stock.label>crosse</dvd_Illusionist.tools.stock.label>
+
+  <!-- EN: illusionist -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <dvd_Illusionist.verbs.Verb_Shoot.label>illusionniste</dvd_Illusionist.verbs.Verb_Shoot.label>
+
+  <!-- EN: murkwire bead -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <dvd_Projectile_Illusionist.label>perle de fil d'éternombre</dvd_Projectile_Illusionist.label>
 
 </LanguageData>

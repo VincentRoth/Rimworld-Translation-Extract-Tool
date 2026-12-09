@@ -8,10 +8,10 @@ Note :   touché : Protocol Anomaly: Syndicate [ghastly.protocolanomaly] (4 def(
 Note :   touché : CeleTech Arsenal MKIII [tot.celetech.mkiii] (4 def(s), xpath : CMChelmet)
 Note :   touché : The Dead Man's Switch [aoba.deadmanswitch.core] (4 def(s), xpath : DMS_Apparel_TacticalHelmet)
 Note :   touché : Medieval Coastal Outfits [gerrymon.mco] (4 def(s), xpath : MCO_Garland)
+Note :   touché : Ascension Megacorp [aoba.usac.core] (4 def(s), xpath : USAC_Apparel_AssaultHelmet)
 Note :   touché : Vanilla Prestige Specialist Armours Reworked [prestigespecialistarmours.final] (3 def(s), xpath : Apparel_ArmorPhoenixPrestige)
 Note :   touché : MendAndRecycle [notfood.mendandrecycle] (1 def(s), xpath : DoBillsMakeApparel)
 Note :   touché : Utility Columns [nephlite.orbitaltradecolumn] (1 def(s), xpath : ComponentArchoDrone)
-Note :   touché : Vanilla Furniture Expanded [vanillaexpanded.vfecore] (1 def(s), xpath : MF_RoyalFurniture)
 Note : Defs du mod : 70 entrées ; textes ajoutés/modifiés par ses patchs sur d'autres mods : 35
 Note : Textes propres aux variantes conditionnelles (dossiers IfModActive, MayRequire, FindMod, CE...) : 49 entrées en plus du mod seul
 Note :   aucune clé modifiée sur les defs des mods touchés
@@ -44,6 +44,10 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   The Dead Man's Switch/MiliGuns_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
   CeleTech Arsenal MKIII/CE_Turret.xml: CombatExtended.PatchOperationMakeGunCECompatible
   CeleTech Arsenal MKIII/CE_Weapon_Ranged.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Ascension Megacorp/MiliGunsMounted_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Ascension Megacorp/Weapon_RangeHeavy_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Ascension Megacorp/Weapon_RangeLight_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
+  Ascension Megacorp/Weapon_RangeMedium_CE.xml: CombatExtended.PatchOperationMakeGunCECompatible
 
 == Types de def introuvables (DLL absente ?) ==
   AchievementsExpanded.AchievementDef (mod vanillaexpanded.varme) : type introuvable, repli sur les champs usuels
@@ -72,7 +76,7 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   MuzzleFlash.MuzzleFlashDef (mod tot.celetech.mkiii) : type introuvable, repli sur les champs usuels
 
 == Avertissements ==
-  Mods actifs touchés par les patchs : 17, seuls les 10 plus touchés sont chargés (xpath trop général ?)
+  Mods actifs touchés par les patchs : 18, seuls les 10 plus touchés sont chargés (xpath trop général ?)
   ParentName introuvable : VWEL_Bullet_LaserGeneric (def ThingDef/VWEP_Bullet_WarcasketSalvagedLaserEradicator)
   ParentName introuvable : VWEL_Bullet_LaserGeneric (def ThingDef/VWEL_Bullet_LaserRifle)
   ParentName introuvable : VREA_HardwareBase (def VREAndroids.AndroidGeneDef/AG_WorkerDroidHead)
@@ -194,3 +198,19 @@ Note : Non extraits (générés par le code du jeu) : recettes/terrains implicit
   ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_8x50mmMTSmart_Regular)
   ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_8x50mmMTSmart_HE)
   ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeAmmo_8x50mmMTSmart_ATB)
+  ParentName introuvable : 277FuryBase (def ThingDef/USAC_Ammo_277Fury_DU)
+  ParentName introuvable : Base277FuryBullet (def ThingDef/USAC_Bullet_277Fury_DU)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeUSAC_Ammo_277Fury_DU)
+  ParentName introuvable : 762x51mmNATOBase (def ThingDef/USAC_Ammo_762x51mmNATO_DU)
+  ParentName introuvable : Base762x51mmNATOBullet (def ThingDef/USAC_Bullet_762x51mmNATO_DU)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeUSAC_Ammo_762x51mmNATO_DU)
+  ParentName introuvable : Ammo338LapuaBase (def ThingDef/USAC_Ammo_338Lapua_DU)
+  ParentName introuvable : Base338LapuaBullet (def ThingDef/USAC_Bullet_338Lapua_DU)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeUSAC_Ammo_338Lapua_DU)
+  ParentName introuvable : Ammo20x102mmNATOBase (def ThingDef/USAC_Ammo_20x102mmNATO_DU)
+  ParentName introuvable : Base20x102mmNATOBullet (def ThingDef/USAC_Bullet_20x102mmNATO_DU)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeUSAC_Ammo_20x102mmNATO_DU)
+  ParentName introuvable : Ammo35x228mmNATOBase (def ThingDef/USAC_Ammo_35x228mmNATO_DU)
+  ParentName introuvable : Base35x228mmNATOBullet (def ThingDef/USAC_Bullet_35x228mmNATO_DU)
+  ParentName introuvable : AmmoRecipeBase (def RecipeDef/MakeUSAC_Ammo_35x228mmNATO_DU)
+  ParentName introuvable : ApparelCarryGearBase (def ThingDef/USAC_Apparel_Backpack)
